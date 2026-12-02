@@ -101,6 +101,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private final Map<Integer, Tile> tiles = new HashMap<>();
     private ObdSession session;
     private boolean askedOnce;
+    private CarLink lastLink;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -192,7 +193,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     rpm.invalidate();
                     speed.invalidate();
                     aux.invalidate();
-                    for (Tile t : tiles.values()) t.box.setBackground(tileBackground());
+                    buildTiles(lastLink);
                 })
                 .show();
     }
@@ -200,8 +201,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Фон плитки: тёмная панель с короткой светящейся чертой цвета подсветки сверху. */
     private Drawable tileBackground() {
         GradientDrawable bg = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
-                new int[]{0xFF141A20, 0xFF07090B});
-        bg.setStroke(dp(1), 0xFF222A32);
+                new int[]{0xFF161D24, 0xFF07090B, (NeedleGauge.accent & 0x00FFFFFF) | 0x18000000});
+        bg.setStroke(dp(1), 0xFF262F38);
         bg.setCornerRadius(dp(10));
         GradientDrawable glow = new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT,
                 new int[]{NeedleGauge.accent & 0x00FFFFFF, NeedleGauge.accent, NeedleGauge.accent & 0x00FFFFFF});
@@ -255,6 +256,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Строит сетку плиток; если link задан — только для тех датчиков, что есть в машине. */
     private void buildTiles(CarLink link) {
+        lastLink = link;
         tilesBox.removeAllViews();
         tiles.clear();
         List<Object[]> shown = new ArrayList<>();
@@ -320,6 +322,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
         t.value.setMaxLines(1);
         t.value.setIncludeFontPadding(false);
+        // мягкое свечение цифр в цвет подсветки
+        t.value.setShadowLayer(dp(9), 0, 0, (NeedleGauge.accent & 0x00FFFFFF) | 0xB0000000);
         row.addView(t.value);
         t.unit = new TextView(this);
         t.unit.setText(unit);
@@ -536,7 +540,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.3, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.4, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -584,7 +588,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.3")
+                .setTitle("OBD Панель 1.4")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"

@@ -4,6 +4,7 @@ import android.content.Context;
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.LinearGradient;
+import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.graphics.Path;
 import android.graphics.RadialGradient;
@@ -17,7 +18,7 @@ import java.util.Locale;
 
 /**
  * Круглый стрелочный прибор: хромированный ободок, глубокий чёрный циферблат с бликом,
- * неоновая подсветка шкалы, светящаяся стрелка и цифровое окно.
+ * неоновая подсветка шкалы, светящаяся стрелка с разгорающейся полосой и шлейфом, обтекаемое цифровое окно.
  * Неподвижная часть рисуется один раз в картинку, на каждом кадре — только дуга, стрелка и цифры.
  */
 public class NeedleGauge extends View {
@@ -33,13 +34,15 @@ public class NeedleGauge extends View {
     private final RectF oval = new RectF();
     private final RectF box = new RectF();
     private final Path path = new Path();
+    private final Path window = new Path();
+    private final Matrix matrix = new Matrix();
     private final Typeface numbers = Typeface.create("sans-serif-condensed", Typeface.BOLD);
     private final Typeface captions = Typeface.create("sans-serif-condensed", Typeface.NORMAL);
 
     private String label = "", unit = "";
     private float min = 0, max = 100, major = 10, warn = Float.MAX_VALUE, labelDiv = 1;
     private int minor = 5, decimals = 0, labelDecimals = 0;
-    private float target = Float.NaN, shown = Float.NaN;
+    private float target = Float.NaN, shown = Float.NaN, trail = Float.NaN;
     private Bitmap cache;
     private int cacheAccent;
 
@@ -70,19 +73,24 @@ public class NeedleGauge extends View {
         this.warn = warn;
         target = Float.NaN;
         shown = Float.NaN;
+        trail = Float.NaN;
         cache = null;
         invalidate();
     }
 
     public void setValue(float v) {
         target = v;
-        if (Float.isNaN(shown)) shown = Math.max(min, Math.min(max, v));
+        if (Float.isNaN(shown)) {
+            shown = Math.max(min, Math.min(max, v));
+            trail = shown;
+        }
         invalidate();
     }
 
     public void clear() {
         target = Float.NaN;
         shown = Float.NaN;
+        trail = Float.NaN;
         invalidate();
     }
 
@@ -143,6 +151,21 @@ public class NeedleGauge extends View {
         c.drawText(s, x, y, text);
     }
 
+    /** Обтекаемое окно — суперэллипс: нечто среднее между овалом и квадратом со скруглёнными углами. */
+    private void squircle(Path out, float cx, float cy, float a, float b) {
+        out.reset();
+        final double e = 2.0 / 3.4;
+        for (int i = 0; i < 72; i++) {
+            double t = Math.PI * 2 * i / 72;
+            double c = Math.cos(t), s = Math.sin(t);
+            float x = cx + (float) (a * Math.signum(c) * Math.pow(Math.abs(c), e));
+            float y = cy + (float) (b * Math.signum(s) * Math.pow(Math.abs(s), e));
+            if (i == 0) out.moveTo(x, y);
+            else out.lineTo(x, y);
+        }
+        out.close();
+    }
+
     /** Неподвижная часть прибора. */
     private void drawStatic(Canvas c, float cx, float cy, float half) {
         float r = half * 0.90f;
@@ -150,8 +173,8 @@ public class NeedleGauge extends View {
 
         // ореол подсветки вокруг корпуса
         p.setStyle(Paint.Style.FILL);
-        p.setShader(new RadialGradient(cx, cy, half, new int[]{alpha(acc, 0), alpha(acc, 0), alpha(acc, 78), alpha(acc, 0)},
-                new float[]{0f, 0.80f, 0.905f, 1f}, Shader.TileMode.CLAMP));
+        p.setShader(new RadialGradient(cx, cy, half, new int[]{alpha(acc, 0), alpha(acc, 0), alpha(acc, 120), alpha(acc, 0)},
+                new float[]{0f, 0.74f, 0.905f, 1f}, Shader.TileMode.CLAMP));
         c.drawCircle(cx, cy, half, p);
 
         // хромированный ободок
@@ -162,6 +185,13 @@ public class NeedleGauge extends View {
         c.drawCircle(cx, cy, r, p);
         fill(0xFF040506);
         c.drawCircle(cx, cy, r * 0.935f, p);
+        // вторая, тонкая хромированная кромка у самого циферблата
+        p.setStyle(Paint.Style.STROKE);
+        p.setStrokeWidth(r * 0.012f);
+        p.setShader(new SweepGradient(cx, cy, new int[]{0xFF2A2F34, 0xFFDDE3E8, 0xFF3C4248, 0xFF0E1012,
+                0xFF8C959D, 0xFFF4F7F9, 0xFF2A2F34}, null));
+        c.drawCircle(cx, cy, r * 0.900f, p);
+        p.setShader(null);
 
         // неоновое кольцо под ободком
         glowArc(c, cx, cy, r * 0.918f, 0, 360, r * 0.008f, acc);
@@ -175,6 +205,24 @@ public class NeedleGauge extends View {
         // тень под ободком — циферблат кажется утопленным
         stroke(r * 0.05f, 0x99000000, Paint.Cap.BUTT);
         c.drawCircle(cx, cy, rf - r * 0.025f, p);
+
+        // отсвет подсветки на нижней части циферблата
+        c.save();
+        path.reset();
+        path.addCircle(cx, cy, rf - r * 0.012f, Path.Direction.CW);
+        c.clipPath(path);
+        p.setStyle(Paint.Style.FILL);
+        p.setShader(new RadialGradient(cx, cy + r * 1.05f, r * 0.95f, alpha(acc, 70), alpha(acc, 0), Shader.TileMode.CLAMP));
+        c.drawCircle(cx, cy, rf, p);
+        c.restore();
+        // выпуклая центральная площадка
+        p.setShader(new RadialGradient(cx, cy - r * 0.18f, r * 0.62f, new int[]{0xFF222A32, 0xFF0B0E11, 0xFF050607},
+                new float[]{0f, 0.7f, 1f}, Shader.TileMode.CLAMP));
+        c.drawCircle(cx, cy, r * 0.40f, p);
+        stroke(r * 0.006f, 0xFF000000, Paint.Cap.BUTT);
+        c.drawCircle(cx, cy, r * 0.405f, p);
+        stroke(r * 0.004f, alpha(acc, 120), Paint.Cap.BUTT);
+        c.drawCircle(cx, cy, r * 0.418f, p);
 
         // шкала
         float rs = r * 0.80f;
@@ -220,20 +268,23 @@ public class NeedleGauge extends View {
         text.setTypeface(captions);
         text.setColor(0xFF93A0AC);
         text.setTextSize(r * 0.082f);
-        c.drawText(label, cx, cy + r * 0.33f, text);
-        float bw = r * 0.34f, bh = r * 0.13f, by = cy + r * 0.56f;
+        c.drawText(label, cx, cy + r * 0.30f, text);
+        float bw = r * 0.37f, bh = r * 0.15f, by = cy + r * 0.585f;
         text.setTextSize(r * 0.085f);
-        c.drawText(unit, cx, by + bh + r * 0.105f, text);
+        c.drawText(unit, cx, by + bh + r * 0.095f, text);
 
-        // цифровое окно
-        box.set(cx - bw, by - bh, cx + bw, by + bh);
+        // обтекаемое цифровое окно
+        squircle(window, cx, by, bw, bh);
         p.setStyle(Paint.Style.FILL);
-        p.setShader(new LinearGradient(0, by - bh, 0, by + bh, 0xFF000000, 0xFF0D1114, Shader.TileMode.CLAMP));
-        c.drawRoundRect(box, r * 0.045f, r * 0.045f, p);
-        stroke(r * 0.02f, alpha(acc, 40), Paint.Cap.BUTT);
-        c.drawRoundRect(box, r * 0.045f, r * 0.045f, p);
-        stroke(r * 0.007f, alpha(acc, 170), Paint.Cap.BUTT);
-        c.drawRoundRect(box, r * 0.045f, r * 0.045f, p);
+        p.setShader(new LinearGradient(0, by - bh, 0, by + bh, new int[]{0xFF000000, 0xFF0A0D10, alpha(acc, 0x30)},
+                new float[]{0f, 0.6f, 1f}, Shader.TileMode.CLAMP));
+        c.drawPath(window, p);
+        stroke(r * 0.045f, alpha(acc, 24), Paint.Cap.BUTT);
+        c.drawPath(window, p);
+        stroke(r * 0.022f, alpha(acc, 60), Paint.Cap.BUTT);
+        c.drawPath(window, p);
+        stroke(r * 0.008f, acc, Paint.Cap.BUTT);
+        c.drawPath(window, p);
 
         // блик стекла в верхней половине
         c.save();
@@ -269,23 +320,67 @@ public class NeedleGauge extends View {
         int live = hot ? RED : acc;
         float rs = r * 0.80f;
 
-        // светящаяся дуга значения
+        // полоса за стрелкой: тусклая в начале шкалы, яркая у стрелки, и чем выше значение — тем сильнее
+        float ra = r * 0.855f;
         if (has) {
+            float f = (Math.max(min, Math.min(max, shown)) - min) / (max - min);
             float sw = angle(shown) - START;
-            if (sw > 0.3f) glowArc(canvas, cx, cy, r * 0.855f, START, sw, r * 0.016f, live);
+            float base = r * 0.017f * (0.8f + 0.7f * f);
+            oval.set(cx - ra, cy - ra, cx + ra, cy + ra);
+            if (sw > 0.5f) {
+                SweepGradient g = new SweepGradient(cx, cy,
+                        new int[]{alpha(live, 26 + (int) (50 * f)), live, alpha(live, 0), alpha(live, 0)},
+                        new float[]{0f, (sw + 2f) / 360f, Math.min(0.999f, (sw + 2.6f) / 360f), 1f});
+                matrix.setRotate(START - 2f, cx, cy);
+                g.setLocalMatrix(matrix);
+                p.setStyle(Paint.Style.STROKE);
+                p.setStrokeCap(Paint.Cap.BUTT);
+                p.setShader(g);
+                p.setColor(0x38FFFFFF);
+                p.setStrokeWidth(base * 5f);
+                canvas.drawArc(oval, START, sw, false, p);
+                p.setColor(0x80FFFFFF);
+                p.setStrokeWidth(base * 2.5f);
+                canvas.drawArc(oval, START, sw, false, p);
+                p.setColor(0xFFFFFFFF);
+                p.setStrokeWidth(base);
+                canvas.drawArc(oval, START, sw, false, p);
+                p.setShader(null);
+            }
+            // шлейф: при резком движении полоса между прежним и новым положением вспыхивает
+            if (!Float.isNaN(trail)) {
+                float d = angle(shown) - angle(trail);
+                if (Math.abs(d) > 1.2f) {
+                    int al = Math.min(170, 40 + (int) (Math.abs(d) * 5));
+                    stroke(base * 4.2f, alpha(live, al / 2), Paint.Cap.BUTT);
+                    canvas.drawArc(oval, angle(trail), d, false, p);
+                    stroke(base * 1.8f, alpha(0xFFFFFFFF, al), Paint.Cap.BUTT);
+                    canvas.drawArc(oval, angle(trail), d, false, p);
+                }
+            }
+            // раскалённая точка на конце полосы
+            double ha = Math.toRadians(angle(shown));
+            float hx = cx + (float) Math.cos(ha) * ra, hy = cy + (float) Math.sin(ha) * ra;
+            float k = 0.8f + 0.7f * f;
+            fill(alpha(live, 40));
+            canvas.drawCircle(hx, hy, r * 0.055f * k, p);
+            fill(alpha(live, 110));
+            canvas.drawCircle(hx, hy, r * 0.032f * k, p);
+            fill(0xFFFFFFFF);
+            canvas.drawCircle(hx, hy, r * 0.013f * k, p);
         }
 
         // цифровое значение
-        float by = cy + r * 0.56f;
+        float by = cy + r * 0.585f;
         if (has) {
-            glowText(canvas, String.format(Locale.US, "%." + decimals + "f", target), cx, by + r * 0.078f,
-                    r * 0.22f, 0xFFFFFFFF, live);
+            glowText(canvas, String.format(Locale.US, "%." + decimals + "f", target), cx, by + r * 0.086f,
+                    r * 0.24f, 0xFFFFFFFF, live);
         } else {
             text.setStyle(Paint.Style.FILL);
             text.setTypeface(numbers);
-            text.setTextSize(r * 0.22f);
+            text.setTextSize(r * 0.24f);
             text.setColor(0xFF4A535C);
-            canvas.drawText("– –", cx, by + r * 0.078f, text);
+            canvas.drawText("– –", cx, by + r * 0.086f, text);
         }
 
         // стрелка: тень, свечение, тело, светлая грань
@@ -297,6 +392,19 @@ public class NeedleGauge extends View {
         path.lineTo(cx - r * 0.22f, cy + r * 0.036f);
         path.lineTo(cx + r * 0.12f, cy + r * 0.026f);
         path.close();
+        if (has && !Float.isNaN(trail) && Math.abs(angle(shown) - angle(trail)) > 2f) {
+            // призрак стрелки на прежнем месте — смазанный след движения
+            canvas.save();
+            canvas.rotate((angle(trail) + a) / 2f, cx, cy);
+            fill(alpha(live, 38));
+            canvas.drawPath(path, p);
+            canvas.restore();
+            canvas.save();
+            canvas.rotate(angle(trail), cx, cy);
+            fill(alpha(live, 20));
+            canvas.drawPath(path, p);
+            canvas.restore();
+        }
         canvas.save();
         canvas.translate(r * 0.018f, r * 0.03f);
         canvas.rotate(a, cx, cy);
@@ -332,16 +440,27 @@ public class NeedleGauge extends View {
         stroke(r * 0.009f, nc, Paint.Cap.BUTT);
         canvas.drawCircle(cx, cy, r * 0.055f, p);
 
-        // плавное движение стрелки к новому значению
+        // плавное движение стрелки к новому значению; шлейф догоняет её с запозданием
         if (has) {
             float goal = Math.max(min, Math.min(max, target));
+            float eps = (max - min) * 0.0015f;
+            boolean moving = false;
             float d = goal - shown;
-            if (Math.abs(d) > (max - min) * 0.0015f) {
+            if (Math.abs(d) > eps) {
                 shown += d * 0.22f;
-                postInvalidateOnAnimation();
+                moving = true;
             } else {
                 shown = goal;
             }
+            if (Float.isNaN(trail)) trail = shown;
+            float td = shown - trail;
+            if (Math.abs(td) > eps) {
+                trail += td * 0.09f;
+                moving = true;
+            } else {
+                trail = shown;
+            }
+            if (moving) postInvalidateOnAnimation();
         }
     }
 }
