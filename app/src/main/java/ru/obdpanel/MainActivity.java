@@ -10,12 +10,17 @@ import android.bluetooth.le.BluetoothLeScanner;
 import android.bluetooth.le.ScanCallback;
 import android.bluetooth.le.ScanResult;
 import android.content.BroadcastReceiver;
+import android.content.ContentValues;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.graphics.Typeface;
+import android.hardware.usb.UsbManager;
+import android.net.Uri;
+import android.os.Environment;
+import android.provider.MediaStore;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Build;
 import android.os.Bundle;
@@ -28,42 +33,56 @@ import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
+import android.widget.PopupMenu;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.OutputStream;
+import java.text.SimpleDateFormat;
 import java.util.ArrayList;
+import java.util.Date;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 
-/** Главный экран: два круглых прибора, плитки датчиков, подключение и ошибки. */
+/** Главный экран: три стрелочных прибора, плитки датчиков, подключение и ошибки. */
 @SuppressLint("MissingPermission")
 @SuppressWarnings("deprecation")
 public class MainActivity extends Activity implements ObdSession.Listener {
     private static final int REQ_BT = 1;
-    private static final int BG = 0xFF0E1216;
-    private static final int TILE_BG = 0xFF1A2129;
+    private static final int BG = 0xFF07090B;
+    private static final int TILE_BG = 0xFF151B21;
     private static final int ACCENT = 0xFF29B6F6;
     private static final int MUTED = 0xFF90A4AE;
 
-    /** Описание плитки: id (PID или служебный), подпись, единицы, знаков после запятой. */
+    /** Журнал обмена с адаптером за текущий запуск приложения. */
+    static final TraceLog LOG = new TraceLog();
+
+    /** Описание плитки: id показания, подпись, единицы, знаков после запятой. */
     private static final Object[][] TILES = {
-            {0x05, "Охлаждающая жидкость", "°C", 0},
-            {ObdSession.ID_VOLTAGE, "Бортовая сеть", "В", 1},
-            {ObdSession.ID_FUEL_NOW, "Расход сейчас", "л/100 км", 1},
-            {ObdSession.ID_FUEL_AVG, "Средний расход", "л/100 км", 1},
-            {0x04, "Нагрузка двигателя", "%", 0},
-            {0x11, "Дроссель", "%", 0},
-            {0x2F, "Топливо в баке", "%", 0},
-            {0x0F, "Воздух на впуске", "°C", 0},
-            {0x5C, "Масло", "°C", 0},
-            {0x0B, "Давление во впуске", "кПа", 0},
-            {0x0E, "Угол зажигания", "°", 1},
-            {0x10, "Расход воздуха", "г/с", 1},
-            {0x06, "Коррекция кратк.", "%", 1},
-            {0x07, "Коррекция долг.", "%", 1},
+            {Ids.COOLANT, "Охлаждающая жидкость", "°C", 0},
+            {Ids.VOLTAGE, "Бортовая сеть", "В", 1},
+            {Ids.FUEL_NOW, "Расход сейчас", "л/100 км", 1},
+            {Ids.FUEL_AVG, "Средний расход", "л/100 км", 1},
+            {Ids.ATF, "Масло АКПП", "°C", 0},
+            {Ids.GEAR, "Передача", "", 0},
+            {Ids.AFR, "Смесь (AFR)", "", 1},
+            {Ids.INTAKE, "Воздух на впуске", "°C", 0},
+            {Ids.KNOCK, "Детонация, откат угла", "°", 1},
+            {Ids.THROTTLE, "Дроссель", "%", 0},
+            {Ids.INJ_DUTY, "Загрузка форсунок", "%", 0},
+            {Ids.TIMING, "Угол зажигания", "°", 1},
+            {Ids.FUEL_LEVEL, "Топливо в баке", "%", 0},
+            {Ids.OIL_TEMP, "Масло двигателя", "°C", 0},
+            {Ids.LOAD, "Нагрузка двигателя", "%", 0},
+            {Ids.MAF, "Расход воздуха", "г/с", 1},
+            {Ids.MAP, "Давление во впуске", "кПа", 0},
+            {Ids.FUEL_TRIM_SHORT, "Коррекция кратк.", "%", 1},
+            {Ids.FUEL_TRIM_LONG, "Коррекция долг.", "%", 1},
     };
 
     private static class Tile {
@@ -74,7 +93,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private SharedPreferences prefs;
     private TextView status;
-    private GaugeView rpm, speed;
+    private NeedleGauge rpm, speed, aux;
+    private int auxId = Ids.COOLANT;
     private LinearLayout tilesBox;
     private final Map<Integer, Tile> tiles = new HashMap<>();
     private ObdSession session;
@@ -110,25 +130,40 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         conn.setText("Подключение");
         conn.setOnClickListener(v -> showConnectionDialog());
         top.addView(conn);
+        Button more = new Button(this);
+        more.setText("Ещё");
+        more.setOnClickListener(v -> {
+            PopupMenu m = new PopupMenu(this, v);
+            m.getMenu().add(0, 1, 0, "Сохранить журнал обмена");
+            m.getMenu().add(0, 2, 1, "О программе");
+            m.setOnMenuItemClickListener(item -> {
+                if (item.getItemId() == 1) saveLog();
+                else showAbout();
+                return true;
+            });
+            m.show();
+        });
+        top.addView(more);
         root.addView(top, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
 
-        // Основная часть: слева приборы, справа плитки
-        LinearLayout body = new LinearLayout(this);
-        body.setOrientation(LinearLayout.HORIZONTAL);
+        // Основная часть: сверху три стрелочных прибора, снизу плитки
         LinearLayout gauges = new LinearLayout(this);
         gauges.setOrientation(LinearLayout.HORIZONTAL);
-        rpm = new GaugeView(this, "Обороты", "об/мин", 7000, 6000, ACCENT);
-        speed = new GaugeView(this, "Скорость", "км/ч", 220, 1000, 0xFF66BB6A);
+        rpm = new NeedleGauge(this);
+        rpm.configure("ОБОРОТЫ ×1000", "об/мин", 0, 8000, 1000, 5, 1000, 0, 0, 6500, ACCENT);
+        speed = new NeedleGauge(this);
+        speed.configure("СКОРОСТЬ", "км/ч", 0, 220, 20, 4, 1, 0, 0, Float.MAX_VALUE, 0xFF66BB6A);
+        aux = new NeedleGauge(this);
+        setAux(Ids.COOLANT);
         gauges.addView(rpm, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
         gauges.addView(speed, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
-        body.addView(gauges, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1.15f));
+        gauges.addView(aux, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
+        root.addView(gauges, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.7f));
 
         tilesBox = new LinearLayout(this);
         tilesBox.setOrientation(LinearLayout.VERTICAL);
-        body.addView(tilesBox, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
-        root.addView(body, new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        root.addView(tilesBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
 
         setContentView(root);
         buildTiles(null);
@@ -138,21 +173,28 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         return Math.round(v * getResources().getDisplayMetrics().density);
     }
 
-    /** Строит сетку плиток; если elm задан — только для тех датчиков, что есть в машине. */
-    private void buildTiles(Elm327 elm) {
+    /** Третий прибор: наддув, если машина его отдаёт, иначе температура двигателя. */
+    private void setAux(int id) {
+        auxId = id;
+        if (id == Ids.BOOST) {
+            aux.configure("НАДДУВ", "бар", -1f, 1.5f, 0.5f, 5, 1, 1, 2, 1.3f, 0xFFFFB300);
+        } else {
+            aux.configure("ТЕМПЕРАТУРА ОЖ", "°C", 40, 130, 10, 2, 1, 0, 0, 110, 0xFF26C6DA);
+        }
+    }
+
+    /** Строит сетку плиток; если link задан — только для тех датчиков, что есть в машине. */
+    private void buildTiles(CarLink link) {
         tilesBox.removeAllViews();
         tiles.clear();
         List<Object[]> shown = new ArrayList<>();
         for (Object[] t : TILES) {
             int id = (Integer) t[0];
-            boolean ok;
-            if (elm == null) ok = shown.size() < 8;
-            else if (id == ObdSession.ID_VOLTAGE) ok = true;
-            else if (id == ObdSession.ID_FUEL_NOW || id == ObdSession.ID_FUEL_AVG) ok = elm.isSupported(0x10);
-            else ok = elm.isSupported(id);
+            if (id == auxId) continue;
+            boolean ok = link == null ? shown.size() < 6 : link.has(id);
             if (ok && shown.size() < 12) shown.add(t);
         }
-        int cols = shown.size() > 8 ? 3 : 2;
+        int cols = shown.size() <= 4 ? Math.max(1, shown.size()) : shown.size() <= 6 ? shown.size() : (shown.size() + 1) / 2;
         LinearLayout row = null;
         for (int i = 0; i < shown.size(); i++) {
             if (i % cols == 0) {
@@ -192,7 +234,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         TextView name = new TextView(this);
         name.setText(title);
         name.setTextColor(MUTED);
-        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         name.setGravity(Gravity.CENTER);
         name.setMaxLines(1);
         t.box.addView(name);
@@ -200,7 +242,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.value = new TextView(this);
         t.value.setText("—");
         t.value.setTextColor(0xFFFFFFFF);
-        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 30);
+        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
         t.value.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         t.value.setGravity(Gravity.CENTER);
         t.value.setMaxLines(1);
@@ -209,7 +251,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.unit = new TextView(this);
         t.unit.setText(unit);
         t.unit.setTextColor(MUTED);
-        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         t.unit.setGravity(Gravity.CENTER);
         t.box.addView(t.unit);
         return t;
@@ -221,6 +263,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     protected void onStart() {
         super.onStart();
         String mode = prefs.getString("mode", "");
+        if (mode.isEmpty() && UsbCdcPort.find(this) != null) {
+            mode = "usb";
+            prefs.edit().putString("mode", mode).apply();
+        }
         if (mode.isEmpty()) {
             if (!askedOnce) {
                 askedOnce = true;
@@ -228,6 +274,20 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             }
         } else {
             startSession();
+        }
+    }
+
+    /** Адаптер OpenPort воткнули в USB: Android открыл приложение и уже дал доступ к устройству. */
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        if (UsbManager.ACTION_USB_DEVICE_ATTACHED.equals(intent.getAction())) {
+            String mode = prefs.getString("mode", "");
+            if (mode.isEmpty() || mode.equals("usb")) {
+                prefs.edit().putString("mode", "usb").apply();
+                startSession();
+            }
         }
     }
 
@@ -255,18 +315,23 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
         rpm.clear();
         speed.clear();
-        session = new ObdSession(this::createTransports, this);
+        aux.clear();
+        LOG.add("=== новый сеанс, режим " + mode + " ===");
+        session = new ObdSession(this::createLinks, this);
         session.start();
     }
 
-    /** Вызывается из фонового потока: какие каналы связи пробовать по порядку. */
-    private List<Transport> createTransports() throws Exception {
-        List<Transport> list = new ArrayList<>();
+    /** Вызывается из фонового потока: какие способы связи пробовать по порядку. */
+    private List<CarLink> createLinks() throws Exception {
+        List<CarLink> list = new ArrayList<>();
         String mode = prefs.getString("mode", "");
-        if (mode.equals("demo")) {
-            list.add(new DemoTransport());
+        if (mode.equals("usb")) {
+            final Context app = getApplicationContext();
+            list.add(new SsmLink(() -> UsbCdcPort.open(app), new DtcTable(app), LOG));
+        } else if (mode.equals("demo")) {
+            list.add(new ElmLink(new DemoTransport()));
         } else if (mode.equals("wifi")) {
-            list.add(new WifiTransport(prefs.getString("ip", "192.168.0.10"), prefs.getInt("port", 35000)));
+            list.add(new ElmLink(new WifiTransport(prefs.getString("ip", "192.168.0.10"), prefs.getInt("port", 35000))));
         } else if (mode.equals("bt")) {
             BluetoothAdapter ad = BluetoothAdapter.getDefaultAdapter();
             if (ad == null) throw new Exception("в устройстве нет Bluetooth");
@@ -279,15 +344,15 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             }
             boolean bleFirst = prefs.getBoolean("ble", false);
             if (type == BluetoothDevice.DEVICE_TYPE_LE) {
-                list.add(new BleTransport(this, dev));
+                list.add(new ElmLink(new BleTransport(this, dev)));
             } else if (type == BluetoothDevice.DEVICE_TYPE_CLASSIC) {
-                list.add(new BtTransport(dev));
+                list.add(new ElmLink(new BtTransport(dev)));
             } else if (bleFirst) {
-                list.add(new BleTransport(this, dev));
-                list.add(new BtTransport(dev));
+                list.add(new ElmLink(new BleTransport(this, dev)));
+                list.add(new ElmLink(new BtTransport(dev)));
             } else {
-                list.add(new BtTransport(dev));
-                list.add(new BleTransport(this, dev));
+                list.add(new ElmLink(new BtTransport(dev)));
+                list.add(new ElmLink(new BleTransport(this, dev)));
             }
         }
         return list;
@@ -304,21 +369,25 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final ObdSession s = (ObdSession) Thread.currentThread();
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
+            LOG.add("СТАТУС: " + text);
             status.setText(text);
             status.setTextColor(connected ? 0xFF81C784 : MUTED);
             if (!connected) {
                 rpm.clear();
                 speed.clear();
+                aux.clear();
                 for (Tile t : tiles.values()) t.value.setText("—");
             }
         });
     }
 
     @Override
-    public void onConnected(final Elm327 elm) {
+    public void onConnected(final CarLink link) {
         final ObdSession s = (ObdSession) Thread.currentThread();
         runOnUiThread(() -> {
-            if (isCurrent(s)) buildTiles(elm);
+            if (!isCurrent(s)) return;
+            setAux(link.has(Ids.BOOST) ? Ids.BOOST : Ids.COOLANT);
+            buildTiles(link);
         });
     }
 
@@ -327,27 +396,33 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final ObdSession s = (ObdSession) Thread.currentThread();
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
-            if (id == 0x0C) {
+            if (id == Ids.RPM) {
                 rpm.setValue((float) value);
                 return;
             }
-            if (id == 0x0D) {
+            if (id == Ids.SPEED) {
                 speed.setValue((float) value);
+                return;
+            }
+            if (id == auxId) {
+                aux.setValue((float) value);
                 return;
             }
             Tile t = tiles.get(id);
             if (t == null) return;
             t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", value));
             if (unitHint != null) t.unit.setText(unitHint);
-            if (id == 0x05) t.value.setTextColor(value >= 105 ? 0xFFFF5252 : 0xFFFFFFFF);
-            if (id == ObdSession.ID_VOLTAGE) {
+            if (id == Ids.COOLANT) t.value.setTextColor(value >= 108 ? 0xFFFF5252 : 0xFFFFFFFF);
+            if (id == Ids.ATF) t.value.setTextColor(value >= 120 ? 0xFFFF5252 : 0xFFFFFFFF);
+            if (id == Ids.KNOCK) t.value.setTextColor(value <= -3 ? 0xFFFF5252 : 0xFFFFFFFF);
+            if (id == Ids.VOLTAGE) {
                 t.value.setTextColor(value < 11.8 || value > 15.0 ? 0xFFFF5252 : 0xFFFFFFFF);
             }
         });
     }
 
     @Override
-    public void onDtc(final List<String> codes, final String error) {
+    public void onDtc(final List<String> codes, final String error, final String clearWarning) {
         final ObdSession s = (ObdSession) Thread.currentThread();
         runOnUiThread(() -> {
             if (!isCurrent(s) || isFinishing()) return;
@@ -357,41 +432,89 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             }
             AlertDialog.Builder b = new AlertDialog.Builder(this).setTitle("Ошибки двигателя");
             if (codes.isEmpty()) {
-                b.setMessage("Сохранённых ошибок нет.");
+                b.setMessage("Ошибок нет.");
             } else {
                 StringBuilder sb = new StringBuilder();
-                for (String c : codes) sb.append(c).append("  —  ").append(describe(c)).append('\n');
-                sb.append("\nРасшифровку кода можно найти в интернете по его номеру и марке автомобиля.");
-                b.setMessage(sb.toString());
-                b.setNeutralButton("Сбросить ошибки", (d, w) -> confirmClear());
+                for (String c : codes) sb.append(c).append("\n\n");
+                b.setMessage(sb.toString().trim());
+                b.setNeutralButton("Сбросить ошибки", (d, w) -> confirmClear(clearWarning));
             }
             b.setPositiveButton("Закрыть", null).show();
         });
     }
 
-    private static String describe(String code) {
-        switch (code.charAt(0)) {
-            case 'P':
-                return "двигатель / трансмиссия";
-            case 'C':
-                return "шасси";
-            case 'B':
-                return "кузов";
-            default:
-                return "шина данных";
-        }
-    }
-
-    private void confirmClear() {
+    private void confirmClear(String warning) {
         new AlertDialog.Builder(this)
                 .setTitle("Сбросить ошибки?")
-                .setMessage("Коды будут стёрты из памяти ЭБУ, лампа Check Engine погаснет. "
-                        + "Если неисправность не устранена, ошибка появится снова. "
-                        + "Делайте сброс на стоящем автомобиле: зажигание включено, двигатель заглушён.")
+                .setMessage(warning)
                 .setPositiveButton("Сбросить", (d, w) -> {
                     if (session != null && session.isConnected()) session.requestClear();
                 })
                 .setNegativeButton("Отмена", null)
+                .show();
+    }
+
+    // ---------- журнал и «О программе» ----------
+
+    private void saveLog() {
+        String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
+        String name = "obd-panel-" + stamp + ".txt";
+        final String text = "OBD Панель 1.1, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+                + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
+        String where = null;
+        try {
+            byte[] bytes = text.getBytes("UTF-8");
+            if (Build.VERSION.SDK_INT >= 29) {
+                ContentValues cv = new ContentValues();
+                cv.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
+                cv.put(MediaStore.MediaColumns.MIME_TYPE, "text/plain");
+                cv.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);
+                Uri uri = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, cv);
+                if (uri != null) {
+                    try (OutputStream os = getContentResolver().openOutputStream(uri)) {
+                        if (os != null) os.write(bytes);
+                    }
+                    where = "папка «Загрузки», файл " + name;
+                }
+            }
+            if (where == null) {
+                File f = new File(getExternalFilesDir(null), name);
+                try (FileOutputStream os = new FileOutputStream(f)) {
+                    os.write(bytes);
+                }
+                where = f.getAbsolutePath();
+            }
+        } catch (Exception e) {
+            where = null;
+        }
+        new AlertDialog.Builder(this)
+                .setTitle("Журнал обмена")
+                .setMessage(where != null ? "Сохранён: " + where : "Сохранить файл не удалось, но журнал можно отправить.")
+                .setPositiveButton("Отправить", (d, w) -> {
+                    // через Intent проходит не больше ~1 МБ, берём конец журнала
+                    String tail = text.length() > 150000 ? text.substring(text.length() - 150000) : text;
+                    Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain")
+                            .putExtra(Intent.EXTRA_SUBJECT, "Журнал OBD Панели").putExtra(Intent.EXTRA_TEXT, tail);
+                    try {
+                        startActivity(Intent.createChooser(send, "Отправить журнал"));
+                    } catch (Exception e) {
+                        toast("Нет приложения для отправки");
+                    }
+                })
+                .setNegativeButton("Закрыть", null)
+                .show();
+    }
+
+    private void showAbout() {
+        new AlertDialog.Builder(this)
+                .setTitle("OBD Панель 1.1")
+                .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
+                        + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
+                        + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
+                        + "Обмен с OpenPort 2.0, адреса и таблицы кодов Subaru взяты из открытого проекта "
+                        + "Subaru SSM Dashboard (github.com/surtaeff/subaru-ssm-dashboard), а также RomRaider и FreeSSM.\n\n"
+                        + "Программа распространяется по лицензии GNU GPL версии 3, без каких-либо гарантий.")
+                .setPositiveButton("Закрыть", null)
                 .show();
     }
 
@@ -416,13 +539,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     // ---------- выбор подключения ----------
 
     private void showConnectionDialog() {
-        String[] items = {"Bluetooth-адаптер", "Wi-Fi адаптер", "Демо-режим (без автомобиля)"};
+        String[] items = {"OpenPort 2.0 по USB (Subaru)", "ELM327 по Bluetooth", "ELM327 по Wi-Fi",
+                "Демо-режим (без автомобиля)"};
         new AlertDialog.Builder(this)
-                .setTitle("Как подключиться к адаптеру OBD2?")
+                .setTitle("Как подключиться к автомобилю?")
                 .setItems(items, (d, which) -> {
-                    if (which == 0) showBtPicker();
-                    else if (which == 1) showWifiDialog();
-                    else {
+                    if (which == 0) {
+                        prefs.edit().putString("mode", "usb").apply();
+                        startSession();
+                    } else if (which == 1) {
+                        showBtPicker();
+                    } else if (which == 2) {
+                        showWifiDialog();
+                    } else {
                         prefs.edit().putString("mode", "demo").apply();
                         startSession();
                     }

@@ -1,0 +1,32 @@
+package ru.obdpanel;
+
+import java.io.IOException;
+import java.util.List;
+
+/** Связь с автомобилем целиком: адаптер + протокол (ELM327/OBD-II или Subaru SSM через OpenPort). */
+public interface CarLink {
+    interface Sink {
+        void value(int id, double v);
+    }
+
+    String name();
+
+    /** Открывает адаптер и устанавливает связь с блоком управления. */
+    void connect() throws Exception;
+
+    /** Есть ли у этой машины такой датчик (после connect). */
+    boolean has(int id);
+
+    /** Один цикл опроса; slow — заодно медленно меняющиеся величины. Возвращает false, если ЭБУ промолчал. */
+    boolean poll(boolean slow, Sink sink) throws IOException;
+
+    /** Строки вида «P0335 — описание». */
+    List<String> readDtc() throws IOException;
+
+    boolean clearDtc() throws IOException;
+
+    /** Что сказать водителю перед сбросом ошибок. */
+    String clearWarning();
+
+    void close();
+}

@@ -4,34 +4,27 @@ import java.io.IOException;
 import java.util.List;
 import java.util.concurrent.ConcurrentLinkedQueue;
 
-/** Фоновый поток: подключается к адаптеру, опрашивает датчики, сам переподключается при обрыве. */
+/** Фоновый поток: подключается к машине, опрашивает датчики, сам переподключается при обрыве. */
 public class ObdSession extends Thread {
-    public static final int ID_VOLTAGE = 1000;
-    public static final int ID_FUEL_NOW = 1001;   // л/100 км (или л/ч на месте)
-    public static final int ID_FUEL_AVG = 1002;   // средний за поездку, л/100 км
-
-    public static final int[] FAST = {0x0C, 0x0D, 0x04, 0x11, 0x10, 0x0B, 0x0E};
-    public static final int[] SLOW = {0x05, 0x0F, 0x2F, 0x5C, 0x06, 0x07};
-
     public interface Listener {
         void onStatus(String text, boolean connected);
 
-        void onConnected(Elm327 elm);
+        void onConnected(CarLink link);
 
         /** unitHint — подпись единиц, если она меняется на ходу (иначе null). */
         void onValue(int id, double value, String unitHint);
 
-        void onDtc(List<String> codes, String error);
+        void onDtc(List<String> codes, String error, String clearWarning);
 
         void onCleared(boolean ok);
     }
 
     public interface Factory {
-        List<Transport> create() throws Exception;
+        List<CarLink> create() throws Exception;
     }
 
     private interface Task {
-        void run(Elm327 elm) throws IOException;
+        void run(CarLink link) throws IOException;
     }
 
     private final Factory factory;
@@ -39,10 +32,11 @@ public class ObdSession extends Thread {
     private final ConcurrentLinkedQueue<Task> tasks = new ConcurrentLinkedQueue<>();
     private volatile boolean running = true;
     private volatile boolean connected;
-    private volatile Transport current;
+    private volatile CarLink current;
 
     private double litres, km;
     private long lastFuelTime;
+    private double lastMaf = -1, lastSpeed = -1;
 
     public ObdSession(Factory factory, Listener listener) {
         super("obd-session");
@@ -57,40 +51,39 @@ public class ObdSession extends Thread {
     public void shutdown() {
         running = false;
         interrupt();
-        final Transport t = current;
-        if (t != null) {
-            new Thread(t::close).start();
+        final CarLink l = current;
+        if (l != null) {
+            new Thread(l::close).start();
         }
     }
 
     public void requestDtc() {
-        tasks.add(elm -> {
+        tasks.add(link -> {
             try {
-                listener.onDtc(elm.readDtc(), null);
+                listener.onDtc(link.readDtc(), null, link.clearWarning());
             } catch (IOException e) {
-                listener.onDtc(null, e.getMessage());
-                throw e;
+                listener.onDtc(null, e.getMessage(), null);
             }
         });
     }
 
     public void requestClear() {
-        tasks.add(elm -> listener.onCleared(elm.clearDtc()));
+        tasks.add(link -> listener.onCleared(link.clearDtc()));
     }
 
     @Override
     public void run() {
         while (running) {
-            Transport t = null;
+            CarLink link = null;
             try {
                 listener.onStatus("Подключение к адаптеру…", false);
                 Exception first = null;
-                for (Transport cand : factory.create()) {
+                for (CarLink cand : factory.create()) {
                     if (!running) break;
                     try {
                         current = cand;
-                        cand.open();
-                        t = cand;
+                        cand.connect();
+                        link = cand;
                         break;
                     } catch (Exception e) {
                         if (first == null) first = e;
@@ -98,16 +91,13 @@ public class ObdSession extends Thread {
                     }
                 }
                 if (!running) break;
-                if (t == null) {
+                if (link == null) {
                     throw first != null ? first : new IOException("адаптер не выбран");
                 }
-                Elm327 elm = new Elm327(t);
-                listener.onStatus("Адаптер найден, связь с автомобилем…", false);
-                elm.init();
                 connected = true;
-                listener.onConnected(elm);
-                listener.onStatus("Подключено: " + t.name(), true);
-                poll(elm);
+                listener.onConnected(link);
+                listener.onStatus("Подключено: " + link.name(), true);
+                poll(link);
             } catch (Exception e) {
                 if (!running) break;
                 String msg = e.getMessage();
@@ -116,7 +106,7 @@ public class ObdSession extends Thread {
             } finally {
                 connected = false;
                 tasks.clear();
-                if (t != null) t.close();
+                if (link != null) link.close();
                 current = null;
             }
             try {
@@ -127,48 +117,35 @@ public class ObdSession extends Thread {
         }
     }
 
-    private void poll(Elm327 elm) throws IOException {
+    private void poll(CarLink link) throws IOException {
         int cycle = 0;
         int silent = 0;
-        boolean hasMaf = elm.isSupported(0x10);
+        final boolean fuelByMaf = link.has(Ids.FUEL_NOW);
         lastFuelTime = 0;
+        lastMaf = -1;
+        lastSpeed = -1;
+        CarLink.Sink sink = (id, v) -> {
+            if (id == Ids.MAF) lastMaf = v;
+            if (id == Ids.SPEED) lastSpeed = v;
+            listener.onValue(id, v, null);
+        };
         while (running) {
             Task task;
-            while ((task = tasks.poll()) != null) task.run(elm);
+            while ((task = tasks.poll()) != null) task.run(link);
 
-            boolean any = false;
-            Double speed = null, maf = null;
-            for (int pid : FAST) {
-                if (!elm.isSupported(pid)) continue;
-                Double v = elm.readPid(pid);
-                if (v == null) continue;
-                any = true;
-                if (pid == 0x0D) speed = v;
-                if (pid == 0x10) maf = v;
-                listener.onValue(pid, v, null);
-            }
-            if (hasMaf && maf != null && speed != null) fuel(maf, speed);
-
-            if (cycle % 10 == 0) {
-                for (int pid : SLOW) {
-                    if (!elm.isSupported(pid)) continue;
-                    Double v = elm.readPid(pid);
-                    if (v != null) listener.onValue(pid, v, null);
-                }
-                Double volt = elm.readVoltage();
-                if (volt != null) listener.onValue(ID_VOLTAGE, volt, null);
-            }
+            boolean any = link.poll(cycle % 10 == 0, sink);
             cycle++;
+            if (any && fuelByMaf && lastMaf >= 0 && lastSpeed >= 0) fuel(lastMaf, lastSpeed);
 
             if (any) {
-                if (silent >= 3) listener.onStatus("Подключено", true);
+                if (silent >= 3) listener.onStatus("Подключено: " + link.name(), true);
                 silent = 0;
             } else {
                 silent++;
                 if (silent == 3) listener.onStatus("Адаптер на связи, но ЭБУ молчит (зажигание выключено?)", true);
-                if (silent > 20) throw new IOException("ЭБУ не отвечает");
+                if (silent > 15) throw new IOException("ЭБУ не отвечает");
                 try {
-                    Thread.sleep(1000);
+                    Thread.sleep(500);
                 } catch (InterruptedException e) {
                     return;
                 }
@@ -189,10 +166,10 @@ public class ObdSession extends Thread {
         }
         lastFuelTime = now;
         if (speedKmh >= 5) {
-            listener.onValue(ID_FUEL_NOW, Math.min(99.9, lph / speedKmh * 100.0), "л/100 км");
+            listener.onValue(Ids.FUEL_NOW, Math.min(99.9, lph / speedKmh * 100.0), "л/100 км");
         } else {
-            listener.onValue(ID_FUEL_NOW, lph, "л/ч");
+            listener.onValue(Ids.FUEL_NOW, lph, "л/ч");
         }
-        if (km > 0.2) listener.onValue(ID_FUEL_AVG, litres / km * 100.0, null);
+        if (km > 0.2) listener.onValue(Ids.FUEL_AVG, litres / km * 100.0, null);
     }
 }
