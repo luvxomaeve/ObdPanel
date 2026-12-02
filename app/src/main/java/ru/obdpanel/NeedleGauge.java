@@ -160,12 +160,12 @@ public class NeedleGauge extends View {
         // цифровое значение в свободном секторе снизу
         text.setTypeface(Typeface.create(Typeface.DEFAULT, Typeface.BOLD));
         text.setColor(has && target >= warn ? 0xFFFF5252 : 0xFFFFFFFF);
-        text.setTextSize(r * 0.25f);
-        canvas.drawText(has ? String.format(Locale.US, "%." + decimals + "f", target) : "—", cx, cy + r * 0.56f, text);
+        text.setTextSize(r * 0.21f);
+        canvas.drawText(has ? String.format(Locale.US, "%." + decimals + "f", target) : "—", cx, cy + r * 0.66f, text);
         text.setTypeface(Typeface.DEFAULT);
         text.setColor(0xFF90A4AE);
-        text.setTextSize(r * 0.10f);
-        canvas.drawText(unit, cx, cy + r * 0.72f, text);
+        text.setTextSize(r * 0.09f);
+        canvas.drawText(unit, cx, cy + r * 0.79f, text);
 
         // стрелка
         float a = angle(has ? shown : min);
