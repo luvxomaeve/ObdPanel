@@ -64,7 +64,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Описание плитки: id показания, подпись, единицы, знаков после запятой. */
     private static final Object[][] TILES = {
-            {Ids.COOLANT, "Охлаждающая жидкость", "°C", 0},
+            {Ids.COOLANT, "Температура ОЖ", "°C", 0},
             {Ids.VOLTAGE, "Бортовая сеть", "В", 1},
             {Ids.FUEL_NOW, "Расход сейчас", "л/100 км", 1},
             {Ids.FUEL_AVG, "Средний расход", "л/100 км", 1},
@@ -72,7 +72,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             {Ids.GEAR, "Передача", "", 0},
             {Ids.AFR, "Смесь (AFR)", "", 1},
             {Ids.INTAKE, "Воздух на впуске", "°C", 0},
-            {Ids.KNOCK, "Детонация, откат угла", "°", 1},
+            {Ids.KNOCK, "Детонация", "°", 1},
             {Ids.THROTTLE, "Дроссель", "%", 0},
             {Ids.INJ_DUTY, "Загрузка форсунок", "%", 0},
             {Ids.TIMING, "Угол зажигания", "°", 1},
@@ -118,20 +118,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         top.setGravity(Gravity.CENTER_VERTICAL);
         status = new TextView(this);
         status.setTextColor(MUTED);
-        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
+        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        status.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        status.setPadding(dp(6), 0, 0, 0);
         status.setMaxLines(2);
-        status.setText("Адаптер не выбран");
+        status.setText("●  Адаптер не выбран");
         top.addView(status, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
-        Button dtc = new Button(this);
-        dtc.setText("Ошибки");
+        Button dtc = flatButton("Ошибки");
         dtc.setOnClickListener(v -> onDtcClick());
         top.addView(dtc);
-        Button conn = new Button(this);
-        conn.setText("Подключение");
+        Button conn = flatButton("Подключение");
         conn.setOnClickListener(v -> showConnectionDialog());
         top.addView(conn);
-        Button more = new Button(this);
-        more.setText("Ещё");
+        Button more = flatButton("Ещё");
         more.setOnClickListener(v -> {
             PopupMenu m = new PopupMenu(this, v);
             m.getMenu().add(0, 1, 0, "Сохранить журнал обмена");
@@ -151,15 +150,17 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         LinearLayout gauges = new LinearLayout(this);
         gauges.setOrientation(LinearLayout.HORIZONTAL);
         rpm = new NeedleGauge(this);
-        rpm.configure("ОБОРОТЫ ×1000", "об/мин", 0, 8000, 1000, 5, 1000, 0, 0, 6500, ACCENT);
+        rpm.configure("ОБОРОТЫ ×1000", "об/мин", 0, 8000, 1000, 4, 1000, 0, 0, 6500);
         speed = new NeedleGauge(this);
-        speed.configure("СКОРОСТЬ", "км/ч", 0, 220, 20, 4, 1, 0, 0, Float.MAX_VALUE, 0xFF66BB6A);
+        speed.configure("СКОРОСТЬ", "км/ч", 0, 240, 40, 4, 1, 0, 0, Float.MAX_VALUE);
         aux = new NeedleGauge(this);
         setAux(Ids.COOLANT);
-        gauges.addView(rpm, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
+        // тахометр в центре и крупнее, по бокам спидометр и третий прибор
+        gauges.setGravity(Gravity.CENTER_VERTICAL);
         gauges.addView(speed, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
+        gauges.addView(rpm, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1.18f));
         gauges.addView(aux, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
-        root.addView(gauges, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.7f));
+        root.addView(gauges, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
 
         tilesBox = new LinearLayout(this);
         tilesBox.setOrientation(LinearLayout.VERTICAL);
@@ -167,6 +168,33 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         setContentView(root);
         buildTiles(null);
+    }
+
+    /** Плоская кнопка с тонкой рамкой — без системной «подушки». */
+    private Button flatButton(String title) {
+        Button b = new Button(this);
+        b.setText(title);
+        b.setAllCaps(true);
+        b.setTextColor(0xFFE6EDF3);
+        b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        b.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        b.setLetterSpacing(0.08f);
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(0xFF0E1216);
+        bg.setStroke(dp(1), 0xFF2A323A);
+        bg.setCornerRadius(dp(6));
+        b.setBackground(bg);
+        b.setStateListAnimator(null);
+        b.setMinHeight(0);
+        b.setMinimumHeight(0);
+        b.setMinWidth(0);
+        b.setMinimumWidth(0);
+        b.setPadding(dp(16), dp(9), dp(16), dp(9));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.setMargins(dp(8), 0, 0, 0);
+        b.setLayoutParams(lp);
+        return b;
     }
 
     private int dp(float v) {
@@ -177,9 +205,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void setAux(int id) {
         auxId = id;
         if (id == Ids.BOOST) {
-            aux.configure("НАДДУВ", "бар", -1f, 1.5f, 0.5f, 5, 1, 1, 2, 1.3f, 0xFFFFB300);
+            aux.configure("НАДДУВ", "бар", -1f, 1.5f, 0.5f, 5, 1, 1, 2, 1.3f);
         } else {
-            aux.configure("ТЕМПЕРАТУРА ОЖ", "°C", 40, 130, 10, 2, 1, 0, 0, 110, 0xFF26C6DA);
+            aux.configure("ТЕМПЕРАТУРА ОЖ", "°C", 40, 130, 10, 2, 1, 0, 0, 110);
         }
     }
 
@@ -225,35 +253,46 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.box = new LinearLayout(this);
         t.box.setOrientation(LinearLayout.VERTICAL);
         t.box.setGravity(Gravity.CENTER);
-        GradientDrawable bg = new GradientDrawable();
-        bg.setColor(TILE_BG);
-        bg.setCornerRadius(dp(10));
+        GradientDrawable bg = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[]{0xFF11161B, 0xFF0A0D10});
+        bg.setStroke(dp(1), 0xFF1D242B);
+        bg.setCornerRadius(dp(8));
         t.box.setBackground(bg);
-        t.box.setPadding(dp(6), dp(4), dp(6), dp(4));
+        t.box.setPadding(dp(6), dp(2), dp(6), dp(4));
 
         TextView name = new TextView(this);
         name.setText(title);
-        name.setTextColor(MUTED);
-        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        name.setAllCaps(true);
+        name.setLetterSpacing(0.06f);
+        name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        name.setTextColor(0xFF7C8894);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         name.setGravity(Gravity.CENTER);
         name.setMaxLines(1);
         t.box.addView(name);
 
+        // значение и единицы на одной строке, по общей базовой линии
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_HORIZONTAL);
         t.value = new TextView(this);
-        t.value.setText("—");
+        t.value.setText("– –");
         t.value.setTextColor(0xFFFFFFFF);
-        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
-        t.value.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
-        t.value.setGravity(Gravity.CENTER);
+        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 30);
+        t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
         t.value.setMaxLines(1);
-        t.box.addView(t.value);
-
+        t.value.setIncludeFontPadding(false);
+        row.addView(t.value);
         t.unit = new TextView(this);
         t.unit.setText(unit);
-        t.unit.setTextColor(MUTED);
-        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
-        t.unit.setGravity(Gravity.CENTER);
-        t.box.addView(t.unit);
+        t.unit.setTextColor(0xFF7C8894);
+        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        t.unit.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        t.unit.setPadding(dp(5), 0, 0, 0);
+        t.unit.setMaxLines(1);
+        row.addView(t.unit);
+        t.box.addView(row, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
         return t;
     }
 
@@ -310,7 +349,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         if (mode.isEmpty()) return;
         if (mode.equals("bt") && Build.VERSION.SDK_INT >= 31
                 && checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) != PackageManager.PERMISSION_GRANTED) {
-            status.setText("Нужно разрешение на Bluetooth — нажмите «Подключение»");
+            status.setText("●  Нужно разрешение на Bluetooth — нажмите «Подключение»");
             return;
         }
         rpm.clear();
@@ -370,13 +409,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
             LOG.add("СТАТУС: " + text);
-            status.setText(text);
-            status.setTextColor(connected ? 0xFF81C784 : MUTED);
+            status.setText("●  " + text);
+            status.setTextColor(connected ? 0xFF7BD88F : MUTED);
             if (!connected) {
                 rpm.clear();
                 speed.clear();
                 aux.clear();
-                for (Tile t : tiles.values()) t.value.setText("—");
+                for (Tile t : tiles.values()) t.value.setText("– –");
             }
         });
     }
@@ -412,11 +451,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             if (t == null) return;
             t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", value));
             if (unitHint != null) t.unit.setText(unitHint);
-            if (id == Ids.COOLANT) t.value.setTextColor(value >= 108 ? 0xFFFF5252 : 0xFFFFFFFF);
-            if (id == Ids.ATF) t.value.setTextColor(value >= 120 ? 0xFFFF5252 : 0xFFFFFFFF);
-            if (id == Ids.KNOCK) t.value.setTextColor(value <= -3 ? 0xFFFF5252 : 0xFFFFFFFF);
+            if (id == Ids.COOLANT) t.value.setTextColor(value >= 108 ? 0xFFFF3B30 : 0xFFFFFFFF);
+            if (id == Ids.ATF) t.value.setTextColor(value >= 120 ? 0xFFFF3B30 : 0xFFFFFFFF);
+            if (id == Ids.KNOCK) t.value.setTextColor(value <= -3 ? 0xFFFF3B30 : 0xFFFFFFFF);
             if (id == Ids.VOLTAGE) {
-                t.value.setTextColor(value < 11.8 || value > 15.0 ? 0xFFFF5252 : 0xFFFFFFFF);
+                t.value.setTextColor(value < 11.8 || value > 15.0 ? 0xFFFF3B30 : 0xFFFFFFFF);
             }
         });
     }
@@ -459,7 +498,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.1, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.2, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -507,7 +546,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.1")
+                .setTitle("OBD Панель 1.2")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
