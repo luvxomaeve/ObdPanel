@@ -17,6 +17,9 @@ public class ObdSession extends Thread {
         void onDtc(List<String> codes, String error, String clearWarning);
 
         void onCleared(boolean ok);
+
+        /** Коды, прочитанные самим приложением: при подключении и при фоновой проверке. */
+        void onFaults(List<String> codes);
     }
 
     public interface Factory {
@@ -33,6 +36,7 @@ public class ObdSession extends Thread {
     private volatile boolean running = true;
     private volatile boolean connected;
     private volatile CarLink current;
+    private volatile boolean autoDtc;
 
     private double litres, km;
     private long lastFuelTime;
@@ -42,6 +46,11 @@ public class ObdSession extends Thread {
         super("obd-session");
         this.factory = factory;
         this.listener = listener;
+    }
+
+    /** Включает фоновую проверку ошибок маленькими порциями. */
+    public void setAutoDtc(boolean on) {
+        autoDtc = on;
     }
 
     public boolean isConnected() {
@@ -60,7 +69,9 @@ public class ObdSession extends Thread {
     public void requestDtc() {
         tasks.add(link -> {
             try {
-                listener.onDtc(link.readDtc(), null, link.clearWarning());
+                List<String> codes = link.readDtc();
+                listener.onFaults(codes);
+                listener.onDtc(codes, null, link.clearWarning());
             } catch (IOException e) {
                 listener.onDtc(null, e.getMessage(), null);
             }
@@ -97,6 +108,12 @@ public class ObdSession extends Thread {
                 connected = true;
                 listener.onConnected(link);
                 listener.onStatus("Подключено: " + link.name(), true);
+                // один раз при подключении: есть ли сохранённые ошибки
+                try {
+                    listener.onFaults(link.readDtc());
+                } catch (IOException e) {
+                    // не прочитались — не беда, остаётся кнопка «Ошибки»
+                }
                 poll(link);
             } catch (Exception e) {
                 if (!running) break;
@@ -135,6 +152,10 @@ public class ObdSession extends Thread {
 
             boolean any = link.poll(cycle % 10 == 0, sink);
             cycle++;
+            if (any && autoDtc) {
+                List<String> found = link.dtcStep();
+                if (found != null) listener.onFaults(found);
+            }
             if (any && fuelByMaf && lastMaf >= 0 && lastSpeed >= 0) fuel(lastMaf, lastSpeed);
 
             if (any) {

@@ -81,6 +81,17 @@ public class ElmLink implements CarLink {
         return codes;
     }
 
+    private long lastDtcScan;
+
+    @Override
+    public List<String> dtcStep() throws IOException {
+        // у OBD-II коды читаются одним коротким запросом — достаточно раз в минуту
+        long now = System.currentTimeMillis();
+        if (now - lastDtcScan < 60000) return null;
+        lastDtcScan = now;
+        return readDtc();
+    }
+
     @Override
     public boolean clearDtc() throws IOException {
         return elm.clearDtc();

@@ -262,8 +262,19 @@ public class SsmLink implements CarLink {
         return flag(58, 5);
     }
 
-    @Override
-    public List<String> readDtc() throws IOException {
+    // ---- коды неисправностей ----
+    private List<DtcDef> dtcDefs;
+    private List<int[]> dtcChunks;
+    /** Состояние фонового обхода: номер следующей порции и прочитанное. */
+    private int scanAt;
+    private final Map<Integer, Integer> scanValues = new HashMap<>();
+    private long scanDoneAt;
+    private static final long SCAN_PAUSE_MS = 30000;
+    private static final int CHUNK = 12;
+
+    /** Таблица кодов этого блока и адреса, разбитые на порции (один раз за подключение). */
+    private void prepareDtc() throws IOException {
+        if (dtcDefs != null) return;
         List<DtcDef> defs;
         try {
             boolean twoDigit = flag(37, 7);
@@ -284,23 +295,21 @@ public class SsmLink implements CarLink {
             addrs.add(d.tmp);
             addrs.add(d.mem);
         }
-        Map<Integer, Integer> values = new HashMap<>();
         List<Integer> list = new ArrayList<>(addrs);
-        for (int from = 0; from < list.size(); from += 12) {
-            int n = Math.min(12, list.size() - from);
+        List<int[]> chunks = new ArrayList<>();
+        for (int from = 0; from < list.size(); from += CHUNK) {
+            int n = Math.min(CHUNK, list.size() - from);
             int[] chunk = new int[n];
             for (int i = 0; i < n; i++) chunk[i] = list.get(from + i);
-            byte[] raw = ssm.read(chunk, Ssm.ECU);
-            if (raw == null) {
-                gap();
-                raw = ssm.read(chunk, Ssm.ECU);
-            }
-            if (raw == null) throw new IOException("ЭБУ не ответил на запрос кодов");
-            for (int i = 0; i < n; i++) values.put(chunk[i], raw[i] & 0xFF);
-            gap();
+            chunks.add(chunk);
         }
+        dtcChunks = chunks;
+        dtcDefs = defs;
+    }
+
+    private List<String> decodeDtc(Map<Integer, Integer> values) {
         List<String> out = new ArrayList<>();
-        for (DtcDef d : defs) {
+        for (DtcDef d : dtcDefs) {
             // 0xFF — адреса у этого блока нет, там мусор
             Integer t = values.get(d.tmp), m = values.get(d.mem);
             boolean cur = t != null && t != 0xFF && ((t >> d.bit) & 1) == 1;
@@ -310,6 +319,42 @@ public class SsmLink implements CarLink {
             out.add(d.code + " — " + d.text + " (" + when + ")");
         }
         return out;
+    }
+
+    @Override
+    public List<String> readDtc() throws IOException {
+        prepareDtc();
+        Map<Integer, Integer> values = new HashMap<>();
+        for (int[] chunk : dtcChunks) {
+            byte[] raw = ssm.read(chunk, Ssm.ECU);
+            if (raw == null) {
+                gap();
+                raw = ssm.read(chunk, Ssm.ECU);
+            }
+            if (raw == null) throw new IOException("ЭБУ не ответил на запрос кодов");
+            for (int i = 0; i < chunk.length; i++) values.put(chunk[i], raw[i] & 0xFF);
+            gap();
+        }
+        return decodeDtc(values);
+    }
+
+    @Override
+    public List<String> dtcStep() throws IOException {
+        prepareDtc();
+        if (dtcChunks.isEmpty()) return null;
+        if (scanAt == 0 && scanDoneAt != 0 && System.currentTimeMillis() - scanDoneAt < SCAN_PAUSE_MS) return null;
+        int[] chunk = dtcChunks.get(scanAt);
+        byte[] raw = ssm.read(chunk, Ssm.ECU);
+        gap();
+        if (raw == null) return null; // эта порция не прочиталась — попробуем её же на следующем цикле
+        for (int i = 0; i < chunk.length; i++) scanValues.put(chunk[i], raw[i] & 0xFF);
+        scanAt++;
+        if (scanAt < dtcChunks.size()) return null;
+        scanAt = 0;
+        scanDoneAt = System.currentTimeMillis();
+        List<String> result = decodeDtc(scanValues);
+        scanValues.clear();
+        return result;
     }
 
     @Override

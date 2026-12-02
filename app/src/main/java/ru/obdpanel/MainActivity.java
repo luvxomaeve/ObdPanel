@@ -69,29 +69,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Журнал обмена с адаптером за текущий запуск приложения. */
     static final TraceLog LOG = new TraceLog();
 
-    /** Описание плитки: id показания, подпись, единицы, знаков после запятой. */
-    private static final Object[][] TILES = {
-            {Ids.COOLANT, "Температура ОЖ", "°C", 0},
-            {Ids.VOLTAGE, "Бортовая сеть", "В", 1},
-            {Ids.FUEL_NOW, "Расход сейчас", "л/100 км", 1},
-            {Ids.FUEL_AVG, "Средний расход", "л/100 км", 1},
-            {Ids.ATF, "Масло АКПП", "°C", 0},
-            {Ids.GEAR, "Передача", "", 0},
-            {Ids.AFR, "Смесь (AFR)", "", 1},
-            {Ids.INTAKE, "Воздух на впуске", "°C", 0},
-            {Ids.KNOCK, "Детонация", "°", 1},
-            {Ids.THROTTLE, "Дроссель", "%", 0},
-            {Ids.INJ_DUTY, "Загрузка форсунок", "%", 0},
-            {Ids.TIMING, "Угол зажигания", "°", 1},
-            {Ids.FUEL_LEVEL, "Топливо в баке", "%", 0},
-            {Ids.OIL_TEMP, "Масло двигателя", "°C", 0},
-            {Ids.LOAD, "Нагрузка двигателя", "%", 0},
-            {Ids.MAF, "Расход воздуха", "г/с", 1},
-            {Ids.MAP, "Давление во впуске", "кПа", 0},
-            {Ids.FUEL_TRIM_SHORT, "Коррекция кратк.", "%", 1},
-            {Ids.FUEL_TRIM_LONG, "Коррекция долг.", "%", 1},
-    };
-
     private static class Tile {
         LinearLayout box;
         TextView value, unit;
@@ -101,8 +78,31 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private SharedPreferences prefs;
     private TextView status;
-    private NeedleGauge rpm, speed, aux;
-    private int auxId = Ids.COOLANT;
+    /** Три стрелочных прибора (слева, в центре, справа) и что на каждом сейчас показано. */
+    private final NeedleGauge[] dial = new NeedleGauge[3];
+    private final int[] dialId = {Ids.SPEED, Ids.RPM, Ids.BOOST};
+    private Profiles profiles;
+    private Button profileBtn;
+
+    // предупреждение о неисправностях
+    private TextView faultBanner;
+    private List<String> faults = new ArrayList<>();
+    private long blinkUntil;
+    private final Runnable blinker = new Runnable() {
+        @Override
+        public void run() {
+            if (System.currentTimeMillis() > blinkUntil || faultBanner.getVisibility() != View.VISIBLE) {
+                faultBanner.setAlpha(1f);
+                return;
+            }
+            faultBanner.setAlpha(faultBanner.getAlpha() > 0.6f ? 0.25f : 1f);
+            handler.postDelayed(this, 420);
+        }
+    };
+
+    private interface Pick {
+        void pick(int id);
+    }
     private LinearLayout tilesBox;
     private final Map<Integer, Tile> tiles = new HashMap<>();
     private ObdSession session;
@@ -123,13 +123,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             beep();
             handler.postDelayed(this, 6000);
         }
-    };
-
-    /** Параметры, у которых нет своей плитки: {id, название, единицы, знаков после запятой}. */
-    private static final Object[][] GAUGE_META = {
-            {Ids.RPM, "Обороты", "об/мин", 0},
-            {Ids.SPEED, "Скорость", "км/ч", 0},
-            {Ids.BOOST, "Наддув", "бар", 2},
     };
 
     @Override
@@ -165,6 +158,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 lp.edit().remove(key).apply();
             }
         });
+        profiles = Profiles.parse(prefs.getString("profiles", null));
         int pad = dp(8);
         root.setPadding(pad, pad, pad, pad);
 
@@ -180,6 +174,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         status.setMaxLines(2);
         status.setText("●  Адаптер не выбран");
         top.addView(status, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        profileBtn = flatButton("Профиль");
+        profileBtn.setOnClickListener(v -> showProfiles());
+        top.addView(profileBtn);
         Button dtc = flatButton("Ошибки");
         dtc.setOnClickListener(v -> onDtcClick());
         top.addView(dtc);
@@ -189,7 +186,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button more = flatButton("Ещё");
         more.setOnClickListener(v -> {
             PopupMenu m = new PopupMenu(this, v);
+            m.getMenu().add(0, 5, 0, "Плитки на экране");
             m.getMenu().add(0, 4, 0, "Критические значения");
+            m.getMenu().add(0, 6, 0, prefs.getBoolean("dtc_auto", false)
+                    ? "Следить за ошибками: включено" : "Следить за ошибками: выключено");
             m.getMenu().add(0, 3, 0, "Цвет подсветки");
             m.getMenu().add(0, 1, 1, "Сохранить журнал обмена");
             m.getMenu().add(0, 2, 2, "О программе");
@@ -197,6 +197,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 if (item.getItemId() == 1) saveLog();
                 else if (item.getItemId() == 3) pickAccent();
                 else if (item.getItemId() == 4) showLimitsList();
+                else if (item.getItemId() == 5) showTilePicker();
+                else if (item.getItemId() == 6) toggleAutoDtc();
                 else showAbout();
                 return true;
             });
@@ -229,33 +231,49 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         bl.setMargins(0, dp(4), 0, 0);
         root.addView(banner, bl);
 
+        // оранжевая полоса: блок управления сообщил о неисправности
+        faultBanner = new TextView(this);
+        faultBanner.setTextColor(0xFFFFFFFF);
+        faultBanner.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
+        faultBanner.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        faultBanner.setGravity(Gravity.CENTER);
+        faultBanner.setMaxLines(2);
+        faultBanner.setPadding(dp(12), dp(7), dp(12), dp(7));
+        GradientDrawable fb = new GradientDrawable();
+        fb.setColor(0xFFD9480F);
+        fb.setCornerRadius(dp(10));
+        faultBanner.setBackground(fb);
+        faultBanner.setVisibility(View.GONE);
+        faultBanner.setOnClickListener(v -> {
+            blinkUntil = 0;
+            faultBanner.setAlpha(1f);
+            StringBuilder sb = new StringBuilder();
+            for (String c : faults) sb.append(c).append("\n\n");
+            new AlertDialog.Builder(this).setTitle("Неисправности").setMessage(sb.toString().trim())
+                    .setPositiveButton("Закрыть", null).show();
+        });
+        LinearLayout.LayoutParams fl = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        fl.setMargins(0, dp(4), 0, 0);
+        root.addView(faultBanner, fl);
+
         // Основная часть: сверху три стрелочных прибора, снизу плитки
         LinearLayout gauges = new LinearLayout(this);
         gauges.setOrientation(LinearLayout.HORIZONTAL);
-        rpm = new NeedleGauge(this);
-        rpm.configure("ОБОРОТЫ ×1000", "об/мин", 0, 8000, 1000, 4, 1000, 0, 0, zone(Ids.RPM, 6500));
-        speed = new NeedleGauge(this);
-        speed.configure("СКОРОСТЬ", "км/ч", 0, 240, 40, 4, 1, 0, 0, zone(Ids.SPEED, Float.MAX_VALUE));
-        aux = new NeedleGauge(this);
-        setAux(Ids.COOLANT);
-        // долгое нажатие на прибор — настройка его критического значения
-        rpm.setOnLongClickListener(v -> {
-            editLimit(Ids.RPM);
-            return true;
-        });
-        speed.setOnLongClickListener(v -> {
-            editLimit(Ids.SPEED);
-            return true;
-        });
-        aux.setOnLongClickListener(v -> {
-            editLimit(auxId);
-            return true;
-        });
-        // тахометр в центре и крупнее, по бокам спидометр и третий прибор
+        // долгое нажатие на прибор — заменить параметр или задать критическое значение
+        for (int i = 0; i < 3; i++) {
+            final int slot = i;
+            dial[i] = new NeedleGauge(this);
+            dial[i].setOnLongClickListener(v -> {
+                slotMenu(slot);
+                return true;
+            });
+        }
+        // центральный прибор крупнее боковых
         gauges.setGravity(Gravity.CENTER_VERTICAL);
-        gauges.addView(speed, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
-        gauges.addView(rpm, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1.18f));
-        gauges.addView(aux, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
+        gauges.addView(dial[0], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
+        gauges.addView(dial[1], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1.18f));
+        gauges.addView(dial[2], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
         root.addView(gauges, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
 
         tilesBox = new LinearLayout(this);
@@ -263,7 +281,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         root.addView(tilesBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
 
         setContentView(root);
-        buildTiles(null);
+        applyProfile(null);
     }
 
     private void pickAccent() {
@@ -274,9 +292,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setItems(names, (d, which) -> {
                     NeedleGauge.accent = colors[which];
                     prefs.edit().putInt("accent", colors[which]).apply();
-                    rpm.invalidate();
-                    speed.invalidate();
-                    aux.invalidate();
+                    for (NeedleGauge g : dial) g.invalidate();
                     buildTiles(lastLink);
                 })
                 .show();
@@ -328,43 +344,57 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         return Math.round(v * getResources().getDisplayMetrics().density);
     }
 
-    /** Третий прибор: наддув, если машина его отдаёт, иначе температура двигателя. */
-    private void setAux(int id) {
-        auxId = id;
-        if (id == Ids.BOOST) {
-            aux.configure("НАДДУВ", "бар", -1f, 1.5f, 0.5f, 5, 1, 1, 2, zone(Ids.BOOST, 1.3f));
-        } else {
-            aux.configure("ТЕМПЕРАТУРА ОЖ", "°C", 40, 130, 10, 2, 1, 0, 0, zone(Ids.COOLANT, 110));
+    private float zoneOf(Params.P q) {
+        return zone(q.id, Float.isNaN(q.zone) ? Float.MAX_VALUE : q.zone);
+    }
+
+    private Profiles.Has has(final CarLink link) {
+        return link == null ? null : link::has;
+    }
+
+    private void saveProfiles() {
+        prefs.edit().putString("profiles", profiles.serialize()).apply();
+    }
+
+    /** Раскладывает экран по текущему профилю: три прибора и плитки. */
+    private void applyProfile(CarLink link) {
+        lastLink = link;
+        int[] d = profiles.dials(has(link));
+        for (int i = 0; i < 3; i++) {
+            dialId[i] = d[i];
+            Params.P q = Params.get(d[i]);
+            dial[i].configure(q.dial, q.unit, q.min, q.max, q.major, q.minor, q.div, q.labelDec, q.dec, zoneOf(q));
+        }
+        buildTiles(link);
+        profileBtn.setText("Профиль: " + profiles.cur().name);
+        // сразу показываем то, что уже известно, не дожидаясь следующего опроса
+        for (Map.Entry<Integer, Double> e : new ArrayList<>(lastValues.entrySet())) {
+            show(e.getKey(), e.getValue(), null);
         }
     }
 
-    /** Строит сетку плиток; если link задан — только для тех датчиков, что есть в машине. */
+    /** Строит сетку плиток текущего профиля. */
     private void buildTiles(CarLink link) {
         lastLink = link;
         tilesBox.removeAllViews();
         tiles.clear();
-        List<Object[]> shown = new ArrayList<>();
-        for (Object[] t : TILES) {
-            int id = (Integer) t[0];
-            if (id == auxId) continue;
-            boolean ok = link == null ? shown.size() < 6 : link.has(id);
-            if (ok && shown.size() < 12) shown.add(t);
-        }
-        int cols = shown.size() <= 4 ? Math.max(1, shown.size()) : shown.size() <= 6 ? shown.size() : (shown.size() + 1) / 2;
+        List<Integer> shown = profiles.tiles(has(link));
+        int n = shown.size();
+        int cols = n <= 6 ? Math.max(1, n) : (n + 1) / 2;
         LinearLayout row = null;
-        for (int i = 0; i < shown.size(); i++) {
+        for (int i = 0; i < n; i++) {
             if (i % cols == 0) {
                 row = new LinearLayout(this);
                 row.setOrientation(LinearLayout.HORIZONTAL);
                 tilesBox.addView(row, new LinearLayout.LayoutParams(
                         LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
             }
-            Object[] t = shown.get(i);
-            Tile tile = makeTile((String) t[1], (String) t[2], (Integer) t[3]);
-            tiles.put((Integer) t[0], tile);
-            final int tileId = (Integer) t[0];
+            final int tileId = shown.get(i);
+            Params.P q = Params.get(tileId);
+            Tile tile = makeTile(q.name, q.unit, q.dec);
+            tiles.put(tileId, tile);
             tile.box.setOnLongClickListener(v -> {
-                editLimit(tileId);
+                tileMenu(tileId);
                 return true;
             });
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f);
@@ -374,10 +404,198 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
         // добиваем последний ряд пустыми ячейками, чтобы плитки были одной ширины
         if (row != null) {
-            for (int i = shown.size(); i % cols != 0; i++) {
+            for (int i = n; i % cols != 0; i++) {
                 row.addView(new View(this), new LinearLayout.LayoutParams(0, 0, 1f));
             }
         }
+    }
+
+    // ---------- профили и выбор параметров ----------
+
+    /** Список параметров на выбор: всё, что отдаёт эта машина (или вообще всё, пока она не подключена). */
+    private void chooseParam(String title, final Pick pick) {
+        final List<Integer> ids = new ArrayList<>();
+        List<String> names = new ArrayList<>();
+        for (Params.P q : Params.ALL) {
+            if (lastLink != null && !lastLink.has(q.id)) continue;
+            ids.add(q.id);
+            names.add(q.unit.isEmpty() ? q.name : q.name + ", " + q.unit);
+        }
+        new AlertDialog.Builder(this)
+                .setTitle(title)
+                .setItems(names.toArray(new String[0]), (d, which) -> pick.pick(ids.get(which)))
+                .setNegativeButton("Отмена", null)
+                .show();
+    }
+
+    private void slotMenu(final int slot) {
+        String[] items = {"Заменить параметр", "Критическое значение"};
+        new AlertDialog.Builder(this)
+                .setTitle(Params.get(dialId[slot]).name)
+                .setItems(items, (d, which) -> {
+                    if (which == 0) {
+                        chooseParam("Что показывать на этом приборе", id -> {
+                            profiles.setDial(slot, id);
+                            saveProfiles();
+                            applyProfile(lastLink);
+                        });
+                    } else {
+                        editLimit(dialId[slot]);
+                    }
+                })
+                .show();
+    }
+
+    private void tileMenu(final int tileId) {
+        String[] items = {"Заменить параметр", "Критическое значение", "Убрать плитку"};
+        new AlertDialog.Builder(this)
+                .setTitle(Params.get(tileId).name)
+                .setItems(items, (d, which) -> {
+                    if (which == 0) {
+                        chooseParam("Что показывать на этой плитке", id -> {
+                            profiles.replaceTile(has(lastLink), tileId, id);
+                            saveProfiles();
+                            applyProfile(lastLink);
+                        });
+                    } else if (which == 1) {
+                        editLimit(tileId);
+                    } else {
+                        profiles.removeTile(has(lastLink), tileId);
+                        saveProfiles();
+                        applyProfile(lastLink);
+                    }
+                })
+                .show();
+    }
+
+    /** Галочки: какие параметры выводить плитками в текущем профиле. */
+    private void showTilePicker() {
+        final List<Integer> ids = new ArrayList<>();
+        List<String> names = new ArrayList<>();
+        List<Integer> now = profiles.tiles(has(lastLink));
+        for (Params.P q : Params.ALL) {
+            if (lastLink != null && !lastLink.has(q.id)) continue;
+            ids.add(q.id);
+            names.add(q.unit.isEmpty() ? q.name : q.name + ", " + q.unit);
+        }
+        final boolean[] checked = new boolean[ids.size()];
+        for (int i = 0; i < checked.length; i++) checked[i] = now.contains(ids.get(i));
+        new AlertDialog.Builder(this)
+                .setTitle("Плитки профиля «" + profiles.cur().name + "»")
+                .setMultiChoiceItems(names.toArray(new String[0]), checked, (d, which, on) -> checked[which] = on)
+                .setPositiveButton("Готово", (d, w) -> {
+                    List<Integer> picked = new ArrayList<>();
+                    for (int i = 0; i < checked.length; i++) if (checked[i]) picked.add(ids.get(i));
+                    if (picked.size() > Profiles.MAX_TILES) {
+                        toast("На экран помещается не больше " + Profiles.MAX_TILES + " плиток — лишние не показаны");
+                    }
+                    profiles.setTiles(picked);
+                    saveProfiles();
+                    applyProfile(lastLink);
+                })
+                .setNeutralButton("Подобрать автоматически", (d, w) -> {
+                    profiles.resetTiles();
+                    saveProfiles();
+                    applyProfile(lastLink);
+                })
+                .setNegativeButton("Отмена", null)
+                .show();
+    }
+
+    private void showProfiles() {
+        final int n = profiles.list.size();
+        String[] items = new String[n + 3];
+        for (int i = 0; i < n; i++) items[i] = (i == profiles.current ? "●  " : "     ") + profiles.list.get(i).name;
+        items[n] = "＋ Новый профиль (копия текущего)";
+        items[n + 1] = "Переименовать текущий";
+        items[n + 2] = "Удалить текущий";
+        new AlertDialog.Builder(this)
+                .setTitle("Профили экрана")
+                .setItems(items, (d, which) -> {
+                    if (which < n) {
+                        profiles.current = which;
+                        saveProfiles();
+                        applyProfile(lastLink);
+                    } else if (which == n) {
+                        askName("Новый профиль", "", name -> {
+                            profiles.add(name);
+                            saveProfiles();
+                            applyProfile(lastLink);
+                        });
+                    } else if (which == n + 1) {
+                        askName("Название профиля", profiles.cur().name, name -> {
+                            profiles.cur().name = name;
+                            saveProfiles();
+                            applyProfile(lastLink);
+                        });
+                    } else if (!profiles.removeCurrent()) {
+                        toast("Последний профиль удалить нельзя");
+                    } else {
+                        saveProfiles();
+                        applyProfile(lastLink);
+                    }
+                })
+                .show();
+    }
+
+    private interface NameResult {
+        void done(String name);
+    }
+
+    private void askName(String title, String initial, final NameResult result) {
+        final EditText input = new EditText(this);
+        input.setText(initial);
+        input.setSingleLine(true);
+        LinearLayout box = new LinearLayout(this);
+        box.setPadding(dp(22), dp(8), dp(22), 0);
+        box.addView(input, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        new AlertDialog.Builder(this)
+                .setTitle(title)
+                .setView(box)
+                .setPositiveButton("Сохранить", (d, w) -> {
+                    String name = input.getText().toString().trim();
+                    if (name.isEmpty()) toast("Название не может быть пустым");
+                    else result.done(name);
+                })
+                .setNegativeButton("Отмена", null)
+                .show();
+    }
+
+    // ---------- предупреждение о неисправностях ----------
+
+    private void toggleAutoDtc() {
+        boolean on = !prefs.getBoolean("dtc_auto", false);
+        prefs.edit().putBoolean("dtc_auto", on).apply();
+        if (session != null) session.setAutoDtc(on);
+        toast(on ? "Слежение за ошибками включено: коды проверяются понемногу между обычными запросами"
+                : "Слежение выключено: коды читаются при подключении и по кнопке «Ошибки»");
+    }
+
+    @Override
+    public void onFaults(final List<String> codes) {
+        final ObdSession s = (ObdSession) Thread.currentThread();
+        runOnUiThread(() -> {
+            if (!isCurrent(s)) return;
+            boolean fresh = false;
+            for (String c : codes) if (!faults.contains(c)) fresh = true;
+            faults = new ArrayList<>(codes);
+            if (codes.isEmpty()) {
+                faultBanner.setVisibility(View.GONE);
+                return;
+            }
+            String first = codes.get(0);
+            faultBanner.setText("⚠ НЕИСПРАВНОСТЬ: " + first
+                    + (codes.size() > 1 ? "   · и ещё " + (codes.size() - 1) + " — нажмите, чтобы прочитать" : ""));
+            faultBanner.setVisibility(View.VISIBLE);
+            if (fresh) {
+                LOG.add("НЕИСПРАВНОСТИ: " + codes);
+                blinkUntil = System.currentTimeMillis() + 20000;
+                handler.removeCallbacks(blinker);
+                handler.post(blinker);
+                beep();
+            }
+        });
     }
 
     private Tile makeTile(String title, String unit, int decimals) {
@@ -491,9 +709,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             status.setText("●  Нужно разрешение на Bluetooth — нажмите «Подключение»");
             return;
         }
-        rpm.clear();
-        speed.clear();
-        aux.clear();
+        for (NeedleGauge g : dial) g.clear();
+        faults.clear();
+        faultBanner.setVisibility(View.GONE);
         LOG.add("=== новый сеанс, режим " + mode + " ===");
         session = new ObdSession(this::createLinks, this);
         session.start();
@@ -551,12 +769,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             status.setText("●  " + text);
             status.setTextColor(connected ? 0xFF7BD88F : MUTED);
             if (!connected) {
-                rpm.clear();
-                speed.clear();
-                aux.clear();
-                rpm.setAlarm(false);
-                speed.setAlarm(false);
-                aux.setAlarm(false);
+                for (NeedleGauge g : dial) {
+                    g.clear();
+                    g.setAlarm(false);
+                }
                 lastValues.clear();
                 limits.clearActive();
                 refreshAlarms(false);
@@ -575,8 +791,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final ObdSession s = (ObdSession) Thread.currentThread();
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
-            setAux(link.has(Ids.BOOST) ? Ids.BOOST : Ids.COOLANT);
-            buildTiles(link);
+            applyProfile(link);
+            s.setAutoDtc(prefs.getBoolean("dtc_auto", false));
         });
     }
 
@@ -592,32 +808,27 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 if (change != 0) refreshAlarms(change > 0 && limits.sound(id));
                 else if (limits.isActive(id)) updateBanner();
             }
-            boolean alarm = limits.isActive(id);
-            if (id == Ids.RPM) {
-                rpm.setValue((float) value);
-                rpm.setAlarm(alarm);
-                return;
-            }
-            if (id == Ids.SPEED) {
-                speed.setValue((float) value);
-                speed.setAlarm(alarm);
-                return;
-            }
-            if (id == auxId) {
-                aux.setValue((float) value);
-                aux.setAlarm(alarm);
-                return;
-            }
-            Tile t = tiles.get(id);
-            if (t == null) return;
-            t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", value));
-            if (unitHint != null) t.unit.setText(unitHint);
-            if (t.alarm != alarm) {
-                t.alarm = alarm;
-                t.value.setTextColor(alarm ? 0xFFFF3B30 : 0xFFFFFFFF);
-                t.box.setBackground(alarm ? alarmBackground() : tileBackground());
-            }
+            show(id, value, unitHint);
         });
+    }
+
+    /** Выводит значение на прибор и/или плитку, где этот параметр сейчас показан. */
+    private void show(int id, double value, String unitHint) {
+        boolean alarm = limits.isActive(id);
+        for (int i = 0; i < 3; i++) {
+            if (dialId[i] != id) continue;
+            dial[i].setValue((float) value);
+            dial[i].setAlarm(alarm);
+        }
+        Tile t = tiles.get(id);
+        if (t == null) return;
+        t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", value));
+        if (unitHint != null) t.unit.setText(unitHint);
+        if (t.alarm != alarm) {
+            t.alarm = alarm;
+            t.value.setTextColor(alarm ? 0xFFFF3B30 : 0xFFFFFFFF);
+            t.box.setBackground(alarm ? alarmBackground() : tileBackground());
+        }
     }
 
     // ---------- критические значения ----------
@@ -630,9 +841,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     private Object[] meta(int id) {
-        for (Object[] m : GAUGE_META) if ((Integer) m[0] == id) return m;
-        for (Object[] m : TILES) if ((Integer) m[0] == id) return m;
-        return new Object[]{id, "Параметр " + id, "", 1};
+        Params.P q = Params.get(id);
+        return new Object[]{id, q.name, q.unit, q.dec};
     }
 
     private static String num(float v, int decimals) {
@@ -701,12 +911,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** После изменения порогов: красные зоны приборов и состояние тревог пересчитываются. */
     private void limitsChanged() {
-        rpm.setWarn(zone(Ids.RPM, 6500));
-        speed.setWarn(zone(Ids.SPEED, Float.MAX_VALUE));
-        aux.setWarn(auxId == Ids.BOOST ? zone(Ids.BOOST, 1.3f) : zone(Ids.COOLANT, 110));
-        rpm.setAlarm(false);
-        speed.setAlarm(false);
-        aux.setAlarm(false);
+        for (int i = 0; i < 3; i++) {
+            dial[i].setWarn(zoneOf(Params.get(dialId[i])));
+            dial[i].setAlarm(false);
+        }
         for (Tile t : tiles.values()) {
             t.alarm = false;
             t.value.setTextColor(0xFFFFFFFF);
@@ -779,11 +987,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void showLimitsList() {
         final List<Integer> ids = new ArrayList<>();
         List<String> rows = new ArrayList<>();
-        List<Object[]> all = new ArrayList<>();
-        for (Object[] m : GAUGE_META) all.add(m);
-        for (Object[] m : TILES) all.add(m);
-        for (Object[] m : all) {
-            int id = (Integer) m[0];
+        for (Params.P q : Params.ALL) {
+            Object[] m = meta(q.id);
+            int id = q.id;
             if (id == Ids.FUEL_NOW || id == Ids.GEAR) continue;
             if (lastLink != null && !lastLink.has(id)) continue;
             float h = limits.hi(id), l = limits.lo(id);
@@ -839,7 +1045,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.5, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.6, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -887,7 +1093,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.5")
+                .setTitle("OBD Панель 1.6")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"

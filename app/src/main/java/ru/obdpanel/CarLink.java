@@ -23,6 +23,12 @@ public interface CarLink {
     /** Строки вида «P0335 — описание». */
     List<String> readDtc() throws IOException;
 
+    /**
+     * Фоновая проверка ошибок маленькими порциями между обычными запросами, чтобы приборы не замирали.
+     * Вызывается на каждом цикле опроса; возвращает список кодов, когда очередной обход закончен, иначе null.
+     */
+    List<String> dtcStep() throws IOException;
+
     boolean clearDtc() throws IOException;
 
     /** Что сказать водителю перед сбросом ошибок. */
