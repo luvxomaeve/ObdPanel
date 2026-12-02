@@ -100,6 +100,25 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
     };
 
+    // графики
+    private final History history = new History();
+    private final GraphView[] graph = new GraphView[4];
+    private final int[] graphId = {Ids.RPM, Ids.BOOST, Ids.AFR, Ids.COOLANT};
+    private LinearLayout gaugesBox, graphsBox;
+    private Button graphsBtn, windowBtn;
+    private boolean graphMode;
+    private int windowIndex;
+    private static final long[] WINDOWS = {60000, 300000, 900000};
+    private static final String[] WINDOW_NAMES = {"1 мин", "5 мин", "15 мин"};
+    private final Runnable graphTick = new Runnable() {
+        @Override
+        public void run() {
+            if (!graphMode) return;
+            for (GraphView g : graph) g.invalidate();
+            handler.postDelayed(this, 200);
+        }
+    };
+
     private interface Pick {
         void pick(int id);
     }
@@ -174,6 +193,17 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         status.setMaxLines(2);
         status.setText("●  Адаптер не выбран");
         top.addView(status, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        windowBtn = flatButton("Окно: 1 мин");
+        windowBtn.setVisibility(View.GONE);
+        windowBtn.setOnClickListener(v -> {
+            windowIndex = (windowIndex + 1) % WINDOWS.length;
+            windowBtn.setText("Окно: " + WINDOW_NAMES[windowIndex]);
+            for (GraphView g : graph) g.setWindow(WINDOWS[windowIndex]);
+        });
+        top.addView(windowBtn);
+        graphsBtn = flatButton("Графики");
+        graphsBtn.setOnClickListener(v -> setGraphMode(!graphMode));
+        top.addView(graphsBtn);
         profileBtn = flatButton("Профиль");
         profileBtn.setOnClickListener(v -> showProfiles());
         top.addView(profileBtn);
@@ -274,14 +304,50 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         gauges.addView(dial[0], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
         gauges.addView(dial[1], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1.18f));
         gauges.addView(dial[2], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
+        gaugesBox = gauges;
         root.addView(gauges, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
 
         tilesBox = new LinearLayout(this);
         tilesBox.setOrientation(LinearLayout.VERTICAL);
         root.addView(tilesBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
 
+        // экран графиков: четыре графика сеткой 2×2, показывается вместо приборов
+        graphsBox = new LinearLayout(this);
+        graphsBox.setOrientation(LinearLayout.VERTICAL);
+        graphsBox.setVisibility(View.GONE);
+        String saved = prefs.getString("graphs", "");
+        String[] parts = saved.split(",");
+        for (int i = 0; i < 4 && i < parts.length; i++) {
+            try {
+                graphId[i] = Integer.parseInt(parts[i].trim());
+            } catch (NumberFormatException ignored) {
+            }
+        }
+        for (int r = 0; r < 2; r++) {
+            LinearLayout row = new LinearLayout(this);
+            row.setOrientation(LinearLayout.HORIZONTAL);
+            for (int k = 0; k < 2; k++) {
+                final int slot = r * 2 + k;
+                graph[slot] = new GraphView(this);
+                graph[slot].setOnLongClickListener(v -> {
+                    chooseParam("Что показывать на этом графике", id -> {
+                        graphId[slot] = id;
+                        prefs.edit().putString("graphs", graphId[0] + "," + graphId[1] + "," + graphId[2] + "," + graphId[3]).apply();
+                        bindGraphs();
+                    });
+                    return true;
+                });
+                LinearLayout.LayoutParams gp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f);
+                gp.setMargins(dp(4), dp(4), dp(4), dp(4));
+                row.addView(graph[slot], gp);
+            }
+            graphsBox.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        }
+        root.addView(graphsBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 2.9f));
+
         setContentView(root);
         applyProfile(null);
+        bindGraphs();
     }
 
     private void pickAccent() {
@@ -342,6 +408,32 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private int dp(float v) {
         return Math.round(v * getResources().getDisplayMetrics().density);
+    }
+
+    /** Переключает экран между приборами и графиками. */
+    private void setGraphMode(boolean on) {
+        graphMode = on;
+        gaugesBox.setVisibility(on ? View.GONE : View.VISIBLE);
+        tilesBox.setVisibility(on ? View.GONE : View.VISIBLE);
+        graphsBox.setVisibility(on ? View.VISIBLE : View.GONE);
+        windowBtn.setVisibility(on ? View.VISIBLE : View.GONE);
+        profileBtn.setVisibility(on ? View.GONE : View.VISIBLE);
+        graphsBtn.setText(on ? "Приборы" : "Графики");
+        handler.removeCallbacks(graphTick);
+        if (on) {
+            bindGraphs();
+            handler.post(graphTick);
+        }
+    }
+
+    /** Привязывает каждый график к его параметру, истории и критическим значениям. */
+    private void bindGraphs() {
+        for (int i = 0; i < 4; i++) {
+            if (graph[i] == null) continue;
+            int id = graphId[i];
+            graph[i].bind(Params.get(id), history.get(id), limits.hi(id), limits.lo(id),
+                    lastLink == null || lastLink.has(id));
+        }
     }
 
     private float zoneOf(Params.P q) {
@@ -650,6 +742,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     @Override
     protected void onStart() {
         super.onStart();
+        if (graphMode) handler.post(graphTick);
         String mode = prefs.getString("mode", "");
         if (mode.isEmpty() && UsbCdcPort.find(this) != null) {
             mode = "usb";
@@ -690,6 +783,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     protected void onStop() {
         super.onStop();
         handler.removeCallbacks(beeper);
+        handler.removeCallbacks(graphTick);
         stopSession();
     }
 
@@ -792,6 +886,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
             applyProfile(link);
+            bindGraphs();
             s.setAutoDtc(prefs.getBoolean("dtc_auto", false));
         });
     }
@@ -802,6 +897,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
             lastValues.put(id, value);
+            boolean firstPoint = history.get(id) == null;
+            history.add(id, System.currentTimeMillis(), value);
+            if (firstPoint) bindGraphs();
             // расход «сейчас» меняет единицы на ходу, а передача — не величина: порогов у них нет
             if (id != Ids.FUEL_NOW && id != Ids.GEAR) {
                 int change = limits.update(id, value);
@@ -915,6 +1013,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             dial[i].setWarn(zoneOf(Params.get(dialId[i])));
             dial[i].setAlarm(false);
         }
+        bindGraphs();
         for (Tile t : tiles.values()) {
             t.alarm = false;
             t.value.setTextColor(0xFFFFFFFF);
@@ -1045,7 +1144,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.6, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.7, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1093,7 +1192,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.6")
+                .setTitle("OBD Панель 1.7")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
