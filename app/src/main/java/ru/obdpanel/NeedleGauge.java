@@ -1,6 +1,7 @@
 package ru.obdpanel;
 
 import android.content.Context;
+import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.LinearGradient;
 import android.graphics.Paint;
@@ -8,32 +9,30 @@ import android.graphics.Path;
 import android.graphics.RadialGradient;
 import android.graphics.RectF;
 import android.graphics.Shader;
+import android.graphics.SweepGradient;
 import android.graphics.Typeface;
 import android.view.View;
 
 import java.util.Locale;
 
 /**
- * Круглый стрелочный прибор в строгом спортивном стиле: чёрный циферблат, белая шкала,
- * светящаяся красная стрелка, светящаяся дуга значения и цифровое окно внизу.
+ * Круглый стрелочный прибор: хромированный ободок, глубокий чёрный циферблат с бликом,
+ * неоновая подсветка шкалы, светящаяся стрелка и цифровое окно.
+ * Неподвижная часть рисуется один раз в картинку, на каждом кадре — только дуга, стрелка и цифры.
  */
 public class NeedleGauge extends View {
     private static final float START = 135f, SWEEP = 270f;
-    private static final int RED = 0xFFFF3B30;
-    private static final int ICE = 0xFFDCEBFF;
+    private static final int RED = 0xFFFF2D2D;
 
-    private final Paint bezel = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Paint face = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Paint line = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Paint tick = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Paint arc = new Paint(Paint.ANTI_ALIAS_FLAG);
+    /** Цвет подсветки всех приборов. */
+    public static int accent = RED;
+
+    private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint text = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Paint needle = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Paint fill = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Paint hub = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final Paint bmp = new Paint(Paint.FILTER_BITMAP_FLAG);
     private final RectF oval = new RectF();
     private final RectF box = new RectF();
-    private final Path needlePath = new Path();
+    private final Path path = new Path();
     private final Typeface numbers = Typeface.create("sans-serif-condensed", Typeface.BOLD);
     private final Typeface captions = Typeface.create("sans-serif-condensed", Typeface.NORMAL);
 
@@ -41,15 +40,12 @@ public class NeedleGauge extends View {
     private float min = 0, max = 100, major = 10, warn = Float.MAX_VALUE, labelDiv = 1;
     private int minor = 5, decimals = 0, labelDecimals = 0;
     private float target = Float.NaN, shown = Float.NaN;
+    private Bitmap cache;
+    private int cacheAccent;
 
     public NeedleGauge(Context c) {
         super(c);
-        line.setStyle(Paint.Style.STROKE);
-        tick.setStrokeCap(Paint.Cap.BUTT);
-        arc.setStyle(Paint.Style.STROKE);
-        arc.setStrokeCap(Paint.Cap.ROUND);
         text.setTextAlign(Paint.Align.CENTER);
-        needle.setStrokeJoin(Paint.Join.ROUND);
     }
 
     /**
@@ -74,6 +70,7 @@ public class NeedleGauge extends View {
         this.warn = warn;
         target = Float.NaN;
         shown = Float.NaN;
+        cache = null;
         invalidate();
     }
 
@@ -94,69 +91,95 @@ public class NeedleGauge extends View {
         return START + SWEEP * f;
     }
 
-    @Override
-    protected void onSizeChanged(int w, int h, int oldw, int oldh) {
-        float r = Math.min(w, h) / 2f * 0.96f;
-        float cx = w / 2f, cy = h / 2f;
-        if (r <= 0) return;
-        bezel.setShader(new LinearGradient(cx, cy - r, cx, cy + r,
-                new int[]{0xFF4A525A, 0xFF16191D, 0xFF2B3138}, new float[]{0f, 0.55f, 1f}, Shader.TileMode.CLAMP));
-        face.setShader(new RadialGradient(cx, cy, r, new int[]{0xFF14181D, 0xFF0A0C0F, 0xFF050607},
-                new float[]{0f, 0.7f, 1f}, Shader.TileMode.CLAMP));
-        hub.setShader(new RadialGradient(cx - r * 0.02f, cy - r * 0.03f, r * 0.12f, 0xFF3A4149, 0xFF0B0D10,
-                Shader.TileMode.CLAMP));
-    }
-
     private static int alpha(int color, int a) {
         return (color & 0x00FFFFFF) | (a << 24);
     }
 
     @Override
-    protected void onDraw(Canvas canvas) {
-        float w = getWidth(), h = getHeight();
-        float r = Math.min(w, h) / 2f * 0.96f;
-        float cx = w / 2f, cy = h / 2f;
-        if (r <= 0) return;
-        boolean has = !Float.isNaN(target);
-        boolean hot = has && target >= warn;
+    protected void onSizeChanged(int w, int h, int oldw, int oldh) {
+        cache = null;
+    }
 
-        // корпус и циферблат
-        canvas.drawCircle(cx, cy, r, bezel);
-        canvas.drawCircle(cx, cy, r * 0.965f, face);
-        line.setColor(0xFF000000);
-        line.setStrokeWidth(r * 0.012f);
-        canvas.drawCircle(cx, cy, r * 0.965f, line);
+    private void stroke(float width, int color, Paint.Cap cap) {
+        p.setShader(null);
+        p.setStyle(Paint.Style.STROKE);
+        p.setStrokeWidth(width);
+        p.setStrokeCap(cap);
+        p.setStrokeJoin(Paint.Join.ROUND);
+        p.setColor(color);
+    }
 
-        // направляющая дуги значения
-        float ra = r * 0.915f;
-        oval.set(cx - ra, cy - ra, cx + ra, cy + ra);
-        arc.setStrokeWidth(r * 0.014f);
-        arc.setColor(0xFF1C2228);
-        canvas.drawArc(oval, START, SWEEP, false, arc);
+    private void fill(int color) {
+        p.setShader(null);
+        p.setStyle(Paint.Style.FILL);
+        p.setColor(color);
+    }
 
-        // светящаяся дуга значения: три слоя от широкого прозрачного к узкому яркому
-        if (has) {
-            float sw = angle(shown) - START;
-            if (sw > 0.3f) {
-                int c = hot ? RED : ICE;
-                arc.setStrokeWidth(r * 0.060f);
-                arc.setColor(alpha(c, 26));
-                canvas.drawArc(oval, START, sw, false, arc);
-                arc.setStrokeWidth(r * 0.034f);
-                arc.setColor(alpha(c, 60));
-                canvas.drawArc(oval, START, sw, false, arc);
-                arc.setStrokeWidth(r * 0.014f);
-                arc.setColor(c);
-                canvas.drawArc(oval, START, sw, false, arc);
-            }
-        }
+    /** Светящаяся дуга: три слоя от широкого прозрачного к узкому яркому. */
+    private void glowArc(Canvas c, float cx, float cy, float rad, float from, float sweep, float width, int color) {
+        oval.set(cx - rad, cy - rad, cx + rad, cy + rad);
+        stroke(width * 4.2f, alpha(color, 30), Paint.Cap.ROUND);
+        c.drawArc(oval, from, sweep, false, p);
+        stroke(width * 2.3f, alpha(color, 80), Paint.Cap.ROUND);
+        c.drawArc(oval, from, sweep, false, p);
+        stroke(width, color, Paint.Cap.ROUND);
+        c.drawArc(oval, from, sweep, false, p);
+    }
+
+    /** Текст с ореолом цвета подсветки. */
+    private void glowText(Canvas c, String s, float x, float y, float size, int color, int glow) {
+        text.setTypeface(numbers);
+        text.setTextSize(size);
+        text.setStyle(Paint.Style.STROKE);
+        text.setStrokeJoin(Paint.Join.ROUND);
+        text.setStrokeWidth(size * 0.22f);
+        text.setColor(alpha(glow, 34));
+        c.drawText(s, x, y, text);
+        text.setStrokeWidth(size * 0.10f);
+        text.setColor(alpha(glow, 70));
+        c.drawText(s, x, y, text);
+        text.setStyle(Paint.Style.FILL);
+        text.setColor(color);
+        c.drawText(s, x, y, text);
+    }
+
+    /** Неподвижная часть прибора. */
+    private void drawStatic(Canvas c, float cx, float cy, float half) {
+        float r = half * 0.90f;
+        int acc = accent;
+
+        // ореол подсветки вокруг корпуса
+        p.setStyle(Paint.Style.FILL);
+        p.setShader(new RadialGradient(cx, cy, half, new int[]{alpha(acc, 0), alpha(acc, 0), alpha(acc, 78), alpha(acc, 0)},
+                new float[]{0f, 0.80f, 0.905f, 1f}, Shader.TileMode.CLAMP));
+        c.drawCircle(cx, cy, half, p);
+
+        // хромированный ободок
+        p.setShader(new SweepGradient(cx, cy, new int[]{0xFF8C959D, 0xFF2A2F34, 0xFF0E1012, 0xFF5D666E,
+                0xFFF4F7F9, 0xFF6E777F, 0xFF16191C, 0xFF3C4248, 0xFFC9D0D6, 0xFF8C959D}, null));
+        c.drawCircle(cx, cy, r, p);
+        stroke(r * 0.008f, 0xFF000000, Paint.Cap.BUTT);
+        c.drawCircle(cx, cy, r, p);
+        fill(0xFF040506);
+        c.drawCircle(cx, cy, r * 0.935f, p);
+
+        // неоновое кольцо под ободком
+        glowArc(c, cx, cy, r * 0.918f, 0, 360, r * 0.008f, acc);
+
+        // циферблат
+        float rf = r * 0.895f;
+        p.setStyle(Paint.Style.FILL);
+        p.setShader(new RadialGradient(cx, cy + r * 0.30f, r * 1.25f, new int[]{0xFF1D242B, 0xFF0C0F12, 0xFF020303},
+                new float[]{0f, 0.55f, 1f}, Shader.TileMode.CLAMP));
+        c.drawCircle(cx, cy, rf, p);
+        // тень под ободком — циферблат кажется утопленным
+        stroke(r * 0.05f, 0x99000000, Paint.Cap.BUTT);
+        c.drawCircle(cx, cy, rf - r * 0.025f, p);
 
         // шкала
-        float rs = r * 0.855f;
+        float rs = r * 0.80f;
         int nMajor = Math.max(1, Math.round((max - min) / major));
         int total = nMajor * minor;
-        text.setTypeface(numbers);
-        text.setTextSize(r * 0.125f);
         for (int i = 0; i <= total; i++) {
             float v = min + i * major / minor;
             boolean red = v >= warn - 0.0001f;
@@ -165,83 +188,149 @@ public class NeedleGauge extends View {
             boolean big = i % minor == 0;
             boolean mid = !big && minor % 2 == 0 && i % (minor / 2) == 0;
             float len = big ? r * 0.105f : mid ? r * 0.07f : r * 0.045f;
-            tick.setStrokeWidth(big ? r * 0.022f : r * 0.009f);
-            tick.setColor(red ? RED : big ? 0xFFFFFFFF : 0xFF7C8894);
-            canvas.drawLine(cx + cos * rs, cy + sin * rs, cx + cos * (rs - len), cy + sin * (rs - len), tick);
+            float x1 = cx + cos * rs, y1 = cy + sin * rs, x2 = cx + cos * (rs - len), y2 = cy + sin * (rs - len);
+            if (big) {
+                stroke(r * 0.055f, alpha(red ? RED : acc, 46), Paint.Cap.ROUND);
+                c.drawLine(x1, y1, x2, y2, p);
+                stroke(r * 0.022f, red ? RED : 0xFFFFFFFF, Paint.Cap.BUTT);
+            } else {
+                stroke(r * 0.009f, red ? RED : 0xFF93A0AC, Paint.Cap.BUTT);
+            }
+            c.drawLine(x1, y1, x2, y2, p);
             if (big) {
                 float rt = rs - r * 0.235f;
-                text.setColor(red ? RED : 0xFFF2F5F8);
                 String s = String.format(Locale.US, "%." + labelDecimals + "f", v / labelDiv);
-                canvas.drawText(s, cx + cos * rt, cy + sin * rt + r * 0.044f, text);
+                glowText(c, s, cx + cos * rt, cy + sin * rt + r * 0.044f, r * 0.125f,
+                        red ? 0xFFFF5A5A : 0xFFFFFFFF, red ? RED : acc);
             }
         }
-        // красная зона — тонкая дуга по краю шкалы
+        // красная зона
         if (warn < max) {
-            arc.setStrokeCap(Paint.Cap.BUTT);
-            arc.setStrokeWidth(r * 0.02f);
-            arc.setColor(RED);
-            float rr = rs - r * 0.01f;
-            oval.set(cx - rr, cy - rr, cx + rr, cy + rr);
             float a = angle(Math.max(warn, min));
-            canvas.drawArc(oval, a, START + SWEEP - a, false, arc);
-            arc.setStrokeCap(Paint.Cap.ROUND);
+            float rr = rs + r * 0.018f;
+            oval.set(cx - rr, cy - rr, cx + rr, cy + rr);
+            stroke(r * 0.075f, alpha(RED, 40), Paint.Cap.BUTT);
+            c.drawArc(oval, a, START + SWEEP - a, false, p);
+            stroke(r * 0.030f, RED, Paint.Cap.BUTT);
+            c.drawArc(oval, a, START + SWEEP - a, false, p);
         }
 
-        // название прибора
+        // подписи
+        text.setStyle(Paint.Style.FILL);
         text.setTypeface(captions);
-        text.setColor(0xFF7C8894);
-        text.setTextSize(r * 0.095f);
-        canvas.drawText(label, cx, cy - r * 0.30f, text);
+        text.setColor(0xFF93A0AC);
+        text.setTextSize(r * 0.082f);
+        c.drawText(label, cx, cy + r * 0.33f, text);
+        float bw = r * 0.34f, bh = r * 0.13f, by = cy + r * 0.56f;
+        text.setTextSize(r * 0.085f);
+        c.drawText(unit, cx, by + bh + r * 0.105f, text);
 
         // цифровое окно
-        float bw = r * 0.33f, bh = r * 0.125f, by = cy + r * 0.585f;
         box.set(cx - bw, by - bh, cx + bw, by + bh);
-        fill.setColor(0xFF06080A);
-        canvas.drawRoundRect(box, r * 0.04f, r * 0.04f, fill);
-        line.setColor(hot ? RED : 0xFF232A31);
-        line.setStrokeWidth(r * 0.008f);
-        canvas.drawRoundRect(box, r * 0.04f, r * 0.04f, line);
-        text.setTypeface(numbers);
-        text.setColor(hot ? RED : 0xFFFFFFFF);
-        text.setTextSize(r * 0.21f);
-        canvas.drawText(has ? String.format(Locale.US, "%." + decimals + "f", target) : "– –", cx, by + r * 0.073f, text);
-        text.setTypeface(captions);
-        text.setColor(0xFF7C8894);
-        text.setTextSize(r * 0.085f);
-        canvas.drawText(unit, cx, by + bh + r * 0.10f, text);
+        p.setStyle(Paint.Style.FILL);
+        p.setShader(new LinearGradient(0, by - bh, 0, by + bh, 0xFF000000, 0xFF0D1114, Shader.TileMode.CLAMP));
+        c.drawRoundRect(box, r * 0.045f, r * 0.045f, p);
+        stroke(r * 0.02f, alpha(acc, 40), Paint.Cap.BUTT);
+        c.drawRoundRect(box, r * 0.045f, r * 0.045f, p);
+        stroke(r * 0.007f, alpha(acc, 170), Paint.Cap.BUTT);
+        c.drawRoundRect(box, r * 0.045f, r * 0.045f, p);
 
-        // стрелка со свечением
-        canvas.save();
-        canvas.rotate(angle(has ? shown : min), cx, cy);
-        needlePath.reset();
-        needlePath.moveTo(cx + rs * 0.985f, cy);
-        needlePath.lineTo(cx + r * 0.10f, cy - r * 0.022f);
-        needlePath.lineTo(cx - r * 0.20f, cy - r * 0.030f);
-        needlePath.lineTo(cx - r * 0.20f, cy + r * 0.030f);
-        needlePath.lineTo(cx + r * 0.10f, cy + r * 0.022f);
-        needlePath.close();
-        if (has) {
-            needle.setStyle(Paint.Style.STROKE);
-            needle.setStrokeWidth(r * 0.055f);
-            needle.setColor(alpha(RED, 28));
-            canvas.drawPath(needlePath, needle);
-            needle.setStrokeWidth(r * 0.026f);
-            needle.setColor(alpha(RED, 70));
-            canvas.drawPath(needlePath, needle);
+        // блик стекла в верхней половине
+        c.save();
+        path.reset();
+        path.addCircle(cx, cy, rf, Path.Direction.CW);
+        c.clipPath(path);
+        p.setStyle(Paint.Style.FILL);
+        p.setShader(new LinearGradient(0, cy - rf, 0, cy - r * 0.30f, 0x1EFFFFFF, 0x00FFFFFF, Shader.TileMode.CLAMP));
+        oval.set(cx - r * 0.80f, cy - r * 1.20f, cx + r * 0.80f, cy - r * 0.34f);
+        c.drawOval(oval, p);
+        c.restore();
+        p.setShader(null);
+    }
+
+    @Override
+    protected void onDraw(Canvas canvas) {
+        int w = getWidth(), h = getHeight();
+        float half = Math.min(w, h) / 2f;
+        float cx = w / 2f, cy = h / 2f;
+        if (half <= 4) return;
+        float r = half * 0.90f;
+        int acc = accent;
+
+        if (cache == null || cache.getWidth() != w || cache.getHeight() != h || cacheAccent != acc) {
+            cache = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
+            cacheAccent = acc;
+            drawStatic(new Canvas(cache), cx, cy, half);
         }
-        needle.setStyle(Paint.Style.FILL);
-        needle.setColor(has ? RED : 0xFF5A2320);
-        canvas.drawPath(needlePath, needle);
+        canvas.drawBitmap(cache, 0, 0, bmp);
+
+        boolean has = !Float.isNaN(target);
+        boolean hot = has && target >= warn;
+        int live = hot ? RED : acc;
+        float rs = r * 0.80f;
+
+        // светящаяся дуга значения
+        if (has) {
+            float sw = angle(shown) - START;
+            if (sw > 0.3f) glowArc(canvas, cx, cy, r * 0.855f, START, sw, r * 0.016f, live);
+        }
+
+        // цифровое значение
+        float by = cy + r * 0.56f;
+        if (has) {
+            glowText(canvas, String.format(Locale.US, "%." + decimals + "f", target), cx, by + r * 0.078f,
+                    r * 0.22f, 0xFFFFFFFF, live);
+        } else {
+            text.setStyle(Paint.Style.FILL);
+            text.setTypeface(numbers);
+            text.setTextSize(r * 0.22f);
+            text.setColor(0xFF4A535C);
+            canvas.drawText("– –", cx, by + r * 0.078f, text);
+        }
+
+        // стрелка: тень, свечение, тело, светлая грань
+        float a = angle(has ? shown : min);
+        path.reset();
+        path.moveTo(cx + rs * 1.0f, cy);
+        path.lineTo(cx + r * 0.12f, cy - r * 0.026f);
+        path.lineTo(cx - r * 0.22f, cy - r * 0.036f);
+        path.lineTo(cx - r * 0.22f, cy + r * 0.036f);
+        path.lineTo(cx + r * 0.12f, cy + r * 0.026f);
+        path.close();
+        canvas.save();
+        canvas.translate(r * 0.018f, r * 0.03f);
+        canvas.rotate(a, cx, cy);
+        fill(0x88000000);
+        canvas.drawPath(path, p);
+        canvas.restore();
+        canvas.save();
+        canvas.rotate(a, cx, cy);
+        int nc = has ? live : 0xFF4A2020;
+        if (has) {
+            stroke(r * 0.085f, alpha(nc, 26), Paint.Cap.ROUND);
+            canvas.drawPath(path, p);
+            stroke(r * 0.040f, alpha(nc, 70), Paint.Cap.ROUND);
+            canvas.drawPath(path, p);
+        }
+        fill(nc);
+        canvas.drawPath(path, p);
+        if (has) {
+            stroke(r * 0.007f, 0xB3FFFFFF, Paint.Cap.ROUND);
+            canvas.drawLine(cx + r * 0.14f, cy, cx + rs * 0.93f, cy, p);
+        }
         canvas.restore();
 
         // ступица
-        canvas.drawCircle(cx, cy, r * 0.105f, hub);
-        line.setColor(0xFF000000);
-        line.setStrokeWidth(r * 0.01f);
-        canvas.drawCircle(cx, cy, r * 0.105f, line);
-        line.setColor(has ? RED : 0xFF5A2320);
-        line.setStrokeWidth(r * 0.008f);
-        canvas.drawCircle(cx, cy, r * 0.05f, line);
+        p.setStyle(Paint.Style.FILL);
+        p.setShader(new RadialGradient(cx - r * 0.035f, cy - r * 0.045f, r * 0.17f,
+                new int[]{0xFFDDE3E8, 0xFF4B535B, 0xFF0A0C0E}, new float[]{0f, 0.45f, 1f}, Shader.TileMode.CLAMP));
+        canvas.drawCircle(cx, cy, r * 0.115f, p);
+        stroke(r * 0.01f, 0xFF000000, Paint.Cap.BUTT);
+        canvas.drawCircle(cx, cy, r * 0.115f, p);
+        fill(0xFF07090B);
+        canvas.drawCircle(cx, cy, r * 0.055f, p);
+        stroke(r * 0.009f, nc, Paint.Cap.BUTT);
+        canvas.drawCircle(cx, cy, r * 0.055f, p);
 
         // плавное движение стрелки к новому значению
         if (has) {

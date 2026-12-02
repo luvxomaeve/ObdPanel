@@ -21,7 +21,9 @@ import android.hardware.usb.UsbManager;
 import android.net.Uri;
 import android.os.Environment;
 import android.provider.MediaStore;
+import android.graphics.drawable.Drawable;
 import android.graphics.drawable.GradientDrawable;
+import android.graphics.drawable.LayerDrawable;
 import android.os.Build;
 import android.os.Bundle;
 import android.text.InputType;
@@ -108,7 +110,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
-        root.setBackgroundColor(BG);
+        // чёрный фон с едва заметным светлым пятном по центру — приборы «висят» в глубине
+        GradientDrawable back = new GradientDrawable();
+        back.setGradientType(GradientDrawable.RADIAL_GRADIENT);
+        back.setColors(new int[]{0xFF12161B, 0xFF050607, 0xFF000000});
+        back.setGradientCenter(0.5f, 0.38f);
+        back.setGradientRadius(getResources().getDisplayMetrics().widthPixels * 0.62f);
+        root.setBackground(back);
+        NeedleGauge.accent = prefs.getInt("accent", 0xFFFF2D2D);
         int pad = dp(8);
         root.setPadding(pad, pad, pad, pad);
 
@@ -133,10 +142,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button more = flatButton("Ещё");
         more.setOnClickListener(v -> {
             PopupMenu m = new PopupMenu(this, v);
-            m.getMenu().add(0, 1, 0, "Сохранить журнал обмена");
-            m.getMenu().add(0, 2, 1, "О программе");
+            m.getMenu().add(0, 3, 0, "Цвет подсветки");
+            m.getMenu().add(0, 1, 1, "Сохранить журнал обмена");
+            m.getMenu().add(0, 2, 2, "О программе");
             m.setOnMenuItemClickListener(item -> {
                 if (item.getItemId() == 1) saveLog();
+                else if (item.getItemId() == 3) pickAccent();
                 else showAbout();
                 return true;
             });
@@ -168,6 +179,37 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         setContentView(root);
         buildTiles(null);
+    }
+
+    private void pickAccent() {
+        final String[] names = {"Красный", "Янтарный", "Голубой", "Зелёный", "Белый"};
+        final int[] colors = {0xFFFF2D2D, 0xFFFF9A1F, 0xFF2DB4FF, 0xFF39E27D, 0xFFE6F0FF};
+        new AlertDialog.Builder(this)
+                .setTitle("Цвет подсветки")
+                .setItems(names, (d, which) -> {
+                    NeedleGauge.accent = colors[which];
+                    prefs.edit().putInt("accent", colors[which]).apply();
+                    rpm.invalidate();
+                    speed.invalidate();
+                    aux.invalidate();
+                    for (Tile t : tiles.values()) t.box.setBackground(tileBackground());
+                })
+                .show();
+    }
+
+    /** Фон плитки: тёмная панель с короткой светящейся чертой цвета подсветки сверху. */
+    private Drawable tileBackground() {
+        GradientDrawable bg = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[]{0xFF141A20, 0xFF07090B});
+        bg.setStroke(dp(1), 0xFF222A32);
+        bg.setCornerRadius(dp(10));
+        GradientDrawable glow = new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT,
+                new int[]{NeedleGauge.accent & 0x00FFFFFF, NeedleGauge.accent, NeedleGauge.accent & 0x00FFFFFF});
+        LayerDrawable ld = new LayerDrawable(new Drawable[]{bg, glow});
+        ld.setLayerGravity(1, Gravity.TOP | Gravity.CENTER_HORIZONTAL);
+        ld.setLayerHeight(1, dp(2));
+        ld.setLayerWidth(1, dp(110));
+        return ld;
     }
 
     /** Плоская кнопка с тонкой рамкой — без системной «подушки». */
@@ -253,11 +295,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.box = new LinearLayout(this);
         t.box.setOrientation(LinearLayout.VERTICAL);
         t.box.setGravity(Gravity.CENTER);
-        GradientDrawable bg = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
-                new int[]{0xFF11161B, 0xFF0A0D10});
-        bg.setStroke(dp(1), 0xFF1D242B);
-        bg.setCornerRadius(dp(8));
-        t.box.setBackground(bg);
+        t.box.setBackground(tileBackground());
         t.box.setPadding(dp(6), dp(2), dp(6), dp(4));
 
         TextView name = new TextView(this);
@@ -265,7 +303,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         name.setAllCaps(true);
         name.setLetterSpacing(0.06f);
         name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
-        name.setTextColor(0xFF7C8894);
+        name.setTextColor(0xFF93A0AC);
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         name.setGravity(Gravity.CENTER);
         name.setMaxLines(1);
@@ -498,7 +536,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.2, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.3, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -546,7 +584,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.2")
+                .setTitle("OBD Панель 1.3")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
