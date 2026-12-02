@@ -43,6 +43,7 @@ public class NeedleGauge extends View {
     private float min = 0, max = 100, major = 10, warn = Float.MAX_VALUE, labelDiv = 1;
     private int minor = 5, decimals = 0, labelDecimals = 0;
     private float target = Float.NaN, shown = Float.NaN, trail = Float.NaN;
+    private boolean alarm;
     private Bitmap cache;
     private int cacheAccent;
 
@@ -75,6 +76,21 @@ public class NeedleGauge extends View {
         shown = Float.NaN;
         trail = Float.NaN;
         cache = null;
+        invalidate();
+    }
+
+    /** Сдвигает начало красной зоны (критическое значение, заданное водителем). */
+    public void setWarn(float warn) {
+        if (this.warn == warn) return;
+        this.warn = warn;
+        cache = null;
+        invalidate();
+    }
+
+    /** Тревога: значение вышло за заданный порог — прибор краснеет и пульсирует. */
+    public void setAlarm(boolean on) {
+        if (alarm == on) return;
+        alarm = on;
         invalidate();
     }
 
@@ -316,9 +332,19 @@ public class NeedleGauge extends View {
         canvas.drawBitmap(cache, 0, 0, bmp);
 
         boolean has = !Float.isNaN(target);
-        boolean hot = has && target >= warn;
+        boolean hot = has && (target >= warn || alarm);
         int live = hot ? RED : acc;
         float rs = r * 0.80f;
+
+        // тревога: пульсирующее красное кольцо по краю циферблата
+        if (alarm) {
+            float k = 0.5f + 0.5f * (float) Math.sin(System.currentTimeMillis() / 140.0);
+            stroke(r * 0.10f, alpha(RED, 40 + (int) (70 * k)), Paint.Cap.BUTT);
+            canvas.drawCircle(cx, cy, r * 0.84f, p);
+            stroke(r * 0.03f, alpha(RED, 120 + (int) (135 * k)), Paint.Cap.BUTT);
+            canvas.drawCircle(cx, cy, r * 0.885f, p);
+            postInvalidateOnAnimation();
+        }
 
         // полоса за стрелкой: тусклая в начале шкалы, яркая у стрелки, и чем выше значение — тем сильнее
         float ra = r * 0.855f;

@@ -17,6 +17,11 @@ import android.content.IntentFilter;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.graphics.Typeface;
+import android.media.AudioManager;
+import android.media.ToneGenerator;
+import android.os.Handler;
+import android.os.Looper;
+import android.widget.CheckBox;
 import android.hardware.usb.UsbManager;
 import android.net.Uri;
 import android.os.Environment;
@@ -91,6 +96,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         LinearLayout box;
         TextView value, unit;
         int decimals;
+        boolean alarm;
     }
 
     private SharedPreferences prefs;
@@ -102,6 +108,29 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private ObdSession session;
     private boolean askedOnce;
     private CarLink lastLink;
+
+    // критические значения
+    private Limits limits;
+    private TextView banner;
+    private final Map<Integer, Double> lastValues = new HashMap<>();
+    private boolean muted;
+    private ToneGenerator tone;
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private final Runnable beeper = new Runnable() {
+        @Override
+        public void run() {
+            if (!soundWanted()) return;
+            beep();
+            handler.postDelayed(this, 6000);
+        }
+    };
+
+    /** Параметры, у которых нет своей плитки: {id, название, единицы, знаков после запятой}. */
+    private static final Object[][] GAUGE_META = {
+            {Ids.RPM, "Обороты", "об/мин", 0},
+            {Ids.SPEED, "Скорость", "км/ч", 0},
+            {Ids.BOOST, "Наддув", "бар", 2},
+    };
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -119,6 +148,23 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         back.setGradientRadius(getResources().getDisplayMetrics().widthPixels * 0.62f);
         root.setBackground(back);
         NeedleGauge.accent = prefs.getInt("accent", 0xFFFF2D2D);
+        final SharedPreferences lp = getSharedPreferences("limits", MODE_PRIVATE);
+        limits = new Limits(new Limits.Store() {
+            @Override
+            public String get(String key) {
+                return lp.getString(key, null);
+            }
+
+            @Override
+            public void put(String key, String value) {
+                lp.edit().putString(key, value).apply();
+            }
+
+            @Override
+            public void remove(String key) {
+                lp.edit().remove(key).apply();
+            }
+        });
         int pad = dp(8);
         root.setPadding(pad, pad, pad, pad);
 
@@ -143,12 +189,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button more = flatButton("Ещё");
         more.setOnClickListener(v -> {
             PopupMenu m = new PopupMenu(this, v);
+            m.getMenu().add(0, 4, 0, "Критические значения");
             m.getMenu().add(0, 3, 0, "Цвет подсветки");
             m.getMenu().add(0, 1, 1, "Сохранить журнал обмена");
             m.getMenu().add(0, 2, 2, "О программе");
             m.setOnMenuItemClickListener(item -> {
                 if (item.getItemId() == 1) saveLog();
                 else if (item.getItemId() == 3) pickAccent();
+                else if (item.getItemId() == 4) showLimitsList();
                 else showAbout();
                 return true;
             });
@@ -158,15 +206,51 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         root.addView(top, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
 
+        // красная полоса предупреждения: видна, только пока какой-то параметр за критическим значением
+        banner = new TextView(this);
+        banner.setTextColor(0xFFFFFFFF);
+        banner.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
+        banner.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        banner.setGravity(Gravity.CENTER);
+        banner.setPadding(dp(12), dp(7), dp(12), dp(7));
+        GradientDrawable bb = new GradientDrawable();
+        bb.setColor(0xFFC81E1E);
+        bb.setCornerRadius(dp(10));
+        banner.setBackground(bb);
+        banner.setVisibility(View.GONE);
+        banner.setOnClickListener(v -> {
+            muted = true;
+            handler.removeCallbacks(beeper);
+            toast("Звук выключен, пока показания не вернутся в норму");
+            refreshAlarms(false);
+        });
+        LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        bl.setMargins(0, dp(4), 0, 0);
+        root.addView(banner, bl);
+
         // Основная часть: сверху три стрелочных прибора, снизу плитки
         LinearLayout gauges = new LinearLayout(this);
         gauges.setOrientation(LinearLayout.HORIZONTAL);
         rpm = new NeedleGauge(this);
-        rpm.configure("ОБОРОТЫ ×1000", "об/мин", 0, 8000, 1000, 4, 1000, 0, 0, 6500);
+        rpm.configure("ОБОРОТЫ ×1000", "об/мин", 0, 8000, 1000, 4, 1000, 0, 0, zone(Ids.RPM, 6500));
         speed = new NeedleGauge(this);
-        speed.configure("СКОРОСТЬ", "км/ч", 0, 240, 40, 4, 1, 0, 0, Float.MAX_VALUE);
+        speed.configure("СКОРОСТЬ", "км/ч", 0, 240, 40, 4, 1, 0, 0, zone(Ids.SPEED, Float.MAX_VALUE));
         aux = new NeedleGauge(this);
         setAux(Ids.COOLANT);
+        // долгое нажатие на прибор — настройка его критического значения
+        rpm.setOnLongClickListener(v -> {
+            editLimit(Ids.RPM);
+            return true;
+        });
+        speed.setOnLongClickListener(v -> {
+            editLimit(Ids.SPEED);
+            return true;
+        });
+        aux.setOnLongClickListener(v -> {
+            editLimit(auxId);
+            return true;
+        });
         // тахометр в центре и крупнее, по бокам спидометр и третий прибор
         gauges.setGravity(Gravity.CENTER_VERTICAL);
         gauges.addView(speed, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
@@ -248,9 +332,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void setAux(int id) {
         auxId = id;
         if (id == Ids.BOOST) {
-            aux.configure("НАДДУВ", "бар", -1f, 1.5f, 0.5f, 5, 1, 1, 2, 1.3f);
+            aux.configure("НАДДУВ", "бар", -1f, 1.5f, 0.5f, 5, 1, 1, 2, zone(Ids.BOOST, 1.3f));
         } else {
-            aux.configure("ТЕМПЕРАТУРА ОЖ", "°C", 40, 130, 10, 2, 1, 0, 0, 110);
+            aux.configure("ТЕМПЕРАТУРА ОЖ", "°C", 40, 130, 10, 2, 1, 0, 0, zone(Ids.COOLANT, 110));
         }
     }
 
@@ -278,6 +362,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             Object[] t = shown.get(i);
             Tile tile = makeTile((String) t[1], (String) t[2], (Integer) t[3]);
             tiles.put((Integer) t[0], tile);
+            final int tileId = (Integer) t[0];
+            tile.box.setOnLongClickListener(v -> {
+                editLimit(tileId);
+                return true;
+            });
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f);
             int m = dp(4);
             lp.setMargins(m, m, m, m);
@@ -373,8 +462,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        handler.removeCallbacks(beeper);
+        if (tone != null) tone.release();
+    }
+
+    @Override
     protected void onStop() {
         super.onStop();
+        handler.removeCallbacks(beeper);
         stopSession();
     }
 
@@ -457,7 +554,18 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 rpm.clear();
                 speed.clear();
                 aux.clear();
-                for (Tile t : tiles.values()) t.value.setText("– –");
+                rpm.setAlarm(false);
+                speed.setAlarm(false);
+                aux.setAlarm(false);
+                lastValues.clear();
+                limits.clearActive();
+                refreshAlarms(false);
+                for (Tile t : tiles.values()) {
+                    t.value.setText("– –");
+                    t.alarm = false;
+                    t.value.setTextColor(0xFFFFFFFF);
+                    t.box.setBackground(tileBackground());
+                }
             }
         });
     }
@@ -477,29 +585,220 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final ObdSession s = (ObdSession) Thread.currentThread();
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
+            lastValues.put(id, value);
+            // расход «сейчас» меняет единицы на ходу, а передача — не величина: порогов у них нет
+            if (id != Ids.FUEL_NOW && id != Ids.GEAR) {
+                int change = limits.update(id, value);
+                if (change != 0) refreshAlarms(change > 0 && limits.sound(id));
+                else if (limits.isActive(id)) updateBanner();
+            }
+            boolean alarm = limits.isActive(id);
             if (id == Ids.RPM) {
                 rpm.setValue((float) value);
+                rpm.setAlarm(alarm);
                 return;
             }
             if (id == Ids.SPEED) {
                 speed.setValue((float) value);
+                speed.setAlarm(alarm);
                 return;
             }
             if (id == auxId) {
                 aux.setValue((float) value);
+                aux.setAlarm(alarm);
                 return;
             }
             Tile t = tiles.get(id);
             if (t == null) return;
             t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", value));
             if (unitHint != null) t.unit.setText(unitHint);
-            if (id == Ids.COOLANT) t.value.setTextColor(value >= 108 ? 0xFFFF3B30 : 0xFFFFFFFF);
-            if (id == Ids.ATF) t.value.setTextColor(value >= 120 ? 0xFFFF3B30 : 0xFFFFFFFF);
-            if (id == Ids.KNOCK) t.value.setTextColor(value <= -3 ? 0xFFFF3B30 : 0xFFFFFFFF);
-            if (id == Ids.VOLTAGE) {
-                t.value.setTextColor(value < 11.8 || value > 15.0 ? 0xFFFF3B30 : 0xFFFFFFFF);
+            if (t.alarm != alarm) {
+                t.alarm = alarm;
+                t.value.setTextColor(alarm ? 0xFFFF3B30 : 0xFFFFFFFF);
+                t.box.setBackground(alarm ? alarmBackground() : tileBackground());
             }
         });
+    }
+
+    // ---------- критические значения ----------
+
+    /** Начало красной зоны прибора: порог водителя, а если его нет — значение по умолчанию. */
+    private float zone(int id, float fallback) {
+        if (limits == null) return fallback;
+        float h = limits.hi(id);
+        return Float.isNaN(h) ? fallback : h;
+    }
+
+    private Object[] meta(int id) {
+        for (Object[] m : GAUGE_META) if ((Integer) m[0] == id) return m;
+        for (Object[] m : TILES) if ((Integer) m[0] == id) return m;
+        return new Object[]{id, "Параметр " + id, "", 1};
+    }
+
+    private static String num(float v, int decimals) {
+        return String.format(Locale.US, "%." + Math.max(decimals, v == Math.rint(v) ? 0 : 1) + "f", v);
+    }
+
+    private Drawable alarmBackground() {
+        GradientDrawable bg = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[]{0xFF5A1010, 0xFF2A0606});
+        bg.setStroke(dp(2), 0xFFFF3B30);
+        bg.setCornerRadius(dp(10));
+        return bg;
+    }
+
+    private boolean soundWanted() {
+        if (muted) return false;
+        for (Integer id : lastValues.keySet()) if (limits.isActive(id) && limits.sound(id)) return true;
+        return false;
+    }
+
+    private void beep() {
+        try {
+            if (tone == null) tone = new ToneGenerator(AudioManager.STREAM_MUSIC, 100);
+            tone.startTone(ToneGenerator.TONE_CDMA_ABBR_ALERT, 700);
+        } catch (Exception ignored) {
+            // на некоторых магнитолах генератор тонов недоступен — остаётся предупреждение на экране
+        }
+    }
+
+    private void updateBanner() {
+        StringBuilder sb = new StringBuilder();
+        for (Map.Entry<Integer, Double> e : lastValues.entrySet()) {
+            int id = e.getKey();
+            if (!limits.isActive(id)) continue;
+            Object[] m = meta(id);
+            float hi = limits.hi(id), lo = limits.lo(id);
+            double v = e.getValue();
+            boolean over = !Float.isNaN(hi) && v >= hi;
+            if (sb.length() > 0) sb.append("      ");
+            sb.append("⚠ ").append(((String) m[1]).toUpperCase()).append(": ")
+                    .append(String.format(Locale.US, "%." + m[3] + "f", v)).append(' ').append(m[2])
+                    .append(over ? "  (выше " + num(hi, 0) : "  (ниже " + num(lo, 0)).append(')');
+        }
+        if (sb.length() == 0) {
+            banner.setVisibility(View.GONE);
+        } else {
+            banner.setText(sb.toString());
+            banner.setVisibility(View.VISIBLE);
+        }
+    }
+
+    /** Пересобирает полосу предупреждения и звук; beepNow — только что сработал порог со звуком. */
+    private void refreshAlarms(boolean beepNow) {
+        updateBanner();
+        if (!limits.anyActive()) {
+            muted = false;
+            handler.removeCallbacks(beeper);
+            return;
+        }
+        if (beepNow && !muted) {
+            handler.removeCallbacks(beeper);
+            beep();
+            handler.postDelayed(beeper, 6000);
+        }
+    }
+
+    /** После изменения порогов: красные зоны приборов и состояние тревог пересчитываются. */
+    private void limitsChanged() {
+        rpm.setWarn(zone(Ids.RPM, 6500));
+        speed.setWarn(zone(Ids.SPEED, Float.MAX_VALUE));
+        aux.setWarn(auxId == Ids.BOOST ? zone(Ids.BOOST, 1.3f) : zone(Ids.COOLANT, 110));
+        rpm.setAlarm(false);
+        speed.setAlarm(false);
+        aux.setAlarm(false);
+        for (Tile t : tiles.values()) {
+            t.alarm = false;
+            t.value.setTextColor(0xFFFFFFFF);
+            t.box.setBackground(tileBackground());
+        }
+        refreshAlarms(false);
+    }
+
+    private void editLimit(final int id) {
+        if (id == Ids.FUEL_NOW || id == Ids.GEAR) {
+            toast("Для этого параметра критическое значение не задаётся");
+            return;
+        }
+        final Object[] m = meta(id);
+        final int dec = (Integer) m[3];
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(dp(22), dp(8), dp(22), 0);
+        TextView hint = new TextView(this);
+        hint.setText("Когда показание дойдёт до границы, прибор покраснеет, сверху появится предупреждение "
+                + "и прозвучит сигнал. Пустое поле — граница выключена."
+                + (m[2].toString().isEmpty() ? "" : "\nЕдиницы: " + m[2]));
+        box.addView(hint);
+        final EditText hi = new EditText(this);
+        hi.setHint("Предупреждать, если ВЫШЕ");
+        hi.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL | InputType.TYPE_NUMBER_FLAG_SIGNED);
+        float h0 = limits.hi(id), l0 = limits.lo(id);
+        if (!Float.isNaN(h0)) hi.setText(num(h0, 0));
+        box.addView(hi);
+        final EditText lo = new EditText(this);
+        lo.setHint("Предупреждать, если НИЖЕ");
+        lo.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL | InputType.TYPE_NUMBER_FLAG_SIGNED);
+        if (!Float.isNaN(l0)) lo.setText(num(l0, 0));
+        box.addView(lo);
+        final CheckBox snd = new CheckBox(this);
+        snd.setText("Звуковой сигнал");
+        snd.setChecked(limits.sound(id));
+        box.addView(snd);
+        new AlertDialog.Builder(this)
+                .setTitle("Критическое значение: " + m[1])
+                .setView(box)
+                .setPositiveButton("Сохранить", (d, w) -> {
+                    float h = parse(hi.getText().toString()), l = parse(lo.getText().toString());
+                    if (!Float.isNaN(h) && !Float.isNaN(l) && l >= h) {
+                        toast("Нижняя граница должна быть меньше верхней — не сохранено");
+                        return;
+                    }
+                    limits.set(id, h, l, snd.isChecked());
+                    limitsChanged();
+                })
+                .setNeutralButton("По умолчанию", (d, w) -> {
+                    limits.reset(id);
+                    limitsChanged();
+                })
+                .setNegativeButton("Отмена", null)
+                .show();
+    }
+
+    private static float parse(String s) {
+        s = s.trim().replace(',', '.');
+        if (s.isEmpty()) return Float.NaN;
+        try {
+            return Float.parseFloat(s);
+        } catch (NumberFormatException e) {
+            return Float.NaN;
+        }
+    }
+
+    /** Список всех параметров этой машины с их границами. */
+    private void showLimitsList() {
+        final List<Integer> ids = new ArrayList<>();
+        List<String> rows = new ArrayList<>();
+        List<Object[]> all = new ArrayList<>();
+        for (Object[] m : GAUGE_META) all.add(m);
+        for (Object[] m : TILES) all.add(m);
+        for (Object[] m : all) {
+            int id = (Integer) m[0];
+            if (id == Ids.FUEL_NOW || id == Ids.GEAR) continue;
+            if (lastLink != null && !lastLink.has(id)) continue;
+            float h = limits.hi(id), l = limits.lo(id);
+            String state;
+            if (Float.isNaN(h) && Float.isNaN(l)) state = "не задано";
+            else state = (Float.isNaN(l) ? "" : "ниже " + num(l, 0) + "  ") + (Float.isNaN(h) ? "" : "выше " + num(h, 0))
+                    + (m[2].toString().isEmpty() ? "" : " " + m[2]) + (limits.sound(id) ? "  · звук" : "");
+            ids.add(id);
+            rows.add(m[1] + "\n" + state.trim());
+        }
+        new AlertDialog.Builder(this)
+                .setTitle("Критические значения")
+                .setItems(rows.toArray(new String[0]), (d, which) -> editLimit(ids.get(which)))
+                .setNegativeButton("Закрыть", null)
+                .show();
     }
 
     @Override
@@ -540,7 +839,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.4, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.5, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -588,7 +887,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.4")
+                .setTitle("OBD Панель 1.5")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
