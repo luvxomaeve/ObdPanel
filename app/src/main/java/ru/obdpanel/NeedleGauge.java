@@ -52,6 +52,24 @@ public class NeedleGauge extends View {
     private Bitmap cache;
     private int cacheAccent;
 
+    // "шлейф прогрева" — отдельная полупрозрачная подсветка у шкалы, не меняющая цвет стрелки/ободка
+    private boolean warmOn;
+    private float warmCold = Float.NaN, warmReady = Float.NaN;
+    private int warmStyle = Trail.SHAPE_RAGGED;
+    private int warmColdColor = Trail.DEF_COLD, warmMidColor = Trail.DEF_MID, warmReadyColor = Trail.DEF_READY;
+    private float warmIntensity = 1f;
+    private static final int WARM_SEG = 22;
+    private static final float[] WARM_JITTER_R = new float[WARM_SEG];
+    private static final boolean[] WARM_SKIP = new boolean[WARM_SEG];
+
+    static {
+        java.util.Random rnd = new java.util.Random(777);
+        for (int i = 0; i < WARM_SEG; i++) {
+            WARM_JITTER_R[i] = rnd.nextFloat();
+            WARM_SKIP[i] = rnd.nextFloat() < 0.18f;
+        }
+    }
+
     public NeedleGauge(Context c) {
         super(c);
         text.setTextAlign(Paint.Align.CENTER);
@@ -102,6 +120,24 @@ public class NeedleGauge extends View {
         if (zoneMode == on && zoneCold == cold) return;
         zoneMode = on;
         zoneCold = cold;
+        invalidate();
+    }
+
+    /**
+     * Шлейф прогрева: короткая полупрозрачная подсветка у шкалы, которая тянется чуть позади
+     * стрелки и меняет цвет по мере прогрева параметра (холодно → прогрев → готово).
+     * Стрелка и ободок остаются в фиксированном цвете подсветки — этот эффект на них не влияет.
+     */
+    public void configureWarm(boolean on, float cold, float ready, int style,
+                               int coldColor, int midColor, int readyColor, float intensity) {
+        warmOn = on;
+        warmCold = cold;
+        warmReady = ready;
+        warmStyle = style;
+        warmColdColor = coldColor;
+        warmMidColor = midColor;
+        warmReadyColor = readyColor;
+        warmIntensity = intensity;
         invalidate();
     }
 
@@ -166,6 +202,75 @@ public class NeedleGauge extends View {
         c.drawArc(oval, from, sweep, false, p);
         stroke(width, color, Paint.Cap.ROUND);
         c.drawArc(oval, from, sweep, false, p);
+    }
+
+    /**
+     * Рисует короткий полупрозрачный "шлейф прогрева" у шкалы, не задевая стрелку и ободок.
+     * {@code fromDeg}/{@code spanDeg} — угловой диапазон (хвост → у стрелки);
+     * {@code style} — {@link Trail#SHAPE_RAGGED}, {@link Trail#SHAPE_CLOUD} или {@link Trail#SHAPE_STEPPED}.
+     */
+    private void drawWarmTrail(Canvas c, float cx, float cy, float rBase, float fromDeg, float spanDeg,
+                                int color, int style, float intensity) {
+        if (spanDeg <= 0.5f || intensity <= 0f) return;
+        float bandIn = rBase * 0.66f, bandOut = rBase * 0.98f;
+        int fillA = Math.max(0, Math.min(255, (int) (38 * intensity)));
+        if (fillA <= 2) return;
+
+        if (style == Trail.SHAPE_CLOUD) {
+            for (int i = 0; i < WARM_SEG; i++) {
+                float t = i / (float) (WARM_SEG - 1);
+                float deg = fromDeg + spanDeg * t;
+                double rad = Math.toRadians(deg);
+                float rr = bandIn + (bandOut - bandIn) * (0.25f + 0.7f * WARM_JITTER_R[i]);
+                float px = cx + (float) Math.cos(rad) * rr;
+                float py = cy + (float) Math.sin(rad) * rr;
+                float cr = rBase * 0.055f * (0.5f + t) * (0.6f + 0.6f * WARM_JITTER_R[(i + 5) % WARM_SEG]);
+                int a = Math.max(0, Math.min(255, (int) (fillA * 1.6f * (0.25f + 0.9f * t))));
+                fill(alpha(color, a));
+                c.drawCircle(px, py, cr, p);
+            }
+            return;
+        }
+
+        path.reset();
+        boolean first = true;
+        for (int i = 0; i <= WARM_SEG; i++) {
+            float t = i / (float) WARM_SEG;
+            double rad = Math.toRadians(fromDeg + spanDeg * t);
+            float px = cx + (float) Math.cos(rad) * bandOut, py = cy + (float) Math.sin(rad) * bandOut;
+            if (first) {
+                path.moveTo(px, py);
+                first = false;
+            } else {
+                path.lineTo(px, py);
+            }
+        }
+        for (int i = WARM_SEG; i >= 0; i--) {
+            float t = i / (float) WARM_SEG;
+            double rad = Math.toRadians(fromDeg + spanDeg * t);
+            float depth;
+            if (style == Trail.SHAPE_STEPPED) {
+                int block = Math.min(4, (int) (t * 5));
+                depth = 0.16f + 0.5f * (block / 4f);
+            } else {
+                float j = WARM_JITTER_R[i % WARM_SEG];
+                depth = (0.15f + 0.6f * j) * (0.35f + 0.85f * (1f - t * 0.5f));
+                if (WARM_SKIP[i % WARM_SEG] && t < 0.85f) depth *= 1.6f;
+            }
+            float rr = bandOut - (bandOut - bandIn) * Math.min(1f, depth);
+            float px = cx + (float) Math.cos(rad) * rr, py = cy + (float) Math.sin(rad) * rr;
+            path.lineTo(px, py);
+        }
+        path.close();
+
+        p.setShader(null);
+        p.setStyle(Paint.Style.FILL);
+        SweepGradient g = new SweepGradient(cx, cy, new int[]{alpha(color, 0), alpha(color, fillA)}, new float[]{0f, 1f});
+        matrix.setRotate(fromDeg, cx, cy);
+        g.setLocalMatrix(matrix);
+        p.setShader(g);
+        c.drawPath(path, p);
+        p.setShader(null);
     }
 
     /** Текст с ореолом цвета подсветки. */
@@ -409,6 +514,17 @@ public class NeedleGauge extends View {
                     stroke(base * 1.8f, alpha(0xFFFFFFFF, al), Paint.Cap.BUTT);
                     canvas.drawArc(oval, angle(trail), d, false, p);
                 }
+            }
+            // шлейф прогрева: отдельная подсветка у шкалы, не затрагивающая стрелку/ободок
+            if (warmOn) {
+                float spanDeg = Math.min(SWEEP * 0.5f, (20f / (max - min)) * SWEEP);
+                float curAngle = angle(shown);
+                float fromDeg = curAngle - spanDeg;
+                int wc;
+                if (!Float.isNaN(warmCold) && shown < warmCold) wc = warmColdColor;
+                else if (!Float.isNaN(warmReady) && shown < warmReady) wc = warmMidColor;
+                else wc = warmReadyColor;
+                drawWarmTrail(canvas, cx, cy, rs, fromDeg, spanDeg, wc, warmStyle, warmIntensity);
             }
             // раскалённая точка на конце полосы
             double ha = Math.toRadians(angle(shown));
