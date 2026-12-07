@@ -227,7 +227,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         profileBtn = flatButton("Профиль");
         profileBtn.setOnClickListener(v -> showProfiles());
         top.addView(profileBtn);
-        Button dtc = flatButton("Ошибки");
+        Button dtc = flatButton("Диагностика");
         dtc.setOnClickListener(v -> onDtcClick());
         top.addView(dtc);
         Button conn = flatButton("Подключение");
@@ -306,9 +306,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         faultBanner.setOnClickListener(v -> {
             blinkUntil = 0;
             faultBanner.setAlpha(1f);
-            StringBuilder sb = new StringBuilder();
-            for (String c : faults) sb.append(c).append("\n\n");
-            new AlertDialog.Builder(this).setTitle("Неисправности").setMessage(sb.toString().trim())
+            new AlertDialog.Builder(this).setTitle("Неисправности")
+                    .setView(dtcListView(faults))
+                    .setNeutralButton("Диагностика", (d, w) -> onDtcClick())
                     .setPositiveButton("Закрыть", null).show();
         });
         LinearLayout.LayoutParams fl = new LinearLayout.LayoutParams(
@@ -327,6 +327,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 slotMenu(slot);
                 return true;
             });
+            installDialDrag(slot);
         }
         // центральный прибор крупнее боковых
         gauges.setGravity(Gravity.CENTER_VERTICAL);
@@ -521,6 +522,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 tileMenu(tileId);
                 return true;
             });
+            installTileDrag(tileId);
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f);
             int m = dp(4);
             lp.setMargins(m, m, m, m);
@@ -590,6 +592,137 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     }
                 })
                 .show();
+    }
+
+    // ---------- перетаскивание приборов и плиток пальцем, для обмена местами ----------
+
+    /** Зажал прибор и потянул в сторону — он меняется местами с тем, к которому ближе всего отпустили палец. */
+    private void installDialDrag(final int slot) {
+        final NeedleGauge v = dial[slot];
+        final float[] start = new float[2];
+        final boolean[] dragging = {false};
+        final int slop = (int) (android.view.ViewConfiguration.get(this).getScaledTouchSlop() * 1.5f);
+        v.setOnTouchListener((view, ev) -> {
+            switch (ev.getActionMasked()) {
+                case android.view.MotionEvent.ACTION_DOWN:
+                    start[0] = ev.getRawX();
+                    start[1] = ev.getRawY();
+                    dragging[0] = false;
+                    break;
+                case android.view.MotionEvent.ACTION_MOVE: {
+                    float dx = ev.getRawX() - start[0];
+                    if (!dragging[0] && Math.abs(dx) > slop) dragging[0] = true;
+                    if (dragging[0]) {
+                        view.setTranslationX(dx);
+                        view.setAlpha(0.6f);
+                    }
+                    break;
+                }
+                case android.view.MotionEvent.ACTION_UP:
+                case android.view.MotionEvent.ACTION_CANCEL:
+                    if (dragging[0]) {
+                        view.animate().translationX(0).alpha(1f).setDuration(150).start();
+                        int target = nearestDialSlot(slot, ev.getRawX());
+                        if (target != slot) swapDials(slot, target);
+                    }
+                    dragging[0] = false;
+                    break;
+                default:
+                    break;
+            }
+            return false;
+        });
+    }
+
+    private int nearestDialSlot(int exclude, float rawX) {
+        int best = exclude;
+        float bestD = Float.MAX_VALUE;
+        int[] loc = new int[2];
+        for (int i = 0; i < 3; i++) {
+            if (i == exclude) continue;
+            dial[i].getLocationOnScreen(loc);
+            float cx = loc[0] + dial[i].getWidth() / 2f;
+            float d = Math.abs(cx - rawX);
+            if (d < bestD) {
+                bestD = d;
+                best = i;
+            }
+        }
+        return best;
+    }
+
+    private void swapDials(int a, int b) {
+        int idA = dialId[a], idB = dialId[b];
+        profiles.setDial(a, idB);
+        profiles.setDial(b, idA);
+        saveProfiles();
+        applyProfile(lastLink);
+    }
+
+    /** То же самое для плиток: зажал и перетащил — меняется местами с ближайшей плиткой под пальцем. */
+    private void installTileDrag(final int tileId) {
+        final Tile t = tiles.get(tileId);
+        if (t == null) return;
+        final View v = t.box;
+        final float[] start = new float[2];
+        final boolean[] dragging = {false};
+        final int slop = (int) (android.view.ViewConfiguration.get(this).getScaledTouchSlop() * 1.5f);
+        v.setOnTouchListener((view, ev) -> {
+            switch (ev.getActionMasked()) {
+                case android.view.MotionEvent.ACTION_DOWN:
+                    start[0] = ev.getRawX();
+                    start[1] = ev.getRawY();
+                    dragging[0] = false;
+                    break;
+                case android.view.MotionEvent.ACTION_MOVE: {
+                    float dx = ev.getRawX() - start[0], dy = ev.getRawY() - start[1];
+                    if (!dragging[0] && Math.hypot(dx, dy) > slop) dragging[0] = true;
+                    if (dragging[0]) {
+                        view.setTranslationX(dx);
+                        view.setTranslationY(dy);
+                        view.setAlpha(0.6f);
+                        view.bringToFront();
+                    }
+                    break;
+                }
+                case android.view.MotionEvent.ACTION_UP:
+                case android.view.MotionEvent.ACTION_CANCEL:
+                    if (dragging[0]) {
+                        view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
+                        swapTileAt(tileId, ev.getRawX(), ev.getRawY());
+                    }
+                    dragging[0] = false;
+                    break;
+                default:
+                    break;
+            }
+            return false;
+        });
+    }
+
+    private void swapTileAt(int tileId, float rawX, float rawY) {
+        int target = -1;
+        float bestD = Float.MAX_VALUE;
+        int[] loc = new int[2];
+        for (Map.Entry<Integer, Tile> e : tiles.entrySet()) {
+            if (e.getKey() == tileId) continue;
+            View b = e.getValue().box;
+            b.getLocationOnScreen(loc);
+            float cx = loc[0] + b.getWidth() / 2f, cy = loc[1] + b.getHeight() / 2f;
+            float d = (float) Math.hypot(cx - rawX, cy - rawY);
+            if (d < bestD) {
+                bestD = d;
+                target = e.getKey();
+            }
+        }
+        if (target < 0) return;
+        List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
+        int ia = order.indexOf(tileId), ib = order.indexOf(target);
+        if (ia < 0 || ib < 0) return;
+        java.util.Collections.swap(order, ia, ib);
+        profiles.setTiles(order);
+        saveProfiles();
+        applyProfile(lastLink);
     }
 
     /** Галочки: какие параметры выводить плитками в текущем профиле. */
@@ -1252,17 +1385,35 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 toast("Не удалось прочитать ошибки: " + error);
                 return;
             }
-            AlertDialog.Builder b = new AlertDialog.Builder(this).setTitle("Ошибки двигателя");
+            AlertDialog.Builder b = new AlertDialog.Builder(this).setTitle("Диагностика — ошибки двигателя");
             if (codes.isEmpty()) {
                 b.setMessage("Ошибок нет.");
             } else {
-                StringBuilder sb = new StringBuilder();
-                for (String c : codes) sb.append(c).append("\n\n");
-                b.setMessage(sb.toString().trim());
+                b.setView(dtcListView(codes));
                 b.setNeutralButton("Сбросить ошибки", (d, w) -> confirmClear(clearWarning));
             }
             b.setPositiveButton("Закрыть", null).show();
         });
+    }
+
+    /** Список кодов ошибок красным жирным текстом, каждый отдельной строкой. */
+    private View dtcListView(List<String> codes) {
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        int padH = dp(22), padV = dp(6);
+        box.setPadding(padH, padV, padH, padV);
+        for (String c : codes) {
+            TextView t = new TextView(this);
+            t.setText(c);
+            t.setTextColor(0xFFFF5A5A);
+            t.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+            t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+            t.setPadding(0, dp(6), 0, dp(6));
+            box.addView(t);
+        }
+        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
+        scroll.addView(box);
+        return scroll;
     }
 
     private void confirmClear(String warning) {
@@ -1281,7 +1432,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.9, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.10, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1408,7 +1559,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.9")
+                .setTitle("OBD Панель 1.10")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
