@@ -69,6 +69,11 @@ public class NeedleGauge extends View {
     private float zoneCold = Float.NaN;
     private Bitmap cache;
     private int cacheAccent;
+    private int cacheTheme = -1;
+    private boolean cacheGlow;
+
+    /** Внешняя светящаяся подсветка вокруг корпуса прибора (ореол за ободком). Выключена по умолчанию. */
+    public static boolean outerGlow = false;
 
     // "шлейф прогрева" — отдельная полупрозрачная подсветка у шкалы, не меняющая цвет стрелки/ободка
     private boolean warmOn;
@@ -328,11 +333,13 @@ public class NeedleGauge extends View {
         float r = half * 0.90f;
         int acc = accent;
 
-        // ореол подсветки вокруг корпуса
-        p.setStyle(Paint.Style.FILL);
-        p.setShader(new RadialGradient(cx, cy, half, new int[]{alpha(acc, 0), alpha(acc, 0), alpha(acc, 120), alpha(acc, 0)},
-                new float[]{0f, 0.74f, 0.905f, 1f}, Shader.TileMode.CLAMP));
-        c.drawCircle(cx, cy, half, p);
+        // ореол подсветки вокруг корпуса (снаружи ободка) — отдельная настройка, по умолчанию выключена
+        if (outerGlow) {
+            p.setStyle(Paint.Style.FILL);
+            p.setShader(new RadialGradient(cx, cy, half, new int[]{alpha(acc, 0), alpha(acc, 0), alpha(acc, 120), alpha(acc, 0)},
+                    new float[]{0f, 0.74f, 0.905f, 1f}, Shader.TileMode.CLAMP));
+            c.drawCircle(cx, cy, half, p);
+        }
 
         // ободок: хром-неон (хромированная развёртка) или плоское кольцо (Defi/Medusa/фирменные)
         if (theme == THEME_CHROME) {
@@ -499,9 +506,12 @@ public class NeedleGauge extends View {
         float r = half * 0.90f;
         int acc = accent;
 
-        if (cache == null || cache.getWidth() != w || cache.getHeight() != h || cacheAccent != acc) {
+        if (cache == null || cache.getWidth() != w || cache.getHeight() != h
+                || cacheAccent != acc || cacheTheme != theme || cacheGlow != outerGlow) {
             cache = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
             cacheAccent = acc;
+            cacheTheme = theme;
+            cacheGlow = outerGlow;
             drawStatic(new Canvas(cache), cx, cy, half);
         }
         canvas.drawBitmap(cache, 0, 0, bmp);

@@ -40,7 +40,7 @@ import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
-import android.widget.PopupMenu;
+import android.widget.PopupWindow;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -167,6 +167,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         root.setBackground(back);
         NeedleGauge.accent = prefs.getInt("accent", 0xFFFF2D2D);
         NeedleGauge.theme = prefs.getInt("gauge_theme", NeedleGauge.THEME_CHROME);
+        NeedleGauge.outerGlow = prefs.getBoolean("outer_glow", false);
         final SharedPreferences lp = getSharedPreferences("limits", MODE_PRIVATE);
         limits = new Limits(new Limits.Store() {
             @Override
@@ -250,44 +251,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         conn.setOnClickListener(v -> showConnectionDialog());
         top.addView(conn);
         Button more = flatButton("Ещё");
-        more.setOnClickListener(v -> {
-            PopupMenu m = new PopupMenu(this, v);
-            m.getMenu().add(0, 13, 0, "Дизайн приборной панели");
-            m.getMenu().add(0, 14, 0, graphMode ? "Показать приборы" : "Показать графики");
-            m.getMenu().add(0, 12, 0, "Раскладка приборов");
-            m.getMenu().add(0, 5, 0, "Плитки на экране");
-            m.getMenu().add(0, 4, 0, "Критические значения");
-            m.getMenu().add(0, 6, 0, prefs.getBoolean("dtc_auto", false)
-                    ? "Следить за ошибками: включено" : "Следить за ошибками: выключено");
-            m.getMenu().add(0, 3, 0, "Цвет подсветки");
-            m.getMenu().add(0, 7, 0, zoneColoring
-                    ? "Цветовые зоны (холодно/норма/крит.): включено" : "Цветовые зоны (холодно/норма/крит.): выключено");
-            m.getMenu().add(0, 9, 0, "Шлейф прогрева: по приборам");
-            m.getMenu().add(0, 10, 0, "Шлейф прогрева: вид и цвета");
-            m.getMenu().add(0, 1, 1, "Сохранить журнал обмена");
-            m.getMenu().add(0, 8, 1, "Сохранить запись параметров");
-            m.getMenu().add(0, 11, 1, prefs.getString("log_tree_uri", null) != null
-                    ? "Папка для логов (флешка): выбрана" : "Папка для логов (флешка): не выбрана");
-            m.getMenu().add(0, 2, 2, "О программе");
-            m.setOnMenuItemClickListener(item -> {
-                if (item.getItemId() == 1) saveLog();
-                else if (item.getItemId() == 3) pickAccent();
-                else if (item.getItemId() == 4) showLimitsList();
-                else if (item.getItemId() == 5) showTilePicker();
-                else if (item.getItemId() == 6) toggleAutoDtc();
-                else if (item.getItemId() == 7) toggleZoneColoring();
-                else if (item.getItemId() == 8) saveRecording();
-                else if (item.getItemId() == 9) showTrailPicker();
-                else if (item.getItemId() == 10) showTrailStyle();
-                else if (item.getItemId() == 11) pickLogFolder();
-                else if (item.getItemId() == 12) pickLayout();
-                else if (item.getItemId() == 13) pickGaugeDesign();
-                else if (item.getItemId() == 14) setGraphMode(!graphMode);
-                else showAbout();
-                return true;
-            });
-            m.show();
-        });
+        more.setOnClickListener(this::showMoreMenu);
         top.addView(more);
         Button minBtn = flatButton("—");
         minBtn.setOnClickListener(v -> moveTaskToBack(true));
@@ -399,6 +363,83 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         setContentView(root);
         applyProfile(null);
         bindGraphs();
+    }
+
+    /** Текст пункта меню «Ещё», может зависеть от текущего состояния настройки. */
+    private interface MoreLabel {
+        String get();
+    }
+
+    /**
+     * Меню «Ещё»: своё всплывающее окно вместо системного PopupMenu. Системное меню закрывается
+     * при любом нажатии пункта — неудобно, когда подряд переключаешь несколько галочек (цвет,
+     * подсветку, цветовые зоны и т.п.), каждый раз открывая «Ещё» заново. Теперь пункт-переключатель
+     * (галочка вкл/выкл) просто обновляет свою подпись и оставляет список открытым; пункт, который
+     * реально уводит в отдельный экран/диалог («Критические значения», «Раскладка приборов» и т.п.),
+     * закрывает список, как и раньше.
+     */
+    private void showMoreMenu(View anchor) {
+        final LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setBackgroundColor(0xFF14181D);
+        box.setPadding(0, dp(6), 0, dp(6));
+
+        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
+        scroll.addView(box);
+
+        final PopupWindow pw = new PopupWindow(scroll, dp(320), LinearLayout.LayoutParams.WRAP_CONTENT, true);
+        pw.setOutsideTouchable(true);
+        pw.setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(0xFF14181D));
+        try {
+            pw.setElevation(dp(10));
+        } catch (Throwable ignored) {
+            // setElevation появился не во всех версиях API — не критично, если недоступен
+        }
+
+        moreRow(box, pw, "Дизайн приборной панели", false, this::pickGaugeDesign);
+        moreRow(box, pw, () -> graphMode ? "Показать приборы" : "Показать графики", false, () -> setGraphMode(!graphMode));
+        moreRow(box, pw, "Раскладка приборов", false, this::pickLayout);
+        moreRow(box, pw, "Плитки на экране", false, this::showTilePicker);
+        moreRow(box, pw, "Критические значения", false, this::showLimitsList);
+        moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", false)
+                ? "Следить за ошибками: включено" : "Следить за ошибками: выключено", true, this::toggleAutoDtc);
+        moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
+        moreRow(box, pw, () -> NeedleGauge.outerGlow
+                ? "Подсветка вокруг прибора: включена" : "Подсветка вокруг прибора: выключена", true, this::toggleOuterGlow);
+        moreRow(box, pw, () -> zoneColoring
+                ? "Цветовые зоны (холодно/норма/крит.): включено" : "Цветовые зоны (холодно/норма/крит.): выключено",
+                true, this::toggleZoneColoring);
+        moreRow(box, pw, "Шлейф прогрева: по приборам", false, this::showTrailPicker);
+        moreRow(box, pw, "Шлейф прогрева: вид и цвета", false, this::showTrailStyle);
+        moreRow(box, pw, "Сохранить журнал обмена", false, this::saveLog);
+        moreRow(box, pw, "Сохранить запись параметров", false, this::saveRecording);
+        moreRow(box, pw, () -> prefs.getString("log_tree_uri", null) != null
+                ? "Папка для логов (флешка): выбрана" : "Папка для логов (флешка): не выбрана", false, this::pickLogFolder);
+        moreRow(box, pw, "О программе", false, this::showAbout);
+
+        pw.showAsDropDown(anchor);
+    }
+
+    private void moreRow(LinearLayout box, PopupWindow pw, String fixedLabel, boolean keepOpen, Runnable action) {
+        moreRow(box, pw, () -> fixedLabel, keepOpen, action);
+    }
+
+    /** Один пункт меню «Ещё». {@code keepOpen} — true для переключателей (вкл/выкл), false для того, что уводит в отдельный экран. */
+    private void moreRow(LinearLayout box, final PopupWindow pw, final MoreLabel label, final boolean keepOpen, final Runnable action) {
+        final TextView row = new TextView(this);
+        row.setText(label.get());
+        row.setTextColor(0xFFE6ECF2);
+        row.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        row.setPadding(dp(20), dp(13), dp(20), dp(13));
+        row.setOnClickListener(v -> {
+            action.run();
+            if (keepOpen) row.setText(label.get());
+            else pw.dismiss();
+        });
+        box.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        View div = new View(this);
+        div.setBackgroundColor(0xFF262F38);
+        box.addView(div, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 1));
     }
 
     private void pickAccent() {
@@ -1000,6 +1041,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     // ---------- предупреждение о неисправностях ----------
 
     /** Включает/выключает цветовые зоны (синий/зелёный/жёлтый/красный) на приборах температур и наддува. */
+    /** Внешняя "подсветка вокруг прибора" (ореол за ободком) — отдельно от цвета подсветки и дизайна панели. */
+    private void toggleOuterGlow() {
+        NeedleGauge.outerGlow = !NeedleGauge.outerGlow;
+        prefs.edit().putBoolean("outer_glow", NeedleGauge.outerGlow).apply();
+        for (NeedleGauge g : dial) g.invalidate();
+        toast(NeedleGauge.outerGlow ? "Подсветка вокруг прибора включена" : "Подсветка вокруг прибора выключена");
+    }
+
     private void toggleZoneColoring() {
         zoneColoring = !zoneColoring;
         prefs.edit().putBoolean("zone_colors", zoneColoring).apply();
@@ -1041,7 +1090,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     /** Форма шлейфа, цвета по стадиям прогрева и интенсивность подсветки. */
+    /**
+     * Форма/цвета/интенсивность шлейфа прогрева. Раньше выбор цвета сохранялся только в локальный
+     * массив и применялся лишь по кнопке «Готово» главного диалога — а кнопка цвета при этом не
+     * показывала, что вообще выбрано, поэтому выглядело так, будто выбор ни на что не влияет.
+     * Теперь всё применяется СРАЗУ (видно на приборах) и подпись кнопки сразу показывает выбранный
+     * цвет; «Отмена» возвращает исходные значения, которые были до открытия диалога.
+     */
     private void showTrailStyle() {
+        // запоминаем исходное состояние — чтобы «Отмена» действительно отменяла
+        final int origStyle = trail.style();
+        final int[] origColors = {trail.coldColor(), trail.midColor(), trail.readyColor()};
+        final float origIntensity = trail.intensity();
+
         LinearLayout box = new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
         int pad = dp(22);
@@ -1062,20 +1123,29 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             shapeGroup.addView(rb);
         }
         shapeGroup.check(trail.style() + 1);
+        shapeGroup.setOnCheckedChangeListener((g, checkedId) -> {
+            trail.setStyle(Math.max(0, checkedId - 1));
+            applyTrail();
+        });
         box.addView(shapeGroup);
 
-        final String[] colorNames = {"Красный", "Янтарный", "Голубой", "Зелёный", "Белый"};
-        final int[] colorValues = {0xFFFF2D2D, 0xFFFF9A1F, 0xFF2DB4FF, 0xFF39E27D, 0xFFE6F0FF};
+        final String[] colorNames = {"Красный", "Янтарный", "Голубой", "Зелёный", "Белый", "Синий", "Бирюзовый"};
+        final int[] colorValues = {0xFFFF2D2D, 0xFFFF9A1F, 0xFF2DB4FF, 0xFF39E27D, 0xFFE6F0FF, 0xFF2D4FFF, 0xFF2DE0C7};
         final int[] chosen = {trail.coldColor(), trail.midColor(), trail.readyColor()};
         String[] stageNames = {"Цвет «холодно»", "Цвет «прогрев»", "Цвет «готово»"};
         Button[] stageBtn = new Button[3];
         for (int s = 0; s < 3; s++) {
             final int stage = s;
-            Button b = flatButton(stageNames[s]);
+            Button b = flatButton(stageLabel(stageNames[stage], colorNames, colorValues, chosen[stage]));
             stageBtn[s] = b;
             b.setOnClickListener(v -> new AlertDialog.Builder(this)
                     .setTitle(stageNames[stage])
-                    .setItems(colorNames, (d, which) -> chosen[stage] = colorValues[which])
+                    .setItems(colorNames, (d, which) -> {
+                        chosen[stage] = colorValues[which];
+                        b.setText(stageLabel(stageNames[stage], colorNames, colorValues, chosen[stage]));
+                        trail.setColors(chosen[0], chosen[1], chosen[2]);
+                        applyTrail();
+                    })
                     .show());
             box.addView(b, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
         }
@@ -1088,20 +1158,45 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final android.widget.SeekBar seek = new android.widget.SeekBar(this);
         seek.setMax(80);
         seek.setProgress((int) (trail.intensity() * 80));
+        seek.setOnSeekBarChangeListener(new android.widget.SeekBar.OnSeekBarChangeListener() {
+            @Override
+            public void onProgressChanged(android.widget.SeekBar sb, int progress, boolean fromUser) {
+                trail.setIntensity(Math.max(0.2f, progress / 80f));
+                applyTrail();
+            }
+
+            @Override
+            public void onStartTrackingTouch(android.widget.SeekBar sb) {
+            }
+
+            @Override
+            public void onStopTrackingTouch(android.widget.SeekBar sb) {
+            }
+        });
         box.addView(seek);
 
+        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
+        scroll.addView(box);
+
         new AlertDialog.Builder(this)
-                .setTitle("Шлейф прогрева: вид и цвета")
-                .setView(box)
-                .setPositiveButton("Готово", (d, w) -> {
-                    int checkedId = shapeGroup.getCheckedRadioButtonId();
-                    trail.setStyle(Math.max(0, checkedId - 1));
-                    trail.setColors(chosen[0], chosen[1], chosen[2]);
-                    trail.setIntensity(Math.max(0.2f, seek.getProgress() / 80f));
+                .setTitle("Шлейф прогрева: вид и цвета (изменения видно сразу на приборах)")
+                .setView(scroll)
+                .setPositiveButton("Готово", null)
+                .setNegativeButton("Отмена", (d, w) -> {
+                    // всё уже применялось вживую — при отмене возвращаем как было
+                    trail.setStyle(origStyle);
+                    trail.setColors(origColors[0], origColors[1], origColors[2]);
+                    trail.setIntensity(origIntensity);
                     applyTrail();
                 })
-                .setNegativeButton("Отмена", null)
                 .show();
+    }
+
+    private String stageLabel(String title, String[] names, int[] values, int color) {
+        for (int i = 0; i < values.length; i++) {
+            if (values[i] == color) return title + ": " + names[i];
+        }
+        return title;
     }
 
     private void toggleAutoDtc() {
@@ -1669,7 +1764,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.14, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.15, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1800,7 +1895,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.14")
+                .setTitle("OBD Панель 1.15")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
