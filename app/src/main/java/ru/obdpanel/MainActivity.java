@@ -18,6 +18,10 @@ import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.graphics.Typeface;
 import android.media.AudioManager;
+import android.media.MediaCodec;
+import android.media.MediaCodecInfo;
+import android.media.MediaFormat;
+import android.media.MediaMuxer;
 import android.media.ToneGenerator;
 import android.os.Handler;
 import android.os.Looper;
@@ -34,6 +38,7 @@ import android.os.Bundle;
 import android.text.InputType;
 import android.util.TypedValue;
 import android.view.Gravity;
+import android.view.Surface;
 import android.view.View;
 import android.view.WindowManager;
 import android.widget.ArrayAdapter;
@@ -47,8 +52,10 @@ import android.widget.Toast;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.OutputStream;
+import java.nio.ByteBuffer;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.List;
@@ -109,6 +116,27 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private final GraphView[] graph = new GraphView[4];
     private final int[] graphId = {Ids.RPM, Ids.BOOST, Ids.AFR, Ids.COOLANT};
     private LinearLayout gaugesBox, graphsBox;
+    private LinearLayout root;
+
+    // ---------- запись экрана приборов в видеофайл ----------
+    private MediaCodec recEncoder;
+    private Surface recSurface;
+    private MediaMuxer recMuxer;
+    private int recTrackIndex = -1;
+    private boolean recMuxerStarted;
+    private boolean recording;
+    private int recW, recH;
+    private String recOutPath;
+    private long recStartedAt;
+    private Button recBtn;
+    private final Runnable recFrameTick = new Runnable() {
+        @Override
+        public void run() {
+            if (!recording) return;
+            captureRecordingFrame();
+            handler.postDelayed(this, 250);
+        }
+    };
     private Button graphsBtn, windowBtn;
     private boolean graphMode;
     private int windowIndex;
@@ -156,7 +184,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
-        LinearLayout root = new LinearLayout(this);
+        root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         // чёрный фон с едва заметным светлым пятном по центру — приборы «висят» в глубине
         GradientDrawable back = new GradientDrawable();
@@ -253,6 +281,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button more = flatButton("Ещё");
         more.setOnClickListener(this::showMoreMenu);
         top.addView(more);
+        recBtn = flatButton("REC");
+        recBtn.setOnClickListener(v -> {
+            if (recording) stopRecording();
+            else startRecording();
+        });
+        top.addView(recBtn);
         Button minBtn = flatButton("—");
         minBtn.setOnClickListener(v -> moveTaskToBack(true));
         top.addView(minBtn);
@@ -415,6 +449,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Сохранить запись параметров", false, this::saveRecording);
         moreRow(box, pw, () -> prefs.getString("log_tree_uri", null) != null
                 ? "Папка для логов (флешка): выбрана" : "Папка для логов (флешка): не выбрана", false, this::pickLogFolder);
+        moreRow(box, pw, "Архив записей (REC)", false, this::showRecordingsArchive);
         moreRow(box, pw, "О программе", false, this::showAbout);
 
         pw.showAsDropDown(anchor);
@@ -1320,6 +1355,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         super.onDestroy();
         handler.removeCallbacks(beeper);
         if (tone != null) tone.release();
+        if (recording) stopRecording();
     }
 
     @Override
@@ -1327,6 +1363,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         super.onStop();
         handler.removeCallbacks(beeper);
         handler.removeCallbacks(graphTick);
+        if (recording) stopRecording();
         stopSession();
     }
 
@@ -1764,7 +1801,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.15, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.16, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1893,9 +1930,217 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .show();
     }
 
+    // ---------- запись экрана приборов в видеофайл (кнопка REC) ----------
+
+    /**
+     * Начинает запись: кодирует именно то, что сейчас нарисовано на экране приборов ({@link #root}),
+     * кадр за кадром (4 кадра в секунду — этого достаточно, чтобы потом понять, что показывали
+     * приборы, а файл при этом остаётся небольшим). MediaCodec + MediaMuxer, без сторонних
+     * библиотек и без androidx; пишется в приватную папку приложения, без запроса разрешений
+     * на запись во внешнее хранилище.
+     */
+    private void startRecording() {
+        if (recording) return;
+        int w = root.getWidth(), h = root.getHeight();
+        if (w <= 0 || h <= 0) {
+            toast("Подождите, экран ещё не готов");
+            return;
+        }
+        recW = Math.max(2, (w / 2) * 2);
+        recH = Math.max(2, (h / 2) * 2);
+        try {
+            MediaFormat format = MediaFormat.createVideoFormat("video/avc", recW, recH);
+            format.setInteger(MediaFormat.KEY_COLOR_FORMAT, MediaCodecInfo.CodecCapabilities.COLOR_FormatSurface);
+            format.setInteger(MediaFormat.KEY_BIT_RATE, 500_000);
+            format.setInteger(MediaFormat.KEY_FRAME_RATE, 4);
+            format.setInteger(MediaFormat.KEY_I_FRAME_INTERVAL, 2);
+            recEncoder = MediaCodec.createEncoderByType("video/avc");
+            recEncoder.configure(format, null, null, MediaCodec.CONFIGURE_FLAG_ENCODE);
+            recSurface = recEncoder.createInputSurface();
+            recEncoder.start();
+
+            File dir = new File(getExternalFilesDir(null), "rec");
+            if (!dir.exists()) dir.mkdirs();
+            String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
+            recOutPath = new File(dir, "obd-" + stamp + ".mp4").getAbsolutePath();
+            recMuxer = new MediaMuxer(recOutPath, MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4);
+            recMuxerStarted = false;
+            recTrackIndex = -1;
+            recording = true;
+            recStartedAt = System.currentTimeMillis();
+            recBtn.setText("⏺ СТОП");
+            toast("Запись начата");
+            handler.post(recFrameTick);
+        } catch (Exception e) {
+            toast("Не удалось начать запись: " + e.getMessage());
+            releaseRecorder();
+        }
+    }
+
+    private void captureRecordingFrame() {
+        if (recSurface == null) return;
+        android.graphics.Canvas canvas = null;
+        try {
+            canvas = recSurface.lockCanvas(null);
+            canvas.drawColor(0xFF05080B);
+            float sx = recW / (float) Math.max(1, root.getWidth());
+            float sy = recH / (float) Math.max(1, root.getHeight());
+            canvas.save();
+            canvas.scale(sx, sy);
+            root.draw(canvas);
+            canvas.restore();
+        } catch (Exception e) {
+            stopRecording();
+            return;
+        } finally {
+            if (canvas != null) {
+                try {
+                    recSurface.unlockCanvasAndPost(canvas);
+                } catch (Exception ignored) {
+                }
+            }
+        }
+        drainEncoder(false);
+    }
+
+    private void drainEncoder(boolean endOfStream) {
+        if (recEncoder == null) return;
+        MediaCodec.BufferInfo info = new MediaCodec.BufferInfo();
+        while (true) {
+            int status = recEncoder.dequeueOutputBuffer(info, endOfStream ? 10000 : 0);
+            if (status == MediaCodec.INFO_TRY_AGAIN_LATER) {
+                if (!endOfStream) break;
+                continue; // ждём до флага конца потока
+            } else if (status == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
+                if (recMuxerStarted) continue;
+                recTrackIndex = recMuxer.addTrack(recEncoder.getOutputFormat());
+                recMuxer.start();
+                recMuxerStarted = true;
+            } else if (status >= 0) {
+                ByteBuffer buf = recEncoder.getOutputBuffer(status);
+                if (buf == null) {
+                    recEncoder.releaseOutputBuffer(status, false);
+                    continue;
+                }
+                if ((info.flags & MediaCodec.BUFFER_FLAG_CODEC_CONFIG) != 0) info.size = 0;
+                if (info.size != 0 && recMuxerStarted) {
+                    buf.position(info.offset);
+                    buf.limit(info.offset + info.size);
+                    recMuxer.writeSampleData(recTrackIndex, buf, info);
+                }
+                recEncoder.releaseOutputBuffer(status, false);
+                if ((info.flags & MediaCodec.BUFFER_FLAG_END_OF_STREAM) != 0) break;
+            }
+        }
+    }
+
+    private void stopRecording() {
+        if (!recording) return;
+        recording = false;
+        handler.removeCallbacks(recFrameTick);
+        try {
+            if (recEncoder != null) {
+                recEncoder.signalEndOfInputStream();
+                drainEncoder(true);
+            }
+        } catch (Exception ignored) {
+        }
+        String path = recOutPath;
+        long sec = (System.currentTimeMillis() - recStartedAt) / 1000;
+        releaseRecorder();
+        recBtn.setText("REC");
+        // копия на флешку, как и для логов/CSV — тем же механизмом, если папка для логов выбрана
+        String usb = null;
+        if (path != null) {
+            try {
+                File f = new File(path);
+                byte[] bytes = new byte[(int) f.length()];
+                try (java.io.FileInputStream is = new java.io.FileInputStream(f)) {
+                    int off = 0, n;
+                    while (off < bytes.length && (n = is.read(bytes, off, bytes.length - off)) >= 0) off += n;
+                }
+                usb = writeToLogFolder(f.getName(), "video/mp4", bytes);
+            } catch (Exception ignored) {
+            }
+        }
+        toast("Запись сохранена (" + sec + " с)" + (usb != null ? " — и на флешку" : "")
+                + "\nСмотреть: «Ещё → Архив записей»");
+    }
+
+    private void releaseRecorder() {
+        try {
+            if (recMuxer != null) {
+                if (recMuxerStarted) recMuxer.stop();
+                recMuxer.release();
+            }
+        } catch (Exception ignored) {
+        }
+        try {
+            if (recEncoder != null) {
+                recEncoder.stop();
+                recEncoder.release();
+            }
+        } catch (Exception ignored) {
+        }
+        try {
+            if (recSurface != null) recSurface.release();
+        } catch (Exception ignored) {
+        }
+        recMuxer = null;
+        recEncoder = null;
+        recSurface = null;
+        recMuxerStarted = false;
+        recTrackIndex = -1;
+    }
+
+    /** Список сохранённых записей — выбрал файл, сразу открылось видео прямо в программе. */
+    private void showRecordingsArchive() {
+        File dir = new File(getExternalFilesDir(null), "rec");
+        File[] files = dir.exists() ? dir.listFiles((d, name) -> name.endsWith(".mp4")) : null;
+        if (files == null || files.length == 0) {
+            toast("Записей пока нет — нажмите REC на экране приборов");
+            return;
+        }
+        Arrays.sort(files, (a, b) -> Long.compare(b.lastModified(), a.lastModified()));
+        final String[] names = new String[files.length];
+        SimpleDateFormat fmt = new SimpleDateFormat("dd.MM HH:mm:ss", Locale.US);
+        for (int i = 0; i < files.length; i++) {
+            names[i] = fmt.format(new Date(files[i].lastModified())) + "   ·   " + (files[i].length() / 1024) + " КБ";
+        }
+        final File[] finalFiles = files;
+        new AlertDialog.Builder(this)
+                .setTitle("Архив записей")
+                .setItems(names, (d, which) -> playRecording(finalFiles[which]))
+                .setNegativeButton("Закрыть", null)
+                .show();
+    }
+
+    private void playRecording(File f) {
+        android.widget.VideoView vv = new android.widget.VideoView(this);
+        android.widget.FrameLayout frame = new android.widget.FrameLayout(this);
+        frame.addView(vv, new android.widget.FrameLayout.LayoutParams(
+                android.widget.FrameLayout.LayoutParams.MATCH_PARENT, dp(380)));
+        android.widget.MediaController mc = new android.widget.MediaController(this);
+        vv.setVideoPath(f.getAbsolutePath());
+        AlertDialog dialog = new AlertDialog.Builder(this)
+                .setTitle(f.getName())
+                .setView(frame)
+                .setNegativeButton("Закрыть", null)
+                .create();
+        mc.setAnchorView(vv);
+        vv.setMediaController(mc);
+        vv.setOnPreparedListener(mp -> vv.start());
+        vv.setOnErrorListener((mp, what, extra) -> {
+            toast("Не удалось воспроизвести файл");
+            return true;
+        });
+        dialog.setOnDismissListener(d -> vv.stopPlayback());
+        dialog.show();
+    }
+
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.15")
+                .setTitle("OBD Панель 1.16")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
