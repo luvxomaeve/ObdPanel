@@ -79,8 +79,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private SharedPreferences prefs;
     private TextView status;
     /** Три стрелочных прибора (слева, в центре, справа) и что на каждом сейчас показано. */
-    private final NeedleGauge[] dial = new NeedleGauge[3];
-    private final int[] dialId = {Ids.SPEED, Ids.RPM, Ids.BOOST};
+    private NeedleGauge[] dial = new NeedleGauge[3];
+    private int[] dialId = {Ids.SPEED, Ids.RPM, Ids.BOOST};
+    /** Раскладка приборов: "3h" (3 в ряд, по умолчанию), "4h", "4v" (сетка 2×2), "6v" (сетка 2×3). */
+    private String layoutMode = "3h";
+    /** Параметры для 4-го и дальше прибора (слоты 3+), когда раскладка шире трёх. */
+    private final int[] extraDialIds = {Ids.AFR, Ids.OIL_TEMP, Ids.ATF};
     private Profiles profiles;
     private Button profileBtn;
 
@@ -198,6 +202,17 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
         profiles = Profiles.parse(prefs.getString("profiles", null));
         zoneColoring = prefs.getBoolean("zone_colors", true);
+        layoutMode = prefs.getString("layout_mode", "3h");
+        String extraSaved = prefs.getString("extra_dial_ids", null);
+        if (extraSaved != null) {
+            try {
+                String[] parts = extraSaved.split(",");
+                for (int i = 0; i < extraDialIds.length && i < parts.length; i++) {
+                    extraDialIds[i] = Integer.parseInt(parts[i].trim());
+                }
+            } catch (NumberFormatException ignored) {
+            }
+        }
         int pad = dp(8);
         root.setPadding(pad, pad, pad, pad);
 
@@ -236,6 +251,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button more = flatButton("Ещё");
         more.setOnClickListener(v -> {
             PopupMenu m = new PopupMenu(this, v);
+            m.getMenu().add(0, 12, 0, "Раскладка приборов");
             m.getMenu().add(0, 5, 0, "Плитки на экране");
             m.getMenu().add(0, 4, 0, "Критические значения");
             m.getMenu().add(0, 6, 0, prefs.getBoolean("dtc_auto", false)
@@ -261,12 +277,24 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 else if (item.getItemId() == 9) showTrailPicker();
                 else if (item.getItemId() == 10) showTrailStyle();
                 else if (item.getItemId() == 11) pickLogFolder();
+                else if (item.getItemId() == 12) pickLayout();
                 else showAbout();
                 return true;
             });
             m.show();
         });
         top.addView(more);
+        Button minBtn = flatButton("—");
+        minBtn.setOnClickListener(v -> moveTaskToBack(true));
+        top.addView(minBtn);
+        Button closeBtn = flatButton("✕");
+        closeBtn.setOnClickListener(v -> new AlertDialog.Builder(this)
+                .setTitle("Закрыть программу?")
+                .setMessage("Настройки и раскладка уже сохранены — при следующем запуске всё будет как сейчас.")
+                .setPositiveButton("Закрыть", (d, w) -> finishAndRemoveTask())
+                .setNegativeButton("Отмена", null)
+                .show());
+        top.addView(closeBtn);
         root.addView(top, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
 
@@ -319,26 +347,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         fl.setMargins(0, dp(4), 0, 0);
         root.addView(faultBanner, fl);
 
-        // Основная часть: сверху три стрелочных прибора, снизу плитки
-        LinearLayout gauges = new LinearLayout(this);
-        gauges.setOrientation(LinearLayout.HORIZONTAL);
-        // долгое нажатие на прибор — заменить параметр или задать критическое значение
-        for (int i = 0; i < 3; i++) {
-            final int slot = i;
-            dial[i] = new NeedleGauge(this);
-            dial[i].setOnLongClickListener(v -> {
-                slotMenu(slot);
-                return true;
-            });
-            installDialDrag(slot);
-        }
-        // центральный прибор крупнее боковых
-        gauges.setGravity(Gravity.CENTER_VERTICAL);
-        gauges.addView(dial[0], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
-        gauges.addView(dial[1], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1.18f));
-        gauges.addView(dial[2], new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
-        gaugesBox = gauges;
-        root.addView(gauges, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
+        // Основная часть: сверху стрелочные приборы (раскладка настраивается), снизу плитки
+        gaugesBox = new LinearLayout(this);
+        gaugesBox.setOrientation(LinearLayout.VERTICAL);
+        root.addView(gaugesBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
+        rebuildGauges();
 
         tilesBox = new LinearLayout(this);
         tilesBox.setOrientation(LinearLayout.VERTICAL);
@@ -481,11 +494,117 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs.edit().putString("profiles", profiles.serialize()).apply();
     }
 
-    /** Раскладывает экран по текущему профилю: три прибора и плитки. */
+    // ---------- раскладка приборов (3/4/6, горизонтально/сеткой) ----------
+
+    private int layoutCount() {
+        switch (layoutMode) {
+            case "4h":
+            case "4v":
+                return 4;
+            case "6v":
+                return 6;
+            default:
+                return 3;
+        }
+    }
+
+    private int layoutCols() {
+        switch (layoutMode) {
+            case "4h":
+                return 4;
+            case "4v":
+            case "6v":
+                return 2;
+            default:
+                return 3;
+        }
+    }
+
+    /** Пересоздаёт сами View приборов под текущую раскладку (вызывается при смене раскладки). */
+    private void rebuildGauges() {
+        gaugesBox.removeAllViews();
+        int n = layoutCount(), cols = layoutCols();
+        dial = new NeedleGauge[n];
+        dialId = new int[n];
+        int rows = (n + cols - 1) / cols;
+        int idx = 0;
+        for (int r = 0; r < rows; r++) {
+            LinearLayout row = new LinearLayout(this);
+            row.setOrientation(LinearLayout.HORIZONTAL);
+            row.setGravity(Gravity.CENTER_VERTICAL);
+            for (int c = 0; c < cols && idx < n; c++, idx++) {
+                final int slot = idx;
+                NeedleGauge g = new NeedleGauge(this);
+                g.setOnLongClickListener(v -> {
+                    slotMenu(slot);
+                    return true;
+                });
+                dial[slot] = g;
+                installDialDrag(slot);
+                // в классической раскладке из трёх приборов центральный крупнее боковых
+                float weight = (n == 3 && slot == 1) ? 1.18f : 1f;
+                row.addView(g, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, weight));
+            }
+            gaugesBox.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        }
+        android.view.ViewGroup.LayoutParams lp = gaugesBox.getLayoutParams();
+        if (lp instanceof LinearLayout.LayoutParams) {
+            ((LinearLayout.LayoutParams) lp).weight = 1.3f + 0.6f * rows;
+            gaugesBox.setLayoutParams(lp);
+        }
+    }
+
+    /** Полный список параметров под текущую раскладку: первые три — как в профиле, остальные — "дополнительные". */
+    private int[] fullDialIds(CarLink link) {
+        int n = dial.length;
+        int[] base = profiles.dials(has(link));
+        int[] out = new int[n];
+        for (int i = 0; i < Math.min(3, n); i++) out[i] = base[i];
+        for (int i = 3; i < n; i++) out[i] = extraDialIds[i - 3];
+        return out;
+    }
+
+    /** Меняет параметр на приборе (первые три — через профиль, остальные — отдельным списком). */
+    private void setDialId(int slot, int id) {
+        if (slot < 3) {
+            profiles.setDial(slot, id);
+            saveProfiles();
+        } else {
+            extraDialIds[slot - 3] = id;
+            StringBuilder sb = new StringBuilder();
+            for (int i = 0; i < extraDialIds.length; i++) {
+                if (i > 0) sb.append(',');
+                sb.append(extraDialIds[i]);
+            }
+            prefs.edit().putString("extra_dial_ids", sb.toString()).apply();
+        }
+    }
+
+    /** Открывает выбор раскладки приборов — 3/4/6 штук, в ряд или сеткой. */
+    private void pickLayout() {
+        String[] names = {"3 прибора, горизонтально", "4 прибора, горизонтально",
+                "4 прибора, сеткой 2×2", "6 приборов, сеткой 2×3"};
+        final String[] modes = {"3h", "4h", "4v", "6v"};
+        int cur = 0;
+        for (int i = 0; i < modes.length; i++) if (modes[i].equals(layoutMode)) cur = i;
+        new AlertDialog.Builder(this)
+                .setTitle("Раскладка приборов")
+                .setSingleChoiceItems(names, cur, (d, which) -> {
+                    layoutMode = modes[which];
+                    prefs.edit().putString("layout_mode", layoutMode).apply();
+                    rebuildGauges();
+                    applyProfile(lastLink);
+                    d.dismiss();
+                })
+                .setNegativeButton("Закрыть", null)
+                .show();
+    }
+
+    /** Раскладывает экран по текущему профилю и раскладке: приборы и плитки. */
     private void applyProfile(CarLink link) {
         lastLink = link;
-        int[] d = profiles.dials(has(link));
-        for (int i = 0; i < 3; i++) {
+        int[] d = fullDialIds(link);
+        for (int i = 0; i < dial.length; i++) {
             dialId[i] = d[i];
             Params.P q = Params.get(d[i]);
             dial[i].configure(q.dial, q.unit, q.min, q.max, q.major, q.minor, q.div, q.labelDec, q.dec, zoneOf(q));
@@ -564,8 +683,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setItems(items, (d, which) -> {
                     if (which == 0) {
                         chooseParam("Что показывать на этом приборе", id -> {
-                            profiles.setDial(slot, id);
-                            saveProfiles();
+                            setDialId(slot, id);
                             applyProfile(lastLink);
                         });
                     } else {
@@ -613,20 +731,23 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     dragging[0] = false;
                     break;
                 case android.view.MotionEvent.ACTION_MOVE: {
-                    float dx = ev.getRawX() - start[0];
-                    if (!dragging[0] && Math.abs(dx) > slop) dragging[0] = true;
+                    float dx = ev.getRawX() - start[0], dy = ev.getRawY() - start[1];
+                    if (!dragging[0] && Math.hypot(dx, dy) > slop) dragging[0] = true;
                     if (dragging[0]) {
                         view.setTranslationX(dx);
+                        view.setTranslationY(dy);
                         view.setAlpha(0.6f);
+                        view.bringToFront();
                     }
                     break;
                 }
                 case android.view.MotionEvent.ACTION_UP:
                 case android.view.MotionEvent.ACTION_CANCEL:
                     if (dragging[0]) {
-                        view.animate().translationX(0).alpha(1f).setDuration(150).start();
-                        int target = nearestDialSlot(slot, ev.getRawX());
+                        view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
+                        int target = nearestDialSlot(slot, ev.getRawX(), ev.getRawY());
                         if (target != slot) swapDials(slot, target);
+                        else toast("Недостаточно сдвинули — ничего не поменял");
                     }
                     dragging[0] = false;
                     break;
@@ -637,15 +758,15 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
     }
 
-    private int nearestDialSlot(int exclude, float rawX) {
+    private int nearestDialSlot(int exclude, float rawX, float rawY) {
         int best = exclude;
         float bestD = Float.MAX_VALUE;
         int[] loc = new int[2];
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < dial.length; i++) {
             if (i == exclude) continue;
             dial[i].getLocationOnScreen(loc);
-            float cx = loc[0] + dial[i].getWidth() / 2f;
-            float d = Math.abs(cx - rawX);
+            float cx = loc[0] + dial[i].getWidth() / 2f, cy = loc[1] + dial[i].getHeight() / 2f;
+            float d = (float) Math.hypot(cx - rawX, cy - rawY);
             if (d < bestD) {
                 bestD = d;
                 best = i;
@@ -655,11 +776,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     private void swapDials(int a, int b) {
+        String nameA = Params.get(dialId[a]).name, nameB = Params.get(dialId[b]).name;
         int idA = dialId[a], idB = dialId[b];
-        profiles.setDial(a, idB);
-        profiles.setDial(b, idA);
-        saveProfiles();
+        setDialId(a, idB);
+        setDialId(b, idA);
         applyProfile(lastLink);
+        toast("Поменял местами: «" + nameA + "» ↔ «" + nameB + "»");
     }
 
     /** То же самое для плиток: зажал и перетащил — меняется местами с ближайшей плиткой под пальцем. */
@@ -828,7 +950,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void toggleZoneColoring() {
         zoneColoring = !zoneColoring;
         prefs.edit().putBoolean("zone_colors", zoneColoring).apply();
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < dial.length; i++) {
             dial[i].setZoneMode(zoneColoring, Params.get(dialId[i]).cold);
         }
         toast(zoneColoring ? "Цветовые зоны включены" : "Цветовые зоны выключены");
@@ -836,7 +958,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Применяет текущие настройки шлейфа прогрева ко всем трём крупным приборам. */
     private void applyTrail() {
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < dial.length; i++) {
             Params.P q = Params.get(dialId[i]);
             dial[i].configureWarm(trail.enabled(q.id), trail.cold(q), trail.ready(q), trail.style(),
                     trail.coldColor(), trail.midColor(), trail.readyColor(), trail.intensity());
@@ -1186,7 +1308,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Выводит значение на прибор и/или плитку, где этот параметр сейчас показан. */
     private void show(int id, double value, String unitHint) {
         boolean alarm = limits.isActive(id);
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < dial.length; i++) {
             if (dialId[i] != id) continue;
             dial[i].setValue((float) value);
             dial[i].setAlarm(alarm);
@@ -1282,7 +1404,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** После изменения порогов: красные зоны приборов и состояние тревог пересчитываются. */
     private void limitsChanged() {
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < dial.length; i++) {
             dial[i].setWarn(zoneOf(Params.get(dialId[i])));
             dial[i].setAlarm(false);
         }
@@ -1494,7 +1616,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.11, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.12, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1625,7 +1747,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.11")
+                .setTitle("OBD Панель 1.12")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
