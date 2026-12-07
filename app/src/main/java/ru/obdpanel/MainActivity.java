@@ -564,10 +564,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             for (int c = 0; c < cols && idx < n; c++, idx++) {
                 final int slot = idx;
                 NeedleGauge g = new NeedleGauge(this);
-                g.setOnLongClickListener(v -> {
-                    slotMenu(slot);
-                    return true;
-                });
                 dial[slot] = g;
                 installDialDrag(slot);
                 // в классической раскладке из трёх приборов центральный крупнее боковых
@@ -669,10 +665,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             Params.P q = Params.get(tileId);
             Tile tile = makeTile(q.name, q.unit, q.dec);
             tiles.put(tileId, tile);
-            tile.box.setOnLongClickListener(v -> {
-                tileMenu(tileId);
-                return true;
-            });
             installTileDrag(tileId);
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f);
             int m = dp(4);
@@ -747,21 +739,39 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     // ---------- перетаскивание приборов и плиток пальцем, для обмена местами ----------
 
     /** Зажал прибор и потянул в сторону — он меняется местами с тем, к которому ближе всего отпустили палец. */
+    /**
+     * Перетаскивание прибора + замена параметра по долгому нажатию — в ОДНОМ обработчике касаний.
+     * Раньше долгое нажатие висело на отдельном {@code OnLongClickListener}, который срабатывал
+     * по своему таймеру независимо от перетаскивания: если палец чуть сдвигался, но ещё не успевал
+     * превысить порог сдвига к моменту срабатывания таймера долгого нажатия, одновременно открывалось
+     * меню «Что показывать» И проходил свап — отсюда «двигаются, но не фиксируются». Теперь долгое
+     * нажатие — это такой же ручной таймер внутри обработчика, который отменяется, как только
+     * распознано перетаскивание, поэтому одновременно сработать оба не могут.
+     */
     private void installDialDrag(final int slot) {
         final NeedleGauge v = dial[slot];
         final float[] start = new float[2];
         final boolean[] dragging = {false};
         final int slop = (int) (android.view.ViewConfiguration.get(this).getScaledTouchSlop() * 1.5f);
+        final int longPressMs = android.view.ViewConfiguration.getLongPressTimeout();
+        final Runnable longPress = () -> {
+            if (!dragging[0]) slotMenu(slot);
+        };
         v.setOnTouchListener((view, ev) -> {
             switch (ev.getActionMasked()) {
                 case android.view.MotionEvent.ACTION_DOWN:
                     start[0] = ev.getRawX();
                     start[1] = ev.getRawY();
                     dragging[0] = false;
+                    view.removeCallbacks(longPress);
+                    view.postDelayed(longPress, longPressMs);
                     break;
                 case android.view.MotionEvent.ACTION_MOVE: {
                     float dx = ev.getRawX() - start[0], dy = ev.getRawY() - start[1];
-                    if (!dragging[0] && Math.hypot(dx, dy) > slop) dragging[0] = true;
+                    if (!dragging[0] && Math.hypot(dx, dy) > slop) {
+                        dragging[0] = true;
+                        view.removeCallbacks(longPress);
+                    }
                     if (dragging[0]) {
                         view.setTranslationX(dx);
                         view.setTranslationY(dy);
@@ -772,6 +782,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 }
                 case android.view.MotionEvent.ACTION_UP:
                 case android.view.MotionEvent.ACTION_CANCEL:
+                    view.removeCallbacks(longPress);
                     if (dragging[0]) {
                         view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
                         int target = nearestDialSlot(slot, ev.getRawX(), ev.getRawY());
@@ -783,7 +794,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 default:
                     break;
             }
-            return false;
+            return true;
         });
     }
 
@@ -814,6 +825,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     /** То же самое для плиток: зажал и перетащил — меняется местами с ближайшей плиткой под пальцем. */
+    /** Перетаскивание плитки + замена параметра по долгому нажатию, в одном обработчике — см. installDialDrag. */
     private void installTileDrag(final int tileId) {
         final Tile t = tiles.get(tileId);
         if (t == null) return;
@@ -821,16 +833,25 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final float[] start = new float[2];
         final boolean[] dragging = {false};
         final int slop = (int) (android.view.ViewConfiguration.get(this).getScaledTouchSlop() * 1.5f);
+        final int longPressMs = android.view.ViewConfiguration.getLongPressTimeout();
+        final Runnable longPress = () -> {
+            if (!dragging[0]) tileMenu(tileId);
+        };
         v.setOnTouchListener((view, ev) -> {
             switch (ev.getActionMasked()) {
                 case android.view.MotionEvent.ACTION_DOWN:
                     start[0] = ev.getRawX();
                     start[1] = ev.getRawY();
                     dragging[0] = false;
+                    view.removeCallbacks(longPress);
+                    view.postDelayed(longPress, longPressMs);
                     break;
                 case android.view.MotionEvent.ACTION_MOVE: {
                     float dx = ev.getRawX() - start[0], dy = ev.getRawY() - start[1];
-                    if (!dragging[0] && Math.hypot(dx, dy) > slop) dragging[0] = true;
+                    if (!dragging[0] && Math.hypot(dx, dy) > slop) {
+                        dragging[0] = true;
+                        view.removeCallbacks(longPress);
+                    }
                     if (dragging[0]) {
                         view.setTranslationX(dx);
                         view.setTranslationY(dy);
@@ -841,6 +862,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 }
                 case android.view.MotionEvent.ACTION_UP:
                 case android.view.MotionEvent.ACTION_CANCEL:
+                    view.removeCallbacks(longPress);
                     if (dragging[0]) {
                         view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
                         swapTileAt(tileId, ev.getRawX(), ev.getRawY());
@@ -850,7 +872,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 default:
                     break;
             }
-            return false;
+            return true;
         });
     }
 
@@ -873,10 +895,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
         int ia = order.indexOf(tileId), ib = order.indexOf(target);
         if (ia < 0 || ib < 0) return;
+        String nameA = Params.get(tileId).name, nameB = Params.get(target).name;
         java.util.Collections.swap(order, ia, ib);
         profiles.setTiles(order);
         saveProfiles();
         applyProfile(lastLink);
+        toast("Поменял местами: «" + nameA + "» ↔ «" + nameB + "»");
     }
 
     /** Галочки: какие параметры выводить плитками в текущем профиле. */
@@ -1645,7 +1669,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.13, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.14, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1776,7 +1800,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.13")
+                .setTitle("OBD Панель 1.14")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
