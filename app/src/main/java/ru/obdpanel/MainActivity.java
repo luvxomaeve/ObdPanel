@@ -287,6 +287,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             else startRecording();
         });
         top.addView(recBtn);
+        Button archiveBtn = flatButton("Архив");
+        archiveBtn.setOnClickListener(v -> showRecordingsArchive());
+        top.addView(archiveBtn);
         Button minBtn = flatButton("—");
         minBtn.setOnClickListener(v -> moveTaskToBack(true));
         top.addView(minBtn);
@@ -1801,7 +1804,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.16, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.17, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -2063,8 +2066,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             } catch (Exception ignored) {
             }
         }
-        toast("Запись сохранена (" + sec + " с)" + (usb != null ? " — и на флешку" : "")
-                + "\nСмотреть: «Ещё → Архив записей»");
+        new AlertDialog.Builder(this)
+                .setTitle("Запись сохранена")
+                .setMessage("Длительность: " + sec + " с" + (usb != null ? " — копия сохранена и на флешку" : ""))
+                .setPositiveButton("Смотреть", (d, w) -> showRecordingsArchive())
+                .setNegativeButton("Позже", null)
+                .show();
     }
 
     private void releaseRecorder() {
@@ -2140,7 +2147,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.16")
+                .setTitle("OBD Панель 1.17")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
