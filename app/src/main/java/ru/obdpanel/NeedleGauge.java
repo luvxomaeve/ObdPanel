@@ -24,6 +24,9 @@ import java.util.Locale;
 public class NeedleGauge extends View {
     private static final float START = 135f, SWEEP = 270f;
     private static final int RED = 0xFFFF2D2D;
+    private static final int BLUE = 0xFF2E9CFF;
+    private static final int GREEN = 0xFF32E07A;
+    private static final int YELLOW = 0xFFFFC72D;
 
     /** Цвет подсветки всех приборов. */
     public static int accent = RED;
@@ -44,6 +47,8 @@ public class NeedleGauge extends View {
     private int minor = 5, decimals = 0, labelDecimals = 0;
     private float target = Float.NaN, shown = Float.NaN, trail = Float.NaN;
     private boolean alarm;
+    private boolean zoneMode;
+    private float zoneCold = Float.NaN;
     private Bitmap cache;
     private int cacheAccent;
 
@@ -84,6 +89,19 @@ public class NeedleGauge extends View {
         if (this.warn == warn) return;
         this.warn = warn;
         cache = null;
+        invalidate();
+    }
+
+    /**
+     * Цветовые зоны (как на приборах тюнинга): синий, пока значение ниже {@code cold}
+     * (мотор/жидкость не прогрелись), зелёный — рабочий диапазон, жёлтый — близко
+     * к критическому значению, красный — за ним. Если выключено, используется единый
+     * цвет подсветки {@link #accent}.
+     */
+    public void setZoneMode(boolean on, float cold) {
+        if (zoneMode == on && zoneCold == cold) return;
+        zoneMode = on;
+        zoneCold = cold;
         invalidate();
     }
 
@@ -333,7 +351,15 @@ public class NeedleGauge extends View {
 
         boolean has = !Float.isNaN(target);
         boolean hot = has && (target >= warn || alarm);
-        int live = hot ? RED : acc;
+        int live;
+        if (zoneMode && has) {
+            if (!Float.isNaN(zoneCold) && target < zoneCold) live = BLUE;
+            else if (hot) live = RED;
+            else if (warn < Float.MAX_VALUE && target >= warn - (max - min) * 0.10f) live = YELLOW;
+            else live = GREEN;
+        } else {
+            live = hot ? RED : acc;
+        }
         float rs = r * 0.80f;
 
         // тревога: пульсирующее красное кольцо по краю циферблата

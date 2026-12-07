@@ -133,6 +133,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private TextView banner;
     private final Map<Integer, Double> lastValues = new HashMap<>();
     private boolean muted;
+    private boolean zoneColoring;
     private ToneGenerator tone;
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final Runnable beeper = new Runnable() {
@@ -178,6 +179,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             }
         });
         profiles = Profiles.parse(prefs.getString("profiles", null));
+        zoneColoring = prefs.getBoolean("zone_colors", true);
         int pad = dp(8);
         root.setPadding(pad, pad, pad, pad);
 
@@ -221,7 +223,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             m.getMenu().add(0, 6, 0, prefs.getBoolean("dtc_auto", false)
                     ? "Следить за ошибками: включено" : "Следить за ошибками: выключено");
             m.getMenu().add(0, 3, 0, "Цвет подсветки");
+            m.getMenu().add(0, 7, 0, zoneColoring
+                    ? "Цветовые зоны (холодно/норма/крит.): включено" : "Цветовые зоны (холодно/норма/крит.): выключено");
             m.getMenu().add(0, 1, 1, "Сохранить журнал обмена");
+            m.getMenu().add(0, 8, 1, "Сохранить запись параметров");
             m.getMenu().add(0, 2, 2, "О программе");
             m.setOnMenuItemClickListener(item -> {
                 if (item.getItemId() == 1) saveLog();
@@ -229,6 +234,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 else if (item.getItemId() == 4) showLimitsList();
                 else if (item.getItemId() == 5) showTilePicker();
                 else if (item.getItemId() == 6) toggleAutoDtc();
+                else if (item.getItemId() == 7) toggleZoneColoring();
+                else if (item.getItemId() == 8) saveRecording();
                 else showAbout();
                 return true;
             });
@@ -456,6 +463,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             dialId[i] = d[i];
             Params.P q = Params.get(d[i]);
             dial[i].configure(q.dial, q.unit, q.min, q.max, q.major, q.minor, q.div, q.labelDec, q.dec, zoneOf(q));
+            dial[i].setZoneMode(zoneColoring, q.cold);
         }
         buildTiles(link);
         profileBtn.setText("Профиль: " + profiles.cur().name);
@@ -655,6 +663,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     // ---------- предупреждение о неисправностях ----------
+
+    /** Включает/выключает цветовые зоны (синий/зелёный/жёлтый/красный) на приборах температур и наддува. */
+    private void toggleZoneColoring() {
+        zoneColoring = !zoneColoring;
+        prefs.edit().putBoolean("zone_colors", zoneColoring).apply();
+        for (int i = 0; i < 3; i++) {
+            dial[i].setZoneMode(zoneColoring, Params.get(dialId[i]).cold);
+        }
+        toast(zoneColoring ? "Цветовые зоны включены" : "Цветовые зоны выключены");
+    }
 
     private void toggleAutoDtc() {
         boolean on = !prefs.getBoolean("dtc_auto", false);
@@ -1144,7 +1162,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.7, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.8, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1190,9 +1208,88 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .show();
     }
 
+    /**
+     * Сохраняет в файл всё, что накопилось в кольцевом буфере за последние RECORD_WINDOW_MS:
+     * показания по всем параметрам, которые хоть раз пришли, в формате CSV
+     * (время_мс, параметр, единицы, значение), для разбора заезда на компьютере.
+     * Буфер пишется постоянно, пока приложение открыто, — жать «Запись» заранее не нужно,
+     * достаточно сохранить его сразу после интересного момента.
+     */
+    private static final long RECORD_WINDOW_MS = 10 * 60 * 1000;
+
+    private void saveRecording() {
+        long since = System.currentTimeMillis() - RECORD_WINDOW_MS;
+        StringBuilder sb = new StringBuilder("time_ms,time,param,unit,value\n");
+        SimpleDateFormat ts = new SimpleDateFormat("HH:mm:ss.SSS", Locale.US);
+        int rows = 0;
+        for (Params.P q : Params.ALL) {
+            History.Series s = history.get(q.id);
+            if (s == null) continue;
+            int from = s.firstSince(since);
+            for (int i = from; i < s.size(); i++) {
+                sb.append(s.time(i)).append(',').append(ts.format(new Date(s.time(i)))).append(',')
+                        .append(q.name).append(',').append(q.unit).append(',')
+                        .append(String.format(Locale.US, "%." + q.dec + "f", s.value(i))).append('\n');
+                rows++;
+            }
+        }
+        if (rows == 0) {
+            toast("Пока нечего сохранять — нет данных от машины");
+            return;
+        }
+        String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
+        String name = "obd-panel-rec-" + stamp + ".csv";
+        String where = null;
+        try {
+            byte[] bytes = sb.toString().getBytes("UTF-8");
+            if (Build.VERSION.SDK_INT >= 29) {
+                ContentValues cv = new ContentValues();
+                cv.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
+                cv.put(MediaStore.MediaColumns.MIME_TYPE, "text/csv");
+                cv.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);
+                Uri uri = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, cv);
+                if (uri != null) {
+                    try (OutputStream os = getContentResolver().openOutputStream(uri)) {
+                        if (os != null) os.write(bytes);
+                    }
+                    where = "папка «Загрузки», файл " + name;
+                }
+            }
+            if (where == null) {
+                File f = new File(getExternalFilesDir(null), name);
+                try (FileOutputStream os = new FileOutputStream(f)) {
+                    os.write(bytes);
+                }
+                where = f.getAbsolutePath();
+            }
+        } catch (Exception e) {
+            where = null;
+        }
+        final String finalWhere = where;
+        new AlertDialog.Builder(this)
+                .setTitle("Запись параметров")
+                .setMessage((finalWhere != null ? "Сохранено: " + finalWhere : "Сохранить файл не удалось, но можно отправить.")
+                        + "\n\nПоследние " + (RECORD_WINDOW_MS / 60000) + " мин, " + rows + " точек.")
+                .setPositiveButton("Отправить", (d, w) -> {
+                    // через Intent проходит не больше ~1 МБ, берём последние строки
+                    String csv = sb.toString();
+                    String tail = csv.length() > 150000 ? csv.substring(csv.length() - 150000) : csv;
+                    Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain")
+                            .putExtra(Intent.EXTRA_SUBJECT, "Запись параметров OBD Панели")
+                            .putExtra(Intent.EXTRA_TEXT, tail);
+                    try {
+                        startActivity(Intent.createChooser(send, "Отправить запись"));
+                    } catch (Exception e) {
+                        toast("Нет приложения для отправки");
+                    }
+                })
+                .setNegativeButton("Закрыть", null)
+                .show();
+    }
+
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.7")
+                .setTitle("OBD Панель 1.8")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
