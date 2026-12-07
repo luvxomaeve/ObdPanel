@@ -247,6 +247,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             m.getMenu().add(0, 10, 0, "Шлейф прогрева: вид и цвета");
             m.getMenu().add(0, 1, 1, "Сохранить журнал обмена");
             m.getMenu().add(0, 8, 1, "Сохранить запись параметров");
+            m.getMenu().add(0, 11, 1, prefs.getString("log_tree_uri", null) != null
+                    ? "Папка для логов (флешка): выбрана" : "Папка для логов (флешка): не выбрана");
             m.getMenu().add(0, 2, 2, "О программе");
             m.setOnMenuItemClickListener(item -> {
                 if (item.getItemId() == 1) saveLog();
@@ -258,6 +260,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 else if (item.getItemId() == 8) saveRecording();
                 else if (item.getItemId() == 9) showTrailPicker();
                 else if (item.getItemId() == 10) showTrailStyle();
+                else if (item.getItemId() == 11) pickLogFolder();
                 else showAbout();
                 return true;
             });
@@ -1427,12 +1430,71 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .show();
     }
 
+    // ---------- папка для логов (например, флешка) ----------
+
+    private static final int REQ_LOG_FOLDER = 501;
+
+    /** Открывает системный выбор папки — выбранная флешка/папка запоминается насовсем. */
+    private void pickLogFolder() {
+        Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE);
+        try {
+            startActivityForResult(i, REQ_LOG_FOLDER);
+        } catch (Exception e) {
+            toast("Эта магнитола не поддерживает выбор папки — сохраняйте через «Отправить»");
+        }
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == REQ_LOG_FOLDER && resultCode == RESULT_OK && data != null) {
+            Uri tree = data.getData();
+            if (tree == null) return;
+            try {
+                getContentResolver().takePersistableUriPermission(tree,
+                        Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
+            } catch (Exception ignored) {
+            }
+            prefs.edit().putString("log_tree_uri", tree.toString()).apply();
+            toast("Папка выбрана — журналы и записи параметров будут сохраняться туда же");
+        }
+    }
+
+    /**
+     * Если в «Ещё» выбрана папка для логов (например, флешка, вставленная в магнитолу) — кладёт
+     * туда копию файла. Возвращает краткое описание места или null, если папка не выбрана
+     * или сохранить не удалось (флешку вынули, права сброшены и т.п.) — тогда просто молча
+     * остаётся обычное сохранение в «Загрузки».
+     */
+    private String writeToLogFolder(String name, String mime, byte[] bytes) {
+        String treeStr = prefs.getString("log_tree_uri", null);
+        if (treeStr == null) return null;
+        try {
+            Uri tree = Uri.parse(treeStr);
+            Uri dir = android.provider.DocumentsContract.buildDocumentUriUsingTree(tree,
+                    android.provider.DocumentsContract.getTreeDocumentId(tree));
+            Uri doc = android.provider.DocumentsContract.createDocument(getContentResolver(), dir, mime, name);
+            if (doc == null) return null;
+            try (OutputStream os = getContentResolver().openOutputStream(doc)) {
+                if (os == null) return null;
+                os.write(bytes);
+            }
+            return "выбранная папка, файл " + name;
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
     // ---------- журнал и «О программе» ----------
+
+    private byte[] textBytesOrEmpty(String s) {
+        return s.getBytes(java.nio.charset.StandardCharsets.UTF_8);
+    }
 
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.10, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.11, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1460,9 +1522,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         } catch (Exception e) {
             where = null;
         }
+        String usb = writeToLogFolder(name, "text/plain", textBytesOrEmpty(text));
         new AlertDialog.Builder(this)
                 .setTitle("Журнал обмена")
-                .setMessage(where != null ? "Сохранён: " + where : "Сохранить файл не удалось, но журнал можно отправить.")
+                .setMessage((where != null ? "Сохранён: " + where : "Сохранить файл не удалось, но журнал можно отправить.")
+                        + (usb != null ? "\nКопия: " + usb : ""))
                 .setPositiveButton("Отправить", (d, w) -> {
                     // через Intent проходит не больше ~1 МБ, берём конец журнала
                     String tail = text.length() > 150000 ? text.substring(text.length() - 150000) : text;
@@ -1536,9 +1600,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             where = null;
         }
         final String finalWhere = where;
+        final String usb = writeToLogFolder(name, "text/csv", textBytesOrEmpty(sb.toString()));
         new AlertDialog.Builder(this)
                 .setTitle("Запись параметров")
                 .setMessage((finalWhere != null ? "Сохранено: " + finalWhere : "Сохранить файл не удалось, но можно отправить.")
+                        + (usb != null ? "\nКопия: " + usb : "")
                         + "\n\nПоследние " + (RECORD_WINDOW_MS / 60000) + " мин, " + rows + " точек.")
                 .setPositiveButton("Отправить", (d, w) -> {
                     // через Intent проходит не больше ~1 МБ, берём последние строки
@@ -1559,7 +1625,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.10")
+                .setTitle("OBD Панель 1.11")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
