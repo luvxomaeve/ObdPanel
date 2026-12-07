@@ -31,6 +31,24 @@ public class NeedleGauge extends View {
     /** Цвет подсветки всех приборов. */
     public static int accent = RED;
 
+    /** Дизайн панели: влияет на ободок и фон циферблата (цвет подсветки/стрелки — отдельная настройка {@link #accent}). */
+    public static final int THEME_CHROME = 0;   // хром-неон (как было)
+    public static final int THEME_DEFI = 1;     // чёрный плоский ободок, Defi-стиль
+    public static final int THEME_MEDUSA = 2;   // карбон, оранжевый акцент
+    public static final int THEME_RED = 3;      // фирменная, красный ободок
+    public static final int THEME_WHITE = 4;    // фирменная, белый ободок
+    public static int theme = THEME_CHROME;
+
+    private static int themeRingColor(int t) {
+        switch (t) {
+            case THEME_DEFI: return 0xFF1A1D21;
+            case THEME_MEDUSA: return 0xFF2B2E26;
+            case THEME_RED: return 0xFFC8171C;
+            case THEME_WHITE: return 0xFFE8ECF0;
+            default: return 0xFF3C4248;
+        }
+    }
+
     private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint text = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint bmp = new Paint(Paint.FILTER_BITMAP_FLAG);
@@ -316,21 +334,38 @@ public class NeedleGauge extends View {
                 new float[]{0f, 0.74f, 0.905f, 1f}, Shader.TileMode.CLAMP));
         c.drawCircle(cx, cy, half, p);
 
-        // хромированный ободок
-        p.setShader(new SweepGradient(cx, cy, new int[]{0xFF8C959D, 0xFF2A2F34, 0xFF0E1012, 0xFF5D666E,
-                0xFFF4F7F9, 0xFF6E777F, 0xFF16191C, 0xFF3C4248, 0xFFC9D0D6, 0xFF8C959D}, null));
-        c.drawCircle(cx, cy, r, p);
-        stroke(r * 0.008f, 0xFF000000, Paint.Cap.BUTT);
-        c.drawCircle(cx, cy, r, p);
-        fill(0xFF040506);
-        c.drawCircle(cx, cy, r * 0.935f, p);
-        // вторая, тонкая хромированная кромка у самого циферблата
-        p.setStyle(Paint.Style.STROKE);
-        p.setStrokeWidth(r * 0.012f);
-        p.setShader(new SweepGradient(cx, cy, new int[]{0xFF2A2F34, 0xFFDDE3E8, 0xFF3C4248, 0xFF0E1012,
-                0xFF8C959D, 0xFFF4F7F9, 0xFF2A2F34}, null));
-        c.drawCircle(cx, cy, r * 0.900f, p);
-        p.setShader(null);
+        // ободок: хром-неон (хромированная развёртка) или плоское кольцо (Defi/Medusa/фирменные)
+        if (theme == THEME_CHROME) {
+            p.setShader(new SweepGradient(cx, cy, new int[]{0xFF8C959D, 0xFF2A2F34, 0xFF0E1012, 0xFF5D666E,
+                    0xFFF4F7F9, 0xFF6E777F, 0xFF16191C, 0xFF3C4248, 0xFFC9D0D6, 0xFF8C959D}, null));
+            c.drawCircle(cx, cy, r, p);
+            stroke(r * 0.008f, 0xFF000000, Paint.Cap.BUTT);
+            c.drawCircle(cx, cy, r, p);
+            fill(0xFF040506);
+            c.drawCircle(cx, cy, r * 0.935f, p);
+            // вторая, тонкая хромированная кромка у самого циферблата
+            p.setStyle(Paint.Style.STROKE);
+            p.setStrokeWidth(r * 0.012f);
+            p.setShader(new SweepGradient(cx, cy, new int[]{0xFF2A2F34, 0xFFDDE3E8, 0xFF3C4248, 0xFF0E1012,
+                    0xFF8C959D, 0xFFF4F7F9, 0xFF2A2F34}, null));
+            c.drawCircle(cx, cy, r * 0.900f, p);
+            p.setShader(null);
+        } else {
+            int ring = themeRingColor(theme);
+            fill(ring);
+            c.drawCircle(cx, cy, r, p);
+            stroke(r * 0.008f, 0xFF000000, Paint.Cap.BUTT);
+            c.drawCircle(cx, cy, r, p);
+            fill(0xFF040506);
+            c.drawCircle(cx, cy, r * 0.935f, p);
+            // тонкая кромка того же цвета — объём без хромированной развёртки
+            p.setStyle(Paint.Style.STROKE);
+            p.setStrokeWidth(r * 0.012f);
+            p.setShader(new SweepGradient(cx, cy,
+                    new int[]{alpha(ring, 150), ring, alpha(ring, 90), ring}, null));
+            c.drawCircle(cx, cy, r * 0.900f, p);
+            p.setShader(null);
+        }
 
         // неоновое кольцо под ободком
         glowArc(c, cx, cy, r * 0.918f, 0, 360, r * 0.008f, acc);
@@ -344,6 +379,23 @@ public class NeedleGauge extends View {
         // тень под ободком — циферблат кажется утопленным
         stroke(r * 0.05f, 0x99000000, Paint.Cap.BUTT);
         c.drawCircle(cx, cy, rf - r * 0.025f, p);
+
+        // плоский карбон (Medusa-тема) — диагональное плетение поверх чёрного циферблата
+        if (theme == THEME_MEDUSA) {
+            c.save();
+            path.reset();
+            path.addCircle(cx, cy, rf - r * 0.025f, Path.Direction.CW);
+            c.clipPath(path);
+            stroke(r * 0.016f, 0x12FFFFFF, Paint.Cap.BUTT);
+            for (float off = -rf * 2.2f; off < rf * 2.2f; off += r * 0.052f) {
+                c.drawLine(cx - rf + off, cy - rf, cx - rf + off + rf * 2.4f, cy + rf, p);
+            }
+            stroke(r * 0.016f, 0x0CFFFFFF, Paint.Cap.BUTT);
+            for (float off = -rf * 2.2f; off < rf * 2.2f; off += r * 0.052f) {
+                c.drawLine(cx + rf - off, cy - rf, cx + rf - off - rf * 2.4f, cy + rf, p);
+            }
+            c.restore();
+        }
 
         // отсвет подсветки на нижней части циферблата
         c.save();

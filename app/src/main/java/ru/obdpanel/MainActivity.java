@@ -166,6 +166,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         back.setGradientRadius(getResources().getDisplayMetrics().widthPixels * 0.62f);
         root.setBackground(back);
         NeedleGauge.accent = prefs.getInt("accent", 0xFFFF2D2D);
+        NeedleGauge.theme = prefs.getInt("gauge_theme", NeedleGauge.THEME_CHROME);
         final SharedPreferences lp = getSharedPreferences("limits", MODE_PRIVATE);
         limits = new Limits(new Limits.Store() {
             @Override
@@ -236,9 +237,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             for (GraphView g : graph) g.setWindow(WINDOWS[windowIndex]);
         });
         top.addView(windowBtn);
+        // кнопку "Графики" убрали с верхней панели — переключение теперь в меню "Ещё"
         graphsBtn = flatButton("Графики");
         graphsBtn.setOnClickListener(v -> setGraphMode(!graphMode));
-        top.addView(graphsBtn);
         profileBtn = flatButton("Профиль");
         profileBtn.setOnClickListener(v -> showProfiles());
         top.addView(profileBtn);
@@ -251,6 +252,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button more = flatButton("Ещё");
         more.setOnClickListener(v -> {
             PopupMenu m = new PopupMenu(this, v);
+            m.getMenu().add(0, 13, 0, "Дизайн приборной панели");
+            m.getMenu().add(0, 14, 0, graphMode ? "Показать приборы" : "Показать графики");
             m.getMenu().add(0, 12, 0, "Раскладка приборов");
             m.getMenu().add(0, 5, 0, "Плитки на экране");
             m.getMenu().add(0, 4, 0, "Критические значения");
@@ -278,6 +281,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 else if (item.getItemId() == 10) showTrailStyle();
                 else if (item.getItemId() == 11) pickLogFolder();
                 else if (item.getItemId() == 12) pickLayout();
+                else if (item.getItemId() == 13) pickGaugeDesign();
+                else if (item.getItemId() == 14) setGraphMode(!graphMode);
                 else showAbout();
                 return true;
             });
@@ -397,16 +402,40 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     private void pickAccent() {
-        final String[] names = {"Красный", "Янтарный", "Голубой", "Зелёный", "Белый"};
-        final int[] colors = {0xFFFF2D2D, 0xFFFF9A1F, 0xFF2DB4FF, 0xFF39E27D, 0xFFE6F0FF};
+        // Цвет подсветки колец/цифр и стрелки — не зависит от дизайна панели (см. pickGaugeDesign).
+        final String[] names = {"Красный", "Янтарный", "Голубой", "Зелёный", "Белый",
+                "Фиолетовый", "Бирюзовый", "Оранжевый", "Розовый"};
+        final int[] colors = {0xFFFF2D2D, 0xFFFF9A1F, 0xFF2DB4FF, 0xFF39E27D, 0xFFE6F0FF,
+                0xFFB06BFF, 0xFF2DE0C7, 0xFFFF7A1E, 0xFFFF5FA8};
         new AlertDialog.Builder(this)
-                .setTitle("Цвет подсветки")
+                .setTitle("Цвет подсветки и стрелки")
                 .setItems(names, (d, which) -> {
                     NeedleGauge.accent = colors[which];
                     prefs.edit().putInt("accent", colors[which]).apply();
                     for (NeedleGauge g : dial) g.invalidate();
                     buildTiles(lastLink);
                 })
+                .show();
+    }
+
+    /** Выбор дизайна приборной панели: ободок и фон циферблата (цвет подсветки — отдельно, pickAccent). */
+    private void pickGaugeDesign() {
+        final String[] names = {"Хром-неон (как сейчас)", "Defi — чёрный плоский ободок",
+                "Medusa — карбон, оранжевый акцент", "Фирменная — красный ободок", "Фирменная — белый ободок"};
+        int cur = NeedleGauge.theme;
+        new AlertDialog.Builder(this)
+                .setTitle("Дизайн приборной панели")
+                .setSingleChoiceItems(names, cur, (d, which) -> {
+                    NeedleGauge.theme = which;
+                    prefs.edit().putInt("gauge_theme", which).apply();
+                    if (which == NeedleGauge.THEME_MEDUSA) {
+                        NeedleGauge.accent = 0xFFFF7A1E;
+                        prefs.edit().putInt("accent", NeedleGauge.accent).apply();
+                    }
+                    for (NeedleGauge g : dial) g.invalidate();
+                    buildTiles(lastLink);
+                })
+                .setNegativeButton("Закрыть", null)
                 .show();
     }
 
@@ -1616,7 +1645,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.12, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.13, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -1747,7 +1776,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.12")
+                .setTitle("OBD Панель 1.13")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"

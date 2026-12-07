@@ -23,7 +23,8 @@
             android:name=".MainActivity"
             android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|uiMode"
             android:exported="true"
-            android:launchMode="singleTask">
+            android:launchMode="singleTask"
+            android:resizeableActivity="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -34,6 +35,15 @@
             <meta-data
                 android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
                 android:resource="@xml/device_filter" />
+            <!-- Подсказка системе для свободного/оконного режима (если лаунчер его поддерживает):
+                 по умолчанию открывать не на весь экран, а примерно в половину, с возможностью
+                 тянуть за угол. Если лаунчер такой режим не умеет — просто игнорируется. -->
+            <layout
+                android:defaultWidth="70%"
+                android:defaultHeight="60%"
+                android:minWidth="320dp"
+                android:minHeight="240dp"
+                android:gravity="center" />
         </activity>
     </application>
 </manifest>
