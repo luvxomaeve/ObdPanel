@@ -160,7 +160,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     // критические значения
     private Limits limits;
-    private Trail trail;
     private TextView banner;
     private final Map<Integer, Double> lastValues = new HashMap<>();
     private boolean muted;
@@ -213,23 +212,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             @Override
             public void remove(String key) {
                 lp.edit().remove(key).apply();
-            }
-        });
-        final SharedPreferences tp = getSharedPreferences("trail", MODE_PRIVATE);
-        trail = new Trail(new Trail.Store() {
-            @Override
-            public String get(String key) {
-                return tp.getString(key, null);
-            }
-
-            @Override
-            public void put(String key, String value) {
-                tp.edit().putString(key, value).apply();
-            }
-
-            @Override
-            public void remove(String key) {
-                tp.edit().remove(key).apply();
             }
         });
         profiles = Profiles.parse(prefs.getString("profiles", null));
@@ -438,8 +420,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, () -> zoneColoring
                 ? "Цветовые зоны (холодно/норма/крит.): включено" : "Цветовые зоны (холодно/норма/крит.): выключено",
                 true, this::toggleZoneColoring);
-        moreRow(box, pw, "Шлейф прогрева: по приборам", false, this::showTrailPicker);
-        moreRow(box, pw, "Шлейф прогрева: вид и цвета", false, this::showTrailStyle);
         moreRow(box, pw, "Сохранить журнал обмена", false, this::saveLog);
         moreRow(box, pw, "Сохранить запись параметров", false, this::saveRecording);
         moreRow(box, pw, () -> prefs.getString("log_tree_uri", null) != null
@@ -639,8 +619,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             Params.P q = Params.get(d[i]);
             dial[i].configure(q.dial, q.unit, q.min, q.max, q.major, q.minor, q.div, q.labelDec, q.dec, zoneOf(q));
             dial[i].setZoneMode(zoneColoring, q.cold);
-            dial[i].configureWarm(trail.enabled(q.id), trail.cold(q), trail.ready(q), trail.style(),
-                    trail.coldColor(), trail.midColor(), trail.readyColor(), trail.intensity());
             // удержание пика на цифровом табло — только там, где сейчас показан наддув
             dial[i].setPeakHold(q.id == Ids.BOOST);
         }
@@ -1032,147 +1010,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             dial[i].setZoneMode(zoneColoring, Params.get(dialId[i]).cold);
         }
         toast(zoneColoring ? "Цветовые зоны включены" : "Цветовые зоны выключены");
-    }
-
-    /** Применяет текущие настройки шлейфа прогрева ко всем трём крупным приборам. */
-    private void applyTrail() {
-        for (int i = 0; i < dial.length; i++) {
-            Params.P q = Params.get(dialId[i]);
-            dial[i].configureWarm(trail.enabled(q.id), trail.cold(q), trail.ready(q), trail.style(),
-                    trail.coldColor(), trail.midColor(), trail.readyColor(), trail.intensity());
-        }
-    }
-
-    /** Галочки: для каких приборов включён шлейф прогрева (работает только на трёх крупных приборах). */
-    private void showTrailPicker() {
-        final List<Integer> ids = new ArrayList<>();
-        List<String> names = new ArrayList<>();
-        for (Params.P q : Params.ALL) {
-            ids.add(q.id);
-            names.add(q.unit.isEmpty() ? q.name : q.name + ", " + q.unit);
-        }
-        final boolean[] checked = new boolean[ids.size()];
-        for (int i = 0; i < checked.length; i++) checked[i] = trail.enabled(ids.get(i));
-        new AlertDialog.Builder(this)
-                .setTitle("Шлейф прогрева: включить для...")
-                .setMessage("Виден только на трёх крупных приборах, если на них выведен выбранный параметр")
-                .setMultiChoiceItems(names.toArray(new String[0]), checked, (d, which, on) -> checked[which] = on)
-                .setPositiveButton("Готово", (d, w) -> {
-                    for (int i = 0; i < checked.length; i++) trail.setEnabled(ids.get(i), checked[i]);
-                    applyTrail();
-                })
-                .setNegativeButton("Отмена", null)
-                .show();
-    }
-
-    /** Форма шлейфа, цвета по стадиям прогрева и интенсивность подсветки. */
-    /**
-     * Форма/цвета/интенсивность шлейфа прогрева. Раньше выбор цвета сохранялся только в локальный
-     * массив и применялся лишь по кнопке «Готово» главного диалога — а кнопка цвета при этом не
-     * показывала, что вообще выбрано, поэтому выглядело так, будто выбор ни на что не влияет.
-     * Теперь всё применяется СРАЗУ (видно на приборах) и подпись кнопки сразу показывает выбранный
-     * цвет; «Отмена» возвращает исходные значения, которые были до открытия диалога.
-     */
-    private void showTrailStyle() {
-        // запоминаем исходное состояние — чтобы «Отмена» действительно отменяла
-        final int origStyle = trail.style();
-        final int[] origColors = {trail.coldColor(), trail.midColor(), trail.readyColor()};
-        final float origIntensity = trail.intensity();
-
-        LinearLayout box = new LinearLayout(this);
-        box.setOrientation(LinearLayout.VERTICAL);
-        int pad = dp(22);
-        box.setPadding(pad, dp(8), pad, 0);
-
-        TextView shapeLabel = new TextView(this);
-        shapeLabel.setText("Форма шлейфа");
-        shapeLabel.setTextColor(MUTED);
-        box.addView(shapeLabel);
-        final android.widget.RadioGroup shapeGroup = new android.widget.RadioGroup(this);
-        shapeGroup.setOrientation(LinearLayout.VERTICAL);
-        String[] shapeNames = {"Рваный, воздушный (A)", "Облако (B)", "Ступеньками (C)"};
-        for (int i = 0; i < shapeNames.length; i++) {
-            android.widget.RadioButton rb = new android.widget.RadioButton(this);
-            rb.setText(shapeNames[i]);
-            rb.setId(i + 1);
-            rb.setTextColor(0xFFE6F0FF);
-            shapeGroup.addView(rb);
-        }
-        shapeGroup.check(trail.style() + 1);
-        shapeGroup.setOnCheckedChangeListener((g, checkedId) -> {
-            trail.setStyle(Math.max(0, checkedId - 1));
-            applyTrail();
-        });
-        box.addView(shapeGroup);
-
-        final String[] colorNames = {"Красный", "Янтарный", "Голубой", "Зелёный", "Белый", "Синий", "Бирюзовый"};
-        final int[] colorValues = {0xFFFF2D2D, 0xFFFF9A1F, 0xFF2DB4FF, 0xFF39E27D, 0xFFE6F0FF, 0xFF2D4FFF, 0xFF2DE0C7};
-        final int[] chosen = {trail.coldColor(), trail.midColor(), trail.readyColor()};
-        String[] stageNames = {"Цвет «холодно»", "Цвет «прогрев»", "Цвет «готово»"};
-        Button[] stageBtn = new Button[3];
-        for (int s = 0; s < 3; s++) {
-            final int stage = s;
-            Button b = flatButton(stageLabel(stageNames[stage], colorNames, colorValues, chosen[stage]));
-            stageBtn[s] = b;
-            b.setOnClickListener(v -> new AlertDialog.Builder(this)
-                    .setTitle(stageNames[stage])
-                    .setItems(colorNames, (d, which) -> {
-                        chosen[stage] = colorValues[which];
-                        b.setText(stageLabel(stageNames[stage], colorNames, colorValues, chosen[stage]));
-                        trail.setColors(chosen[0], chosen[1], chosen[2]);
-                        applyTrail();
-                    })
-                    .show());
-            box.addView(b, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
-        }
-
-        TextView intLabel = new TextView(this);
-        intLabel.setText("Интенсивность подсветки");
-        intLabel.setTextColor(MUTED);
-        intLabel.setPadding(0, dp(10), 0, 0);
-        box.addView(intLabel);
-        final android.widget.SeekBar seek = new android.widget.SeekBar(this);
-        seek.setMax(80);
-        seek.setProgress((int) (trail.intensity() * 80));
-        seek.setOnSeekBarChangeListener(new android.widget.SeekBar.OnSeekBarChangeListener() {
-            @Override
-            public void onProgressChanged(android.widget.SeekBar sb, int progress, boolean fromUser) {
-                trail.setIntensity(Math.max(0.2f, progress / 80f));
-                applyTrail();
-            }
-
-            @Override
-            public void onStartTrackingTouch(android.widget.SeekBar sb) {
-            }
-
-            @Override
-            public void onStopTrackingTouch(android.widget.SeekBar sb) {
-            }
-        });
-        box.addView(seek);
-
-        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
-        scroll.addView(box);
-
-        new AlertDialog.Builder(this)
-                .setTitle("Шлейф прогрева: вид и цвета (изменения видно сразу на приборах)")
-                .setView(scroll)
-                .setPositiveButton("Готово", null)
-                .setNegativeButton("Отмена", (d, w) -> {
-                    // всё уже применялось вживую — при отмене возвращаем как было
-                    trail.setStyle(origStyle);
-                    trail.setColors(origColors[0], origColors[1], origColors[2]);
-                    trail.setIntensity(origIntensity);
-                    applyTrail();
-                })
-                .show();
-    }
-
-    private String stageLabel(String title, String[] names, int[] values, int color) {
-        for (int i = 0; i < values.length; i++) {
-            if (values[i] == color) return title + ": " + names[i];
-        }
-        return title;
     }
 
     private void toggleAutoDtc() {
@@ -1848,7 +1685,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.32, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.33, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2198,7 +2035,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.32")
+                .setTitle("OBD Панель 1.33")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
