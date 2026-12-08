@@ -257,7 +257,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.49, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.50, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -305,6 +305,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         top = new LinearLayout(this);
         top.setOrientation(LinearLayout.HORIZONTAL);
         top.setGravity(Gravity.CENTER_VERTICAL);
+        // слева зарезервировано место под кнопку сворачивания: она лежит поверх панели и всегда
+        // на одном месте, поэтому статус начинается правее её
+        top.setPadding(dp(62), 0, 0, 0);
         status = new TextView(this);
         status.setTextColor(MUTED);
         status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
@@ -390,30 +393,23 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         miniDot.setPadding(dp(8), dp(6), dp(8), dp(6));
         miniDot.setVisibility(View.GONE);
         miniDot.setOnClickListener(v -> onStatusTap());
-        topWrap.addView(miniDot, new FrameLayout.LayoutParams(
+        FrameLayout.LayoutParams dotLp = new FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT,
-                Gravity.TOP | Gravity.START));
+                Gravity.TOP | Gravity.START);
+        // точка статуса — сразу справа от кнопки сворачивания, чтобы они не наезжали друг на друга
+        dotLp.setMargins(dp(62), 0, 0, 0);
+        topWrap.addView(miniDot, dotLp);
         root.addView(topWrap, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
 
-        // ручка сворачивания верхней панели — крупная, чтобы легко попасть пальцем в машине
-        collapseHandle = new TextView(this);
-        collapseHandle.setText("▾");
-        collapseHandle.setTextColor(0xFFE6EDF3);
-        collapseHandle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
-        collapseHandle.setGravity(Gravity.CENTER);
-        collapseHandle.setPadding(0, dp(2), 0, dp(2));
-        // широкая плашка с рамкой: в движении пальцем надо попадать не целясь
-        GradientDrawable chBg = new GradientDrawable();
-        chBg.setColor(0xFF161D24);
-        chBg.setStroke(dp(1), 0xFF3A4249);
-        chBg.setCornerRadius(dp(9));
-        collapseHandle.setBackground(chBg);
+        // Одна кнопка двойного назначения, всегда на одном месте — слева, у зелёного огонька:
+        // нажал — панель свернулась, нажал ещё раз — развернулась. Она лежит НАД панелью
+        // (в topWrap), поэтому не исчезает вместе с ней, когда панель свёрнута. Отдельной строки
+        // под неё больше нет — то место забирают приборы.
+        collapseHandle = smallHandle("▲");
         collapseHandle.setOnClickListener(v -> toggleToolbar());
-        LinearLayout.LayoutParams chLp = new LinearLayout.LayoutParams(dp(210), dp(38));
-        chLp.gravity = Gravity.CENTER_HORIZONTAL;
-        chLp.setMargins(0, -dp(2), 0, 0);
-        root.addView(collapseHandle, chLp);
+        topWrap.addView(collapseHandle, new FrameLayout.LayoutParams(dp(54), dp(32),
+                Gravity.TOP | Gravity.START));
 
         // компактная панель выбора стиля приборов — не диалог, приборы остаются видны выше неё,
         // при нажатии на образец стиль применяется сразу же
@@ -968,10 +964,26 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Сворачивает/разворачивает верхнюю панель кнопок — освобождает место приборам в режиме езды. */
     private void toggleToolbar() {
         boolean expanded = top.getVisibility() == View.VISIBLE;
-        ActLog.tap(expanded ? "стрелка — свернуть верхнюю панель" : "стрелка — открыть верхнюю панель");
+        ActLog.tap(expanded ? "кнопка — свернуть верхнюю панель" : "кнопка — открыть верхнюю панель");
         top.setVisibility(expanded ? View.GONE : View.VISIBLE);
         miniDot.setVisibility(expanded ? View.VISIBLE : View.GONE);
-        collapseHandle.setText(expanded ? "▴" : "▾");
+        // кнопка остаётся на месте, меняется только стрелка: свернуть ▲ / развернуть ▼
+        collapseHandle.setText(expanded ? "▼" : "▲");
+    }
+
+    /** Небольшая кнопка-плашка со стрелкой: свернуть панель или развернуть обратно. */
+    private TextView smallHandle(String glyph) {
+        TextView t = new TextView(this);
+        t.setText(glyph);
+        t.setTextColor(0xFFE6EDF3);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
+        t.setGravity(Gravity.CENTER);
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(0xFF161D24);
+        bg.setStroke(dp(1), 0xFF3A4249);
+        bg.setCornerRadius(dp(8));
+        t.setBackground(bg);
+        return t;
     }
 
     /** Показывает/прячет компактную панель выбора стиля приборов. Приборы остаются видны выше неё. */
@@ -2785,7 +2797,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.49, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.50, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2867,7 +2879,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.49");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.50");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3250,7 +3262,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.49")
+                .setTitle("OBD Панель 1.50")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
