@@ -196,13 +196,25 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private double peakBoostBar = Double.NaN;
     private double peakBoostRpm = Double.NaN;
     private ToneGenerator tone;
+    private int toneVolume = -1;
     private final Handler handler = new Handler(Looper.getMainLooper());
+    /**
+     * Звуковое предупреждение звучит не бесконечно, а примерно 5–6 секунд: семь сигналов по 800 мс.
+     * Дальше остаётся только пульсация прибора, пока показание не вернётся в норму. Если за это
+     * время тапнуть по сработавшему прибору или плитке — звук смолкает сразу, пульсация остаётся.
+     */
+    private static final int ALARM_BEEPS = 7;
+    private int alarmBeepsLeft;
+    private int alarmSoundId = -1;
     private final Runnable beeper = new Runnable() {
         @Override
         public void run() {
-            if (!soundWanted()) return;
-            beep();
-            handler.postDelayed(this, 6000);
+            if (!soundWanted() || alarmBeepsLeft <= 0) return;
+            alarmBeepsLeft--;
+            // громкость берём у того параметра, который сработал
+            beepAt(alarmSoundId >= 0 ? limits.volume(alarmSoundId) : 100);
+            if (alarmBeepsLeft > 0) handler.postDelayed(this, 800);
+            else ActLog.act("звук предупреждения отзвучал (≈6 с), пульсация продолжается");
         }
     };
 
@@ -231,7 +243,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.39, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.40, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -1355,10 +1367,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final NeedleGauge v = dial[slot];
         final float[] start = new float[2];
         final boolean[] dragging = {false};
+        final boolean[] menuShown = {false};
         final int slop = (int) (android.view.ViewConfiguration.get(this).getScaledTouchSlop() * 1.5f);
         final int longPressMs = android.view.ViewConfiguration.getLongPressTimeout();
         final Runnable longPress = () -> {
-            if (!dragging[0]) slotMenu(slot);
+            if (!dragging[0]) {
+                menuShown[0] = true;
+                slotMenu(slot);
+            }
         };
         v.setOnTouchListener((view, ev) -> {
             switch (ev.getActionMasked()) {
@@ -1366,6 +1382,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     start[0] = ev.getRawX();
                     start[1] = ev.getRawY();
                     dragging[0] = false;
+                    menuShown[0] = false;
                     view.removeCallbacks(longPress);
                     view.postDelayed(longPress, longPressMs);
                     break;
@@ -1391,6 +1408,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                         int target = nearestDialSlot(slot, ev.getRawX(), ev.getRawY());
                         if (target != slot) swapDials(slot, target);
                         else toast("Недостаточно сдвинули — ничего не поменял");
+                    } else if (!menuShown[0] && ev.getActionMasked() == android.view.MotionEvent.ACTION_UP) {
+                        // короткий тап по сработавшему прибору — заглушить звук, пульсацию оставить
+                        silenceAlarm(dialId[slot]);
                     }
                     dragging[0] = false;
                     break;
@@ -1435,10 +1455,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final View v = t.box;
         final float[] start = new float[2];
         final boolean[] dragging = {false};
+        final boolean[] menuShown = {false};
         final int slop = (int) (android.view.ViewConfiguration.get(this).getScaledTouchSlop() * 1.5f);
         final int longPressMs = android.view.ViewConfiguration.getLongPressTimeout();
         final Runnable longPress = () -> {
-            if (!dragging[0]) tileMenu(tileId);
+            if (!dragging[0]) {
+                menuShown[0] = true;
+                tileMenu(tileId);
+            }
         };
         v.setOnTouchListener((view, ev) -> {
             switch (ev.getActionMasked()) {
@@ -1446,6 +1470,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     start[0] = ev.getRawX();
                     start[1] = ev.getRawY();
                     dragging[0] = false;
+                    menuShown[0] = false;
                     view.removeCallbacks(longPress);
                     view.postDelayed(longPress, longPressMs);
                     break;
@@ -1469,6 +1494,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     if (dragging[0]) {
                         view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
                         swapTileAt(tileId, ev.getRawX(), ev.getRawY());
+                    } else if (!menuShown[0] && ev.getActionMasked() == android.view.MotionEvent.ACTION_UP) {
+                        silenceAlarm(tileId);
                     }
                     dragging[0] = false;
                     break;
@@ -2019,7 +2046,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             // расход «сейчас» меняет единицы на ходу, а передача — не величина: порогов у них нет
             if (id != Ids.FUEL_NOW && id != Ids.GEAR) {
                 int change = limits.update(id, value);
-                if (change != 0) refreshAlarms(change > 0 && limits.sound(id));
+                if (change != 0) refreshAlarms(change > 0 && limits.sound(id), id);
                 else if (limits.isActive(id)) updateBanner();
             }
             show(id, value, unitHint);
@@ -2032,6 +2059,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         for (int i = 0; i < dial.length; i++) {
             if (dialId[i] != id) continue;
             dial[i].setValue((float) value);
+            dial[i].setAlarmPulse(limits.pulse(id));
             dial[i].setAlarm(alarm);
         }
         for (int i = 0; i < gapIds.length; i++) {
@@ -2047,6 +2075,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             t.alarm = alarm;
             t.value.setTextColor(alarm ? 0xFFFF3B30 : 0xFFFFFFFF);
             t.box.setBackground(alarm ? alarmBackground() : tileBackground());
+            if (alarm && limits.pulse(id)) {
+                handler.removeCallbacks(alarmPulseTick);
+                handler.post(alarmPulseTick);
+            } else if (!alarm) {
+                // возвращаем обычную подсветку цифр цветом подсветки приборов
+                t.value.setShadowLayer(dp(9), 0, 0, (NeedleGauge.accent & 0x00FFFFFF) | 0xB0000000);
+            }
         }
     }
 
@@ -2082,13 +2117,45 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         return false;
     }
 
+    /**
+     * Сигнал заданной громкости. Громкость задаётся при создании ToneGenerator, поэтому при её
+     * изменении (в том числе кнопкой «Прослушать») генератор пересоздаём.
+     */
+    /** Сигнал о появлении кодов неисправностей — он не привязан к порогам, звучит в полную громкость. */
     private void beep() {
+        beepAt(100);
+    }
+
+    private void beepAt(int volume) {
         try {
-            if (tone == null) tone = new ToneGenerator(AudioManager.STREAM_MUSIC, 100);
+            if (tone == null || toneVolume != volume) {
+                if (tone != null) tone.release();
+                tone = new ToneGenerator(AudioManager.STREAM_MUSIC, Math.max(1, Math.min(100, volume)));
+                toneVolume = volume;
+            }
             tone.startTone(ToneGenerator.TONE_CDMA_ABBR_ALERT, 700);
-        } catch (Exception ignored) {
+        } catch (Exception e) {
             // на некоторых магнитолах генератор тонов недоступен — остаётся предупреждение на экране
+            tone = null;
+            toneVolume = -1;
+            ActLog.err("звуковой сигнал", e);
         }
+    }
+
+    /**
+     * Тап по сработавшему прибору или плитке: глушим только текущий звук. Пульсация остаётся,
+     * пока показание за порогом, а следующее новое срабатывание снова прозвучит.
+     */
+    private void silenceAlarm(int id) {
+        if (alarmBeepsLeft <= 0) return;
+        alarmBeepsLeft = 0;
+        handler.removeCallbacks(beeper);
+        try {
+            if (tone != null) tone.stopTone();
+        } catch (Exception ignored) {
+        }
+        ActLog.tap("тап по сработавшему «" + Params.get(id).name + "» — звук заглушён, пульсация осталась");
+        toast("Звук выключен. Предупреждение останется, пока показание не придёт в норму");
     }
 
     private void updateBanner() {
@@ -2113,31 +2180,68 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
     }
 
-    /** Пересобирает полосу предупреждения и звук; beepNow — только что сработал порог со звуком. */
     private void refreshAlarms(boolean beepNow) {
+        refreshAlarms(beepNow, -1);
+    }
+
+    /**
+     * Пересобирает полосу предупреждения и звук; beepNow — только что сработал порог со звуком,
+     * soundId — какой именно параметр сработал (у каждого своя громкость).
+     */
+    private void refreshAlarms(boolean beepNow, int soundId) {
         updateBanner();
         if (!limits.anyActive()) {
             muted = false;
+            alarmBeepsLeft = 0;
             handler.removeCallbacks(beeper);
+            handler.removeCallbacks(alarmPulseTick);
             return;
         }
         if (beepNow && !muted) {
+            alarmSoundId = soundId;
+            alarmBeepsLeft = ALARM_BEEPS;
+            ActLog.state("тревога «" + (soundId >= 0 ? Params.get(soundId).name : "?")
+                    + "»: звук на ≈6 с, громкость "
+                    + (soundId >= 0 ? limits.volume(soundId) : 100) + "%");
             handler.removeCallbacks(beeper);
-            beep();
-            handler.postDelayed(beeper, 6000);
+            handler.post(beeper);
         }
     }
+
+    /**
+     * Пульсация плиток: приборы «дышат» сами, а плитки — обычные TextView, поэтому их подсветку
+     * двигает один общий тик. Он сам останавливается, когда пульсировать уже нечему,
+     * чтобы не грузить магнитолу впустую.
+     */
+    private final Runnable alarmPulseTick = new Runnable() {
+        @Override
+        public void run() {
+            boolean any = false;
+            float k = 0.5f + 0.5f * (float) Math.sin(System.currentTimeMillis() / 150.0);
+            for (Map.Entry<Integer, Tile> e : tiles.entrySet()) {
+                Tile t = e.getValue();
+                if (t == null || !t.alarm || !limits.pulse(e.getKey())) continue;
+                any = true;
+                t.value.setShadowLayer(dp(6) + dp(9) * k, 0, 0,
+                        0xFFFF3B30 & 0x00FFFFFF | ((70 + (int) (185 * k)) << 24));
+            }
+            if (any) handler.postDelayed(this, 60);
+        }
+    };
 
     /** После изменения порогов: красные зоны приборов и состояние тревог пересчитываются. */
     private void limitsChanged() {
         for (int i = 0; i < dial.length; i++) {
             dial[i].setWarn(zoneOf(Params.get(dialId[i])));
+            dial[i].setAlarmPulse(limits.pulse(dialId[i]));
             dial[i].setAlarm(false);
         }
         bindGraphs();
+        handler.removeCallbacks(alarmPulseTick);
         for (Tile t : tiles.values()) {
             t.alarm = false;
             t.value.setTextColor(0xFFFFFFFF);
+            t.value.setShadowLayer(dp(9), 0, 0, (NeedleGauge.accent & 0x00FFFFFF) | 0xB0000000);
             t.box.setBackground(tileBackground());
         }
         refreshAlarms(false);
@@ -2154,8 +2258,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         box.setOrientation(LinearLayout.VERTICAL);
         box.setPadding(dp(22), dp(8), dp(22), 0);
         TextView hint = new TextView(this);
-        hint.setText("Когда показание дойдёт до границы, прибор покраснеет, сверху появится предупреждение "
-                + "и прозвучит сигнал. Пустое поле — граница выключена."
+        hint.setText("Когда показание дойдёт до границы, прибор покраснеет и начнёт пульсировать, "
+                + "сверху появится предупреждение и прозвучит сигнал на ≈6 секунд. Тап по сработавшему "
+                + "прибору глушит звук, пульсация остаётся, пока показание не вернётся в норму. "
+                + "Пустое поле — граница выключена."
                 + (m[2].toString().isEmpty() ? "" : "\nЕдиницы: " + m[2]));
         box.addView(hint);
         final EditText hi = new EditText(this);
@@ -2169,23 +2275,113 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         lo.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL | InputType.TYPE_NUMBER_FLAG_SIGNED);
         if (!Float.isNaN(l0)) lo.setText(num(l0, 0));
         box.addView(lo);
+        // ---- блок предупреждения: звук с громкостью и прослушиванием, отдельно пульсация ----
+        View sep = new View(this);
+        sep.setBackgroundColor(0xFF2A323A);
+        LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, dp(1));
+        sl.setMargins(0, dp(14), 0, dp(8));
+        box.addView(sep, sl);
+
         final CheckBox snd = new CheckBox(this);
-        snd.setText("Звуковой сигнал");
+        snd.setText("🔊  Звук предупреждения");
         snd.setChecked(limits.sound(id));
         box.addView(snd);
+
+        final TextView volLabel = new TextView(this);
+        volLabel.setTextColor(0xFF8C959D);
+        volLabel.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        volLabel.setPadding(dp(34), dp(6), 0, 0);
+        box.addView(volLabel);
+
+        LinearLayout volRow = new LinearLayout(this);
+        volRow.setOrientation(LinearLayout.HORIZONTAL);
+        volRow.setGravity(Gravity.CENTER_VERTICAL);
+        volRow.setPadding(dp(30), 0, 0, 0);
+        final SeekBar vol = new SeekBar(this);
+        vol.setMax(100);
+        vol.setProgress(limits.volume(id));
+        volRow.addView(vol, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        final TextView listen = new TextView(this);
+        listen.setText("▶  Прослушать");
+        listen.setTextColor(0xFFE6ECF2);
+        listen.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        listen.setPadding(dp(12), dp(8), dp(12), dp(8));
+        GradientDrawable lbg = new GradientDrawable();
+        lbg.setColor(0xFF1A2027);
+        lbg.setStroke(dp(1), 0xFF3A4249);
+        lbg.setCornerRadius(dp(8));
+        listen.setBackground(lbg);
+        volRow.addView(listen, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        box.addView(volRow);
+
+        volLabel.setText("Громкость: " + vol.getProgress() + "%");
+        vol.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
+            @Override
+            public void onProgressChanged(SeekBar sb, int progress, boolean fromUser) {
+                volLabel.setText("Громкость: " + Math.max(1, progress) + "%");
+            }
+
+            @Override
+            public void onStartTrackingTouch(SeekBar sb) {
+            }
+
+            @Override
+            public void onStopTrackingTouch(SeekBar sb) {
+                // сразу даём послушать, что получилось, — не надо отдельно тянуться к кнопке
+                beepAt(Math.max(1, sb.getProgress()));
+            }
+        });
+        listen.setOnClickListener(v -> {
+            ActLog.tap("прослушать сигнал «" + m[1] + "» на " + Math.max(1, vol.getProgress()) + "%");
+            beepAt(Math.max(1, vol.getProgress()));
+        });
+        // ползунок и прослушивание имеют смысл только при включённом звуке
+        final Runnable syncSound = () -> {
+            boolean on = snd.isChecked();
+            vol.setEnabled(on);
+            listen.setEnabled(on);
+            listen.setAlpha(on ? 1f : 0.4f);
+            volLabel.setAlpha(on ? 1f : 0.4f);
+        };
+        syncSound.run();
+        snd.setOnCheckedChangeListener((b, on) -> syncSound.run());
+
+        final CheckBox pls = new CheckBox(this);
+        pls.setText("💡  Подсветка с пульсацией прибора");
+        pls.setChecked(limits.pulse(id));
+        LinearLayout.LayoutParams pl = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        pl.setMargins(0, dp(6), 0, 0);
+        box.addView(pls, pl);
+        TextView plsHint = new TextView(this);
+        plsHint.setText("Прибор мигает красным ободком, пока показание за порогом — "
+                + "видно боковым зрением, какой именно параметр сработал.");
+        plsHint.setTextColor(0xFF7C8894);
+        plsHint.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
+        plsHint.setPadding(dp(34), 0, 0, dp(4));
+        box.addView(plsHint);
+
+        android.widget.ScrollView boxScroll = new android.widget.ScrollView(this);
+        boxScroll.addView(box);
         new AlertDialog.Builder(this)
-                .setTitle("Критическое значение: " + m[1])
-                .setView(box)
+                .setTitle("Предупреждение: " + m[1])
+                .setView(boxScroll)
                 .setPositiveButton("Сохранить", (d, w) -> {
                     float h = parse(hi.getText().toString()), l = parse(lo.getText().toString());
                     if (!Float.isNaN(h) && !Float.isNaN(l) && l >= h) {
                         toast("Нижняя граница должна быть меньше верхней — не сохранено");
                         return;
                     }
-                    ActLog.set("порог «" + m[1] + "»",
-                            "ниже " + limits.lo(id) + " / выше " + limits.hi(id),
-                            "ниже " + l + " / выше " + h + (snd.isChecked() ? ", со звуком" : ", без звука"));
-                    limits.set(id, h, l, snd.isChecked());
+                    ActLog.set("предупреждение «" + m[1] + "»",
+                            "ниже " + limits.lo(id) + " / выше " + limits.hi(id)
+                                    + ", звук " + limits.sound(id) + " (" + limits.volume(id) + "%)"
+                                    + ", пульсация " + limits.pulse(id),
+                            "ниже " + l + " / выше " + h
+                                    + ", звук " + snd.isChecked() + " (" + Math.max(1, vol.getProgress()) + "%)"
+                                    + ", пульсация " + pls.isChecked());
+                    limits.set(id, h, l, snd.isChecked(), pls.isChecked(), Math.max(1, vol.getProgress()));
                     limitsChanged();
                 })
                 .setNeutralButton("По умолчанию", (d, w) -> {
@@ -2220,7 +2416,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             String state;
             if (Float.isNaN(h) && Float.isNaN(l)) state = "не задано";
             else state = (Float.isNaN(l) ? "" : "ниже " + num(l, 0) + "  ") + (Float.isNaN(h) ? "" : "выше " + num(h, 0))
-                    + (m[2].toString().isEmpty() ? "" : " " + m[2]) + (limits.sound(id) ? "  · звук" : "");
+                    + (m[2].toString().isEmpty() ? "" : " " + m[2])
+                    + (limits.sound(id) ? "  · 🔊 " + limits.volume(id) + "%" : "  · без звука")
+                    + (limits.pulse(id) ? "  · пульсация" : "");
             ids.add(id);
             rows.add(m[1] + "\n" + state.trim());
         }
@@ -2338,7 +2536,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.39, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.40, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2396,7 +2594,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.39");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.40");
                     logSettingsSnapshot("настройки после очистки журнала");
                     toast("Журнал действий очищен");
                 })
@@ -2778,7 +2976,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.39")
+                .setTitle("OBD Панель 1.40")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"

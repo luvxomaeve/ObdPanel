@@ -17,14 +17,14 @@ public class Limits {
         void remove(String key);
     }
 
-    /** Заводские пороги: {id, верхний, нижний, звук}; NaN — порога нет. */
+    /** Заводские пороги: {id, верхний, нижний, звук, пульсация}; NaN — порога нет. */
     private static final float[][] DEFAULTS = {
-            {Ids.COOLANT, 105f, Float.NaN, 1},
-            {Ids.ATF, 120f, Float.NaN, 1},
-            {Ids.VOLTAGE, 15.2f, 11.8f, 1},
-            {Ids.OIL_TEMP, 130f, Float.NaN, 1},
-            {Ids.RPM, 6500f, Float.NaN, 0},
-            {Ids.KNOCK, Float.NaN, -4f, 0},
+            {Ids.COOLANT, 105f, Float.NaN, 1, 1},
+            {Ids.ATF, 120f, Float.NaN, 1, 1},
+            {Ids.VOLTAGE, 15.2f, 11.8f, 1, 1},
+            {Ids.OIL_TEMP, 130f, Float.NaN, 1, 1},
+            {Ids.RPM, 6500f, Float.NaN, 0, 1},
+            {Ids.KNOCK, Float.NaN, -4f, 0, 1},
     };
 
     private final Store store;
@@ -36,7 +36,9 @@ public class Limits {
 
     private static float def(int id, int column) {
         for (float[] d : DEFAULTS) if ((int) d[0] == id) return d[column];
-        return column == 3 ? 1 : Float.NaN;
+        // у параметра нет заводского порога: звук и пульсация всё равно считаются включёнными,
+        // чтобы заданный вручную порог сразу было и слышно, и видно
+        return column >= 3 ? 1 : Float.NaN;
     }
 
     private float read(String key, float fallback) {
@@ -65,10 +67,32 @@ public class Limits {
         return s == null ? def(id, 3) != 0 : s.equals("1");
     }
 
-    public void set(int id, float hi, float lo, boolean sound) {
+    /** Подсвечивать прибор пульсацией, пока показание за порогом. */
+    public boolean pulse(int id) {
+        String s = store.get("pls_" + id);
+        return s == null ? def(id, 4) != 0 : s.equals("1");
+    }
+
+    /**
+     * Громкость сигнала этого параметра, 1–100. Своя у каждого параметра: на одном предупреждение
+     * нужно громкое (наддув), на другом достаточно тихого (напряжение).
+     */
+    public int volume(int id) {
+        String s = store.get("vol_" + id);
+        if (s == null) return 100;
+        try {
+            return Math.max(1, Math.min(100, Integer.parseInt(s)));
+        } catch (NumberFormatException e) {
+            return 100;
+        }
+    }
+
+    public void set(int id, float hi, float lo, boolean sound, boolean pulse, int volume) {
         store.put("hi_" + id, Float.isNaN(hi) ? "" : String.valueOf(hi));
         store.put("lo_" + id, Float.isNaN(lo) ? "" : String.valueOf(lo));
         store.put("snd_" + id, sound ? "1" : "0");
+        store.put("pls_" + id, pulse ? "1" : "0");
+        store.put("vol_" + id, String.valueOf(Math.max(1, Math.min(100, volume))));
         active.remove(id);
     }
 
@@ -76,6 +100,8 @@ public class Limits {
         store.remove("hi_" + id);
         store.remove("lo_" + id);
         store.remove("snd_" + id);
+        store.remove("pls_" + id);
+        store.remove("vol_" + id);
         active.remove(id);
     }
 

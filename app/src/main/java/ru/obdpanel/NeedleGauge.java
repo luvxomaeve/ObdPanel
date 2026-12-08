@@ -74,6 +74,7 @@ public class NeedleGauge extends View {
     private float target = Float.NaN, shown = Float.NaN, trail = Float.NaN;
     private long lastFrameAtNs;
     private boolean alarm;
+    private boolean alarmPulse = true;
 
     // удержание пика на цифровом табло (стрелка при этом продолжает жить по реальному значению)
     private boolean peakHoldEnabled;
@@ -132,6 +133,16 @@ public class NeedleGauge extends View {
     public void setAlarm(boolean on) {
         if (alarm == on) return;
         alarm = on;
+        invalidate();
+    }
+
+    /**
+     * Разрешена ли пульсация подсветки при тревоге (отдельная галочка в настройке порога).
+     * Выключена — прибор просто краснеет, без «вздохов».
+     */
+    public void setAlarmPulse(boolean on) {
+        if (alarmPulse == on) return;
+        alarmPulse = on;
         invalidate();
     }
 
@@ -449,10 +460,13 @@ public class NeedleGauge extends View {
         int live = hot ? RED : acc;
         float rs = r * 0.80f;
 
-        // тревога: пульсирующее красное кольцо по краю циферблата
-        if (alarm) {
-            float k = 0.5f + 0.5f * (float) Math.sin(System.currentTimeMillis() / 140.0);
-            stroke(r * 0.10f, alpha(RED, 40 + (int) (70 * k)), Paint.Cap.BUTT);
+        // тревога: пульсирующее красное кольцо по краю циферблата. Внешний «вздох» за ободком нужен,
+        // чтобы в движении было видно боковым зрением, КАКОЙ из приборов сработал, не вглядываясь в цифры.
+        if (alarm && alarmPulse) {
+            float k = 0.5f + 0.5f * (float) Math.sin(System.currentTimeMillis() / 150.0);
+            stroke(r * 0.085f, alpha(RED, 10 + (int) (55 * k)), Paint.Cap.BUTT);
+            canvas.drawCircle(cx, cy, r * 0.955f, p);
+            stroke(r * 0.10f, alpha(RED, 40 + (int) (80 * k)), Paint.Cap.BUTT);
             canvas.drawCircle(cx, cy, r * 0.84f, p);
             stroke(r * 0.03f, alpha(RED, 120 + (int) (135 * k)), Paint.Cap.BUTT);
             canvas.drawCircle(cx, cy, r * 0.885f, p);
