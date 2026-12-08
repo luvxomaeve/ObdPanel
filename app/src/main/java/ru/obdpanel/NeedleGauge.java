@@ -72,8 +72,6 @@ public class NeedleGauge extends View {
     private float heldPeak = Float.NaN;
     private long heldPeakAtNs;
     private static final long PEAK_HOLD_NS = 5_000_000_000L;
-    private boolean zoneMode;
-    private float zoneCold = Float.NaN;
     private Bitmap cache;
     private int cacheAccent;
     private int cacheTheme = -1;
@@ -119,19 +117,6 @@ public class NeedleGauge extends View {
         if (this.warn == warn) return;
         this.warn = warn;
         cache = null;
-        invalidate();
-    }
-
-    /**
-     * Цветовые зоны (как на приборах тюнинга): синий, пока значение ниже {@code cold}
-     * (мотор/жидкость не прогрелись), зелёный — рабочий диапазон, жёлтый — близко
-     * к критическому значению, красный — за ним. Если выключено, используется единый
-     * цвет подсветки {@link #accent}.
-     */
-    public void setZoneMode(boolean on, float cold) {
-        if (zoneMode == on && zoneCold == cold) return;
-        zoneMode = on;
-        zoneCold = cold;
         invalidate();
     }
 
@@ -437,15 +422,7 @@ public class NeedleGauge extends View {
 
         boolean has = !Float.isNaN(target);
         boolean hot = has && (target >= warn || alarm);
-        int live;
-        if (zoneMode && has) {
-            if (!Float.isNaN(zoneCold) && target < zoneCold) live = BLUE;
-            else if (hot) live = RED;
-            else if (warn < Float.MAX_VALUE && target >= warn - (max - min) * 0.10f) live = YELLOW;
-            else live = acc;
-        } else {
-            live = hot ? RED : acc;
-        }
+        int live = hot ? RED : acc;
         float rs = r * 0.80f;
 
         // тревога: пульсирующее красное кольцо по краю циферблата

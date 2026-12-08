@@ -182,7 +182,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     // ---------- пик наддува (значение + обороты в момент пика) ----------
     private double peakBoostBar = Double.NaN;
     private double peakBoostRpm = Double.NaN;
-    private boolean zoneColoring;
     private ToneGenerator tone;
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final Runnable beeper = new Runnable() {
@@ -230,7 +229,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             }
         });
         profiles = Profiles.parse(prefs.getString("profiles", null));
-        zoneColoring = prefs.getBoolean("zone_colors", true);
         String gapSaved = prefs.getString("gap_ids", null);
         if (gapSaved != null) {
             try {
@@ -498,9 +496,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
         moreRow(box, pw, () -> NeedleGauge.outerGlow
                 ? "Подсветка вокруг прибора: включена" : "Подсветка вокруг прибора: выключена", true, this::toggleOuterGlow);
-        moreRow(box, pw, () -> zoneColoring
-                ? "Цветовые зоны (холодно/норма/крит.): включено" : "Цветовые зоны (холодно/норма/крит.): выключено",
-                true, this::toggleZoneColoring);
         moreRow(box, pw, "Сохранить журнал обмена", false, this::saveLog);
         moreRow(box, pw, "Сохранить запись параметров", false, this::saveRecording);
         moreRow(box, pw, () -> prefs.getString("log_tree_uri", null) != null
@@ -892,7 +887,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             dialId[i] = d[i];
             Params.P q = Params.get(d[i]);
             dial[i].configure(q.dial, q.unit, q.min, q.max, q.major, q.minor, q.div, q.labelDec, q.dec, zoneOf(q));
-            dial[i].setZoneMode(zoneColoring, q.cold);
             // удержание пика на цифровом табло — только там, где сейчас показан наддув
             dial[i].setPeakHold(q.id == Ids.BOOST);
         }
@@ -1275,16 +1269,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs.edit().putBoolean("outer_glow", NeedleGauge.outerGlow).apply();
         for (NeedleGauge g : dial) g.invalidate();
         toast(NeedleGauge.outerGlow ? "Подсветка вокруг прибора включена" : "Подсветка вокруг прибора выключена");
-    }
-
-    private void toggleZoneColoring() {
-        zoneColoring = !zoneColoring;
-        prefs.edit().putBoolean("zone_colors", zoneColoring).apply();
-        for (int i = 0; i < dial.length; i++) {
-            dial[i].setZoneMode(zoneColoring, Params.get(dialId[i]).cold);
-            dial[i].invalidate();
-        }
-        toast(zoneColoring ? "Цветовые зоны включены" : "Цветовые зоны выключены");
     }
 
     private void toggleAutoDtc() {
@@ -1989,7 +1973,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.35, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.36, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2339,7 +2323,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.35")
+                .setTitle("OBD Панель 1.36")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
