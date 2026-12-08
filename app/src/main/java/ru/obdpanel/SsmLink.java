@@ -83,10 +83,34 @@ public class SsmLink implements CarLink {
     private int tcuMisses;
     private String romId = "";
 
+    /**
+     * Хранилище атмосферного давления между запусками. Атмосферу можно измерить только при
+     * неработающем двигателе (тогда во впуске стоит ровно атмосфера), а приложение чаще запускают
+     * на заведённой машине — поэтому запомненное значение надо сохранять, иначе каждый раз берётся
+     * 101,3 кПа и весь наддув уезжает на разницу с реальной погодой.
+     */
+    public interface Baro {
+        /** Сохранённое давление в кПа или NaN, если ещё не измеряли. */
+        double get();
+
+        void put(double kpa);
+    }
+
+    private final Baro baroStore;
+
     public SsmLink(PortOpener opener, DtcSource dtcSource, TraceLog log) {
+        this(opener, dtcSource, log, null);
+    }
+
+    public SsmLink(PortOpener opener, DtcSource dtcSource, TraceLog log, Baro baroStore) {
         this.opener = opener;
         this.dtcSource = dtcSource;
         this.log = log;
+        this.baroStore = baroStore;
+        if (baroStore != null) {
+            double saved = baroStore.get();
+            if (saved >= BARO_MIN_KPA && saved <= BARO_MAX_KPA) learnedBaroKpa = saved;
+        }
     }
 
     @Override
@@ -266,7 +290,14 @@ public class SsmLink implements CarLink {
         // атмосфера) и в крайнем случае взять 101,3 кПа.
         if (mapKpa != null && rpm >= 0 && rpm < 100
                 && mapKpa >= BARO_MIN_KPA && mapKpa <= BARO_MAX_KPA) {
+            boolean changed = Double.isNaN(learnedBaroKpa) || Math.abs(learnedBaroKpa - mapKpa) >= 0.5;
             learnedBaroKpa = mapKpa;
+            // сохраняем, чтобы следующий запуск на заведённой машине не скатился к 101,3 кПа
+            if (changed && baroStore != null) {
+                baroStore.put(mapKpa);
+                ActLog.add(String.format(java.util.Locale.US,
+                        "АТМОСФЕРА измерена при неработающем двигателе: %.0f кПа (запомнена)", mapKpa));
+            }
         }
         double atmKpa = Double.NaN;
         String baroFrom = "регистр";

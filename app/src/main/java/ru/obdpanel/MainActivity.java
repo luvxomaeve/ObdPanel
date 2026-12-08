@@ -244,7 +244,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.46, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.47, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -2039,7 +2039,17 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         String mode = prefs.getString("mode", "");
         if (mode.equals("usb")) {
             final Context app = getApplicationContext();
-            list.add(new SsmLink(() -> UsbCdcPort.open(app), new DtcTable(app), LOG));
+            list.add(new SsmLink(() -> UsbCdcPort.open(app), new DtcTable(app), LOG, new SsmLink.Baro() {
+                @Override
+                public double get() {
+                    return prefs.getFloat("baro_kpa", Float.NaN);
+                }
+
+                @Override
+                public void put(double kpa) {
+                    prefs.edit().putFloat("baro_kpa", (float) kpa).apply();
+                }
+            }));
         } else if (mode.equals("demo")) {
             list.add(new ElmLink(new DemoTransport()));
         } else if (mode.equals("wifi")) {
@@ -2632,19 +2642,44 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * на флешке выбрана — копия обновляется при запуске, раз в минуту и при уходе с экрана.
      * Так файл можно просто забрать с флешки, ничего не нажимая в приложении.
      */
+    /**
+     * Сколько символов журнала уже лежит в копии на флешке. Копия ДОПИСЫВАЕТСЯ, а не
+     * перезаписывается целиком: при перезаписи файл сначала обнуляется, и если именно в этот момент
+     * вытащить флешку или скопировать файл, он окажется пустым (так и получилось на тесте).
+     * При дописывании файл только растёт, поэтому читающий всегда видит целый журнал.
+     */
+    private int mirroredChars = -1;
+
     private void mirrorActLog() {
         if (prefs.getString("log_tree_uri", null) == null) return;
         try {
-            byte[] bytes = ActLog.readAll().getBytes("UTF-8");
+            String all = ActLog.readAll();
             Uri doc = findInLogFolder(ActLog.FILE_NAME);
             if (doc == null) {
-                writeToLogFolder(ActLog.FILE_NAME, "text/plain", bytes);
+                writeToLogFolder(ActLog.FILE_NAME, "text/plain", all.getBytes("UTF-8"));
+                mirroredChars = all.length();
                 return;
             }
-            try (OutputStream os = getContentResolver().openOutputStream(doc, "wt")) {
-                if (os != null) os.write(bytes);
+            // журнал обрезали по размеру или очистили — тогда переписываем целиком
+            if (mirroredChars < 0 || all.length() < mirroredChars) {
+                try (OutputStream os = getContentResolver().openOutputStream(doc, "wt")) {
+                    if (os == null) return;
+                    os.write(all.getBytes("UTF-8"));
+                }
+                mirroredChars = all.length();
+                return;
             }
+            if (all.length() == mirroredChars) return;
+            String delta = all.substring(mirroredChars);
+            try (OutputStream os = getContentResolver().openOutputStream(doc, "wa")) {
+                if (os == null) return;
+                os.write(delta.getBytes("UTF-8"));
+            }
+            mirroredChars = all.length();
         } catch (Exception e) {
+            // провайдер папки может не поддерживать дописывание — тогда со следующего раза
+            // пойдём по ветке полной перезаписи
+            mirroredChars = -1;
             ActLog.err("копия журнала на флешку", e);
         }
     }
@@ -2678,7 +2713,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.46, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.47, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2760,7 +2795,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.46");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.47");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3143,7 +3178,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.46")
+                .setTitle("OBD Панель 1.47")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
