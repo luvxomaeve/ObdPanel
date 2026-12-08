@@ -42,6 +42,11 @@ public class SsmLink implements CarLink {
             TIMING, KNOCK, INJ_PW};
     /** Поправочный множитель для наддува — см. комментарий у места применения в poll(). */
     private static final double BOOST_SCALE = 2.0;
+    /** Ниже этого наддув не показываем — см. комментарий у места применения в poll(). */
+    private static final double BOOST_VACUUM_FLOOR = -0.6;
+    /** Временное: пишем сырые байты MAP/ATM/BOOST и посчитанное давление в журнал на каждый опрос —
+     * чтобы подобрать правильную формулу калибровки датчика наддува. Потом убрать (см. задачу). */
+    private static final boolean LOG_BOOST_RAW = true;
     private static final int[] SLOW_ALL = {COOLANT, INTAKE, BATTERY, AF_CORR, AF_LEARN, AF_SENSOR};
 
     private final PortOpener opener;
@@ -233,12 +238,31 @@ public class SsmLink implements CarLink {
         if (v.containsKey(INJ_PW) && rpm >= 0) sink.value(Ids.INJ_DUTY, v.get(INJ_PW) * 0.256 * rpm / 1200.0);
         // Та же поправка ×2, что и для наддува ниже — регистр MAP тот же самый, значит и масштаб тот же.
         if (v.containsKey(MAP)) sink.value(Ids.MAP, v.get(MAP) * BOOST_SCALE);
-        // Коррекция ×2 (BOOST_SCALE): по факту регистры MAP/ATM/BOOST приходят с разрешением ~2 кПа на
-        // единицу байта, а не 1 кПа — без этой поправки наддув показывало ровно в 2 раза меньше реального
-        // (подтверждено сравнением с показаниями штатного/физического бустметра в машине). Если после
-        // обновления расхождение с реальным давлением останется — множитель можно будет уточнить.
-        if (v.containsKey(MAP) && v.containsKey(ATM)) sink.value(Ids.BOOST, (v.get(MAP) - v.get(ATM)) * BOOST_SCALE / 100.0);
-        else if (v.containsKey(BOOST)) sink.value(Ids.BOOST, (v.get(BOOST) - 128) * BOOST_SCALE / 100.0);
+        // Коррекция ×2 (BOOST_SCALE) подтверждена сравнением с физическим бустметром на ПОЛОЖИТЕЛЬНОМ
+        // наддуве (под нагрузкой) — там регистры MAP/ATM, похоже, идут с разрешением ~2 кПа на байт.
+        // Но на разрежении (холостой ход) эта же формула даёт физически невозможные значения глубже
+        // -1 бар (абсолютный вакуум ограничивает разрежение ровно -1 баром от атмосферы), хотя реальное
+        // разрежение на холостых — 0,4-0,5 бар. Похоже, регистр ATM откалиброван иначе, чем MAP, и
+        // единый множитель ×2 для (MAP-ATM) на разрежении не работает. Пока нет точной формулы для ATM
+        // отдельно — ограничиваем снизу разумным для этого мотора значением, чтобы не показывать
+        // нереалистичный глубокий вакуум; положительный наддув это ограничение не затрагивает.
+        if (v.containsKey(MAP) && v.containsKey(ATM)) {
+            double boost = (v.get(MAP) - v.get(ATM)) * BOOST_SCALE / 100.0;
+            sink.value(Ids.BOOST, Math.max(boost, BOOST_VACUUM_FLOOR));
+            if (LOG_BOOST_RAW) {
+                log.add(String.format(java.util.Locale.US,
+                        "НАДДУВ: об=%.0f map=%d атм=%d до_огр=%.3f после_огр=%.3f",
+                        rpm, v.get(MAP), v.get(ATM), boost, Math.max(boost, BOOST_VACUUM_FLOOR)));
+            }
+        } else if (v.containsKey(BOOST)) {
+            double boost = (v.get(BOOST) - 128) * BOOST_SCALE / 100.0;
+            sink.value(Ids.BOOST, Math.max(boost, BOOST_VACUUM_FLOOR));
+            if (LOG_BOOST_RAW) {
+                log.add(String.format(java.util.Locale.US,
+                        "НАДДУВ: об=%.0f рег=%d до_огр=%.3f после_огр=%.3f",
+                        rpm, v.get(BOOST), boost, Math.max(boost, BOOST_VACUUM_FLOOR)));
+            }
+        }
 
         if (slowToo) {
             if (slow.length > 0) {
