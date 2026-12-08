@@ -28,4 +28,5 @@ public final class Ids {
     public static final int KNOCK = 1006;      // коррекция угла по детонации, °
     public static final int AFR = 1007;        // состав смеси
     public static final int INJ_DUTY = 1008;   // загрузка форсунок, %
+    public static final int PEAK_BOOST = 1009; // пик наддува + обороты в момент пика (составная плитка)
 }

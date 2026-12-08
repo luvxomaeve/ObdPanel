@@ -66,6 +66,12 @@ public class NeedleGauge extends View {
     private float target = Float.NaN, shown = Float.NaN, trail = Float.NaN;
     private long lastFrameAtNs;
     private boolean alarm;
+
+    // удержание пика на цифровом табло (стрелка при этом продолжает жить по реальному значению)
+    private boolean peakHoldEnabled;
+    private float heldPeak = Float.NaN;
+    private long heldPeakAtNs;
+    private static final long PEAK_HOLD_NS = 5_000_000_000L;
     private boolean zoneMode;
     private float zoneCold = Float.NaN;
     private Bitmap cache;
@@ -178,6 +184,10 @@ public class NeedleGauge extends View {
             shown = Math.max(min, Math.min(max, v));
             trail = shown;
         }
+        if (peakHoldEnabled && (Float.isNaN(heldPeak) || v >= heldPeak)) {
+            heldPeak = v;
+            heldPeakAtNs = System.nanoTime();
+        }
         invalidate();
     }
 
@@ -185,6 +195,19 @@ public class NeedleGauge extends View {
         target = Float.NaN;
         shown = Float.NaN;
         trail = Float.NaN;
+        heldPeak = Float.NaN;
+        invalidate();
+    }
+
+    /**
+     * Включает удержание пика на цифровом табло: когда показание достигает нового максимума,
+     * а затем начинает падать, цифра 5 секунд держит пиковое значение (с бейджем «ПИК» и
+     * кольцом обратного отсчёта), пока стрелка как и раньше живёт по реальному значению.
+     */
+    public void setPeakHold(boolean on) {
+        if (peakHoldEnabled == on) return;
+        peakHoldEnabled = on;
+        heldPeak = Float.NaN;
         invalidate();
     }
 
@@ -601,11 +624,39 @@ public class NeedleGauge extends View {
             canvas.drawCircle(hx, hy, r * 0.013f * k, p);
         }
 
-        // цифровое значение
+        // цифровое значение (с учётом возможного удержания пика)
         float by = cy + r * 0.585f;
         if (has) {
-            glowText(canvas, String.format(Locale.US, "%." + decimals + "f", target), cx, by + r * 0.086f,
+            float digitValue = target;
+            boolean showingPeak = false;
+            float peakRemainingFrac = 0f;
+            if (peakHoldEnabled && !Float.isNaN(heldPeak)) {
+                long elapsed = System.nanoTime() - heldPeakAtNs;
+                if (elapsed < PEAK_HOLD_NS) {
+                    digitValue = heldPeak;
+                    showingPeak = true;
+                    peakRemainingFrac = 1f - elapsed / (float) PEAK_HOLD_NS;
+                }
+            }
+            glowText(canvas, String.format(Locale.US, "%." + decimals + "f", digitValue), cx, by + r * 0.086f,
                     r * 0.24f, 0xFFFFFFFF, live);
+            if (showingPeak) {
+                text.setStyle(Paint.Style.FILL);
+                text.setTypeface(captions);
+                text.setTextSize(r * 0.078f);
+                text.setLetterSpacing(0.08f);
+                text.setColor(alpha(live, 235));
+                canvas.drawText("ПИК", cx, by - r * 0.175f, text);
+                text.setLetterSpacing(0f);
+                float ringR = r * 0.305f;
+                float ringCy = by - r * 0.02f;
+                oval.set(cx - ringR, ringCy - ringR, cx + ringR, ringCy + ringR);
+                stroke(r * 0.013f, alpha(live, 60), Paint.Cap.ROUND);
+                canvas.drawArc(oval, -90, 360, false, p);
+                stroke(r * 0.013f, live, Paint.Cap.ROUND);
+                canvas.drawArc(oval, -90, -360 * peakRemainingFrac, false, p);
+                postInvalidateOnAnimation();
+            }
         } else {
             text.setStyle(Paint.Style.FILL);
             text.setTypeface(numbers);

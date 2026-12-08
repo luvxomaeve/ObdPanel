@@ -79,6 +79,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private static class Tile {
         LinearLayout box;
         TextView value, unit;
+        /** Второе значение — только у составной плитки «Пик наддув» (обороты в момент пика). */
+        TextView value2;
         int decimals;
         boolean alarm;
     }
@@ -88,10 +90,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Три стрелочных прибора (слева, в центре, справа) и что на каждом сейчас показано. */
     private NeedleGauge[] dial = new NeedleGauge[3];
     private int[] dialId = {Ids.SPEED, Ids.RPM, Ids.BOOST};
-    /** Раскладка приборов: "3h" (3 в ряд, по умолчанию), "4h", "4v" (сетка 2×2), "6v" (сетка 2×3). */
-    private String layoutMode = "3h";
-    /** Параметры для 4-го и дальше прибора (слоты 3+), когда раскладка шире трёх. */
-    private final int[] extraDialIds = {Ids.AFR, Ids.OIL_TEMP, Ids.ATF};
     private Profiles profiles;
     private Button profileBtn;
 
@@ -166,6 +164,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private TextView banner;
     private final Map<Integer, Double> lastValues = new HashMap<>();
     private boolean muted;
+
+    // ---------- пик наддува (значение + обороты в момент пика) ----------
+    private double peakBoostBar = Double.NaN;
+    private double peakBoostRpm = Double.NaN;
     private boolean zoneColoring;
     private ToneGenerator tone;
     private final Handler handler = new Handler(Looper.getMainLooper());
@@ -232,17 +234,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
         profiles = Profiles.parse(prefs.getString("profiles", null));
         zoneColoring = prefs.getBoolean("zone_colors", true);
-        layoutMode = prefs.getString("layout_mode", "3h");
-        String extraSaved = prefs.getString("extra_dial_ids", null);
-        if (extraSaved != null) {
-            try {
-                String[] parts = extraSaved.split(",");
-                for (int i = 0; i < extraDialIds.length && i < parts.length; i++) {
-                    extraDialIds[i] = Integer.parseInt(parts[i].trim());
-                }
-            } catch (NumberFormatException ignored) {
-            }
-        }
         int pad = dp(8);
         root.setPadding(pad, pad, pad, pad);
 
@@ -435,7 +426,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         moreRow(box, pw, "Дизайн приборной панели", false, this::pickGaugeDesign);
         moreRow(box, pw, () -> graphMode ? "Показать приборы" : "Показать графики", false, () -> setGraphMode(!graphMode));
-        moreRow(box, pw, "Раскладка приборов", false, this::pickLayout);
         moreRow(box, pw, "Плитки на экране", false, this::showTilePicker);
         moreRow(box, pw, "Критические значения", false, this::showLimitsList);
         moreRow(box, pw, "Сбросить ЭБУ (коды/адаптации)", false, this::resetEcuStandalone);
@@ -604,109 +594,43 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs.edit().putString("profiles", profiles.serialize()).apply();
     }
 
-    // ---------- раскладка приборов (3/4/6, горизонтально/сеткой) ----------
+    // ---------- раскладка приборов (фиксированная: 3 одинаковых прибора в ряд) ----------
 
-    private int layoutCount() {
-        switch (layoutMode) {
-            case "4h":
-            case "4v":
-                return 4;
-            case "6v":
-                return 6;
-            default:
-                return 3;
-        }
-    }
-
-    private int layoutCols() {
-        switch (layoutMode) {
-            case "4h":
-                return 4;
-            case "4v":
-            case "6v":
-                return 2;
-            default:
-                return 3;
-        }
-    }
-
-    /** Пересоздаёт сами View приборов под текущую раскладку (вызывается при смене раскладки). */
+    /** Пересоздаёт сами View приборов — всегда ровно 3, одинакового размера, минимальный зазор между ними. */
     private void rebuildGauges() {
         gaugesBox.removeAllViews();
-        int n = layoutCount(), cols = layoutCols();
+        int n = 3;
         dial = new NeedleGauge[n];
         dialId = new int[n];
-        int rows = (n + cols - 1) / cols;
-        int idx = 0;
-        for (int r = 0; r < rows; r++) {
-            LinearLayout row = new LinearLayout(this);
-            row.setOrientation(LinearLayout.HORIZONTAL);
-            row.setGravity(Gravity.CENTER_VERTICAL);
-            for (int c = 0; c < cols && idx < n; c++, idx++) {
-                final int slot = idx;
-                NeedleGauge g = new NeedleGauge(this);
-                dial[slot] = g;
-                installDialDrag(slot);
-                // в классической раскладке из трёх приборов центральный крупнее боковых
-                float weight = (n == 3 && slot == 1) ? 1.18f : 1f;
-                row.addView(g, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, weight));
-            }
-            gaugesBox.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        int gap = dp(2);
+        for (int slot = 0; slot < n; slot++) {
+            NeedleGauge g = new NeedleGauge(this);
+            dial[slot] = g;
+            installDialDrag(slot);
+            LinearLayout.LayoutParams glp =
+                    new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f);
+            glp.leftMargin = slot == 0 ? 0 : gap;
+            glp.rightMargin = slot == n - 1 ? 0 : gap;
+            row.addView(g, glp);
         }
-        android.view.ViewGroup.LayoutParams lp = gaugesBox.getLayoutParams();
-        if (lp instanceof LinearLayout.LayoutParams) {
-            ((LinearLayout.LayoutParams) lp).weight = 1.3f + 0.6f * rows;
-            gaugesBox.setLayoutParams(lp);
-        }
+        gaugesBox.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
     }
 
-    /** Полный список параметров под текущую раскладку: первые три — как в профиле, остальные — "дополнительные". */
+    /** Полный список параметров приборов — ровно три, из текущего профиля. */
     private int[] fullDialIds(CarLink link) {
-        int n = dial.length;
-        int[] base = profiles.dials(has(link));
-        int[] out = new int[n];
-        for (int i = 0; i < Math.min(3, n); i++) out[i] = base[i];
-        for (int i = 3; i < n; i++) out[i] = extraDialIds[i - 3];
-        return out;
+        return profiles.dials(has(link));
     }
 
-    /** Меняет параметр на приборе (первые три — через профиль, остальные — отдельным списком). */
+    /** Меняет параметр на приборе — через профиль. */
     private void setDialId(int slot, int id) {
-        if (slot < 3) {
-            profiles.setDial(slot, id);
-            saveProfiles();
-        } else {
-            extraDialIds[slot - 3] = id;
-            StringBuilder sb = new StringBuilder();
-            for (int i = 0; i < extraDialIds.length; i++) {
-                if (i > 0) sb.append(',');
-                sb.append(extraDialIds[i]);
-            }
-            prefs.edit().putString("extra_dial_ids", sb.toString()).apply();
-        }
+        profiles.setDial(slot, id);
+        saveProfiles();
     }
 
-    /** Открывает выбор раскладки приборов — 3/4/6 штук, в ряд или сеткой. */
-    private void pickLayout() {
-        String[] names = {"3 прибора, горизонтально", "4 прибора, горизонтально",
-                "4 прибора, сеткой 2×2", "6 приборов, сеткой 2×3"};
-        final String[] modes = {"3h", "4h", "4v", "6v"};
-        int cur = 0;
-        for (int i = 0; i < modes.length; i++) if (modes[i].equals(layoutMode)) cur = i;
-        new AlertDialog.Builder(this)
-                .setTitle("Раскладка приборов")
-                .setSingleChoiceItems(names, cur, (d, which) -> {
-                    layoutMode = modes[which];
-                    prefs.edit().putString("layout_mode", layoutMode).apply();
-                    rebuildGauges();
-                    applyProfile(lastLink);
-                    d.dismiss();
-                })
-                .setNegativeButton("Закрыть", null)
-                .show();
-    }
-
-    /** Раскладывает экран по текущему профилю и раскладке: приборы и плитки. */
+    /** Раскладывает экран по текущему профилю: приборы и плитки. */
     private void applyProfile(CarLink link) {
         lastLink = link;
         int[] d = fullDialIds(link);
@@ -717,8 +641,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             dial[i].setZoneMode(zoneColoring, q.cold);
             dial[i].configureWarm(trail.enabled(q.id), trail.cold(q), trail.ready(q), trail.style(),
                     trail.coldColor(), trail.midColor(), trail.readyColor(), trail.intensity());
+            // удержание пика на цифровом табло — только там, где сейчас показан наддув
+            dial[i].setPeakHold(q.id == Ids.BOOST);
         }
         buildTiles(link);
+        updatePeakBoostDisplay();
         profileBtn.setText("Профиль: " + profiles.cur().name);
         // сразу показываем то, что уже известно, не дожидаясь следующего опроса
         for (Map.Entry<Integer, Double> e : new ArrayList<>(lastValues.entrySet())) {
@@ -744,7 +671,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             }
             final int tileId = shown.get(i);
             Params.P q = Params.get(tileId);
-            Tile tile = makeTile(q.name, q.unit, q.dec);
+            Tile tile = tileId == Ids.PEAK_BOOST ? makePeakBoostTile() : makeTile(q.name, q.unit, q.dec);
             tiles.put(tileId, tile);
             installTileDrag(tileId);
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f);
@@ -764,10 +691,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Список параметров на выбор: всё, что отдаёт эта машина (или вообще всё, пока она не подключена). */
     private void chooseParam(String title, final Pick pick) {
+        chooseParam(title, false, pick);
+    }
+
+    /**
+     * @param includePeakBoost «Пик наддув» — составная плитка (значение + обороты), её нельзя
+     *                         поставить на круглый прибор или график, только на плитку.
+     */
+    private void chooseParam(String title, boolean includePeakBoost, final Pick pick) {
         final List<Integer> ids = new ArrayList<>();
         List<String> names = new ArrayList<>();
         for (Params.P q : Params.ALL) {
             if (lastLink != null && !lastLink.has(q.id)) continue;
+            if (!includePeakBoost && q.id == Ids.PEAK_BOOST) continue;
             ids.add(q.id);
             names.add(q.unit.isEmpty() ? q.name : q.name + ", " + q.unit);
         }
@@ -801,7 +737,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setTitle(Params.get(tileId).name)
                 .setItems(items, (d, which) -> {
                     if (which == 0) {
-                        chooseParam("Что показывать на этой плитке", id -> {
+                        chooseParam("Что показывать на этой плитке", true, id -> {
                             profiles.replaceTile(has(lastLink), tileId, id);
                             saveProfiles();
                             applyProfile(lastLink);
@@ -1320,6 +1256,112 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         return t;
     }
 
+    /**
+     * Составная плитка «Пик наддув»: давление наддува и обороты в момент пика, рядом,
+     * разделённые тонкой чертой, плюс значок сброса (долгое нажатие).
+     */
+    private Tile makePeakBoostTile() {
+        Tile t = new Tile();
+        t.decimals = 2;
+        t.box = new LinearLayout(this);
+        t.box.setOrientation(LinearLayout.VERTICAL);
+        t.box.setGravity(Gravity.CENTER);
+        t.box.setBackground(tileBackground());
+        t.box.setPadding(dp(6), dp(2), dp(6), dp(4));
+
+        LinearLayout headRow = new LinearLayout(this);
+        headRow.setOrientation(LinearLayout.HORIZONTAL);
+        headRow.setGravity(Gravity.CENTER_VERTICAL);
+        TextView name = new TextView(this);
+        name.setText("ПИК НАДДУВ");
+        name.setAllCaps(true);
+        name.setLetterSpacing(0.06f);
+        name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        name.setTextColor(0xFF93A0AC);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
+        name.setGravity(Gravity.CENTER);
+        name.setMaxLines(1);
+        headRow.addView(name, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        TextView reset = new TextView(this);
+        reset.setText("⟲");
+        reset.setTextColor(0xFF7C8894);
+        reset.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        reset.setPadding(dp(8), 0, dp(2), 0);
+        reset.setOnLongClickListener(v -> {
+            resetPeakBoost();
+            toast("Пик наддува сброшен");
+            return true;
+        });
+        headRow.addView(reset, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        t.box.addView(headRow, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER);
+
+        t.value = new TextView(this);
+        t.value.setText("– –");
+        t.value.setTextColor(0xFFFFFFFF);
+        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 25);
+        t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        t.value.setMaxLines(1);
+        t.value.setIncludeFontPadding(false);
+        t.value.setShadowLayer(dp(9), 0, 0, (NeedleGauge.accent & 0x00FFFFFF) | 0xB0000000);
+        row.addView(t.value);
+        t.unit = new TextView(this);
+        t.unit.setText("бар");
+        t.unit.setTextColor(0xFF7C8894);
+        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        t.unit.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        t.unit.setPadding(dp(4), 0, dp(8), 0);
+        t.unit.setMaxLines(1);
+        row.addView(t.unit);
+
+        View divider = new View(this);
+        divider.setBackgroundColor(0xFF3A4249);
+        row.addView(divider, new LinearLayout.LayoutParams(dp(1), dp(22)));
+
+        t.value2 = new TextView(this);
+        t.value2.setText("– –");
+        t.value2.setTextColor(0xFFCBD3DA);
+        t.value2.setTextSize(TypedValue.COMPLEX_UNIT_SP, 19);
+        t.value2.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        t.value2.setMaxLines(1);
+        t.value2.setPadding(dp(8), 0, dp(2), 0);
+        row.addView(t.value2);
+        TextView unit2 = new TextView(this);
+        unit2.setText("об/мин");
+        unit2.setTextColor(0xFF7C8894);
+        unit2.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
+        unit2.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        unit2.setPadding(dp(3), 0, 0, 0);
+        unit2.setMaxLines(1);
+        row.addView(unit2);
+
+        t.box.addView(row, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        return t;
+    }
+
+    /** Обновляет составную плитку «Пик наддув» текущими запомненными значениями (если она сейчас на экране). */
+    private void updatePeakBoostDisplay() {
+        Tile t = tiles.get(Ids.PEAK_BOOST);
+        if (t == null) return;
+        t.value.setText(Double.isNaN(peakBoostBar) ? "– –" : String.format(Locale.US, "%.2f", peakBoostBar));
+        if (t.value2 != null) {
+            t.value2.setText(Double.isNaN(peakBoostRpm) ? "– –" : String.format(Locale.US, "%.0f", peakBoostRpm));
+        }
+    }
+
+    /** Сбрасывает запомненный пик наддува — вручную (долгое нажатие) или автоматически при подключении. */
+    private void resetPeakBoost() {
+        peakBoostBar = Double.NaN;
+        peakBoostRpm = Double.NaN;
+        updatePeakBoostDisplay();
+    }
+
     // ---------- жизненный цикл и сессия ----------
 
     @Override
@@ -1471,6 +1513,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
             applyProfile(link);
+            // новое подключение/запуск двигателя — пик наддува сбрасывается автоматически
+            resetPeakBoost();
             bindGraphs();
             s.setAutoDtc(prefs.getBoolean("dtc_auto", false));
         });
@@ -1482,6 +1526,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
             lastValues.put(id, value);
+            if (id == Ids.BOOST && (Double.isNaN(peakBoostBar) || value > peakBoostBar)) {
+                peakBoostBar = value;
+                Double rpm = lastValues.get(Ids.RPM);
+                peakBoostRpm = rpm != null ? rpm : Double.NaN;
+                updatePeakBoostDisplay();
+            }
             boolean firstPoint = history.get(id) == null;
             history.add(id, System.currentTimeMillis(), value);
             if (firstPoint) bindGraphs();
@@ -1798,7 +1848,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.31, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.32, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2148,7 +2198,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.31")
+                .setTitle("OBD Панель 1.32")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"

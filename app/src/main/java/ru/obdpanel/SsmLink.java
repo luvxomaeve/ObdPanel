@@ -157,6 +157,7 @@ public class SsmLink implements CarLink {
             case Ids.MAP:
                 return in(fast, MAP);
             case Ids.BOOST:
+            case Ids.PEAK_BOOST:
                 return (in(fast, MAP) && in(fast, ATM)) || in(fast, BOOST);
             case Ids.TIMING:
                 return in(fast, TIMING);

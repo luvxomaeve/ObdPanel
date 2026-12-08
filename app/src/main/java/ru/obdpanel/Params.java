@@ -66,6 +66,7 @@ public final class Params {
             new P(Ids.MAP, "Давление во впуске", "кПа", 0, 0, 250, 50, 5, 1, 0, NO, null),
             new P(Ids.FUEL_TRIM_SHORT, "Коррекция кратк.", "%", 1, -30, 30, 10, 5, 1, 0, NO, null),
             new P(Ids.FUEL_TRIM_LONG, "Коррекция долг.", "%", 1, -30, 30, 10, 5, 1, 0, NO, null),
+            new P(Ids.PEAK_BOOST, "Пик наддув", "бар", 2, -1f, 1.5f, 0.5f, 5, 1, 1, NO, null),
     };
 
     public static P get(int id) {
