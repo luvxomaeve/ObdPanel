@@ -1,0 +1,900 @@
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+Step
+Check
+CHECK DTC.
+Is U1213 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect the VDC/ABS CM connector.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+Yes
+No
+Replace the VDC/ Go to step 4.
+ABS CM. <Ref. to
+VDC-7,
+REMOVAL, VDC
+Control Module
+and Hydraulic Control Unit
+(VDCCM&H/U).>
+Repair or replace Go to step 5.
+the harness.
+
+CHECK HARNESS.
+Is U1213 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Shake the harness used for CAN communication circuit.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+Is there poor contact of connec- Repair the connec- It is possible that
+CHECK CONNECTOR.
+1) Turn the ignition switch to OFF.
+tor terminal?
+tor terminal, or
+temporary poor
+2) Disconnect the connector that is connected
+replace harness. communication
+to high speed CAN circuit.
+occurs.
+
+LAN(diag)-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+M: DTC U1221 CAN-HS ECM NO-RECEIVE DATA
+DTC DETECTING CONDITION:
+Not received data from ECM.
+TROUBLE SYMPTOM:
+Malfunction indicator light illuminates.
+WIRING DIAGRAM:
+
+B230
+
+B231
+
+DATA LINK
+CONNECTOR
+
+B40
+
+1
+
+2
+
+3
+
+2
+
+6
+
+STEERING
+ANGLE SENSOR
+
+14
+
+YAW RATE &
+G SENSOR
+
+B310
+
+ECM
+
+VDC CM
+
+B3
+
+B: B55
+
+B9
+
+35
+10
+
+B17
+
+C17
+C28
+
+B18
+
+C: B136
+
+B: B280
+
+TCM
+BODY INTEGRATED UNIT
+
+B231
+1 2 3 4
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+1 2 3 4 5 6 7 8
+
+1
+
+9 10 11 12 13 14 15 16
+
+2
+B: B55
+
+B: B280
+
+B40
+
+B230
+
+3
+4
+
+C: B136
+
+B310
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+LAN00757
+
+1
+
+2
+
+Step
+Check
+Is there DTC U1202?
+CHECK DTC.
+Read all DTCs using the Subaru Select Monitor.
+<Ref. to LAN(diag)-14, OPERATION, Subaru
+Select Monitor.>
+CHECK DTC.
+Is U1221 a current malfuncRead the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+
+LAN(diag)-58
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC.
+Go to step 3.
+
+Go to step 8.
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+CHECK DTC.
+Is U1221 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect all control module connectors
+(B280, B310, B55, B136, B230, B231) that are
+connected to high speed CAN communication
+line.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK CURRENT DATA.
+Is harness normal?
+1) Turn the ignition switch to OFF.
+2) Disconnect all control module connectors
+(B280, B310, B55, B136, B230, B231) that are
+connected to high speed CAN communication
+line.
+3) Using the tester, check for open, short
+(power supply-output short, GND-output short)
+in the harness.
+Connector & terminal
+(B40) No. 6 — (B136) No. 17:
+(B40) No. 6 — (B310) No. 35:
+(B40) No. 6 — (B230) No. 2:
+(B40) No. 6 — (B231) No. 2:
+(B40) No. 6 — (B55) No. 18 (AT model):
+(B40) No. 6 — (B280) No. 3:
+CHECK HARNESS.
+Is harness normal?
+Using the tester, check for open, short (power
+supply-output short, GND-output short) in the
+harness.
+Connector & terminal
+(B40) No. 14 — (B136) No. 28:
+(B40) No. 14 — (B310) No. 10:
+(B40) No. 14 — (B230) No. 3:
+(B40) No. 14 — (B231) No. 1:
+(B40) No. 14 — (B55) No. 17 (AT model):
+(B40) No. 14 — (B280) No. 9:
+CHECK DTC.
+Is U1221 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Connect the disconnected connectors.
+3) Start the engine and stop.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK DTC.
+Are DTCs P1718 or C0047
+Read all DTCs using the Subaru Select Monitor. detected?
+
+CHECK HARNESS.
+Is U1221 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Shake the harness used for CAN communication circuit.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+LAN(diag)-59
+
+Yes
+Go to step 4.
+
+No
+Go to step 8.
+
+Go to step 5.
+
+Repair or replace
+the harness.
+
+Go to step 6.
+
+Repair or replace
+the harness.
+
+Go to step 7.
+
+Go to step 8.
+
+Replace the ECM. Replace the body
+<Ref. to
+integrated unit.
+FU(H4DOTC)-57, <Ref. to SL-44,
+REMOVAL, Engine REMOVAL, Body
+Control Module
+Integrated Unit.>
+(ECM).>
+Repair or replace Go to step 9.
+the harness.
+
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+9
+
+Step
+CHECK CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect all the connector that is connected to high speed CAN circuit.
+
+Check
+Yes
+No
+Is there poor contact of connec- Repair the connec- Temporary comtor terminal?
+tor terminal where munication failure
+poor contact
+occurs.
+exists, or replace
+harness.
+
+LAN(diag)-60
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+N: DTC U1222 CAN-HS TCM NO-RECEIVE DATA
+DTC DETECTING CONDITION:
+Not received data from TCM.
+TROUBLE SYMPTOM:
+Malfunction indicator light illuminates.
+WIRING DIAGRAM:
+
+B230
+
+B231
+
+DATA LINK
+CONNECTOR
+
+B40
+
+1
+
+2
+
+3
+
+2
+
+6
+
+STEERING
+ANGLE SENSOR
+
+14
+
+YAW RATE &
+G SENSOR
+
+B310
+
+ECM
+
+VDC CM
+
+B3
+
+B: B55
+
+B9
+
+35
+10
+
+B17
+
+C17
+C28
+
+B18
+
+C: B136
+
+B: B280
+
+TCM
+BODY INTEGRATED UNIT
+
+B231
+1 2 3 4
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+1 2 3 4 5 6 7 8
+
+1
+
+9 10 11 12 13 14 15 16
+
+2
+B: B55
+
+B: B280
+
+B40
+
+B230
+
+3
+4
+
+C: B136
+
+B310
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+LAN00757
+
+1
+
+2
+
+Step
+Check
+Is there DTC U1202?
+CHECK DTC.
+Read all DTCs using the Subaru Select Monitor.
+<Ref. to LAN(diag)-14, OPERATION, Subaru
+Select Monitor.>
+CHECK DTC.
+Is U1222 a current malfuncRead the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+
+LAN(diag)-61
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC.
+Go to step 3.
+
+Go to step 7.
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+CHECK DTC.
+Is U1222 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect all control module connectors
+(B280, B310, B55, B136, B230, B231) that are
+connected to high speed CAN communication
+line.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is harness normal?
+1) Turn the ignition switch to OFF.
+2) Disconnect all control module connectors
+(B280, B310, B55, B136, B230, B231) that are
+connected to high speed CAN communication
+line.
+3) Using the tester, check for open, short
+(power supply-output short, GND-output short)
+in the harness.
+Connector & terminal
+(B55) No. 17 — (B40) No. 14:
+(B55) No. 18 — (B40) No. 6:
+CHECK DTC.
+Is U1222 a current malfunc1) Connect the disconnected connectors.
+tion?
+2) Start the engine and stop.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+Is U0101 or C0047 displayed?
+CHECK DTC.
+Using the Subaru Select Monitor, read all
+DTCs.
+
+Yes
+Go to step 4.
+
+No
+Go to step 7.
+
+Go to step 5.
+
+Repair or replace
+the harness.
+
+Go to step 6.
+
+Go to step 7.
+
+Replace the TCM.
+<Ref. to 4AT-66,
+REMOVAL, Transmission Control
+Module (TCM).>
+Repair or replace
+the harness.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+REMOVAL, Body
+Integrated Unit.>
+Go to step 8.
+
+CHECK HARNESS.
+Is U1222 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Shake the harness used for CAN communication circuit.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+Is there poor contact of connec- Repair the connec- Temporary comCHECK CONNECTOR.
+tor terminal?
+tor terminal where munication failure
+1) Turn the ignition switch to OFF.
+poor contact
+2) Disconnect all the connector that is conoccurs.
+exists, or replace
+nected to high speed CAN circuit.
+harness.
+
+LAN(diag)-62
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+O: DTC U1223 CAN-HS VDC/ABS NO-RECEIVE DATA
+DTC DETECTING CONDITION:
+Not received data from VDC/ABS CM.
+TROUBLE SYMPTOM:
+ABS warning light and VDC warning light illuminate.
+WIRING DIAGRAM:
+
+B230
+
+B231
+
+DATA LINK
+CONNECTOR
+
+B40
+
+1
+
+2
+
+3
+
+2
+
+6
+
+STEERING
+ANGLE SENSOR
+
+14
+
+YAW RATE &
+G SENSOR
+
+B310
+
+ECM
+
+VDC CM
+
+B3
+
+B: B55
+
+B9
+
+35
+10
+
+B17
+
+C17
+C28
+
+B18
+
+C: B136
+
+B: B280
+
+TCM
+BODY INTEGRATED UNIT
+
+B231
+1 2 3 4
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+1 2 3 4 5 6 7 8
+
+1
+
+9 10 11 12 13 14 15 16
+
+2
+B: B55
+
+B: B280
+
+B40
+
+B230
+
+3
+4
+
+C: B136
+
+B310
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+LAN00757
+
+1
+
+2
+
+Step
+Check
+Is there DTC U1202?
+CHECK DTC.
+Read all DTCs using the Subaru Select Monitor.
+<Ref. to LAN(diag)-14, OPERATION, Subaru
+Select Monitor.>
+CHECK DTC.
+Is U1223 a current malfuncRead the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+
+LAN(diag)-63
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC.
+Go to step 3.
+
+Go to step 7.
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+CHECK DTC.
+Is U1223 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect all control module connectors
+(B280, B310, B55, B136, B230, B231) that are
+connected to high speed CAN communication
+line.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is harness normal?
+1) Turn the ignition switch to OFF.
+2) Disconnect all control module connectors
+(B280, B310, B55, B136, B230, B231) that are
+connected to high speed CAN communication
+line.
+3) Using the tester, check for open, short
+(power supply-output short, GND-output short)
+in the harness.
+Connector & terminal
+(B40) No. 6 — (B310) No. 35:
+(B40) No. 14 — (B310) No. 10:
+CHECK DTC.
+Is U1223 a current malfunc1) Connect the disconnected connectors.
+tion?
+2) Start the engine and stop.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK DTC.
+Is P1718 or U0122 displayed?
+Read all DTCs using the Subaru Select Monitor.
+
+CHECK HARNESS.
+Is U1223 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Shake the harness used for CAN communication circuit.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK CONNECTOR.
+Is there connector terminal
+1) Turn the ignition switch to OFF.
+where poor contact exists?
+2) Disconnect all control module connectors
+(B280, B310, B55, B136, B230, B231) that are
+connected to high speed CAN communication
+line.
+
+LAN(diag)-64
+
+Yes
+Go to step 4.
+
+No
+Go to step 7.
+
+Go to step 5.
+
+Repair or replace
+the harness.
+
+Go to step 6.
+
+Go to step 7.
+
+Replace the VDC/ Replace the body
+ABS CM. <Ref. to integrated unit.
+VDC-7,
+<Ref. to SL-44,
+REMOVAL, VDC REMOVAL, Body
+Control Module
+Integrated Unit.>
+and Hydraulic Control Unit
+(VDCCM&H/U).>
+Repair or replace Go to step 8.
+the harness.
+
+Repair the connec- Temporary poor
+tor terminal where contact occurs.
+poor contact
+exists, or replace
+harness.
+

@@ -1,0 +1,731 @@
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK VDCCM&H/U INPUT VOLTAGE.
+Is the voltage 10 — 15 V?
+Go to step 2.
+Repair the power
+1) Turn the ignition switch to OFF.
+supply circuit.
+2) Disconnect the connector from the
+VDCCM&H/U.
+3) Run the engine at idle.
+4) Measure the voltage between VDCCM&H/U
+connector and chassis ground.
+Connector & terminal
+(B310) No. 28 (+) — Chassis ground (–):
+CHECK VDCCM&H/U GROUND CIRCUIT.
+Is the resistance less than 10 Go to step 3.
+Repair the
+1) Turn the ignition switch to OFF.
+Ω?
+VDCCM&H/U
+2) Measure the resistance between
+ground harness.
+VDCCM&H/U connector and chassis ground.
+Connector & terminal
+(B310) No. 25 — Chassis ground:
+CHECK POOR CONTACT OF CONNECIs there poor contact of connec- Repair the connec- Go to step 4.
+TORS.
+tor between generator, battery tor.
+and VDCCM&H/U?
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+Replace the
+Go to step 5.
+1) Connect all connectors.
+VDCCM&H/U.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+<Ref. to VDC-7,
+Clear Memory Mode.>
+VDC Control Mod3) Perform the Inspection Mode. <Ref. to
+ule and Hydraulic
+VDC(diag)-24, Inspection Mode.>
+Control Unit
+4) Read the DTC.
+(VDCCM&H/U).>
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+W: DTC C0041 ECM
+DTC DETECTING CONDITION:
+Defective VDCCM&H/U
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• EBD does not operate.
+• VDC does not operate.
+WIRING DIAGRAM:
+
+B310
+
+25
+
+VDCCM & H/U
+
+E
+
+B310
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00464
+
+1
+
+Step
+CHECK VDCCM&H/U GROUND CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the
+VDCCM&H/U.
+3) Measure the resistance between
+VDCCM&H/U and chassis ground.
+Connector & terminal
+(B310) No. 25 — Chassis ground:
+
+Check
+Is the resistance less than 10
+Ω?
+
+VDC(diag)-54
+
+Yes
+Go to step 2.
+
+No
+Repair the
+VDCCM&H/U
+ground harness.
+
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+Step
+CHECK POOR CONTACT OF CONNECTORS.
+
+3
+
+CHECK CAUSE OF SIGNAL NOISE.
+
+4
+
+CHECK CAUSE OF SIGNAL NOISE.
+
+5
+
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+6
+
+CHECK OTHER DTC DETECTION.
+
+Check
+Yes
+No
+Is there poor contact of the con- Repair the connec- Go to step 3.
+nector between the battery,
+tor.
+ignition switch and VDCCM&H/
+U?
+Are the radio wave devices and Go to step 4.
+Install the radio
+electronic components
+wave devices and
+installed correctly?
+electronic components properly.
+Is there a noise source (such as Install the noise
+Go to step 5.
+an antenna) installed near the source apart from
+sensor harness?
+the sensor harness.
+Is the same DTC displayed?
+Replace the
+Go to step 6.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+X: DTC C0041 PARAMETER SELECTION ERROR
+DTC DETECTING CONDITION:
+VDCCM parameter selection error
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• EBD does not operate.
+• VDC does not operate.
+NOTE:
+When the VDCCM or VDCCM&H/U is replaced, this DTC may be stored.
+1
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK VDCCM&H/U REPLACEMENT HIS- Is there history of VDCCM
+Go to step 2.
+TORY.
+replacement by itself?
+CHECK VDCCM IDENTIFICATION SYMBOL. Is the identification symbol cor- Go to step 4.
+Check the identification symbol of the seal
+rect?
+attached on the side of the VDCCM.
+AT: Z6
+MT: Z7
+
+No
+Go to step 3.
+
+Replace the
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+CHECK VDCCM&H/U IDENTIFICATION
+Is the identification symbol cor- Go to step 4.
+Replace the
+SYMBOL.
+rect?
+VDCCM&H/U.
+Check the identification symbol stamped on the AT: Z6
+<Ref. to VDC-7,
+upper part of the H/U.
+MT: Z7
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+CHECK PARAMETER SELECTED IN VDC- Does the parameter registered Replace the
+Select and register
+CM.
+in the VDCCM match the rele- VDCCM only.
+the correct param<Ref. to VDC(diag)-19, PARAMETER CHECK, vant vehicle?
+<Ref. to VDC-11, eter. <Ref. to
+OPERATION, Subaru Select Monitor.>
+REPLACEMENT, VDC(diag)-19,
+VDC Control Mod- PARAMETER
+ule and Hydraulic SELECTION,
+Control Unit
+OPERATION, Sub(VDCCM&H/U).> aru Select Monitor.>
+
+VDC(diag)-56
+
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+Y: DTC C0042 POWER SUPPLY VOLTAGE FAILURE
+DTC DETECTING CONDITION:
+Improper VDCCM&H/U power supply voltage
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• EBD may not operate.
+• VDC does not operate.
+NOTE:
+Warning lights go off if voltage returns.
+WIRING DIAGRAM:
+
+MAIN SBF
+
+BATTERY
+
+E
+
+SBF-6
+
+GENERATOR
+
+No.33
+
+IGNITION
+SWITCH
+
+25
+
+28
+
+E
+
+B310
+
+VDCCM & H/U
+
+B310
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00463
+
+VDC(diag)-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+Yes
+No
+CHECK GENERATOR.
+Is the voltage 10 — 15 V?
+Go to step 2.
+Repair the genera1) Start the engine.
+tor.
+2) Run the engine at idle after warming up.
+3) Measure the voltage between generator terminal B and chassis ground.
+Terminals
+Generator terminal B (+) — Chassis
+ground (–):
+CHECK BATTERY TERMINAL.
+Are the positive and negative Go to step 3.
+Tighten the termiTurn the ignition switch to OFF.
+battery terminals clamped
+nal.
+tightly?
+CHECK VDCCM&H/U INPUT VOLTAGE.
+Is the voltage 10 — 15 V?
+Go to step 4.
+Repair the power
+1) Disconnect the connector from the
+supply circuit.
+VDCCM&H/U.
+2) Run the engine at idle.
+3) Operate devices such as headlights, air
+conditioner, defogger, etc. which produce an
+electrical load.
+4) Measure the voltage between VDCCM&H/U
+connector and chassis ground.
+Connector & terminal
+(B310) No. 28 (+) — Chassis ground (–):
+CHECK VDCCM&H/U GROUND CIRCUIT.
+Is the resistance less than 10 Go to step 5.
+Repair the
+1) Turn the ignition switch to OFF.
+Ω?
+VDCCM&H/U
+2) Measure the resistance between
+ground harness.
+VDCCM&H/U connector and chassis ground.
+Connector & terminal
+(B310) No. 25 — Chassis ground:
+CHECK POOR CONTACT OF CONNECIs there poor contact of connec- Repair the connec- Go to step 6.
+TORS.
+tor between generator, battery tor.
+and VDCCM&H/U?
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+Replace the
+Go to step 7.
+1) Connect all connectors.
+VDCCM only.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+<Ref. to VDC-11,
+Clear Memory Mode.>
+REPLACEMENT,
+3) Perform the Inspection Mode. <Ref. to
+VDC Control ModVDC(diag)-24, Inspection Mode.>
+ule and Hydraulic
+4) Read the DTC.
+Control Unit
+(VDCCM&H/U).>
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-58
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+Z: DTC C0044 TCM COMMUNICATION CIRCUIT
+DTC DETECTING CONDITION:
+No CAN signal from TCM.
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+1
+
+2
+
+Step
+Check
+CHECK LAN SYSTEM.
+Is there any fault in LAN sysPerform the diagnosis for LAN system. <Ref. to tem?
+LAN(diag)-18, OPERATION, Read Diagnostic
+Trouble Code (DTC).>
+
+CHECK POOR CONTACT OF CONNECTORS.
+CHECK TCM.
+Refer to the basic diagnostic procedure for
+Automatic Transmission (diagnostics).
+
+Is there poor contact of TCM
+connector?
+Is the TCM normal?
+
+4
+
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+Is the same DTC displayed?
+
+5
+
+CHECK OTHER DTC DETECTION.
+
+Is any other DTC displayed?
+
+3
+
+VDC(diag)-59
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC for LAN system. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+Repair the connec- Go to step 3.
+tor.
+Go to step 4.
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Replace the
+Go to step 5.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AA:DTC C0045 INCORRECT VDC CONTROL MODULE SPECIFICATIONS
+DTC DETECTING CONDITION:
+Different control module specification
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+NOTE:
+When parameter selection for VDCCM is improper, this DTC may be memorized.
+1
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+Yes
+CHECK VDCCM REPLACEMENT HISTORY. Is there history of VDCCM
+Go to step 2.
+replacement by itself?
+CHECK VDCCM IDENTIFICATION SYMBOL. Is the identification symbol cor- Go to step 4.
+Check the identification symbol of the seal
+rect?
+attached on the side of the VDCCM.
+AT: Z6
+MT: Z7
+
+No
+Go to step 3.
+
+Replace the
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+CHECK VDCCM&H/U IDENTIFICATION
+Is the identification symbol cor- Go to step 4.
+Replace the
+SYMBOL.
+rect?
+VDCCM&H/U.
+Check the identification symbol stamped on the AT: Z6
+<Ref. to VDC-7,
+upper part of the H/U.
+MT: Z7
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+CHECK PARAMETER SELECTED IN VDC- Does the parameter registered Go to step 5.
+Select and register
+CM.
+in the VDCCM match the relethe correct parameter. <Ref. to
+<Ref. to VDC(diag)-19, PARAMETER CHECK, vant vehicle?
+OPERATION, Subaru Select Monitor.>
+VDC(diag)-19,
+PARAMETER
+SELECTION,
+OPERATION, Subaru Select Monitor.>
+CHECK TCM SPECIFICATION.
+Is the specification of TCM
+Go to step 6.
+Replace the TCM.
+Check the TCM specification.
+same as vehicle specification?
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Is DTC of AT system displayed? Repair the AT sys- Go to step 7.
+CHECK AT SYSTEM.
+tem. <Ref. to
+1) Start the engine.
+2) Check the DTC in AT system.
+4AT(diag)-32, List
+of Diagnostic Trouble Code (DTC).>
+CHECK ECM SPECIFICATION.
+Is the specification of ECM
+Go to step 8.
+Replace the ECM.
+Check the ECM specification.
+same as vehicle specification?
+<Ref. to
+FU(H4DO)-101,
+Engine Control
+Module (ECM).>
+<Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+
+VDC(diag)-60
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+8
+
+9
+
+Step
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+Check
+Is the same DTC displayed?
+
+CHECK OTHER DTC DETECTION.
+
+Is any other DTC displayed?
+
+VDC(diag)-61
+
+Yes
+No
+Replace the
+Go to step 9.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+

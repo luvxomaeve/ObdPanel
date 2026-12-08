@@ -1,0 +1,741 @@
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Coil
+IGNITION
+
+3. Ignition Coil
+A: REMOVAL
+Direct ignition type is adopted. Refer to “Spark Plug” for removal procedure. <Ref. to IG(H4DO)-4, REMOVAL, Spark Plug.>
+
+B: INSTALLATION
+Direct ignition type is adopted. Refer to “Spark Plug” for the installation procedure. <Ref. to IG(H4DO)-5, INSTALLATION, Spark Plug.>
+
+C: INSPECTION
+For inspection procedure, refer to “Diagnostics for Engine Starting Failure”. <Ref. to EN(H4DO)(diag)-77, IGNITION CONTROL SYSTEM, Diagnostics for Engine Starting Failure.>
+
+IG(H4DO)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Coil
+IGNITION
+
+IG(H4DO)-10
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+STARTING/CHARGING SYSTEMS
+
+SC(H4DO)
+1.
+2.
+3.
+4.
+
+Page
+General Description ...................................................................................2
+Starter ........................................................................................................9
+Generator .................................................................................................35
+Battery ......................................................................................................61
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+STARTING/CHARGING SYSTEMS
+
+1. General Description
+A: SPECIFICATION
+1. NON-TURBO MODEL
+Item
+
+Specifications
+
+Vehicle model
+Type
+Model
+Manufacturer
+Voltage and output
+Direction of rotation
+Number of pinion teeth
+Standard
+Armature commutator runout
+Limit
+Armature depth of
+Standard
+segment mold
+Brush length
+Starter
+
+Brush spring force
+
+No-load characteristics
+
+Load characteristics
+
+Lock characteristics
+
+Standard
+Limit
+Standard
+Limit
+Voltage
+Current
+Rotating
+speed
+Voltage
+Current
+Torque
+Rotating
+speed
+Voltage
+Current
+Torque
+
+Type
+
+Generator
+
+Model
+Manufacturer
+Voltage and output
+Polarity on ground side
+Direction of rotation
+Stator connection
+Output current
+Regulated voltage
+Rotor slip ring outer
+diameter
+Brush length
+
+Battery
+
+Type and capacity
+
+Standard
+Limit
+Standard
+Limit
+
+AT
+
+MT
+Reduction type
+
+M000T20175
+
+M000T30475
+
+Mitsubishi Electric
+12 V — 1.4 kW
+12 V — 1.0 kW
+Counterclockwise (when observed from pinion)
+9
+8
+0.05 mm (0.0020 in)
+0.10 mm (0.0039 in)
+0.5 mm (0.020 in)
+12.3 mm (0.484 in)
+7.0 mm (0.276 in)
+15.9 — 19.5 N (1.62 — 1.99 kgf, 3.57 — 4.38 lbf)
+2.5 N (0.25 kgf, 0.56 lbf)
+11 V
+90 A or less
+95 A or less
+2,000 rpm or more
+
+2,500 rpm or more
+
+7.7 V
+400 A
+16.7 N·m (1.7 kgf-m, 12.3 ft-lb) or more
+
+7.5 V
+300 A
+8.84 N·m (0.9 kgf-m, 6.5 ft-lb) or more
+
+710 rpm or more
+
+870 rpm or more
+
+3.5 V
+4V
+960 A or less
+680 A or less
+31 N·m (3.2 kgf-m, 22.9 ft-lb) or more
+17 N·m (1.7 kgf-m, 12.5 ft-lb) or more
+Rotating-field three-phase type, voltage regulator built-in type, with load response
+control system
+A2TL0091
+Mitsubishi Electric
+12 V — 110 A
+Negative
+Clockwise (when observed from pulley side)
+3-phase
+type
+1,500 rpm — 46 A or more
+2,500 rpm — 90 A or more
+5,000 rpm — 109 A or more
+14.1 — 14.8 V [20°C (68°F)]
+22.7 mm (0.894 in)
+22.1 mm (0.870 in)
+18.5 mm (0.728 in)
+5.0 mm (0.197 in)
+12 V — 52 AH (65D 23L)
+12 V — 48 AH (55D 23L)
+
+SC(H4DO)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+STARTING/CHARGING SYSTEMS
+
+2. TURBO MODEL
+Item
+
+Armature commutator runout
+
+Standard
+Limit
+
+Specifications
+AT
+Reduction type
+M000T20175
+Mitsubishi Electric
+12 V — 1.4 kW
+Counterclockwise (when observed from pinion)
+9
+0.05 mm (0.0020 in)
+0.10 mm (0.0039 in)
+
+Armature depth of
+segment mold
+
+Standard
+
+0.5 mm (0.020 in)
+
+Standard
+Limit
+Standard
+Limit
+Voltage
+Current
+Rotating
+speed
+Voltage
+Current
+Torque
+Rotating
+speed
+Voltage
+Current
+Torque
+
+12.3 mm (0.484 in)
+7.0 mm (0.276 in)
+15.9 — 19.5 N (1.62 — 1.99 kgf, 3.57 — 4.38 lbf)
+2.5 N (0.25 kgf, 0.56 lbf)
+11 V
+90 A or less
+
+Vehicle model
+Type
+Model
+Manufacturer
+Voltage and output
+Direction of rotation
+Number of pinion teeth
+
+Brush length
+Starter
+
+Brush spring force
+
+No-load characteristics
+
+Load characteristics
+
+Lock characteristics
+
+Type
+
+Generator
+
+Model
+Manufacturer
+Voltage and output
+Polarity on ground side
+Direction of rotation
+Stator connection
+Output current
+Regulated voltage
+Rotor slip ring outer
+diameter
+Brush length
+
+Battery
+
+Type and capacity
+
+Standard
+Limit
+Standard
+Limit
+
+2,000 rpm or more
+7.7 V
+400 A
+16.7 N·m (1.7 kgf-m, 12.3 ft-lb) or more
+710 rpm or more
+3.5 V
+960 A or less
+31 N·m (3.2 kgf-m, 22.9 ft-lb) or more
+Rotating-field three-phase type, voltage regulator built-in type,
+with load response control system
+A3TG6591A
+Mitsubishi Electric
+12 V — 110 A
+Negative
+Clockwise (when observed from pulley side)
+3-phase
+type
+1,500 rpm — 50 A or more
+2,500 rpm — 91 A or more
+5,000 rpm — 105 A or more
+14.1 — 14.8 V [20°C (68°F)]
+22.7 mm (0.894 in)
+22.1 mm (0.870 in)
+18.5 mm (0.728 in)
+5.0 mm (0.197 in)
+12 V — 52 AH (65D 23L)
+
+SC(H4DO)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+STARTING/CHARGING SYSTEMS
+
+B: COMPONENT
+1. STARTER
+
+T4
+
+(13)
+(1)
+T3
+
+(6)
+
+(12)
+
+(5)
+(4)
+(3)
+T2
+(2)
+(11)
+
+(10)
+(9)
+(8)
+
+(15)
+
+(7)
+
+T1
+(14)
+(17)
+
+(18)
+
+(16)
+
+SC-02222
+
+(1)
+(2)
+
+Starter housing ASSY
+Sleeve bearing
+
+(9)
+(10)
+
+Overrunning clutch
+Internal gear ASSY
+
+(17)
+(18)
+
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+
+Shift lever
+Plate
+Seal rubber
+Magnet switch ASSY
+Snap ring
+Stopper
+
+(11)
+(12)
+(13)
+(14)
+(15)
+(16)
+
+Shaft
+Pinion gear
+Seal rubber
+Yoke ASSY
+Armature ASSY
+Brush holder ASSY
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 1.4 (0.1, 1.0)
+T2: 6 (0.6, 4.4)
+T3: 7.5 (0.8, 5.5)
+T4: 10 (1.0, 7.4)
+
+SC(H4DO)-4
+
+Sleeve bearing
+Starter cover ASSY
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+STARTING/CHARGING SYSTEMS
+
+2. GENERATOR
+(8)
+
+(7)
+(6)
+(5)
+(4)
+(3)
+T3
+(2)
+
+(1)
+
+T4
+
+T2
+
+(14)
+T5
+T2
+(13)
+
+(12)
+
+T1
+
+(10)
+
+(11)
+
+T1
+(9)
+SC-02516
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Nut
+Pulley
+Front cover
+Ball bearing
+Bearing retainer
+Spacer
+Rotor
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Bearing
+Stator coil
+IC regulator
+Brush
+Rectifier
+Rear cover
+Terminal B
+
+SC(H4DO)-5
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 2 (0.2, 1.5)
+T2: 3.9 (0.4, 2.9)
+T3: 4.4 (0.4, 3.2)
+T4: 8.9 (0.9, 6.6)
+T5: 108 (11.0, 79.8)
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+STARTING/CHARGING SYSTEMS
+
+3. GENERATOR BRACKET
+• Non-turbo model
+6
+
+T4
+
+2
+
+T4
+
+5
+
+T2
+T4
+
+T1
+
+3
+T4
+(2)
+4
+T3
+(1)
+
+E
+
+4
+
+T4
+
+1
+
+A
+
+(9)
+(3)
+2
+(8)
+
+B
+T4
+
+C
+
+T4
+
+D
+
+3
+1
+
+(7)
+
+T3
+
+T3
+
+C
+B
+D
+
+E
+
+(10)
+
+A
+
+(4)
+
+(5)
+
+T4
+
+(5)
+
+(6)
+
+SC-02567
+
+SC(H4DO)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+STARTING/CHARGING SYSTEMS
+(1) Generator
+(6) Idler pulley B
+(2) V-belt cover bracket
+(7) Cap
+(3) Generator bracket
+(8) V-belt tensioner ASSY
+(4) Idler pulley A
+(9) Power steering pump bracket
+(5) Idler pulley cover
+(10) V-belt
+* Tighten the generator and V-belt cover brackets in the numerical order.
+* Tighten the power steering pump bracket in the numerical order.
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 8.5 (0.9, 6.3)
+T2: 16 (1.6, 11.8)
+T3: 25 (2.5, 18.4)
+T4: 36 (3.7, 26.6)
+
+• Turbo model
+T3
+
+(1)
+T2
+
+(2)
+
+T4
+
+T1
+
+T3
+(3)
+
+T4
+SC-02520
+
+(1)
+(2)
+(3)
+
+Generator
+Power steering pump bracket
+Collector cover bracket
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 8.5 (0.9, 6.3)
+T2: 16 (1.6, 11.8)
+T3: 22 (2.2, 16.2)
+T4: 25 (2.5, 18.4)
+
+SC(H4DO)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+STARTING/CHARGING SYSTEMS
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+
+D: PREPARATION TOOL
+1. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance, voltage and current.
+
+SC(H4DO)-8
+

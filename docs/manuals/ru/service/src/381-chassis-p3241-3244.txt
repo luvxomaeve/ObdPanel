@@ -1,0 +1,306 @@
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+2. MEASUREMENT OF STEERING EFFORT
+1
+
+Step
+Check
+CHECK STEERING EFFORT.
+Is the steering effort less than
+1) Stop the vehicle on paved road.
+29.4 N (2.99 kgf, 6.6 lbf)?
+2) Start the engine.
+3) Run the engine at idle.
+4) Install a spring scale on the steering wheel.
+5) Pull the spring scale at a right angle to the
+steering wheel, and measure both right and left
+steering wheel efforts.
+
+Yes
+Steering effort is
+normal.
+
+No
+Go to step 2.
+
+PS-01008
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+NOTE:
+When turning the steering more quickly than
+necessary from a direction to the other direction
+at an engine speed of 2,000 rpm or higher,
+steering effort may be heavy. This is caused by
+flow characteristic of the fluid in the oil pump
+and is not a defect.
+CHECK STEERING EFFORT.
+Is the steering effort less than Go to step 3.
+Perform the back1) Stop the engine and lift up the vehicle.
+14 N (1.43 kgf, 3.1 lbf)?
+lash adjustment.
+2) Pull the spring scale at a right angle to the
+steering wheel, and measure both right and left
+steering wheel efforts.
+CHECK STEERING WHEEL EFFORT.
+Is the steering effort less than Go to step 4.
+Replace the steer1) Remove the universal joint.
+2.26 N (0.23 kgf, 0.51 lbf)?
+ing column.
+2) Measure the steering wheel effort.
+Go to step 5.
+Replace the steerCHECK STEERING WHEEL EFFORT.
+Is the difference of steering
+Measure the steering wheel effort.
+effort between right and left
+ing column.
+less than 20%?
+CHECK UNIVERSAL JOINT.
+Is the swing torque of the uni- Go to step 6.
+Replace the uniMeasure the swing torque of joint. (Yoke of
+versal joint less than 7.3 N
+versal joint.
+steering column side) <Ref. to PS-14, INSPEC- (0.74 kgf, 1.64 lbf)?
+TION, Universal Joint.>
+Replace the uniCHECK UNIVERSAL JOINT.
+Is the swing torque of the uni- Go to step 7.
+versal joint less than 3.8 N
+versal joint.
+Measure the swing torque of joint. (Yoke of
+gearbox side) <Ref. to PS-14, INSPECTION, (0.39 kgf, 0.86 lbf)?
+Universal Joint.>
+Go to step 8.
+CHECK FRONT WHEEL.
+Does the front wheels have
+Inspect, readjust
+Check the front wheels.
+unsteady revolution or rattling, and replace if necessary.
+or does the brake drag?
+CHECK TIE-ROD ENDS.
+If the tie-rod ends have
+Inspect and
+Go to step 9.
+Remove the tie-rod ends from housing.
+unsteady revolution or rattling? replace if necessary.
+CHECK GEARBOX.
+Is the turn resistance of the
+Go to step 10.
+Readjust the backMeasure the rotating of gearbox.
+steering gearbox less than 13 N
+lash, and if ineffec<Ref. to PS-33, TURNING RESISTANCE OF (1.33 kgf, 2.9 lbf)? Is the differtive, replace the
+GEARBOX, INSPECTION, Steering Gearbox.> ence between right and left
+faulty parts.
+sides less than 24%?
+
+PS-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+10
+
+Step
+CHECK GEARBOX.
+Measure the sliding of gearbox.
+<Ref. to PS-32, SERVICE LIMIT, INSPECTION, Steering Gearbox.>
+
+Check
+Yes
+No
+Is the sliding resistance of the Steering effort is
+Readjust the backsteering gearbox less than 314 normal.
+lash, and if ineffecN (32 kgf, 71 lbf)? Is the differ- Check the suspen- tive, replace the
+ence between the right and left sion.
+faulty parts.
+sliding resistances less than
+20%?
+
+3. INSPECTION OF CLEARANCE
+This table lists various clearances that must be correctly adjusted to ensure the normal vehicle driving without interfering noise, or any other faults.
+Location
+
+Minimum allowance mm (in)
+3 (0.12)
+15 (0.59)
+10 (0.39)
+10 (0.39)
+10 (0.39)
+10 (0.39)
+5 (0.20)
+5 (0.20)
+10 (0.39)
+10 (0.39)
+8 (0.31)
+8 (0.31)
+10 (0.39)
+5 (0.20)
+5 (0.20)
+5 (0.20)
+5 (0.20)
+10 (0.39)
+
+(1) Crossmember to Hose ASSY
+(2) Front exhaust pipe to hose ASSY
+(3) Front frame side to Hose ASSY
+(4) Turbo cover to hose ASSY
+(5) Master cylinder to return hose
+(6) Master cylinder to hose clip
+(7) VDC H/U to hose ASSY
+(8) Air cleaner to hose ASSY
+(9) Air boot to Hose ASSY
+(10) Air cleaner hose to hose ASSY
+(11) Blow-by hose to hose ASSY
+(12) Over flow hose to hose ASSY
+(13) Brake pipe to return hose
+(14) Front suspension bracket to Return hose
+(15) Front wheel apron to Return hose
+(16) VDC H/U bracket to suction hose
+(17) Air cleaner case to Suction hose
+(18) Air intake duct to suction hose
+(19) Air duct to suction hose
+(20) Front wheel apron to Reservoir tank
+(21) VDC H/U to reserve tank
+(22) Valve housing to DOJ (5MT model)
+(23) Valve housing to Crossmember (Hole)
+(24) Cannon mount to crossmember
+(25) Pipe to crossmember
+(26) Pipe to stabilizer
+(27) Pipe to exhaust pipe
+(28) Tie-rod end to brake dust cover
+(29) Universal joint coupling to turbo cover
+(30) Universal joint column side yoke to Master cylinder (Closest point of approach when the
+universal joint turns by 360°)
+(31) Universal joint coupling to ATF level gauge
+
+PS-56
+
+10 (0.39)
+5 (0.20)
+5 (0.20)
+12 (0.47)
+1 (0.04)
+There must be no contact
+5 (0.20)
+15 (0.59)
+18 (0.71)
+2.5 (0.10)
+15 (0.59)
+5 (0.20)
+10 (0.39)
+
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+(12)
+
+(19)
+(18)
+
+(17)
+
+(8),(9)
+
+(10),(11),(16)
+
+(27)
+
+(26)
+
+(1)
+
+(2)
+
+(7)
+(3)
+
+(28)
+
+(21)
+
+(6)
+
+(25)
+
+(22)
+
+(20)
+
+(13),(14)
+
+(24)
+(23)
+
+(15)
+
+(5)
+
+(29),(31)
+
+(4)
+
+(30)
+
+PS-00968
+
+PS-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+PS-58
+

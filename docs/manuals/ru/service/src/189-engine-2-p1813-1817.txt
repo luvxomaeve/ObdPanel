@@ -1,0 +1,912 @@
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+ENGINE (DIAGNOSTICS)
+
+9. Subaru Select Monitor
+A: OPERATION
+1. HOW TO USE THE SUBARU SELECT
+MONITOR
+1) Prepare the Subaru Select Monitor kit. <Ref. to
+EN(H4DOTC)(diag)-8, PREPARATION TOOL,
+General Description.>
+
+EN-05692
+
+2) Prepare the personal computer which has been
+installed the Subaru Select Monitor.
+3) Connect the USB cable between SDI (Subaru
+Diagnosis Interface) and USB port on the personal
+computer (dedicated port for the Subaru Select
+Monitor).
+NOTE:
+The dedicated port for the Subaru Select Monitor
+means the USB port which was used to install the
+Subaru Select Monitor.
+4) Connect the diagnosis cable to the SDI.
+5) Connect the SDI to data link connector located in
+the lower portion of the instrument panel (on the
+driver’s side).
+
+EN-06148
+
+CAUTION:
+Do not connect the scan tools except for Subaru Select Monitor and general scan tool.
+6) Start up the personal computer.
+7) Turn the ignition switch to ON (engine OFF), and
+run the “PC application for Subaru Select Monitor”.
+8) Call up DTC and data, then record them.
+NOTE:
+For detailed operation procedure, refer to the “PC
+application help for Subaru Select Monitor”.
+
+EN(H4DOTC)(diag)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+ENGINE (DIAGNOSTICS)
+
+2. READ CURRENT DATA FOR ENGINE (NORMAL MODE)
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On «Engine Diagnosis» display, select {Current Data Display & Save}.
+5) On «Current Data Display & Save» display, select {Normal sampling}.
+6) Using the scroll key, scroll the display screen up or down until the desired data is shown.
+• A list of the support data is shown in the following table.
+
+Engine load
+
+Engine Load
+
+Unit of
+measure
+%
+
+Engine coolant temperature signal
+
+Coolant Temp.
+
+°C or °F
+
+A/F correction #1
+A/F learning #1
+
+A/F Correction #1
+A/F Learning #1
+
+Intake manifold absolute pressure
+
+Mani. Absolute Pressure
+
+Engine speed signal
+
+Engine Speed
+
+Meter vehicle speed signal
+
+Vehicle Speed
+
+Ignition timing signal
+
+Ignition Timing
+
+km/h or
+MPH
+deg
+
+Intake air temperature signal
+
+Intake Air Temp.
+
+°C or °F
+
+Intake air amount
+
+Mass Air Flow
+
+g/s or lb/m
+
+Throttle opening angle signal
+Rear oxygen sensor voltage
+Battery voltage
+
+Throttle Opening Angle
+Rear O2 Sensor
+Battery Voltage
+
+%
+V
+V
+
+Mass air flow voltage
+Injection 1 pulse width
+
+Air Flow Sensor Voltage
+Fuel Injection #1 Pulse
+
+Atmospheric pressure
+
+Atmosphere Pressure
+
+V
+ms
+mmHg, kPa,
+inHg or psig
+
+Intake manifold relative pressure
+
+Mani. Relative Pressure
+
+mmHg, kPa,
+inHg or psig
+
+Learned ignition timing
+Acceleration opening angle signal
+Fuel temperature signal
+Primary supercharged pressure control signal
+Purge control solenoid duty ratio
+Tumble generator valve RH opening signal
+Tumble generator valve LH opening signal
+Fuel pump duty ratio
+AVCS advance angle amount RH
+AVCS advance angle amount LH
+
+Learned Ignition Timing
+Accel. Opening Angle
+Fuel Temp.
+Primary Control
+CPC Valve Duty Ratio
+TGV Position Sensor R
+TGV Position Sensor L
+Fuel Pump Duty
+VVT Adv. Ang. Amount R
+VVT Adv. Ang. Amount L
+
+deg
+%
+°C or °F
+%
+%
+V
+V
+%
+deg
+deg
+
+Air intake absolute
+pressure — Atmospheric
+pressure
+0 deg
+0.0%
++28°C or 82°F
+0.0%
+0 — 25%
+0.81 V
+0.81 V
+30 — 40%
+±5 deg
+±5 deg
+
+Oil flow control solenoid valve duty RH (AVCS)
+Oil flow control solenoid valve duty LH (AVCS)
+Oil flow control solenoid valve current RH
+Oil flow control solenoid valve current LH
+
+OCV Duty R
+OCV Duty L
+OCV Current R
+OCV Current L
+
+%
+%
+mA
+mA
+
+0 — 20%
+0 — 20%
+40 — 100 mA
+40 — 100 mA
+
+Contents
+
+Display
+
+EN(H4DOTC)(diag)-36
+
+%
+%
+mmHg, kPa,
+inHg or psig
+
+rpm
+
+Note (at idling)
+21.0%
+80 — 100°C or
+176 — 212°F
+–10 — +10%
+–15 — +15%
+220 — 275 mmHg,
+29.5 — 37 kPa,
+8.7 — 10 inHg or
+4.2 — 5.3 psig
+630 — 770 rpm (Agree
+with the tachometer indication)
+0 km/h or 0 MPH
+(at parking)
+10 — 15 deg
+20 — 50°C or
+68 — 122°F
+2.1 — 3.1 g/s or
+0.35 — 0.40 lb/m
+2.0 — 2.4%
+0 — 1.0 V
+12 — 15 V
+1.0 — 1.7 V
+1.2 — 2.2 ms
+—
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+ENGINE (DIAGNOSTICS)
+
+Fuel level sensor resistance
+Odometer
+#1 cylinder roughness monitor
+#2 cylinder roughness monitor
+#3 cylinder roughness monitor
+#4 cylinder roughness monitor
+
+Unit of
+measure
+A/F Sensor #1 Current
+mA
+A/F Sensor #1 Resistance
+Ω
+A/F Sensor #1
+—
+A/F Correction #3
+%
+A/F Learning #3
+%
+Throttle Motor Duty
+%
+Throttle Motor Voltage
+V
+Sub-Throttle Sensor
+V
+Main-Throttle Sensor
+V
+Sub-Accelerator Sensor
+V
+Main-Accelerator Sensor
+V
+mmHg, kPa,
+Sec. Air Piping Pressure
+inHg or psig
+Sec. Air Flow
+g/s or lb/m
+km/h or
+Memorized Cruise Speed
+MPH
+Fuel level resistance
+Ω
+Odometer
+km
+Roughness Monitor #1
+—
+Roughness Monitor #2
+—
+Roughness Monitor #3
+—
+Roughness Monitor #4
+—
+
+Knock sensor correction
+
+Knocking Correction
+
+Fuel tank pressure signal
+
+Fuel Tank Pressure
+
+AT vehicle ID signal
+D-check require Flag
+
+Neutral position switch signal
+Soft idle switch signal
+Ignition switch signal
+Power steering switch signal
+Air conditioning switch signal
+Starter switch signal
+Rear oxygen monitor
+Knocking signal
+Crankshaft position sensor signal
+Camshaft position sensor signal
+Rear defogger switch signal
+Blower fan switch signal
+Light switch signal
+A/C middle pressure switch signal
+Air conditioner compressor relay output signal
+
+AT Vehicle ID Signal
+D-check Require Flag
+Delivery Mode Connector
+(Test Mode Connector)
+Neutral switch
+Idle Switch Signal
+Ignition Switch
+P/S Switch
+A/C Switch
+Starter Switch
+Rear O2 Rich Signal
+Knocking Signal
+Crankshaft Position Sig.
+Camshaft Position Sig.
+Rear Defogger SW
+Blower Fan SW
+Light Switch
+A/C Mid Pressure Switch
+A/C Compressor Signal
+
+Radiator fan relay 1 signal
+Radiator fan relay 2 signal
+PCV hose assembly diagnosis signal
+Pressure control solenoid valve assembly signal
+Tumble generator valve output signal
+Tumble generator valve driving signal
+
+Radiator Fan Relay #1
+Radiator Fan Relay #2
+Blow-by leak Connector
+PCV Solenoid Valve
+TGV Output
+TGV Drive
+
+Contents
+
+Display
+
+A/F sensor current value 1
+A/F sensor resistance value 1
+A/F sensor output lambda 1
+A/F correction #3
+A/F learning #3
+Throttle motor duty
+Throttle motor voltage
+Sub throttle sensor voltage
+Main throttle sensor voltage
+Sub accelerator sensor voltage
+Main acceleration sensor voltage
+Secondary air supply piping pressure signal
+Secondary airflow signal
+Memory vehicle speed
+
+Delivery (test) mode terminal
+
+EN(H4DOTC)(diag)-37
+
+Note (at idling)
+–20 — 20 mA
+27 — 35 mA
+1.0
+0.00%
+0.00%
+–5%
+12 — 15 V
+1.5 V
+0.6 V
+1.1 V
+1.0 V
+765 mmHg, 102 kPa,
+30.1 inHg or 14.8 psig
+0.00 g/s or 0.00 lb/m
+—
+4 — 96 Ω
+—
+0
+0
+0
+0
+
+deg
+mmHg, kPa,
+inHg or psig
+—
+—
+
+0.0 deg
++8.8 mmHg, +1.2 kPa,
++0.4 inHg or 0.2 psig
+ON/OFF
+OFF
+
+—
+
+OFF
+
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+ON
+ON
+ON
+OFF (when OFF)
+OFF (when OFF)
+OFF
+Rich/Lean
+OFF
+ON
+ON
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+
+—
+—
+—
+—
+—
+—
+
+OFF (when OFF)
+OFF (when OFF)
+Connected
+OFF (when OFF)
+OFF
+Closing direction
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+ENGINE (DIAGNOSTICS)
+Contents
+
+Display
+
+Drain valve signal
+Purge control solenoid valve 2 signal
+AT coordinate retard angle demand signal
+AT coordinate fuel cut demand signal
+Vehicle dynamics control (VDC) torque down prohibition
+output
+Vehicle dynamics control (VDC) torque down demand
+AT coordinate permission signal
+ETC motor relay signal
+Clutch switch signal
+Stop light switch signal
+SET/COAST switch signal
+RES/ACC switch signal
+Brake switch signal*
+Main switch signal
+Secondary air combination valve relay 2 signal
+Secondary air pump relay signal
+Secondary air combination valve relay 1 signal
+Cruise control cancel switch signal
+Malfunction indicator light signal
+
+Unit of
+measure
+
+Note (at idling)
+
+Vent Control Solenoid
+Valve
+CPC Solenoid 2
+Retard Signal from AT
+Fuel Cut signal from AT
+
+—
+
+OFF (when OFF)
+
+—
+—
+—
+
+OFF (when OFF)
+OFF
+OFF
+
+Ban of Torque Down
+
+—
+
+ON
+
+—
+
+OFF
+
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+ON/OFF
+ON
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when OFF)
+OFF (when unlit)
+
+Request Torque Down
+VDC
+Torque Permission Signal
+ETC Motor Relay
+Clutch Switch
+Stop Light Switch
+SET/COAST Switch
+RESUME/ACCEL Switch
+Brake Switch
+Main Switch
+Sec. Air Combi V Relay 2
+Sec. Air Pump Relay
+Sec. Air Combi V Relay 1
+CC Cancel SW
+MIL On Flag
+
+NOTE:
+• For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+• *: For models without cruise control, the brake switch signal does not change.
+
+3. READ CURRENT DATA FOR ENGINE (OBD MODE)
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On «Engine Diagnosis» display, select {OBD System}.
+5) On «OBD Menu» display, select {Current Data Display & Save}.
+6) On «Current Data Display & Save» display, select {All data display}.
+7) Using the scroll key, scroll the display screen up or down until the desired data is shown.
+• A list of the support data is shown in the following table.
+Contents
+Number of diagnosis code
+Condition of malfunction indicator light
+Monitoring test of misfire
+Monitoring test of misfire
+Monitoring test of fuel system
+Monitoring test of fuel system
+Monitoring test of comprehensive component
+Monitoring test of comprehensive component
+Test of catalyst
+Test of catalyst
+Test of heating-type catalyst
+Test of heating-type catalyst
+
+Display
+
+Note (at idling)
+
+Number of Diag. Code:
+MI(MIL)
+Misfire monitoring (Supp)
+Misfire monitoring (Rdy)
+Fuel system monitoring (Supp)
+Fuel system monitoring (Rdy)
+Component monitoring (Supp)
+Component monitoring (Rdy)
+Catalyst Diagnosis (Supp)
+Catalyst Diagnosis (Rdy)
+Heated catalyst (Supp)
+Heated catalyst (Rdy)
+
+0
+OFF
+YES
+YES
+YES
+YES
+YES
+YES
+YES
+NO
+NO
+N/A
+
+EN(H4DOTC)(diag)-38
+
+Unit of
+measure
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+ENGINE (DIAGNOSTICS)
+Contents
+
+Display
+
+Test of evaporative emission purge control system
+Test of evaporative emission purge control system
+Secondary air system test
+Secondary air system test
+Test of air conditioning system refrigerant
+Test of air conditioning system refrigerant
+Test of oxygen sensor
+Test of oxygen sensor
+Test of oxygen sensor heater
+Test of oxygen sensor heater
+Test of EGR system
+Test of EGR system
+Air fuel ratio control system for bank 1
+Engine load data
+Engine coolant temperature signal
+Short term fuel trim by front oxygen (A/F) sensor (Bank 1)
+Long term fuel trim by front oxygen (A/F) sensor (Bank 1)
+Intake manifold absolute pressure signal
+Engine speed signal
+Vehicle speed signal
+#1 Cylinder ignition timing
+Intake air temperature signal
+Intake air amount
+Throttle position signal
+Secondary air control status
+Oxygen sensor (Bank 1 Sensor 2)
+A/F correction (Bank 1 Sensor 2)
+On-board diagnostic system
+Front oxygen (A/F) sensor (Bank 1 Sensor 1)
+Oxygen sensor (Bank 1 Sensor 2)
+Elapsed time after engine start
+Travel distance after the malfunction indicator light illuminates
+A/F lambda signal (Bank 1 Sensor 1)
+A/F sensor output signal (Bank 1 Sensor 1)
+Evaporative purge
+Fuel level signal
+Number of warm ups after DTC clear
+Travel distance after DTC clear
+Fuel tank pressure signal
+Atmospheric pressure signal
+A/F lambda signal (Bank 1 Sensor 1)
+A/F sensor output signal (Bank 1 Sensor 1)
+Catalytic temperature #1
+Monitoring test of misfire
+Monitoring test of misfire
+Monitoring test of fuel system
+
+Evaporative purge system
+(Supp)
+Evaporative purge system
+(Rdy)
+Secondary air system (Supp)
+Secondary air system (Rdy)
+A/C system refrigerant (Supp)
+A/C system refrigerant (Rdy)
+Oxygen sensor (Supp)
+Oxygen sensor (Rdy)
+O2 Heater Diagnosis (Supp)
+O2 Heater Diagnosis (Rdy)
+EGR system (Supp)
+EGR system (Rdy)
+Fuel system for Bank 1
+Calculated load value
+Coolant Temp.
+Short term fuel trim B1
+Long term fuel trim B1
+Mani. Absolute Pressure
+Engine Speed
+Vehicle Speed
+Ignition timing adv. #1
+Intake Air Temp.
+Mass Air Flow
+Throttle Opening Angle
+Secondary air system
+Oxygen sensor #12
+Short term fuel trim #12
+OBD System
+Oxygen sensor #11
+Oxygen sensor #12
+Time Since Engine Start
+Lighted MI lamp history
+A/F Sensor #11
+A/F Sensor #11
+Commanded Evap Purge
+Fuel Level
+Number of warm-ups
+Meter since DTC cleared
+Fuel Tank Pressure
+Atmosphere Pressure
+A/F Sensor #11
+A/F Sensor #11
+Catalyst Temperature #11
+Misfire monitoring (Enable)
+Misfire monitoring (Comp)
+Fuel system monitoring
+(Enable)
+
+EN(H4DOTC)(diag)-39
+
+Note (at idling)
+
+Unit of
+measure
+
+YES
+
+—
+
+NO
+
+—
+
+YES
+NO
+NO
+N/A
+YES
+NO
+YES
+YES
+NO
+N/A
+Cl_normal
+19.2
+96
+17.2
+5.5
+248
+846
+0
+13.5
+44
+3.6
+13
+Stop
+0.1 — 0.7
+0.0
+OBD/OBD2
+Supported
+Supported
+—
+
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+%
+°C
+%
+%
+mmHg
+rpm
+km/h
+°
+°C
+g/s
+%
+—
+V
+%
+—
+—
+—
+sec
+
+—
+
+km
+
+0.951
+2.468
+0
+—
+—
+—
+9.664
+Atmospheric pressure
+0.957
+–0.18
+—
+YES
+YES
+
+—
+V
+%
+%
+—
+km
+mmHg
+mmHg
+—
+mA
+°C
+—
+—
+
+YES
+
+—
+

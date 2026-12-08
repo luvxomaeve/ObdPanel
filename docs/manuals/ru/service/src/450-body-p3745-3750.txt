@@ -1,0 +1,401 @@
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Remote Control Mirror System
+GLASS/WINDOWS/MIRRORS
+
+6. Remote Control Mirror System
+A: WIRING DIAGRAM
+Refer to “Remote Control Mirror System” in the wiring diagram. <Ref. to WI-156, WIRING DIAGRAM, Remote Control Mirror System.>
+
+B: INSPECTION
+Symptoms
+All functions do not operate.
+
+One side of the mirror motor does not operate.
+
+Mirror heater does not operate.
+
+Repair order
+1. Check the fuse (F/B No. 6).
+2. Check the remote control mirror switch.
+3. Check the wiring harness.
+1. Check the remote control mirror switch.
+2. Check the mirror motor.
+3. Check the wiring harness.
+1. Check the defogger switch.
+2. Check the mirror heater.
+3. Check the wiring harness.
+
+NOTE:
+The mirror heater operates with the rear window defogger at the same time. Refer to “INSPECTION” of “Rear
+Window Defogger System” for details. <Ref. to GW-28, INSPECTION, Rear Window Defogger System.>
+
+C: NOTE
+For procedure of each component in the remote control mirror system, refer to the respective section.
+• Scalp cap: <Ref. to GW-14, Scalp Cap.>
+• Outer mirror assembly: <Ref. to GW-15, Outer Mirror Assembly.>
+• Outer mirror: <Ref. to GW-16, Outer Mirror.>
+• Remote control mirror switch: <Ref. to GW-17, Remote Control Mirror Switch.>
+
+GW-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Scalp Cap
+GLASS/WINDOWS/MIRRORS
+
+7. Scalp Cap
+A: REPLACEMENT
+1) Remove the mirror. <Ref. to GW-16, REPLACEMENT, Outer Mirror.>
+2) Press-in the clips (A) from inside of outer mirror.
+(A)
+
+(A)
+
+(A)
+
+(A)
+GW-00726
+
+3) Pull the scalp cap towards the front of the outer
+mirror, then remove the scalp cap.
+CAUTION:
+Be careful not to apply excessive force when
+removing the scalp cap, as the lower hooks
+may become damaged.
+4) Align clip (A) on the reverse side of the scalp cap
+and the clip attachment hole of the outer mirror,
+and push the scalp cap in.
+(A)
+
+(A)
+
+GW-00727
+
+5) Install the scalp cap securely.
+
+GW-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Outer Mirror Assembly
+GLASS/WINDOWS/MIRRORS
+
+8. Outer Mirror Assembly
+
+C: INSPECTION
+
+A: REMOVAL
+
+1) Disconnect the outer mirror connector.
+2) Apply battery voltage between the outer mirror
+connector terminals and check the mirror operation.
+• Model without mirror heater
+
+1) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+2) Disconnect the outer mirror connector.
+3) Remove the bolts to remove outer mirror assembly.
+
+1 2
+3
+4 5 6 7 8
+GW-00729
+
+Switch position
+OFF
+UP
+DOWN
+LEFT
+RIGHT
+
+GW-00641
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+4.5 N·m (0.46 kgf-m, 3.3 ft-lb)
+
+Terminal No.
+—
+6 (+) and 3 (–)
+3 (+) and 6 (–)
+7 (+) and 3 (–)
+3 (+) and 7 (–)
+
+• Model with mirror heater
+
+1 2
+3 4
+5 6 7 8 9 10
+GW-00958
+
+Switch position
+OFF
+UP
+DOWN
+LEFT
+RIGHT
+Folding
+Unfolding
+
+Terminal No.
+—
+7 (+) and 3 (–)
+3 (+) and 7 (–)
+8 (+) and 3 (–)
+3 (+) and 8 (–)
+6 (+) and 3 (–)
+3 (+) and 6 (–)
+
+3) Replace the outer mirror assembly if faulty is
+found in the inspection.
+NOTE:
+There always exists a current of 1.2 mA at the electric retraction terminal.
+
+GW-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Outer Mirror
+GLASS/WINDOWS/MIRRORS
+
+9. Outer Mirror
+A: REPLACEMENT
+CAUTION:
+• When removing the mirror, be careful not to
+damage the back surface of mirror with a flat tip
+screwdriver.
+• When installing the mirror, insert the fitting
+area securely.
+1) Face the mirror upward.
+2) Disconnect the ground cable from battery. (Model with mirror heater)
+3) Lift the lower part of the mirror and the outer
+side, and remove fitting (1) and (2).
+
+(2)
+
+(1)
+
+(2)
+
+GW-00685
+
+4) Disconnect the mirror heater connector. (Model
+with mirror heater)
+
+GW-00730
+
+5) Attach a mirror to the fitting area (1), and attach
+the worm to the fitting area (2).
+CAUTION:
+When installing the mirror, insert the worm securely.
+
+GW-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Remote Control Mirror Switch
+GLASS/WINDOWS/MIRRORS
+
+10.Remote Control Mirror
+Switch
+
+• Switch the change over switch to the right side.
+Switch position
+OFF
+
+A: REMOVAL
+
+UP
+
+1) Remove the instrument panel lower cover. <Ref.
+to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+2) Remove the remote control mirror switch from
+instrument panel lower cover.
+
+DOWN
+LEFT
+
+B: INSTALLATION
+
+RIGHT
+
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+
+Terminal No.
+—
+8 and 3, 6 and 7
+8 and 6, 3 and 7
+8 and 2, 6 and 7
+8 and 6, 2 and 7
+
+Standard
+1 MΩ or
+more
+Less than 1
+Ω
+Less than 1
+Ω
+Less than 1
+Ω
+Less than 1
+Ω
+
+• Switch the change over switch to the left side.
+
+1) Disconnect the remote control mirror switch connector.
+2) Check the resistance between remote control
+mirror switch terminals.
+
+Switch position
+OFF
+UP
+DOWN
+LEFT
+
+10 9 8 7 6 5 4 3 2 1
+
+RIGHT
+
+Terminal No.
+—
+8 and 4, 6 and 7
+8 and 6, 4 and 7
+8 and 5, 6 and 7
+8 and 6, 5 and 7
+
+Standard
+1 MΩ or
+more
+Less than 1
+Ω
+Less than 1
+Ω
+Less than 1
+Ω
+Less than 1
+Ω
+
+• Folding switch
+GW-00643
+
+Switch position
+Folding
+Unfolding
+
+Terminal No.
+8 and 9, 7 and 10
+8 and 10, 7 and 9
+
+Standard
+Less than 1
+Ω
+Less than 1
+Ω
+
+3) Replace the remote control mirror switch if the
+inspection result is not within the standard value.
+
+GW-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Door Glass
+GLASS/WINDOWS/MIRRORS
+
+11.Rear Door Glass
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+Make sure that the glass run rubber is placed
+securely in door frame and sash.
+Install each part in the reverse order of removal.
+
+1) Remove the rear door trim. <Ref. to EI-44,
+REAR DOOR, REMOVAL, Door Trim.>
+2) Remove the sealing cover. <Ref. to EB-21, REMOVAL, Rear Sealing Cover.>
+3) Operate the power window switch to move the
+glass, and remove the bolts.
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to GW-4, REAR DOOR GLASS,
+COMPONENT, General Description.>
+
+GW-00654
+
+4) Remove the glass from the carrier plate, and
+while holding the glass, lower the carrier plate
+alone to the lowest position.
+CAUTION:
+Without the carrier plate lowered to the bottom
+most position, do not lower the glass by itself
+to the lowest position within the door panel.
+Otherwise the glass may come off of the sash
+and become damaged.
+5) Lower the glass slowly to the bottom most position in the door panel.
+6) Remove the bolts and nuts, and then remove the
+sash. (Remove the upper attachment point first.)
+
+GW-00655
+
+7) Remove the glass run rubber.
+8) Remove the door glass while tilting.
+CAUTION:
+Avoid impact and damage to the glass.
+
+GW-18
+

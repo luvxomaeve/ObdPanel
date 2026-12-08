@@ -1,0 +1,527 @@
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Brake Pad
+BRAKE
+
+2. Front Brake Pad
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Apply a thin coat of Molykote M7439 (Part No.
+K0770YA000) or grease contained in the pad kit to
+the pad clip.
+
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Remove the caliper bolt.
+
+BR-00596
+
+2) Apply a thin coat of Molykote AS880N (Part No.
+K0777YA010) or grease contained in the pad kit to
+both surfaces of the pad inner shim.
+
+BR-00339
+
+3) Raise the caliper body and support it.
+NOTE:
+Do not disconnect the brake hose from the caliper
+body.
+4) Remove the pads.
+
+BR-00837
+
+3) Install the pad to support.
+
+BR-00849
+
+CAUTION:
+• Be sure to install so that the pad return
+spring faces the input side of the direction of
+brake rotor rotation, as shown in the figure.
+• Correctly install the pad return spring to the
+supporting surface of the pad clip as shown in
+the figure.
+• If the pad return spring is deformed or damaged, replace the brake pad.
+
+(1)
+
+(2)
+(3)
+
+(1) Pad return spring
+(2) Supporting surface of pad clip
+(3) Direction of brake rotor rotation
+
+BR-12
+
+BR-00885
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Brake Pad
+BRAKE
+
+NOTE:
+Install the pad indicator in proper direction.
+
+C: INSPECTION
+Check the pad thickness A.
+
+(1)
+(5)
+
+(6)
+(2)
+A
+
+(5)
+
+BR-00888
+
+(6)
+(3)
+
+Standard
+Pad thickness A
+mm (in) Wear limit
+
+(5)
+
+(6)
+(4)
+(5)
+
+(6)
+BR-00886
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+LH — IN
+LH — OUT
+RH — IN
+RH — OUT
+Pad indicator
+Pad return spring
+
+11 (0.433)
+1.5 (0.059)
+
+NOTE:
+• Always replace the pads of both wheels and both
+sides as a set.
+• Replace pad clips if they are twisted or worn.
+• Wear indicators are installed on the inner and
+outer disc brake pads.
+If the pad is worn to the limit, the end of wear indicator contacts disc rotor, and a squeaking sound is
+heard as the wheel rotates. If the sound is heard,
+replace the pad.
+• Replace the pad if there is oil or grease on it.
+
+4) Install the caliper body to the support.
+Tightening torque:
+27 N·m (2.75 kgf-m, 19.9 ft-lb)
+
+BR-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Disc Rotor
+BRAKE
+
+3. Front Disc Rotor
+
+C: INSPECTION
+
+A: REMOVAL
+
+1) Check the front wheel bearing play and axle hub
+runout before the inspection of disc rotor runout
+limit. <Ref. to DS-16, INSPECTION, Front Axle.>
+2) Secure the disc rotor by tightening the five wheel
+nuts.
+3) Set a dial gauge 10 mm (0.39 in) inward from the
+disc rotor outer circumference. Rotate the disc rotor
+to check runout. If the disc rotor runout exceeds the
+limit, resurface the disc rotor. After grinding, check
+the thickness of the disc rotor according to the procedure in step 4).
+
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Remove the caliper body assembly from housing, and suspend it from the strut using a wire.
+CAUTION:
+Be careful not to stretch the brake hose.
+
+BR-00017
+
+3) Remove the disc rotor.
+NOTE:
+If it is difficult to remove the disc rotor from the hub,
+drive an 8 mm bolt into the threaded section (B) of
+the rotor, then remove the rotor.
+
+BR-00019
+
+Disc rotor runout limit:
+0.05 mm (0.0020 in)
+4) Set a micrometer 10 mm (0.39 in) inward from
+the disc rotor outer perimeter, and then measure
+the disc rotor thickness. If the disc rotor thickness
+(A) exceeds the service limit, replace with a new
+disc rotor.
+
+B
+A
+BR-00018
+
+4) Remove mud and foreign matter from the caliper
+body assembly.
+
+B
+A
+
+B: INSTALLATION
+
+BR-00018
+
+1) Install the disc rotor.
+2) Install the caliper body assembly to the housing.
+Tightening torque:
+80 N·m (8.16 kgf-m, 59.0 ft-lb)
+3) Install the front wheels.
+
+Disc rotor thickness A
+mm (in)
+
+BR-14
+
+Standard
+
+Limit
+
+Disc rotor
+diameter
+
+24 (0.94)
+
+22 (0.87)
+
+294 (11.57)
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Disc Brake Assembly
+BRAKE
+
+4. Front Disc Brake Assembly
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Apply a thin coat of Molykote M7439 (Part No.
+K0770YA000) or grease contained in the pad kit to
+the support.
+
+CAUTION:
+Do not allow brake fluid to come in contact with
+vehicle body. If it does, wash off with water and
+wipe away completely.
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Remove the union bolt, and disconnect the
+brake hose from the caliper body.
+
+BR-00597
+
+2) Install the support to the housing.
+Tightening torque:
+80 N·m (8.16 kgf-m, 59.0 ft-lb)
+3) Apply a thin coat of Molykote M7439 (Part No.
+K0770YA000) or grease contained in the pad kit to
+the pad clip.
+
+BR-00021
+
+3) Remove the bolts which secure the caliper body.
+
+BR-00596
+BR-00022
+
+4) Raise the caliper body, and then move it toward
+vehicle center to separate it from the support.
+5) Remove the brake pad, and then remove the
+support from the housing.
+
+4) Apply a thin coat of Molykote AS880N (Part No.
+K0777YA010) or grease contained in the pad kit to
+both surfaces of the pad inner shim.
+
+NOTE:
+Remove the support only when replacing the rotor
+or support. It is not necessary to remove it when
+servicing the caliper body.
+
+BR-00837
+
+BR-00023
+
+6) Remove mud and foreign matter from the caliper
+body and the support.
+
+BR-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Disc Brake Assembly
+BRAKE
+
+5) Install the pad to support.
+CAUTION:
+• Be sure to install so that the pad return
+spring faces the input side of the direction of
+brake rotor rotation, as shown in the figure.
+• Correctly install the pad return spring to the
+supporting surface of the pad clip as shown in
+the figure.
+• If the pad return spring is deformed or damaged, replace the brake pad.
+
+NOTE:
+Install the pad indicator in proper direction.
+(1)
+(5)
+
+(6)
+(2)
+(5)
+
+(6)
+(3)
+(1)
+
+(5)
+
+(6)
+
+(2)
+(3)
+
+(4)
+(5)
+
+BR-00885
+
+(1) Pad return spring
+(2) Supporting surface of pad clip
+(3) Direction of brake rotor rotation
+
+(6)
+BR-00886
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+LH — IN
+LH — OUT
+RH — IN
+RH — OUT
+Pad indicator
+Pad return spring
+
+6) Install the caliper body to the support.
+Tightening torque:
+27 N·m (2.75 kgf-m, 19.9 ft-lb)
+7) Connect the brake hose using a new brake hose
+gasket.
+Tightening torque:
+18 N·m (1.84 kgf-m, 13.3 ft-lb)
+8) Bleed air from the brake system. <Ref. to BR-33,
+PROCEDURE, Air Bleeding.>
+
+BR-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Disc Brake Assembly
+BRAKE
+
+C: DISASSEMBLY
+
+D: ASSEMBLY
+
+1) Remove mud and foreign matter from the caliper
+body and the support.
+
+1) Clean the inside of the caliper body using brake
+fluid.
+2) Apply a coat of brake fluid to piston seal and install the piston seal to the caliper body groove.
+3) Apply a coat of brake fluid to the inner surface of
+cylinder and the entire outer surface of the piston.
+4) Apply NIGLUBE RX-2 (Part No. 000041000) or
+grease contained in the piston seal kit to the boot,
+and install it to the groove at the end of the cylinder.
+5) Insert the piston into cylinder.
+
+CAUTION:
+Be careful not to allow foreign matter to enter
+the brake hose connector.
+2) Place a wooden block in the caliper body as
+shown in the figure to prevent the piston from jumping out and being damaged.
+3) Gradually apply compressed air via the brake
+hose installation hole to push the piston out.
+
+CAUTION:
+Do not force the piston into cylinder.
+(2)
+
+(1)
+
+(1)
+
+BR-00026
+
+(1) Place a wooden block of 30 mm (1.18 in) width.
+
+BR-00242
+
+4) Remove the piston boot.
+
+(1) Piston
+(2) Piston boot
+
+6) Position the boot in the grooves on cylinder and
+piston.
+(3)
+(4)
+(2)
+(1)
+BR-00240
+
+5) Remove the piston seal (1) from the caliper body
+cylinder.
+CAUTION:
+Do not damage the cylinder and piston seal
+groove.
+
+BR-00243
+
+(1)
+(2)
+(3)
+(4)
+
+(1)
+
+Piston
+Piston boot
+Caliper body
+Piston seal
+
+7) Apply NIGLUBE RX-2 (Part No. 000041000) or
+grease contained in the piston seal kit to the lock
+pin, guide pin outer surface, cylinder inner surface,
+and boot grooves.
+BR-00027
+
+6) Remove the guide pin and boot from caliper
+body.
+
+BR-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Disc Brake Assembly
+BRAKE
+
+8) Insert the lock pin and guide pin boot into the
+support.
+CAUTION:
+Insert the lock pin and guide pin into specified
+position, and make sure that they slide and seat
+properly.
+: (3)
+(1)
+
+(2)
+
+BR-00362
+
+(1) Pin boot
+(2) Lock pin or guide pin
+(3) Grease applied area
+
+E: INSPECTION
+1) Repair or replace the faulty parts.
+2) Check the caliper body and piston for uneven
+wear, damage or rust.
+3) Check the rubber parts for damage or deterioration.
+
+BR-18
+

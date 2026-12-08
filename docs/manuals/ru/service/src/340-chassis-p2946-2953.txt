@@ -1,0 +1,313 @@
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+DIFFERENTIALS
+
+9. General Diagnostic Table
+A: INSPECTION
+Symptom or trouble
+1. Oil leakage
+
+Possible cause
+(1) Worn, scratched, or incorrectly seated
+front or side oil seal. Scored, battered or
+excessively worn sliding surface of companion flange.
+(2) Clogged or damaged air breather cap.
+(3) Loose bolts on the side retainer, or
+incorrectly fitted O-ring.
+(4) Loose rear cover attachment bolts or
+damaged gasket.
+(5) Loose filler plug or drain plug.
+(6) Wear, damage or incorrect fitting of
+drive shaft, side retainer or oil seal.
+
+2. Seizure
+NOTE:
+Seized or damaged parts should be replaced, and also other parts should be
+thoroughly checked for any defect and
+should be repaired or replaced as required.
+3. Damage
+NOTE:
+Damaged parts should be replaced, and
+also other parts should be thoroughly
+checked for any defect and should be repaired or replaced as required.
+
+4. Noises when starting or shifting
+gears
+NOTE:
+Noises may be caused by differential assembly, universal joint, wheel bearing,
+etc. Find out what is actually making noise
+before disassembling.
+
+5. Noises when cornering
+
+(1) Insufficient backlash for hypoid driven
+gear.
+(2) Excessive preload for side, rear or
+front bearing.
+(3) Insufficient or improper oil used.
+
+(1) Improper backlash for hypoid driven
+gear.
+(2) Insufficient or excessive preload for
+side, rear or front bearing.
+(3) Excessive backlash for side gear.
+(4) Loose bolts and nuts such as hypoid
+driven gear bolt.
+
+Remedy
+Repair or replace.
+
+Clean, repair or replace.
+Tighten the bolts to specified torque.
+Replace the O-ring.
+Replace the gasket, and tighten the bolts
+to specified torque.
+Apply liquid gasket, and tighten to the
+specified torque.
+Repair or replace.
+Readjust or replace.
+Readjust or replace.
+Add recommended oil to the specified
+level.
+Readjust or replace.
+Readjust or replace.
+Replace gear or thrust washer.
+Retighten.
+
+(5) Damage due to overloading.
+(1) Improper tooth contact of hypoid
+driven gear and drive pinion
+(2) Excessive backlash for hypoid driven
+gear
+(3) Excessive backlash for side gear.
+(4) Insufficient preload for front or rear
+bearing.
+(5) Loose drive pinion nut.
+(6) Loose bolts and nuts such as side
+retainer attachment bolt.
+(1) Damaged differential gear.
+(2) Excessive wear or damage of thrust
+washer.
+
+Replace.
+Readjust. (Drive pinion shim adjustment,
+backlash adjustment)
+Replace the gear or the pinion height
+adjusting washer.
+Replace gear or thrust washer.
+Readjust.
+
+(3) Broken pinion mate shaft.
+(4) Stuck or damaged side bearing
+
+Replace.
+Replace.
+
+DI-46
+
+Tighten to the specified torque.
+Tighten to the specified torque.
+Replace.
+Replace.
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+DIFFERENTIALS
+Symptom or trouble
+6. Gear noise
+NOTE:
+Since noises from engine, muffler, transmission, propeller shaft, wheel bearings,
+tires, and body are sometimes mistaken
+for noises from differential assembly, be
+careful in checking them. Inspection
+methods to locate noises include coasting, accelerating, cruising, and lifting-up
+all four wheels. Perform these inspections
+according to the condition of trouble.
+When listening to noises, shift the gear
+into four-wheel drive and fourth speed position, trying to pick up only differential
+noise.
+
+Possible cause
+(1) Improper tooth contact of hypoid
+driven gear and drive pinion
+(2) Improper backlash for hypoid driven
+gear
+(3) Scored or chipped teeth of hypoid
+gear.
+(4) Scuffed hypoid gear
+(5) Improper preload for front or rear
+bearings.
+(6) Stuck, scored or damaged front or
+rear bearing
+(7) Stuck, scored or damaged side bearing
+(8) Vibrating differential gear.
+
+DI-47
+
+Remedy
+Readjust or replace the hypoid gear set.
+Readjust.
+Replace hypoid gear set.
+Replace hypoid gear set.
+Readjust.
+Replace.
+Replace.
+Replace the differential gear.
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+DIFFERENTIALS
+
+DI-48
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+TRANSFER CASE
+
+TC
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+
+Page
+General Description ...................................................................................2
+Transfer Case and Extension Case Assembly ...........................................3
+Transfer Clutch ...........................................................................................4
+Extension Case ..........................................................................................5
+Oil Seal .......................................................................................................6
+Transfer Drive Gear ...................................................................................7
+Transfer Driven Gear .................................................................................8
+Reduction Drive Gear .................................................................................9
+Reduction Driven Gear .............................................................................10
+Center Differential ....................................................................................11
+Transfer Clutch Pressure Test .................................................................12
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+TRANSFER CASE
+
+1. General Description
+A: NOTE
+For general description, refer to “4AT” or “5MT”
+section.
+4AT model:
+<Ref. to 4AT-2, General Description.>
+5MT model:
+<Ref. to 5MT-2, General Description.>
+
+TC-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Case and Extension Case Assembly
+TRANSFER CASE
+
+2. Transfer Case and Extension
+Case Assembly
+A: NOTE
+For removal, installation and inspection, refer to the
+“5MT” section. <Ref. to 5MT-37, Transfer Case and
+Extension Case Assembly.>
+
+TC-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Clutch
+TRANSFER CASE
+
+3. Transfer Clutch
+A: NOTE
+For removal, installation and inspection, refer to the
+“4AT” section. <Ref. to 4AT-77, Transfer Clutch.>
+
+TC-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Extension Case
+TRANSFER CASE
+
+4. Extension Case
+A: NOTE
+For removal, installation and inspection, refer to the
+“4AT” section. <Ref. to 4AT-75, Extension Case.>
+
+TC-5
+

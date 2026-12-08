@@ -1,0 +1,365 @@
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Turn Signal Light Bulb
+LIGHTING SYSTEM
+
+14.Front Turn Signal Light Bulb
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Turn socket (A) and remove the bulb.
+(A)
+
+LI-00896
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clearance/Parking Light Bulb
+LIGHTING SYSTEM
+
+15.Clearance/Parking Light Bulb
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Turn socket (A) and remove the bulb.
+(A)
+
+LI-00897
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Side Marker Light Bulb
+LIGHTING SYSTEM
+
+16.Front Side Marker Light Bulb
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Turn socket (A) and remove the bulb.
+(A)
+
+LI-00888
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Fog Light Assembly
+LIGHTING SYSTEM
+
+17.Front Fog Light Assembly
+
+4) Disconnect the bulb connector.
+5) Remove the plastic nut and bolt, and then detach the fog light assembly.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the fog light cover.
+
+LI-01145
+
+NOTE:
+Remove the bracket as required.
+
+LI-01154
+
+3) Remove the screw and clips, and turn over the
+mud guard.
+
+LI-01148
+
+B: INSTALLATION
+CAUTION:
+After connecting the connector, make sure that
+the bulb is locked securely.
+1) Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+2) Adjust the fog light beam. <Ref. to LI-26, FOG
+LIGHT AIMING, ADJUSTMENT, Front Fog Light
+Assembly.>
+LI-01153
+
+C: ADJUSTMENT
+1. FOG LIGHT AIMING
+1) Before checking the fog light beam level, be sure
+of the following:
+• The area around the fog light has not sustained
+any accident, damage or other type of deformation.
+• Vehicle is parked on a level surface.
+• The inflation pressure of tires is correct.
+• Vehicle’s fuel tank is fully filled.
+2) Bounce the vehicle several times to normalize
+the suspension.
+3) Make certain that someone is seated in the driver’s seat.
+
+LI-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Fog Light Assembly
+LIGHTING SYSTEM
+
+4) Remove the clips and turn over the mud guard.
+
+LI-01155
+
+5) Adjust the front fog light pattern by inserting a
+Philips screwdriver to the adjusting hole (1).
+
+(1)
+LI-01147
+
+(A)
+
+h
+
+(D)
+
+(A)
+
+(B)
+
+h
+(D)
+(C)
+
+LI-00925
+
+(A)
+(B)
+(C)
+(D)
+
+Vehicle center
+Bulb center marking
+3 m (10 ft)
+Height of fog light center
+h mm (in) at 3 m (10 ft)
+60 (2.38)
+
+LI-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Fog Light Bulb
+LIGHTING SYSTEM
+
+18.Front Fog Light Bulb
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the clips and turn over the mud guard.
+
+LI-01155
+
+3) Disconnect the bulb connector.
+4) Rotate the bulb then detach the fog light bulb.
+
+LI-01146
+
+B: INSTALLATION
+CAUTION:
+• Align the bulb tabs with the fog light securely, push the bulb fully, and then rotate it.
+• After connecting the connector, make sure
+that the bulb is locked securely.
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Side Turn Signal Light Assembly
+LIGHTING SYSTEM
+
+19.Side Turn Signal Light Assembly
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the mirror. <Ref. to GW-16, REPLACEMENT, Outer Mirror.>
+3) Remove the scalp cap. <Ref. to GW-14, REPLACEMENT, Scalp Cap.>
+4) Remove the outer mirror lower cover.
+
+LI-01157
+
+5) Remove the side turn signal light assembly.
+
+LI-01156
+
+(1) Remove the screws.
+(2) Disconnect the harness connector.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Install the side turn signal light assembly and
+check that it blinks normally.
+2) If it fails to blink normally, replace the side turn
+signal light assembly with a new part.
+NOTE:
+Since LED (Light Emitting Diode) is used for the
+side turn signal light, replace the side turn signal
+light assembly if the LED burns out.
+
+LI-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Combination Light Assembly
+LIGHTING SYSTEM
+
+20.Rear Combination Light Assembly
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the bolts, and then detach the rear
+combination light by pulling it to the rear side of vehicle.
+
+LI-00871
+
+3) Disconnect the harness connector and remove
+the rear combination light.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tail/Stop Light Bulb
+LIGHTING SYSTEM
+
+21.Tail/Stop Light Bulb
+A: REMOVAL
+1) Remove the rear combination light assembly.
+<Ref. to LI-30, REMOVAL, Rear Combination Light
+Assembly.>
+2) Turn socket (A) and remove the bulb.
+(A)
+
+LI-00872
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-31
+

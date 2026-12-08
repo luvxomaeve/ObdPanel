@@ -1,0 +1,787 @@
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+• Structural diagram 2
+
+(4)
+(1)
+
+(5)
+
+(2)
+(3)
+
+(6)
+
+(7) (8)
+
+FU-05946
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+
+Secure the clip to the screw hole.
+Ignition coil No. 4
+Ignition coil No. 2
+Secure the clip to the screw hole.
+Ignition coil No. 3
+Ignition coil No. 1
+Front oxygen (A/F) sensor
+Rear oxygen sensor
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+• Place “NO OPEN FLAMES” signs near the working area.
+• Prepare a container and cloth to prevent scattering of fuels when performing work where fuels can be
+spilled. If the oil spills, wipe it off immediately to prevent from penetrating into floor or flowing out for environmental protection.
+• Follow all government and local regulations concerning disposal of refuse when disposing fuel.
+
+FU(H4DO)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+18353AA000
+
+DESCRIPTION
+CLAMP PLIERS
+
+REMARKS
+• Used for removing and installing the PCV
+hose.
+• This tool is made by the French company
+CAILLAU. (code) 54.0.000.205
+To make it easier to obtain, it has been provided
+with a tool number.
+
+18471AA000
+
+FUEL PIPE
+ADAPTER
+
+Used for draining fuel.
+
+42099AE000
+
+QUICK CONNECTOR RELEASE
+
+Used for removing the quick connector.
+
+1B022XU0
+
+SUBARU SELECT
+MONITOR III KIT
+
+Used for draining fuel and each inspection.
+
+ST18353AA000
+
+ST18471AA000
+
+ST42099AE000
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Oscilloscope
+
+REMARKS
+Used for measuring resistance and voltage.
+Used for inspecting the waveform of each sensor.
+
+FU(H4DO)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Throttle Body
+FUEL INJECTION (FUEL SYSTEMS)
+
+2. Throttle Body
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Lift up the vehicle.
+3) Remove the under cover RH. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+4) Drain approximately 3.0 2 (3.2 US qt, 2.6 Imp qt) of coolant. <Ref. to CO(H4DO)-13, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+5) Remove the clip (A) from the air intake boot.
+6) Loosen the clamp (B) connecting the air intake boot and air cleaner case (rear).
+7) Loosen the clamp (C) which connects the air intake boot and throttle body.
+
+(C)
+(A)
+
+(B)
+
+IN-02979
+
+FU(H4DO)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Throttle Body
+FUEL INJECTION (FUEL SYSTEMS)
+
+8) Remove the air intake boot from the throttle body, and move it to the left side wheel apron.
+
+FU-06482
+
+9) Disconnect the connectors (A) from the throttle position sensor.
+10) Disconnect the preheater hose (B).
+
+(A)
+(B)
+(B)
+
+FU-05979
+
+FU(H4DO)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Throttle Body
+FUEL INJECTION (FUEL SYSTEMS)
+
+11) Remove the throttle body from the intake manifold.
+
+FU-05980
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+FU-05980
+
+FU(H4DO)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Throttle Body
+FUEL INJECTION (FUEL SYSTEMS)
+
+Tightening torque:
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+IN-03134
+
+C: INSPECTION
+1. THROTTLE SENSOR (METHOD WITH CIRCUIT TESTER)
+1) Remove the glove box lower cover. <Ref. to EI-48, REMOVAL, Glove Box.>
+2) Remove the lower inner trim of passenger’s side. <Ref. to EI-56, REMOVAL, Lower Inner Trim.>
+3) Turn over the floor mat of passenger’s seat.
+4) Remove the protect cover.
+
+SP-02097
+
+FU(H4DO)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Throttle Body
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Remove the nuts and bolts which hold the ECM to the bracket.
+
+SP-02098
+
+6) Turn the ignition switch to ON. (engine OFF)
+7) Measure the voltage between ECM connector terminals.
+(A)
+
+7 6 5 4 3 2 1
+17 16 15 14 13 12 11 10 9 8
+27 26 25 24 23 22 21 20 19 18
+34 33
+32 31 30 29 28
+
+V
+FU-05948
+
+(A)
+
+To ECM connector
+Throttle sensor
+Main
+Sub
+
+Accelerator pedal
+Not depressed (Full closed)
+Depressed (Full opened)
+Not depressed (Full closed)
+Depressed (Full opened)
+
+Terminal No.
+18 (+) and 29 (–)
+28 (+) and 29 (–)
+
+8) After inspection, install the related parts in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+2. THROTTLE SENSOR (METHOD WITH SUBARU SELECT MONITOR)
+1) Turn the ignition switch to ON. (engine OFF)
+
+FU(H4DO)-21
+
+Standard
+Approx. 0.6 V
+Approx. 4.0 V
+Approx. 1.5 V
+Approx. 4.2 V
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Throttle Body
+FUEL INJECTION (FUEL SYSTEMS)
+
+2) Read the throttle opening angle signal and voltage of throttle sensor using Subaru Select Monitor. <Ref.
+to EN(H4DO)(diag)-36, READ CURRENT DATA FOR ENGINE (NORMAL MODE), OPERATION, Subaru
+Select Monitor.>
+Throttle sensor
+Main
+Sub
+
+Throttle opening angle signal
+0.0%
+100.0%
+0.0%
+100.0%
+
+3. OTHER INSPECTIONS
+1) Check that the throttle body has no deformation, cracks or other damages.
+2) Check that the preheater hose has no cracks, damage or loose part.
+
+FU(H4DO)-22
+
+Standard
+Approx. 0.6 V
+Approx. 4.0 V
+Approx. 1.5 V
+Approx. 4.2 V
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+3. Intake Manifold
+A: REMOVAL
+1) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+2) Disconnect the ground cable from battery.
+
+SC-02510
+
+3) Open the fuel filler lid and remove the fuel filler cap.
+4) Lift up the vehicle.
+5) Remove the under cover RH. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+6) Drain approximately 3.0 2 (3.2 US qt, 2.6 Imp qt) of coolant. <Ref. to CO(H4DO)-13, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+7) Remove the clip (A) from the air intake boot.
+8) Loosen the clamp (B) connecting the air intake boot and air cleaner case (rear).
+9) Loosen the clamp (C) which connects the air intake boot and throttle body.
+
+(C)
+(A)
+
+(B)
+
+IN-02979
+
+FU(H4DO)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+10) Remove the air intake boot from the throttle body, and move it to the left side wheel apron.
+
+FU-06482
+
+11) Disconnect the preheater hose from throttle body.
+
+FU-05981
+
+12) Disconnect the connector (A) from the purge control solenoid valve.
+13) Disconnect the clip (B) which holds the PCV hose.
+14) Remove the nut (C) which holds EGR pipe from the water pipe assembly.
+
+FU(H4DO)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+15) Loosen the bolt (D) which secures the EGR pipe to the intake manifold.
+
+(A)
+
+(B)
+
+(D)
+
+(C)
+
+FU-05982
+
+16) Disconnect the vacuum hose (A) from intake manifold.
+17) Disconnect the connector (B) from manifold absolute pressure sensor.
+18) Disconnect the connector (C) from the throttle position sensor.
+
+(B)
+
+(A)
+(C)
+
+FU-06473
+
+FU(H4DO)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+19) Disconnect the brake booster vacuum hose from the intake manifold.
+
+ME-05093
+
+20) Disconnect the connector (A) from the mass air flow and intake air temperature sensor, and remove the
+clip (B) which holds the mass air flow and intake air temperature sensor harness.
+21) Remove the suction hose (C) from the air cleaner case (rear).
+
+(A)
+
+(B)
+
+(C)
+ME-05084
+
+FU(H4DO)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+22) Remove the air cleaner case (rear).
+
+ME-05088
+
+23) Remove the intake manifold protector RH.
+
+FU-05984
+
+FU(H4DO)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+24) Disconnect the fuel delivery pipe from the fuel pipe RH.
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+FU-06059
+
+(a)
+
+Slider
+
+FU-05985
+
+FU(H4DO)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+25) Remove the intake manifold protector LH.
+
+FU-06474
+
+FU(H4DO)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+26) Disconnect the fuel delivery pipe from the fuel pipe LH.
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+FU-06059
+
+(a)
+
+Slider
+
+FU-05987
+
+FU(H4DO)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+27) Disconnect the fuel delivery hose (A) and evaporation hose (B).
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+(1) Attach ST to the fuel delivery pipe and push ST in the direction of arrow mark to disconnect the quick
+connector of the fuel delivery hose (A).
+ST 42099AE000 QUICK CONNECTOR RELEASE
+(2) Remove the clip and disconnect the evaporation hose (B) from the evaporation pipe.
+
+ST
+
+(A)
+
+(B)
+
+FU-06475
+
+28) Remove the intake manifold from the tumble generator valve assembly.
+
+FU-06476
+
+FU(H4DO)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+29) Disconnect the connector from the engine, and then remove the engine harness.
+NOTE:
+Refer to “COMPONENT” of “General Description” for how to disconnect the engine harness connectors.
+<Ref. to FU(H4DO)-13, ENGINE HARNESS, COMPONENT, General Description.>
+
+FU-06477
+
+B: INSTALLATION
+1) Connect the connectors to the engine, and install the engine harness.
+NOTE:
+Refer to “COMPONENT” of “General Description” for how to connect the engine harness connectors. <Ref.
+to FU(H4DO)-13, ENGINE HARNESS, COMPONENT, General Description.>
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-06477
+
+FU(H4DO)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+2) Install the intake manifold to the tumble generator valve assembly.
+NOTE:
+Use a new gasket.
+Tightening torque:
+8.3 N·m (0.8 kgf-m, 6.1 ft-lb)
+
+FU-06476
+
+3) Connect the fuel delivery hose (A) and evaporation hose (B).
+
+(A)
+
+(B)
+
+FU-05990
+
+FU(H4DO)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) Connect the fuel delivery pipe to the fuel pipe LH.
+CAUTION:
+• Check that there is no damage or dust on the quick connector. If necessary, clean the seal surface
+of the pipe.
+• When connecting the quick connector, make sure to insert the pipe all the way in before locking the
+slider.
+• When it is difficult to lock the slider, check that the pipe is fully inserted.
+• Make sure that the quick connector is securely connected.
+NOTE:
+Connect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+FU-06060
+
+(a)
+
+Slider
+
+FU-05987
+
+FU(H4DO)-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Install the intake manifold protector LH.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-06474
+
+FU(H4DO)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Connect the fuel delivery pipe to the fuel pipe RH.
+CAUTION:
+• Check that there is no damage or dust on the quick connector. If necessary, clean the seal surface
+of the pipe.
+• When connecting the quick connector, make sure to insert the pipe all the way in before locking the
+slider.
+• When it is difficult to lock the slider, check that the pipe is fully inserted.
+• Make sure that the quick connector is securely connected.
+NOTE:
+Connect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+FU-06060
+
+(a)
+
+Slider
+
+FU-05985
+
+FU(H4DO)-36
+

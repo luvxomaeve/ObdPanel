@@ -1,0 +1,1252 @@
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+
+6. PLANETARY GEAR AND 2-4 BRAKE
+(5)
+(4)
+(3)
+(2)
+(13)
+
+(1)
+
+(12)
+(11)
+(10)
+(9)
+(8)
+(7)
+(6)
+(19)
+(18)
+(16)
+(17)
+(16)
+(17)
+(16)
+(15)
+
+(14)
+
+(24)
+(23)
+
+(25)
+
+(22)
+(21)
+(20)
+AT-04974
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+
+Thrust needle bearing
+Front sun gear
+Thrust needle bearing
+Snap ring
+Front planetary carrier
+Thrust needle bearing
+Rear sun gear
+Thrust needle bearing
+Rear planetary carrier
+
+(10)
+(11)
+(12)
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+
+Washer
+Thrust needle bearing
+Rear internal gear
+Washer
+Snap ring
+Retaining plate
+Drive plate
+Driven plate
+Pressure rear plate
+
+4AT-11
+
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+(25)
+
+Snap ring
+Spring retainer
+2-4 brake piston
+D-ring
+D-ring
+2-4 brake piston retainer
+2-4 brake seal
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+
+7. LOW CLUTCH AND LOW & REVERSE BRAKE
+(10) (11)
+(9)
+(8)
+(7)
+(6)
+
+(5)
+(4)
+(3)
+
+(3)
+
+(4)
+
+(2)
+(1)
+
+(16)
+(15)
+(14)
+(13)
+(12)
+
+(21)
+T
+
+(23)
+(22)
+
+(20)
+(19)
+(18)
+
+(30)
+
+(17)
+(29)
+(28)
+(27)
+
+(28)
+(27)
+
+(24)
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+
+Snap ring
+Retaining plate
+Drive plate
+Driven plate
+Dish plate
+Snap ring
+Cover
+Spring retainer
+D-ring
+Low clutch piston
+D-ring
+
+(12)
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+
+(25)
+
+(26)
+AT-05002
+
+Low clutch drum
+Needle bearing
+Snap ring
+One-way clutch
+Snap ring
+Thrust needle bearing
+Seal ring
+Needle bearing
+One-way clutch inner race
+Socket bolt
+Spring retainer
+
+4AT-12
+
+(23)
+(24)
+(25)
+(26)
+(27)
+(28)
+(29)
+(30)
+
+Return spring
+Snap ring
+Retaining plate
+Leaf spring
+Drive plate
+Driven plate
+Dish plate
+Low & reverse brake piston
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 25 (2.5, 18.4)
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+
+8. REDUCTION GEAR
+
+(12)
+
+(4)
+(3)
+
+(2)
+
+T
+
+(1)
+
+(11)
+(10)
+(8)
+(8)
+(9)
+(7)
+(6)
+
+(5)
+
+AT-06260
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Seal ring
+Ball bearing
+Reduction drive gear
+Reduction drive shaft
+Drive pinion shaft
+
+(6)
+(7)
+(8)
+(9)
+(10)
+
+Snap ring
+Ball bearing
+Snap ring
+Reduction driven gear
+Washer
+
+4AT-13
+
+(11)
+(12)
+
+Lock nut
+Gasket
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 100 (10.2, 73.8)
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+
+9. DIFFERENTIAL GEAR
+
+(12)
+
+(1)
+
+(13)
+(2)
+(11)
+(3)
+(12)
+
+(11)
+
+(4)
+
+(13)
+(5)
+T2
+
+(10)
+T1
+T1
+
+(10)
+
+(6)
+(9)
+
+(7)
+(8)
+(7)
+
+(8)
+
+(6)
+
+(9)
+
+AT-05018
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+Hypoid driven gear
+Pinion shaft
+Differential case (RH)
+Straight pin
+Differential case (LH)
+Taper roller bearing
+
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+
+Oil seal
+O-ring
+Differential side retainer
+Lock plate
+Washer
+Differential bevel pinion
+
+4AT-14
+
+(13)
+
+Differential bevel gear
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 25 (2.5, 18.4)
+T2: 62 (6.3, 45.7)
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+
+10.TRANSFER AND EXTENSION CASE
+(6)
+
+(7)
+
+(5)
+
+(6)
+(5)
+
+(14)
+
+(4)
+(3)
+
+(1)
+
+(2)
+
+(13)
+(12)
+
+(20)
+T2
+(11)
+
+(19)
+
+(18)
+
+(10)
+T1
+
+(9)
+
+(8)
+
+(21)
+(15)
+
+(22)
+
+T2
+
+(17)
+(16)
+AT-06180
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+
+Thrust needle bearing
+Needle bearing
+Snap ring
+Driven plate (Thick)
+Drive plate
+Driven plate (Thin)
+Retaining plate
+Snap ring
+Transfer clutch piston seal
+
+(10)
+(11)
+(12)
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+
+Return spring
+Transfer clutch piston
+Rear drive shaft
+Ball bearing
+Seal ring
+Gasket
+Transfer clutch pipe
+Extension case
+Transmission hanger
+
+4AT-15
+
+(19)
+(20)
+(21)
+(22)
+
+Oil seal
+Dust cover
+Test plug
+O-ring
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 13 (1.3, 9.6)
+T2: 25 (2.5, 18.4)
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+
+11.TRANSMISSION MOUNTING
+
+(2)
+
+T2
+
+(3)
+
+T2
+
+T4
+T5
+
+T3
+
+(4)
+
+(1)
+
+T1
+T5
+
+AT-05754
+
+(1)
+(2)
+
+Pitching stopper
+Rear cushion rubber
+
+(3)
+(4)
+
+Transmission rear crossmember
+Stopper
+
+4AT-16
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 35 (3.6, 25.8)
+T2: 40 (4.1, 29.5)
+T3: 50 (5.1, 36.9)
+T4: 58 (5.9, 42.8)
+T5: 70 (7.1, 51.6)
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Do not place the oil pan with its inner side facing up until it is installed, to prevent intrusion of foreign matter
+into the valve body.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• When disassembling the case and other light alloy parts, use a plastic hammer to force it apart. Do not pry
+apart with screwdrivers or other tools.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Use SUBARU genuine gear oil, grease or the equivalent. Do not mix gear oil, grease, etc. of different
+grades or manufacturers.
+• Be sure to tighten bolts and nuts to the specified torque.
+• Place lifts, shop jacks or rigid racks at the specified points.
+• Apply gear oil or ATF onto sliding or revolution surfaces before installation in view of components usage.
+• Replace deformed or damaged snap rings with new parts.
+• Before installing O-rings or oil seals, apply sufficient amount of ATF fluid to avoid damage and deformation.
+• Be careful not to incorrectly install or fail to install O-rings, snap rings and other such parts.
+• Before securing a part on a vise, place cushioning material such as wood blocks, aluminum plate, or cloth
+between the part and the vise.
+• Avoid damaging the mating surface of the case.
+• Before applying liquid gasket, completely remove the old gasket.
+• When disassembling the AT, be sure to use nylon gloves and paper towels. Do not use cloth gloves or
+waste cloth.
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+498575400
+
+DESCRIPTION
+OIL PRESSURE
+GAUGE ASSY
+
+REMARKS
+Used for measuring oil pressure.
+
+498897200
+
+OIL PRESSURE
+GAUGE ADAPTER
+
+Used at the oil pump housing when measuring
+reverse clutch pressure and line pressure.
+
+ST-498575400
+
+ST-498897200
+
+4AT-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+498897700
+
+DESCRIPTION
+OIL PRESSURE
+ADAPTER SET
+
+REMARKS
+Used for measuring transfer clutch pressure.
+
+498277200
+
+STOPPER SET
+
+Used for removing and installing automatic
+transmission assembly to engine.
+
+398527700
+
+PULLER ASSY
+
+• Used for removing the extension case roller
+bearing.
+• Used for removing the extension oil seal.
+• Used for removing the front differential side
+retainer bearing outer race.
+• Used for removing the front differential side
+retainer oil seal.
+
+498057300
+
+INSTALLER
+
+Used for installing the extension oil seal.
+
+41099AC000
+
+ENGINE SUPPORT
+ASSY
+
+• Used for supporting the engine.
+• For turbo models.
+
+ST-498897700
+
+ST-498277200
+
+ST-398527700
+
+ST-498057300
+
+ST41099AC000
+
+4AT-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+41099AA010
+
+DESCRIPTION
+ENGINE SUPPORT
+BRACKET
+
+REMARKS
+• Used for supporting the engine.
+• For non-turbo models.
+
+41099AA020
+
+ENGINE SUPPORT
+
+• Used for supporting the engine.
+• For non-turbo models.
+
+498077000
+
+REMOVER
+
+Used for removing the differential taper roller
+bearing.
+
+499247400
+
+INSTALLER
+
+• Used for installing the transfer outer snap ring.
+• Used together with SNAP RING OUTER
+GUIDE (499257300).
+
+499257300
+
+SNAP RING
+OUTER GUIDE
+
+• Used for installing the transfer outer snap ring.
+• Used together with INSTALLER (499247400).
+
+ST-41099AA010
+
+ST41099AA020
+
+ST-498077000
+
+ST-499247400
+
+ST-499257300
+
+4AT-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+18630AA010
+
+DESCRIPTION
+WRENCH COMPL
+RETAINER
+
+REMARKS
+• Used for removing and installing the differential side retainer.
+• Used for adjusting backlash.
+• WRENCH ASSY (499787000) can also be
+used.
+
+398437700
+
+DRIFT
+
+Used for installing the converter case oil seal.
+
+398487700
+
+INSTALLER
+
+Used for installing the front differential taper
+roller bearing.
+
+398673600
+
+COMPRESSOR
+
+Used for removing and installing snap ring of the
+clutch piston.
+
+498255400
+
+PLATE
+
+Used for measuring the backlash of hypoid gear.
+
+ST18630AA010
+
+ST-398437700
+
+ST-398487700
+
+ST-398673600
+
+ST-498255400
+
+4AT-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+399893600
+
+DESCRIPTION
+PLIER
+
+REMARKS
+Used for removing and installing snap ring of the
+clutch piston.
+
+498247001
+
+MAGNET BASE
+
+• Used for measuring the gear backlash.
+• Used together with DIAL GAUGE
+(498247100).
+
+498247100
+
+DIAL GAUGE
+
+• Used for measuring the gear backlash.
+• Used together with MAGNET BASE
+(498247001).
+
+498517000
+
+REPLACER
+
+Used for removing the front roller bearing.
+
+398623600
+
+SEAT
+
+Used for removing and installing snap ring of the
+clutch piston.
+
+ST-399893600
+
+ST-498247001
+
+ST-498247100
+
+ST-498517000
+
+ST-398623600
+
+4AT-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+499267300
+
+DESCRIPTION
+STOPPER PIN
+
+REMARKS
+Used for installing and adjusting the inhibitor
+switch.
+
+499787700
+
+WRENCH
+
+• Used for removing and installing the drive pinion lock nut.
+• Used for adjusting backlash.
+
+499787500
+
+ADAPTER
+
+• Used for removing and installing the drive pinion lock nut.
+• Used for adjusting backlash.
+
+398643600
+
+GAUGE
+
+Used for measuring total end play, extension end
+play and drive pinion height.
+
+498627100
+
+SEAT
+
+Used for holding spring retainer of the clutch piston when removing and installing snap ring.
+
+ST-499267300
+
+ST-499787700
+
+ST-499787500
+
+ST-398643600
+
+ST-498627100
+
+4AT-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+499577000
+
+DESCRIPTION
+GAUGE
+
+REMARKS
+Used for measuring the mating surface of the
+transmission to the end face of the reduction
+gear.
+
+499737000
+
+PULLER
+
+Used for removing the reduction driven gear
+assembly.
+
+499737100
+
+PULLER SET
+
+Used for removing the reduction drive gear
+assembly.
+
+498077600
+
+REMOVER
+
+Used for removing the ball bearing.
+
+498937110
+
+HOLDER
+
+• Used for removing and installing the drive pinion lock nut.
+• Used for adjusting backlash.
+
+ST-499577000
+
+ST-499737000
+
+ST-499737100
+
+ST-498077600
+
+ST-498937110
+
+4AT-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+498677100
+
+DESCRIPTION
+COMPRESSOR
+
+REMARKS
+Used for installing the 2-4 brake snap ring.
+
+498437000
+
+HIGH CLUTCH PISTON GUIDE
+
+Used for installing the high clutch piston.
+
+498437100
+
+LOW CLUTCH PISTON GUIDE
+
+Used for installing the low clutch piston.
+
+899580100
+
+INSTALLER
+
+Used for press-fitting the ball bearing of the
+transfer clutch.
+
+28399SA010
+
+OIL SEAL PROTEC- Used for protecting the oil seal from damage
+TOR
+when inserting the front drive shaft.
+
+ST-498677100
+
+ST-498437000
+
+ST-498437100
+
+ST-899580100
+
+ST28399SA010
+
+4AT-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+18675AA000
+
+DESCRIPTION
+DIFFERENTIAL
+SIDE OIL SEAL
+INSTALLER
+
+REMARKS
+Used for installing the differential side retainer oil
+seal.
+
+398497701
+
+INSTALLER
+
+Used for installing the needle bearing.
+
+899524100
+
+PULLER SET
+
+Use only the bolt.
+• Used together with PULLER SET
+(499737100).
+• Used together with PULLER (499737000).
+1. Puller
+2. Cap
+
+499247300
+
+INSTALLER
+
+Used for installing the oil pump housing retainer
+oil seal.
+
+398791600
+
+REMOVER
+
+Used for removing and installing the shifter arm
+spring pin.
+
+ST18675AA000
+
+ST-398497701
+
+ST-899524100
+
+ST-499247300
+
+ST-398791600
+
+4AT-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION
+ILLUSTRATION
+
+TOOL NUMBER
+
+DESCRIPTION
+
+REMARKS
+
+18854AA000
+
+ANGLE GAUGE
+
+Used for tightening the drive plate.
+
+498497100
+
+CRANKSHAFT
+STOPPER
+
+• Used for stopping the drive plate rotation when
+removing and installing the drive plate.
+• For turbo models.
+
+498497300
+
+CRANKSHAFT
+STOPPER
+
+• Used for stopping the drive plate rotation when
+removing and installing the drive plate.
+• For non-turbo models.
+
+1B022XU0
+
+SUBARU SELECT
+MONITOR III KIT
+
+Used for troubleshooting the electrical system.
+
+ST18854AA000
+
+ST-498497100
+
+ST-498497300
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Depth gauge
+Thickness gauge
+Micrometer
+Spring scale
+Circuit tester
+TORX® T70
+Push/pull gauge
+
+REMARKS
+Used for measuring the transmission end play.
+Used for measuring clearance of the clutch, brake and oil pump.
+Used for measuring thickness of the drive pinion.
+Used for measuring the starting torque of the drive pinion.
+Used for measuring resistance and voltage.
+Used for removing and installing differential gear oil drain plug.
+Used for measuring the piston stroke of each clutch.
+
+4AT-26
+

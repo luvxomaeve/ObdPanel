@@ -1,0 +1,954 @@
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+MECHANICAL
+
+3. BELT TENSION PULLEY
+1) Check the mating surfaces of timing belt and
+contact point of adjuster rod for abnormal wear or
+scratches. Replace the automatic belt tension adjuster assembly with a new part if faulty.
+2) Check the belt tension pulley for smooth rotation. Replace the automatic belt tension adjuster
+assembly with a new part if abnormal noise or excessive play occurs.
+3) Check the belt tension pulley for grease leakage.
+
+4. BELT IDLER
+1) Check the belt idler for smooth rotation. Replace
+if noise or excessive play occurs.
+2) Check the outer contacting surfaces of idler pulley for abnormal wear and scratches.
+3) Check the belt idler for grease leakage.
+
+ME(H4DOTC)-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Sprocket
+MECHANICAL
+
+16.Cam Sprocket
+
+Tightening torque:
+Tighten to 30 N·m (3.1 kgf-m, 22.1 ft-lb) of
+torque, and then tighten further by 45°.
+
+A: REMOVAL
+NOTE:
+When replacing a single part, perform the work with
+the engine assembly installed to body.
+1) Remove the crank pulley. <Ref. to
+ME(H4DOTC)-47, REMOVAL, Crank Pulley.>
+2) Remove the timing belt cover. <Ref. to
+ME(H4DOTC)-49, REMOVAL, Timing Belt Cover.>
+3) Remove the timing belt. <Ref. to ME(H4DOTC)50, REMOVAL, Timing Belt.>
+4) Remove the actuator cover from intake cam
+sprocket.
+5) Use the ST to lock the cam sprocket, and remove the cam sprocket bolt.
+ST 499207400
+CAM SPROCKET WRENCH
+
+ST
+ME-03282
+
+ST
+
+499977500
+
+ST
+ME-03282
+
+ST
+
+499977500
+
+CAM SPROCKET WRENCH
+
+Tightening torque:
+Tighten to 30 N·m (3.1 kgf-m, 22.1 ft-lb) of
+torque, and then tighten further by 45°.
+
+ST
+ME-03283
+
+CAM SPROCKET WRENCH
+
+3) Install the actuator cover to intake cam sprocket.
+NOTE:
+Use new O-rings.
+
+ST
+ME-03283
+
+6) Remove the cam sprocket.
+
+B: INSTALLATION
+1) Install the cam sprocket.
+2) Use the ST to lock the cam sprocket, and install
+the cam sprocket bolt.
+NOTE:
+Do not confuse cam sprockets (LH) and (RH) during installation.
+ST 499207400
+CAM SPROCKET WRENCH
+
+Tightening torque:
+3.4 N·m (0.3 kgf-m, 2.5 ft-lb)
+4) Install the timing belt. <Ref. to ME(H4DOTC)-51,
+INSTALLATION, Timing Belt.>
+5) Install the timing belt cover. <Ref. to
+ME(H4DOTC)-49, INSTALLATION, Timing Belt
+Cover.>
+6) Install the crank pulley. <Ref. to ME(H4DOTC)47, INSTALLATION, Crank Pulley.>
+
+C: INSPECTION
+1) Check the cam sprocket teeth for abnormal wear
+and scratches.
+2) Make sure there is no free play between cam
+sprocket and key.
+
+ME(H4DOTC)-58
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Sprocket
+MECHANICAL
+
+17.Crank Sprocket
+A: REMOVAL
+NOTE:
+When replacing a single part, perform the work with
+the engine assembly installed to body.
+1) Remove the crank pulley. <Ref. to
+ME(H4DOTC)-47, REMOVAL, Crank Pulley.>
+2) Remove the timing belt cover. <Ref. to
+ME(H4DOTC)-49, REMOVAL, Timing Belt Cover.>
+3) Remove the timing belt. <Ref. to ME(H4DOTC)50, REMOVAL, Timing Belt.>
+4) Remove the crank sprocket.
+
+ME-04983
+
+B: INSTALLATION
+1) Install the crank sprocket.
+
+ME-04983
+
+2) Install the timing belt. <Ref. to ME(H4DOTC)-51,
+INSTALLATION, Timing Belt.>
+3) Install the timing belt cover. <Ref. to
+ME(H4DOTC)-49, INSTALLATION, Timing Belt
+Cover.>
+4) Install the crank pulley. <Ref. to ME(H4DOTC)47, INSTALLATION, Crank Pulley.>
+
+C: INSPECTION
+1) Check the crank sprocket teeth for abnormal
+wear and scratches.
+2) Make sure there is no free play between crank
+sprocket and key.
+3) Check the crank sprocket protrusion used for
+sensor for damage and contamination of foreign
+matter.
+
+ME(H4DOTC)-59
+
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+18.Camshaft
+
+9) Remove the tensioner bracket.
+
+A: REMOVAL
+1) Remove the engine from the vehicle. <Ref. to
+ME(H4DOTC)-30, REMOVAL, Engine Assembly.>
+2) Remove the rear side belt. <Ref. to
+ME(H4DOTC)-39, REAR SIDE BELT, REMOVAL,
+V-belt.>
+3) Remove the crank pulley. <Ref. to
+ME(H4DOTC)-47, REMOVAL, Crank Pulley.>
+4) Remove the timing belt cover. <Ref. to
+ME(H4DOTC)-49, REMOVAL, Timing Belt Cover.>
+5) Remove the timing belt. <Ref. to ME(H4DOTC)50, REMOVAL, Timing Belt.>
+6) Remove the cam sprocket. <Ref. to
+ME(H4DOTC)-58, REMOVAL, Cam Sprocket.>
+7) Disconnect the connector from the oil flow control solenoid valve.
+
+ME-04984
+
+10) Remove the clip (A) and the stay (B) which hold
+the engine harness to the rocker cover RH.
+
+(A)
+
+(B)
+
+ME-04652
+
+11) Remove the air duct B (B) from the rocker cover LH and the air duct A (A).
+
+(A)
+
+(B)
+
+ME-04965
+
+12) Remove the ignition coil. <Ref.
+IG(H4DOTC)-7, REMOVAL, Ignition Coil.>
+ME-05977
+
+8) Remove the timing belt cover No. 2 RH (A) and
+timing belt cover No. 2 LH (B).
+NOTE:
+When removing the timing belt cover, be careful not
+to damage the seal rubber.
+(A)
+(B)
+
+ME-04836
+
+ME(H4DOTC)-60
+
+to
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+13) Disconnect the PCV hose (A) and PCV hose
+assembly (B) from the rocker cover.
+NOTE:
+Pinch the clamp of the PCV hose (A) by fitting the
+cut out in the ST with the protrusion on the clamp as
+shown in the figure, and unlock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+15) Remove the union bolt without filter (without
+protrusion) which secures the oil pipe to the front
+camshaft cap.
+(B)
+(C)
+
+(A)
+(E )
+(E )
+
+(E )
+
+ST
+
+(B)
+ME-04374
+
+(E )
+(D)
+
+(B)
+(A)
+(A)
+
+(E )
+ME-05030
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+(B)
+(A)
+
+ME-05768
+
+14) Remove the rocker cover.
+
+ME(H4DOTC)-61
+
+Union bolt with filter (with protrusion)
+Union bolt without filter (without protrusion)
+Oil pipe RH
+Oil pipe LH
+Gasket
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+16) Loosen the upper side of the front camshaft
+cap and the intake camshaft cap bolts equally, a little at a time in alphabetical sequence shown in the
+figure.
+(C)
+
+(E)
+
+(D)
+
+(F)
+
+(A)
+
+18) Remove the front camshaft cap.
+19) Remove the intake camshaft caps and intake
+camshaft.
+20) Remove the exhaust camshaft caps and exhaust camshaft.
+NOTE:
+Arrange camshaft caps in order so that they can be
+installed in their original positions.
+21) Remove the oil seal.
+
+(B)
+
+CAUTION:
+Do not scratch the journal surface when removing the oil seal.
+
+(A)
+
+(B)
+
+(E)
+
+(C)
+
+(F)
+
+(D)
+
+ME-05978
+
+17) Loosen the lower side of the front camshaft cap
+and the exhaust camshaft cap bolts equally, a little
+at a time in alphabetical sequence shown in the figure.
+
+(A)
+
+(B)
+
+(C)
+
+(E)
+
+(D)
+
+(F)
+
+(A)
+
+(B)
+
+(E)
+
+(C)
+
+(F)
+
+(D)
+ME-05979
+
+ME(H4DOTC)-62
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+B: INSTALLATION
+1) Install the camshaft.
+Apply engine oil to the cylinder head at camshaft
+bearing installation location before installing the
+camshaft. Install the camshaft so that each valve is
+close to or in contact with base circle of the cam
+lobe.
+NOTE:
+• Set the camshaft to the position shown in the figure.
+• When set at the position shown in the figure, it is
+not necessary to rotate the camshaft RH when installing the timing belt, but it is necessary to rotate
+the camshaft LH slightly.
+Intake camshaft LH:
+Rotate 80° clockwise.
+
+2) Install the camshaft cap.
+(1) Apply small amount of liquid gasket to the
+mating surface of cap.
+NOTE:
+• Install within 5 min. after applying liquid gasket.
+• Do not apply liquid gasket excessively. Applying
+excessively may cause excess gasket to come out
+and flow toward oil seal, resulting in oil leak.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100)
+or equivalent
+Liquid gasket applying diameter:
+Mating surfaces other than ranges A and B
+2±0.5 mm (0.0787±0.0197 in)
+Mating surfaces of ranges A and B
+3±1 mm (0.1181±0.0394 in)
+
+Exhaust camshaft LH:
+Rotate 45° counterclockwise.
+(A)
+
+(a)
+
+(b)
+
+77.5
+
+B
+
+11
+
+A
+
+A
+
+A-A (C)
+
+B
+
+(H)
+(E)
+
+(G)
+
+(A)
+
+B-B (D)
+(J)
+
+(B)
+(a)
+
+77.5
+
+(b)
+
+B
+11
+
+B
+
+(I)
+A
+
+A
+
+(F)
+(B)
+ME-05769
+
+ME-05038
+
+(A)
+(B)
+(a)
+(b)
+
+Cylinder head RH
+Cylinder head LH
+Intake camshaft
+Exhaust camshaft
+
+(A) Range A
+(B) Range B
+(C) Liquid gasket applying position of mating surfaces of ranges other than A and B
+(D) Liquid gasket applying position of mating surfaces of ranges A and B
+(E) 44.8 mm (1.7638 in)
+(F) 65 mm (2.5591 in)
+(G) φ2±0.5 mm (0.0787±0.0197 in)
+(H) 0.5±0.5 mm (0.0197±0.0197 in)
+(I) φ3±1 mm (0.1181±0.0394 in)
+(J) 1 mm (0.0394 in) or less
+
+(2) Apply a thin coat of engine oil to the cap
+journal surface, and install the camshaft cap to
+the camshaft.
+
+ME(H4DOTC)-63
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+(3) Gradually tighten the camshaft cap in at
+least two steps, in alphabetical order shown in
+the figure, and then tighten to the specified
+torque.
+Tightening torque:
+T1: 9.75 N·m (1.0 kgf-m, 7.2 ft-lb)
+T2: 20 N·m (2.0 kgf-m, 14.8 ft-lb)
+
+4) Install the oil pipe to the front camshaft cap using
+the union bolt without filter (without protrusion).
+NOTE:
+Use a new gasket.
+Tightening torque:
+29 N·m (3.0 kgf-m, 21.4 ft-lb)
+(B)
+
+(L)
+
+(C)
+
+(C)
+T1
+
+(K)
+(J)
+
+T2
+T2
+
+(A)
+
+(G)
+
+(A)
+
+(E )
+(E )
+
+(E )
+
+(E)
+(F)
+
+(B)
+
+T1
+(D)
+
+(I)
+
+(G)
+
+(H)
+
+(B)
+
+(L)
+
+(C)
+
+T1
+
+(E )
+(E)
+(F)
+
+(A)
+
+T2
+
+(K)
+
+(B)
+
+T2
+
+(J)
+
+(D)
+
+(A)
+
+T1
+
+(E )
+(I)
+
+(D)
+
+(H)
+
+ME-05033
+ME-05980
+
+(4) After tightening the camshaft cap, ensure
+the camshaft rotates only slightly while holding
+it at base circle.
+3) Apply a thin coat of engine oil to the periphery of
+the camshaft oil seal and oil seal lip, and install the
+oil seal on the camshaft using ST1 and ST2.
+NOTE:
+Use a new oil seal.
+ST1 499587600 OIL SEAL INSTALLER
+ST2 499597200 OIL SEAL GUIDE
+
+ST1
+
+ST2
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Union bolt with filter (with protrusion)
+Union bolt without filter (without protrusion)
+Oil pipe RH
+Oil pipe LH
+Gasket
+
+5) Install the tensioner bracket.
+Tightening torque:
+24.5 N·m (2.5 kgf-m, 18.1 ft-lb)
+
+ME-04984
+ME-05002
+
+ME(H4DOTC)-64
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+6) Install the timing belt cover No. 2 RH (A) and timing belt cover No. 2 LH (B).
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100)
+or equivalent
+
+(A)
+(B)
+
+ME-04836
+
+7) Install the cam sprocket. <Ref. to ME(H4DOTC)58, INSTALLATION, Cam Sprocket.>
+8) Install the timing belt. <Ref. to ME(H4DOTC)-51,
+INSTALLATION, Timing Belt.>
+9) Adjust the valve clearance. <Ref. to
+ME(H4DOTC)-29, ADJUSTMENT, Valve Clearance.>
+10) Install the rocker cover.
+(1) Install the rocker cover gasket to the rocker
+cover. (outer section and ignition coil section)
+NOTE:
+Use a new rocker cover gasket.
+(2) Apply liquid gasket to the specified point of
+the cylinder head.
+NOTE:
+Install within 5 min. after applying liquid gasket.
+
+ME-05981
+
+(3) Install the rocker cover onto cylinder heads.
+Ensure the gasket is properly positioned during
+installation.
+(4) Temporarily tighten the rocker cover bolts in
+alphabetical order shown in the figure, and then
+tighten to specified torque in alphabetical order.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+(C),(K)
+
+(E)
+
+(H)
+
+(B),(J)
+
+(A),(I)
+
+(F)
+
+(G)
+
+(D),(L)
+(C),(K)
+
+(H)
+
+(E)
+
+(B),(J)
+(A),(I)
+
+(G)
+
+ME(H4DOTC)-65
+
+(D),(L)
+
+(F)
+
+ME-05982
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+11) Connect the PCV hose (A) and PCV hose assembly (B) to the rocker cover.
+
+12) Connect the connector to oil flow control solenoid valve.
+
+NOTE:
+Use a new clamp for the PCV hose (A), fit the cut
+out in the ST with the protrusion on the clamp as
+shown in the figure, and lock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ST
+
+ME-04374
+(B)
+(A)
+
+ME-05977
+
+13) Install the ignition coil. <Ref. to IG(H4DOTC)-7,
+INSTALLATION, Ignition Coil.>
+14) Install the air duct B (B) to the rocker cover LH
+and the air duct A (A).
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+(B)
+(A)
+(A)
+
+ME-05768
+(B)
+
+ME-04965
+
+15) Securely install the engine harness with clip (A)
+and stay (B) to the rocker cover RH.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(A)
+
+(B)
+
+ME-04652
+
+ME(H4DOTC)-66
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+16) Install the timing belt cover. <Ref. to
+ME(H4DOTC)-49, INSTALLATION, Timing Belt
+Cover.>
+17) Install the crank pulley. <Ref. to ME(H4DOTC)47, INSTALLATION, Crank Pulley.>
+18) Install the rear side belt. <Ref. to
+ME(H4DOTC)-40, REAR SIDE BELT, INSTALLATION, V-belt.>
+19) Install the engine to the vehicle. <Ref. to
+ME(H4DOTC)-34, INSTALLATION, Engine Assembly.>
+
+C: INSPECTION
+1) Measure the bend, and repair or replace if necessary.
+Camshaft bend limit:
+0.020 mm (0.00079 in)
+
+H
+
+A
+
+6) Measure the outside diameter of camshaft journal. If the journal diameter is not within specification, check the oil clearance.
+
+Standard
+mm (in)
+
+ME-00118
+
+2) Check the journal for damage and wear. Replace if faulty.
+3) Check the cutout portion used for camshaft sensor for damage. Replace if faulty.
+4) Check the cam face condition, and remove the
+minor faults by grinding with oil stone. If offset wear
+occurs, replace it.
+5) Measure the cam lobe height “H” and cam base
+circle diameter “A”. If it exceeds the standard or offset wear occurs, replace it.
+
+Camshaft journal
+Front
+Center, rear
+37.946 — 37.963
+29.946 — 29.963
+(1.4939 — 1.4946)
+(1.1790 — 1.1796)
+
+7) Measure the oil clearance of camshaft journal.
+(1) Clean the camshaft cap and cylinder head
+camshaft journal.
+(2) Place the camshaft on cylinder head. (Without installing the valve lifter)
+(3) Place a plastigauge across each camshaft
+journals.
+(4) Gradually tighten the camshaft cap in at
+least two steps, in alphabetical order shown in
+the figure, and then tighten to the specified
+torque. Do not turn the camshaft.
+Tightening torque:
+T1: 9.75 N·m (1.0 kgf-m, 7.2 ft-lb)
+T2: 20 N·m (2.0 kgf-m, 14.8 ft-lb)
+(L)
+
+(G)
+
+(C)
+
+T1
+
+Cam lobe height H:
+
+(K)
+
+Standard
+Intake
+46.55 — 46.65 mm (1.833 — 1.837 in)
+Exhaust
+46.75 — 46.85 mm (1.841 — 1.844 in)
+
+(J)
+
+Cam base circle diameter A:
+Standard
+37.0 mm (1.457 in)
+
+ME-00276
+
+T2
+T2
+
+(A)
+
+(E)
+(F)
+
+(B)
+
+T1
+(D)
+
+(I)
+
+(G)
+
+(H)
+
+(L)
+
+(C)
+
+T1
+
+(E)
+(F)
+
+(A)
+
+T2
+
+(K)
+
+(B)
+
+T2
+
+(J)
+
+T1
+
+(H)
+
+ME(H4DOTC)-67
+
+(D)
+
+(I)
+ME-05980
+

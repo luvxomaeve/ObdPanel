@@ -1,0 +1,540 @@
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Catalytic Converter
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+2. Front Catalytic Converter
+A: REMOVAL
+The front catalytic converter is integrated into the
+center exhaust pipe (front). Refer to “Center Exhaust Pipe” for removal procedures. <Ref. to
+EX(H4DOTC)-7, REMOVAL, Center Exhaust
+Pipe.>
+
+B: INSTALLATION
+The front catalytic converter is integrated into the
+center exhaust pipe (front). Refer to “Center Exhaust Pipe” for installation procedures. <Ref. to
+EX(H4DOTC)-8, INSTALLATION, Center Exhaust
+Pipe.>
+
+C: INSPECTION
+1) Check the connections and welds for exhaust
+leaks.
+2) Make sure there are no holes or rusting.
+
+EC(H4DOTC)-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Catalytic Converter
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+3. Rear Catalytic Converter
+A: REMOVAL
+The rear catalytic converter is integrated into the
+center exhaust pipe (rear). Refer to “Center Exhaust Pipe” for removal procedures. <Ref. to
+EX(H4DOTC)-7, REMOVAL, Center Exhaust
+Pipe.>
+
+B: INSTALLATION
+The rear catalytic converter is integrated into the
+center exhaust pipe (rear). Refer to “Center Exhaust Pipe” for installation procedures. <Ref. to
+EX(H4DOTC)-8, INSTALLATION, Center Exhaust
+Pipe.>
+
+C: INSPECTION
+1) Check the connections and welds for exhaust
+leaks.
+2) Make sure there are no holes or rusting.
+
+EC(H4DOTC)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Canister
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+4. Canister
+
+6) Remove the center canister cover.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+EC-02386
+
+7) Remove the canister cover RH.
+IN-00203
+
+2) Open the rear gate, and remove the luggage
+floor mat.
+3) Remove the center sub trunk (A) (model with
+center sub trunk), and remove the sub trunk RH (B)
+and sub trunk LH (C) fixed by clips.
+(C)
+
+(A)
+
+(B)
+EC-02363
+
+EC-02360
+
+4) Tilt the rear seat backrest forward.
+5) Remove the clips that is holding the rear seat
+backrest cover on the canister cover, and turn over
+the rear seat backrest cover toward the front side of
+the vehicle.
+
+EC-02361
+
+EC(H4DOTC)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Canister
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+8) Disconnect the purge tube (A), vent tube (B),
+drain tube A (C) and PCV drain tube (D).
+
+10) Remove the canister cover LH.
+
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+EC-02739
+
+(a)
+
+11) Disconnect drain tube A (A) and drain tube B
+(B).
+NOTE:
+Disconnect the quick connector as shown in the figure.
+(a)
+
+(a)
+(a)
+EC-02281
+
+(a) Retainer
+(a)
+(A)
+
+(B)
+(C)
+(a)
+EC-02281
+(D)
+
+EC-02729
+
+(a) Retainer
+
+9) Remove the canister.
+(B)
+(A)
+
+EC-02835
+
+EC(H4DOTC)-8
+
+EC-02730
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Canister
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+12) Disconnect connector (C) from the drain valve,
+and remove the drain valve.
+
+14) Remove purge tube (A), vent tube (B), and
+drain tube A (C).
+(C)
+
+(C)
+
+EC-02731
+
+(A)
+
+(B)
+
+EC-02733
+
+13) Disconnect purge tube (A) and vent tube (B).
+
+B: INSTALLATION
+
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+Install in the reverse order of removal while being
+careful of the following.
+• Connect the quick connector as shown in the figure.
+CAUTION:
+• Check that there is no damage or dust on the
+quick connector. If necessary, clean the seal
+surface of the pipe.
+• When connecting the quick connector, securely insert the pipe all the way before locking
+the retainer.
+• When it is difficult to lock the retainer, make
+sure that the pipe is securely inserted.
+• Make sure that the quick connector is securely connected.
+
+(a)
+
+(a)
+
+(a)
+(a)
+EC-02281
+
+(a) Retainer
+(A)
+(a)
+
+(B)
+
+(a)
+EC-02295
+
+EC-02732
+
+(a) Retainer
+
+EC(H4DOTC)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Canister
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+EC-02832
+
+EC-02833
+
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+EC-02834
+
+C: INSPECTION
+EC-02305
+
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+1) Check that the canister and drain valve have no
+deformation, cracks or other damages.
+2) Check that the tube has no cracks, damage or
+loose part.
+
+EC-02306
+
+EC(H4DOTC)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Purge Control Solenoid Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+5. Purge Control Solenoid Valve
+
+2. PURGE CONTROL SOLENOID VALVE 2
+
+A: REMOVAL
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+1. PURGE CONTROL SOLENOID VALVE 1
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+IN-00203
+
+3) Remove the solenoid valve bracket assembly
+from the intake manifold.
+IN-00203
+
+3) Remove the bolts which secure purge control
+solenoid valve 1 to the intake manifold, and disconnect the connector from the purge control solenoid
+valve 1.
+
+EC-00219
+
+4) Disconnect the connector and the vacuum hose
+from purge control solenoid valve 2.
+5) Remove the purge control solenoid valve 2 from
+the solenoid valve bracket assembly.
+EC-02265
+
+4) Disconnect the vacuum hose from purge control
+solenoid valve 1.
+
+EC-02266
+
+EC(H4DOTC)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Purge Control Solenoid Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+B: INSTALLATION
+
+2. PURGE CONTROL SOLENOID VALVE 2
+
+1. PURGE CONTROL SOLENOID VALVE 1
+
+Install in the reverse order of removal.
+
+Install in the reverse order of removal.
+
+NOTE:
+Connect the vacuum hose as shown in the figure.
+
+NOTE:
+Connect the vacuum hose as shown in the figure.
+
+(A)
+
+(A)
+
+(c)
+
+(a)
+
+(B)
+(c)
+
+(a)
+
+(B)
+
+(b)
+
+(b)
+
+(c)
+(c)
+
+(A)
+(B)
+(a)
+(b)
+(c)
+
+Purge control solenoid valve 1
+Purge control solenoid valve 2
+To intake manifold
+To intake duct
+To fuel pipe
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+EC-02517
+
+(A)
+(B)
+(a)
+(b)
+(c)
+
+EC-02517
+
+Purge control solenoid valve 1
+Purge control solenoid valve 2
+To intake manifold
+To intake duct
+To fuel pipe
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+EC-02266
+
+EC(H4DOTC)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Purge Control Solenoid Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+Tightening torque:
+T1: 17 N·m (1.7 kgf-m, 12.5 ft-lb)
+T2: 19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+• Purge control solenoid valve 2
+
+(B)
+
+(A)
+
+T2
+
+T1
+
+EC-02431
+EC-02252
+
+C: INSPECTION
+1. PURGE CONTROL SOLENOID VALVE
+
+4) Connect the battery positive terminal to the terminal No. 1 and the battery negative terminal to the
+terminal No. 2. Check that air is discharged from
+(B), when supplying air to (A).
+• Purge control solenoid valve 1
+
+1) Check that the purge control solenoid valve has
+no deformation, cracks or other damages.
+2) Measure the resistance between the purge control solenoid valve terminals.
+
+2 1
+
+2 1
+
+(B)
+
+(A)
+
+EC-02426
+
+Purge control
+solenoid valve 1
+Purge control
+solenoid valve 2
+
+Terminal No.
+
+Standard
+
+1 and 2
+
+32±2 Ω (when 20°C
+(68°F))
+24±3 Ω (when 20°C
+(68°F))
+
+3) Check that air does not come out from (B) when
+air is blown into (A).
+• Purge control solenoid valve 1
+(B)
+
+(A)
+
+EC-02430
+
+EC(H4DOTC)-13
+
+EC-02433
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Purge Control Solenoid Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+• Purge control solenoid valve 2
+
+2 1
+
+(B)
+
+(A)
+
+EC-02432
+
+2. OTHER INSPECTIONS
+Check the vacuum hose for cracks, damage or
+looseness.
+
+EC(H4DOTC)-14
+

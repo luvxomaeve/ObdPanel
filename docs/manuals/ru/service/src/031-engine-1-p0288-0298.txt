@@ -1,0 +1,465 @@
+12FO_US.book
+
+158 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+31.Fuel Delivery and Evaporation Lines
+A: REMOVAL
+
+FU-06062
+
+WARNING:
+Place “NO OPEN FLAMES” signs near the working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+2) Open the fuel filler lid and remove the fuel filler cap.
+3) Remove the floor mat. <Ref. to EI-68, REMOVAL, Floor Mat.>
+
+FU(H4DO)-158
+
+12FO_US.book
+
+159 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) In the engine compartment, disconnect the fuel delivery hoses and evaporation hose.
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+(1) Set the ST to the fuel pipe.
+ST 42099AE000 QUICK CONNECTOR RELEASE
+(2) Disconnect the quick connector of the fuel delivery hose by pushing the ST in the direction of the arrow.
+(3) Remove the clip and disconnect the evaporation hose from the fuel pipe.
+
+ST
+
+(A)
+
+(B)
+
+FU-06063
+
+(A)
+
+Fuel delivery hose
+
+(B)
+
+Evaporation hose
+
+5) Remove the canister. <Ref. to EC(H4DO)-9, REMOVAL, Canister.>
+6) Remove the fuel tank. <Ref. to FU(H4DO)-112, REMOVAL, Fuel Tank.>
+7) Remove the fuel pipe assembly from vehicle.
+
+FU(H4DO)-159
+
+12FO_US.book
+
+160 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+8) Disconnect the quick connector, and disconnect the fuel delivery tube and jet pump tube from the fuel
+tank.
+• When using ST
+1. Attach ST to the pipe and push ST in the direction of arrow mark to disconnect the quick connector.
+ST 42099AE000 QUICK CONNECTOR RELEASE
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+• To disconnect the connector, hold (C) shown in the figure and pull in axial direction.
+• If the connector and pipe are sticking to each other, push and pull the connector with ST pushed,
+and then pull the connector after it starts moving freely.
+• When disconnecting the connector, do not bend or twist the tube forcibly. If the tube is bent, replace with a new part.
+NOTE:
+Clean the pipe and quick connector, if they are covered with dust.
+
+(C)
+
+ST
+(A)
+
+(C)
+(B)
+FU-06010
+
+(A)
+
+Quick connector
+
+(B)
+
+Pipe
+
+FU(H4DO)-160
+
+(C)
+
+Connector holding position
+
+12FO_US.book
+
+161 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+2. To prevent from damaging or entering foreign matter, wrap the pipes and quick connectors with plastic
+bag etc.
+CAUTION:
+When reusing the retainer, do not disconnect the retainer from the connector.
+
+FU-06011
+
+FU(H4DO)-161
+
+12FO_US.book
+
+162 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+• When not using ST
+1. Push the retainer in the direction of the arrow, disconnect the quick connector from pipe.
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+• To disconnect the connector, hold (D) shown in the figure and pull in axial direction.
+• If the connector and pipe are sticking to each other, push and pull the connector with the retainer
+pushed in the direction of the arrow, and then pull the connector after it starts moving freely.
+• When disconnecting the connector, do not bend or twist the tube forcibly. If the tube is bent, replace with a new part.
+NOTE:
+Clean the pipe and quick connector, if they are covered with dust.
+
+(D)
+
+(B)
+(A)
+(C)
+(D)
+
+FU-06012
+
+(A)
+(B)
+
+Quick connector
+Retainer
+
+(C)
+
+Pipe
+
+FU(H4DO)-162
+
+(D)
+
+Connector holding position
+
+12FO_US.book
+
+163 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+2. To prevent from damaging or entering foreign matter, wrap the pipes and quick connectors with plastic
+bag etc.
+CAUTION:
+When reusing the retainer, do not disconnect the retainer from the pipe.
+
+FU-06013
+
+9) Remove the evaporation pipe.
+(1) Remove the rear mud guard RH. <Ref. to EI-28, REMOVAL, Mud Guard.>
+(2) Disconnect the evaporation hose.
+
+FU-06056
+
+(3) Remove the right side rear quarter trim. <Ref. to EI-60, REMOVAL, Rear Quarter Trim.>
+
+FU(H4DO)-163
+
+12FO_US.book
+
+164 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+(4) Remove the evaporation pipe protector.
+
+FU-06057
+
+(5) Remove the evaporation pipe from vehicle.
+
+FU-06058
+
+FU(H4DO)-164
+
+12FO_US.book
+
+165 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+Install in the reverse order of removal while being careful of the following.
+
+1. EVAPORATION PIPE INSTALLATION
+1) Install the evaporation pipe to the vehicle.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+FU-06058
+
+2) Install the evaporation pipe protector.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+FU-06057
+
+3) Install the right side rear quarter trim. <Ref. to EI-61, INSTALLATION, Rear Quarter Trim.>
+
+FU(H4DO)-165
+
+12FO_US.book
+
+166 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) Connect the evaporation hose.
+
+FU-06056
+
+5) Install the rear mud guard RH. <Ref. to EI-28, INSTALLATION, Mud Guard.>
+
+2. CONNECTING THE FUEL LINE QUICK CONNECTOR
+CAUTION:
+• Make sure there are no damage or dust on connections. If necessary, clean seal surface of pipe.
+
+(B)
+
+(A)
+
+(a)
+
+(a)
+
+(b)
+
+(b)
+
+FU-06014
+
+(A)
+(B)
+
+When removed using the ST
+When removed without using the
+ST
+
+(a)
+(b)
+
+Seal surface
+Pipe
+
+FU(H4DO)-166
+
+12FO_US.book
+
+167 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+• When reusing the retainer, make sure that neither scratches nor deformation exist on the retainer.
+If it is faulty, use a new part.
+1) Connect the quick connector to pipe.
+CAUTION:
+• Make sure that the quick connector is securely connected.
+
+(A)
+
+(B)
+(C)
+FU-06015
+
+(A)
+
+Quick connector
+
+(B)
+
+Retainer
+
+(C)
+
+Pipe
+
+• Make sure the two retainer pawls are engaged in their mating positions in the quick connector.
+• Be sure to inspect tubes and their connections for any leakage of fuel.
+• To connect the connector, hold (d) shown in the figure and push in axial direction.
+• When connecting the connector, do not bend or twist the tube forcibly. If the tube is bent, replace
+with a new part.
+
+(B)
+
+(A)
+(a)
+
+(a)
+
+(d)
+(b)
+
+(d)
+
+(b)
+(c)
+(d)
+
+(c)
+(d)
+
+FU-06016
+
+(A)
+(B)
+
+When removed using the ST
+When removed without using the
+ST
+
+(a)
+(b)
+
+Quick connector
+Retainer
+
+FU(H4DO)-167
+
+(c)
+(d)
+
+Pipe
+Connector holding position
+
+12FO_US.book
+
+168 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Delivery and Evaporation Lines
+FUEL INJECTION (FUEL SYSTEMS)
+
+3. EVAPORATION HOSE CONNECTION
+Connect the evaporation hose to the pipe with an overlap of 15 to 20 mm (0.59 to 0.79 in).
+L = 17.5±2.5 mm (0.689±0.098 in)
+
+(2)
+(3)
+
+(1)
+
+L/2
+
+L
+
+FU-06018
+
+(1)
+
+Hose
+
+(2)
+
+Clip
+
+(3)
+
+C: INSPECTION
+1) Check that the fuel pipe has no deformation, cracks or other damages.
+2) Check that the hose and tube have no cracks, damage or loose part.
+
+FU(H4DO)-168
+
+Pipe
+

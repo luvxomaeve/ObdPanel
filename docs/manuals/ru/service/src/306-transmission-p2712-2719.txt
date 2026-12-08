@@ -1,0 +1,563 @@
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Gear Oil
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+2. Transmission Gear Oil
+
+4) Tighten the drain plug using TORX® bit T70.
+
+A: INSPECTION
+
+NOTE:
+• Tighten the drain plug after draining the transmission gear oil.
+• Use a new gasket.
+
+1) Park the vehicle on a level surface.
+2) Turn the ignition switch to OFF, and wait until the
+engine cools.
+3) Remove the oil level gauge and wipe it clean.
+4) Reinsert the oil level gauge all the way. Be sure
+that the oil level gauge is correctly inserted in the
+proper direction.
+5) Pull out the oil level gauge again, and check the
+oil level. If it is at the lower level or less, add oil
+through the oil level gauge hole to bring the level up
+to the upper level.
+
+Tightening torque:
+44 N·m (4.5 kgf-m, 32.5 ft-lb) (Aluminum gasket
+silver)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Copper gasket
+brown)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Metal gasket
+black)
+
+(A)
+
+(B)
+(C)
+MT-01548
+
+5) Lower the vehicle.
+6) Pour gear oil through the oil level gauge hole.
+
+PM-00030
+
+(A) Oil level gauge
+(B) Upper level
+(C) Lower level
+
+Recommended gear oil:
+GL-5 (75W-90) or equivalent
+
+B: REPLACEMENT
+1) Pull out the oil level gauge.
+2) Lift up the vehicle.
+3) Using the TORX® bit T70, remove the drain
+plug, and drain the transmission gear oil completely.
+
+Gear oil capacity:
+3.5 2 (3.7 US qt, 3.1 Imp qt)
+7) Measure the transmission gear oil amount, and
+check that it is within the specification.
+
+CAUTION:
+• Immediately after the vehicle has been running or after idling for a long time, the transmission gear oil will be hot. Be careful not to
+receive burns.
+• Be careful not to spill the transmission gear
+oil on the exhaust pipe, to prevent emission of
+smoke or causing a fire. If gear oil is spilled,
+wipe it off completely.
+
+5MT-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manual Transmission Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+3. Manual Transmission Assembly
+
+9) Remove the starter. <Ref. to SC(H4DO)-9, REMOVAL, Starter.>
+10) Remove the operating cylinder from the transmission, and suspend on a wire.
+
+A: REMOVAL
+1) Set the vehicle on a lift.
+2) Open the front hood.
+3) Disconnect the ground cable from battery.
+4) Drain transmission gear oil completely. <Ref. to
+5MT-22, REPLACEMENT, Transmission Gear
+Oil.>
+5) Remove the air intake boot. <Ref. to IN(H4DO)13, REMOVAL, Air Intake Boot.>
+6) Disconnect the following connector.
+
+CL-00253
+
+11) Remove the pitching stopper.
+(A)
+
+(B)
+
+MT-02351
+
+(A) Neutral position switch connector (Brown)
+(B) Back-up light switch connector (Gray)
+
+MT-02354
+
+12) Disconnect two ground cables from rear end of
+the engine.
+
+7) Disconnect the ground cord.
+
+MT-02355
+
+MT-02352
+
+8) Disconnect the engine harness connectors, and
+then remove the engine hanger rear.
+
+13) Set the ST.
+ST1 41099AA010
+ST2
+
+41099AA020
+
+ENGINE SUPPORT
+BRACKET
+ENGINE SUPPORT
+
+(B)
+
+ST2
+
+ST1
+(A)
+MT-02353
+
+(A) Engine harness connectors
+(B) Engine hanger rear
+
+MT-02356
+
+14) Lift up the vehicle.
+
+5MT-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manual Transmission Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+15) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+16) Remove the front and center exhaust pipes.
+<Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust
+Pipe.> <Ref. to EX(H4DO)-12, REMOVAL, Center
+Exhaust Pipe.>
+17) Remove the rear exhaust pipe and muffler.
+<Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust
+Pipe.> <Ref. to EX(H4DO)-16, REMOVAL, Muffler.>
+
+22) Disconnect the gear shift rod and the stay from
+the transmission.
+(1) Disconnect the stay from the transmission.
+(2) Disconnect the gear shift rod from the transmission.
+
+(A)
+(B)
+(B)
+
+CAUTION:
+When removing the exhaust pipes, make sure
+that each exhaust pipe does not drop off.
+18) Remove the bolts which hold upper side of
+transmission to engine.
+
+MT-00075
+
+(A) Stay
+(B) Gear shift rod
+
+23) Disconnect the stabilizer link from the front
+arm.
+
+MT-01524
+
+19) Remove the heat shield cover.
+
+MT-01655
+
+24) Remove the bolt securing the ball joint of the
+front arm to the housing, then separate the front
+arms and the housing.
+MT-01660
+
+20) Remove the hangar bracket from the transmission.
+
+(B)
+
+(A)
+
+(A) Front arm
+(B) Ball joint
+MT-02357
+
+21) Remove the propeller shaft. <Ref. to DS-10,
+REMOVAL, Propeller Shaft.>
+
+5MT-24
+
+MT-01652
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manual Transmission Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+25) Using a crowbar, remove the left and right front
+drive shaft from the transmission.
+
+28) Remove the front crossmember and rear crossmember from the vehicle.
+
+(A)
+MT-01017
+
+MT-01671
+
+(A) Crowbar
+
+26) Remove the bolts and nuts which hold lower
+side of transmission to engine.
+
+29) While lowering the transmission jack, tighten
+the turnbuckle of the ST, and incline the engine unit
+rearward.
+30) Remove the transmission.
+NOTE:
+Move the transmission jack towards the rear until
+the main shaft is withdrawn from the clutch disc.
+31) Separate the transmission assembly from the
+transmission cushion rubber.
+
+B: INSTALLATION
+1) Replace the differential side retainer oil seal.
+<Ref. to 5MT-33, REPLACEMENT, Differential
+Side Retainer Oil Seal.>
+
+MT-00077
+
+27) Place the transmission jack under the transmission.
+CAUTION:
+Always support the transmission case with a
+transmission jack.
+
+NOTE:
+Be sure to replace the differential side retainer oil
+seal after removing the front drive shaft.
+ST 18675AA000 DIFFERENTIAL SIDE OIL
+SEAL INSTALLER
+ST
+
+MT-00103
+MT-02594
+
+2) Tap the transmission hanger in the rear side of
+transmission with a rubber hammer to bend it until
+it is in close contact with the transmission case.
+CAUTION:
+Do not apply excessive load or impact to the
+transmission case.
+3) Install the transmission cushion rubber to the
+transmission assembly, and tighten bolt (A).
+
+5MT-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manual Transmission Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+4) Install the transmission cushion rubber to the
+center crossmember, and tighten the nut (B).
+
+9) Tighten the bolts and nuts which hold the lower
+side of transmission to the engine.
+
+Tightening torque:
+Bolt (A)
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+Nut (B)
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+(A)
+(A)
+MT-00077
+
+(B)
+
+MT-01676
+
+5) Install the transmission onto the engine.
+(1) Lift up the transmission gradually using a
+transmission jack.
+(2) Engage at the spline section.
+NOTE:
+Be careful not to hit the main shaft against the
+clutch cover.
+6) While raising the transmission jack, loosen the
+turnbuckle of the ST, and set the engine unit to the
+original position.
+7) Install the front crossmember and rear crossmember.
+
+10) Connect the transmission to the engine.
+(1) Install the starter. <Ref. to SC(H4DO)-11,
+INSTALLATION, Starter.>
+(2) Tighten the bolts which hold the upper side
+of the transmission to the engine.
+NOTE:
+Long bolts are used in the section indicated by the
+arrows (A) in the figure below.
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+(A)
+
+Tightening torque:
+T1: 70 N·m (7.1 kgf-m, 51.6 ft-lb)
+T2: 140 N·m (14.3 kgf-m, 103.3 ft-lb)
+T1
+
+MT-02369
+
+T1
+
+11) Remove the ST.
+T2
+
+T2
+
+ST2
+
+ST1
+
+MT-01672
+
+8) Take out the transmission jack.
+MT-02356
+
+5MT-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manual Transmission Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+12) Install two ground cables.
+
+16) Insert the front arm ball joint into the housing
+lower part, and tighten the mounting bolt.
+
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+(B)
+
+MT-02355
+(A)
+
+13) Install the pitching stopper.
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 58 N·m (5.9 kgf-m, 42.8 ft-lb)
+
+MT-01652
+
+(A) Front arm
+(B) Ball joint
+
+17) Attach the stabilizer link to the front arm.
+Tightening torque:
+30 N·m (3.1 kgf-m, 22.1 ft-lb)
+
+T1
+T2
+MT-02368
+
+14) Lift up the vehicle.
+15) Install the front drive shaft into the transmission.
+ST 28399SA010 OIL SEAL PROTECTOR
+
+MT-01655
+
+18) Attach the gear shift rod and stay.
+(1) Attach the gear shift rod to the transmission.
+Tightening torque:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+(A)
+(B)
+
+ST
+MT-02693
+
+CS-00051
+
+(A) Stay
+(B) Gear shift rod
+
+5MT-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manual Transmission Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+(2) Install the stay to the transmission bracket.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+26) Install the operating cylinder.
+Tightening torque:
+37 N·m (3.8 kgf-m, 27.3 ft-lb)
+
+(A)
+
+(B)
+MT-02037
+
+CL-00253
+
+27) Install the ground cord.
+
+(A) Stay
+(B) Transmission bracket
+
+Tightening torque:
+13 N·m (1.3 kgf-m, 9.6 ft-lb)
+
+19) Install the propeller shaft. <Ref. to DS-11, INSTALLATION, Propeller Shaft.>
+20) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+21) Install the hanger bracket to the transmission.
+Tightening torque:
+30 N·m (3.1 kgf-m, 22.1 ft-lb)
+
+MT-02352
+
+28) Install the engine hanger rear, and then connect the engine harness connector.
+Tightening torque:
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+MT-02357
+
+22) Install the rear exhaust pipe and muffler. <Ref.
+to EX(H4DO)-14, INSTALLATION, Rear Exhaust
+Pipe.> <Ref. to EX(H4DO)-17, INSTALLATION,
+Muffler.>
+23) Install the front and center exhaust pipe. <Ref.
+to EX(H4DO)-8, INSTALLATION, Front Exhaust
+Pipe.> <Ref. to EX(H4DO)-12, INSTALLATION,
+Center Exhaust Pipe.>
+24) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+25) Lower the vehicle.
+
+5MT-28
+
+(B)
+
+(A)
+MT-02353
+
+(A) Engine harness connectors
+(B) Engine hanger rear
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manual Transmission Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+29) Connect the following connectors.
+
+(A)
+
+(B)
+
+MT-02351
+
+(A) Neutral position switch connector (Brown)
+(B) Back-up light switch connector (Gray)
+
+30) Install the air intake boot. <Ref. to IN(H4DO)13, INSTALLATION, Air Intake Boot.>
+31) Connect the battery ground terminal.
+32) Remove the lift arm from vehicle.
+
+5MT-29
+

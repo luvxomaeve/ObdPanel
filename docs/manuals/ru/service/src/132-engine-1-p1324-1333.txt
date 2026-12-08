@@ -1,0 +1,682 @@
+12FO_US.book
+
+142 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Mode A (Vacuum pump operation confirmation and characteristics stability)
+Purpose: Detect the vacuum pump operation trouble.
+Judge as NG when the following conditions are established.
+Judge as OK if the following conditions are not established, and warm up for five minutes to stabilize the vacuum pump characteristics.
+Judgment Value
+Malfunction Criteria
+Elapsed time after mode change
+Pressure sensor output value
+
+Threshold Value
+≥ 6976 ms
+> –0.2 kPa (–1.68 mmHg, –0.1 inHg)
+
+DTC
+P2404
+
+Mode B (Measurement of reference pressure for setting the target negative pressure)
+1. Purpose: Judge the reference pressure stability.
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Elapsed time after mode change
+|Pressure sensor maximum output value –
+Pressure sensor minimum output value|
+
+Threshold Value
+≥ 40 s
+> 0.3 kPa (2.355 mmHg, 0.1 inHg)
+
+DTC
+P2404
+
+2. Purpose: Judge whether the reference pressure is within the normal range, and detect the vacuum pump
+and orifice malfunctions.
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Reference pressure for setting the target
+negative pressure
+
+Threshold Value
+< Value of Map 2
+or
+> Value of Map 3
+
+DTC
+P2404
+
+Map 2
+Atmospheric pressure
+kPa (mmHg, inHg)
+Reference pressure for setting the target
+negative pressure
+kPa (mmHg, inHg)
+
+70 (525, 20.7)
+
+80 (600, 23.6)
+
+90 (675, 26.6)
+
+100 (750, 29.5)
+
+–4
+(–29.79, –1.2)
+
+–4.1
+(–30.593, –1.2)
+
+–4.2
+(–31.395, –1.2)
+
+–4.3
+(–32.19, –1.3)
+
+70 (525, 20.7)
+
+80 (600, 23.6)
+
+90 (675, 26.6)
+
+100 (750, 29.5)
+
+–0.9 (–7.065, –0.3)
+
+–1 (–7.86, –0.3)
+
+–1.2 (–8.663, –0.3)
+
+–1.3 (–9.465, –0.4)
+
+Map 3
+Atmospheric pressure
+kPa (mmHg, inHg)
+Reference pressure for setting the target
+negative pressure
+kPa (mmHg, inHg)
+
+Mode C (Switching valve operation confirmation)
+Purpose: Measure the pressure increase when switching valve is changed from open to close, and detect the
+stuck to open/close malfunctions of the switching valve.
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Elapsed time after mode change
+Pressure sensor output value – Reference pressure for setting the target negative pressure
+
+Threshold Value
+≥ 12000 ms
+< 0.2 kPa (1.68 mmHg, 0.1 inHg)
+
+GD(H4DO)-142
+
+DTC
+P2404
+
+12FO_US.book
+
+143 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Mode D (Clogging of pipe diagnosis and leak pressure measurement)
+1. Clogging of pipe
+Purpose: Measure the time required for the evaporative emission system to reach the target negative
+pressure by the vacuum pump, and detect the clogging of pipe trouble.
+Judge as clogging of pipe malfunction if the evaporative emission system reaches to the target negative
+pressure within the specified time.
+Judgment Value
+Malfunction Criteria
+Threshold Value
+Time required to reach to the target neg- < 30000 ms
+ative pressure
+When any one of the followings is established.
+• Reference pressure for setting the tar- ≥ Value of Map 4
+get negative pressure – Pressure sensor
+output value
+• Pressure sensor output value
+< –5 kPa (–37.298 mmHg, –1.5 inHg)
+
+DTC
+P1451
+
+Map 4
+Time of
+negative
+pressure
+0
+100000 200000 300000 400000 500000 600000 700000 800000 900000 1000000 1100000 1200000
+introduction
+ms
+Reference
+pressure
+for setting
+the target
+negative
+0.9
+0.9
+0.9
+0.9
+0.9
+0.9
+0.9
+0.9
+0.9
+0.9
+0.9
+0.9
+0.9
+pressure
+(7.058, (7.058, (7.058, (7.058, (7.058, (7.058, (7.058, (7.058, (7.058, (7.058, (7.058, (7.058, (7.058,
+– Pres0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+0.3)
+sure sensor output
+value
+kPa
+(mmHg,
+inHg)
+
+2. Leak pressure measurement
+Purpose: Measure the pressure (leak pressure) when the evaporative emission system becomes the negative pressure by the vacuum pump.
+Store the pressure as a leak pressure while the following conditions are met.
+Judgment Value
+Conditions for storing the leak pressure
+When any one of the followings is established.
+• Reference pressure for setting the target negative pressure – Pressure sensor
+output value
+• Pressure sensor output value
+• Time of negative pressure introduction
+
+Threshold Value
+
+≥ Value of Map 4
+
+< –5 kPa (–37.298 mmHg, –1.5 inHg)
+≥ 900000 ms
+
+GD(H4DO)-143
+
+12FO_US.book
+
+144 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Mode E (Measurement of reference pressure for judgment)
+1. Purpose: Judge the reference pressure stability.
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Elapsed time after mode change
+|Pressure sensor maximum output value –
+Pressure sensor minimum output value|
+
+Threshold Value
+≥ 40 s
+> 0.3 kPa (2.355 mmHg, 0.1 inHg)
+
+DTC
+P2404
+
+2. Purpose: Judge whether the reference pressure is within the normal range, and detect the vacuum pump
+and orifice malfunctions. Judge the vacuum pump performance stability.
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+When any one of the followings is established.
+• Reference pressure for judgment
+
+•|Reference pressure for setting the target
+negative pressure – Reference pressure for
+judgment|
+
+Threshold Value
+
+DTC
+P2404
+
+< Value of Map 5
+or
+> Value of Map 6
+> 0.9 kPa (7.058 mmHg, 0.3 inHg)
+
+Map 5
+Atmospheric pressure
+kPa (mmHg, inHg)
+Reference pressure for judgment
+kPa (mmHg, inHg)
+
+70 (525, 20.7)
+
+80 (600, 23.6)
+
+90 (675, 26.6)
+
+100 (750, 29.5)
+
+–4.5
+(–34.02, –1.3)
+
+–4.6
+(–34.815, –1.4)
+
+–4.7
+(–35.618, –1.4)
+
+–4.9
+(–36.42, –1.4)
+
+70 (525, 20.7)
+
+80 (600, 23.6)
+
+90 (675, 26.6)
+
+100 (750, 29.5)
+
+–0.8
+(–6.18, –0.2)
+
+–0.9
+(–6.983, –0.3)
+
+–1
+(–7.785, –0.3)
+
+–1.1
+(–8.58, –0.3)
+
+Map 6
+Atmospheric pressure
+kPa (mmHg, inHg)
+Reference pressure for judgment
+kPa (mmHg, inHg)
+
+3. Purpose: Judge the presence of evaporative emission system leak.
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+<Large leak (0.04 inch)>
+Leak pressure
+
+Threshold Value
+
+lleakjdg = (Reference pressure for judgment) × 0.377 – (–0.341 )
+<Very small leak (0.02 inch)>
+Leak pressure
+
+DTC
+P0455
+
+> Reference pressure for judgment
+and
+≥ lleakjdg
+P0456
+> Reference pressure for judgment
+and
+< lleakjdg
+
+Time Needed for Diagnosis: Approx. 23 min
+• Abnormality Judgment
+At next engine start, confirm whether the enable conditions are satisfied even though refueling has been
+done during soaking, and determine the malfunction.
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+
+GD(H4DO)-144
+
+12FO_US.book
+
+145 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Normality Judgment
+At next engine start, confirm whether the enable conditions are satisfied even though refueling has been
+done during soaking, then, if the following conditions are established, judge as OK and clear the NG.
+Judgment Value
+Malfunction Criteria
+NG flag
+
+Threshold Value
+Not set
+
+DTC
+P0455
+P0456
+P1451
+P2404
+
+BV:DTC P0456 EVAPORATIVE EMISSION CONTROL SYSTEM LEAK DETECTED (VERY SMALL LEAK)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0455. <Ref. to GD(H4DO)-139, DTC P0455 EVAPORATIVE
+EMISSION SYSTEM LEAK DETECTED (LARGE LEAK), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-145
+
+12FO_US.book
+
+146 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BW:DTC P0458 EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE
+CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the purge control solenoid valve.
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(A)
+
+(B)
+
+EN-08988
+
+(A)
+
+To canister
+
+(B)
+
+To intake manifold
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+
+Enable Conditions
+≥ 10.9 V
+≥ 1 second
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis after starting the engine.
+
+GD(H4DO)-146
+
+12FO_US.book
+
+147 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Duty ratio of “ON”
+Terminal output voltage
+
+Threshold Value
+< 0.75
+Low
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Terminal output voltage
+
+Threshold Value
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-147
+
+12FO_US.book
+
+148 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BX:DTC P0459 EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE
+CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the purge control solenoid valve.
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(A)
+
+(B)
+
+EN-08988
+
+(A)
+
+To canister
+
+(B)
+
+To intake manifold
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+
+Enable Conditions
+≥ 10.9 V
+≥ 1 second
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis after starting the engine.
+
+GD(H4DO)-148
+
+12FO_US.book
+
+149 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Duty ratio of “ON”
+Terminal output voltage
+
+Threshold Value
+≥ 0.25
+High
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Terminal output voltage
+
+Threshold Value
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-149
+
+12FO_US.book
+
+150 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BY:DTC P0461 FUEL LEVEL SENSOR “A” CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect malfunctions of the fuel level sensor output property.
+If the fuel level does not vary in a particular driving condition / engine condition where it should, judge as NG.
+
+2. COMPONENT DESCRIPTION
+
+(A)
+
+0
+
+(B)
+
+EN-08989
+
+(A)
+
+Fuel level
+
+(B)
+
+Resistance
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-150
+
+12FO_US.book
+
+151 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Accumulated amount of intake air
+Max. – min. values of fuel level output
+Battery voltage
+Engine speed
+Elapsed time after starting the engine
+
+Threshold Value
+≥ 165375 g (5832.78 oz)
+< 2.6 2 (0.69 US gal, 0.57 Imp gal)
+≥ 10.9 V
+< 10000 rpm
+≥ 5000 ms
+
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Accumulated amount of intake air
+Max. – min. values of fuel level output
+Battery voltage
+Engine speed
+Elapsed time after starting the engine
+
+Threshold Value
+≥ 165375 g (5832.78 oz)
+≥ 2.6 2 (0.69 US gal, 0.57 Imp gal)
+≥ 10.9 V
+< 10000 rpm
+≥ 5000 ms
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-151
+

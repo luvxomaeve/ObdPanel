@@ -1,0 +1,607 @@
+12FO_US.book
+
+107 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+15.Timing Chain Assembly
+A: REMOVAL
+1. TIMING CHAIN RH
+NOTE:
+When replacing a single part, perform the work with the engine assembly installed to body.
+1) Remove the chain cover. <Ref. to ME(H4DO)-90, REMOVAL, Chain Cover.>
+2) Using ST and by turning the crankshaft, align the alignment marks of crank sprocket, intake cam sprocket
+RH and exhaust cam sprocket RH to the positions as shown in the figure.
+NOTE:
+If the alignment marks are aligned to the positions as shown in the figure, the crankshaft key is located at six
+o’clock position.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+10
+
+ME-05157
+
+ME(H4DO)-107
+
+12FO_US.book
+
+108 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+3) Push down the chain lever tensioner RH, and with a 2.5 mm (0.98 in) dia. stopper pin or a 2.5 mm (0.98
+in) dia. hex wrench inserted into the stopper pin hole in the chain tensioner RH, secure the plunger (A).
+
+(A)
+
+ME-05158
+
+4) Remove the chain tensioner RH, and remove the chain tensioner lever RH (A).
+
+(A)
+
+ME-05159
+
+ME(H4DO)-108
+
+12FO_US.book
+
+109 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+5) Remove the chain guide RH, and remove the timing chain RH (A).
+CAUTION:
+• If the timing chain RH is not installed, the intake camshaft RH and exhaust camshaft RH are kept
+at zero-lift position. All cams on the camshaft are not pressing down the roller rocker arm (intake
+valve and exhaust valve). (Under this condition, all valves remain unlifted.)
+• Intake camshaft RH and exhaust camshaft RH can be independently rotated with the timing chain
+RH removed. When the intake valve and exhaust valve lift at the same time, the valve heads contact
+each other and valve stem may bend. Do not turn it to the outside of range of zero-lift (in range where
+it can be turned lightly by hand).
+NOTE:
+To avoid mixing with LH side, keep the removed part in order.
+
+(A)
+
+ME-05161
+
+ME(H4DO)-109
+
+12FO_US.book
+
+110 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+2. TIMING CHAIN LH
+1) Remove the timing chain RH. <Ref. to ME(H4DO)-107, TIMING CHAIN RH, REMOVAL, Timing Chain Assembly.>
+2) Using ST and by turning the crankshaft, align the alignment marks of crankshaft key, intake cam sprocket
+LH and exhaust cam sprocket LH to the positions as shown in the figure.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+25
+
+ST
+
+25
+
+ME-05162
+
+3) Push down the chain lever tensioner LH, and with a 2.5 mm (0.98 in) dia. stopper pin or a 2.5 mm (0.98
+in) dia. hex wrench inserted into the stopper pin hole in the chain tensioner LH, secure the plunger (A).
+
+(A)
+
+ME-05163
+
+ME(H4DO)-110
+
+12FO_US.book
+
+111 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+4) Remove the chain tensioner LH, and remove the chain tensioner lever LH (A).
+
+(A)
+
+ME-05164
+
+5) Remove the O-ring from the cylinder block LH.
+
+ME-05165
+
+ME(H4DO)-111
+
+12FO_US.book
+
+112 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+6) Remove the chain guide LH, and remove the timing chain LH (A).
+CAUTION:
+• If the timing chain LH is not installed, the exhaust camshaft LH is kept at zero-lift position. All cams
+on the exhaust camshaft LH are not pressing down the roller rocker arm (exhaust valve). (Under this
+condition, exhaust valves remain unlifted.)
+• Intake camshaft LH is kept at lift position. All cams on the intake camshaft LH are pressing down
+the roller rocker arm (intake valve). (Under this condition, intake valves remain lifted.)
+• Intake camshaft LH and exhaust camshaft RH can be independently rotated with the timing chain
+LH removed. When the exhaust camshaft LH is turned, the valve heads contact each other and valve
+stem may bend as described in above. Do not turn the exhaust camshaft LH to the outside of range
+of zero-lift (in range where it can be turned lightly by hand).
+• #1 piston and #4 piston are located near TDC. If the intake camshaft LH is turned, the valve and the
+piston may contact and valve stem may bend. Do not turn the intake camshaft LH at this time.
+NOTE:
+To avoid mixing with RH side, keep the removed part in order.
+
+(A)
+
+ME-05167
+
+ME(H4DO)-112
+
+12FO_US.book
+
+113 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+7) Using ST and by turning the crankshaft approximately 200° clockwise, align the alignment marks of crank
+sprocket to the positions as shown in the figure.
+CAUTION:
+• This procedure is required to prevent the valve and piston contacting with each other, by moving
+the all pistons to the middle of the cylinders.
+• Never turn counterclockwise because the valve and piston may contact. Counterclockwise turn is
+allowed only when adjusting precisely the alignment marks, after turning the crank sprocket alignment mark clockwise near the position as shown in the figure.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+10
+ST
+
+ME-05168
+
+ME(H4DO)-113
+
+12FO_US.book
+
+114 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+8) Using ST and by turning the intake cam sprocket LH approximately 180°, align the alignment marks of intake cam sprocket LH to the positions (zero-lift position) as shown in the figure.
+CAUTION:
+After this work, when the intake valve and exhaust valve lift at the same time, the valve heads contact
+each other and valve stem may bend. Do not turn the intake camshaft LH and exhaust camshaft LH
+to the outside of range of zero-lift (in range where it can be turned lightly by hand).
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA030 PULLEY WRENCH PIN SET
+
+ST1
+
+ST2
+
+ME-05169
+
+ME(H4DO)-114
+
+12FO_US.book
+
+115 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+B: INSTALLATION
+CAUTION:
+Before installing the timing chain RH, install the timing chain LH.
+
+1. TIMING CHAIN RH
+NOTE:
+• Be careful that the foreign matter is not into or onto the assembled component during installation.
+• Apply engine oil to all component parts of the timing chain.
+1) Install timing chain LH. <Ref. to ME(H4DO)-121, TIMING CHAIN LH, INSTALLATION, Timing Chain Assembly.>
+2) Prepare to attach the chain tensioner RH.
+(1) Move the link plate (A) in the direction of arrow to press in the plunger (B).
+
+(B)
+
+(A)
+
+ME-05170
+
+ME(H4DO)-115
+
+12FO_US.book
+
+116 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+(2) With a 2.5 mm (0.98 in) dia. stopper pin or a 2.5 mm (0.98 in) (nominal) dia. hex wrench inserted into
+the stopper pin hole, secure the plunger.
+NOTE:
+If the stopper pin hole on the link plate and the stopper pin hole on the chain tensioner are not aligned, check
+that the first notch of plunger rack (A) is engaged with the stopper tooth (B). If not engaged, retract the plunger a little so that the first notch of plunger rack (A) is engaged with the stopper tooth (B).
+
+(A)
+
+(B)
+
+ME-05171
+
+ME(H4DO)-116
+
+12FO_US.book
+
+117 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+3) Using ST and by turning the crankshaft, align the alignment marks of crank sprocket, intake cam sprocket
+LH and exhaust cam sprocket LH to the positions as shown in the figure.
+NOTE:
+If the alignment marks are aligned to the positions as shown in the figure, the crankshaft key is located at six
+o’clock position.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+10
+
+ME-05172
+
+4) Align the alignment marks of intake cam sprocket RH and exhaust cam sprocket RH to the positions as
+shown in the figure.
+CAUTION:
+To prevent valve damage, turn the intake cam sprocket RH and exhaust cam sprocket RH only within
+the range of zero-lift (in range where it can be turned lightly by hand).
+
+ME-05173
+
+ME(H4DO)-117
+
+12FO_US.book
+
+118 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+5) Install the timing chain RH and the timing chain guide RH.
+(1) Match the timing chain mark (yellow) to the alignment mark of the crank sprocket.
+(2) Match the timing chain mark (orange) to the timing mark position of the intake cam sprocket RH.
+(3) Match the timing chain mark (orange) to the timing mark position of the exhaust cam sprocket RH.
+(4) Install the timing chain guide RH.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(D)
+(B)
+
+(A)
+
+(C)
+
+(B)
+(D)
+
+ME-05174
+
+(A)
+(B)
+
+Alignment mark
+Timing mark
+
+(C)
+
+Yellow
+
+ME(H4DO)-118
+
+(D)
+
+Orange
+
+12FO_US.book
+
+119 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+6) Install the chain tensioner lever RH (A) and chain tensioner RH.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(A)
+
+ME-05159
+
+ME(H4DO)-119
+
+12FO_US.book
+
+120 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+7) Pull out the stopper pin from the chain tensioner RH.
+CAUTION:
+Confirm the following before pulling out the stopper pin.
+• Matching of the timing chain mark (yellow) to the alignment mark of the crank sprocket.
+• Matching of the timing chain mark (orange) to the timing mark position of the intake cam sprocket
+RH.
+• Matching of the timing chain mark (orange) to the timing mark position of the exhaust cam sprocket RH.
+
+(A)
+
+(D)
+(B)
+
+(C)
+
+(B)
+(D)
+
+ME-05160
+
+(A)
+(B)
+
+Alignment mark
+Timing mark
+
+(C)
+
+Yellow
+
+ME(H4DO)-120
+
+(D)
+
+Orange
+
+12FO_US.book
+
+121 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+8) Using the ST, turn the crankshaft clockwise, and make sure that there are no abnormal conditions.
+CAUTION:
+Always make sure to perform this confirmation.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+ME-05166
+
+9) Install the chain cover. <Ref. to ME(H4DO)-95, INSTALLATION, Chain Cover.>
+
+2. TIMING CHAIN LH
+NOTE:
+• Be careful that the foreign matter is not into or onto the assembled component during installation.
+• Apply engine oil to all component parts of the timing chain.
+1) Prepare to attach the chain tensioner LH.
+(1) Move the link plate (A) in the direction of arrow to press in the plunger (B).
+
+(B)
+(A)
+
+ME-05182
+
+ME(H4DO)-121
+
+12FO_US.book
+
+122 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+(2) With a 2.5 mm (0.98 in) dia. stopper pin or a 2.5 mm (0.98 in) (nominal) dia. hex wrench inserted into
+the stopper pin hole, secure the plunger.
+NOTE:
+If the stopper pin hole on the link plate and the stopper pin hole on the chain tensioner are not aligned, check
+that the first notch of plunger rack (A) is engaged with the stopper tooth (B). If not engaged, retract the plunger a little so that the first notch of plunger rack (A) is engaged with the stopper tooth (B).
+
+(A)
+
+(B)
+
+ME-05725
+
+2) Check that the crank sprocket is located at the position sown in the figure. If not aligned, using ST turn the
+crankshaft to align the crank sprocket alignment mark to the position shown in the figure.
+NOTE:
+This procedure is required to prevent the valve and piston contacting with each other in the next step.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+10
+ST
+
+ME-05176
+
+ME(H4DO)-122
+
+12FO_US.book
+
+123 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+3) Using ST and by turning the intake cam sprocket LH, align the alignment marks to the positions as shown
+in the figure.
+CAUTION:
+When the intake valve and exhaust valve lift at the same time, the valve heads contact each other and
+valve stem may bend. Do not turn the exhaust camshaft LH.
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA030 PULLEY WRENCH PIN SET
+
+ST1
+
+25
+
+ST2
+
+ME-05177
+
+ME(H4DO)-123
+
+12FO_US.book
+
+124 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Chain Assembly
+MECHANICAL
+
+4) Using ST and by turning the crankshaft approximately 200° counterclockwise, align the alignment marks
+of crankshaft key to the positions as shown in the figure.
+CAUTION:
+Never turn clockwise because the valve and piston may contact. Clockwise turn is allowed only when
+adjusting the key position precisely, after turning the crankshaft counterclockwise to bring the key
+near the position as shown in the figure.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+ME-05178
+
+5) Align the alignment mark of exhaust cam sprocket LH to the position shown in the figure.
+CAUTION:
+To prevent valve damage, turn the exhaust cam sprocket LH only within the range of zero-lift (in
+range where it can be turned lightly by hand).
+
+25
+
+ME-05179
+
+ME(H4DO)-124
+

@@ -1,0 +1,1195 @@
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+1. Basic Diagnostic Procedure
+
+5) The circuit is in good order. If a problem such as
+a light failing to illuminate occurs, use the procedures outlined above to track down the malfunction.
+
+A: BASIC PROCEDURES
+1. GENERAL DESCRIPTION
+The most important purpose of diagnostics is to
+quickly determine which part is malfunctioning, to
+save time and labor.
+
+2. IDENTIFICATION OF TROUBLE SYMPTOM
+Determine what the problem is based on the symptom.
+
+3. PROBABLE CAUSE OF TROUBLE
+Look at the wiring diagram and check the system’s
+circuit. Then check the switch, relay, fuse, ground,
+etc.
+
+2. CIRCUIT CONTINUITY CHECKS
+1) Disconnect the battery terminal or connector so
+there is no voltage between the check points.
+Contact the two leads of an ohmmeter to each of
+the check points.
+If the circuit has diodes, reverse the two leads and
+check again.
+2) Use an ohmmeter to check for diode continuity.
+When contacting the negative lead to the diode
+positive side and the positive lead to the negative
+side, there should be continuity.
+When contacting the two leads in reverse, there
+should be no continuity.
+
+4. LOCATION AND REPAIR OF TROUBLE
+1) Using the diagnostics, narrow down the causes.
+2) If necessary, use a voltmeter, ohmmeter, etc.
+3) Before replacing certain component parts
+(switch, relay, etc.), check the power supply,
+ground, for open wiring harness, poor connectors,
+etc. If no problem is encountered, check the component parts.
+
+Continuity
+
+No continuity
+
+5. SYSTEM OPERATION CHECK
+
+WI-02740
+
+After repairing, ensure that the system operates
+properly.
+
+B: BASIC INSPECTION
+1. VOLTAGE MEASUREMENT
+
+3) The symbol “ — ” indicates that continuity
+exists between two points or terminals. For example, when a switch position is at “3”, continuity exists among terminals 1, 3 and 6, as shown in the
+table below.
+
+1) Using a voltmeter, connect the negative lead to a
+good ground point or negative battery terminal and
+the positive lead to the connector or component terminal.
+2) Touch connector (A) with the positive probe of
+the volt meter. The voltmeter will indicate a voltage.
+3) Touch connector (B) with the positive probe. The
+voltmeter will indicate no voltage.
+To power
+supply
+
+Fuse
+
+Terminal
+Switch Position
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+OFF
+1
+2
+3
+4
+
+Switch
+
+Light
+
+WI-02741
+
+(A)
+
+(B)
+
+V
+WI-02739
+
+4) With the test set-up held as it is, turn the switch
+to ON. The voltmeter will indicate a voltage and, at
+the same time, the light will illuminate.
+
+WI-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+3. HOW TO DETERMINE AN OPEN CIRCUIT
+
+4. HOW TO DETERMINE A SHORT CIRCUIT
+
+1) WITH VOLTMETER:
+An open circuit is determined by measuring the
+voltage between respective connectors and ground
+using a voltmeter, starting with the connector closest to the power supply. The power supply must be
+turned ON so that current flows in the circuit. If voltage is not present between a particular connector
+and ground, the circuit between that connector and
+the previous connector is open.
+
+1) WITH TEST LIGHT:
+Connect a test light (rated at approx. 3 watts) in
+place of the blown fuse and allow current to flow
+through the circuit. Disconnect one connector at a
+time from the circuit. Starting with the one located
+farthest from the power supply. If the test light goes
+out when a connector is disconnected, the wiring
+between that connector and the next connector
+(farther from the power supply) is shorted.
+
+Open circuit or wiring
+
+Test light
+Shorted wiring
+
+V
+
+V
+
+12V
+
+0V
+
+Fuse holder
+
+WI-02742
+
+WI-02744
+
+2) WITH OHMMETER:
+Disconnect all connectors affected, and check continuity in the wiring between adjacent connectors.
+When the ohmmeter indicates “infinite”, the wiring
+is open.
+Open circuit
+
+2) WITH OHMMETER:
+Disconnect all affected connectors, and check continuity between each connector and ground. When
+the ohmmeter indicates continuity between a particular connector and a ground, that connector is
+shorted.
+Shorted connector
+
+WI-09860
+WI-02745
+
+WI-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+C: HOW TO READ WIRING DIAGRAMS
+1. WIRING DIAGRAM:
+The wiring diagram of each system is illustrated so that you can understand the path through which the electric current flows from the battery.
+Sketches and codes are used in the diagrams. They should read as follows:
+• Each connector and its terminal position are indicated by a sketch of the connector in a disconnected state
+which is viewed from the front.
+
+1
+
+2
+
+3
+
+4
+
+4
+Viewed from this direction
+
+WI-02746
+
+• The number of poles or pins, presence of a lock are indicated in the sketch of each connector. In the
+sketch, the highest pole number refers to the number of poles which the connector has. For example, the
+sketch of the connector shown in figure indicates the connector has 9 poles.
+Connector shown in wiring diagram
+
+Connector used in vehicle
+Sketch
+
+Symbol
+
+Number of poles
+
+Double frames
+Indicates a lock
+is included.
+
+4
+
+3
+
+9
+
+8
+
+7
+
+2
+
+1
+
+6
+
+5
+
+Numbered in order from upper
+right to lower left.
+
+Indicates the number of poles.
+
+Indicates a lock is included.
+
+1
+
+2
+
+5
+
+6
+
+7
+
+3
+
+4
+
+8
+
+9
+
+Numbered in order from upper
+left to lower right.
+
+Single frame
+
+WI-02747
+
+WI-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+• When one set of connectors is viewed from the
+front side, the pole numbers of one connector are
+symmetrical to those of the other. When these two
+connectors are connected as a unit, the poles
+which have the same number are joined.
+
+1
+
+2
+
+3
+
+3
+
+2
+
+1
+
+4
+
+5
+
+6
+
+6
+
+5
+
+4
+
+• The following color codes are used to indicate
+the colors of the wires.
+Color code
+L
+B
+Y
+G
+R
+W
+Br
+Lg
+Gr
+P
+Or
+Sb
+V
+SA
+SB
+
+WI-00107
+
+• WIRING DIAGRAM:
+The connectors are numbered along with the number of poles, external colors, and mating connections in the accompanying list.
+• The sketch of each connector in the wiring diagram usually shows the (A) side of the connector.
+The relationship between the wire color, terminal
+number and connector is described in the figure.
+
+Color
+Blue
+Black
+Yellow
+Green
+Red
+White
+Brown
+Light green
+Gray
+Pink
+Orange
+Light blue
+Violet
+Sealed (Inner)
+Sealed (Outer)
+
+YG
+
+NOTE:
+A wire which runs in one direction from a connector
+terminal sometimes may have a different color from
+that which runs in the other direction from that terminal.
+
+YL
+
+i2
+BR
+RW
+F4
+
+1
+3
+i2
+
+SA
+
+1 2
+3 4
+
+(A)
+
+Wire color :
+BR (No. 1 terminal)
+RW (No. 3 terminal)
+WI-02748
+
+• In the wiring diagram, connectors which have no
+terminal number refer to one-pole types. Sketches
+of these connectors are omitted intentionally.
+
+B
+
+B
+
+F10
+
+B15
+
+WI-00109
+
+WI-6
+
+10
+9
+
+SB
+YL
+
+8
+
+YG
+
+22
+
+SB
+
+20
+
+SA
+
+SB
+
+SB
+
+YL
+YG
+
+2
+1
+
+SA
+
+1
+
+WI-00110
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+• Each unit is either directly grounded to the body
+or indirectly grounds through a harness ground terminal. Different symbols are used in the wiring diagram to identify the two grounding systems.
+
+B
+
+• The wire color code, which consists of two letters
+(or three letters including Br or Lg), indicates the
+standard color (base color of the wire covering) by
+its first letter and the stripe marking by its second
+letter.
+
+Y B
+
+Marking color :
+Reference color :
+
+Black
+Yellow
+Direct ground
+
+WI-03797
+
+• The table lists the nominal sectional areas and
+allowable currents of the wires.
+CAUTION:
+When replacing or repairing a wire, be sure to
+use the same size and type of the wire which
+was originally used.
+
+• The ground points shown in the wiring diagram
+refer to the following:
+NOTE:
+All wiring harnesses are provided with a ground
+point which must be securely connected.
+
+NOTE:
+• The allowable current in the table indicates the
+tolerable amperage of each wire at an ambient
+temperature of 40°C (104°F).
+• The allowable current changes with ambient
+temperature. Also, it changes if a bundle of more
+than two wires is used.
+Nominal
+sectional
+area
+mm2
+0.3
+0.5
+0.75
+0.85
+1.25
+2
+3
+5
+8
+
+No. of
+strands/
+strand diameter
+7/0.26
+7/0.32
+30/0.18
+11/0.32
+16/0.32
+26/0.32
+41/0.32
+65/0.32
+50/0.45
+
+Indirect terminal
+ground
+WI-02750
+
+GAB : AIRBAG
+GROUND
+
+GE
+
+: ENGINE
+GROUND
+
+: BODY
+GROUND
+
+GP
+
+: AIR PUMP
+GROUND
+
+GV
+
+: VDC
+GROUND
+
+GB
+
+WI-18706
+
+Outside
+Allowable
+diameter of
+current
+wiring
+Amps/
+mm 40°C (104°F)
+1.8
+7
+2.2 (or 2.0)
+12
+2.6 (or 2.4)
+16
+2.4 (or 2.2)
+16
+2.7 (or 2.5)
+21
+3.1 (or 2.9)
+28
+3.8 (or 3.6)
+38
+4.6 (or 4.4)
+51
+5.5
+67
+
+WI-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+• Relays are classified as normally-open or normally-closed.
+The normally-closed relay has one or more contacts. The wiring diagram shows the relay mode when the energizing circuit is OFF.
+
+Relay type
+
+Energizing circuit OFF
+
+Energizing circuit ON
+
+4-pole
+
+Normally-open type
+
+6-pole
+
+Normally-closed type
+
+4-pole
+
+Mixed type
+
+6-pole
+
+Key to symbols:
+: Current flows.
+: Current does not flow.
+WI-16724
+
+WI-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+• Each connector number shown in the wiring diagram corresponds to that in the wiring harness. The
+location of each connector in the actual vehicle is
+determined by reading the first character of the
+connector (for example, a “F” for F8, “i” for i16, etc.)
+and the type of wiring harness. The first character
+of each connector number corresponds to the area
+or system of the vehicle.
+Symbol
+F
+B
+E
+
+Wiring harness and cord
+Front wiring harness, Generator cord
+Bulkhead wiring harness
+Engine wiring harness
+Transmission cord, Rear oxygen sensor
+cord
+Front door cord LH & RH, Rear gate cord
+Rear door cord LH & RH, Rear defogger
+cord
+Instrument panel wiring harness
+Rear wiring harness LH & RH,
+Fuel tank cord,
+Roof cord, Rear gate cord
+Airbag wiring harness
+
+T
+D
+i
+R
+AB
+
+F58
+
+F27
+F19
+
+F22
+
+F34
+
+F96
+F47
+F23
+
+F100
+F21
+
+F5
+
+F98
+
+Each connector number
+shown in wiring diagram
+corresponds to that in
+the vehicle.
+
+FRONT TURN SIGNAL
+LIGHT LH (UPPER)
+2
+
+BG
+
+1
+
+B
+
+F19
+FRONT TURN SIGNAL
+LIGHT LH (LOWER)
+3
+
+BG
+
+2
+
+B
+
+F22
+
+F3
+
+(GRAY)
+
+F19
+
+(GRAY)
+
+1 2
+
+WI-02753
+
+WI-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+D: SYMBOLS IN WIRING DIAGRAMS
+A number of symbols are used in each wiring diagram to easily identify parts or circuits.
+SBF-1 100A
+
+MAIN FUSE BOX (M/B)
+
+FUSE No. & RATING
+
+WIRE TRACING
+ON EXTENDED
+WIRING DIAGRAMS
+
+A P-SUP-02
+
+SBF-6 30A
+
+Example
+
+SBF-4 50A
+
+C P-SUP-02
+
+SBF-3 50A
+
+RELAY
+
+SBF-2 50A
+
+B P-SUP-02
+
+No.1 20A
+
+No.8 15A
+
+F36
+
+F38
+W
+
+3
+
+3
+
+1
+
+R
+
+BW
+
+5
+G
+
+L
+
+2
+RL
+
+R
+
+7
+LW
+
+F68
+LR
+
+3
+LR
+
+F39
+
+2
+
+CONNECTOR-1
+2
+
+No.9 15A
+
+No.3 10A
+
+No.2 15A
+
+HEADLIGHT
+RELAY
+LH
+
+HEADLIGHT
+RELAY
+RH
+
+M P-SUP-04
+L P-SUP-04
+K P-SUP-04
+J P-SUP-04
+I P-SUP-03
+H P-SUP-03
+G P-SUP-04
+F P-SUP-03
+E P-SUP-04
+
+D P-SUP-04
+
+D11 Or
+
+BG
+D7
+
+D4 LgB
+
+FUSE &
+RELAY
+BOX (F/B)
+No.5 10A
+
+HEADLIGHT LH
+
+BG G7
+
+MB-5
+HEADLIGHT
+RELAY
+LB
+
+LW
+
+GR
+
+FB-16
+MB-11
+F/B FUSE NO. 11
+M/B FUSE NO. 9
+(IG)
+
+WR G4
+
+MB-10
+
+TO POWER SUPPLY CIRCUIT
+MB-10
+M/B FUSE NO. 8
+RL
+
+A: B51
+
+F45
+H1
+
+SYMBOLS OF
+WIRE
+CONNECTION
+AND CROSSING
+
+POWER SUPPLY
+ROUTING
+
+H/L(2L)-01
+
+MB-11
+
+TWISTED PAIR LINE
+
+SMJ
+
+B:
+
+i5
+
+HIGH
+LOW
+
+RL
+
+1
+
+R
+
+3
+
+YL
+
+LB
+
+B62
+2
+
+C: B52
+D: B152
+E: B158
+
+F23
+F:
+
+R
+
+F44
+
+DIMMER &
+PASSING SWITCH
+
+B36
+
+B61
+
+REF TO. ST(AT)-01
+
+YB
+
+E
+
+16
+
+16
+
+B
+
+13
+
+13
+
+LY
+
+SPECIFICATION
+CLASSIFICATION
+
+HC
+TC
+
+B71
+
+EL
+
+G: F41
+
+C: B52
+
+YB
+
+2
+
+RY
+
+REF TO. FOG(H6)-01
+
+A: B51
+1 2
+3
+4 5 6 7 8
+
+SD : SEDAN
+SD
+P
+
+WG
+
+B112
+
+P
+
+17
+
+R3
+
+P
+B99
+
+SD
+WG
+
+1
+
+(GRAY)
+
+1
+2 3
+4 5 6 7
+
+REF TO. FOG(H4)-01
+
+DIODE
+
+DIODE
+
+FB-34
+
+RY
+
+17
+
+FB-35
+
+LY
+
+2
+
+17
+
+FB-37
+
+3
+
+7
+
+HL
+
+FB-36
+
+8
+
+HU
+
+LIGHTING SWITCH
+2 1 OFF
+
+OR : WITHOUT REAR DEFOGGER
+WR : WITH REAR DEFOGGER
+
+CONNECTOR-2
+
+SMJ
+
+REF TO. ST(MT)-01
+
+OR WR
+HF
+
+A1
+
+G1
+
+R
+YL
+
+BL
+
+LW B1
+
+3
+2
+
+BR D10
+
+LW
+
+R
+YL
+
+F7
+
+UP LOW PASS
+
+4
+
+R
+YL
+
+LW
+
+A3
+
+LW
+
+1
+3
+
+2
+HIGH
+LOW
+
+A2
+
+HEADLIGHT RH
+
+SPECIFICATION
+CLASSIFICATION
+
+F40
+
+G: F41
+
+WG : WAGON
+B112
+
+F7
+
+(BLACK)
+
+F44
+
+1 2
+
+F23
+
+(BLACK)
+
+1 2 3 4
+5 6 7 8
+
+B
+
+R4
+
+P
+
+GROUND
+
+PARKING
+BRAKE
+SWITCH
+
+R1
+
+7
+
+P
+B97
+
+1
+
+2
+
+3
+
+CONNECTOR SKETCH
+
+REF TO. GND-02
+
+WI-21328
+
+WI-10
+

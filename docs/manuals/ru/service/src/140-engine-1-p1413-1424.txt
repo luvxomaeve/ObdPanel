@@ -1,0 +1,773 @@
+12FO_US.book
+
+231 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EN:DTC P2420 EVAPORATIVE EMISSION SYSTEM SWITCHING VALVE CONTROL CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the ELCM switching valve.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+(4)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+Pressure sensor
+
+(5)
+(6)
+(7)
+
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+
+Intake manifold
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-231
+
+(9)
+(10)
+
+Fuel tank
+Canister
+
+12FO_US.book
+
+232 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9
+High
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-232
+
+12FO_US.book
+
+233 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EO:DTC P2610 ECM/PCM INTERNAL ENGINE OFF TIMER PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect malfunction of soaking timer IC by the five diagnoses below.
+Monitor Number
+Monitor #1
+<Timer diagnosis>
+Monitor #2
+<Full count diagnosis>
+Monitor #3
+<Soaking timer IC setting diagnosis>
+Monitor #4
+<Timer diagnosis (during soaking)>
+Monitor #5
+<Wake-up diagnosis>
+
+Explanation
+
+Time required for diagnosis
+
+Perform diagnosis of the soaking timer IC accuracy
+
+196 ms
+
+Perform diagnosis of the soaking timer IC counter
+function
+Perform diagnosis of communication between ECM
+and soaking timer IC
+Perform diagnosis of the soaking timer IC accuracy
+during soaking
+Perform diagnosis of wake-up function
+
+more than 10 min
+
+4000 ms
+196 ms
+3000 ms
+64 ms
+
+soak:more than 3 h
+
+ignition swich
+main relay
+driving cycle
+
+ECM counter
+1h
+
+Soak Timer IC counter
+Monitoring #4
+
+Monitoring #1
+
+Monitoring #5
+Monitoring #2
+
+Monitoring #3
+EN-09090
+
+2. COMPONENT DESCRIPTION
+The soaking timer IC is built into the ECM.
+
+GD(H4DO)-233
+
+12FO_US.book
+
+234 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Enable Conditions
+<Timer diagnosis>
+Battery voltage
+≥ 10.9 V
+Ignition switch
+OFF
+Elapsed time after starting the engine
+> 600 s
+< Full count diagnosis & soaking timer IC setting diagnosis>
+Battery voltage
+≥ 10.9 V
+Ignition switch
+OFF
+<Timer diagnosis (during soaking)>
+Battery voltage
+≥ 10.9 V
+Ignition switch
+OFF
+Number of wake-up
+< 5 time(s)
+<Wake-up diagnosis>
+Ignition switch
+ON
+Wake-up activation time setting
+Completed
+Time in the soaking timer IC
+> 3600 s × 5 time(s)
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis only once when 10 minutes have passed after the engine start and the ignition switch
+is OFF, and also when the ignition switch is ON after the soaking of five hours or more.
+
+5. DIAGNOSTIC METHOD
+<Timer diagnosis>
+Start the count up operation of counters in ECM and in soaking timer IC when the engine is started.
+Judge as timer malfunction if the difference between the counter in ECM and counter in soaking timer IC exceeds the allowable limit when the ignition switch is OFF.
+
+Timer Monitoring
+ignition swich
+main relay
+driving cycle
+
+ECM counter
+Malfunction
+OK
+Soak Timer IC counter
+
+Malfunction
+
+EN-08952
+
+GD(H4DO)-234
+
+12FO_US.book
+
+235 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+|osoaktimcpu – osoaktimic| / osoaktimcpu
+
+Threshold Value
+> 0.24
+
+osoaktimcpu = Counter in ECM
+osoaktimic = Counter in soaking timer IC
+
+• Normality Judgment
+Judge as OK when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+|osoaktimcpu – osoaktimic| / osoaktimcpu
+
+Threshold Value
+≤ 0.24
+
+<Full count diagnosis>
+After the timer diagnosis is completed, reset the counter in soaking timer IC and start the count up operation.
+Judge as full count diagnosis malfunction if counter in soaking timer IC is not $3FF (1023 count) after 4 seconds.
+
+Counter Monitoring
+
+ignition swich
+main relay
+driving cycle
+
+ECM counter
+
+4 sec
+
+OK
+
+Soak Timer IC counter
+
+Malfunction
+
+EN-08953
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+osoakfcntic
+
+Threshold Value
+≠ $3FF (1023 count)
+
+osoakfcntic = Counter in soaking timer IC
+
+GD(H4DO)-235
+
+12FO_US.book
+
+236 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Normality Judgment
+Judge as OK when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+
+Threshold Value
+= $3FF (1023 count)
+
+osoakfcntic
+
+<Soaking timer IC setting diagnosis>
+When setting the activation setting time to soaking timer IC, compare the writing value to soaking timer IC
+with read out value. Judge as malfunction if the values do not match 3 times in a row.
+
+Soak Timer IC Monitoring
+
+ignition swich
+main relay
+driving cycle
+
+ECM counter
+
+Soak Timer IC counter
+
+Malfunction
+
+number of retrying
+the Soak Timer
+IC setting
+OK
+EN-09338
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Writing value and read out value when setting the soaking timer
+Number of retrying the soaking timer setting
+
+Threshold Value
+Unmatch
+≥ 3 times
+
+• Normality Judgment
+Judge as OK when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Writing value and read out value when setting the soaking timer
+
+Threshold Value
+Match
+
+GD(H4DO)-236
+
+12FO_US.book
+
+237 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+<Timer diagnosis (during soaking)>
+Wake-up at the predetermined interval until five hours have passed after the ignition switch is OFF, and compare the counter in soaking timer IC with the counter in ECM.
+Judge as malfunction if the counter in soaking timer IC is counted up to maximum value (1023 count) when
+the counter in ECM is 1637 ms, or if the counter in soaking timer IC is not counted up to maximum value
+(1023 count) when the counter in ECM is 2455 ms.
+
+“Wake up” period
+(3 sec)
+
+“Wake up” period
+(10 30 min)
+
+ignition switch
+main relay
+
+ECM counter
+
+5 hours
+Wake up
+Soak Timer IC counter
+
+1 hour
+
+Timer diagnostic during soak
+
+Evaporative leak diagnosis
+
+Condition for monitoring
+Malfunction
+
+$3FF (1023count)
+OK
+Malfunction
+
+Soak Timer IC counter
+
+$000 (0count)
+
+ECM counter
+0 sec
+
+1.637 sec
+
+2.455 sec
+
+EN-08981
+
+GD(H4DO)-237
+
+12FO_US.book
+
+238 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Threshold Value
+When any one of the followings is established.
+• All of the following conditions are established.
+Counter in ECM
+≤ 1637 ms
+Counter in soaking timer IC
+= $3FF (1023 count)
+• All of the following conditions are established.
+Counter in ECM
+≥ 2455 ms
+Counter in soaking timer IC
+≠ $3FF (1023 count)
+
+• Normality Judgment
+Judge as OK when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Threshold Value
+Following conditions are established.
+• All of the following conditions are established.
+Counter in ECM
+≤ 1637 ms
+Counter in soaking timer IC
+≠ $3FF (1023 count)
+• All of the following conditions are established.
+Counter in ECM
+≥ 2455 ms
+Counter in soaking timer IC
+= $3FF (1023 count)
+
+GD(H4DO)-238
+
+12FO_US.book
+
+239 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+<Wake-up diagnosis>
+Store the number of wake-up activation when the ECM wakes up by the soaking timer IC.
+Next time when the ignition switch is ON, if the number of wake-up activation does not reach the predetermined value even though the counter in soaking timer IC exceeds the activation setting time, judge as wakeup malfunction.
+
+ignition swich
+main relay
+driving cycle
+
+ECM counter
+
+Soak Timer IC counter
+
+OK
+
+number of
+wake-up
+Malfunction
+EN-09339
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Number of wake-up
+
+Threshold Value
+< 5 time(s)
+
+• Normality Judgment
+Judge as OK when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Number of wake-up
+
+Threshold Value
+≥ 5 time(s)
+
+GD(H4DO)-239
+
+12FO_US.book
+
+240 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Ignition switch
+Driving cycle
+When any one of the followings is established.
+• Timer diagnosis
+• Full count diagnosis
+• Soaking timer IC setting diagnosis
+• Timer diagnosis (during soaking)
+• Wake-up diagnosis
+
+Threshold Value
+ON
+Completed
+
+NG
+NG
+NG
+NG
+NG
+
+Time Needed for Diagnosis: 18620 s (Approx. 5 hours)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Ignition switch
+Driving cycle
+All of the following conditions are established.
+• Timer diagnosis
+• Full count diagnosis
+• Soaking timer IC setting diagnosis
+• Timer diagnosis (during soaking)
+• Wake-up diagnosis
+
+Threshold Value
+ON
+Completed
+
+OK
+OK
+OK
+OK
+OK
+
+Time Needed for Diagnosis: 18620 s (Approx. 5 hours)
+
+GD(H4DO)-240
+
+12FO_US.book
+
+241 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EP:DTC U0073 CAN FAILURE, BUS ‘OFF’ DETECTION
+1. OUTLINE OF DIAGNOSIS
+Detect malfunction of CAN communication.
+Judge as NG when CAN communication failure has occurred.
+
+2. COMPONENT DESCRIPTION
+(Common Specifications)
+CAN Protocol 2.0 B (Active)
+Frame Format: 11 Bit ID Frame (Standard Frame)
+Conforms to ISO11898
+Communication Speed: 500 kbps
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after starting the engine.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Starter switch
+Engine
+bus off flag or error warning flag
+
+Threshold Value
+> 10.9 V
+OFF
+run
+set (error)
+
+Time Needed for Diagnosis: 436 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Engine
+bus off flag or error warning flag
+
+Threshold Value
+run
+clear (No error)
+
+Time Needed for Diagnosis: 1000 ms
+
+GD(H4DO)-241
+
+12FO_US.book
+
+242 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EQ:DTC U0101 CAN (TCU) DATA NOT LOADED
+1. OUTLINE OF DIAGNOSIS
+Detect malfunction of CAN communication.
+Judge as NG when CAN communication failure has occurred between TCM, VDC CM and body integrated
+unit.
+
+2. COMPONENT DESCRIPTION
+(Common Specifications)
+CAN Protocol 2.0 B (Active)
+Frame Format: 11 Bit ID Frame (Standard Frame)
+Conforms to ISO11898
+Communication Speed: 500 kbps
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after starting the engine.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Starter switch
+Engine
+ID received from control module connected to CAN
+
+Threshold Value
+> 10.9 V
+OFF
+run
+None during 500 milliseconds
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Engine
+ID received from control module connected to CAN
+
+Threshold Value
+run
+Yes
+
+Time Needed for Diagnosis: 1000 ms
+
+GD(H4DO)-242
+

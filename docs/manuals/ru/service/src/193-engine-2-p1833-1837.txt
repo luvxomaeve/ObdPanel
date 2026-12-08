@@ -1,0 +1,374 @@
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+ENGINE (DIAGNOSTICS)
+
+13.Clear Memory Mode
+
+3. GENERAL SCAN TOOL
+
+A: OPERATION
+
+For procedures clearing memory using the general
+scan tool, refer to the general scan tool operation
+manual.
+
+1. SUBARU SELECT MONITOR (NORMAL
+MODE)
+1) On the «Main Menu» display screen, select the
+{Each System Check}.
+2) On the «System Selection Menu» display
+screen, select the {Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On the «Engine Diagnosis» display screen, select the {Clear Memory}.
+5) When the “Clear Memory?” is shown on the
+screen, click the [Yes] button.
+6) When “Done” and “Turn ignition switch to OFF”
+is shown on the display screen, turn the ignition
+switch to OFF.
+
+NOTE:
+Initial diagnosis of electronic throttle control is performed after memory clearance. For this reason,
+start the engine after 10 seconds or more have
+elapsed since the ignition switch was turned to ON.
+
+NOTE:
+• Initial diagnosis of electronic throttle control is
+performed after memory clearance. For this reason, start the engine after 10 seconds or more have
+elapsed since the ignition switch was turned to ON.
+• For detailed operation procedure, refer to the
+“PC application help for Subaru Select Monitor”.
+
+2. SUBARU SELECT MONITOR (OBD
+MODE)
+1) On the «Main Menu» display screen, select the
+{Each System Check}.
+2) On the «System Selection Menu» display
+screen, select the {Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On the «Engine Diagnosis» display screen, select the {OBD System}.
+5) On the «OBD Menu» display screen, select the
+{Clear Diagnostic Code(s)}.
+6) When the “Clear Diagnostic Code?” is shown on
+the screen, click the [Yes] button.
+7) When “Done” and “Turn ignition switch to OFF”
+is shown on the display screen, turn the ignition
+switch to OFF.
+NOTE:
+• Initial diagnosis of electronic throttle control is
+performed after memory clearance. For this reason, start the engine after 10 seconds or more have
+elapsed since the ignition switch was turned to ON.
+• For detailed operation procedure, refer to the
+“PC application help for Subaru Select Monitor”.
+
+EN(H4DOTC)(diag)-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Compulsory Valve Operation Check Mode
+ENGINE (DIAGNOSTICS)
+
+14.Compulsory Valve Operation
+Check Mode
+A: OPERATION
+1) Prepare the Subaru Select Monitor kit. <Ref. to
+EN(H4DOTC)(diag)-8, PREPARATION TOOL,
+General Description.>
+
+EN-05692
+
+2) Prepare PC with Subaru Select Monitor installed.
+3) Connect the USB cable to SDI (Subaru Diagnosis Interface) and USB port on the personal computer (dedicated port for the Subaru Select
+Monitor).
+NOTE:
+The dedicated port for the Subaru Select Monitor
+means the USB port which was used to install the
+Subaru Select Monitor.
+4) Connect the diagnosis cable to SDI.
+5) Connect the delivery (test) mode connector (A)
+located under the glove box.
+
+(A)
+
+CAUTION:
+Do not connect any scan tools except Subaru
+Select Monitor or general scan tool.
+7) Start the PC.
+8) Turn the ignition switch to ON (engine OFF) and
+run the “PC application for Subaru Select Monitor”.
+9) On «Main Menu» display, select {Each System
+Check}.
+10) On «System Selection Menu» display, select
+{Engine Control System}.
+11) Click the [OK] button after the information of
+engine type has been displayed.
+12) On «Engine Diagnosis» display, select {System Operation Check Mode}.
+13) On «System Operation Check Mode» display,
+select {Actuator ON/OFF Dr.}.
+14) Select the actuator to be forcibly driven on the
+«Actuator ON/OFF Operation» display and click
+the [Next] button.
+15) Clicking the [Finished] button completes the
+compulsory drive mode of actuator. The display will
+then return to the «Actuator ON/OFF Operation»
+screen.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+EN-06146
+
+6) Connect SDI to data link connector located in the
+lower portion of the instrument panel (on the driver’s side).
+
+EN-06148
+
+EN(H4DOTC)(diag)-56
+
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+System Operation Check Mode
+ENGINE (DIAGNOSTICS)
+
+15.System Operation Check
+Mode
+A: OPERATION
+1) Prepare the Subaru Select Monitor kit. <Ref. to
+EN(H4DOTC)(diag)-8, PREPARATION TOOL,
+General Description.>
+
+11) On «Engine Diagnosis» display, select {System Operation Check Mode}.
+12) The following items are displayed on the display.
+Display
+Actuator ON/OFF Operation
+Immobilizer System
+Fuel Pump Control
+Fixed Idle Ignition Timing
+Idle Speed Control
+Injector Control
+
+1. FUEL PUMP CONTROL (OFF DRIVE)
+
+EN-05692
+
+2) Prepare PC with Subaru Select Monitor installed.
+3) Connect the USB cable to SDI (Subaru Diagnosis Interface) and USB port on the personal computer (dedicated port for the Subaru Select
+Monitor).
+NOTE:
+The dedicated port for the Subaru Select Monitor
+means the USB port which was used to install the
+Subaru Select Monitor.
+4) Connect the diagnosis cable to SDI.
+5) Connect SDI to data link connector located in the
+lower portion of the instrument panel (on the driver’s side).
+
+CAUTION:
+After executing the system operation check
+mode, execute the Clear Memory Mode. <Ref. to
+EN(H4DOTC)(diag)-55, OPERATION, Clear
+Memory Mode.>
+1) On «System Operation Check Mode» display,
+select {Fuel Pump Control}.
+2) On «Fuel Pump Control» display, select {OFF
+Drive}.
+3) On «Start the Engine» display, start the engine
+and click the [OK] button.
+4) On «OFF Drive» display, click the [Execution]
+button and execute the OFF drive.
+5) Click the [Cancel] button to stop the OFF drive.
+6) Click the [ Exit] button to end the OFF drive.
+The screen will return to the «Fuel Pump Control»
+screen.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+EN-06148
+
+CAUTION:
+Do not connect any scan tools except Subaru
+Select Monitor or general scan tool.
+6) Start the PC.
+7) Turn the ignition switch to ON (engine OFF) and
+run the “PC application for Subaru Select Monitor”.
+8) On «Main Menu» display, select {Each System
+Check}.
+9) On «System Selection Menu» display, select
+{Engine Control System}.
+10) Click the [OK] button after the information of
+engine type has been displayed.
+
+EN(H4DOTC)(diag)-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+System Operation Check Mode
+ENGINE (DIAGNOSTICS)
+
+2. FUEL PUMP CONTROL (ON/OFF DRIVE)
+
+4. IDLE SPEED CONTROL
+
+CAUTION:
+After executing the system operation check
+mode, execute the Clear Memory Mode. <Ref. to
+EN(H4DOTC)(diag)-55, OPERATION, Clear
+Memory Mode.>
+1) On «System Operation Check Mode» display,
+select {Fuel Pump Control}.
+2) On «Fuel Pump Control» display, select {ON/
+OFF Dr.}.
+3) On «Turn Ignition Switch ON with Engine OFF»
+display, turn the ignition switch to ON and click the
+[OK] button.
+4) On «ON/OFF Dr.» display, click the [Execution]
+button and execute the ON/OFF drive.
+5) Click the [Cancel] button to stop the ON/OFF
+drive.
+6) Click the [
+Exit] button to end the ON/OFF
+drive. The screen will return to the «Fuel Pump
+Control» screen.
+
+CAUTION:
+After executing the system operation check
+mode, execute the Clear Memory Mode. <Ref. to
+EN(H4DOTC)(diag)-55, OPERATION, Clear
+Memory Mode.>
+1) On «System Operation Check Mode» display,
+select {Idle Speed Control}.
+2) On «Start the Engine» display, start the engine
+and click the [OK] button.
+3) In the «Idle Speed Control» display, click the [ ]
+button or the [ ] button to change the setting values, then click the [OK] button.
+Setting is possible in a range between 500 rpm —
+2,000 rpm, in increments of 50 rpm. However, the
+engine speed that can actually be controlled will
+vary depending on the vehicle.
+4) Click the [Cancel] button to stop the idle speed
+control.
+5) Click the [ Exit] button to end the idle speed
+control. The screen will return to the «System Operation Check Mode» screen.
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+3. IDLING IGNITION TIMING FIXED
+CAUTION:
+After executing the system operation check
+mode, execute the Clear Memory Mode. <Ref. to
+EN(H4DOTC)(diag)-55, OPERATION, Clear
+Memory Mode.>
+1) On «System Operation Check Mode» display,
+select {Fixed Idle Ignition Timing}.
+2) On «Start the Engine» display, start the engine
+and click the [OK] button.
+3) On «Fixed Idle Ignition Timing» display, click the
+[Execution] button and execute the idling ignition
+timing fixed.
+4) Click the [Cancel] button to stop the idling ignition timing fixed.
+5) Click the [ Exit] button to end the idling ignition
+timing fixed. The screen will return to the «System
+Operation Check Mode» screen.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+5. INJECTOR CONTROL (INJECTION STOP
+MODE)
+CAUTION:
+After executing the system operation check
+mode, execute the Clear Memory Mode. <Ref. to
+EN(H4DOTC)(diag)-55, OPERATION, Clear
+Memory Mode.>
+1) On «System Operation Check Mode» display,
+select {Injector Control}.
+2) On «Injector Control» display, select {Injection
+Stop Mode}.
+3) On «Injection Stop Mode» display, select the
+fuel injector to be stopped.
+4) On «Start the Engine» display, start the engine
+and click the [OK] button.
+5) On «Fuel Injector #» display, click the [Execution] button and execute the injection stop mode.
+6) Click the [Cancel] button to stop the injection
+stop mode.
+7) Click the [ Exit] button to return to the «Injection Stop Mode» display screen.
+8) On «Injection Stop Mode» display, click the [Return] button to end the «Injection Stop Mode». The
+screen will return to the «Injector Control» screen.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+EN(H4DOTC)(diag)-58
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+System Operation Check Mode
+ENGINE (DIAGNOSTICS)
+
+6. INJECTOR CONTROL (INJECTION
+QUANTITY CONTROL)
+CAUTION:
+After executing the system operation check
+mode, execute the Clear Memory Mode. <Ref. to
+EN(H4DOTC)(diag)-55, OPERATION, Clear
+Memory Mode.>
+1) On «System Operation Check Mode» display,
+select {Injector Control}.
+2) On «Injector Control» display, select {Injection
+Quantity Control}.
+3) On «Start the Engine» display, start the engine
+and click the [OK] button.
+4) In the «Injection Quantity Control» display, click
+the [ ] button or the [ ] button to change the setting values, then click the [OK] button.
+Setting is possible in a range between 0 — 20%, in
+increments of 1%.
+5) Click the [Cancel] button to stop the injection
+quantity control.
+6) Click the [
+Exit] button to end the injection
+quantity control. The screen will return to the «Injector Control» screen.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+EN(H4DOTC)(diag)-59
+

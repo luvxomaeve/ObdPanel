@@ -1,0 +1,354 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+4. Electrical Component Location
+A: LOCATION
+
+(3)
+
+(4)
+
+(1)
+
+(5)
+(2)
+OD-00076
+
+(1)
+(2)
+
+Occupant detection control module
+Occupant detection sensor
+
+(3)
+
+Airbag ON/OFF indicator light
+
+(4)
+
+Buckle switch (Passenger’s seat)
+
+(5)
+
+Seat belt tension sensor
+
+(2)
+
+(1)
+
+OD-00016
+
+OD-00015
+
+(5)
+
+OD-00071
+
+OD(diag)-10
+
+OD-00017
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Connector
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+5. Airbag Connector
+A: PROCEDURE
+1. OCCUPANT DETECTION SYSTEM (BETWEEN AIRBAG REAR HARNESS AND
+SEAT HARNESS & BELT TENSION SENSOR)
+1) How to disconnect:
+Press the lock arm (A) to disconnect the connector.
+CAUTION:
+When pulling the slide lock or disconnecting
+the connector, make sure to hold the connector
+rather than the harness.
+
+(A)
+AB-01325
+
+2) How to connect:
+Hold the connector and push in firmly until it clicks.
+CAUTION:
+Make sure to insert the connector until the connector is locked. Pull lightly to confirm that it is
+fixed securely.
+
+2. AIRBAG CONTROL MODULE
+Refer to the airbag system section. <Ref. to AB-10,
+AIRBAG CONTROL MODULE, PROCEDURE, Airbag Connector.>
+
+3. BUCKLE SWITCH RH
+Refer to the airbag system section. <Ref. to AB-13,
+BUCKLE SWITCH RH, PROCEDURE, Airbag
+Connector.>
+
+OD(diag)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+6. Control Module I/O Signal
+A: ELECTRICAL SPECIFICATION
+CAUTION:
+Never remove the occupant detection control module, occupant detection sensor or seat frame because they are integrated into one unit.
+
+(COM)
+(GND)
+
+Terminal
+No.
+9
+10
+5
+
+(Vcc)
+
+4
+
+0—5V
+
+(Vout)
+(GND)
+
+16
+14
+
+0.5 — 4.5 V
+0V
+
+(Vcc)
+
+6
+
+0—5V
+
+(Vout)
+(GND)
+
+7
+15
+
+0.5 — 4.5 V
+0V
+
+1
+
+0 — IG voltage
+
+2
+
+0V
+
+Terminal name
+IG – power supply
+Airbag control module communication
+Airbag control module communication
+
+Belt tension sensor
+
+Occupant detection sensor
+
+Buckle switch
+Buckle switch
+
+(GND)
+
+Input/Output value
+9 — 16 V
+Open collector terminal
+0V
+
+Remarks
+When ignition switch ON
+Communication line
+Ground
+Belt tension sensor power
+supply
+Sensor output voltage
+Sensor ground
+Pressure sensor power supply
+Sensor output voltage
+Sensor ground
+Ignition voltage when switch
+ON
+Switch ground
+
+B: WIRING DIAGRAM
+Refer to the electrical wiring diagram. <Ref. to WI-101, WIRING DIAGRAM, Occupant Detection System.>
+
+OD(diag)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+7. Subaru Select Monitor
+
+2. WITHOUT DTC
+
+A: OPERATION
+1) Prepare the Subaru Select Monitor kit. <Ref. to
+AB(diag)-9, SPECIAL TOOL, PREPARATION
+TOOL, General Description.>
+2) Connect the diagnosis cable to Subaru Select
+Monitor.
+3) Connect the Subaru Select Monitor to data link
+connector.
+(1) Data link connector is located in the lower
+portion of instrument panel (on the driver’s
+side).
+
+DETECTING CONDITION:
+• Defective combination meter
+• Open circuit of harness
+TROUBLE SYMPTOM:
+• Airbag warning light remains on.
+• “No diagnostic Code Present” will be displayed
+on the Subaru Select Monitor.
+NOTE:
+• For detailed operation procedures, refer to “Airbag Warning Light Failure”. <Ref. to AB(diag)-34,
+Airbag Warning Light Failure.>
+• When the airbag warning light is OFF and “No diagnostic Code Present” is displayed on Subaru Select Monitor, the system is operating properly.
+
+IM-00275
+
+(2) Connect the diagnosis cable to data link
+connector.
+CAUTION:
+Do not connect scan tools other than the Subaru Select Monitor.
+4) Turn the ignition switch to ON and run the Subaru Select Monitor.
+
+B: INSPECTION
+1. COMMUNICATION FOR INITIALIZING
+IMPOSSIBLE
+DETECTING CONDITION:
+Defective harness connector
+TROUBLE SYMPTOM:
+Communication is impossible between the airbag
+control module and the Subaru Select Monitor.
+Refer to “COMMUNICATION FOR INITIALIZING
+IMPOSSIBLE” in the DTC of the AIRBAG SYSTEM
+(diag). <Ref. to AB(diag)-25, COMMUNICATION
+FOR INITIALIZING IMPOSSIBLE, INSPECTION,
+Subaru Select Monitor.>
+
+OD(diag)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Diagnostic Trouble Code (DTC)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+8. Read Diagnostic Trouble Code (DTC)
+A: OPERATION
+1) Using the Subaru Select Monitor, on the «Main Menu», select {Each System Check}.
+2) On the «System Selection Menu», select {Airbag System}.
+3) After {Airbag System} is displayed, select [OK].
+4) Select the {Diagnostic Code(s) Display} in «Airbag System».
+5) Record the displayed DTC.
+NOTE:
+• For details concerning the operation procedure, refer to the “PC Application Help for Subaru Select Monitor”.
+• For details concerning DTCs, refer to the List of Diagnostic Trouble Code (Airbag system, Occupant detection system). <Ref. to AB(diag)-38, List of Diagnostic Trouble Code (DTC).> <Ref. to OD(diag)-22, List of
+Diagnostic Trouble Code (DTC).>
+
+OD(diag)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+9. Inspection Mode
+A: PROCEDURE
+Recreate the circumstance by referring to the conditions described in the checklist.
+
+OD(diag)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+10.Clear Memory Mode
+A: OPERATION
+Clear the DTC stored in the airbag control module
+after repairing the airbag system and occupant detection system. (After the breakdown is recovered,
+the breakdown code for completed recoveries are
+read out when the next breakdown occurs if the
+memory clear work is not performed.)
+1) Select {Each System Check} in «Main Menu».
+2) On the «System Selection Menu» display
+screen, select the {Airbag System}.
+3) On the «Airbag System» display screen, select
+the {Clear Memory}.
+4) When the «Clear Memory?» is shown on the
+screen, select the [OK].
+5) When «Done» is displayed, terminate the Subaru Select Monitor and turn the ignition switch to
+OFF.
+NOTE:
+For details concerning the operation procedure, refer to the “PC Application Help for Subaru Select
+Monitor”.
+
+OD(diag)-16
+

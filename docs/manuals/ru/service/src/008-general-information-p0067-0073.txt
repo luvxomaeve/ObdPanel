@@ -1,0 +1,595 @@
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+13.ENGINE OIL
+
+14.TRANSMISSION GEAR OIL
+
+CAUTION:
+If engine oil is spilt onto the exhaust pipe, wipe
+it off with cloth to avoid emission of smoke or
+causing a fire.
+Check the engine oil amount. If the amount of oil is
+insufficient, check that no leaks are found. Then,
+add the necessary amount of the specified engine
+oil.
+• Non-turbo model
+
+CAUTION:
+If transmission gear oil is spilt over the exhaust
+pipe, wipe it off with a cloth to avoid emitting
+smoke or causing a fire.
+Check the transmission gear oil amount. If the
+amount of gear oil is inappropriate, check that no
+leaks are found. Then, add the necessary amount
+of the specified gear oil.
+(A)
+
+(A)
+
+(B)
+(C)
+
+(C)
+
+(D)
+(B)
+PM-00030
+PM-00567
+
+(A)
+(B)
+(C)
+(D)
+
+(A) Oil level gauge
+(B) Upper level
+(C) Lower level
+
+Engine oil level gauge
+“L” line
+“F” line
+Approx. 1 2 (1.1 US qt, 0.9 Imp qt)
+
+15.AT FRONT DIFFERENTIAL GEAR OIL
+CAUTION:
+If the AT front differential gear oil is spilt over
+exhaust pipe, wipe it off with cloth to avoid
+emitting smoke or causing a fire.
+Check for leakage of AT front differential gear oil.
+
+• Turbo model
+(A)
+
+(B)
+(F)
+
+(C)
+
+16.REAR DIFFERENTIAL GEAR OIL
+
+(E)
+
+CAUTION:
+If the rear differential gear oil is spilt over exhaust pipe, wipe it off with cloth to avoid emitting smoke or causing a fire.
+Check for leakage of gear oil from the rear differential.
+
+(D)
+
+PM-00415
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+Engine oil level gauge
+Engine oil filler cap
+“F” line
+“L” line
+Approx. 1 2 (1.1 US qt, 0.9 Imp qt)
+Notch mark
+
+17.ENGINE COOLANT
+CAUTION:
+If engine coolant is spilt onto the exhaust pipe,
+wipe it off with cloth to avoid emission of
+smoke or causing a fire.
+Check the coolant amount on the reservoir. If the
+amount of engine coolant is insufficient, check that
+no leaks are found. Then, add the necessary
+amount of coolant with the specified concentration.
+
+PI-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+18.CLUTCH FLUID
+
+21.KEYLESS ENTRY SYSTEM
+
+CAUTION:
+If the clutch fluid is spilt over the exhaust pipe,
+wipe it off with cloth to avoid emitting smoke or
+causing a fire.
+Check the clutch fluid amount. If the amount of
+clutch fluid is insufficient, check that no leaks are
+found. Then, add the necessary amount of specified fluid.
+
+Check the keyless entry system operations as follows:
+• Fully open all the door windows.
+• Remove the key from the ignition switch and
+close all the doors including rear gate.
+• Briefly press the “ ” button on the keyless transmitter. Check that all the doors become locked, the
+buzzer sounds once, and the hazard lights flash
+once.
+
+(A)
+
+(C)
+(B)
+
+PM-00076
+PI-00357
+
+(A) Reservoir tank
+(B) MIN. level
+(C) MAX. level
+
+• Briefly press the “ ” button on the keyless transmitter. Check that the driver’s door is unlocked, the
+buzzer sounds twice, and the hazard lights flash
+twice.
+
+19.WINDOW WASHER FLUID
+Check the window washer fluid amount. If the
+amount is insufficient, check that no leaks are
+found. Then, add the necessary amount of washer
+fluid.
+
+(A)
+
+PI-00358
+
+• Within five seconds, briefly press the “ ” button
+on the keyless transmitter. Check that all doors (including rear gate) are unlocked.
+• Lock all the doors including rear gate. Press the
+rear gate unlock button to unlock the rear gate.
+Press the release button to open the rear gate.
+Check that the buzzer sounds twice, and the hazard lights flash twice.
+
+PI-00528
+
+(A) Window washer tank
+
+20.FRONT HOOD LATCH
+Close the front hood. Check that the front hood is
+completely latched.
+
+PI-00503
+
+PI-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+• Press the “PANIC” button of the keyless transmitter. Check that the panic mode (the horn keeps
+sounding) is initiated. Also, check that this condition continues for 30 seconds or until when any of
+the buttons on the keyless transmitter are pressed.
+
+PANIC
+
+PI-00502
+
+• Briefly press the “ ” button once on the keyless
+transmitter with one door (including the rear gate)
+open. Check that the buzzer sounds 5 times, and
+the hazard light flashes 5 times to notify the door
+not being fully closed. Next, close all the doors including rear gate. Check if all doors are locked and
+buzzer sounds once and the hazard light flashes
+once.
+• With one of the doors open (including the rear
+gate), press the “LOCK” side of the power door lock
+switch. Next, close all the doors including rear gate.
+Check if all doors are locked and buzzer sounds
+once and the hazard light flashes once.
+• Driver’s side
+
+Check answer back sound operation.
+• The system uses a buzzer to sound an answer
+back when the doors are locked or unlocked. The
+answer back sound can be turned off if desired. To
+turn the answer back sound from ON to OFF, with
+all doors closed (the key is not in the key cylinder),
+insert the key into the key cylinder while pressing
+the “UNLOCK” side of the power door lock switch.
+Within 10 seconds, insert and take out the key for 5
+times or more, and within 10 seconds after that,
+open and close the driver’s door. After the door is
+closed, the hazard lights flash three times indicating that the answer back sound is now OFF. Perform this same procedure to turn the answer back
+sound from OFF to ON. The hazard lights flash
+three times indicating that the answer back sound
+is now ON.
+
+22.SECURITY SYSTEM
+Check that the security system operates as indicated below.
+1) Fully open all the door windows.
+2) Remove the key from the ignition switch and
+close all the doors including rear gate.
+3) Press the “ ” button on the keyless transmitter
+momentarily.
+
+PI-00357
+
+PI-00673
+
+• Passenger’s side
+
+4) If all doors lock, buzzer sounds once, the hazard
+light flashes once, and the security display light
+flashes as indicated below, the alarm system is in
+the monitoring condition.
+• Except for C6
+
+PI-00504
+
+PI-00675
+
+PI-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+6) Press the “
+momentarily.
+
+• For C6
+
+” button on the keyless transmitter
+
+PI-00603
+PI-00358
+
+• Alarm system monitoring prepared condition
+
+7) The alarm system is in the non-monitoring condition if the driver’s door is unlocked, the buzzer
+sounds twice, the hazard light flashes twice, the
+room light turns on, and the security display light
+flashes according to the following figure.
+• Except for C6
+
+(A)
+(B)
+
+(C)
+
+PI-00315
+
+(A) Light ON
+(B) Light OFF
+(C) 2 seconds
+
+5) Check that the system enters monitoring condition 30 seconds after the condition in 4).
+• Alarm system monitoring condition (all models)
+
+PI-00504
+
+• For C6
+
+(A)
+(B)
+(C)
+
+PI-00603
+PI-00265
+
+(A) Light ON
+(B) Light OFF
+(C) 2 seconds
+
+PI-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+• Alarm system non-monitoring condition
+
+12) Check that the system enters monitoring condition 30 seconds after the condition in 11).
+
+(A)
+(A)
+
+(B)
+
+(B)
+
+(C)
+
+(C)
+
+PI-00266
+PI-00265
+
+(A) Light ON
+(B) Light OFF
+(C) 3 seconds
+
+(A) Light ON
+(B) Light OFF
+(C) 2 seconds
+
+8) Press the “ ” button once on the keyless transmitter with one door (including the rear gate) open.
+
+13) Press the “ ” button on the keyless transmitter
+once to disarm the system.
+14) With one of all the doors open (including the
+rear gate), press the “LOCK” side of the power door
+lock switch.
+• Driver’s side
+
+PI-00357
+
+9) Check that the buzzer sounds 5 times to give the
+door not fully closed warning.
+10) Close all the doors including rear gate.
+11) Check that the system is in the monitoring condition (all the doors become locked and the buzzer
+sounds once, and the hazard light flashes once).
+• Alarm system monitoring prepared condition
+
+PI-00673
+
+• Passenger’s side
+
+(A)
+(B)
+
+(C)
+PI-00675
+PI-00315
+
+15) Close all the doors including rear gate.
+
+(A) Light ON
+(B) Light OFF
+(C) 2 seconds
+
+PI-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+16) If all doors become locked, the buzzer sounds
+once, and the hazard light flashes once, the alarm
+system is in the monitoring prepared condition.
+• Alarm system monitoring prepared condition
+
+(A)
+(B)
+
+(C)
+
+23.SEAT
+1) Check that each seat provides full functionality in
+sliding and reclining. Check all of the functions of
+the rear seat.
+2) Check the passenger’s seat occupant detection
+system.
+(1) Empty the passenger’s seat and turn the ignition switch to ON.
+(2) Check the ON and OFF of passenger’s airbag indicator light come on simultaneously for
+about 6 seconds and go off for 2 seconds, and
+then only OFF illuminates again.
+
+PI-00315
+
+(A) Light ON
+(B) Light OFF
+(C) 2 seconds
+(B)
+
+17) Check that the system enters monitoring condition 30 seconds after the condition in 16).
+
+(A)
+
+PI-00450
+
+(A) Airbag ON/OFF indicator light (U.S. model)
+(B) Airbag ON/OFF indicator light (except for U.S.
+model)
+
+(A)
+(B)
+
+(3) Have a person with weight of approx. 70 kg
+(155 lb) sit down in the passenger’s seat, and
+check if the passenger’s airbag indicator light
+lights after about 4 seconds.
+(4) Empty the passenger’s seat and check if the
+OFF of passenger’s airbag indicator light
+comes on in about 2 seconds.
+
+(C)
+
+PI-00265
+
+(A) Light ON
+(B) Light OFF
+(C) 2 seconds
+
+24.SEAT BELT
+
+18) When the alarm system is in the monitoring
+condition, use the inner lock knob or the key to unlock the door, and open the door.
+19) Check that the alarm condition occurs (horn
+sounds continuously, hazard light flashes, security
+indicator illuminates).
+20) Check that the state described in 19) continues
+until one of the following condition is met: 1. 30 seconds or more has elapsed; 2. The keyless transmitter button “ ” is pressed; 3. The ignition switch is
+turned ON using the proper ignition key.
+21) On models equipped with an impact sensor, hit
+the windshield glass with your hand with the alarm
+system in the monitoring condition, to check that
+the alarm condition occurs.
+22) When none of above is applicable, perform
+troubleshooting for the security system. <Ref. to
+SL-24, INSPECTION, Security System.>
+
+1) Pull out the seat belt and then release it. Check
+that the belt retracts smoothly.
+2) Check seat belt warning system
+(1) Turn the ignition switch to ON without fastening driver’s and passenger’s seat belts.
+(2) Check if the seat belt warning lights of driver’s and passenger’s side blink for about six
+seconds and the buzzer beeps intermittently.
+(3) Then, check that the seat belt warning light
+comes on and blinks in approximately 15 seconds cycles. (If the passengers seat is empty,
+seat belt warning light for passengers side does
+not operate.)
+
+PI-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+25.TPMS (U.S. MODELS)
+
+27.DELIVERY (TEST) MODE CONNECTOR
+
+1) Turn the ignition switch to ON, and check TPMS
+warning light for normal operation.
+• Normal operation (IG ON (Light check))
+
+1) Turn the ignition switch to ON and check that the
+malfunction indicator light starts blinking.
+2) If the light blinks, return the ignition key to LOCK.
+(A)
+
+ON
+OFF
+
+2s
+IGN ON
+PI-00376
+
+PI-00515
+
+2) If the TPMS warning light display does not operate normally, check and repair the system. <Ref. to
+TPM(diag)-2, PROCEDURE, Basic Diagnostic
+Procedure.>
+
+26.ECM PROTECTOR
+Check the install condition of the ECM protector is
+installed for vehicles for Canada models. Check the
+special nuts and plastic cover of the ECM protector
+are firmly installed.
+
+(A) Delivery (test) mode connector (green)
+
+3) Disconnect the delivery (test) mode connector
+under the passenger’s seat.
+4) Then, turn the ignition key to ON again.
+5) If the malfunction indicator light blinks even
+though the delivery (test) mode connector is disconnected, carry out an engine diagnosis.
+6) Put the disconnected delivery (test) mode connector behind the ECM protector.
+
+(A)
+(A)
+
+(B)
+(B)
+
+(C)
+(B)
+PI-00453
+
+PI-00441
+
+(A) ECM protector
+(B) Special nut
+(C) Plastic cover
+
+(A) Delivery (test) mode connector
+(B) ECM protector
+
+28.IMMOBILIZER SYSTEM
+1) Check that the engine starts with all keys that
+are equipped on vehicle.
+2) 60 seconds after turning ignition switch from ON
+to ACC or OFF, or immediately after removing the
+key, check that the security indicator light is blinking.
+NOTE:
+If malfunctions occur, refer to “IMMOBILIZER (DIAGNOSIS)”. <Ref. to CC(diag)-2, Basic Diagnostic
+Procedure.>
+
+PI-15
+

@@ -1,0 +1,402 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+LAN SYSTEM (DIAGNOSTICS)
+
+LAN(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+Check List for Interview ..............................................................................3
+General Description ...................................................................................6
+Electrical Component Location ..................................................................8
+Control Module I/O Signal ........................................................................10
+Subaru Select Monitor ..............................................................................14
+Read Diagnostic Trouble Code (DTC) .....................................................18
+Clear Memory Mode .................................................................................19
+Read Current Data ...................................................................................20
+User Customizing .....................................................................................25
+Registration Body Integrated Unit ............................................................27
+Function Check ........................................................................................30
+List of Diagnostic Trouble Code (DTC) ....................................................31
+Diagnostic Procedure with Diagnostic Trouble Code (DTC) ....................34
+General Diagnostic Table .........................................................................79
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+LAN SYSTEM (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+CAUTION:
+• Subaru Select Monitor is required for reading DTC, performing diagnosis and reading current data.
+• Remove foreign matter (dust, water, oil, etc.) from the body integrated unit connector during removal and installation.
+• For model with immobilizer, registration of immobilizer may be needed after the replacement of
+controller etc. For details, refer to the “PC application help for Subaru Select Monitor”.
+NOTE:
+• To check harness for open or short circuits, shake the suspected trouble spot or connector.
+• Check List for Interview <Ref. to LAN(diag)-3, Check List for Interview.>
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK PRE-INSPECTION.
+Did you interview the cusGo to step 2.
+Interview the cusAsk the customer when and how the trouble
+tomer?
+tomer.
+occurred using the interview check list. <Ref. to
+LAN(diag)-3, Check List for Interview.>
+BASIC INSPECTION.
+Is the component that might
+Go to step 3.
+Repair or replace
+Check components which might affect body
+influence the body control probeach component.
+control. <Ref. to LAN(diag)-6, INSPECTION,
+lem normal?
+General Description.>
+CHECK DTC.
+Is DTC displayed on Subaru
+Go to step 5.
+Go to step 4.
+1) Read the DTC. <Ref. to LAN(diag)-18, Read Select Monitor?
+Diagnostic Trouble Code (DTC).>
+NOTE:
+If the communication function of the Subaru Select Monitor cannot be executed properly,
+check the communication circuit. <Ref. to
+LAN(diag)-15, COMMUNICATION FOR INITIALIZING IMPOSSIBLE, INSPECTION, Subaru Select Monitor.>
+2) Record all DTCs and freeze frame data.
+PERFORM GENERAL DIAGNOSTICS.
+Is result of inspection OK?
+LAN system is nor- Go to step 5.
+Inspect using “General Diagnostics Table”.
+mal.
+<Ref. to LAN(diag)-79, General Diagnostic
+Table.>
+PERFORM DIAGNOSIS.
+Is DTC displayed on Subaru
+Repeat step 5 until Finish the diagnoSelect Monitor?
+DTC is not shown. sis.
+1) Correct the cause of trouble.
+2) Perform the Clear Memory Mode. <Ref. to
+LAN(diag)-19, Clear Memory Mode.>
+3) Read the DTC. <Ref. to LAN(diag)-18, Read
+Diagnostic Trouble Code (DTC).>
+
+LAN(diag)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+LAN SYSTEM (DIAGNOSTICS)
+
+2. Check List for Interview
+A: CHECK
+Inspect the following item about the vehicle’s state.
+
+1. DISPLAY STATUS IN THE COMBINATION METER
+Display status in the combination meter
+Display of other indicators
+
+Engine coolant temperature gauge display
+Fuel gauge display
+Malfunction indicator light
+SPORT indicator light (AT warning light)
+Engine coolant temperature warning light
+Fuel level warning light
+ATF temperature warning light
+EBD warning light
+ABS warning light
+VDC warning light
+Hill start assist warning light
+Security/immobilizer indicator
+
+LAN(diag)-3
+
+OK /
+OK /
+ON /
+ON /
+ON /
+ON /
+ON /
+ON /
+ON /
+ON /
+ON /
+ON /
+
+NG
+NG
+OFF
+Blink /
+Blink /
+Blink /
+Blink /
+Blink /
+Blink /
+Blink /
+Blink /
+Blink /
+
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+LAN SYSTEM (DIAGNOSTICS)
+
+2. SYMPTOM
+Vehicle condition
+
+Clearance light does not illuminate.
+Clearance light indicator does not illuminate.
+Low beam does not illuminate.
+High beam does not illuminate.
+High beam indicator does not illuminate.
+Front fog light does not illuminate.
+Front fog light indicator does not illuminate.
+DRL does not illuminate.
+Key cannot be removed from key cylinder.
+Key can be removed from any other than parking range.
+Shift lever can not be operated.
+Shift lock does not operate.
+Warning buzzer for key left in ignition does not beep.
+Driver’s seat belt warning light does not illuminate.
+Passenger’s seat belt warning light does not illuminate.
+Seat belt warning alarm does not sound.
+Wiper deicer does not operate.
+Rear defogger does not operate.
+Illumination volume control is not available.
+Combination meter does not dim when headlights are ON.
+Rear wiper does not operate.
+Doors can not be locked/unlocked with central door lock switch.
+Doors can not be locked/unlocked with keyless entry system.
+Rear gate can not be opened when rear gate opener button is
+pressed.
+Hazard answer-back does not operate.
+Answer-back buzzer does not sound
+Ignition key illumination does not light.
+Ignition key illumination blinks.
+Room light does not operate in accordance with door open/close
+operations.
+Room light blinks.
+Map light does not operate in accordance with door open/close
+operations.
+Map light blinks.
+Indicator does not illuminate when parking brake is operated.
+Security monitoring does not start
+Security cannot be cancelled
+Hazard answer-back does not blink during security monitoring
+Horn does not sound during security monitoring
+Alarm operates as soon as security monitor condition occurs.
+Security alarm does not operate even when impact is applied
+(model with impact sensor).
+Engine does not start.
+
+LAN(diag)-4
+
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+No
+
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+
+No
+No
+No
+No
+No
+
+Yes /
+Yes /
+
+No
+No
+
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+Yes /
+
+No
+No
+No
+No
+No
+No
+No
+No
+
+Yes /
+
+No
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+LAN SYSTEM (DIAGNOSTICS)
+
+3. CONDITIONS UNDER WHICH TROUBLE OCCURS
+Driving condition
+
+At standstill (While idling)
+When the vehicle is running
+Vehicle speed
+While accelerating
+Acceleration
+Decelerating (With braking)
+Deceleration
+Decelerating (Without braking) Deceleration
+Flat road
+Uphill
+Downhill
+Gravel road
+Bumpy road
+Snowy road
+Does it occur when operating any part?
+Operated part:
+TROUBLE SYMPTOM:
+Are there any other troubles occurred?
+From where:
+TROUBLE SYMPTOM:
+
+LAN(diag)-5
+
+km/h (MPH)
+km/h (MPH) to
+km/h (MPH) to
+km/h (MPH) to
+
+km/h (MPH)
+km/h (MPH)
+km/h (MPH)
+

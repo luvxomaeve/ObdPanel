@@ -1,0 +1,438 @@
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Secondary Air Pump
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+17.Secondary Air Pump
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install in the reverse order of removal.
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+EC-02370
+
+IN-00203
+
+3) Remove the clip (A) which holds the harness on
+the harness stay and remove the bolt (B) which
+holds the secondary air pump on the vehicle.
+
+C: INSPECTION
+1. SECONDARY AIR PUMP
+1) Check that the secondary air pump has no deformation, cracks or other damages.
+2) Connect battery positive terminal to terminal No.
+2 and battery ground terminal to terminal No. 1, and
+inspect the secondary air pump operation.
+
+(A)
+
+(B)
+
+CAUTION:
+Do not operate the secondary air pump continuously for 80 seconds or more.
+EC-02379
+
+2 1
+
+4) Disconnect the connector (A) and air duct (B)
+from secondary air pump and remove the secondary air pump.
+
+EC-02427
+(A)
+
+2. OTHER INSPECTIONS
+Check that the air duct or resonator has no cracks,
+damage or loose part.
+
+(B)
+
+EC-02743
+
+EC(H4DOTC)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Secondary Air Combination Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+18.Secondary Air Combination
+Valve
+A: REMOVAL
+
+2. SECONDARY AIR COMBINATION
+VALVE RH
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+1. SECONDARY AIR COMBINATION
+VALVE LH
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+IN-00203
+
+IN-00203
+
+3) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+4) Disconnect the connector from the secondary air
+combination valve LH.
+5) Disconnect the air duct A.
+6) Remove the secondary air pipe LH.
+7) Remove the secondary air combination valve
+LH.
+
+3) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+4) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+5) Disconnect the air duct A.
+6) Disconnect the secondary air pipe RH.
+7) Remove the secondary air combination valve
+RH.
+(B)
+(A)
+(C)
+(D)
+(E)
+
+(C)
+
+(B) A
+B
+(D)
+
+(F)
+
+B
+(G)
+(A)
+
+(E)
+(B)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+
+(F)
+
+A
+
+EC-02737
+
+Secondary air combination valve LH
+Clip
+Air duct A
+Gasket
+Air duct B
+Secondary air pipe LH
+Gasket
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+EC(H4DOTC)-30
+
+EC-02685
+
+Secondary air combination valve RH
+Clip
+Air duct A
+Gasket
+Secondary air pipe RH
+Gasket
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Secondary Air Combination Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+B: INSTALLATION
+
+2. SECONDARY AIR COMBINATION
+VALVE RH
+
+1. SECONDARY AIR COMBINATION
+VALVE LH
+
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+
+Tightening torque:
+9 N·m (0.9 kgf-m, 6.6 ft-lb)
+
+Tightening torque:
+T1: 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+T2: 9 N·m (0.9 kgf-m, 6.6 ft-lb)
+T3: 19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+(B)
+(A)
+(C)
+(D)
+(E)
+(C)
+
+(B) A
+B
+
+(F)
+
+(D)
+T1
+
+B
+(G)
+(A)
+
+(E)
+T2
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+
+(F)
+
+(B)
+
+A
+
+T3
+EC-02738
+
+Secondary air combination valve LH
+Clip
+Air duct A
+Gasket
+Air duct B
+Secondary air pipe LH
+Gasket
+
+EC-02686
+
+(A) Secondary air combination valve RH
+(B) Clip
+(C)
+(D)
+(E)
+(F)
+
+Air duct A
+Gasket
+Secondary air pipe RH
+Gasket
+
+C: INSPECTION
+1. SECONDARY AIR COMBINATION
+VALVE LH
+1) Check that the secondary air combination valve
+LH has no deformation, cracks or other damages.
+2) Check the resistance between the terminals of
+secondary air combination valve LH.
+
+2 1
+
+EC-02428
+
+Terminal No.
+1 and 2
+
+EC(H4DOTC)-31
+
+Standard
+5.0±0.5 Ω (when 20°C (68°F))
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Secondary Air Combination Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+3) Check that air does not come out from (B) when
+air is blown into (A).
+
+2. SECONDARY AIR COMBINATION
+VALVE RH
+1) Check that the secondary air combination valve
+RH has no deformation, cracks or other damages.
+2) Check the resistance between the terminals of
+secondary air combination valve RH.
+
+(A)
+
+(B)
+
+3 2 1
+6 5 4
+EC-02434
+
+4) Connect the battery positive terminal to the terminal No. 2 and the battery negative terminal to the
+terminal No. 1. Check that air is discharged from
+(B), when supplying air to (A).
+
+EC-02429
+
+Terminal No.
+4 and 6
+2 and 3
+1 and 2
+
+2 1
+
+Standard
+5.0±0.5 Ω (when 20°C (68°F))
+15 kΩ or less
+4.5 kΩ or less
+
+3) Check that air does not come out from (B) when
+air is blown into (A).
+(A)
+
+(A)
+
+(B)
+
+(B)
+EC-02436
+
+EC-02435
+
+EC(H4DOTC)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Secondary Air Combination Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+4) Connect the battery positive terminal to the terminal No. 6 and the battery negative terminal to the
+terminal No. 4. Check that air is discharged from
+(B), when supplying air to (A).
+
+3 2 1
+6 5 4
+
+(A)
+
+(B)
+EC-02437
+
+3. OTHER INSPECTIONS
+1) Check that the secondary air pipe has no deformation, cracks or other damages.
+2) Check that the air duct has no cracks, damage
+or loose part.
+
+EC(H4DOTC)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Secondary Air Combination Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+EC(H4DOTC)-34
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+INTAKE (INDUCTION)
+
+IN(H4DOTC)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+Page
+General Description ...................................................................................2
+Air Cleaner Element ...................................................................................7
+Air Cleaner Case ........................................................................................8
+Air Intake Duct ..........................................................................................10
+Intake Duct ...............................................................................................11
+Intercooler ................................................................................................13
+Turbocharger ............................................................................................15
+Air By-pass Valve .....................................................................................19
+Resonator Chamber .................................................................................20
+

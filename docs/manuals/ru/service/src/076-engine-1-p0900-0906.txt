@@ -1,0 +1,665 @@
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Condition Data
+ENGINE (DIAGNOSTICS)
+
+6. Engine Condition Data
+A: ELECTRICAL SPECIFICATION
+Contents
+Engine load
+
+Specifications
+13.6 — 40.5 (%): Idling
+14.7 — 29.8 (%): 2,500 rpm racing
+
+Measuring condition:
+• After engine is warmed up.
+• Set the select lever in “P” range or “N” range, or the shift lever in neutral.
+• Turn the A/C to OFF.
+• Turn all the accessory switches to OFF.
+
+EN(H4DO)(diag)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Data Link Connector
+ENGINE (DIAGNOSTICS)
+
+7. Data Link Connector
+A: NOTE
+This connector is used for Subaru Select Monitor.
+CAUTION:
+Do not connect any scan tools other than Subaru Select Monitor or general scan tool because the circuit for Subaru Select Monitor may be damaged.
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9 10 11 12 13 14 15 16
+
+EN-04893
+
+Terminal No.
+1
+2
+3
+4
+5
+6
+7
+8
+
+Remarks
+Empty
+Empty
+Empty
+Ground
+Ground
+CAN communication (Hi)
+Subaru Select Monitor signal
+Empty
+
+Terminal No.
+9
+10
+11
+12
+13
+14
+15
+16
+
+EN(H4DO)(diag)-29
+
+Remarks
+Empty
+Empty
+Empty
+Empty
+Empty
+CAN communication (Lo)
+Empty
+Power supply
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Scan Tool
+ENGINE (DIAGNOSTICS)
+
+8. General Scan Tool
+A: OPERATION
+1. HOW TO USE GENERAL SCAN TOOL
+1) Prepare a scan tool (general scan tool) required
+by SAE J1978.
+2) Connect the general scan tool to data link connector located in the lower portion of the instrument
+panel (on the driver’s side).
+
+EN-06148
+
+3) Using the general scan tool, call up each data.
+General scan tool functions consist of:
+(1) MODE $01: Current powertrain diagnostic
+data
+(2) MODE $02: Powertrain freeze frame data
+(3) MODE $03: Emission-related powertrain
+DTC
+(4) MODE $04: Clear/Reset emission-related
+diagnostic information
+(5) MODE $06: Request on-board monitoring
+test results for intermittently monitored systems
+(6) MODE $07: Request on-board monitoring
+test results for continuously monitored systems
+(7) MODE $08: Request control for on-board
+system, test, and component
+(8) MODE $09: Request vehicle information
+4) Read out the data according to repair procedures. (For detailed operation procedure, refer to
+the general scan tool operation manual.)
+NOTE:
+For details concerning DTC, refer to “List of Diagnostic Trouble Code (DTC)”. <Ref. to
+EN(H4DO)(diag)-86, List of Diagnostic Trouble
+Code (DTC).>
+
+EN(H4DO)(diag)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Scan Tool
+ENGINE (DIAGNOSTICS)
+
+2. MODE $01: (CURRENT POWERTRAIN DIAGNOSTIC DATA)
+Refer to data denoting the current operating condition of analog input/output, digital input/output or the powertrain system.
+A list of the support data and PID (Parameter Identification) codes are shown in the following table.
+PID
+$01
+$03
+$04
+$05
+$06
+$07
+$0B
+$0C
+$0D
+$0E
+$0F
+$10
+$11
+$13
+$15
+$1C
+$1F
+$21
+$24
+$2C
+$2D
+$2E
+$2F
+$30
+$31
+$33
+$34
+$3C
+$41
+$42
+$43
+$44
+$45
+$46
+$47
+$49
+$4A
+$4C
+$4D
+$4E
+$51
+$5A
+$65
+
+Data
+Unit of measure
+Number of emission-related powertrain DTC, and malfunction indicator light status and diagnosis sup—
+port information
+Fuel system control status
+—
+Calculated engine load value
+%
+Engine coolant temperature
+°C
+Short term fuel trim
+%
+Long term fuel trim
+%
+Intake manifold absolute pressure
+kPa
+Engine speed
+rpm
+Vehicle speed
+MPH
+Ignition timing advance
+°
+Intake air temperature
+°C
+Intake air amount
+g/s
+Throttle valve opening angle
+%
+Air fuel ratio sensor
+—
+Oxygen sensor output voltage and short term fuel trim associated with oxygen sensor (Bank 1 Sensor 2)
+V and %
+Supporting OBD system
+—
+Elapsed time after starting the engine
+sec
+Travel distance after the malfunction indicator light illuminates
+miles
+A/F value and A/F sensor output voltage (Bank 1 Sensor 1)
+— and V
+Target EGR
+%
+EGR deviation
+%
+Evaporative purge
+%
+Fuel level
+%
+Number of warm ups after DTC clear
+—
+Travel distance after DTC clear
+miles
+Barometric pressure
+kPa
+A/F value and A/F sensor current (Bank 1 Sensor 1)
+— and mA
+Catalyst temperature #1
+°C
+Diagnostic monitor of each drive cycle
+—
+ECM power voltage
+V
+Absolute load
+%
+A/F target lambda
+—
+Relative throttle opening angle
+%
+Ambient temperature
+°C
+Absolute throttle opening angle 2
+%
+Absolute accelerator opening angle 1
+%
+Absolute accelerator opening angle 2
+%
+Target throttle opening angle
+%
+Engine operating time while malfunction indicator lit
+min
+Elapsed time after DTC clear
+min
+Fuel used
+—
+Relative accelerator opening angle
+%
+Neutral status
+—
+
+NOTE:
+Refer to general scan tool manufacturer’s operation manual to access current powertrain diagnostic data
+(MODE $01).
+
+EN(H4DO)(diag)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Scan Tool
+ENGINE (DIAGNOSTICS)
+
+3. MODE $02 (POWERTRAIN FREEZE FRAME DATA)
+Refer to data denoting the operating condition when trouble is detected by on-board diagnosis system.
+A list of the support data and PID (Parameter Identification) codes are shown in the following table.
+PID
+$02
+$03
+$04
+$05
+$06
+$07
+$0B
+$0C
+$0D
+$0E
+$0F
+$10
+$11
+$13
+$15
+$1C
+$1F
+$2C
+$2D
+$2E
+$2F
+$33
+$42
+$43
+$44
+$45
+$46
+$47
+$49
+$4A
+$4C
+$65
+
+Data
+DTC that caused the freeze frame data storage required by CARB
+Fuel system control status
+Calculated engine load value
+Engine coolant temperature
+Short term fuel trim (Bank 1 Sensor 1)
+Long term fuel trim (Bank 1 Sensor 1)
+Intake manifold absolute pressure
+Engine speed
+Vehicle speed
+Ignition timing advance
+Intake air temperature
+Intake air amount
+Throttle valve opening angle
+Air fuel ratio sensor
+Oxygen sensor output voltage and short term fuel trim associated with oxygen sensor (Bank 1
+Sensor 2)
+Supporting OBD system
+Elapsed time after starting the engine
+Target EGR
+EGR deviation
+Evaporative purge
+Fuel level
+Barometric pressure
+ECM power voltage
+Absolute load
+A/F target lambda
+Relative throttle opening angle
+Ambient temperature
+Absolute throttle opening angle 2
+Absolute accelerator opening angle 1
+Absolute accelerator opening angle 2
+Target throttle opening angle
+Neutral status
+
+Unit of measure
+—
+—
+%
+°C
+%
+%
+kPa
+rpm
+MPH
+°
+°C
+g/s
+%
+—
+V and %
+—
+sec
+%
+%
+%
+%
+kPa
+V
+%
+—
+%
+°C
+%
+%
+%
+%
+—
+
+NOTE:
+Refer to general scan tool manufacturer’s instruction manual to access freeze frame data (MODE $02).
+
+4. MODE $03 (EMISSION-RELATED POWERTRAIN DTC)
+Refer to “List of Diagnostic Trouble Code (DTC)” for information about data denoting emission-related powertrain DTC. <Ref. to EN(H4DO)(diag)-86, List of Diagnostic Trouble Code (DTC).>
+
+5. MODE $04 (CLEAR/RESET EMISSION-RELATED DIAGNOSTIC INFORMATION)
+Refer to the mode used to clear or reset emission-related diagnostic information (OBD-II trouble diagnostic
+information).
+NOTE:
+Refer to general scan tool manufacturer’s instruction manual to clear the emission-related diagnostic information (MODE $04).
+
+EN(H4DO)(diag)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Scan Tool
+ENGINE (DIAGNOSTICS)
+
+6. MODE $06
+Refer to diagnostic value of troubleshooting and data of test limit indicated on the support data bit sequence
+table. A list of the support data is shown in the following table.
+OBDMID
+
+$01
+
+$02
+
+$21
+$31
+
+$35
+
+$36
+
+$3C
+
+$3D
+$41
+$42
+
+TID
+$84
+$85
+$86
+$91
+$92
+$A3
+$A4
+$AC
+$AD
+$AE
+$AF
+$CD
+$CF
+$07
+$08
+$A5
+$05
+$06
+$D1
+$D2
+$89
+$8A
+$8B
+$8C
+$8D
+$8E
+$8B
+$8C
+$8D
+$8E
+$96
+$C1
+$C2
+$C3
+$C4
+$C5
+$C6
+$C7
+$C8
+$C9
+$CA
+$98
+$CB
+$CC
+$9B
+$A2
+
+SID
+$1E
+$1E
+$20
+$20
+$10
+$20
+$10
+$10
+$10
+$10
+$10
+$20
+$20
+$0B
+$0B
+$0B
+$10
+$10
+$10
+$01
+$20
+$FD
+$9D
+$9D
+$9D
+$9D
+$9D
+$9D
+$9D
+$9D
+$FE
+$FE
+$FE
+$FE
+$FE
+$FE
+$35
+$FE
+$FE
+$FE
+$FE
+$FE
+$35
+$FE
+$14
+$24
+
+Diagnostic item
+A/F sensor range failure (Bank 1 Sensor 1)
+
+A/F sensor response failure (Bank 1 Sensor 1)
+
+Oxygen sensor drop failure (Bank 1 Sensor 2)
+
+Oxygen sensor response failure (Bank 1 Sensor 2)
+Oxygen sensor delay failure (Bank 1 Sensor 2)
+Catalyst deterioration diagnosis (Bank 1)
+EGR system diagnosis
+
+VVT monitor (Bank 1)
+
+VVT monitor (Bank 2)
+
+Evaporative emission control system (0.02 inch leak)
+
+Evaporative emission control system (Purge flow)
+ELCM purge flow
+A/F sensor heater characteristics failure (Bank 1 Sensor 1)
+Oxygen sensor heater characteristics failure (Bank 1 Sensor 2)
+
+EN(H4DO)(diag)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Scan Tool
+ENGINE (DIAGNOSTICS)
+OBDMID
+$A1
+$A2
+$A3
+$A4
+$A5
+
+TID
+$0B
+$0C
+$0B
+$0C
+$0B
+$0C
+$0B
+$0C
+$0B
+$0C
+
+SID
+$24
+$24
+$24
+$24
+$24
+$24
+$24
+$24
+$24
+$24
+
+Diagnostic item
+Misfire monitoring (All cylinders)
+Misfire monitoring (#1 cylinder)
+Misfire monitoring (#2 cylinder)
+Misfire monitoring (#3 cylinder)
+Misfire monitoring (#4 cylinder)
+
+7. MODE $07
+Refer to the data of DTC (pending code) for troubleshooting result about emission in the first time.
+
+8. MODE $09
+Perform “Active Test” of the on-board system.
+
+9. MODE $09
+Refer to data of vehicle specification (V.I.N., calibration ID, diagnosis frequency etc.).
+
+EN(H4DO)(diag)-34
+

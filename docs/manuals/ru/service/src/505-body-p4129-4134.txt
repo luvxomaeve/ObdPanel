@@ -1,0 +1,670 @@
+12FO_US.book
+
+73 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+9
+
+Step
+Check
+Yes
+No
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair the connec- Temporary com1) Turn the ignition switch to OFF.
+tor terminal?
+tor terminal, or
+munication failure
+2) Disconnect all connectors (i84, i10, i88, i85
+replace harness. occurs.
+or i50) that are connected to low speed CAN
+communication line.
+
+LAN(diag)-73
+
+12FO_US.book
+
+74 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+S: DTC U1311 CAN-LS METER UNIT DATA ABNORMAL
+DTC DETECTING CONDITION:
+Received error data from meter.
+TROUBLE SYMPTOM:
+Defective data from combination meter occurs.
+WIRING DIAGRAM:
+
+TWISTED PAIR LINE
+A9
+
+26
+
+A1
+
+27
+
+BODY INTEGRATED
+UNIT
+
+COMBINATION
+METER
+
+A:
+
+A:
+
+i84
+
+i10
+
+i84
+
+i10
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+LAN00292
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK DTC.
+Is DTC U1300 or U1302 disPerform the diag- Go to step 2.
+Read the DTC of body integrated unit using
+played?
+nosis according to
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+DTC.
+OPERATION, Subaru Select Monitor.>
+CHECK DTC.
+Is U1311 a current malfuncGo to step 3.
+Go to step 4.
+Read the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+CHECK DTC.
+Is U1311 a current malfuncReplace the com- Go to step 4.
+1) Turn the ignition switch to OFF.
+tion?
+bination meter.
+2) Disconnect the combination meter connec<Ref. to IDI-22,
+tor (i10).
+REMOVAL, Com3) Connect the disconnected connectors.
+bination Meter.>
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is U1311 a current malfuncRepair or replace Go to step 5.
+1) Turn the ignition switch to OFF.
+tion?
+the harness.
+2) Shake the harness used for low speed CAN
+communication circuit.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair the connec- Temporary poor
+1) Turn the ignition switch to OFF.
+tor terminal?
+tor terminal, or
+contact occurs.
+2) Disconnect all connectors (i84, i10, i88, i85
+replace harness.
+or i50) that are connected to low speed CAN
+communication line.
+
+LAN(diag)-74
+
+12FO_US.book
+
+75 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+T: DTC U1321 CAN-LS METER NO-RECEIVE DATA
+DTC DETECTING CONDITION:
+Not received data from meter.
+TROUBLE SYMPTOM:
+Engine may not be started.
+WIRING DIAGRAM:
+COMBINATION
+METER
+
+ON : WITHOUT NAVIGATION
+
+i10
+
+AA : AUTO A/C
+
+26
+
+27
+
+VN : MODEL WITH DVD NAVIGATION
+
+i88
+
+A:
+
+i85
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+A:
+
+A:
+
+VN
+
+VN
+
+A:
+
+i85
+
+AUDIO
+
+i50
+
+i88
+
+i50
+
+NAVIGATION
+UNIT
+
+i106
+
+1 2 3 4 5 6 7 8 9 10 11 12
+13 14 15 16 17 18 19 20 21 22 23 24
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+A6
+
+ON
+
+i107
+
+AUTO A/C
+CONTROL
+MODULE
+
+A:
+
+A18
+
+ON
+
+A11
+
+A12
+
+CAN JOINT
+CONNECTOR
+
+*1
+*1
+AA
+
+19
+
+*1
+*1
+
+*1
+*1
+*1
+*1
+
+i106
+
+A1
+
+A9
+
+i84
+
+AA
+
+A:
+
+20
+
+BODY INTEGRATED UNIT
+
+CAN JOINT
+CONNECTOR
+
+* 1 : TERMINAL No. OPTIONAL ARRANGEMENT
+
+i107
+
+1 2 3 4
+
+i10
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+LAN00731
+
+1
+
+2
+
+Step
+Check
+Is U1300 or U1302 displayed?
+CHECK ALL DTCS.
+Read all DTCs using the Subaru Select Monitor.
+<Ref. to LAN(diag)-14, OPERATION, Subaru
+Select Monitor.>
+CHECK DTC.
+Is U1321 a current malfuncRead the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+
+LAN(diag)-75
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC.
+Go to step 3.
+
+Go to step 7.
+
+12FO_US.book
+
+76 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+No
+CHECK DTC.
+Is U1321 a current malfuncGo to step 4.
+Go to step 7.
+1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect all connectors (i84, i10, i88, i85
+or i50) that are connected to low speed CAN
+communication line.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is harness normal?
+Go to step 5.
+Repair or replace
+1) Turn the ignition switch to OFF.
+the harness.
+2) Disconnect all connectors (i84, i10, i88, i85
+or i50) that are connected to low speed CAN
+communication line.
+3) Using the tester, check for open, short
+(power supply-output short, GND-output short)
+in the harness.
+Connector & terminal
+(i84) No. 1 — (i10) No. 27 (combination
+meter):
+(i84) No. 9 — (i10) No. 26 (combination
+meter):
+(i84) No. 1 — (i88) No. 20 (A/C):
+(i84) No. 9 — (i88) No. 19 (A/C):
+(i84) No. 1 — (i85) No. 12 (audio):
+(i84) No. 9 — (i85) No. 11 (audio):
+(i84) No. 1 — (i50) No. 18 (navigation):
+(i84) No. 9 — (i50) No. 6 (navigation):
+Is the self diagnosis normal?
+Go to step 6.
+Replace the comCHECK COMBINATION METER.
+bination meter.
+1) Connect the disconnected connectors.
+<Ref. to IDI-22,
+2) Perform the self-diagnosis of combination
+REMOVAL, Commeter. <Ref. to IDI-5, SELF-DIAGNOSIS,
+bination Meter.>
+INSPECTION, Combination Meter System.>
+CHECK DTC.
+Is U1321 a current malfuncReplace the body Go to step 7.
+1) Turn the ignition switch to OFF.
+tion?
+integrated unit.
+2) Disconnect all connectors (i84, i10, i88, i85
+<Ref. to SL-44,
+or i50) that are connected to low speed CAN
+REMOVAL, Body
+communication line.
+Integrated Unit.>
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK DTC.
+Go to step 8.
+Is U1321 a current malfuncRepair the poor
+1) Turn the ignition switch to OFF.
+tion?
+contact, open cir2) Shake the harness used for low speed CAN
+cuit of harness or
+communication circuit.
+replace harness.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair the connec- It is possible that
+1) Turn the ignition switch to OFF.
+temporary poor
+tor terminal?
+tor terminal, or
+2) Disconnect all connectors (i84, i10, i88, i85
+replace harness. communication
+or i50) that are connected to low speed CAN
+occurs.
+communication line.
+
+LAN(diag)-76
+
+12FO_US.book
+
+77 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+U: DTC B1500 KEYLESS UART COM. MALFUNCTION
+DTC DETECTING CONDITION:
+Open or short circuit in keyless UART circuit
+TROUBLE SYMPTOM:
+Door lock does not operate with keyless.
+WIRING DIAGRAM:
+
+TO POWER SUPPLY
+CIRCUIT
+FB-11
+M/B FUSE NO. 8
+(B)
+
+OT
+
+: WITHOUT TPMS
+
+TP
+
+: WITH TPMS
+
+* 1 : OT : KEYLESS ENTRY CM
+TP
+
+: TPMS & KEYLESS ENTRY CM
+
+* 2 : OT : R80
+TP
+
+TP OT
+6
+4
+
+R167
+
+i102
+i84
+1
+
+24
+BODY
+INTEGRATED
+UNIT
+
+11
+
+3
+
+5
+
+7
+
+: R221
+
+*2
+*1
+
+R221
+
+R80
+
+i102
+
+i84
+
+1 2 3 4 5 6
+7 8 9 10 11 12
+
+1 2 3 4
+5 6 7 8
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+LAN00609
+
+1
+
+Step
+Check
+Yes
+Is B1500 current malfunction? Go to step 2.
+CHECK DTC.
+Read the DTC of body integrated unit using
+Subaru Select Monitor. <Ref. to LAN(diag)-18,
+OPERATION, Read Diagnostic Trouble Code
+(DTC).>
+
+LAN(diag)-77
+
+No
+Go to step 7.
+
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+Yes
+No
+CHECK DTC.
+Is B1500 current malfunction? Go to step 3.
+Go to step 7.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from body integrated unit and keyless entry control module.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is harness normal?
+Go to step 4.
+Repair or replace
+1) Turn the ignition switch to OFF.
+the harness.
+2) Disconnect the connectors from body integrated unit and keyless entry control module.
+3) Using the tester, inspect the open circuit of
+harness and short (power supply-output short,
+GND-output short).
+Connector & terminal
+Keyless entry CM
+(i84) No. 24 — (R80) No. 3:
+TPMS & keyless entry CM
+(i84) No. 24 — (R221) No. 11:
+CHECK HARNESS.
+Is the voltage battery voltage? Go to step 5.
+Check the power
+Using the tester, measure the voltage between
+supply circuit for
+keyless entry control module and chassis
+keyless entry conground.
+trol module.
+Connector & terminal
+Keyless entry CM
+(R80) No. 4 (+) — Chassis ground (–):
+TPMS & keyless entry CM
+(R221) No. 6 (+) — Chassis ground (–):
+CHECK HARNESS.
+Is the resistance less than 10 Go to step 6.
+Repair the open
+Using the tester, measure the resistance
+Ω?
+circuit of harness
+between keyless entry control module and
+or replace harchassis ground.
+ness.
+Connector & terminal
+Keyless entry CM
+(R80) No. 7 — Chassis ground:
+TPMS & keyless entry CM
+(R221) No. 5 — Chassis ground:
+CHECK OPERATION.
+Is the door locking operate?
+Replace the key- Replace the body
+1) Install the keyless entry control module from
+less entry control integrated unit.
+other vehicle, which is working normally.
+module. <Ref. to
+<Ref. to SL-44,
+2) Register the keyless key which is working
+SL-42, REMOVAL, REMOVAL, Body
+normally.
+Keyless Entry Con- Integrated Unit.>
+3) Operate the keyless key.
+trol Module.>
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair the connec- Temporary poor
+Disconnect the connectors from body intetor?
+tor, or replace har- contact occurs.
+grated unit and keyless entry control module.
+ness.
+
+LAN(diag)-78
+

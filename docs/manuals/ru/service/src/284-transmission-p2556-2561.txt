@@ -1,0 +1,470 @@
+12FO_US.book
+
+90 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump Housing
+AUTOMATIC TRANSMISSION
+
+31.Oil Pump Housing
+
+13) Place two wooden blocks on the workbench,
+and stand the transmission case with the rear end
+facing down.
+
+A: REMOVAL
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Pull out the torque converter clutch assembly.
+<Ref. to 4AT-72, REMOVAL, Torque Converter
+Clutch Assembly.>
+3) Remove the input shaft.
+
+NOTE:
+• Be careful not to scratch the rear mating surface
+of the transmission case.
+• Check the height of the wooden blocks to avoid
+damaging the parking rod and drive pinion that are
+protruding from the mating surface.
+
+55mm
+(2.17in)
+AT-04862
+AT-00114
+
+4) Lift up the lever on the rear side of transmission
+harness connector, and then remove it from the
+stay.
+5) Remove the inhibitor switch connector from the
+stay.
+6) Remove the oil charge pipe. <Ref. to 4AT-71,
+REMOVAL, Oil Charge Pipe.>
+7) Remove the ATF cooler inlet pipe and outlet
+pipe. <Ref. to 4AT-67, REMOVAL, ATF Cooler
+Pipe and Hose.>
+8) Separate the converter case and transmission
+case. <Ref. to 4AT-87, REMOVAL, Converter
+Case.>
+9) Separate the transmission case and extension
+case section. <Ref. to 4AT-75, REMOVAL, Extension Case.>
+10) Remove the reduction drive gear. <Ref. to 4AT84, REMOVAL, Reduction Drive Gear.>
+11) Remove the reduction driven gear. <Ref. to
+4AT-82, REMOVAL, Reduction Driven Gear.>
+12) Loosen the oil pump housing mounting bolts.
+
+14) Remove the oil pump housing and adjusting
+thrust washer.
+(A)
+
+AT-00182
+
+(A) Oil pump housing
+
+B: INSTALLATION
+1) Secure the oil pump housing with two nuts and a
+bolt.
+NOTE:
+Use a new gasket.
+Tightening torque:
+42 N·m (4.3 kgf-m, 31.0 ft-lb)
+(A)
+
+AT-01034
+AT-01035
+
+(A) Oil pump housing
+
+4AT-90
+
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump Housing
+AUTOMATIC TRANSMISSION
+
+2) Install the converter case assembly to the transmission case assembly. <Ref. to 4AT-87, INSTALLATION, Converter Case.>
+3) Install the reduction driven gear. <Ref. to 4AT82, INSTALLATION, Reduction Driven Gear.>
+4) Install the reduction drive gear. <Ref. to 4AT-84,
+INSTALLATION, Reduction Drive Gear.>
+5) Connect the transmission case with the extension case. <Ref. to 4AT-75, INSTALLATION, Extension Case.>
+6) Insert the inhibitor switch connector and transmission harness connector onto the stay.
+(B)
+
+C: DISASSEMBLY
+1. OIL PUMP COVER
+1) Remove the four seal rings.
+
+(A)
+
+(A)
+AT-00189
+
+(A) Seal ring
+
+2) Remove attachment bolts, then remove the oil
+pump cover by lightly tapping the end of the stator
+shaft.
+(B)
+
+AT-01351
+
+(A)
+
+(A) Transmission harness connectors
+(B) Inhibitor switch connector
+
+7) Install the ATF cooler pipe. <Ref. to 4AT-68, INSTALLATION, ATF Cooler Pipe and Hose.>
+8) Install the oil charge pipe together with an Oring. <Ref. to 4AT-71, INSTALLATION, Oil Charge
+Pipe.>
+9) Apply ATF to the O-ring, insert the input shaft
+while rotating the shaft slowly by hand, and check
+the amount of protrusion.
+
+AT-00190
+
+(A) Oil pump cover
+(B) Oil pump housing
+
+3) Remove the oil pump inner rotor and outer rotor.
+
+NOTE:
+Use new O-rings.
+
+(B)
+
+Normal protrusion A:
+50 — 55 mm (1.97 — 2.17 in)
+
+(A)
+
+A
+
+AT-01036
+
+(A) Inner rotor
+(B) Outer rotor
+AT-02384
+
+10) Install the torque converter clutch assembly.
+<Ref. to 4AT-72, INSTALLATION, Torque Converter Clutch Assembly.>
+11) Install the transmission assembly to the vehicle. <Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+4AT-91
+
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump Housing
+AUTOMATIC TRANSMISSION
+
+2. OIL SEAL RETAINER
+
+D: ASSEMBLY
+
+1) Remove the oil seal retainer.
+
+1. OIL PUMP COVER
+1) Install the oil pump rotor assembly to oil pump
+housing.
+(B)
+(B)
+(A)
+
+(A)
+AT-03598
+
+(A) Oil seal retainer
+(B) Drive pinion shaft
+
+AT-01036
+
+(A) Inner rotor
+(B) Outer rotor
+
+2) Remove the O-ring.
+
+2) Align both pivots with the pivot holes of the cover, and then install the oil pump cover while being
+careful not to apply excessive force to the pivots.
+
+(A)
+
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+(B)
+(A)
+
+AT-03361
+
+(A) O-ring
+
+3) Remove the oil seal from the oil seal retainer.
+(A)
+
+AT-00190
+
+(A) Oil pump cover
+(B) Oil pump housing
+
+3) After assembling, turn the oil pump shaft to
+check for smooth rotation of rotor.
+(B)
+
+AT-03360
+
+(A) Oil seal
+(B) Oil seal retainer
+
+4AT-92
+
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump Housing
+AUTOMATIC TRANSMISSION
+
+4) Apply vaseline to the oil seal retainer and seal
+rings, and install them. After installing, adjust the
+tooth contact with the drive pinion backlash. <Ref.
+to 4AT-94, ADJUSTMENT, Oil Pump Housing.>
+NOTE:
+• Use a new seal ring.
+• There are two types of seal rings, and they are
+identified by color. Install at the proper positions by
+referring to the figure.
+
+2) Apply ATF to the O-ring and attach it to the oil
+seal retainer. Install the seal to the oil pump housing bore.
+NOTE:
+Use new O-rings.
+
+(A)
+
+(A)
+(B)
+AT-03361
+
+(A) O-ring
+
+3) Install the oil seal retainer being careful not to
+damage the oil seal lip, and secure it using three
+bolts.
+
+AT-01307
+
+(A) Seal ring (Black)
+(B) Seal ring (Brown)
+
+Tightening torque:
+7 N·m (0.7 kgf-m, 5.2 ft-lb)
+
+2. OIL SEAL RETAINER
+1) Apply ATF to the two oil seals and install them to
+the oil seal retainer using the ST.
+NOTE:
+• Use a new oil seal.
+• Pay attention to the orientation of the oil seal.
+ST 499247300
+INSTALLER
+
+(B)
+
+(A)
+(A)
+AT-03598
+
+(A) Oil seal retainer
+(B) Drive pinion shaft
+
+(A)
+
+(B)
+
+AT-04088
+
+(A) Oil seal
+(B) Oil seal retainer
+
+4AT-93
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump Housing
+AUTOMATIC TRANSMISSION
+
+E: INSPECTION
+
+(3) If the tip and/or side clearance are not within
+the specification, replace the oil pump rotor assembly.
+
+1) Check the seal ring and oil seal for breaks and
+damage.
+2) Check other parts for dents or faults.
+3) Oil pump rotor assembly selection
+(1) Tip clearance
+Install the inner rotor and outer rotor to the oil
+pump. With rotor gears facing each other, measure the crest-to-crest clearance.
+
+Part No.
+15008AA060
+15008AA070
+15008AA080
+
+Oil pump rotor assembly
+Thickness mm (in)
+11.37 — 11.38 (0.4476 — 0.4480)
+11.38 — 11.39 (0.4480 — 0.4484)
+11.39 — 11.40 (0.4484 — 0.4488)
+
+Check the total end play and adjust it to be within specifications. <Ref. to 4AT-94, ADJUSTMENT, Oil Pump Housing.>
+
+Tip clearance:
+0.02 — 0.15 mm (0.0008 — 0.0059 in)
+(A)
+
+F: ADJUSTMENT
+(C)
+
+1) Using the ST, measure the length “L”, from the
+mating surface of the transmission case to the recessed portion of the high clutch drum.
+ST 398643600
+GAUGE
+
+(B)
+ST
+AT-01038
+
+(A) Thickness gauge
+(B) Inner rotor
+(C) Outer rotor
+L
+
+(2) Side clearance
+Set a depth gauge to oil pump housing, then
+measure the oil pump housing-to-rotor clearance.
+Side clearance:
+0.02 — 0.04 mm (0.0008 — 0.0016 in)
+
+AT-00194
+
+2) Using the ST, measure the length “2” from the
+oil pump housing mating surface to the top surface
+of the oil pump cover with the thrust needle bearing.
+ST 398643600
+GAUGE
+
+(A)
+ST
+(C)
+(B)
+
+AT-01039
+
+AT-00195
+
+(A) Depth gauge
+(B) Inner rotor
+(C) Outer rotor
+
+4AT-94
+
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump Housing
+AUTOMATIC TRANSMISSION
+
+3) Calculation of total end play
+Select a suitable bearing race from the table below
+and adjust the clearance “C” so that it will be within
+0.25 to 0.55 mm (0.0098 to 0.0217 in).
+C = (L + G) – 2
+C
+L
+G
+2
+
+Clearance between concave section of high
+clutch and end of clutch drum support
+Length from case mating surface to concave
+portion of the high clutch
+Gasket thickness [0.28 mm (0.0110 in)]
+Height from the oil pump housing mating surface to the upper surface of the oil pump cover
+with the thrust needle bearing.
+G
+
+L
+
+AT-00196
+
+Thrust needle bearing
+Part No.
+Thickness mm (in)
+806528050
+4.1 (0.161)
+806528060
+4.3 (0.169)
+806528070
+4.5 (0.177)
+806528080
+4.7 (0.185)
+806528090
+4.9 (0.193)
+806528100
+5.1 (0.201)
+
+4) After completing the total end play adjustment,
+insert the bearing race into the high clutch race. Apply vaseline, and install the thrust needle bearing to
+the oil pump cover.
+5) After correctly installing the gasket to the case
+mating surface, carefully install the oil pump housing assembly.
+NOTE:
+• Use a new gasket.
+• Be careful to avoid hitting the drive pinion against
+the inside of case.
+6) Install both parts with dowel pins aligned. Make
+sure there is no clearance at the mating surface.
+
+4AT-95
+

@@ -1,0 +1,737 @@
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Seat
+SEATS
+
+3. Rear Seat
+
+• With seat table
+
+A: REMOVAL
+CAUTION:
+• Airbag system satellite safing sensor is located in the lower of the rear seat cushion center. Always refer to “CAUTION” of “General
+Description” in “AIRBAG SYSTEM” before removing the rear seat. <Ref. to AB-5, CAUTION,
+General Description.>
+• The airbag system is fitted with a backup
+power supply. After disconnecting the battery
+ground cable, the airbag may operate if you do
+not wait for 60 seconds before starting the service of airbag system.
+1) Disconnect the ground cable from battery, and
+wait for 60 seconds or more before starting work.
+2) Remove the cap behind the seat table and disconnect the connector. (Models with seat table)
+3) Remove the bolt. (Models with seat table)
+
+SE-00343
+
+CAUTION:
+If the hooks on the vehicle body side is disengaged (remained on the seat cushion side)
+when removing the rear seat cushion, always
+replace with new hooks to prevent the decline
+of the fixed force of the seat.
+
+SE-00937
+
+SE-00862
+
+4) Remove the hooks while lifting up the rear seat
+cushion.
+• Without seat table
+
+5) Remove the hook (A) by pushing it back while
+lifting the front side of the seat cushion, and remove
+the seat cushion.
+
+(A)
+SE-00779
+
+SE-00826
+
+SE-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Seat
+SEATS
+
+6) Remove the headrest, and then tilt the backrest
+forward.
+7) Remove the luggage floor mat.
+8) Turn over the mat to remove the bolt.
+
+10) Remove the reclining button.
+CAUTION:
+Use the following procedures to remove the reclining button. Damage to the reclining button
+may result if the procedures are not followed
+correctly.
+(1) Remove the weather strip, and insert a flat
+tip screwdriver into the rear of the rear seat
+backrest shoulder.
+
+SE-00488
+
+9) Remove the backrest from the hinge assembly
+LH (hinge assembly RH).
+
+SE-00348
+
+NOTE:
+The backrests cannot be detached while pin positions of the hinge assembly and backrests are not
+aligned.
+
+SE-00855
+
+(2) Press the tab on the rear side of the reclining button downwards and remove the reclining
+button.
+CAUTION:
+Do not press strongly on the button tab. Pressing with excessive force may break the tab.
+
+SE-00856
+
+NOTE:
+• Direct a light from under the rear seat backrest
+shoulder to easily identify the tab position.
+• The LH side is left and right symmetrical.
+
+SE-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Seat
+SEATS
+
+11) Remove the nut, and remove the seat backrest
+shoulder.
+
+C: DISASSEMBLY
+1) Remove the rear seat. <Ref. to SE-16, REMOVAL, Rear Seat.>
+2) Remove the armrest hinge cover in the direction
+of the black arrow, and remove the screws to remove the armrest.
+
+SE-00891
+
+B: INSTALLATION
+CAUTION:
+If the hooks on the vehicle body side is disengaged (remained on the seat cushion side)
+when removing the rear seat cushion, always
+replace with new hooks to prevent the decline
+of the fixed force of the seat.
+
+SE-00776
+
+NOTE:
+The armrests cannot be detached while the backrest assembly RH and armrest side pin positions
+are not aligned.
+
+SE-00937
+SE-00777
+
+1) Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SE-5, REAR SEAT, COMPONENT, General Description.>
+2) Route the seat belt securely. <Ref. to SB-20, INSTALLATION, Rear Seat Belt.>
+
+3) Remove the backrest knob. (Screw-in type)
+
+SE-00778
+
+4) Remove the seat backrest latch cover.
+
+SE-00775
+
+SE-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Seat
+SEATS
+
+5) Peel back the backrest cover and remove the
+hog rings.
+
+12) Remove the bolts and the seat table hinge.
+
+SE-00865
+SE-00774
+
+13) Remove the hooks and the seat table plate.
+
+6) Remove all the hog rings securing the backrest
+frame and backrest pad.
+7) Remove the headrest bushing.
+8) Remove the backrest pad and backrest cover
+from the backrest frame.
+9) Disassemble the backrest assembly LH by referring to above procedures.
+10) Remove the bolts on the backside of the seat
+cushion, and remove the seat table assembly.
+SE-00867
+
+14) Remove all the hog rings on the backside of the
+seat cushion, and disassemble the seat cushion
+cover and seat cushion pad.
+15) Detach the plastic zipper and hog ring, and
+then remove the armrest cover.
+
+SE-00864
+
+11) Remove the bolts on the right and left sides,
+and remove the seat table assembly.
+
+SE-00356
+
+D: ASSEMBLY
+
+SE-00866
+
+CAUTION:
+• Do not reuse hog rings.
+• Secure the hog ring using hog ring pliers.
+• Install the hog rings to the specified points
+securely and make sure that there is no wrinkle
+or twisting on backrest cover.
+NOTE:
+• Do not contaminate or damage the cover.
+• While installing the hog rings, prevent the seat
+from getting wrinkled.
+1) Assemble the seat cover in the same manner as
+the front seat. <Ref. to SE-12, ASSEMBLY, Front
+Seat.>
+
+SE-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Seat
+SEATS
+
+2) Make sure that all hog rings (A) are attached securely.
+
+• Model with seat table
+
+:A
+
+:A
+SE-01265
+SE-01266
+
+3) Assemble each part in the reverse order of disassembly.
+
+:A
+SE-01334
+
+SE-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Seat System
+SEATS
+
+4. Power Seat System
+
+2. TROUBLE SYMPTOM
+• Driver’s side
+
+A: REMOVAL
+CAUTION:
+When removing the front seat, disconnect the
+ground cable from the battery before disconnecting the side airbag module harness connector, and wait for 60 seconds before starting
+the operation.
+
+1. POWER SEAT SWITCH
+1) Detach the connectors and remove the seat side
+cover outside. <Ref. to SE-7, DISASSEMBLY,
+Front Seat.>
+2) Remove the screws to remove the power seat
+switch assembly.
+
+Symptom
+All function fails to operate.
+<Ref. to SE-22, ALL FUNCTION FAILS TO OPERATE,
+INSPECTION, Power Seat
+System.>
+A part of function does not
+operate.
+<Ref. to SE-23, SOME OF
+THE MOTORS DO NOT
+OPERATE (DRIVER’S
+SEAT), INSPECTION, Power
+Seat System.>
+
+Criteria
+• Power seat switch
+• Lumbar switch
+• Power seat harness
+• Body harness
+
+• Power seat switch
+• Lumbar switch
+• Power seat harness
+• Relevant motor
+
+3. CHECK SWITCH
+Check resistance between terminals while operating each switch.
+• Power seat switch
+
+3 2 1
+6 5 4
+14 13 12 11 10 9 8 7
+
+SE-00896
+
+2. LUMBAR SWITCH
+1) Detach the connectors and remove the seat side
+cover outside. <Ref. to SE-7, DISASSEMBLY,
+Front Seat.>
+2) Disconnect the lumbar switch connector and remove the lumbar switch assembly.
+
+SE-00682
+
+Switch position
+Slide forward
+Slide rearward
+Tilt up
+Tilt down
+Lifter up
+Lifter down
+
+SE-00897
+
+B: INSTALLATION
+
+Reclining forward
+
+Install each part in the reverse order of removal.
+Reclining rearward
+
+C: INSPECTION
+1. WIRING DIAGRAM
+Refer to “Power Seat System” in the wiring diagram. <Ref. to WI-91, WIRING DIAGRAM, Power
+Seat System.>
+
+SE-21
+
+Terminal No.
+7 and 14
+8 and 13
+
+Standard
+Less than 10 Ω
+
+7 and 13
+8 and 14
+7 and 2
+8 and 1
+7 and 1
+8 and 2
+
+Less than 10 Ω
+
+7 and 5
+8 and 6
+7 and 6
+8 and 5
+7 and 3
+8 and 4
+
+Less than 10 Ω
+
+7 and 4
+8 and 3
+
+Less than 10 Ω
+
+Less than 10 Ω
+Less than 10 Ω
+
+Less than 10 Ω
+Less than 10 Ω
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Seat System
+SEATS
+
+• Lumbar switch
+
+4 3 2 1
+
+SE-00875
+
+Switch position
+Lumbar forward
+Lumbar backward
+
+Terminal No.
+1 and 3
+2 and 4
+1 and 4
+2 and 3
+
+Standard
+Less than 10 Ω
+Less than 10 Ω
+
+4. ALL FUNCTION FAILS TO OPERATE
+1
+
+2
+3
+
+4
+
+Step
+Check
+CHECK SEAT FUNCTIONS.
+Does all function fails to operOperate each power seat switch and check that ate?
+each power seat function operates normally.
+
+CHECK FUSE.
+Is the fuse blown out?
+Check the power seat fuse inside the fuse box.
+CHECK POWER SUPPLY CIRCUIT.
+Is the voltage 10 V or more?
+1) Disconnect the connectors for power seat
+switch and lumbar switch.
+2) Measure the voltage between harness connector and chassis ground.
+Connector & terminal
+(R200) No. 7 (+) — Chassis ground (–):
+(R195) No. 1 (+) — Chassis ground (–):
+CHECK POWER SUPPLY CIRCUIT.
+Is the resistance less than 10
+Measure the resistance between the harness Ω?
+connectors for power seat switch and lumbar
+switch and the chassis ground.
+Connector & terminal
+(R200) No. 8 — Chassis ground:
+(R195) No. 2 — Chassis ground:
+
+SE-22
+
+Yes
+Go to step 2.
+
+No
+Check the motor
+which does not
+operate. <Ref. to
+SE-23, SOME OF
+THE MOTORS DO
+NOT OPERATE
+(DRIVER’S SEAT),
+INSPECTION,
+Power Seat System.>
+Replace the appro- Go to step 3.
+priate fuse.
+Go to step 4.
+Check body harness.
+
+Replace the faulty Check body harswitch assembly. ness.
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Seat System
+SEATS
+
+5. SOME OF THE MOTORS DO NOT OPERATE (DRIVER’S SEAT)
+• Slide operation failure
+1
+
+2
+
+3
+
+Step
+Check
+CHECK SWITCH.
+Is there any problem on the
+1) Disconnect the connector of power seat
+inspection result?
+switch assembly.
+2) Measure the resistance between connector
+terminals when moving the switch to slide forward and slide backward. <Ref. to SE-21,
+CHECK SWITCH, INSPECTION, Power Seat
+System.>
+CHECK HARNESS.
+Is the resistance less than 10
+1) Disconnect the power seat switch connector Ω?
+and slide motor connector.
+2) Measure the resistance between power
+seat switch connector and slide motor connector.
+Connector & terminal
+(R202) No. 1 — (R200) No. 14:
+(R202) No. 2 — (R200) No. 13:
+CHECK SLIDE MOTOR.
+Does the motor rotate nor1) Connect the power seat switch connector mally?
+and slide motor connector.
+2) Apply 12 V to the slide motor and check the
+motor rotation.
+Connector & terminal
+(R200) No. 14 (+) — (R200) No. 13 (–):
+(R200) No. 13 (+) — (R200) No. 14 (–):
+
+Yes
+Go to step 2.
+
+No
+Replace the power
+seat switch assembly.
+
+Go to step 3.
+
+Check power seat
+harness.
+
+Check for tempo- Slide motor probrary poor contact lem. Replace the
+or mechanical
+slide rail assembly.
+trouble in slide rail.
+
+• Malfunction of tilt operation
+1
+
+2
+
+3
+
+Step
+Check
+CHECK SWITCH.
+Is there any problem on the
+1) Disconnect the connector of power seat
+inspection result?
+switch assembly.
+2) Measure the resistance between connector
+terminals when moving the switch to tilt up and
+tilt down. <Ref. to SE-21, CHECK SWITCH,
+INSPECTION, Power Seat System.>
+CHECK HARNESS.
+Is the resistance less than 10
+1) Disconnect the power seat switch connector Ω?
+and tilt motor connector.
+2) Measure the resistance between power
+seat switch connector and tilt motor connector.
+Connector & terminal
+(R203) No. 2 — (R200) No. 2:
+(R203) No. 3 — (R200) No. 1:
+CHECK TILT MOTOR.
+Does the motor rotate nor1) Connect the power seat switch connector mally?
+and tilt motor connector.
+2) Apply 12 V to the tilt motor and check the
+motor rotation.
+Connector & terminal
+(R200) No. 2 (+) — (R200) No. 1 (–):
+(R200) No. 1 (+) — (R200) No. 2 (–):
+
+SE-23
+
+Yes
+Go to step 2.
+
+No
+Replace the power
+seat switch assembly.
+
+Go to step 3.
+
+Check power seat
+harness.
+
+Check for tempo- Tilt motor problem.
+rary poor contact Replace the slide
+rail assembly.
+or mechanical
+trouble in tilt mechanism.
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Seat System
+SEATS
+
+• Malfunction of lifter operation
+1
+
+2
+
+3
+
+Step
+Check
+CHECK SWITCH.
+Is there any problem on the
+1) Disconnect the connector of power seat
+inspection result?
+switch assembly.
+2) Measure the resistance between connector
+terminals when moving the switch to lifter up
+and lifter down. <Ref. to SE-21, CHECK
+SWITCH, INSPECTION, Power Seat System.>
+CHECK HARNESS.
+Is the resistance less than 10
+1) Disconnect the power seat switch connector Ω?
+and lifter motor connector.
+2) Measure the resistance between power
+seat switch connector and lifter motor connector.
+Connector & terminal
+(R204) No. 4 — (R200) No. 5:
+(R204) No. 3 — (R200) No. 6:
+CHECK LIFTER MOTOR.
+Does the motor rotate nor1) Connect the power seat switch connector mally?
+and lifter motor connector.
+2) Apply 12 V to the lifter motor and check the
+motor rotation.
+Connector & terminal
+(R200) No. 5 (+) — (R200) No. 6 (–):
+(R200) No. 6 (+) — (R200) No. 5 (–):
+
+Yes
+Go to step 2.
+
+No
+Replace the power
+seat switch assembly.
+
+Go to step 3.
+
+Check power seat
+harness.
+
+Check for temporary poor contact
+or mechanical
+trouble in lifter
+mechanism.
+
+Lifter motor problem. Replace the
+slide rail assembly.
+
+Yes
+Go to step 2.
+
+No
+Replace the power
+seat switch assembly.
+
+Go to step 3.
+
+Check power seat
+harness.
+
+Check for temporary poor contact
+or mechanical
+trouble in reclining
+hinge.
+
+Reclining motor
+problem. Replace
+the backrest hinge
+and motor assembly.
+
+• Malfunction of reclining operation
+1
+
+2
+
+3
+
+Step
+Check
+CHECK SWITCH.
+Is there any problem on the
+1) Disconnect the connector of power seat
+inspection result?
+switch assembly.
+2) Measure the resistance between connector
+terminals when moving the switch to reclining
+forward and reclining backward. <Ref. to SE-21,
+CHECK SWITCH, INSPECTION, Power Seat
+System.>
+CHECK HARNESS.
+Is the resistance less than 10
+1) Disconnect the power seat switch connector Ω?
+and reclining motor connector.
+2) Measure the resistance between power
+seat switch connector and reclining motor connector.
+Connector & terminal
+(R201) No. 2 — (R200) No. 3:
+(R201) No. 1 — (R200) No. 4:
+CHECK RECLINING MOTOR.
+Does the motor rotate nor1) Connect the power seat switch connector mally?
+and reclining motor connector.
+2) Apply 12 V to the reclining motor and check
+the motor rotation.
+Connector & terminal
+(R200) No. 3 (+) — (R200) No. 4 (–):
+(R200) No. 4 (+) — (R200) No. 3 (–):
+
+SE-24
+

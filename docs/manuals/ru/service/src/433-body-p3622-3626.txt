@@ -1,0 +1,434 @@
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Locations after a Collision
+SEAT BELT SYSTEM
+
+3. Inspection Locations after a
+Collision
+A: INSPECTION
+Refer to “Inspection Locations After a Collision” of
+Airbag section. <Ref. to AB-15, Inspection Locations after a Collision.>
+
+SB-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Seat Belt Warning System
+SEAT BELT SYSTEM
+
+4. Seat Belt Warning System
+A: WIRING DIAGRAM
+Refer to “Seat Belt Warning Light System” in the wiring diagram. <Ref. to WI-100, WIRING DIAGRAM, Seat
+Belt Warning System.>
+
+B: INSPECTION
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+TROUBLE SYMPTOM:
+• Driver’s side seat belt warning light does not illuminate or it remains illuminating.
+• Warning buzzer does not beep.
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK CURRENT SETTINGS.
+Is the belt warning display ON? Go to step 2.
+1) Prepare the Subaru Select Monitor.
+2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+3) Select the “current data display” and read
+the data of the “Belt Warning Switch”.
+CHECK CURRENT DATA.
+Does the voltage change
+Go to step 3.
+1) Select the “current data display” and read between 9 V or higher ←→ less
+the data of the “IG power supply voltage”.
+than 1.5 V, according to the
+2) Turn the ignition switch ON ←→ OFF.
+ignition switch ON ←→ OFF
+operation?
+CHECK FUNCTION.
+Do the driver’s warning light
+Go to step 4.
+1) Sit on the driver’s seat and passenger’s seat and passenger’s warning light
+and disconnect the seat belts of the both.
+blink and the buzzer sound
+2) Turn the ignition switch to ON (engine OFF). while blinking?
+3) Check if the driver’s seat belt warning light in
+the combination meter and the passenger’s
+seat belt warning light in the clock unit illuminate, and if the warning buzzer sounds.
+
+CHECK FUNCTION.
+Do the seat belts warning light Go to step 5.
+1) Wait until the buzzer stops sounding in step illuminate ←→ go off according
+3. (for approximately six seconds after starting to the operation?
+sounding)
+2) Connect and disconnect the seat belts of
+the driver’s and passenger’s.
+3) Check the illumination of the driver’s seat
+belt warning light in the combination meter and
+the passenger’s seat belt warning light in the
+clock unit.
+
+SB-13
+
+No
+Turn the belt warning ON with unit
+customization.
+
+Check the ignition
+switch circuit.
+
+• Malfunction of
+the driver’s seat
+belt warning light
+→ Go to step 10.
+• Malfunction of
+the passenger’s
+seat belt warning
+light → Go to step
+16.
+• The buzzer does
+not sound → Go to
+step 6.
+• Malfunction of
+the driver’s seat
+belt warning light
+→ Go to step 6.
+• Malfunction of
+the passenger’s
+seat belt warning
+light → Go to step
+12.
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Seat Belt Warning System
+SEAT BELT SYSTEM
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Step
+Check
+Yes
+CHECK FUNCTION.
+Do the driver’s warning light
+Seat belt warning
+1) Wait until the buzzer stops sounding in step and passenger’s warning light system is normal.
+3. (for approximately six seconds after starting blink and the buzzer sound
+sounding)
+while blinking?
+2) Start the engine, and set the vehicle speed
+at 15 km/h (9 MPH) or more.
+3) Check the seat belt warning lights of the
+driver’s and the passenger’s, and if the warning
+buzzer sounds.
+CHECK CURRENT DATA.
+Does the seat belt SW display Go to step 10.
+1) Select the “current data display” and read turn ON ←→ OFF according to
+the data of the seat belt switch of the driver’s. the operation?
+2) Connect and disconnect the seat belt
+buckle.
+CHECK HARNESS.
+Is the harness normal?
+Go to step 8.
+1) Disconnect the negative terminal from the
+battery, and wait for 60 seconds or more.
+2) Disconnect the connector of body integrated unit and the seat belt buckle switch.
+3) Check for short circuit to battery, open circuit and short circuit to ground between the
+body integrated unit and the seat belt buckle
+switch LH.
+Connector & terminal
+(B281) No. 16 — (R108) No. 3:
+CHECK HARNESS.
+Is the resistance less than 10 Go to step 9.
+Measure the resistance between the seat belt Ω?
+buckle switch LH and chassis ground.
+Connector & terminal
+(R108) No. 1 — Chassis ground:
+CHECK SEAT BELT BUCKLE SWITCH LH. Is the resistance when the belt Replace the body
+Measure the resistance between the connector is fastened 1 MΩ or more, and integrated unit.
+terminals of the driver’s seat belt switch when less than 10 Ω when the belt is <Ref. to SL-44,
+the driver’s seat belt is fastened and detached. detached?
+REMOVAL, Body
+Connector & terminal
+Integrated Unit.>
+(R108) No. 1 — (R108) No. 3:
+
+10
+
+CHECK DTC.
+Read the DTC using Subaru Select Monitor.
+
+11
+
+CHECK COMBINATION METER.
+Perform the self-diagnosis of combination
+meter. <Ref. to IDI-5, SELF-DIAGNOSIS,
+INSPECTION, Combination Meter System.>
+
+12
+
+CHECK CURRENT DATA.
+1) Sit in the passenger’s seat.
+2) Select “Current Data Display” and display
+the data of “P seat belt SW input”.
+3) Fasten and detach the passenger’s side
+seat belt buckle, and read the data of the seat
+belt switch. <Ref. to LAN(diag)-20, OPERATION, Read Current Data.>
+
+Is any CAN-related body system DTC detected?
+
+No
+Go to step 19.
+
+Go to step 7.
+
+Repair or replace
+the harness.
+
+Repair or replace
+the harness.
+
+Replace the inner
+belt assembly LH.
+<Ref. to SB-17,
+INNER SEAT BELT
+ASSEMBLY,
+REMOVAL, Front
+Seat Belt.>
+Go to step 11.
+
+Check the CAN
+system according
+to the DTC.
+Replace the body Replace the comAt the start of combination
+integrated unit or bination meter.
+meter self diagnosis, did the
+buzzer sound and the seat belt the combination
+<Ref. to IDI-22,
+warning light illuminate?
+meter. Or replace REMOVAL, Comboth. It may be due bination Meter.>
+to the transmission failure of the
+body integrated
+unit or the reception failure of the
+combination meter.
+Does the seat belt switch dis- Go to step 16.
+Go to step 13.
+play turn ON ←→ OFF according to the operation of the seat
+belt buckle?
+
+SB-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Seat Belt Warning System
+SEAT BELT SYSTEM
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+Step
+Check
+Yes
+CHECK AIRBAG SYSTEM AND OCCUPANT Is there any problem on the
+Go to step 14.
+DETECTION SYSTEM.
+inspection result?
+Perform the check in accordance with the diagnostic procedure DTC 27 of the airbag system.
+<Ref. to AB(diag)-77, DTC 27 ODS COMMUNICATION ERROR, Diagnostic Chart with Trouble
+Code.>
+CHECK BUCKLE SWITCH RH.
+Is there any problem on the
+Go to step 15.
+Perform the check in accordance with the diag- inspection result?
+nostic procedure DTC 37 of the occupant
+detection system. <Ref. to OD(diag)-27, DTC
+37 BUCKLE SWITCH RH FAILURE, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+CHECK AIRBAG CONTROL MODULE AND Is there any problem on the
+Replace the body
+BODY INTEGRATED UNIT.
+inspection result?
+integrated unit.
+Check the airbag control module, occupant
+<Ref. to SL-44,
+detection sensor and seat belt buckle switch
+REMOVAL, Body
+RH.
+Integrated Unit.>
+Perform the check in accordance with the diagnostic procedure DTC 39 of the airbag system.
+<Ref. to AB(diag)-80, DTC 39 SEAT BELT
+WARNING FAILURE, Diagnostic Chart with
+Trouble Code.>
+CHECK HARNESS.
+Is the voltage 10 V or more?
+Go to step 17.
+1) Disconnect the clock connector.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between the ignition
+power supply and the clock.
+Connector & terminal
+(i59) No. 8 (+) — Chassis ground (–):
+CHECK HARNESS.
+Is the harness normal?
+Go to step 18.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector of body integrated unit.
+3) Check for battery short and open circuits,
+and short to ground between the body integrated unit and clock.
+Connector & terminal
+(i84) No. 25 — (i59) No. 2:
+CHECK CLOCK.
+Replace the body
+Does passenger’s seat belt
+1) Connect the clock connector.
+warning light in the clock illumi- integrated unit.
+2) Turn the ignition switch to ON.
+nate?
+<Ref. to SL-44,
+3) Use an appropriate wiring harness to create
+REMOVAL, Body
+a short between the body integrated unit and
+Integrated Unit.>
+clock.
+Connector & terminal
+(i84) No. 25 — Chassis ground:
+(i59) No. 2 — Chassis ground:
+CHECK DTC.
+Is a DTC detected?
+Perform a check
+Read the DTCs for all systems using the Subaccording to the
+aru Select Monitor.
+DTC.
+
+SB-15
+
+No
+Repair or replace
+the harness.
+
+Repair or replace
+the harness.
+
+Repair or replace
+the harness.
+
+Repair or replace
+the harness.
+
+Repair or replace
+the harness.
+
+Replace the clock.
+<Ref. to IDI-28,
+REMOVAL,
+Clock.>
+
+Go to step 20.
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Seat Belt Warning System
+SEAT BELT SYSTEM
+
+20
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Does the data display the wheel Go to step 11.
+Select “Current Data Display” and read the data speed data correctly?
+of the “Front Wheel Speed”. <Ref. to LAN(diag)20, OPERATION, Read Current Data.>
+
+SB-16
+
+No
+Check the following items.
+• LAN system
+<Ref. to
+LAN(diag)-63,
+DTC U1223 CANHS VDC/ABS NORECEIVE DATA,
+Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+• VDC
+<Ref. to
+VDC(diag)-2,
+Basic Diagnostic
+Procedure.>
+

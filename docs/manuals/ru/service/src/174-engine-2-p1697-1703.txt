@@ -1,0 +1,428 @@
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Exhaust Pipe
+EXHAUST
+
+3. Center Exhaust Pipe
+
+8) Remove the bolts which hold the upper side of
+the turbocharger lower cover.
+
+A: REMOVAL
+CAUTION:
+Vehicle components are extremely hot after
+driving. Be wary of receiving burns from heated
+parts.
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+EX-02762
+
+9) Remove the upper side bolts and nuts that hold
+the center exhaust pipe on the turbocharger, and
+remove the turbocharger cover stay (A).
+
+IN-00203
+
+3) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+4) Lift up the vehicle.
+5) Remove the bolts which secure the lower side of
+the turbocharger lower cover.
+
+(A)
+
+EX-02338
+
+10) Lift up the vehicle.
+11) Remove the lower side nuts (two places) that
+hold the center exhaust pipe on the turbocharger.
+
+EX-02255
+
+6) Lower the vehicle.
+7) Remove the turbocharger upper cover.
+EX-02339
+
+12) Disconnect the connector from the rear oxygen
+sensor, and remove the clip (A) holding the rear oxygen sensor harness.
+
+EX-02662
+
+(A)
+
+FU-04625
+
+EX(H4DOTC)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Exhaust Pipe
+EXHAUST
+
+13) Remove the rear exhaust pipe from center exhaust pipe.
+
+4) Install the center exhaust pipe along with the turbocharger cover stay (A) to the turbocharger.
+NOTE:
+Use a new gasket.
+Tightening torque:
+42.5 N·m (4.3 kgf-m, 31.3 ft-lb)
+
+EX-02229
+
+14) Remove the bolt which holds center exhaust
+pipe to transmission.
+EX-02339
+
+(A)
+
+EX-02182
+
+15) Remove the bolt which holds center exhaust
+pipe to hanger bracket, and remove the center exhaust pipe.
+CAUTION:
+Be careful not to drop the center exhaust pipe.
+
+EX-02338
+
+5) Install the rear exhaust pipe to center exhaust
+pipe.
+NOTE:
+Use a new gasket.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+EX-02767
+
+16) Remove the turbocharger lower cover.
+
+B: INSTALLATION
+1) Set the turbocharger lower cover, and temporarily tighten the bolts that hold the lower side of the
+turbocharger lower cover.
+2) Install the center exhaust pipe and temporarily
+tighten the bolt which holds center exhaust pipe to
+hanger bracket.
+3) Temporarily tighten the bolt which holds the center exhaust pipe to the transmission.
+
+EX(H4DOTC)-8
+
+EX-02229
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Exhaust Pipe
+EXHAUST
+
+6) Connect the connector to the rear oxygen sensor, and hold the rear oxygen sensor harness with
+the clip (A).
+
+10) Attach the bolt which holds the upper side of
+the turbocharger lower cover.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+(A)
+
+FU-04625
+
+7) Tighten the bolt which holds center exhaust pipe
+to transmission.
+Tightening torque:
+30 N·m (3.1 kgf-m, 22.1 ft-lb)
+
+EX-02762
+
+11) Attach the turbocharger upper cover.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+EX-02182
+
+8) Tighten the bolts which secure the center exhaust pipe to the hanger bracket.
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+
+EX-02662
+
+12) Lift up the vehicle.
+13) Tighten the bolts that secure the lower side of
+the turbocharger lower cover.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+EX-02767
+
+9) Lower the vehicle.
+
+EX-02255
+
+14) Lower the vehicle.
+15) Install the intercooler. <Ref. to IN(H4DOTC)14, INSTALLATION, Intercooler.>
+
+EX(H4DOTC)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Exhaust Pipe
+EXHAUST
+
+D: ASSEMBLY
+
+16) Connect the battery ground terminal.
+
+1) Assemble the center exhaust pipe (rear) to the
+center exhaust pipe (front).
+NOTE:
+Use a new gasket.
+Tightening torque:
+42.5 N·m (4.3 kgf-m, 31.3 ft-lb)
+
+IN-00203
+
+17) Install the collector cover.
+
+(B)
+
+(A)
+
+C: DISASSEMBLY
+1) Remove the rear oxygen sensor from the center
+exhaust pipe (rear). <Ref. to FU(H4DOTC)-55, REMOVAL, Rear Oxygen Sensor.>
+2) Remove the center exhaust pipe upper cover.
+3) Remove the center exhaust pipe (rear) from the
+center exhaust pipe (front).
+
+(A) Center exhaust pipe (Front)
+(B) Center exhaust pipe (Rear)
+(C) Gasket
+
+Tightening torque:
+13 N·m (1.3 kgf-m, 9.6 ft-lb)
+3) Install the rear oxygen sensor to the center exhaust pipe (rear). <Ref. to FU(H4DOTC)-55, INSTALLATION, Rear Oxygen Sensor.>
+
+(C)
+
+EX-02741
+
+(A) Center exhaust pipe (Front)
+(B) Center exhaust pipe (Rear)
+(C) Gasket
+
+EX-02742
+
+2) Install the center exhaust pipe upper cover.
+
+(B)
+
+(A)
+
+(C)
+
+E: INSPECTION
+1) Check the connections and welds for exhaust
+leaks.
+2) Make sure there are no holes or rusting.
+
+EX(H4DOTC)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Joint Pipe
+EXHAUST
+
+4. Joint Pipe
+
+10) Take off the joint pipe in the upward direction.
+
+A: REMOVAL
+
+B: INSTALLATION
+
+CAUTION:
+Vehicle components are extremely hot after
+driving. Be wary of receiving burns from heated
+parts.
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+Tightening torque:
+42.5 N·m (4.3 kgf-m, 31.3 ft-lb)
+
+EX-00018
+IN-00203
+
+3) Lift up the vehicle.
+4) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+5) Remove the front oxygen (A/F) sensor. <Ref. to
+FU(H4DOTC)-53, REMOVAL, Front Oxygen (A/F)
+Sensor.>
+6) Remove the exhaust manifold RH lower cover.
+
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+EX-02340
+
+C: INSPECTION
+
+EX-02340
+
+1) Check the connections and welds for exhaust
+leaks.
+2) Make sure there are no holes or rusting.
+
+7) Remove the bolts and nuts which hold exhaust
+manifold RH onto joint pipe.
+
+EX-00018
+
+8) Remove the center exhaust pipe. <Ref. to
+EX(H4DOTC)-7, REMOVAL, Center Exhaust
+Pipe.>
+9) Remove
+the
+turbocharger.
+<Ref.
+to
+IN(H4DOTC)-15, REMOVAL, Turbocharger.>
+
+EX(H4DOTC)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Exhaust Pipe
+EXHAUST
+
+5. Rear Exhaust Pipe
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Apply a coat of spray type lubricant to the mating
+area of cushion rubber.
+2) Install the rear exhaust pipe to cushion rubber.
+
+CAUTION:
+Vehicle components are extremely hot after
+driving. Be wary of receiving burns from heated
+parts.
+1) Lift up the vehicle.
+2) Remove the center exhaust pipe from rear exhaust pipe.
+
+NOTE:
+After assembling, degrease the lubricant which
+was applied to the cushion rubber while removing/
+installing.
+
+EX-02795
+EX-02229
+
+3) Remove the muffler from rear exhaust pipe.
+CAUTION:
+Be careful not to drop the rear exhaust pipe.
+
+3) Install the rear exhaust pipe to the muffler.
+NOTE:
+Use a new gasket and self-locking nut.
+Tightening torque:
+48 N·m (4.9 kgf-m, 35.4 ft-lb)
+
+EX-02261
+
+4) Apply a coat of spray type lubricant to the mating
+area of cushion rubber.
+5) Remove the rear exhaust pipe from the cushion
+rubber.
+CAUTION:
+Be careful not to let the muffler contact the rear
+bumper.
+
+EX-02261
+
+4) Install the center exhaust pipe to rear exhaust
+pipe.
+NOTE:
+Use a new gasket.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+EX-02795
+
+EX-02229
+
+5) Lower the vehicle.
+
+EX(H4DOTC)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Exhaust Pipe
+EXHAUST
+
+C: INSPECTION
+1) Check the connections and welds for exhaust
+leaks.
+2) Make sure there are no holes or rusting.
+3) Check the cushion rubber for wear or crack.
+
+EX(H4DOTC)-13
+

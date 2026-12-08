@@ -1,0 +1,244 @@
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+20.General Diagnostic Table
+A: INSPECTION
+1. MANUAL TRANSMISSION
+Symptoms
+1. Gears are difficult to intermesh.
+NOTE:
+The cause for difficulty in shifting gears
+can be classified into two types: One is a
+defective gear shift system and the other
+is defective transmission. However, if the
+operation is heavy and engagement of the
+gears is difficult, a defective clutch disengagement may also be responsible.
+Check whether the clutch is correctly
+functioning, before checking the gear shift
+system and transmission.
+2. Gear slip-out
+• Gear slips out when coasting on rough
+road.
+• Gear slips out during acceleration.
+
+3. Noise emitted from transmission
+NOTE:
+If a noise is heard when the vehicle is
+parked with its engine idling and if a noise
+ceases when the clutch is disengaged, it
+may be considered that the noise is coming from the transmission.
+
+Possible cause
+(a) Worn, damaged or burred chamfer at
+internal spline of the sleeve and reverse
+driven gear
+(b) Worn, damaged or burred chamfer of
+gear spline
+(c) Worn or scratched bushings
+(d) Incorrect contact or wear between
+synchronizer ring and gear cone
+
+(a) Defective pitching stopper adjustment
+(b) Loose engine mounting bolts
+(c) Worn fork shifter or broken shifter fork
+rail spring
+(d) Worn or damaged ball bearing
+(e) Excessive clearance between splines
+of synchronizer hub and synchronizer
+sleeve
+(f) Worn tooth step of synchronizer hub
+(caused by slip-out of 3rd gear)
+(g) Worn 1st driven gear and driven shaft
+(h) Worn 2nd driven gear and bushing
+(i) Worn 3rd drive gear and needle bearing
+(j) Worn 4th drive gear and needle bearing
+(k) Worn reverse idler gear and bushing
+(a) Insufficient or improper lubrication
+(b) Worn or damaged gears and bearings
+NOTE:
+If the trouble is only wear of the gear teeth
+surfaces, only a high whirring noise will
+occur at high speeds, but if any part is broken, rhythmical clicking sounds will be
+heard even at low speeds.
+
+5MT-84
+
+Corrective action
+Replace.
+
+Replace.
+Replace.
+Repair or replace.
+
+Replace.
+Tighten or replace.
+Replace.
+Replace.
+Replace.
+
+Replace.
+Replace.
+Replace.
+Replace.
+Replace.
+Replace.
+Add recommended oil or replace the oil.
+Replace.
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+2. DIFFERENTIAL
+Symptoms
+1. Broken differential (case, gear, bearing, etc.)
+NOTE:
+Noise will occur, and eventually the differential will not be able to operate due to
+broken pieces obstructing the gear revolution.
+
+2. Differential and hypoid gear noises
+Troubles of the differential and hypoid
+gear always appear as noise problems.
+Therefore noise is the first indication of
+trouble. However, noises from the engine,
+muffler, tire, exhaust gas, bearing, body,
+etc. are easily mistaken for the differential
+noise. Pay special attention to the hypoid
+gear noise because it is easily confused
+with other gear noises. There are the following four kinds of noises.
+• Gear noise when driving:
+If noise increases as the vehicle speed
+increases, it may be due to insufficient
+gear oil, incorrect gear engagement,
+damaged gears, etc.
+• Gear noise when coasting:
+Damaged gears due to misadjusted bearings and incorrect shim adjustment.
+• Bearing noise when driving or coasting:
+Cracked, broken or damaged bearings
+• Noise mainly when turning:
+Noise from differential side gear, differential pinion or differential pinion shaft, etc.
+
+Possible cause
+(a) Insufficient or improper oil
+
+(b) Use of vehicle under severe conditions such as excessive load or improper
+use of the clutch
+(c) Improper adjustment of taper roller
+bearing
+(d) Improper adjustment of the drive pinion and the hypoid driven gear
+(e) Excessive backlash of a vehicle under
+severe operating conditions due to worn
+differential side gear, washer or differential pinion.
+(f) Loose hypoid driven gear tightening
+bolts
+(a) Insufficient oil
+(b) Improper adjustment of hypoid driven
+gear and drive pinion
+(c) Worn teeth of hypoid driven gear and
+drive pinion
+(d) Loose roller bearing
+
+(e) Distorted hypoid driven gear or differential case
+(f) Worn washer and differential pinion
+shaft
+
+5MT-85
+
+Corrective action
+Disassemble the differential and replace
+broken components. At the same time
+check other components for any trouble,
+and replace if necessary.
+Readjust the preload and backlash of the
+bearing, and the contact surface of gear.
+Adjust.
+Adjust.
+Add recommended oil to the specified
+level. Do not use vehicle under severe
+operating conditions.
+Tighten.
+Add recommended oil to the specified
+level.
+Check the tooth contact.
+Replace as a set.
+Readjust the bearing preload.
+Readjust the backlash of the hypoid
+driven gear to drive pinion, and check the
+tooth contact.
+Replace.
+Replace.
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+5MT-86
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+CLUTCH SYSTEM
+
+CL
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
+Page
+General Description ...................................................................................2
+Clutch Disc and Cover .............................................................................10
+Flywheel ...................................................................................................12
+Release Bearing and Lever ......................................................................13
+Operating Cylinder ...................................................................................15
+Master Cylinder ........................................................................................17
+Clutch Pipe and Hose ..............................................................................19
+Clutch Fluid ..............................................................................................20
+Clutch Fluid Air Bleeding ..........................................................................21
+Clutch Pedal .............................................................................................22
+Clutch Switch ...........................................................................................26
+General Diagnostic Table .........................................................................29
+

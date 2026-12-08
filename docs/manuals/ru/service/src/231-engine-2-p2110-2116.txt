@@ -1,0 +1,995 @@
+12FO_US.book
+
+332 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND AC- Is the resistance less than 1 Ω? Go to step 2.
+CELERATOR PEDAL POSITION SENSOR
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+accelerator pedal position sensor.
+3) Measure the resistance of harness between
+ECM and accelerator pedal position sensor
+connector.
+Connector & terminal
+(B135) No. 23 — (B315) No. 6:
+(B135) No. 29 — (B315) No. 5:
+CHECK HARNESS BETWEEN ECM AND AC- Is the resistance less than 5 Ω? Go to step 3.
+CELERATOR PEDAL POSITION SENSOR
+CONNECTOR.
+1) Connect the connector to ECM.
+2) Measure the resistance between accelerator pedal position sensor connector and chassis
+ground.
+Connector & terminal
+(B315) No. 5 — Chassis ground:
+
+CHECK HARNESS BETWEEN ECM AND AC- Is the voltage 5 V or more?
+CELERATOR PEDAL POSITION SENSOR
+CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between accelerator
+pedal position sensor connector and chassis
+ground.
+Connector & terminal
+(B315) No. 6 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN ECM AND AC- Is the resistance 1 MΩ or
+CELERATOR PEDAL POSITION SENSOR
+more?
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM connectors.
+Connector & terminal
+(B135) No. 21 — (B135) No. 23:
+
+EN(H4DOTC)(diag)-332
+
+Repair the short
+circuit to power
+supply in the harness between the
+ECM and accelerator pedal position
+sensor connector.
+
+No
+Repair the open
+circuit in harness
+between ECM and
+accelerator pedal
+position sensor
+connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 4.
+
+Repair the poor
+Repair the short
+contact of acceler- circuit to power
+ator pedal position supply in the harsensor connector. ness between the
+Replace the accel- ECM and acceleraerator pedal if
+tor pedal position
+defective. <Ref. to sensor connector.
+SP(H4DO)-4,
+Accelerator
+Pedal.>
+
+12FO_US.book
+
+333 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EI: DTC P2127 THROTTLE/PEDAL POSITION SENSOR/SWITCH “E” CIRCUIT
+LOW INPUT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-242, DTC P2127 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “E” CIRCUIT LOW INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+B315
+
+1 2 3 4 5 6
+
+ACCELERATOR PEDAL
+POSITION SENSOR
+
+2
+
+3
+
+1
+
+5
+
+6
+
+4
+
+B83
+B122
+
+B315
+
+1 2 3 4
+5 6 7 8
+
+B21
+
+*
+*
+B83
+
+B30
+
+B31
+
+B22
+
+B29
+
+B23
+
+B21
+
+*
+*
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+A: B134
+A:
+
+B134
+
+B: B135
+ECM
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+C: B136
+
+A6
+
+A3
+
+D1
+
+A4
+
+B: B135
+
+B21
+
+C: B136
+
+E2
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+36
+
+35
+
+34
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+40
+
+D3
+
+D: B137
+C4
+
+B122
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+D: B137
+
+E
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+EN-08903
+
+EN(H4DOTC)(diag)-333
+
+12FO_US.book
+
+334 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND AC- Is the resistance 1 MΩ or
+CELERATOR PEDAL POSITION SENSOR
+more?
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+accelerator pedal position sensor.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B135) No. 22 — Chassis ground:
+(B135) No. 31 — Chassis ground:
+CHECK SHORT CIRCUIT INSIDE THE ECM. Is the resistance 1 MΩ or
+1) Connect the connector to ECM.
+more?
+2) Measure the resistance between accelerator pedal position sensor connector and chassis
+ground.
+Connector & terminal
+(B315) No. 3 — Chassis ground:
+
+EN(H4DOTC)(diag)-334
+
+Yes
+Go to step 2.
+
+No
+Repair the short
+circuit to ground in
+harness between
+ECM and accelerator pedal position
+sensor connector.
+
+Replace the accel- Repair the short
+erator pedal. <Ref. circuit to ground in
+to SP(H4DO)-4,
+harness between
+ECM and acceleraAccelerator
+Pedal.>
+tor pedal position
+sensor connector.
+Replace the ECM if
+defective. <Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+
+12FO_US.book
+
+335 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EJ:DTC P2128 THROTTLE/PEDAL POSITION SENSOR/SWITCH “E” CIRCUIT
+HIGH INPUT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-244, DTC P2128 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “E” CIRCUIT HIGH INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+B315
+
+1 2 3 4 5 6
+
+ACCELERATOR PEDAL
+POSITION SENSOR
+
+2
+
+3
+
+1
+
+5
+
+6
+
+4
+
+B83
+B122
+
+B315
+
+1 2 3 4
+5 6 7 8
+
+B21
+
+*
+*
+B83
+
+B30
+
+B31
+
+B22
+
+B29
+
+B23
+
+B21
+
+*
+*
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+A: B134
+A:
+
+B134
+
+B: B135
+ECM
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+C: B136
+
+A6
+
+A3
+
+D1
+
+A4
+
+B: B135
+
+B21
+
+C: B136
+
+E2
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+36
+
+35
+
+34
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+40
+
+D3
+
+D: B137
+C4
+
+B122
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+D: B137
+
+E
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+EN-08903
+
+EN(H4DOTC)(diag)-335
+
+12FO_US.book
+
+336 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND AC- Is the resistance less than 1 Ω? Go to step 2.
+CELERATOR PEDAL POSITION SENSOR
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+accelerator pedal position sensor.
+3) Measure the resistance of harness between
+ECM and accelerator pedal position sensor
+connector.
+Connector & terminal
+(B135) No. 31 — (B315) No. 3:
+(B135) No. 30 — (B315) No. 2:
+
+2
+
+CHECK HARNESS BETWEEN ECM AND AC- Is the resistance less than 1 Ω? Go to step 3.
+CELERATOR PEDAL POSITION SENSOR
+CONNECTOR.
+1) Connect the connector to ECM.
+2) Measure the resistance between accelerator pedal position sensor connector and chassis
+ground.
+Connector & terminal
+(B315) No. 2 — Chassis ground:
+
+3
+
+CHECK HARNESS BETWEEN ECM AND AC- Is the voltage 5 V or more?
+CELERATOR PEDAL POSITION SENSOR
+CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between accelerator
+pedal position sensor connector and chassis
+ground.
+Connector & terminal
+(B315) No. 3 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN ECM AND AC- Is the resistance 1 MΩ or
+CELERATOR PEDAL POSITION SENSOR
+more?
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM connectors.
+Connector & terminal
+(B135) No. 22 — (B135) No. 31:
+
+4
+
+EN(H4DOTC)(diag)-336
+
+Repair the short
+circuit to power
+supply in the harness between the
+ECM and accelerator pedal position
+sensor connector.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and accelerator pedal position
+sensor connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 4.
+
+Repair the poor
+Repair the short
+contact of acceler- circuit to power
+ator pedal position supply in the harsensor connector. ness between the
+Replace the accel- ECM and acceleraerator pedal if
+tor pedal position
+defective. <Ref. to sensor connector.
+SP(H4DO)-4,
+Accelerator
+Pedal.>
+
+12FO_US.book
+
+337 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EK:DTC P2135 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A”/“B” VOLTAGE CORRELATION
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-246, DTC P2135 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “A”/“B” VOLTAGE CORRELATION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+BATTERY
+SBF-7
+ELECTRONIC THROTTLE
+CONTROL RELAY
+
+FUSE
+B220 (RELAY BLOCK)
+
+B220
+
+15A
+
+29
+31
+32
+30
+
+22
+
+21
+
+4
+
+3
+
+MAIN RELAY
+
+B17
+
+B7
+
+B220
+
+E
+
+ECM
+D: B137
+
+A28
+
+D3
+A4
+D1
+A3
+A6
+
+C4
+
+C: B136
+
+A18
+
+B: B135
+
+A19
+A1
+A2
+A29
+
+A: B134
+
+25
+
+24
+
+40
+34
+35
+36
+
+28
+39
+38
+6
+
+B122
+
+*
+*
+
+B21
+E2
+
+6
+
+4
+
+5
+1
+2
+3
+
+* : TERMINAL No. OPTIONAL ARRANGEMENT
+E
+ELECTRONIC THROTTLE
+CONTROL
+
+E
+
+E57
+
+E57
+
+B122
+
+1 2 3 4 5 6
+
+1 2 3 4
+5 6 7 8
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+B135
+
+B21
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+B:
+
+C:
+
+B220
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B136
+
+1
+2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D:
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B137
+
+1 2 3 4
+5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+EN-08727
+
+EN(H4DOTC)(diag)-337
+
+12FO_US.book
+
+338 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+electronic throttle control.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 19 — Chassis ground:
+(B134) No. 18 — Chassis ground:
+(B134) No. 18 — (B136) No. 4:
+(B134) No. 28 — Chassis ground:
+CHECK SHORT CIRCUIT INSIDE THE ECM. Is the resistance 1 MΩ or
+1) Connect the connector to ECM.
+more?
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 6 — Engine ground:
+(E57) No. 4 — Engine ground:
+
+Yes
+Go to step 2.
+
+No
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+
+Go to step 3.
+
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+Replace the ECM if
+defective. <Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and electronic throttle control
+connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 6.
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 4.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Disconnect the connector from ECM.
+2) Measure the resistance of harness between
+ECM and electronic throttle control connector.
+Connector & terminal
+(B134) No. 18 — (E57) No. 6:
+(B134) No. 28 — (E57) No. 4:
+(B134) No. 29 — (E57) No. 3:
+
+4
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 5 Ω? Go to step 5.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Connect the connector to ECM.
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 3 — Engine ground:
+
+5
+
+CHECK HARNESS BETWEEN ECM AND
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 6 (+) — Engine ground (–):
+(E57) No. 4 (+) — Engine ground (–):
+
+Is the voltage 5 V or more?
+
+EN(H4DOTC)(diag)-338
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+

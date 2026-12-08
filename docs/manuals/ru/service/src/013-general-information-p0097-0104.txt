@@ -1,0 +1,347 @@
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+PERIODIC MAINTENANCE SERVICES
+
+7. Timing Belt
+A: REPLACEMENT
+1. TURBO MODEL
+1) Remove the radiator fan and air conditioner fan.
+<Ref. to CO(H4DOTC)-25, REMOVAL, Radiator
+Main Fan and Fan Motor.> <Ref. to CO(H4DOTC)27, REMOVAL, Radiator Sub Fan and Fan Motor.>
+2) Protect the radiator with cardboard and blanket.
+3) Remove the V-belts. <Ref. to ME(H4DOTC)-39,
+REMOVAL, V-belt.>
+4) Remove the A/C compressor V-belt tensioner.
+5) Remove the pulley bolt. Using the ST, lock the
+crankshaft.
+ST 499977400
+CRANK PULLEY WRENCH
+
+ME-03175
+
+12) Remove the belt idler.
+
+PM-00095
+
+13) Remove the timing belt.
+14) Remove the automatic belt tension adjuster assembly.
+
+ST
+PM-00093
+
+6) Remove the crank pulley.
+7) Remove the A/C compressor V-belt tensioner.
+8) Remove the belt cover (LH).
+9) Remove the belt cover (RH).
+10) Remove the front belt cover.
+11) Turn the crankshaft and align the alignment
+marks on crankshaft, and left and right cam sprockets with notches of belt cover and cylinder block.
+Use the ST to turn crankshaft.
+ST 499987500
+CRANKSHAFT SOCKET
+
+PM-00096
+
+15) Install in the reverse order of removal. <Ref. to
+ME(H4DOTC)-51, INSTALLATION, Timing Belt.>
+CAUTION:
+When installing the timing belt, be sure to align
+all alignment marks on the belt with corresponding marks on the sprockets. If incorrectly
+installed, interference between pistons and
+valves may occur.
+
+ME-00070
+
+PM-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+PERIODIC MAINTENANCE SERVICES
+
+B: INSPECTION
+
+(5) Check that the single line mark (D) on the
+exhaust cam sprocket (LH side) and notch (E)
+on the timing belt cover are aligned.
+
+1. TURBO MODEL (CHECK TIMING BELT
+POSITION)
+
+(B)
+
+1) Remove the timing belt cover (LH) and (RH).
+2) Turn the crank pulley and align single line mark
+(A) on the intake cam sprocket (RH) with notch (B)
+on timing belt cover and check the following.
+(1) Make sure double lines (C) on intake and
+exhaust cam sprocket (RH side) are aligned.
+(2) Make sure single line (D) on exhaust cam
+sprocket (RH side) is aligned to timing belt cover notch (E).
+
+(A)
+
+(B)
+(C)
+
+(E)
+(A)
+
+(D)
+
+PM-00534
+
+3) When cam sprocket position is offset, check for
+any defect, and repair or replace as required.
+
+(C)
+
+2. TURBO MODEL (OTHER INSPECTIONS)
+(E)
+
+(D)
+PM-00533
+
+(3) Make sure single line (A) on intake cam
+sprocket (LH side) is aligned to timing belt cover
+notch (B).
+(4) Make sure double lines (C) on intake and
+exhaust cam sprocket (LH side) are aligned.
+
+1) Remove the timing belt cover (LH).
+2) While cranking engine at least four rotations,
+check the timing belt back surface for cracks or
+damage. Replace any faulty timing belt with a new
+part as needed.
+3) If the surface of timing belt (surface indicated by
+the arrow in the figure) is worn abnormally (scuffing
+and coming out of core) or damaged, inspect the
+idlers, tensioner, water pump pulley and cam
+sprocket and check the idler alignment for squareness. Replace any worn timing belt with a new part.
+
+PM-00343
+
+4) Install the timing belt cover (LH).
+
+PM-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Line
+PERIODIC MAINTENANCE SERVICES
+
+8. Fuel Line
+A: INSPECTION
+For fuel line, check pipes, areas near pipes, and
+engine compartment piping for rust, hose damage,
+loose band, etc. If faulty parts are found, repair or
+replace them.
+• Non-turbo model
+<Ref. to FU(H4DO)-158, Fuel Delivery and Evaporation Lines.>
+• Turbo model
+<Ref. to FU(H4DOTC)-88, Fuel Delivery, Return
+and Evaporation Lines.>
+
+PM-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+PERIODIC MAINTENANCE SERVICES
+
+9. Fuel Filter
+A: REPLACEMENT
+For fuel filter replacement procedure, refer to “FU”
+section.
+• Non-turbo model
+<Ref. to FU(H4DO)-152, Fuel Filter.>
+• Turbo model
+<Ref. to FU(H4DOTC)-82, Fuel Filter.>
+
+B: INSPECTION
+If the filter is clogged, or if the replacement interval
+has been reached, replace it.
+
+PM-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Cleaner Element
+PERIODIC MAINTENANCE SERVICES
+
+10.Air Cleaner Element
+A: REPLACEMENT
+1. NON-TURBO MODEL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Disconnect the connector (A) from the mass air flow and intake air temperature sensor, and remove the
+clip (B).
+
+(A)
+
+(B)
+
+IN-02974
+
+3) Loosen the clamp (A) which connects the air cleaner case to intake boot.
+
+PM-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Cleaner Element
+PERIODIC MAINTENANCE SERVICES
+
+4) Remove the clips (B) securing the upper side of the air cleaner case.
+
+(A)
+(B)
+
+IN-02975
+
+5) Remove the air cleaner case (rear) and air cleaner element.
+
+IN-02976
+
+PM-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Cleaner Element
+PERIODIC MAINTENANCE SERVICES
+
+6) Install in the reverse order of removal.
+CAUTION:
+Be sure to use SUBARU genuine air cleaner element depending on the engine type when replacing
+the air cleaner elements. Using other air cleaner element may affect the engine performance.
+NOTE:
+• Check that there are no foreign objects in the air cleaner case.
+• When installing the air cleaner case (rear), align the protrusion of the air cleaner case (rear) to the hole on
+the air cleaner case (front) to install.
+
+IN-02981
+
+Tightening torque:
+Clamp (A)
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+(A)
+(B)
+
+IN-02975
+
+PM-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Cleaner Element
+PERIODIC MAINTENANCE SERVICES
+
+2. TURBO MODEL
+
+6) Install in the reverse order of removal.
+
+1) Disconnect the ground cable from battery.
+
+CAUTION:
+Be sure to use SUBARU genuine air cleaner element suitable to the engine type. Using other
+air cleaner element may affect the engine performance.
+
+IN-00203
+
+2) Remove the air intake duct. <Ref. to
+IN(H4DOTC)-10, REMOVAL, Air Intake Duct.>
+3) Disconnect the connector (A) from mass air flow
+and intake air temperature sensor.
+4) Remove the clip (B) from the air cleaner case.
+
+NOTE:
+• Check that there are no foreign objects in the air
+cleaner case.
+• If the protrusion of the air cleaner case (rear) is
+removed when removing the air cleaner element,
+align the protrusion of the air cleaner case (rear) to
+the hole on the air cleaner case (front) to install.
+
+(A)
+IN-02376
+(B)
+
+(B)
+
+IN-02272
+
+5) Open the air cleaner case, and remove the air
+cleaner element.
+
+IN-02255
+
+PM-26
+

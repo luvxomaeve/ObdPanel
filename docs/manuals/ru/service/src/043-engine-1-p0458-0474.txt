@@ -1,0 +1,730 @@
+12FO_US.book
+
+90 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+14.Chain Cover
+A: REMOVAL
+NOTE:
+When replacing a single part, perform the work with the engine assembly installed to body.
+1) When working on the vehicle
+NOTE:
+When working on the vehicle, perform the following steps also.
+(1) Remove the radiator. <Ref. to CO(H4DO)-23, REMOVAL, Radiator.>
+(2) Remove the front exhaust pipe. <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+(3) Remove the bolts which secure the generator cord stay to the chain cover.
+
+ME-05136
+
+(4) Remove the power steering pump.
+1. Remove the V-belts. <Ref. to ME(H4DO)-70, REMOVAL, V-belt.>
+2. Remove the generator. <Ref. to SC(H4DO)-35, REMOVAL, Generator.>
+3. Disconnect the connector from power steering pump switch.
+
+ME-05096
+
+ME(H4DO)-90
+
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+4. Remove the power steering pump from the engine.
+
+ME-05812
+
+5. Place the power steering pump on the right side wheel apron.
+2) Drain the engine oil. <Ref. to LU(H4DO)-11, REPLACEMENT, Engine Oil.>
+3) Remove the water pump pulley. <Ref. to CO(H4DO)-16, WATER PUMP, REMOVAL, Water Pump.>
+4) Remove the crank pulley. <Ref. to ME(H4DO)-78, REMOVAL, Crank Pulley.>
+5) Remove the engine harness stay from the chain cover.
+
+ME-05685
+
+ME(H4DO)-91
+
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+6) Disconnect the connector (A) from the oil control solenoid RH, and the connector (B) from the camshaft
+position sensor RH, and remove the clip (C) and clip (D) which secure the engine harness.
+(C)
+(B)
+
+(A)
+
+(D)
+
+ME-05966
+
+7) Remove the rubber cap from the oil pressure switch.
+
+ME-05491
+
+ME(H4DO)-92
+
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+8) Disconnect the terminal (A) from the oil pressure switch, and connector (B) from the engine oil temperature sensor, and connector (C) from the oil control solenoid LH, and connector (D) from the camshaft position
+sensor LH, and remove the clip (E) and clip (F) which secure the engine harness.
+
+(D)
+
+(C)
+
+(B)
+(F)
+
+(A)
+
+(E)
+
+ME-05143
+
+9) Pull out the oil level gauge (A), and remove the oil level gauge guide (B) and idler pulley (C).
+
+(A)
+
+(C)
+(B)
+
+ME-05144
+
+ME(H4DO)-93
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+10) Remove the chain cover.
+
+ME-05145
+
+11) Remove the O-rings from cylinder head RH, cylinder head LH, cylinder block LH and oil pan upper.
+
+ME-05146
+
+12) Remove the liquid gasket from the chain cover and engine unit.
+
+ME(H4DO)-94
+
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+B: INSTALLATION
+1) Install the O-rings to cylinder head RH, cylinder head LH, cylinder block LH and oil pan upper.
+NOTE:
+• Use new O-rings.
+• Apply a coat of engine oil to the O-rings.
+
+ME-05146
+
+ME(H4DO)-95
+
+12FO_US.book
+
+96 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+2) Apply liquid gasket if there are gaps between cylinder head and cylinder block (A) as shown.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100) or equivalent
+
+(A)
+(A)
+
+ME-05149
+
+ME(H4DO)-96
+
+12FO_US.book
+
+97 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+3) Apply liquid gasket to the chain cover mating surface and center boss (5 places) as shown in the figure.
+NOTE:
+• Before applying liquid gasket, degrease the old liquid gasket seal surface of the engine and chain cover.
+• Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100) or equivalent
+Liquid gasket applying diameter:
+4±0.5 mm (0.1575±0.0197 in)
+(H)
+
+(C)
+(E)
+
+(A)
+
+(B)
+
+(D)
+
+(G)
+(F)
+
+A
+C
+C
+
+A
+
+B
+
+D
+
+B
+
+D
+
+A-A(I)
+B-B (J)
+(M)
+
+C-C (K)
+
+(O)
+
+(N)
+(M)
+
+D-D (L)
+
+(M) (P)
+
+(M)
+(Q)
+ME-05150
+
+(A)
+(B)
+(C)
+
+14.5 mm (0.5709 in)
+17.5 mm (0.6890 in)
+Range A
+
+(G)
+(H)
+(I)
+
+(D)
+
+316.2 mm (12.4488 in)
+
+(J)
+
+(E)
+
+24.5 mm (0.9646 in)
+
+(K)
+
+(F)
+
+18.5 mm (0.7283 in)
+
+(L)
+
+127 mm (5.0000 in)
+Range B
+Liquid gasket applying position of
+mating surfaces of range A
+Liquid gasket applying position of
+center boss (5 places)
+Liquid gasket applying position of
+mating surfaces of range B
+Liquid gasket applying position of
+mating surfaces other than range
+A and range B
+
+ME(H4DO)-97
+
+(M)
+(N)
+(O)
+
+φ4±0.5 mm (0.1575±0.0197 in)
+2 mm (0.0787 in)
+φ12 mm (0.4724 in)
+
+(P)
+
+2.5 mm (0.0984 in)
+
+(Q)
+
+0.5 mm (0.0197 in)
+
+12FO_US.book
+
+98 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+4) Set the chain cover, and tighten the bolts in numerical order as shown in the figure.
+Tightening torque:
+T1: 10 N·m (1.0 kgf-m, 7.4 ft-lb)
+T2: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+(C)
+
+T2
+(D)
+(D)
+
+(25)
+(15)
+(7)
+
+(14)
+(26)
+
+(29)
+(8)
+
+(20)
+(19)
+
+(6)
+
+(30)
+
+T1
+
+(A)
+(5)
+
+(B)
+
+(4)
+
+T2
+
+(3)
+
+T2
+
+(B)
+
+T2
+
+(2)
+(A)
+
+(1)
+
+T1
+
+(D)
+
+T1
+
+(27)
+
+(31)
+(13) (21) (22)
+(23)
+(12)
+
+(16)
+(28)
+
+(17)
+
+(18)
+
+(9)
+(10)
+
+(24)
+
+(32)
+
+(11)
+
+T2
+(C)
+
+T2
+(C)
+ME-05151
+
+(A)
+(B)
+
+M6 × 20
+M6 × 50
+
+(C)
+
+M8 × 25
+
+ME(H4DO)-98
+
+(D)
+
+M8 × 60
+
+12FO_US.book
+
+99 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+5) Install the idler pulley (C) and oil level gauge guide (B), and insert the oil level gauge (A).
+NOTE:
+• Use a new O-ring to the oil level gauge guide.
+• Apply a light coat of engine oil to the O-rings of the oil level gauge guide and the oil level gauge.
+Tightening torque:
+T1: 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+T2: 36 N·m (3.7 kgf-m, 26.6 ft-lb)
+
+(A)
+
+T1
+
+T2
+
+(C)
+(B)
+
+ME-05194
+
+ME(H4DO)-99
+
+12FO_US.book
+
+100 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+6) Connect the terminal (A) to the oil pressure switch, and connector (B) to the engine oil temperature sensor,
+and connector (C) to the oil control solenoid LH, and connector (D) to the camshaft position sensor LH, and
+secure the engine harness with clip (E) and clip (F).
+NOTE:
+The oil pressure switch harness must be positioned toward the left lower side of the vehicle within the range
+of 90°.
+
+(a)
+
+90
+
+ME-05152
+
+(a)
+
+Left side of vehicle
+
+Tightening torque:
+1.5 N·m (0.2 kgf-m, 1.1 ft-lb)
+
+(D)
+
+(C)
+
+(B)
+(F)
+
+(A)
+
+(E)
+
+ME-05143
+
+ME(H4DO)-100
+
+12FO_US.book
+
+101 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+7) Attach the rubber cap to the oil pressure switch.
+
+ME-05491
+
+8) Connect the connector (A) to the oil control solenoid RH, and the connector (B) to the camshaft position
+sensor RH, and secure the engine harness with clip (C) and clip (D).
+(C)
+(B)
+
+(A)
+
+(D)
+
+ME-05966
+
+ME(H4DO)-101
+
+12FO_US.book
+
+102 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+9) Install the engine harness stay to the chain cover.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05685
+
+10) Install the crank pulley. <Ref. to ME(H4DO)-80, INSTALLATION, Crank Pulley.>
+11) Install the water pump pulley. <Ref. to CO(H4DO)-17, WATER PUMP, INSTALLATION, Water Pump.>
+12) Fill engine oil. <Ref. to LU(H4DO)-11, REPLACEMENT, Engine Oil.>
+13) When working on the vehicle
+NOTE:
+When working on the vehicle, perform the following steps also.
+(1) Install the radiator. <Ref. to CO(H4DO)-27, INSTALLATION, Radiator.>
+(2) Install the front exhaust pipe. <Ref. to EX(H4DO)-8, INSTALLATION, Front Exhaust Pipe.>
+(3) Install the generator cord stay to the chain cover.
+NOTE:
+Install the generator cord stay so that the folded end (A) touches at the chain cover boss.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(A)
+
+ME-05153
+
+ME(H4DO)-102
+
+12FO_US.book
+
+103 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+(4) Install the power steering pump.
+1. Set the power steering pump to the engine, and tighten the bolts in numerical order as shown in the figure.
+Tightening torque:
+36 N·m (3.7 kgf-m, 26.6 ft-lb)
+
+(4)
+(3)
+(1)
+
+(2)
+
+ME-05813
+
+2. Connect the connector to the power steering pump switch.
+
+ME-05096
+
+3. Install the generator. <Ref. to SC(H4DO)-40, INSTALLATION, Generator.>
+4. Install the V-belts. <Ref. to ME(H4DO)-73, INSTALLATION, V-belt.>
+
+ME(H4DO)-103
+
+12FO_US.book
+
+104 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+C: DISASSEMBLY
+1) Remove the oil filler cap.
+
+ME-05817
+
+2) Remove the engine oil filter and the oil pump union. <Ref. to LU(H4DO)-27, REMOVAL, Engine Oil Filter.>
+3) Remove the oil pressure switch. <Ref. to LU(H4DO)-22, REMOVAL, Oil Pressure Switch.>
+4) Remove the engine oil temperature sensor. <Ref. to FU(H4DO)-50, REMOVAL, Engine Oil Temperature
+Sensor.>
+5) Remove the oil control solenoid. <Ref. to FU(H4DO)-63, REMOVAL, Oil Control Solenoid.>
+6) Remove the camshaft position sensor. <Ref. to FU(H4DO)-59, REMOVAL, Camshaft Position Sensor.>
+7) Remove the actuator cover from chain cover.
+
+ME-05154
+
+ME(H4DO)-104
+
+12FO_US.book
+
+105 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+8) Remove the sensor cover from chain cover.
+
+ME-05155
+
+D: ASSEMBLY
+1) Install the sensor cover to the chain cover.
+NOTE:
+• Use new O-rings.
+• Apply a coat of engine oil to the O-rings.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05155
+
+ME(H4DO)-105
+
+12FO_US.book
+
+106 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Chain Cover
+MECHANICAL
+
+2) Install the actuator cover to chain cover.
+NOTE:
+• Use new O-rings.
+• Apply a coat of engine oil to the O-rings.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05154
+
+3) Install the camshaft position sensor. <Ref. to FU(H4DO)-60, INSTALLATION, Camshaft Position Sensor.>
+4) Install the oil control solenoid. <Ref. to FU(H4DO)-64, INSTALLATION, Oil Control Solenoid.>
+5) Install the engine oil temperature sensor. <Ref. to FU(H4DO)-50, INSTALLATION, Engine Oil Temperature Sensor.>
+6) Install the oil pressure switch. <Ref. to LU(H4DO)-24, INSTALLATION, Oil Pressure Switch.>
+7) Install the engine oil filter and the oil pump union. <Ref. to LU(H4DO)-28, INSTALLATION, Engine Oil Filter.>
+8) Install the oil filler cap.
+
+ME-05817
+
+E: INSPECTION
+Check that the chain cover does not have deformation, cracks and any other damage.
+
+ME(H4DO)-106
+

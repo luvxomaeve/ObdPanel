@@ -1,0 +1,454 @@
+12FO_US.book
+
+169 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel System Trouble in General
+FUEL INJECTION (FUEL SYSTEMS)
+
+32.Fuel System Trouble in General
+A: INSPECTION
+Trouble
+
+Possible cause
+a. Fuel pump does not operate.
+
+Inspect contact, especially ground, and tighten it
+securely.
+
+Defective terminal contact
+
+Insufficient fuel supply to injector
+
+Trouble in electromagnetic or electronic circuit
+parts
+b. Decline of fuel pump function
+c. Clogged fuel filter
+d. Clogged or bent fuel line pipe, hose or tube
+e. Air is mixed in fuel system.
+
+Leakage or blow out
+of fuel
+
+f. Damaged diaphragm of pressure regulator
+a. Loose connections of fuel line pipe, hose or
+tube
+b. Cracked fuel line pipe, hose or tube
+c. Cracked fuel tank or defective welding part
+d. Clogged or bent fuel line pipe, hose or tube
+
+Gasoline smell
+inside of compartment
+
+Defective fuel gauge
+Noise
+
+Corrective action
+
+a. Loose connections of fuel line pipe, hose or
+tube
+b. Defective gasket of fuel saucer or fuel filler
+pipe assembly
+c. Defective canister
+a. Defective operation of fuel level sensor
+b. Defective operation of combination meter
+a. Large operation noise or vibration of fuel pump
+
+Replace the faulty parts.
+Replace the fuel pump.
+Replace the fuel filter. Clean or replace the fuel tank if
+necessary.
+Clean, correct or replace the fuel line pipe, hose or
+tube.
+Check the fuel line connections, correct or replace the
+defective part.
+Replace the fuel filter assembly.
+Check the fuel line connections, correct or replace the
+defective part.
+Replace the fuel line pipe, hose or tube.
+Replace the fuel tank.
+Clean, correct or replace the fuel line pipe, hose or
+tube.
+Check the fuel line connections, correct or replace the
+defective part.
+Correct or replace the gasket.
+Replace the canister.
+Replace the fuel level sensor.
+Replace the combination meter.
+Replace the fuel pump.
+
+NOTE:
+• When the vehicle is left unattended for an extended period of time, water may accumulate in the fuel tank.
+Fill fuel fully to prevent the problem.
+• In snow-covered areas, mountainous areas, skiing areas, etc. where ambient temperatures drop to 0°C
+(32°F) or less throughout the winter season, use a water removing agent in the fuel system to prevent freezing fuel system and accumulating water.
+• When water is accumulated in fuel filter, fill the water removing agent in the fuel tank.
+• Before using water removing agent, follow the cautions noted on the bottle.
+
+FU(H4DO)-169
+
+12FO_US.book
+
+170 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel System Trouble in General
+FUEL INJECTION (FUEL SYSTEMS)
+
+FU(H4DO)-170
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EMISSION CONTROL (AUX. EMISSION
+CONTROL DEVICES)
+
+EC(H4DO)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+
+Page
+General Description ...................................................................................2
+Front Catalytic Converter ...........................................................................7
+Rear Catalytic Converter ............................................................................8
+Canister ......................................................................................................9
+Purge Control Solenoid Valve ..................................................................21
+EGR Control Valve ...................................................................................26
+EGR Pipe .................................................................................................30
+Fuel Level Sensor ....................................................................................37
+Fuel Sub Level Sensor .............................................................................38
+Drain Filter ................................................................................................39
+Leak Check Valve Assembly ....................................................................40
+Drain Separator ........................................................................................46
+PCV Hose Assembly ................................................................................48
+PCV Valve ................................................................................................50
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+1. General Description
+A: COMPONENT
+1. EGR SYSTEM 1
+T3
+
+T2
+
+(8)
+
+(4)
+(9)
+(1)
+
+(5)
+
+T1
+(2)
+(3)
+
+(8)
+
+T1
+
+(6)
+A
+A
+
+(7)
+
+(10)
+(11)
+(10)
+(7)
+
+EC-02968
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+EGR control valve
+O-ring
+Gasket
+Engine coolant temperature sensor
+Gasket
+Water pipe ASSY
+
+(7)
+(8)
+(9)
+(10)
+
+O-ring
+Clip
+Preheater hose A
+Clip
+
+(11)
+
+Preheater hose B
+
+EC(H4DO)-2
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 18 (1.8, 13.3)
+T3: 22 (2.2, 16.2)
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+2. EGR SYSTEM 2
+
+(5)
+
+A
+
+(3)
+
+(4)
+
+T2
+
+A
+
+T1
+T1
+(1)
+
+T2
+T1
+
+(2)
+
+EC-02765
+
+(1)
+(2)
+
+EGR pipe ASSY
+Gasket
+
+(3)
+
+EGR pipe
+
+(4)
+(5)
+
+Gasket
+Gasket
+
+EC(H4DO)-3
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: <Ref. to EC(H4DO)-34, INSTALLATION, EGR Pipe.>
+T2: <Ref. to EC(H4DO)-34, INSTALLATION, EGR Pipe.>
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+3. PCV SYSTEM 1
+
+T2
+(1)
+
+(3)
+
+(2)
+
+(4)
+
+(4)
+
+T1
+
+(6)
+
+(5)
+(7)
+
+EC-02766
+
+(1)
+(2)
+(3)
+(4)
+
+Blow-by hose stay
+PCV hose ASSY
+Clip
+Clamp
+
+(5)
+(6)
+(7)
+
+PCV connector
+O-ring
+O-ring
+
+EC(H4DO)-4
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 8 (0.8, 5.9)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+4. PCV SYSTEM 2
+
+(1)
+(3)
+
+(4)
+
+(4)
+
+T
+(2)
+
+EC-03012
+
+(1)
+(2)
+
+Vacuum hose
+PCV valve
+
+(3)
+(4)
+
+PCV hose ASSY
+Clip
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 23 (2.3, 17.0)
+
+B: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+
+EC(H4DO)-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+18353AA000
+
+DESCRIPTION
+CLAMP PLIERS
+
+REMARKS
+• Used for removing and installing the PCV
+hose.
+• This tool is made by the French company
+CAILLAU. (code) 54.0.000.205
+To make it easier to obtain, it has been provided
+with a tool number.
+
+ST18353AA000
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance and voltage.
+
+EC(H4DO)-6
+

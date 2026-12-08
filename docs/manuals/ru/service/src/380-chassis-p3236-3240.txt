@@ -1,0 +1,464 @@
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reservoir Tank
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+8. Reservoir Tank
+A: REMOVAL
+1) Drain fluid from the reservoir tank.
+2) Disconnect the hose from reservoir tank.
+CAUTION:
+To prevent foreign matter from entering the
+hose and pipe, cover the open ends of them
+with clean cloth.
+(3)
+
+(1)
+(2)
+
+PS-00799
+
+(1) Reservoir tank
+(2) Suction hose
+(3) Return hose
+
+3) Remove the reservoir tank from the body.
+
+B: INSTALLATION
+1) Install the reservoir tank to the body.
+Tightening torque:
+13 N·m (1.33 kgf-m, 9.6 ft-lb)
+2) Connect the hose to the reservoir tank.
+(3)
+
+(1)
+(2)
+
+PS-00799
+
+(1) Reservoir tank
+(2) Suction hose
+(3) Return hose
+
+3) Replenish power steering fluid up to the specified level. <Ref. to PS-51, INSPECTION, Power
+Steering Fluid.>
+
+C: INSPECTION
+Check the reservoir tank for cracks, breakage or
+damage. If a failure is found, replace the reservoir
+tank.
+
+PS-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Steering Fluid
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+9. Power Steering Fluid
+
+C: REPLACEMENT
+
+A: SPECIFICATION
+
+1) Lift up the vehicle.
+2) Remove the crossmember support.
+3) Remove the pipe joint in the center of gearbox,
+and connect the vinyl hose to the pipe and joint.
+Wipe fluid off while turning the steering wheel.
+4) Add the specified fluid to reservoir tank at “MAX”
+level.
+5) Maintaining the fluid level of step 4), continue to
+turn the steering wheel slowly from lock to lock until
+the bubbles stop appearing on oil surface.
+6) If the steering wheel is turned in a low fluid level
+condition, air will be sucked into the pipe. If air has
+entered, leave it for about half an hour and then repeat step 5) again.
+7) Start the engine and let it idle.
+8) Continue to turn the steering wheel slowly from
+lock to lock again until the bubbles stop appearing
+on oil surface, while keeping the fluid at the level in
+step 4).
+Normally bubbles will stop appearing after turning
+the steering wheel from lock to lock three times.
+9) In case bubbles do not stop appearing in the
+tank, leave it for about half an hour and then repeat
+step 4) again.
+10) Lower the vehicle, and then idle the engine.
+11) Continue to turn the steering wheel from lock to
+lock until the bubbles stop appearing and change of
+the fluid level is within 3 mm (0.12 in).
+12) In case the following happens, leave it about
+half an hour and then do step 8) to 11) again.
+(1) The fluid level changes 3 mm (0.12 in) or
+more.
+(2) Bubbles remain on the upper surface of the
+fluid.
+(3) Grinding noise is generated from oil pump.
+13) Check the fluid leakage after turning steering
+wheel from lock to lock with engine running.
+
+Recommended power steering fluid
+SUBARU genuine ATF or DEXRON III
+
+B: INSPECTION
+1) Check the power steering fluid for deterioration
+or contamination. If the fluid is highly deteriorated
+or contaminated, drain it and refill with new fluid.
+2) Check the joints and units for oil leakage. If any
+oil leaks are found, repair or replace the applicable
+part.
+3) Inspect the fluid level of reservoir tank with vehicle on level surface and engine stopped.
+If the level is at “MIN.” point or below, add fluid to
+keep the level in the specified range of the indicator. If at “MAX”. point or above, drain fluid by using
+a syringe or the like.
+(1) Check at power steering fluid temperature
+20°C (68°F); read the fluid level on the “COLD”
+side.
+(2) Check at power steering fluid temperature
+80°C (176°F); read the fluid level on the “HOT”
+side.
+
+HOT MAX
+COLD MAX
+HOT MIN
+COLD MIN
+PS-00463
+
+PS-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+10.General Diagnostic Table
+A: INSPECTION
+Trouble
+• Steering effort is heavy
+in all ranges.
+• Steering effort is heavy
+at stand still.
+• Steering wheel vibrates
+when turning.
+
+• Vehicle leads to one
+side or the other.
+• Returning force of
+steering wheel to center
+is poor.
+• Steering wheel vibrates
+when turning.
+
+Possible cause
+1. Pulley belt
+• Unequal length of pulley belts
+• Contact with oil or grease
+• Looseness or damage of the pulley belt
+• Poor uniformity of the pulley belt cross section
+• Pulley belt touches to pulley bottom
+• Poor revolution of pulleys (except oil pump pulley)
+• Poor revolution of oil pump pulley
+2. Tire and wheel
+• Improper tire out of specifications*1
+• Improper wheel out of specifications*1
+• Tires not properly inflated
+3. Fluid
+• Low fluid level
+• Air entry in fluid
+• Dust entry in fluid
+• Fluid deterioration
+• Inadequate warm up of fluid*2
+4. Idle speed
+• Lower idle speed
+• Excessive drop of idle speed at start or when turning the steering
+wheel*3
+5. Measure the hydraulic pressure. <Ref. to PS-46, INSPECTION, Oil
+Pump.>
+6. Measure the steering wheel effort. <Ref. to PS-55, MEASUREMENT
+OF STEERING EFFORT, INSPECTION, General Diagnostic Table.>
+7. Fluid line
+• Fluid leakage from fluid line
+1. Tire and wheel
+• Flat tire
+• Mixed use of different tires
+• Mixed use of different wheels
+• Abnormal wear of tire
+• Unequal tread remaining
+• Unequal pressure of tire
+2. Front alignment
+• Improper or unequal caster
+• Improper or unequal toe-in
+• Loose suspension connections
+3. Others
+• Damaged joint assembly
+• Unbalance of ground clearance
+• Unbalance of load
+4. Measure the steering wheel effort. <Ref. to PS-55, MEASUREMENT
+OF STEERING EFFORT, INSPECTION, General Diagnostic Table.>
+
+Corrective action
+
+Adjust or replace the faulty
+parts.
+
+Replace or reinflate the tire
+and wheel.
+Instruct customers.
+
+Refill the fluid, bleed air,
+replace or instruct customer.
+
+Adjust the idle speed or
+instruct customer.
+Replace the faulty parts.
+Adjust or replace.
+Replace the faulty parts.
+
+Adjust, repair or replace
+the tire and wheel.
+
+Adjust or retighten.
+
+Replace or adjust the
+faulty parts, or instruct customer.
+Adjust or replace the faulty
+parts.
+
+*1 If the tires or wheels are wider than standard, the load to power steering system is increased. Accordingly, in a condition, for
+
+example before fluid warms-up, relief valve may work before reaching maximum turning angle. In this case, steering effort may
+be heavy. When the measured hydraulic pressure is normal, there is no abnormal thing.
+*2 In cold weather, steering effort may be heavy due to increased flow resistance of cold fluid. After warming-up engine, turn the
+steering wheel from stop to stop several times to warm up fluid. If steering effort reduces normally, function is normal.
+*3 In cold weather or with insufficient warm up of the engine, steering effort may be heavy due to excessive drop of idling when
+turning the steering wheel. In this case, start the vehicle with increasing engine speed than usual. If steering effort reduces normally, function is normal.
+
+PS-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+1. NOISE AND VIBRATION
+CAUTION:
+Do not keep the relief valve operated for five seconds or more at any time or inner parts of the oil
+pump may be damaged due to rapid increase of fluid temperature.
+NOTE:
+• A screeching noise may be heard immediately after the engine start in extremely cold conditions. In this
+case, if the noise goes off during warm-up there is no abnormal function in the system. This is due to the fluid
+characteristics in extremely cold condition.
+• The oil pump normally makes a small whining noise due to its mechanism. Even if a noise is heard when
+steering wheel is turned at stand still, there is no abnormal function in the system provided that the noise
+eliminates when the vehicle is driving.
+• When turning the steering wheel with the brake applied when the vehicle is parked, a screeching noise
+may be generated by the brake disc and pads. This is not a fault in the steering system.
+• There may be a small vibration around the steering devices when turning the steering wheel at standstill,
+even though the component parts are operating properly.
+Hydraulic systems are likely to generate this kind of vibration as well as working noise and fluid noise because of combined conditions, i.e., road surface and tire surface, engine speed and turning speed of steering
+wheel, fluid temperature and braking condition.
+These conditions do not indicate a problem in the system.
+Confirm vibration for an AT model, by applying the parking brake on a concrete surface, shifting into the “D”
+range, and turning the steering wheel repeatedly from slow to rapid, step by step.
+Trouble
+
+Hiss noise (continuous)
+While engine is running.
+
+Possible cause
+Relief valve emits operating sound when steering wheel is
+completely turned in either direction. (Do not keep this
+condition for 5 seconds or more.)
+Relief valve emits operating sound when steering wheel is
+not turned. This means that the relief valve is defective.
+
+Interference with adjacent parts
+
+Rattling noise (intermittent)
+While engine is running.
+
+Knocking
+When turning steering wheel in
+both directions with small angle
+repeatedly at engine ON or OFF.
+
+Grinding noise (continuous)
+While engine is running.
+
+Squeal, squeak (intermittent or
+continuous)
+While engine is running.
+
+Loosened installation of oil pump, oil tank, pump bracket,
+gearbox or crossmember
+Loose oil pump pulley or other pulley(s)
+Looseness of linkage, play of steering, improper tightening
+(looseness) of suspension joint or steering column
+
+Corrective action
+Normal operation
+Replace the oil pump.
+Check the clearance.
+Correct if necessary.
+<Ref. to PS-56, INSPECTION
+OF CLEARANCE, INSPECTION,
+General Diagnostic Table.>
+Retighten.
+Retighten.
+Retighten or replace.
+
+Sound generates from the inside of gearbox or oil pump.
+
+Replace faulty parts in the gearbox or oil pump.
+
+Excessive backlash
+Loosened lock nut for adjusting backlash
+
+Adjust and retighten.
+
+Insufficient tightening or play in the tie-rod or tie-rod end
+
+Retighten or replace.
+
+Air in vane pump
+
+Inspect and retighten the fluid
+line connection.
+Refill the fluid and vent air.
+
+Vane pump seizing
+Oil pump pulley bearing seized
+Folded hose, flattened pipe
+
+Replace the oil pump.
+Replace the oil pump.
+Replace.
+
+Improper adjustment of pulley belt
+Damaged or over tensioned pulley belt
+Unequal length of pulley belts
+
+Adjust or replace.
+(Replace two belts as a set.)
+
+Runout or dirty V-groove surface of oil pump pulley
+
+Clean or replace.
+
+PS-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+POWER ASSISTED SYSTEM (POWER STEERING)
+Trouble
+
+Possible cause
+Fluid aeration
+
+Sizzling noise (continuous)
+While engine is running.
+
+Whistle (continuous)
+While engine is running.
+
+Whine or growl (intermittent or
+continuous)
+While engine is running. (with/
+without steering operation)
+
+Grinding noise (continuous)
+While engine is running. (with
+steering operation)
+
+Vibration
+While engine is running. (with/
+without steering operation)
+
+Damaged pipe of gearbox
+Faulty inside of hose or pipe
+Flattened hose or pipe
+Abnormal inside of oil tank
+Removed oil tank cap
+
+Corrective action
+Fix the faulty part causing aeration.
+Replace the fluid and vent air.
+Replace the pipe.
+Correct or replace.
+
+Replace.
+Install cap.
+Replace the faulty parts of the
+Faulty pipe of gearbox or faulty hose
+gearbox or the hose.
+Looseness of oil pump, oil pump bracket attachment
+Retighten.
+Replace the oil pump or hose, if
+the noise can be heard when
+Fault inside of oil pump or hose
+vehicle is running as well as
+being stopped.
+Remove the power steering pulTorque converter growl, air conditioner compression growl
+ley belt and check.
+Fault inside of gearbox
+Faulty steering shaft bearing
+Occurs when turning the steering wheel with brakes (service or parking) applied.
+Engine speed is too low.
+Air in vane pump
+Damaged valve in oil pump or gearbox
+Excessive play in steering, looseness of suspension parts
+
+PS-54
+
+Replace the faulty parts of gearbox.
+Apply grease or replace.
+If the noise goes off when brake
+is released, it is normal.
+Adjust, and notify customer.
+Repair faulty part
+Vent air.
+Replace the faulty parts in gearbox and oil pump.
+Retighten.
+

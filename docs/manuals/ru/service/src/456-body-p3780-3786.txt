@@ -1,0 +1,676 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+3. CHECK POWER SUPPLY AND GROUND CIRCUIT
+1
+
+2
+
+3
+
+Step
+CHECK POWER SUPPLY FOR COMBINATION METER.
+1) Remove the combination meter. <Ref. to
+IDI-22, REMOVAL, Combination Meter.>
+2) Measure the voltage between combination
+meter connector and chassis ground.
+Connector & terminal
+(i10) No. 1 (+) — Chassis ground (–):
+CHECK POWER SUPPLY FOR COMBINATION METER.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between combination
+meter connector and chassis ground.
+Connector & terminal
+(i10) No. 2 (+) — Chassis ground (–):
+CHECK GROUND CIRCUIT OF COMBINATION METER.
+1) Turn the ignition switch to OFF.
+2) Measure the resistance between combination meter connector and chassis ground.
+Connector & terminal
+(i10) No. 21 — Chassis ground:
+(i10) No. 22 — Chassis ground:
+
+Check
+Is the voltage 10 V or more?
+
+Yes
+Go to step 2.
+
+No
+Check the harness
+for open or short
+between the fuse
+and combination
+meter.
+
+Is the voltage 10 V or more?
+
+Go to step 3.
+
+Check the harness
+for open or short
+between the ignition switch and
+combination meter.
+
+Is the resistance less than 10
+Ω?
+
+Replace the meter Repair or replace
+case assembly.
+the harness.
+
+4. CHECK VDC CONTROL MODULE
+1
+
+2
+
+Step
+Check
+Yes
+No
+CHECK VEHICLE SPEED SIGNAL.
+Is the voltage less than 1 V ←→ Replace the meter Go to step 2.
+1) Remove the combination meter mounting 5 V or more?
+case assembly.
+screws.
+2) Lift up the vehicle and support it with rigid
+racks.
+3) Drive the vehicle faster than 10 km/h (6 MPH).
+WARNING:
+Be careful not to get caught in the running
+wheels.
+4) Measure the voltage between combination
+meter connector and chassis ground.
+Connector & terminal
+(i10) No. 31 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN VDC CONIs the resistance less than 10 Ω? Check VDC control Repair or replace
+TROL MODULE AND COMBINATION
+the harness.
+module. <Ref. to
+METER.
+VDC(diag)-2,
+1) Turn the ignition switch to OFF.
+Basic Diagnostic
+2) Disconnect the VDC control unit connector
+Procedure.>
+and the combination meter connector.
+3) Measure the resistance between the VDC
+control module connector and the combination
+meter connector.
+Connector & terminal
+(B310) No. 33 — (i10) No. 31:
+
+IDI-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+5. CHECK ENGINE CONTROL MODULE (ECM)
+1
+
+2
+
+Step
+Check
+CHECK ECM SIGNAL.
+Is the voltage 0 ←→ 14 V or
+1) Start the engine.
+more?
+2) Measure the voltage between ECM connector and chassis ground.
+Connector & terminal
+(B135) No. 15 (+) — Chassis ground (–):
+
+CHECK HARNESS BETWEEN COMBINATION METER AND ECM.
+1) Turn the ignition switch to OFF.
+2) Disconnect the ECM connector and combination meter connector.
+3) Measure the resistance between the ECM
+connector and the combination meter connector.
+Connector & terminal
+(B135) No. 15 — (i10) No. 32:
+
+No
+Inspect the ECM.
+• Non-turbo
+model: <Ref. to
+EN(H4DO)(diag)2, Basic Diagnostic
+Procedure.>
+• Turbo model:
+<Ref. to
+EN(H4DOTC)(diag
+)-2, Basic Diagnostic Procedure.>
+Is the resistance less than 10 Ω? Replace the meter Repair or replace
+case assembly.
+the harness.
+
+IDI-11
+
+Yes
+Go to step 2.
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+6. CHECK FUEL LEVEL SENSOR
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+Yes
+No
+CHECK COMBINATION METER.
+Does the fuel gauge needle or Go to step 4.
+Go to step 2.
+1) Drain fuel.
+segment display indicate
+2) Check the indication status of the fuel gauge EMPTY and is the low fuel
+in the combination meter.
+warning light blinking?
+CHECK COMBINATION METER.
+Is it operating normally?
+Go to step 3.
+Replace the meter
+Perform the self-diagnosis of combination
+case assembly.
+meter. <Ref. to IDI-5, SELF-DIAGNOSIS,
+INSPECTION, Combination Meter System.>
+CHECK DIAGNOSTIC TROUBLE CODE
+Is DTC being displayed?
+Perform the diag- Go to step 4.
+(DTC).
+nosis according to
+1) Prepare the Subaru Select Monitor kit.
+DTC. <Ref. to
+2) Turn the ignition switch to ON (engine OFF)
+LAN(diag)-31,
+and run the “PC application for Subaru Select
+LIST, List of DiagMonitor”.
+nostic Trouble
+3) On «System Selection Menu» display,
+Code (DTC).>
+select {Integ. unit mode}.
+4) Select the {Diagnostic Code(s) Display}.
+CHECK HARNESS.
+Is the resistance 2 — 96 Ω?
+Go to step 5.
+Repair or replace
+1) Disconnect the body integrated unit connecIf the step 1 is
+the harness.
+tor.
+“Yes”, Go to step 9.
+2) Measure the resistance between body integrated unit connector and chassis ground.
+Connector & terminal
+(B281) No. 7 — Chassis ground:
+CHECK COMMUNICATION BETWEEN
+Does the meter needle or seg- Go to step 7.
+Go to step 6.
+BODY INTEGRATED UNIT AND METERS.
+ment display indicate EMPTY?
+1) Remove the fuel sub level sensor.
+• Non-turbo model: <Ref. to FU(H4DO)-147,
+REMOVAL, Fuel Sub Level Sensor.>
+• Turbo model: <Ref. to FU(H4DOTC)-80,
+REMOVAL, Fuel Sub Level Sensor.>
+2) Short the fuel sub level sensor connector
+terminal to the chassis ground with approx. 100
+Ω resistance.
+3) Turn the ignition switch to ON.
+Terminals
+(R59) No. 1 — Chassis ground:
+CHECK BODY INTEGRATED UNIT.
+Is the resistance displayed as Go to step 11.
+Replace the body
+1) Retain the condition in step 5.
+approx. 100 Ω?
+integrated unit.
+2) On {Integ. unit mode}, select {Fuel level
+<Ref. to SL-44,
+resistance} using the Subaru Select Monitor.
+Body Integrated
+Unit.>
+Does the meter needle or seg- Go to step 9.
+Go to step 8.
+CHECK COMMUNICATION BETWEEN
+BODY INTEGRATED UNIT AND COMBINA- ment display indicate FULL?
+TION METERS.
+1) Remove the fuel sub level sensor.
+• Non-turbo model: <Ref. to FU(H4DO)-147,
+REMOVAL, Fuel Sub Level Sensor.>
+• Turbo model: <Ref. to FU(H4DOTC)-80,
+REMOVAL, Fuel Sub Level Sensor.>
+2) Short the fuel sub level sensor connector
+terminal to the chassis ground with approx. 2 Ω
+to 6 Ω resistance.
+3) Turn the ignition switch to ON.
+Terminals
+(R59) No. 1 — Chassis ground:
+
+IDI-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+8
+
+9
+
+10
+
+11
+
+Step
+CHECK BODY INTEGRATED UNIT.
+1) Retain the condition in step 7.
+2) On {Integ. unit mode}, select {Fuel level
+resistance} using the Subaru Select Monitor.
+
+Check
+Is the resistance 2 — 6 Ω?
+
+Yes
+Go to step 11.
+
+No
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+Replace the fuel
+sub level sensor.
+
+CHECK FUEL SUB LEVEL SENSOR.
+Is the resistance 1.0 to 2.5 Ω
+Go to step 10.
+1) Remove the fuel sub level sensor.
+(FULL) and 61 to 63 Ω
+• Non-turbo model: <Ref. to FU(H4DO)-147, (EMPTY)?
+REMOVAL, Fuel Sub Level Sensor.>
+• Turbo model: <Ref. to FU(H4DOTC)-80,
+REMOVAL, Fuel Sub Level Sensor.>
+2) Measure the resistance between the fuel
+sub level sensor connector terminals when the
+float is in FULL and EMPTY position.
+Connector & terminal
+(R59) No. 1 — No. 2:
+CHECK FUEL LEVEL SENSOR.
+Is the resistance 1.0 to 2.5 Ω
+Check the connec- Replace the fuel
+1) Remove the fuel level sensor.
+(FULL, non-turbo model), 1.0 to tion status of the
+level sensor.
+• Non-turbo model: <Ref. to FU(H4DO)-143, 3.0 Ω (FULL, turbo model), and harness and conREMOVAL, Fuel Level Sensor.>
+nector that may
+31 to 33 Ω (EMPTY)?
+• Turbo model: <Ref. to FU(H4DOTC)-79,
+have a temporary
+REMOVAL, Fuel Level Sensor.>
+poor contact.
+2) Measure the resistance between the fuel
+level sensor connector terminals when the float
+is in FULL and EMPTY position.
+Connector & terminal
+(R58) No. 1 — No. 4:
+CHECK COMBINATION METER OPERAIs the fuel gauge normal?
+Replace the body Replace the meter
+TION.
+case assembly.
+integrated unit.
+1) Remove the combination meter.
+<Ref. to SL-44,
+2) Attach the combination meter to another
+Body Integrated
+vehicle on which the fuel gauge operates norUnit.>
+mally to check its operation.
+
+IDI-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+7. CHECK ENGINE COOLANT TEMPERATURE SENSOR
+1
+
+2
+
+Step
+Check
+CHECK COMMUNICATION STATUS.
+Is DTC being displayed?
+1) Prepare the Subaru Select Monitor kit.
+2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select the {Diagnostic Code(s) Display}.
+CHECK ENGINE COOLANT TEMPERATURE Is the engine coolant temperaSENSOR.
+ture sensor OK?
+Check the engine coolant temperature sensor.
+• Non-turbo model: <Ref. to EN(H4DO)(diag)2, Basic Diagnostic Procedure.>
+• Turbo model: <Ref. to EN(H4DOTC)(diag)-2,
+Basic Diagnostic Procedure.>
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC. <Ref. to
+LAN(diag)-31,
+LIST, List of Diagnostic Trouble
+Code (DTC).>
+Replace the meter Replace the
+case assembly.
+engine coolant
+temperature sensor.
+• Non-turbo
+model: <Ref. to
+FU(H4DO)-46,
+REMOVAL, Engine
+Coolant Temperature Sensor.>
+• Turbo model:
+<Ref. to
+FU(H4DOTC)-34,
+REMOVAL, Engine
+Coolant Temperature Sensor.>
+
+8. CHECK ECO GAUGE (MODEL WITH LUMINESCENT METER)
+1
+
+2
+
+Step
+Check
+CHECK DIAGNOSTIC TROUBLE CODE
+Is a DTC of high-speed CAN
+(DTC).
+detected?
+1) Prepare the Subaru Select Monitor kit.
+2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select the {Diagnostic Code(s) Display}.
+Does ECO gauge operate
+CHECK ECO GAUGE.
+properly?
+Perform the self-diagnosis of combination
+meter. <Ref. to IDI-5, SELF-DIAGNOSIS,
+INSPECTION, Combination Meter System.>
+
+IDI-14
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC. <Ref. to
+LAN(diag)-31,
+LIST, List of Diagnostic Trouble
+Code (DTC).>
+
+Check the connec- Replace the meter
+tion status of the
+case assembly.
+harness and connector that may
+have a temporary
+poor contact.
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+9. CHECK WARNING BUZZER FOR KEY LEFT IN IGNITION
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+CHECK KEY WARNING SWITCH ALARM.
+1) Insert the key into ignition key lock.
+2) Open the driver’s side door.
+CHECK COMMUNICATION STATUS.
+1) Prepare the Subaru Select Monitor.
+2) On «System Selection Menu» display,
+select {Integ. unit mode}.
+3) On {Current Data Display & Save}, select
+{key-lock warning SW}.
+4) Insert and remove the key.
+CHECK COMMUNICATION STATUS.
+1) On {Current Data Display & Save}, select
+{Driver’s door SW input}.
+2) Open and close the door.
+
+Check
+Does the buzzer sound from
+the meter?
+
+Yes
+Normal
+
+No
+Go to step 2.
+
+Does the display change
+between ON ←→ OFF?
+
+Go to step 3.
+
+Check the ignition
+circuit. <Ref. to SL38, INSPECTION,
+Ignition Key Lock.>
+
+Does the display change
+between ON ←→ OFF?
+
+Go to step 4.
+
+Check the door
+switch circuit.
+<Ref. to SL-9,
+CHECK DOOR
+LOCK SWITCH,
+INSPECTION,
+Door Lock Control
+System.>
+Go to step 5.
+
+CHECK COMMUNICATION STATUS.
+Is DTC being displayed?
+1) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+2) On «System Selection Menu» display,
+select {Integ. unit mode}.
+3) Select {Diagnostic Code(s) Display}.
+Did the buzzer sound?
+CHECK COMBINATION METER.
+Perform the self-diagnosis of combination
+meter. <Ref. to IDI-5, SELF-DIAGNOSIS,
+INSPECTION, Combination Meter System.>
+CHECK COMBINATION METER.
+Did the buzzer sound?
+1) Remove the combination meter.
+2) Attach the buzzer to another vehicle on
+which the buzzer operates normally to check its
+operation.
+
+IDI-15
+
+Perform the diagnosis according to
+DTC. <Ref. to
+LAN(diag)-31,
+LIST, List of Diagnostic Trouble
+Code (DTC).>
+Go to step 6.
+Replace the meter
+case assembly.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Replace the meter
+case assembly.
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+10.DTC DISPLAY MODE
+Model with normal meter
+The combination meter DTCs can be displayed according to the following procedure.
+CAUTION:
+Perform the steps described in 2) through 4) within 10 seconds.
+1) Within 3 seconds after turning the ignition switch to ON, set the lighting switch to tail light or headlight position.
+2) Press the odo/trip meter knob four times.
+3) Turn the lighting switch to OFF, and press the odo/trip meter knob four times.
+4) Set the lighting switch to tail light or headlight position again, and press the odo/trip meter knob four times.
+5) Go to “DTC display mode”.
+When the DTC display mode operates, the display is changed every 3 seconds or {ECM}, {TCM}, {ABS/VDC}
+is displayed cyclically in this order for every press of the trip knob. DTC is displayed in the following table according to type of control module, receiving DTC, DTC detected or No DTC.
+Control module
+ECM
+
+TCM
+
+VDC CM
+When CAN communication error
+is occurred
+
+Condition
+Receiving DTC
+DTC detected
+No DTC
+Receiving DTC
+DTC detected
+No DTC
+Receiving DTC
+DTC detected
+No DTC
+—
+
+Display
+Trip “A” + “P (Blink)”
+Trip “A” + “P xxxx”
+Trip “A” + “P ----”
+Trip “B” + “P (Blink)”
+Trip “B” + “P xxxx”
+Trip “B” + “P ----”
+Trip “A” + “C (Blink)”
+Trip “A” + “C xxxx”
+Trip “A” + “C ----”
+“-----”
+
+NOTE:
+• When the engine starts during diagnosis, the self-diagnosis function is not cancelled, however, once ignition switch is turned OFF or the vehicle is driven, the DTC display mode is cancelled automatically for safety.
+• When the DTC of individual control modules changes in status from current trouble to past trouble, and the
+trouble is fixed, the DTC will no longer appear in the combination meter if the engine is started three times
+or more. In this case, read the DTC using the Subaru Select Monitor.
+• Because the MT model is not equipped with a TCM, only “Receiving DTC” is displayed.
+Model with luminescent meter
+The combination meter DTCs can be displayed according to the following procedure.
+CAUTION:
+Perform the steps described in 1) through 4) within 10 seconds.
+1) Within 3 seconds after turning the ignition switch to ON, set the lighting switch to tail light or headlight position.
+2) Press the trip meter knob four times.
+3) Turn the lighting switch to OFF, and press the trip meter knob four times.
+4) Set the lighting switch to tail light or headlight position again, and press the trip meter knob four times.
+5) Go to “DTC display mode”.
+NOTE:
+• If a diagnostic trouble code (DTC) is detected, an input error to meters exists. Check the harness on the
+body side and related parts.
+• Detected diagnostic trouble code (DTC) cannot be cleared.
+• When the engine starts during diagnosis, the self-diagnosis function is not cancelled, however, once ignition switch is turned OFF or the vehicle is driven, the DTC display mode is cancelled automatically.
+
+IDI-16
+

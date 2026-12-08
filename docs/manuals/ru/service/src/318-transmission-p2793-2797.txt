@@ -1,0 +1,405 @@
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Master Cylinder
+CLUTCH SYSTEM
+
+6. Master Cylinder
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install the master cylinder to the vehicle body,
+and connect the clutch pipe to the master cylinder.
+
+1) Thoroughly drain the clutch fluid from the reservoir tank.
+2) Remove the snap pin and clevis pin, and then
+separate the push rod of the master cylinder from
+clutch pedal.
+
+Tightening torque:
+T1: 15 N·m (1.5 kgf-m, 11.1 ft-lb)
+T2: 18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+(A)
+(B)
+(D)
+T2
+T1
+
+(C)
+
+CL-00561
+
+2) Connect the push rod of the master cylinder to
+the clutch pedal, and install the clevis pin and snap
+pin.
+
+CL-00042
+
+(A)
+(B)
+(C)
+(D)
+
+Clevis pin
+Snap pin
+Push rod
+Lock nut
+
+CAUTION:
+Always use a new clevis pin.
+
+3) Remove the air intake boot assembly. <Ref. to
+IN(H4DO)-13, REMOVAL, Air Intake Boot.>
+4) Remove the clutch pipe from the master cylinder.
+5) Remove the master cylinder and reservoir tank
+as a unit.
+
+NOTE:
+Apply grease to the clevis pin.
+(A)
+
+(B)
+
+CAUTION:
+Be careful not to spill the clutch fluid. Clutch
+fluid spilled on the vehicle body will harm the
+paint surface; wash it off with water and wipe
+clean quickly if spilled.
+
+(C)
+
+CL-00045
+
+(A)
+
+(A) Clevis pin
+(B) Snap pin
+(C) Push rod
+
+(B)
+
+3) After bleeding air from the clutch system, ensure
+that the clutch operates properly. <Ref. to CL-21,
+Clutch Fluid Air Bleeding.>
+4) Install the air intake boot assembly. <Ref. to
+IN(H4DO)-13, INSTALLATION, Air Intake Boot.>
+CL-00152
+
+(A) Master cylinder
+(B) Clutch pipe
+
+CL-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Master Cylinder
+CLUTCH SYSTEM
+
+C: DISASSEMBLY
+
+D: ASSEMBLY
+
+1) Remove the straight pin and reservoir tank.
+
+1) Apply a coat of grease to the contact surfaces of
+the push rod and piston before installation.
+Grease:
+SILICONE GREASE G-40M (Part No.
+004404003) or equivalent
+
+(A)
+
+(B)
+
+CL-00631
+
+(A) Reservoir tank
+(B) Straight pin
+CL-00633
+
+2) Remove the oil seal.
+
+2) Assemble in the reverse order of disassembly.
+
+(A)
+
+Tightening torque:
+10 N·m (1.0 kgf-m, 7.4 ft-lb)
+
+E: INSPECTION
+If any damage, deformation, wear, swelling, rust or
+other faults are found on the cylinder, piston, push
+rod, reservoir tank, return spring, breather screw,
+seat or clutch hose, replace the faulty part.
+
+(B)
+CL-00632
+
+(C)
+(B)
+
+(A) Oil seal
+(B) Master cylinder
+
+(A)
+(F)
+(D)
+
+3) Move the seat towards the rear.
+(A)
+
+(E)
+CL-00634
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+(B)
+CL-00513
+
+(A) Seat
+(B) Master cylinder
+
+4) Remove the piston stop ring.
+CAUTION:
+When removing the piston stop ring, be careful
+to prevent the rod, washer, piston and return
+spring from coming out.
+
+CL-18
+
+Master cylinder body
+Return spring
+Piston
+Piston stop ring
+Push rod ASSY
+Seat
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Pipe and Hose
+CLUTCH SYSTEM
+
+7. Clutch Pipe and Hose
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install in the reverse order of removal.
+
+1) Remove the air intake boot assembly. <Ref. to
+IN(H4DO)-13, REMOVAL, Air Intake Boot.>
+2) Drain the clutch fluid. <Ref. to CL-20, Clutch Fluid.>
+3) Disconnect the clutch pipe from the clutch hose
+and master cylinder.
+4) Pull out the clamp, then disconnect the clutch
+hose from the bracket.
+
+NOTE:
+Bleed air from the clutch fluid. <Ref. to CL-21,
+Clutch Fluid Air Bleeding.>
+Tightening torque:
+T1: 15 N·m (1.5 kgf-m, 11.1 ft-lb)
+T2: 18 N·m (1.8 kgf-m, 13.3 ft-lb)
+T3: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+(A)
+
+T1
+(B)
+T3
+CL-00057
+T1
+
+(A) Clamp
+(B) Clutch hose
+
+(C)
+(B)
+
+5) Remove the clutch hose from operating cylinder.
+6) Remove the bracket.
+
+(A)
+
+T2
+
+CL-00637
+
+(A) Clutch pipe
+(B) Clamp
+(C) Clutch hose
+
+C: INSPECTION
+Check the clutch pipe and clutch hose for breaks
+and damage. Check the joint for clutch fluid leakage. If crack, breakage or damage is found, repair
+or replace the faulty clutch pipe or clutch hose.
+
+CL-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Fluid
+CLUTCH SYSTEM
+
+8. Clutch Fluid
+A: INSPECTION
+1) Park the vehicle on a level surface.
+2) Check the clutch fluid level using the scale on
+the outside of the reservoir tank. If the level is below
+“MIN”, fill the clutch fluid up to “MAX” level, and
+make sure that there is no leakage.
+(A)
+
+(C)
+MA X
+MIN
+
+(B)
+
+CL-00567
+
+(A) Reservoir tank
+(B) MIN. level
+(C) MAX. level
+
+B: REPLACEMENT
+CAUTION:
+• Use new FMVSS No. 116 DOT3 or DOT4.
+• Cover the air breather with cloth to prevent
+clutch fluid from being splashed on surrounding parts when loosening the breather.
+• Avoid mixing clutch fluid of different brands
+to prevent fluid performance from degrading.
+• Be careful not to allow dirt or dust to enter the
+reservoir tank.
+NOTE:
+• During bleeding operation, keep the reservoir
+tank filled with clutch fluid to prevent entry of air.
+• Clutch pedal must be operated very slowly.
+• Bleed air from the oil line with help of a co-worker.
+• The amount of clutch fluid required is approximately 70 m2 (2.4 US fl oz, 2.5 Imp fl oz) for total
+clutch system.
+1) Remove the air intake boot assembly. <Ref. to
+IN(H4DO)-13, REMOVAL, Air Intake Boot.>
+2) Drain the clutch fluid from the reservoir tank.
+3) Refill the reservoir tank with recommended
+clutch fluid.
+Recommended clutch fluid:
+New FMVSS No. 116 DOT3 or DOT4
+4) If necessary, bleed air from the clutch fluid. <Ref.
+to CL-21, Clutch Fluid Air Bleeding.>
+
+CL-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Fluid Air Bleeding
+CLUTCH SYSTEM
+
+9. Clutch Fluid Air Bleeding
+
+5) Tighten the air breather.
+
+A: PROCEDURE
+
+Tightening torque:
+T: 7.8 N·m (0.8 kgf-m, 5.8 ft-lb)
+
+NOTE:
+Bleed air from the oil line with help of a co-worker.
+1) Remove the air intake boot assembly. <Ref. to
+IN(H4DO)-13, REMOVAL, Air Intake Boot.>
+2) Fit one end of a vinyl tube into the air breather of
+the operating cylinder, and put the other end into a
+clutch fluid container.
+T
+
+(A)
+
+CL-00358
+
+6) After stepping on the clutch pedal, make sure
+that there are no leaks evident in the entire clutch
+system.
+7) After bleeding the air from clutch system, ensure
+that the clutch operates properly.
+8) Install the air intake boot assembly. <Ref. to
+IN(H4DO)-13, INSTALLATION, Air Intake Boot.>
+
+(B)
+
+CL-00360
+
+(A) Clutch hose
+(B) Air breather
+
+3) Slowly depress the clutch pedal several times
+and keep it depressed. Open the air breather to discharge air together with the clutch fluid.
+Release the air breather for 1 or 2 seconds. Next,
+close the air breather, and slowly release the clutch
+pedal.
+CAUTION:
+Cover the air breather with cloth to prevent
+clutch fluid from being splashed on surrounding parts when loosening the breather.
+
+(B)
+
+(A)
+
+CL-00357
+
+(A) Operating cylinder
+(B) Vinyl tube
+
+4) Repeat procedure 3), until there are no more air
+bubbles appearing from the air breather.
+
+CL-21
+

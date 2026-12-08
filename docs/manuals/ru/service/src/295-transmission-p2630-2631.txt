@@ -1,0 +1,291 @@
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+15.List of Diagnostic Trouble Code (DTC)
+A: LIST
+DTC
+
+Item
+
+Content of diagnosis
+
+P0705
+
+Transmission Range
+Sensor Circuit (PRNDL
+Input)
+
+Inhibitor switch malfunction or
+short circuit
+
+P0712
+
+Transmission Fluid Temperature Sensor Circuit
+Low Input
+
+ATF temperature sensor is faulty
+or input signal circuit is open.
+
+P0713
+
+Transmission Fluid Temperature Sensor Circuit
+High Input
+
+ATF temperature sensor is faulty
+or input signal circuit is shorted.
+
+P0715
+
+Input/Turbine Speed
+Sensor Circuit
+
+Torque converter turbine speed
+sensor malfunction, open or
+shorted input signal circuit
+
+<Ref. to 4AT(diag)-45, DTC P0715 INPUT/
+TURBINE SPEED SENSOR CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+P0719
+
+Brake Switch Circuit Low
+
+Brake switch malfunction, open
+input signal circuit
+
+<Ref. to 4AT(diag)-47, DTC P0719 BRAKE
+SWITCH CIRCUIT LOW, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+
+P0720
+
+Output Speed Sensor
+Circuit
+
+Front vehicle speed sensor malfunction, open or shorted input
+signal circuit
+
+P0724
+
+Brake Switch Circuit
+High
+
+Brake switch is faulty or input signal circuit is shorted.
+
+P0731
+
+Gear 1 Incorrect Ratio
+
+P0732
+
+Gear 2 Incorrect Ratio
+
+P0733
+
+Gear 3 Incorrect Ratio
+
+P0734
+
+Gear 4 Incorrect Ratio
+
+P0736
+
+Reverse Incorrect Ratio
+
+P0741
+
+Torque Converter Clutch
+Circuit Performance or
+Stuck Off
+
+Lock-up clutch is faulty or valve is
+stuck.
+
+P0743
+
+Torque Converter Clutch
+Circuit Electrical
+
+Lock-up solenoid is faulty or output signal circuit is open or
+shorted.
+
+P0748
+
+Pressure Control Solenoid “A” Electrical
+
+Line pressure linear solenoid is
+faulty or output signal circuit is
+open or shorted.
+
+Vehicle sensor, torque converter
+turbine speed sensor or control
+valve malfunction
+Vehicle sensor, torque converter
+turbine speed sensor or control
+valve malfunction
+Vehicle sensor, torque converter
+turbine speed sensor or control
+valve malfunction
+Vehicle sensor, torque converter
+turbine speed sensor or control
+valve malfunction
+Vehicle sensor, torque converter
+turbine speed sensor or control
+valve malfunction
+
+4AT(diag)-32
+
+Reference
+<Ref. to 4AT(diag)-34, DTC P0705 TRANSMISSION RANGE SENSOR CIRCUIT (PRNDL
+INPUT), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to 4AT(diag)-41, DTC P0712 TRANSMISSION FLUID TEMPERATURE SENSOR
+CIRCUIT LOW INPUT, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-43, DTC P0713 TRANSMISSION FLUID TEMPERATURE SENSOR
+CIRCUIT HIGH INPUT, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+
+<Ref. to 4AT(diag)-50, DTC P0720 OUTPUT
+SPEED SENSOR CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-52, DTC P0724 BRAKE
+SWITCH CIRCUIT HIGH, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-54, DTC P0731 GEAR 1
+INCORRECT RATIO, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-54, DTC P0732 GEAR 2
+INCORRECT RATIO, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-54, DTC P0733 GEAR 3
+INCORRECT RATIO, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-54, DTC P0734 GEAR 4
+INCORRECT RATIO, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-55, DTC P0736 REVERSE
+INCORRECT RATIO, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-56, DTC P0741 TORQUE
+CONVERTER CLUTCH CIRCUIT PERFORMANCE OR STUCK OFF, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-57, DTC P0743 TORQUE
+CONVERTER CLUTCH CIRCUIT ELECTRICAL, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to 4AT(diag)-60, DTC P0748 PRESSURE CONTROL SOLENOID “A” ELECTRICAL, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+DTC
+
+Item
+
+Content of diagnosis
+Low clutch duty solenoid is faulty
+or output signal circuit is open or
+shorted.
+
+Reference
+<Ref. to 4AT(diag)-62, DTC P0753 SHIFT
+SOLENOID “A” ELECTRICAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+P0753
+
+Shift Solenoid “A” Electrical
+
+P0758
+
+Shift Solenoid “B” Electrical
+
+2-4 brake duty solenoid is faulty
+or output signal circuit is open or
+shorted.
+High clutch duty solenoid is faulty
+or output signal circuit is open or
+shorted.
+
+<Ref. to 4AT(diag)-64, DTC P0758 SHIFT
+SOLENOID “B” ELECTRICAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-66, DTC P0763 SHIFT
+SOLENOID “C” ELECTRICAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+P0763
+
+Shift Solenoid “C” Electrical
+
+P0768
+
+Shift Solenoid “D” Electrical
+
+Low & reverse clutch duty solenoid is faulty or output signal circuit is open or shorted.
+
+<Ref. to 4AT(diag)-69, DTC P0768 SHIFT
+SOLENOID “D” ELECTRICAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+P0801
+
+Reverse Inhibit Control
+Circuit
+
+Shift lock solenoid is faulty or out- <Ref. to 4AT(diag)-72, DTC P0801 REVERSE
+put signal circuit is open or
+INHIBIT CONTROL CIRCUIT, Diagnostic Proshorted.
+cedure with Diagnostic Trouble Code (DTC).>
+
+P1707
+
+AT AWD Solenoid Valve
+Circuit Malfunction
+
+Transfer duty solenoid is faulty or
+output signal circuit is open or
+shorted.
+
+P1718
+
+AT CAN Communication
+Circuit
+
+CAN communication circuit is
+open or shorted.
+
+P1817
+
+Sports Mode Switch Circuit (Manual Switch)
+
+Sport/manual mode switch is
+faulty or input signal circuit is
+open or shorted.
+
+4AT(diag)-33
+
+<Ref. to 4AT(diag)-74, DTC P1707 AT AWD
+SOLENOID VALVE CIRCUIT MALFUNCTION,
+Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+<Ref. to 4AT(diag)-75, DTC P1718 AT CAN
+COMMUNICATION CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to 4AT(diag)-76, DTC P1817 SPORTS
+MODE SWITCH CIRCUIT (MANUAL
+SWITCH), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+

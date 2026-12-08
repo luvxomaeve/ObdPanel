@@ -1,0 +1,402 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter
+CRUISE CONTROL SYSTEM
+
+5. Combination Meter
+A: NOTE
+For the combination meter, refer to “INSTRUMENTATION/DRIVER INFO” section. <Ref. to IDI-22,
+Combination Meter.>
+
+CC-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Stop Light & Brake Switch
+CRUISE CONTROL SYSTEM
+
+6. Stop Light & Brake Switch
+A: NOTE
+For stop light and brake switch, refer to “BRAKE”
+section. <Ref. to BR-40, Stop Light Switch.>
+
+CC-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Switch
+CRUISE CONTROL SYSTEM
+
+7. Clutch Switch
+A: NOTE
+For clutch switch, refer to “CLUTCH SYSTEM” section. <Ref. to CL-26, Clutch Switch.>
+
+CC-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Control Module (TCM)
+CRUISE CONTROL SYSTEM
+
+8. Transmission Control Module (TCM)
+A: NOTE
+For transmission control module (TCM), refer to
+“AUTOMATIC TRANSMISSION” section. <Ref. to
+4AT-66, Transmission Control Module (TCM).>
+
+CC-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inhibitor Switch
+CRUISE CONTROL SYSTEM
+
+9. Inhibitor Switch
+A: NOTE
+For inhibitor switch, refer to “AUTOMATIC TRANSMISSION” section. <Ref. to 4AT-52, Inhibitor
+Switch.>
+
+CC-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Neutral Position Switch
+CRUISE CONTROL SYSTEM
+
+10.Neutral Position Switch
+A: NOTE
+For neutral position switch, refer to “MANUAL
+TRANSMISSION AND DIFFERENTIAL” section.
+<Ref. to 5MT-34, Switches and Harness.>
+
+CC-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Neutral Position Switch
+CRUISE CONTROL SYSTEM
+
+CC-14
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+CC(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+General Description ...................................................................................4
+Electrical Component Location ..................................................................5
+Engine Control Module (ECM) I/O Signal ..................................................6
+Subaru Select Monitor ................................................................................7
+Read Cancel Code .....................................................................................8
+Diagnostics with Phenomenon ...................................................................9
+List of Cancel Code ..................................................................................11
+Diagnostic Procedure with Cancel Code ..................................................14
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+1
+
+2
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+CHECK MALFUNCTION INDICATOR LIGHT. Does the malfunction indicator Go to step 5.
+Make sure the malfunction indicator light illumi- light illuminate?
+nates.
+CHECK CRUISE INDICATOR LIGHT.
+Does the cruise indicator light Go to step 7.
+Make sure the cruise indicator light blinks.
+blink?
+CHECK CRUISE CONTROL MAIN SWITCH Is the cruise control main switch Go to step 4.
+OPERATION.
+turned on? (Does the cruise
+Check cruise control main switch operation.
+indicator light illuminate?)
+(Ensure the cruise indicator light illuminates.)
+
+CHECK CRUISE CONTROL SET OPERACan the cruise control be set
+TION.
+while driving at 40 km/h (25
+Check the cruise control setting operation.
+MPH) or more?
+CHECK DTC.
+Is an engine or ABS/VDC
+Read all DTCs using the Subaru Select Monitor. related DTC displayed?
+
+Go to step 8.
+
+Go to step 3.
+Go to phenomenon 1. <Ref. to
+CC(diag)-9, DIAGNOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+Go to step 7.
+
+Go to phenomenon 2. <Ref. to
+CC(diag)-9, DIAGNOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+CHECK FREEZE FRAME DATA.
+Was the Freeze Frame Data or Record the data. Perform the diagInformation in Trouble State
+Perform the diag- nosis according to
+Using the Subaru Select Monitor, check the
+Freeze Frame Data or Information in Trouble
+recorded?
+nosis according to DTC related to
+State.
+DTC related to
+engine or ABS/
+engine or ABS/
+VDC.
+VDC.
+CHECK CANCEL CODE.
+Is it possible to read the cancel Perform the diag- Go to step 8.
+Using the Subaru Select Monitor, read the can- codes?
+nosis according to
+cel codes.
+the cancel code.
+<Ref. to CC(diag)NOTE:
+11, LIST, List of
+• Do not turn the ignition switch to OFF after the
+Cancel Code.>
+cruise control is deactivated.
+• Do not operate the cruise control command
+switch after the cruise control is deactivated.
+If the above is performed, the cancel code will
+be cleared.
+Go to phenomeDoes the cruise set indicator
+Go to step 9.
+CHECK CRUISE SET INDICATOR LIGHT.
+non 3. <Ref. to
+Make sure the cruise set indicator light illumi- light illuminate?
+CC(diag)-9, DIAGnates.
+NOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+
+CC(diag)-2
+
+Record the DTC.
+Go to step 6.
+
+No
+Go to step 2.
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+Step
+CHECK VEHICLE SPEED IS HELD WITHIN
+SET SPEED.
+Make sure the vehicle speed is held within set
+speed.
+
+Check
+Yes
+Is the vehicle speed kept within Go to step 10.
+setting speed ±3 km/h (±2
+MPH)? (Make sure that on a
+level road.)
+
+No
+Go to phenomenon 4. <Ref. to
+CC(diag)-9, DIAGNOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+CHECK RESUME/ACCEL OPERATION.
+Does the vehicle speed
+Go to step 11.
+Go to phenomeCheck the RESUME/ACCEL switch operation. increase or return to set speed
+non 5. <Ref. to
+after RESUME/ACCEL switch
+CC(diag)-9, DIAGhas been pressed?
+NOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+CHECK SET/COAST OPERATION.
+Does the vehicle speed
+Go to step 12.
+Go to phenomeCheck the SET/COAST switch operation.
+decrease after SET/COAST
+non 6. <Ref. to
+switch has been pressed?
+CC(diag)-9, DIAGNOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+CANCEL OPERATION CHECK.
+Is the cruise control released
+Go to step 13.
+Go to phenomeCheck the CANCEL switch operation.
+after CANCEL switch has been
+non 7. <Ref. to
+pressed?
+CC(diag)-9, DIAGNOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+Go to step 14.
+Go to phenomeCHECK CRUISE CONTROL RELEASE OP- Is the cruise control released
+non 8. <Ref. to
+ERATION.
+after brake pedal has been
+Check the cruise control release operation.
+depressed?
+CC(diag)-9, DIAGNOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+Go to step 15.
+Go to phenomeCHECK CRUISE CONTROL RELEASE OP- Is the cruise control released
+non 9. <Ref. to
+ERATION.
+after shifting to the neutral posiCC(diag)-9, DIAGCheck the cruise control release operation.
+tion?
+NOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+Finish the diagno- Go to phenomeCHECK CRUISE CONTROL RELEASE OP- Is the cruise control released
+after depressing the clutch
+sis.
+non 10. <Ref. to
+ERATION.
+CC(diag)-9, DIAGpedal?
+Check the cruise control release operation.
+NOSTIC PROCEDURE WITH
+PHENOMENON,
+Diagnostics with
+Phenomenon.>
+
+CC(diag)-3
+

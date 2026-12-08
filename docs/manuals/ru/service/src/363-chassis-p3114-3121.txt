@@ -1,0 +1,898 @@
+12FO_US.book
+
+90 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+7
+
+Step
+CHECK OUTPUT OF YAW RATE & G SENSOR WITH SUBARU SELECT MONITOR.
+1) Drive the vehicle on a flat road.
+2) Park the vehicle straight.
+3) Select {Current Data Display & Save} in
+Subaru Select Monitor.
+4) Read the yaw rate output displayed on display.
+CHECK OUTPUT OF STEERING ANGLE
+SENSOR WITH SUBARU SELECT MONITOR.
+1) Drive the vehicle on a flat road.
+2) Park the vehicle straight.
+3) Select {Current Data Display & Save} in
+Subaru Select Monitor.
+4) Read the steering angle sensor output displayed on display.
+CHECK YAW RATE & G SENSOR.
+1) Turn the ignition switch to OFF.
+2) Connect all connectors.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK VDCCM&H/U.
+1) Turn the ignition switch to OFF.
+2) Replace the yaw rate & G sensor. <Ref. to
+VDC-19, Yaw Rate and G Sensor.>
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK OTHER DTC DETECTION.
+
+8
+
+CHECK OTHER DTC DETECTION.
+
+3
+
+4
+
+5
+
+6
+
+Check
+Yes
+Is the reading indicated on
+Go to step 4.
+monitor display –4 — 4 deg/s?
+
+No
+Replace the yaw
+rate & G sensor.
+<Ref. to VDC-19,
+Yaw Rate and G
+Sensor.>
+
+Is the reading indicated on
+monitor display –5 — 5°?
+
+Go to step 5.
+
+Perform the centering adjustment
+of steering wheel.
+
+Is the same DTC displayed?
+
+Go to step 6.
+
+Go to step 7.
+
+Is the same DTC displayed?
+
+Replace the
+Go to step 8.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+
+Is any other DTC displayed?
+
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+Perform the diag- Malfunction is
+nosis according to found in original
+DTC. <Ref. to
+yaw rate & G senVDC(diag)-34, List sor.
+of Diagnostic Trouble Code (DTC).>
+
+Is any other DTC displayed?
+
+VDC(diag)-90
+
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AS:DTC C0072 VOLTAGE INPUTTED TO YAW RATE SENSOR EXCEEDS SPECIFICATION
+DTC DETECTING CONDITION:
+Defective yaw rate sensor
+TROUBLE SYMPTOM:
+VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+1 2 3 4
+
+B310
+22
+
+1
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+Step
+Check
+CHECK POWER SUPPLY OF YAW RATE & G Is the voltage 10 — 15 V?
+SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from yaw rate & G
+sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between yaw rate & G
+sensor and chassis ground.
+Connector & terminal
+(B230) No. 1 (+) — Chassis ground (–):
+
+VDC(diag)-91
+
+Yes
+Go to step 2.
+
+No
+Repair the yaw rate
+& G sensor power
+supply circuit.
+
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+Step
+CHECK YAW RATE & G SENSOR GROUND
+CIRCUIT.
+Measure the resistance between yaw rate & G
+sensor and chassis ground.
+Connector & terminal
+(B230) No. 4 — Chassis ground:
+CHECK YAW RATE & G SENSOR.
+1) Turn the ignition switch to OFF.
+2) Connect all connectors.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK OTHER DTC DETECTION.
+
+Check
+Is the resistance less than 10
+Ω?
+
+Yes
+Go to step 3.
+
+No
+Repair the yaw rate
+& G sensor ground
+circuit.
+
+Is the same DTC displayed?
+
+Replace the yaw
+rate & G sensor.
+<Ref. to VDC-19,
+Yaw Rate and G
+Sensor.>
+
+Go to step 4.
+
+Is any other DTC displayed?
+
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-92
+
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AT:DTC C0072 CHANGE RANGE OF YAW RATE SENSOR SIGNAL IS TOO BIG
+DTC DETECTING CONDITION:
+Defective yaw rate sensor
+TROUBLE SYMPTOM:
+VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+B310
+
+1 2 3 4
+
+22
+
+1
+
+23
+
+24
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+25
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+2
+
+Step
+INTERVIEW CUSTOMERS.
+Check if the vehicle ran the road with banks or
+sandy surface (which does not mean a dirt
+road).
+
+CHECK YAW RATE & G SENSOR INSTALLATION.
+
+Check
+Did the vehicle run the road
+with banks or sandy surface
+(which does not mean a dirt
+road)?
+
+Yes
+No
+VDCCM&H/U may Go to step 2.
+record DTC when
+the vehicle ran the
+road with banks or
+sandy surface
+(which does not
+mean a dirt road).
+Is the yaw rate & G sensor
+Go to step 3.
+Tighten the yaw
+installation bolt tightened to 7.5
+rate & G sensor
+N·m (0.76 kgf-m, 5.5 ft-lb)?
+attachment bolt.
+
+VDC(diag)-93
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+8
+
+Step
+Check
+CHECK POWER SUPPLY OF YAW RATE & G Is the voltage 10 — 15 V?
+SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from yaw rate & G
+sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between yaw rate & G
+sensor and chassis ground.
+Connector & terminal
+(B230) No. 1 (+) — Chassis ground (–):
+CHECK YAW RATE & G SENSOR GROUND Is the resistance less than 10
+CIRCUIT.
+Ω?
+Measure the resistance between yaw rate & G
+sensor and chassis ground.
+Connector & terminal
+(B230) No. 4 — Chassis ground:
+CHECK OUTPUT OF YAW RATE & G SEN- Is the reading indicated on
+SOR WITH SUBARU SELECT MONITOR.
+monitor display –4 — 4 deg/s?
+1) Drive the vehicle on a flat road.
+2) Park the vehicle straight.
+3) Select “Current Data Display & Save” on the
+Subaru Select Monitor.
+4) Read the yaw rate output displayed on display.
+CHECK YAW RATE & G SENSOR.
+Is the same DTC displayed?
+1) Turn the ignition switch to OFF.
+2) Connect all connectors.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+1) Turn the ignition switch to OFF.
+2) Replace the yaw rate & G sensor. <Ref. to
+VDC-19, Yaw Rate and G Sensor.>
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+
+9
+
+CHECK OTHER DTC DETECTION.
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Is any other DTC displayed?
+
+VDC(diag)-94
+
+Yes
+Go to step 4.
+
+No
+Repair the yaw rate
+& G sensor power
+supply circuit.
+
+Go to step 5.
+
+Repair the yaw rate
+& G sensor ground
+circuit.
+
+Go to step 6.
+
+Replace the yaw
+rate & G sensor.
+<Ref. to VDC-19,
+Yaw Rate and G
+Sensor.>
+
+Go to step 7.
+
+Go to step 8.
+
+Replace the
+Go to step 9.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+Perform the diag- Malfunction is
+nosis according to found in original
+DTC. <Ref. to
+yaw rate & G senVDC(diag)-34, List sor.
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AU:DTC C0072 YAW RATE SENSOR COMMUNICATION
+DTC DETECTING CONDITION:
+Communication failure between yaw rate sensor and VDCCM
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+1 2 3 4
+
+B310
+22
+
+1
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+Step
+Check
+CHECK POWER SUPPLY FOR YAW RATE & Is the voltage 10 — 15 V?
+G SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from yaw rate & G
+sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between yaw rate & G
+sensor and chassis ground.
+Connector & terminal
+(B230) No. 1 (+) — Chassis ground (–):
+
+VDC(diag)-95
+
+Yes
+Go to step 2.
+
+No
+Repair the yaw rate
+& G sensor power
+supply circuit.
+
+12FO_US.book
+
+96 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+No
+CHECK YAW RATE & G SENSOR GROUND Is the resistance less than 10 Go to step 3.
+Repair the yaw rate
+CIRCUIT.
+Ω?
+& G sensor ground
+Measure the resistance between yaw rate & G
+circuit.
+sensor and chassis ground.
+Connector & terminal
+(B230) No. 4 — Chassis ground:
+CHECK YAW RATE & G SENSOR HARNESS. Is the resistance less than 1 Ω? Go to step 4.
+Repair the harness
+1) Disconnect the connector from the
+between yaw rate
+VDCCM&H/U.
+& G sensor and
+2) Measure the resistance between
+VDCCM&H/U.
+VDCCM&H/U and yaw rate & G sensor.
+Connector & terminal
+(B230) No. 3 — (B310) No. 10:
+(B230) No. 2 — (B310) No. 35:
+CHECK GROUND SHORT CIRCUIT IN YAW Is the resistance 1 MΩ or
+Go to step 5.
+Repair the harness
+RATE & G SENSOR HARNESS.
+more?
+between yaw rate
+Measure the resistance between yaw rate & G
+& G sensor and
+sensor and chassis ground.
+VDCCM&H/U.
+Connector & terminal
+(B230) No. 2 — Chassis ground:
+(B230) No. 3 — Chassis ground:
+CHECK YAW RATE & G SENSOR.
+Is the same DTC displayed?
+Go to step 6.
+Go to step 7.
+1) Turn the ignition switch to OFF.
+2) Connect all connectors.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK YAW RATE & G SENSOR.
+Is the same DTC displayed?
+Replace the
+Go to step 8.
+1) Turn the ignition switch to OFF.
+VDCCM only.
+2) Replace the yaw rate & G sensor. <Ref. to
+<Ref. to VDC-11,
+VDC-19, Yaw Rate and G Sensor.>
+REPLACEMENT,
+3) Clear the memory. <Ref. to VDC(diag)-25,
+VDC Control ModClear Memory Mode.>
+ule and Hydraulic
+4) Perform the Inspection Mode. <Ref. to
+Control Unit
+VDC(diag)-24, Inspection Mode.>
+(VDCCM&H/U).>
+5) Read the DTC.
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- Malfunction is
+nosis according to found in original
+DTC. <Ref. to
+yaw rate & G senVDC(diag)-34, List sor.
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-96
+
+12FO_US.book
+
+97 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AV:DTC C0072 SENSOR TYPE ABNORMAL
+DTC DETECTING CONDITION:
+Different yaw rate sensor specification
+TROUBLE SYMPTOM:
+• VDC does not operate.
+• Hill start assist does not operate.
+1
+
+2
+
+Step
+CHECK YAW RATE & G SENSOR IDENTIFICATION MARK.
+Check the identification mark on the sticker
+applied on the top of the yaw rate & G sensor.
+
+Check
+Yes
+Is the identification symbol cor- Go to step 2.
+rect?
+AT: S
+MT: R
+
+No
+Replace the yaw
+rate & G sensor
+with a genuine
+part. <Ref. to VDC19, Yaw Rate and
+G Sensor.>
+CHECK VDCCM&H/U IDENTIFICATION
+Is the identification symbol cor- Replace the
+Replace the
+SYMBOL.
+rect?
+VDCCM only.
+VDCCM&H/U.
+Check the identification symbol stamped on the AT: Z6
+<Ref. to VDC-11, <Ref. to VDC-7,
+upper part of the H/U.
+MT: Z7
+REPLACEMENT, VDC Control ModVDC Control Mod- ule and Hydraulic
+ule and Hydraulic Control Unit
+Control Unit
+(VDCCM&H/U).>
+(VDCCM&H/U).>
+
+AW:DTC C0073 LATERAL G SENSOR OFFSET IS TOO BIG
+NOTE:
+For the diagnostic procedure, refer to DTC C0073 “EXCESSIVE LATERAL G SENSOR SIGNAL”. <Ref. to
+VDC(diag)-98, DTC C0073 EXCESSIVE LATERAL G SENSOR SIGNAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+AX:DTC C0073 ABNORMAL LATERAL G SENSOR OUTPUT
+NOTE:
+For the diagnostic procedure, refer to DTC C0073 “EXCESSIVE LATERAL G SENSOR SIGNAL”. <Ref. to
+VDC(diag)-98, DTC C0073 EXCESSIVE LATERAL G SENSOR SIGNAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-97
+

@@ -1,0 +1,420 @@
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roof Trim
+EXTERIOR/INTERIOR TRIM
+
+25.Roof Trim
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the spot map light. <Ref. to LI-36, REMOVAL, Spot Map Light.>
+3) Remove the room light. <Ref. to LI-37, REMOVAL, Room Light.>
+4) Remove the sun visor. <Ref. to EI-62, REMOVAL, Sun Visor.>
+5) Remove the assist grip. <Ref. to EI-63, REMOVAL, Assist Grip.>
+6) Remove the upper inner trim. <Ref. to EI-58, REMOVAL, Upper Inner Trim.>
+7) Remove the rear quarter trim. <Ref. to EI-60,
+REMOVAL, Rear Quarter Trim.>
+8) Remove the sunroof opening trim. (model with
+sunroof)
+
+EI-00501
+
+9) Disconnect the harness connectors of the right
+and left front pillars, and the rear quarter (LH).
+10) Remove the clips, and then remove the roof
+trim.
+(A)
+
+(B)
+
+(B)
+
+(A)
+EI-03184
+
+EI-64
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roof Trim
+EXTERIOR/INTERIOR TRIM
+
+B: INSTALLATION
+1) Apply the roof cord and feeder cord along the mark-off line of the roof trim.
+Tape:
+Item number: 86359SC000/TAPE
+NOTE:
+Use the tape (service parts) by cutting into 80 mm × 50 mm (3.2 in × 2.0 in).
+
+(G)
+(B)
+(D)
+
+(A)
+
+(C)
+
+(F)
+(F)
+
+(G)
+
+(E)
+
+(H)
+EI-03087
+
+EI-65
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roof Trim
+EXTERIOR/INTERIOR TRIM
+
+(G)
+(I)
+
+(B)
+
+(A)
+
+(F)
+
+(G)
+
+(E)
+
+(H)
+EI-03088
+
+(A)
+(B)
+
+(C)
+
+Place the roof cord along the roof
+trim clamp to secure.
+Fix the roof cord branching point
+with the clip.
+
+(D)
+
+Attach the tape along the back
+side line of the sun visor.
+
+(F)
+
+(E)
+
+Adjust the excess roof cord to
+55±15 mm (2.2±0.6 in).
+Fix the roof cord branching point
+to the patch area of overhead console.
+Fix with the tape by adjusting the
+excess portion of cord at the (F)
+position.
+
+2) Install each part in the reverse order of removal.
+
+EI-66
+
+(G)
+(H)
+
+(I)
+
+Align the red tape of the feeder
+cord to the roof trim end.
+Affix with tape while aligning with
+the white tape of the feeder cord.
+Adjust the excess roof cord to
+55±15 mm (2.2±0.6 in).
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate Trim
+EXTERIOR/INTERIOR TRIM
+
+26.Rear Gate Trim
+
+(2) Remove the screws and detach the hand
+grip.
+
+A: REMOVAL
+1) Remove the high-mounted stop light. <Ref. to LI35, REMOVAL, High-mounted Stop Light.>
+2) Remove the clips, and remove the rear gate upper trim.
+
+NOTE:
+If the screw cover cannot be opened, perform the
+procedures indicated in the figure.
+
+(1)
+
+(2)
+
+(a)
+EI-02366
+
+(a) Precise screwdriver, etc
+
+EI-02088
+
+3) Using a plastic clip remover, disengage the trim
+tabs and remove the rear gate pillar trim.
+
+(1) Insert the precise screwdriver, etc.
+(2) With the precise screwdriver, etc inserted, push
+down the tab to disengage and pull it towards
+yourself.
+
+5) Remove the clips and rear gate lower trim.
+
+EI-01819
+
+4) Remove the hand grip and clip of rear gate.
+CAUTION:
+Be careful not to scratch the trim.
+EI-02089
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+EI-02365
+
+(1) Open the cover by using a plastic remover,
+etc.
+
+EI-67
+
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Floor Mat
+EXTERIOR/INTERIOR TRIM
+
+27.Floor Mat
+A: REMOVAL
+1) Remove the front seats. <Ref. to SE-7, REMOVAL, Front Seat.>
+2) Remove the rear seat cushion. <Ref. to SE-16,
+REMOVAL, Rear Seat.>
+3) Remove the console box. <Ref. to EI-49, Console Box.>
+4) Remove the console side panel. <Ref. to EI-50,
+CONSOLE FRONT PANEL, REMOVAL, Center
+Console.>
+5) Remove the lower inner trim. <Ref. to EI-56, REMOVAL, Lower Inner Trim.>
+6) Remove the fuel filler lid opener. <Ref. to SL-37,
+FUEL FILLER LID OPENER, REMOVAL, Remote
+Openers.>
+7) Remove the footrest.
+8) Remove the clips from the floor mat.
+9) Remove the mat hook on both sides.
+10) Remove the mat from toe board area.
+11) Remove the mat from rear heater duct.
+12) Roll the mat, and then take it out of opened rear
+door.
+
+(AT)
+
+EI-01939
+
+(AT) Automatic transmission model
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+NOTE:
+• Secure the mat firmly with hook and clip.
+• Insert the mat edge firmly into the groove of side
+sill cover.
+
+EI-68
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate Garnish
+EXTERIOR/INTERIOR TRIM
+
+28.Rear Gate Garnish
+A: REMOVAL
+1) Remove the rear gate trim. <Ref. to EI-67, REMOVAL, Rear Gate Trim.>
+2) Remove the rear wiper motor. <Ref. to WW-23,
+Rear Wiper Motor.>
+3) Disconnect the connectors (white arrows).
+4) Remove the nuts (black and gray arrows).
+
+EI-02096
+
+5) Remove the clips and rear gate garnish.
+
+EI-02097
+
+B: INSTALLATION
+CAUTION:
+Make sure that the harness grommet is securely installed.
+If not properly installed, this may cause leaks.
+Install each part in the reverse order of removal.
+Tightening torque
+4.5 N·m (0.46 kgf-m, 3.3 ft-lb)
+
+EI-69
+
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Heat Shield Cover
+EXTERIOR/INTERIOR TRIM
+
+29.Heat Shield Cover
+
+3. REAR HEAT SHIELD COVER
+
+A: REMOVAL
+
+1) Remove the rear exhaust pipe and muffler.
+2) Remove the bolts, and remove the rear heat
+shield cover.
+
+1. FRONT HEAT SHIELD COVER
+1) Disconnect the ground cable from battery.
+2) Disconnect the connector from oxygen (A/F)
+sensor.
+• Turbo model: <Ref. to EX(H4DOTC)-7, REMOVAL, Center Exhaust Pipe.>
+• Non-turbo model: <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+3) Remove the exhaust pipe and muffler.
+4) Remove the four bolts to remove the front heat
+shield cover.
+
+EI-01909
+
+B: INSTALLATION
+(A)
+
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EI-22, HEAT SHIELD COVER,
+COMPONENT, General Description.>
+
+DI-00211
+
+(A) Transmission mount
+
+2. CENTER HEAT SHIELD COVER
+1) Remove the rear exhaust pipe and muffler.
+2) Remove the propeller shaft. (Turbo model only)
+<Ref. to DS-10, REMOVAL, Propeller Shaft.>
+3) Remove the bolt (A), nut (B) and clip (C) to remove center heat shield cover.
+(B)
+
+(C)
+
+(B)
+
+(A)
+EI-02007
+
+(B)
+
+(B)
+
+(A)
+EI-02141
+
+EI-70
+
+12FO_US.book
+
+71 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Trailer Hitch
+EXTERIOR/INTERIOR TRIM
+
+30.Trailer Hitch
+A: REMOVAL
+1) Remove the muffler.
+2) Remove the trailer hitch harness.
+
+EI-02158
+
+3) Remove the rear bumper face. <Ref. to EI-36,
+REAR BUMPER FACE, REMOVAL, Rear
+Bumper.>
+4) Remove the bolts, then remove the side plate
+lower.
+
+EI-02131
+
+5) Remove the nuts, and then remove the trailer
+hitch main frame assembly.
+CAUTION:
+The trailer hitch main frame assembly is heavy.
+Be careful when removing.
+
+EI-02132
+
+6) Remove the side plate upper from the vehicle.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EI-23, TRAILER HITCH, COMPONENT, General Description.>
+
+EI-71
+

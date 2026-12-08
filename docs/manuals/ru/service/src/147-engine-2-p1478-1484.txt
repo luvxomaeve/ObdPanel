@@ -1,0 +1,397 @@
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Assembly
+FUEL INJECTION (FUEL SYSTEMS)
+
+12.Tumble Generator Valve Assembly
+
+8) Remove the tumble generator valve assembly
+from the intake manifold.
+
+A: REMOVAL
+1) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+2) Remove the collector cover.
+3) Disconnect the ground cable from battery.
+
+IN-00203
+
+4) Open the fuel filler lid and remove the fuel filler
+cap.
+5) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+6) Disconnect the connector from the tumble generator valve assembly.
+
+FU-04751
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+Tightening torque:
+8.3 N·m (0.8 kgf-m, 6.1 ft-lb)
+
+C: INSPECTION
+1) Check that the tumble generator valve assembly
+has no deformation, cracks or other damages.
+2) Check tumble generator valve for contamination
+or clogging.
+
+FU-05811
+
+7) Remove
+the
+fuel
+injector.
+<Ref.
+FU(H4DOTC)-45, REMOVAL, Fuel Injector.>
+
+to
+
+FU(H4DOTC)-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Actuator
+FUEL INJECTION (FUEL SYSTEMS)
+
+13.Tumble Generator Valve Actuator
+A: SPECIFICATION
+The tumble generator valve assembly cannot be
+disassembled.
+Refer to “Tumble Generator Valve Assembly” for
+removal and installation procedures. <Ref. to
+FU(H4DOTC)-48, REMOVAL, Tumble Generator
+Valve Assembly.> <Ref. to FU(H4DOTC)-48, INSTALLATION, Tumble Generator Valve Assembly.>
+
+FU(H4DOTC)-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Flow Control Solenoid Valve
+FUEL INJECTION (FUEL SYSTEMS)
+
+14.Oil Flow Control Solenoid
+Valve
+
+D: ASSEMBLY
+
+A: REMOVAL
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+2) Apply liquid gasket to the two bolts securing oil
+return cover.
+
+Oil flow control solenoid valve is a unit with front
+camshaft cap.
+Refer to “Camshaft” for removal procedures. <Ref.
+to ME(H4DOTC)-60, REMOVAL, Camshaft.>
+
+B: INSTALLATION
+Refer to “Camshaft” for installation procedure.
+<Ref. to ME(H4DOTC)-63, INSTALLATION, Camshaft.>
+
+C: DISASSEMBLY
+1) Remove the two mounting bolts securing oil return cover, and remove the oil return cover and
+gasket.
+2) Remove the bolt securing oil flow control solenoid valve, and remove the oil flow control solenoid
+valve.
+
+1) Install the oil flow control solenoid valve.
+
+Liquid gasket:
+THREE BOND 1324 (Part No. 004403042) or
+equivalent
+3) Attach the oil return cover and gasket.
+NOTE:
+Use a new gasket.
+Tightening torque:
+9 N·m (0.9 kgf-m, 6.6 ft-lb)
+
+(D)
+(C)
+(B)
+
+(A)
+
+(D)
+(C)
+(B)
+
+(A)
+FU-05700
+
+FU-05699
+
+(A)
+(B)
+(C)
+(D)
+
+Oil flow control solenoid valve
+Oil return cover
+Gasket
+Front camshaft cap
+
+(A)
+(B)
+(C)
+(D)
+
+Oil flow control solenoid valve
+Oil return cover
+Gasket
+Front camshaft cap
+
+E: INSPECTION
+1) Check that the oil flow control solenoid valve has
+no deformation, cracks or other damages.
+2) Measure the resistance between the oil flow
+control solenoid valve terminals.
+
+2 1
+
+EC-02428
+
+Terminal No.
+1 and 2
+
+FU(H4DOTC)-50
+
+Standard
+7.4±0.5 Ω (when 20°C (68°F))
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wastegate Control Solenoid Valve
+FUEL INJECTION (FUEL SYSTEMS)
+
+15.Wastegate Control Solenoid
+Valve
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+C: INSPECTION
+1. WASTEGATE CONTROL SOLENOID
+VALVE
+1) Check that the wastegate control solenoid valve
+has no deformation, cracks or other damages.
+2) Check the resistance between the wastegate
+control solenoid valve terminals.
+
+2 1
+
+IN-00203
+
+3) Disconnect the connector (A) from the wastegate control solenoid valve.
+4) Disconnect the vacuum hose (B) and air control
+hose (C) from the wastegate control solenoid valve.
+5) Remove the wastegate control solenoid valve
+from the bracket.
+(B)
+
+EC-02426
+
+Terminal No.
+1 and 2
+
+Standard
+28±2 Ω (when 20°C (68°F))
+
+3) Check that air does not come out from (B) when
+air is blown into (A).
+
+(C)
+
+(A)
+
+(B)
+
+(A)
+FU-05739
+FU-04069
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU(H4DOTC)-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wastegate Control Solenoid Valve
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) Connect the battery positive terminal to the terminal No. 1 and the battery negative terminal to the
+terminal No. 2. Check that air is discharged from
+(B), when supplying air to (A).
+
+2 1
+
+(A)
+
+(B)
+
+FU-04070
+
+2. OTHER INSPECTIONS
+Check that the vacuum hose and air control hose
+have no cracks, damage or loose part.
+
+FU(H4DOTC)-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Oxygen (A/F) Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+16.Front Oxygen (A/F) Sensor
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+If lubricant is spilt onto the exhaust pipe, wipe it
+off completely with cloth to avoid emission of
+smoke or causing a fire.
+1) Before installing front oxygen (A/F) sensor, apply anti-seize compound only to the threaded portion of front oxygen (A/F) sensor to make the next
+removal easier.
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+CAUTION:
+Never apply anti-seize compound to the protector of front oxygen (A/F) sensor.
+IN-00203
+
+3) Remove the air intake duct (rear) and air cleaner
+case. <Ref. to IN(H4DOTC)-10, REMOVAL, Air Intake Duct.> <Ref. to IN(H4DOTC)-8, REMOVAL,
+Air Cleaner Case.>
+4) Disconnect the connectors from front oxygen (A/
+F) sensor.
+
+Anti-seize compound:
+NEVER-SEEZ NSN, JET LUBE SS-30 or
+equivalent
+2) Install the front oxygen (A/F) sensor.
+Tightening torque:
+30 N·m (3.1 kgf-m, 22.1 ft-lb)
+
+FU-04624
+
+FU-05717
+
+5) Lift up the vehicle.
+6) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+7) Apply spray-type lubricant to the threaded portion of front oxygen (A/F) sensor, and leave it for
+one minute or more.
+8) Remove the front oxygen (A/F) sensor.
+
+3) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+4) Lower the vehicle.
+5) Connect the connector of front oxygen (A/F)
+sensor.
+
+CAUTION:
+When removing the front oxygen (A/F) sensor,
+wait until exhaust pipe cools, otherwise it will
+damage the exhaust pipe.
+FU-05717
+
+6) Install the air intake duct (rear) and air cleaner
+case. <Ref. to IN(H4DOTC)-8, INSTALLATION, Air
+Cleaner Case.> <Ref. to IN(H4DOTC)-10, INSTALLATION, Air Intake Duct.>
+
+FU-04624
+
+FU(H4DOTC)-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Oxygen (A/F) Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+7) Connect the battery ground terminal.
+
+IN-00203
+
+8) Install the collector cover.
+
+C: INSPECTION
+1) Check that the front oxygen (A/F) sensor has no
+deformation, cracks or other damages.
+2) Measure the resistance between front oxygen
+(A/F) sensor terminals.
+
+2 1
+4 3
+FU-05147
+
+Terminal No.
+2 and 4
+
+Standard
+2.4±0.24 Ω (when 20°C (68°F))
+
+FU(H4DOTC)-54
+

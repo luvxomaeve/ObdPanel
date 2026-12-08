@@ -1,0 +1,788 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+IDENTIFICATION
+
+ID
+1.
+
+Page
+Identification ...............................................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Identification
+IDENTIFICATION
+
+1. Identification
+A: IDENTIFICATION
+1. IDENTIFICATION NUMBER AND LABEL LOCATIONS
+The V.I.N. (Vehicle Identification Numbers) is used to classify the vehicle.
+• Positioning of the plate label for identification
+(5)
+
+(1)
+
+(2),(4)
+
+(3)
+
+ID-00372
+
+(1)
+(2)
+
+Vehicle identification number
+(V.I.N.)
+MVSS label (attached to left side
+of vehicle)
+
+(3)
+
+Tire inflation pressure label
+
+(4)
+
+Model number label (attached to
+right side of vehicle)
+
+• MVSS label
+
+ID-00267
+
+• Model number label
+
+ID-00375
+
+ID-2
+
+(5)
+
+Vehicle identification number
+(V.I.N. plate)
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Identification
+IDENTIFICATION
+
+• Engine
+(1)
+
+(2)
+
+ID-00384
+
+(1) Engine serial number (punch mark)
+(2) Engine type (casting) crankcase upper side
+
+• Automatic transmission
+
+(1)
+
+ID-00262
+
+(1) AT type and transmission serial number label
+
+• Manual transmission
+
+(1)
+
+ID-00357
+
+(1) MT type and transmission serial number label
+
+• Rear differential
+(1)
+
+ID-00257
+
+(1) Type (white paint)
+
+ID-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Identification
+IDENTIFICATION
+
+2. MEANING OF V.I.N.
+The meaning of the V.I.N. is as follows:
+]JF2SHAACXCG400001[
+The starting and ending brackets ( ] [ ) are stop marks.
+Digits
+1—3
+4
+5
+6
+
+JF2
+S
+H
+A
+
+Code
+
+Meaning
+Manufacturer body area
+Car line
+Body type
+Displacement class
+
+7
+
+A
+
+Grade
+
+8
+
+C
+
+9
+10
+11
+
+X
+C
+G
+
+Restraint or GVWR
+class
+Check numbers
+Model year
+Transmission type
+
+12 — 17
+
+400001
+
+Serial number
+
+Details
+JF2: FHI manufactured passenger car
+S: Forester
+H: Wagon
+A: 2.5 L non-turbo U5
+B: 2.5 L non-turbo U6
+C: 2.5 L non-turbo C0
+D: 2.5 L non-turbo C4
+E: 2.5 L non-turbo C5
+F: 2.5 L non-turbo C6
+G: 2.5 L turbo U4
+H: 2.5 L turbo C0
+J: 2.5 L turbo C4
+A: Base (X)
+B: X Plus
+C: PREMIUM
+D: PREMIUM All Weather Pack
+E: LIMITED
+F: LIMITED Navi
+G: LIMITED Plus
+H: LIMITED Plus Navi
+C: Manual belt, dual airbags, side airbags + curtain airbags,
+Class C (GVWR 4001 — 5000 lb)
+X or 0 — 9
+C: 2012MY
+G: Full-time AWD 5MT single range
+H: Full-time AWD 4AT
+400001 — 599999
+
+3. MODEL NUMBER PLATE
+The model number plate indicates: the applied model, the option code, the trim code, the engine type, the
+transmission type, and the exterior color code. This information is helpful when placing orders for parts.
+SHMDY3F
+Digits
+
+Code
+
+1
+2
+3
+
+S
+H
+M
+
+4
+5
+6
+
+D
+Y
+3
+
+7
+
+F
+
+Meaning
+Series
+Body type
+Total engine displacement
+Drive system
+Model year
+Destination
+Grade
+
+Transmission, fuel feed
+system
+
+Details
+S: Forester
+H: Wagon
+9: 2.5 L AWD (turbo)
+M: 2.5 L AWD (non-turbo)
+D: 2012MY
+Y: U.S.A., Canada
+3: X
+4: X Plus
+5: X PREMIUM
+6: X LIMITED
+7: X LIMITED Plus
+F: XT
+H: XT LIMITED
+J: XT LIMITED Plus
+F: DOHC MFI 5MT
+S: DOHC MFI 4AT
+T: DOHC MFI turbo 4AT
+
+ID-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Identification
+IDENTIFICATION
+
+The engine and transmission type are as follows.
+Engine
+• 2.5 L turbo
+EJ255BPWMB
+Digits
+1 and 2
+3 and 4
+5
+6
+7
+8 — 10
+
+Code
+
+Meaning
+Engine type symbol
+Displacement
+Fuel feed device
+Exhaust regulations
+Mounted transmission
+Detailed specifications
+
+Details
+EJ: 4 cylinder
+25: 2.5 L
+5: MFI DOHC turbo
+B: For all states
+P: 4AT
+Used when ordering parts. For details, refer to the parts catalog.
+
+Code
+
+Details
+
+EJ
+25
+5
+B
+P
+WMB
+
+• 2.5 L non-turbo
+FB25BAYNWB
+Digits
+1 and 2
+3 and 4
+5
+6
+
+FB
+25
+B
+A
+
+Meaning
+Engine type symbol
+Displacement
+Fuel feed device
+Exhaust regulations
+
+7
+8
+
+Y
+N
+
+Intake/exhaust system
+Mounted transmission
+
+9 and 10
+
+WB
+
+Detailed specifications
+
+FB: 4 cylinder
+25: 2.5 L
+B: MFI DOHC
+A: For states not using California emission standards
+C: For states using California emission standards
+Y: Intake AVCS, TGV, EGR
+A: 5MT
+N: 4AT
+Used when ordering parts. For details, refer to the parts catalog.
+
+ID-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Identification
+IDENTIFICATION
+
+Transmission
+1. MT
+TY758VCZAA
+Digits
+1
+2
+3 and 4
+
+T
+Y
+75
+
+Code
+
+5
+6
+
+8
+V
+
+7
+8 — 10
+
+C
+ZAA
+
+Meaning
+Transmission
+Transmission system
+Distance between gear
+center
+Classification
+Transmission specifications
+Mounted engine
+Detailed specifications
+
+Details
+T: Transmission
+Y: Full-time AWD MT center differential
+75: Between main shaft and drive pinion
+8: 5MT
+V: Full-time AWD single range 5MT with viscous coupling center
+differential
+C: 2.5 L DOHC
+Used when ordering parts. For details, refer to the parts catalog.
+
+2. AT
+TZ1B8LCXAA
+Digits
+
+Code
+
+1
+2
+3 and 4
+5
+6
+
+T
+Z
+1B
+8
+L
+
+7
+
+C
+
+Meaning
+Transmission
+Transmission system
+Identification
+Classification
+Transmission specifications
+Mounted engine
+
+8 — 10
+
+XAA
+
+Detailed specifications
+
+Details
+T: Transmission
+Z: Full-time AWD AT MPT
+1B: 4AT
+8: 4AT
+L: MP-T type full-time AWD direct 4AT
+B: 2.5 L DOHC turbo
+C: 2.5 L DOHC
+Used when ordering parts. For details, refer to the parts catalog.
+
+Rear differential
+T2
+Code
+B1
+T2
+TP
+
+Reduction gear ratio
+4.111
+4.111
+4.444
+
+LSD
+None
+None
+None
+
+ID-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Identification
+IDENTIFICATION
+
+Option code
+4X
+• 1-digit number
+OP code
+Aluminum wheel (16-inch)
+Aluminum wheel (17-inch)
+Leather seats and leather door
+trim center decoration
+Power seat
+Cruise control
+Front fog light
+HID headlight
+Dark colored glass
+Side airbag
+Curtain airbag
+Special edition
+
+B
+
+D
+—
+
+—
+—
+
+—
+
+I
+
+M
+—
+
+N
+—
+
+O
+
+—
+
+—
+
+—
+
+—
+
+—
+
+U
+—
+
+3
+—
+—
+
+4
+—
+—
+
+6
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+—
+—
+—
+—
+—
+
+—
+
+—
+
+—
+
+—
+—
+
+—
+
+—
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+B
+
+D
+
+F
+
+I
+
+S
+
+T
+
+—
+—
+—
+
+—
+—
+—
+—
+—
+
+O
+—
+—
+—
+—
+—
+
+X
+—
+—
+—
+—
+—
+—
+
+1
+—
+—
+—
+—
+—
+—
+
+2
+—
+—
+—
+—
+—
+—
+
+4
+—
+—
+—
+—
+—
+—
+
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+
+• 2-digit number
+OP code
+Sunroof
+High grade audio
+High grade audio display
+Navigation system
+Seat heater
+Front wiper deicer
+Heated mirror
+Special edition
+
+—
+—
+
+—
+
+—
+
+—
+
+—
+—
+
+ID-7
+
+—
+—
+—
+—
+
+—
+
+—
+
+—
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Identification
+IDENTIFICATION
+
+ID-8
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+RECOMMENDED MATERIALS
+
+RM
+1.
+
+Page
+Recommended Materials ...........................................................................2
+

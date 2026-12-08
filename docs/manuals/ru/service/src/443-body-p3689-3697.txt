@@ -1,0 +1,483 @@
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wiper Blade
+WIPER AND WASHER SYSTEMS
+
+4. Wiper Blade
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install each part in the reverse order of removal.
+2) Confirm that the clip is locked securely.
+
+1. FRONT
+
+C: DISASSEMBLY
+1. FRONT
+
+3
+
+2
+
+Pull side (A) of the wiper rubber stopper and remove the rubber from the blade assembly.
+2
+(A)
+1
+
+WW-00530
+
+1) Pull up locking clip (A), and push the arm into the
+blade assembly side. (Arrow 2)
+2) While lifting the arm, pull out (Arrow 3), and remove the blade assembly from the arm.
+
+WW-00579
+
+2. REAR
+
+2. REAR
+
+Turn the blade in the direction of arrow (A) and remove it from arm.
+
+Pull the wiper rubber top slightly from stopper (A)
+and pull out completely.
+(A)
+
+(1)
+
+(2)
+
+(3)
+
+(A)
+WW-00143
+
+WW-00207
+
+(A) Turn the wiper blade.
+(1) Wiper arm
+(2) Wiper blade
+(3) Wiper blade attachment section
+
+WW-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wiper Blade
+WIPER AND WASHER SYSTEMS
+
+D: ASSEMBLY
+
+2) Insert the wiper rubber until its top end protrudes
+approx. 20 mm (0.79 in) from stopper (D).
+
+1. FRONT
+1) Insert the wiper rubber onto the blade so that the
+stopper is in the position shown in the figure.
+
+20 mm ( 0.79 in. )
+
+D
+
+WW-00146
+
+3) Insert the wiper rubber into claw (A).
+WW-00501
+
+2) Make sure the wiper rubber is securely fastened
+to the pull stopper (A).
+
+A
+
+WW-00147
+
+E: INSPECTION
+WW-00580
+
+2. REAR
+
+A
+
+B
+
+C
+
+1) When the wiper does not operate properly, inspect the following item.
+• Make sure the movable part of blade assembly
+moves smoothly.
+• Make sure the wiper rubber is not deformed or
+damaged.
+2) Replace with a new part if damage is found.
+
+D
+
+WW-00421
+
+1) Insert the wiper rubber through claw (B).
+
+A
+B
+
+WW-00145
+
+WW-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Washer Tank and Motor
+WIPER AND WASHER SYSTEMS
+
+5. Washer Tank and Motor
+
+7) Remove the bolts and nuts and remove the
+washer tank.
+
+A: REMOVAL
+1) Open the front hood.
+2) Disconnect the ground cable from battery.
+3) Remove the front bumper. <Ref. to EI-29, REMOVAL, Front Bumper.>
+4) Remove the clip of the washer tank duct.
+
+WW-00641
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+
+WW-00480
+
+5) Remove the washer motor cover, and disconnect the connector.
+
+Tightening torque:
+6.0 N·m (0.61 kgf-m, 4.4 ft-lb)
+2) Adjust the headlight beam and fog light beam.
+• Adjust the headlight beam. <Ref. to LI-19,
+HEADLIGHT BEAM ADJUSTMENT, ADJUSTMENT, Headlight Assembly.>
+• Adjust the fog light beam. (Model with fog light)
+<Ref. to LI-26, FOG LIGHT AIMING, ADJUSTMENT, Front Fog Light Assembly.>
+
+C: DISASSEMBLY
+Pull out the washer motor from the tank.
+
+WW-00565
+
+6) Prepare a container before disconnecting the
+washer hose and drain all washer fluid in the tank.
+
+(A)
+
+(A) Front
+(B) Rear
+
+WW-00483
+
+WW-15
+
+(B)
+
+WW-00286
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Washer Tank and Motor
+WIPER AND WASHER SYSTEMS
+
+D: ASSEMBLY
+1) Assemble each part in the reverse order of disassembly.
+2) Confirm that water does not leak from installation area of motor.
+
+E: INSPECTION
+Apply battery voltage to the connector terminal of
+the washer motor and make sure that the motor operates.
+
+WW-00287
+
+WW-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Wiper Arm
+WIPER AND WASHER SYSTEMS
+
+6. Front Wiper Arm
+A: REMOVAL
+1) Open the front hood.
+2) Remove the cap.
+3) Remove the nut, and remove the arm.
+
+WW-00578
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+2) Operate the wiper once.
+3) Align the wiper blade to ceramic print point mark
+(A) of front window panel.
+
+(A)
+
+WW-00048
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to WW-3, FRONT WIPER, COMPONENT, General Description.>
+
+C: ADJUSTMENT
+Operate the wiper once. Align the wiper blade to
+ceramic print point mark (A) of front window panel.
+
+(A)
+
+WW-00048
+
+WW-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Wiper Motor and Link
+WIPER AND WASHER SYSTEMS
+
+7. Front Wiper Motor and Link
+
+4) Install the wiper motor assembly.
+
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Remove the cowl panel. <Ref. to EI-38, REMOVAL, Cowl Panel.>
+3) Disconnect the connector of motor.
+4) Remove the bolt, and remove the wiper link.
+
+WW-00569
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to WW-3, FRONT WIPER, COMPONENT, General Description.>
+5) Tighten the nut of the link plate and motor assembly.
+WW-00567
+
+® bolt and nuts, and remove
+
+5) Remove the TORX
+the wiper motor assembly.
+
+WW-00570
+
+CAUTION:
+Tighten the nut where rod (A) and link plate (B)
+is aligned in a straight line.
+
+WW-00569
+
+(A)
+
+WW-00570
+
+(B)
+
+WW-00571
+
+B: INSTALLATION
+1) Connect the battery ground terminal.
+2) To confirm that the motor is at the auto stop position, connect the harness to the motor and turn
+the wiper switch to ON/OFF once.
+3) Disconnect the ground cable from battery.
+
+Tightening torque:
+Tighten to 8.5 N·m (0.87 kgf-m, 6.3 ft-lb) by
+115°.
+6) Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to WW-3, FRONT WIPER, COMPONENT, General Description.>
+
+WW-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Wiper Motor and Link
+WIPER AND WASHER SYSTEMS
+
+C: INSPECTION
+1) Check that the wiper motor operates at low
+speed when the battery is connected to the connectors terminal as shown in the figure.
+
+4) Connect the battery and confirm that the motor
+stops at the automatic stop position after the motor
+operates at low speed.
+
+3 2 1
+5 4
+
+3 2 1
+5 4
+
+WW-00505
+WW-00502
+
+2) Check that the wiper motor operates at high
+speed when the battery is connected to the connectors terminal as shown in the figure.
+
+3 2 1
+5 4
+
+WW-00503
+
+3) Connect the battery to the terminals to the connector, run the motor at low speed, and then disconnect the terminal to stop the wiper motor in mid
+motion.
+
+3 2 1
+5 4
+
+WW-00504
+
+WW-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Washer Nozzle
+WIPER AND WASHER SYSTEMS
+
+8. Front Washer Nozzle
+
+D: ADJUSTMENT
+
+A: REMOVAL
+
+1) Turn the wiper switch to OFF position.
+2) While the vehicle is at a standstill, insert the
+washer nozzle adjustment tool (a) into upper side
+(c) and lower side (b) of the washer nozzle to perform necessary adjustment.
+
+1) Remove the cowl panel. <Ref. to EI-38, REMOVAL, Cowl Panel.>
+2) Remove the washer hose from the washer nozzle.
+3) Using a driver with a narrow tip, etc., remove the
+washer nozzle from the cowl panel.
+
+WW-00576
+(a)
+
+B: INSTALLATION
+
+(c)
+
+1) Install each part in the reverse order of removal.
+2) Adjust the washer nozzle position. <Ref. to WW20, ADJUSTMENT, Front Washer Nozzle.>
+
+(b)
+
+C: INSPECTION
+• Make sure the nozzle and hose are not clogged.
+• Make sure the hose is not bent.
+
+WW-20
+
+WW-00794
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Washer Nozzle
+WIPER AND WASHER SYSTEMS
+
+CAUTION:
+Washer nozzle is made of resin. If precision
+screwdriver (A) or equivalent is inserted into
+discharge port for adjustment, the discharge
+port can be deformed, and washer fluid cannot
+be sprayed.
+(A)
+
+(A)
+
+WW-00795
+
+3) Adjust the injection position of the washer fluid
+as shown in the figure.
+Injection position:
+A: 250 mm (9.84 in)
+B: 279 mm (10.99 in)
+(2)
+
+B
+
+(1)
+
+A
+
+A
+
+(1)
+PI-00672
+
+(1) Washer nozzle
+(2) Center of lower nozzle
+
+WW-21
+

@@ -1,0 +1,871 @@
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+14.Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+A: DTC B1100 INTEG. UNIT SYSTEM ERROR
+DTC DETECTING CONDITION:
+Memory read out error in body integrated unit
+TROUBLE SYMPTOM:
+LAN communication immobilizer function may not be executed normally.
+1
+
+2
+
+Step
+Check
+CHECK DTC.
+Is B1100 current malfunction?
+Check DTC indicated by body integrated unit.
+<Ref. to LAN(diag)-14, OPERATION, Subaru
+Select Monitor.>
+CHECK CONNECTOR.
+Is B1100 current malfunction?
+1) Turn the ignition switch to OFF.
+2) Disconnect the body integrated unit connector.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+LAN(diag)-34
+
+Yes
+Go to step 2.
+
+No
+Temporary
+EEPROM access
+error occurred.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+REMOVAL, Body
+Integrated Unit.>
+
+Temporary
+EEPROM access
+error occurred.
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+B: DTC B1101 BATT P/SUPPLY MALFUNCTION CONT
+DTC DETECTING CONDITION:
+• Open or short in battery power supply control circuit
+• Voltage malfunction caused by poor contact
+TROUBLE SYMPTOM:
+Each function stops operation.
+NOTE:
+• When B1102 BATT p/supply (backup) malfunction is output at the same time, all the function of body integrated unit may not operate.
+• B1101 may input when the battery run-out occurs.
+WIRING DIAGRAM:
+A:
+TO POWER SUPPLY CIRCUIT
+FB-18
+F/B FUSE NO. 7
+(B)
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+MB-29
+M/B FUSE NO. 8
+(B)
+
+B: B280
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+C: B281
+
+C20
+
+B17
+
+A28
+
+D27
+
+B6
+
+C2
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 2 2
+23 24 25
+26 27
+2 8 2 9 30
+
+BODY INTEGRATED UNIT
+A:
+
+i84
+
+B: B280
+
+C: B281 D: B279
+
+LAN00643
+
+Step
+1
+
+2
+
+3
+
+4
+
+Check
+Yes
+Is B1101 current malfunction? Go to step 2.
+
+No
+Go to step 5.
+
+Go to step 3.
+
+Go to step 5.
+
+Go to step 4.
+
+Replace the defective fuse.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+REMOVAL, Body
+Integrated Unit.>
+
+Repair or replace
+the open or
+shorted circuit
+between body integrated unit and
+fuse.
+
+CHECK DTC.
+Read the DTC of body integrated unit using
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+OPERATION, Subaru Select Monitor.>
+CHECK DTC.
+Is B1101 current malfunction?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from body integrated unit and reconnect.
+3) Wait approx. 2 minutes.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK FUSE.
+Is the fuse OK?
+1) Turn the ignition switch to OFF.
+2) Check the fuse.
+CHECK HARNESS.
+Is the voltage 8.5 — 16.5 V?
+1) Disconnect the body integrated unit connector (B280).
+2) Measure the voltage between body integrated unit connector and chassis ground using
+tester.
+Connector & terminal
+(B280) No. 6 (+) — Chassis ground (–):
+
+LAN(diag)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+5
+
+Step
+Check
+Yes
+No
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair or replace A temporary
+1) Turn the ignition switch to OFF.
+tor?
+the poor contact of change of voltage
+2) Disconnect the body integrated unit connecconnector.
+occurred.
+tor (B280).
+
+LAN(diag)-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+C: DTC B1102 BATT P/SUPPLY MALFUNCTION BACKUP
+DTC DETECTING CONDITION:
+• Open or short of battery power supply backup circuit
+• Voltage malfunction caused by poor contact
+TROUBLE SYMPTOM:
+No influence.
+NOTE:
+• When B1101 BATT p/supply (cont.) malfunction are output at the same time, all function of body integrated
+unit may not operate.
+• B1101 may input when the battery run-out occurs.
+WIRING DIAGRAM:
+A:
+TO POWER SUPPLY CIRCUIT
+FB-18
+F/B FUSE NO. 7
+(B)
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+MB-29
+M/B FUSE NO. 8
+(B)
+
+B: B280
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+C: B281
+
+C20
+
+B17
+
+A28
+
+D27
+
+B6
+
+C2
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 2 2
+23 24 25
+26 27
+2 8 2 9 30
+
+BODY INTEGRATED UNIT
+A:
+
+i84
+
+B: B280
+
+C: B281 D: B279
+
+LAN00643
+
+Step
+1
+
+2
+
+3
+
+4
+
+Check
+Yes
+Is B1102 current malfunction? Go to step 2.
+
+No
+Go to step 5.
+
+Go to step 3.
+
+Go to step 5.
+
+Go to step 4.
+
+Replace the defective fuse.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+REMOVAL, Body
+Integrated Unit.>
+
+Repair or replace
+the open or
+shorted circuit
+between body integrated unit and
+fuse.
+
+CHECK DTC.
+Read the DTC of body integrated unit using
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+OPERATION, Subaru Select Monitor.>
+CHECK DTC.
+Is B1102 current malfunction?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from body integrated unit and reconnect.
+3) Wait approx. 2 minutes.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK FUSE.
+Is the fuse OK?
+1) Turn the ignition switch to OFF.
+2) Check the fuse.
+CHECK HARNESS.
+Is the voltage 8.5 — 16.5 V?
+1) Disconnect the body integrated unit connector (B281).
+2) Measure the voltage between body integrated unit connector and chassis ground using
+tester.
+Connector & terminal
+(B281) No. 2 (+) — Chassis ground (–):
+
+LAN(diag)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+5
+
+Step
+Check
+Yes
+No
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair or replace A temporary
+1) Turn the ignition switch to OFF.
+tor?
+the poor contact of change of voltage
+2) Disconnect the body integrated unit connecconnector.
+occurred.
+tor (B281).
+
+LAN(diag)-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+D: DTC B1103 IGNITION POWER FAILURE
+DTC DETECTING CONDITION:
+• Open or short in IGN power supply circuit
+• Voltage malfunction caused by poor contact
+TROUBLE SYMPTOM:
+Error related to LAN system will not be detected.
+NOTE:
+B1103 may output when the ignition switch turns to ON with the weak battery condition.
+WIRING DIAGRAM:
+A:
+TO POWER SUPPLY CIRCUIT
+FB-29
+F/B FUSE NO. 31
+(ACC)
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+FB-38
+F/B FUSE NO. 12
+(IG)
+
+B: B280
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+C: B281
+
+C20
+
+B17
+
+A28
+
+D27
+
+B7
+
+B1
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 2 2
+23 24 25
+26 27
+2 8 2 9 30
+
+BODY INTEGRATED UNIT
+A:
+
+i84
+
+B: B280
+
+C: B281 D: B279
+
+LAN00644
+
+Step
+1
+
+2
+
+3
+
+4
+
+5
+
+Check
+Yes
+Is B1103 current malfunction? Go to step 2.
+
+No
+Go to step 5.
+
+CHECK DTC.
+Read the DTC of body integrated unit using
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+OPERATION, Subaru Select Monitor.>
+CHECK DTC.
+Is B1103 current malfunction? Go to step 3.
+Go to step 5.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from body integrated unit and reconnect.
+3) Turn the ignition switch to ON.
+4) Wait approx. 2 minutes.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK FUSE.
+Is the fuse OK?
+Go to step 4.
+Replace the defec1) Turn the ignition switch to OFF.
+tive fuse.
+2) Check the fuse.
+CHECK HARNESS.
+Is the voltage 8.5 — 16.5 V?
+Replace the body Repair or replace
+1) Disconnect the body integrated unit connecintegrated unit.
+the open or
+tor (B280).
+<Ref. to SL-44,
+shorted circuit
+2) Turn the ignition switch to ON.
+REMOVAL, Body between body inte3) Measure the voltage between body inteIntegrated Unit.> grated unit and
+grated unit connector and chassis ground using
+fuse.
+tester.
+Connector & terminal
+(B280) No. 1 (+) — Chassis ground (–):
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair or replace A temporary
+1) Turn the ignition switch to OFF.
+tor?
+the poor contact of change of voltage
+connector.
+occurred.
+2) Disconnect the body integrated unit connector (B280).
+
+LAN(diag)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+E: DTC B1104 ACC POWER FAILURE
+DTC DETECTING CONDITION:
+• Open or short in ACC power supply circuit
+• Voltage malfunction caused by poor contact
+TROUBLE SYMPTOM:
+Does not exist.
+NOTE:
+B1104 may output when the ignition switch turns to ACC with the weak battery condition.
+WIRING DIAGRAM:
+A:
+TO POWER SUPPLY CIRCUIT
+FB-29
+F/B FUSE NO. 31
+(ACC)
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+FB-38
+F/B FUSE NO. 12
+(IG)
+
+B: B280
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+C: B281
+
+C20
+
+B17
+
+A28
+
+D27
+
+B7
+
+B1
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 2 2
+23 24 25
+26 27
+2 8 2 9 30
+
+BODY INTEGRATED UNIT
+A:
+
+i84
+
+B: B280
+
+C: B281 D: B279
+
+LAN00644
+
+Step
+1
+
+2
+
+3
+
+4
+
+5
+
+Check
+Yes
+Is B1104 current malfunction? Go to step 2.
+
+No
+Go to step 5.
+
+CHECK DTC.
+Read the DTC of body integrated unit using
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+OPERATION, Subaru Select Monitor.>
+CHECK DTC.
+Is B1104 current malfunction? Go to step 3.
+Go to step 5.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from body integrated unit and reconnect.
+3) Turn the ignition switch to ON.
+4) Wait approx. 2 minutes.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK FUSE.
+Is the fuse OK?
+Go to step 4.
+Replace the defec1) Turn the ignition switch to OFF.
+tive fuse.
+2) Check the fuse.
+CHECK HARNESS.
+Is the voltage 8.5 — 16.5 V?
+Replace the body Repair or replace
+1) Disconnect the body integrated unit connecintegrated unit.
+the open or
+tor (B280).
+<Ref. to SL-44,
+shorted circuit
+2) Turn the ignition switch to ON.
+REMOVAL, Body between body inte3) Measure the voltage between body inteIntegrated Unit.> grated unit and
+grated unit connector and chassis ground using
+fuse.
+tester.
+Connector & terminal
+(B280) No. 7 (+) — Chassis ground (–):
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair or replace A temporary
+1) Turn the ignition switch to OFF.
+tor?
+the poor contact of change of voltage
+connector.
+occurred.
+2) Disconnect the body integrated unit connector (B280).
+
+LAN(diag)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+F: DTC B1105 KEY INTERLOCK CIRCUIT ABNORMAL
+DTC DETECTING CONDITION:
+Ground short of key interlock circuit
+TROUBLE SYMPTOM:
+Key interlock does not keep lock condition.
+WIRING DIAGRAM:
+TO POWER SUPPLY CIRCUIT
+B123
+
+MB-28
+M/B FUSE NO. 14
+(B)
+
+FB-38
+F/B FUSE NO. 12
+(IG)
+
+1 2
+KEY WARNING
+SWITCH
+3
+
+4
+B350
+B350
+D2
+
+B1
+
+D22
+
+1 2 3 4
+
+B: B280
+
+D: B279
+
+BODY INTEGRATED UNIT
+D11
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+KEY LOCK
+SOLENOID
+2
+
+KEY LOCK
+1
+
+1
+B350
+
+B123
+
+B124
+B: B280
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+LAN00606
+
+1
+
+2
+
+Step
+Check
+Yes
+CHECK DTC.
+Is B1105 current malfunction? Go to step 2.
+1) Insert the ignition key.
+2) Shift to the Neutral range.
+3) Read the DTC of body integrated unit using
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+OPERATION, Subaru Select Monitor.>
+CHECK DTC.
+Is B1105 current malfunction? Go to step 3.
+1) Shift the select lever to P range.
+2) Remove the ignition key.
+3) Disconnect the key lock solenoid connector
+(B350) and body integrated unit connector
+(B279).
+4) Connect the disconnected connectors.
+5) Insert the ignition key.
+6) Turn the ignition switch to ON and shift into
+Neutral.
+7) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+LAN(diag)-41
+
+No
+Go to step 8.
+
+Go to step 8.
+

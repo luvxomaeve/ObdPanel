@@ -1,0 +1,374 @@
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+ENGINE (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+1. ENGINE
+1
+
+Step
+Check
+CHECK ENGINE START FAILURE.
+Does the engine start?
+1) Ask the customer when and how the trouble
+occurred using the interview check list. <Ref. to
+EN(H4DOTC)(diag)-4, CHECK, Check List for
+Interview.>
+2) Start the engine.
+
+Yes
+Go to step 2.
+
+No
+Inspection using
+“Diagnostics for
+Engine Start Failure”. <Ref. to
+EN(H4DOTC)(diag
+)-67, Diagnostics
+for Engine Starting
+Failure.>
+Inspection using
+“General Diagnostic Table”. <Ref. to
+EN(H4DOTC)(diag
+)-374, General
+Diagnostic Table.>
+Inspection using
+“Diagnostics Procedure for Subaru
+Select Monitor
+Communication”.
+<Ref. to
+EN(H4DOTC)(diag
+)-78, Diagnostic
+Procedure for Subaru Select Monitor
+Communication.>
+
+2
+
+CHECK ILLUMINATION OF MALFUNCTION Does the malfunction indicator Go to step 3.
+INDICATOR LIGHT.
+light illuminate?
+
+3
+
+CHECK COMMUNICATION STATUS.
+Does Subaru Select Monitor or Go to step 4.
+1) Turn the ignition switch to OFF.
+general scan tool communicate
+2) Connect the Subaru Select Monitor or gen- with vehicle normally?
+eral scan tool to data link connector.
+3) Turn the ignition switch to ON, and run the
+Subaru Select Monitor or general scan tool.
+NOTE:
+• Subaru Select Monitor
+For detailed procedures, refer to “Subaru Select
+Monitor”. <Ref. to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK DTC.
+Record the DTC. Repair the related
+Is DTC displayed on Subaru
+Read DTC using Subaru Select Monitor or gen- Select Monitor or general scan Repair the trouble parts.
+eral scan tool.
+tool?
+cause. <Ref. to
+NOTE:
+EN(H4DOTC)(diag If DTC is not
+NOTE:
+)-80, List of Diag- shown on the
+• Subaru Select Monitor
+nostic Trouble
+Refer to “Read Diagnostic Trouble Code” for
+screen
+although
+Code (DTC).> Go the malfunction indetailed operation procedure. <Ref. to
+to step 5.
+EN(H4DOTC)(diag)-42, Read Diagnostic Troudicator light illumible Code (DTC).>
+nates, perform the
+• General scan tool
+diagnosis of malFor detailed operation procedures, refer to the
+function indicator
+general scan tool operation manual.
+light circuit or combination
+meter.
+<Ref.
+to
+EN(H4DOTC)(diag)-60, Malfunction
+Indicator
+Light.>
+
+4
+
+EN(H4DOTC)(diag)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+ENGINE (DIAGNOSTICS)
+
+5
+
+6
+
+Step
+Check
+CHECK FREEZE FRAME DATA.
+Is freeze frame data displayed
+Check the freeze frame data using the Subaru on Subaru Select Monitor or
+Select Monitor or general scan tool.
+general scan tool?
+NOTE:
+• Subaru Select Monitor
+For detailed procedures, refer to “Subaru Select
+Monitor”. <Ref. to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+PERFORM DIAGNOSIS.
+Is DTC displayed on Subaru
+1) Perform the Clear Memory Mode. <Ref. to Select Monitor or general scan
+EN(H4DOTC)(diag)-55, Clear Memory Mode.> tool?
+2) Perform the Inspection Mode or Drive Cycle.
+<Ref. to EN(H4DOTC)(diag)-43, Inspection
+Mode.> <Ref. to EN(H4DOTC)(diag)-49, Drive
+Cycle.>
+
+EN(H4DOTC)(diag)-3
+
+Yes
+No
+Record the freeze Go to step 6.
+frame data. Repair
+the trouble cause.
+Go to step 6.
+
+Inspect using
+Finish the diagno“Diagnostic Proce- sis.
+dure with Diagnostic Trouble Code
+(DTC)”. <Ref. to
+EN(H4DOTC)(diag
+)-89, Diagnostic
+Procedure with
+Diagnostic Trouble
+Code (DTC).>
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+ENGINE (DIAGNOSTICS)
+
+2. Check List for Interview
+A: CHECK
+1. CHECK LIST NO. 1
+Check the following item when problem has occurred.
+NOTE:
+Use copies of this page for interviewing customers.
+Customer’s name
+Date of purchase
+Date of repair
+V.I.N.
+Weather
+
+Engine No.
+Fuel type
+
+Fine
+Cloudy
+Rainy
+Snowy
+Various/Others:
+
+Ambient air temperature
+
+Place
+
+Engine temperature
+
+Engine speed
+Vehicle speed
+Driving conditions
+
+Headlight
+Blower
+A/C compressor
+Radiator fan
+Front wiper
+Rear wiper
+
+km
+miles
+
+Odometer reading
+
+°C (°F)
+Hot
+Warm
+Cool
+Cold
+Highway
+Suburbs
+Inner city
+Uphill
+Downhill
+Rough road
+Others:
+Cold
+Warming-up
+After warming-up
+Any temperature
+Others:
+rpm
+km/h (MPH)
+Not affected
+At starting
+While idling
+At racing
+While accelerating
+While cruising
+While decelerating
+While turning (RH/LH)
+ON/
+OFF
+ON/
+OFF
+ON/
+OFF
+ON/
+OFF
+ON/
+OFF
+ON/
+OFF
+
+Rear defogger
+Audio
+Rear entertainment system
+Car phone
+Wireless device
+
+EN(H4DOTC)(diag)-4
+
+ON/
+ON/
+ON/
+ON/
+ON/
+
+OFF
+OFF
+OFF
+OFF
+OFF
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+ENGINE (DIAGNOSTICS)
+
+2. CHECK LIST NO. 2
+Check the following item about the vehicle’s state when the malfunction indicator light turns on.
+NOTE:
+Use copies of this page for interviewing customers.
+a) Other warning lights or indicators illuminate:
+Yes /
+No
+Fuel level warning light
+Charge warning light
+Engine coolant temperature warning light
+Oil pressure warning light
+ATF temperature warning light or SPORT indicator light
+Driver’s control center differential indicator light
+ABS warning light
+VDC warning light
+Cruise indicator light
+SI-CRUISE warning light
+Immobilizer indicator light
+STEERING warning light
+Electronic parking brake warning light
+Glow indicator
+Sedimentor warning light
+Others:
+b) Fuel level
+• Lack of fuel:
+Yes /
+No
+• Indicator position of fuel gauge:
+• Experienced running out of fuel:
+Yes /
+No
+c) Intentional connecting or disconnecting of harness connectors or spark plug cords:
+Yes /
+• What:
+d) Intentional connecting or disconnecting of hoses:
+Yes /
+No
+• What:
+e) Installing of other parts except genuine parts:
+Yes /
+No
+• What:
+• Where:
+f) Occurrence of noise:
+Yes /
+No
+• From where:
+• What kind:
+g) Occurrence of smell:
+Yes /
+No
+• From where:
+• What kind:
+h) Intrusion of water into engine compartment or passenger compartment:
+Yes /
+No
+i) Troubles occurred
+Engine does not start.
+Engine stalls during idling.
+Engine stalls while driving.
+Engine speed decreases.
+Engine speed does not decrease.
+Rough idling
+Poor acceleration
+Back fire
+After fire
+Does not shift.
+Excessive shift shock
+
+EN(H4DOTC)(diag)-5
+
+No
+

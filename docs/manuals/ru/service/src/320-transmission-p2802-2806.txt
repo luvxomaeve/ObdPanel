@@ -1,0 +1,474 @@
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Switch
+CLUTCH SYSTEM
+
+11.Clutch Switch
+
+3) Connect the clutch switch connector.
+4) Make sure that engine does not start with clutch
+pedal not depressed.
+5) Make sure that engine starts with clutch pedal
+fully depressed.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the instrument panel lower cover.
+3) Disconnect the connector of clutch switch.
+4) Remove the clutch switches.
+
+C: INSPECTION
+1. CLUTCH START SWITCH
+
+B: INSTALLATION
+1. CLUTCH SWITCH
+1) Move the clevis pin of push rod to left and right,
+retain it at the position where it moves smoothly,
+and measure the clutch pedal stroke.
+Clutch pedal full stroke A:
+130 — 135 mm (5.12 — 5.31 in)
+Tightening torque:
+T: 8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+T
+
+1) Perform the following inspections. If the clutch
+start switch does not operate normally, adjust the
+switch, and check it again. <Ref. to CL-28, ADJUSTMENT, Clutch Switch.>
+• Make sure that engine does not start with clutch
+pedal not depressed.
+• Make sure that engine starts with clutch pedal
+fully depressed.
+2) When the clutch start switch does not operate
+normally even if it is adjusted, check the clutch start
+switch for continuity.
+(1) Remove the clutch start switch. <Ref. to CL26, REMOVAL, Clutch Switch.>
+(2) Measure the resistance between terminal 1
+and 2 of the switch. If the resistance is not at the
+standard value, replace the switch.
+
+ON
+
+No. 1 — No. 2
+
+Specified
+resistance
+Less than 1 Ω
+
+OFF
+
+No. 1 — No. 2
+
+1 MΩ or more
+
+Condition
+A
+CL-00679
+
+2) If the clutch pedal stroke is out of specification,
+adjust the stroke. <Ref. to CL-23, ADJUSTMENT,
+Clutch Pedal.>
+3) Connect the clutch switch connector.
+
+Terminal No.
+
+1
+2
+
+2. CLUTCH START SWITCH
+1) Fully depress the clutch pedal and hold it.
+2) Install the clutch pedal plate and clutch switch so
+that the gap between them is 2.0 — 2.5 mm (0.08
+— 0.10 in), and then tighten the lock nut.
+CL-00102
+
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+(A)
+
+(C)
+(B)
+
+CL-00696
+
+(A) Plate
+(B) Clutch start switch
+(C) 2.0 — 2.5 mm (0.08 — 0.10 in)
+
+CL-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Switch
+CLUTCH SYSTEM
+
+(3) Check that the switch is turned on and off in
+Dimension L.
+
+(2) Measure the resistance between terminal 1
+and 2 of the switch. If the resistance is not at the
+standard value, replace the switch.
+
+Dimension L:
+4 — 5.5 mm (0.16 — 0.22 in)
+
+Condition
+ON
+OFF
+
+L
+
+(B)
+
+Terminal No.
+No. 1 — No. 2
+No. 1 — No. 2
+
+Specified
+resistance
+Less than 1 Ω
+1 MΩ or more
+
+(A)
+
+2 1
+
+CL-00799
+
+(A) ON
+(B) OFF
+CL-00084
+
+2. CLUTCH SWITCH
+1) Check the clutch switch for continuity.
+(1) Disconnect the connector of clutch switch.
+(2) Measure the resistance between terminal 1
+and 2 of the switch. If the resistance is not within
+the specification, check the clutch stroke and installation condition, and check the clutch switch
+again.
+Condition
+When clutch pedal is
+depressed
+When the clutch pedal
+is not depressed
+
+Terminal No.
+
+Specified
+resistance
+
+No. 1 — No. 2
+
+1 MΩ or more
+
+No. 1 — No. 2
+
+Less than 1 Ω
+
+(3) Check that the switch is turned on and off in
+Dimension L.
+Dimension L:
+5 — 6.5 mm (0.2 — 0.26 in)
+L
+
+(B)
+
+(A)
+
+CL-00799
+
+(A) ON
+(B) OFF
+2 1
+
+CL-00084
+
+2) When the clutch switch does not operate normally even if the clutch stroke and installation condition are normal, check the clutch switch for
+continuity.
+(1) Remove the clutch switches. <Ref. to CL26, REMOVAL, Clutch Switch.>
+
+CL-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Switch
+CLUTCH SYSTEM
+
+D: ADJUSTMENT
+1) Loosen the lock nut of the clutch start switch.
+
+(A)
+
+(B)
+
+CL-00697
+
+(A) Lock nut
+(B) Clutch start switch
+
+2) Fully depress the clutch pedal and hold it.
+3) Adjust the gap of the clutch pedal plate and the
+clutch start switch to be 2.0 — 2.5 mm (0.08 — 0.10
+in).
+(A)
+
+(C)
+(B)
+
+CL-00696
+
+(A) Plate
+(B) Clutch start switch
+(C) 2.0 — 2.5 mm (0.08 — 0.10 in)
+
+4) Tighten the lock nut.
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+CL-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+CLUTCH SYSTEM
+
+12.General Diagnostic Table
+A: INSPECTION
+1. CLUTCH
+Symptoms
+1. Clutch slippage.
+It is hard to perceive clutch slippage in
+the early stage, but pay attention to the
+following symptoms.
+• Engine speeds up when shifting.
+• High-speed driving is not possible;
+especially rapid acceleration is not possible and vehicle speed does not increase
+in proportion to the increase in engine
+speed.
+• Power drops particularly when ascending a slope, and there is a burning smell
+of the clutch plate.
+• Method of testing: Park the vehicle and
+fully apply the parking brake. Disengage
+the clutch and shift the transmission gear
+into the 1st. Gradually increase the
+engine speed while gradually allowing the
+clutch to engage. The clutch function is
+satisfactory if the engine stalls. However,
+the clutch is slipping if the vehicle does
+not move forward and the engine does
+not stall.
+2. Clutch drags.
+As a symptom of this trouble, a harsh
+scratching noise occurs and control
+becomes difficult when shifting gears.
+The symptom becomes more apparent
+when shifting into the 1st gear. However,
+because most trouble of this sort is due to
+a defective synchronization mechanism,
+perform the following tests.
+• Method of testing: <Ref. to CL-30,
+DIAGNOSTIC DIAGRAM OF CLUTCH
+DRAG, INSPECTION, General Diagnostic Table.>
+The problem is caused by insufficient disengagement of the clutch if an abnormal
+noise occurs during this test.
+3. Clutch chatters.
+Clutch chattering is an unpleasant vibration to the whole vehicle when the vehicle
+is just started with clutch partially
+engaged.
+
+Possible cause
+
+Corrective action
+
+(a) Oil on the clutch face
+(b) Worn clutch face
+(c) Deteriorated diaphragm spring
+(d) Warped pressure plate or flywheel
+(e) Defective release bearing holder
+
+Replace.
+Replace.
+Replace.
+Repair or replace.
+Repair or replace.
+
+(a) Worn or rusty clutch disc hub spline
+(b) Excessive deflection of clutch disc
+face
+(c) Crankshaft pilot needle bearing sticking
+(d) Cracked clutch disc face
+(e) Stuck clutch disc (smeared by oil or
+water)
+
+Replace the clutch disc.
+Repair or replace.
+
+(a) Adhesion of oil on the clutch face
+(b) Weak or broken damper spring
+(c) Poor contact of the disc surface or
+excessively worn disc
+(d) Warped pressure plate or flywheel
+(e) Loose disc rivets
+(f) Loose engine mounting
+(g) Faulty pitching stopper
+
+Replace the clutch disc.
+Replace the clutch disc.
+Replace the faulty clutch disc.
+
+CL-29
+
+Replace.
+Replace.
+Replace.
+
+Repair or replace.
+Replace the clutch disc.
+Retighten or replace mounting.
+Replace.
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+CLUTCH SYSTEM
+Symptoms
+4. Noisy clutch
+Noise occurs when the clutch is disengaged, engaged, or partially engaged.
+
+5. Clutch grabs suddenly.
+When starting the vehicle with the clutch
+partially engaged, the clutch engages
+suddenly and the vehicle jumps instead
+of making a smooth start.
+
+Possible cause
+(a) Broken, worn or insufficiently lubricated release bearing
+(b) Insufficient lubrication of the pilot
+bearing
+(c) Loose clutch disc hub
+(d) Loose damper spring retainer
+(e) Deteriorated or broken damper spring
+
+Corrective action
+Replace the release bearing.
+
+Replace the clutch disc.
+Replace the clutch disc.
+Replace the clutch disc.
+
+(a) Grease or oil on facing
+(b) Deteriorated cushioning spring
+(c) Worn or rusted spline of clutch disc or
+main shaft
+(d) Deteriorated or broken damper spring
+(e) Loose engine mounting
+(f) Deteriorated diaphragm spring
+
+Replace the clutch disc.
+Replace the clutch disc.
+Take off rust, apply grease or replace
+clutch disc or main shaft.
+Replace the clutch disc.
+Retighten or replace mounting.
+Replace.
+
+Replace the pilot bearing.
+
+2. CLUTCH PEDAL
+Symptoms
+Insufficient clutch pedal free play
+Excessively worn and damaged pedal shaft and/or bushing
+
+Corrective action
+Adjust the free play of the pedal.
+Replace the bushing or shaft with a new part.
+
+3. DIAGNOSTIC DIAGRAM OF CLUTCH DRAG
+1
+
+2
+
+3
+
+Step
+Check
+Is there any abnormal noise
+CHECK GEAR NOISE.
+from the transmission gear?
+1) Start the engine.
+2) Disengage the clutch and shift quickly from
+neutral to reverse in idling condition.
+Is there any abnormal noise
+CHECK GEAR NOISE.
+Disengage the clutch at idle and shift from neu- from the transmission gear?
+tral to reverse within 0.5 — 1.0 seconds.
+
+CHECK GEAR NOISE.
+Is there any abnormal noise
+1) Disengage the clutch at idle and shift from from the transmission gear?
+neutral to reverse within 0.5 — 1.0 seconds.
+2) With the clutch disengaged, shift from neutral to reverse, reverse to neutral several times.
+
+CL-30
+
+Yes
+Go to step 2.
+
+Go to step 3.
+
+No
+Clutch is normal.
+
+Defective transmission or excessive clutch drag.
+Inspect pilot bearing, clutch disc,
+transmission and
+clutch disc hub
+spline.
+Inadequate clutch Clutch and flydisengage. Inspect wheel seizure.
+the clutch disc,
+Inspect the clutch
+clutch cover, clutch disc and the spline
+release, and clutch of the clutch disc
+pedal free play.
+hub.
+

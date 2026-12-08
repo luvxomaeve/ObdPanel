@@ -1,0 +1,691 @@
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pump Control Unit
+FUEL INJECTION (FUEL SYSTEMS)
+
+22.Fuel Pump Control Unit
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+IN-00203
+
+2) Remove the right side rear quarter trim. <Ref. to
+EI-60, REMOVAL, Rear Quarter Trim.>
+3) Disconnect the connector (A) from the fuel pump
+control unit, and remove the fuel pump control unit.
+
+(A)
+FU-05718
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+C: INSPECTION
+Check that the fuel pump control unit has no deformation, cracks or other damages.
+
+FU(H4DOTC)-64
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel
+FUEL INJECTION (FUEL SYSTEMS)
+
+23.Fuel
+A: PROCEDURE
+1. RELEASING OF FUEL PRESSURE
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Remove the fuse of fuel pump from main fuse
+box.
+
+2) Attach ST to the fuel delivery pipe and push ST
+in the direction of arrow mark to disconnect the fuel
+delivery hose.
+ST 42099AE000 QUICK CONNECTOR RELEASE
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container
+or cloth.
+
+(A)
+
+ST
+
+(B) (C)
+
+FU-01122
+
+2) Start the engine and run it until it stalls.
+3) After the engine stalls, crank it for five more seconds.
+4) Turn the ignition switch to OFF.
+5) Install the fuse of fuel pump to the main fuse box.
+
+2. DRAINING FUEL (WITH SUBARU SELECT MONITOR)
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+Be careful not to spill fuel.
+NOTE:
+• If the fuel pump cannot be driven, refer to the
+procedures for draining from the fuel filler hose.
+<Ref. to FU(H4DOTC)-65, DRAINING FUEL
+(THROUGH THE FUEL FILLER HOSE), PROCEDURE, Fuel.>
+• Be careful not to let the battery run-out.
+1) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+
+ME-04968
+
+(A) Fuel delivery hose
+(B) Fuel return hose
+(C) Evaporation hose
+
+3) Connect ST to the fuel delivery hose.
+ST 18471AA000 FUEL PIPE ADAPTER
+4) Connect the gasoline proof hose to ST and put
+the end of the hose in the container.
+5) Drive the fuel pump and drain the fuel using Subaru Select Monitor. <Ref. to EN(H4DOTC)(diag)58, FUEL PUMP CONTROL (ON/OFF DRIVE),
+OPERATION, System Operation Check Mode.>
+CAUTION:
+Be careful not to spill fuel.
+6) Install the related parts in the reverse order after
+draining the fuel.
+
+3. DRAINING FUEL (THROUGH THE FUEL
+FILLER HOSE)
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+• Be careful not to spill fuel.
+• Fuel may remain in the fuel filler pipe. Draining the fuel from the fuel filler pipe through the
+fill opening using the gasoline proof pump and
+the gasoline proof hose (ø10 or less) before the
+operation.
+1) Lift up the vehicle.
+2) Remove the rear exhaust pipe and muffler.
+<Ref. to EX(H4DOTC)-12, REMOVAL, Rear Exhaust Pipe.> <Ref. to EX(H4DOTC)-14, REMOVAL, Muffler.>
+
+FU(H4DOTC)-65
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Open the fuel filler lid and remove the fuel filler
+cap.
+4) Drain the fuel from the fuel filler pipe through the
+filler opening using the gasoline proof pump and
+the gasoline proof hose (ø10 or less).
+5) Disconnect the fuel filler hose from the fuel filler
+pipe assembly.
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container
+or cloth.
+
+FU-04609
+
+6) Set the container under the vehicle and insert
+the gasoline proof hose (ø10 or less) into the fuel
+filler hose to drain the fuel.
+CAUTION:
+Be careful not to spill fuel.
+7) Install the related parts in the reverse order after
+draining the fuel.
+NOTE:
+Correctly insert the fuel filler hose to the spool, and
+then install the clamp as shown.
+Tightening torque:
+2.5 N·m (0.3 kgf-m, 1.8 ft-lb)
+(1)
+
+(3)
+
+(2)
+
+(4)
+
+L/2
+L
+
+(1)
+(2)
+(3)
+(4)
+
+FU-05815
+
+Fuel filler hose
+Clamp
+Spool
+Fuel filler pipe
+
+FU(H4DOTC)-66
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+24.Fuel Tank
+
+6) Remove the service hole cover of fuel sub level
+sensor.
+
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+2) Drain fuel. <Ref. to FU(H4DOTC)-65, DRAINING FUEL (WITH SUBARU SELECT MONITOR),
+PROCEDURE, Fuel.>
+3) Disconnect the ground cable from battery.
+
+FU-06553
+
+7) Disconnect the quick connector of fuel delivery
+tube (A) and fuel return tube (B). <Ref. to
+FU(H4DOTC)-88, REMOVAL, Fuel Delivery, Return and Evaporation Lines.>
+
+(B)
+
+(A)
+IN-00203
+
+4) Remove the rear seat cushion. <Ref. to SE-16,
+REMOVAL, Rear Seat.>
+5) Remove the service hole cover of fuel pump.
+(1) Disconnect fuel pump connector (A), and remove clip (B).
+(2) Remove the screw (C).
+(3) Push the grommet (D) down and remove the
+service hole cover.
+
+(C)
+
+FU-05675
+
+8) Remove the rear wheels.
+9) Lift up the vehicle.
+10) Remove the rear ABS wheel speed sensor
+from the rear housing.
+
+(C)
+
+(B)
+(D)
+
+(A)
+FU-03357
+
+11) Remove the rear brake hose bracket from rear
+housing.
+FU-06552
+
+FU-04088
+
+FU(H4DOTC)-67
+
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+12) Remove the rear disc brake assembly and tie it
+to the body side of the vehicle.
+
+18) Remove the parking brake cable clamp from
+the body.
+
+FU-03278
+
+19) Disconnect the connector (A) from the rear vehicle height sensor, and remove the rear vehicle
+height sensor. (model with auto headlight beam
+leveler, left side only)
+
+(A)
+
+FU-04513
+
+13) Remove the parking brake cable from parking
+brake assembly. <Ref. to PB-6, REMOVAL, Parking Brake Assembly (Rear Disc Brake).>
+14) Remove the rear exhaust pipe and muffler.
+<Ref. to EX(H4DOTC)-12, REMOVAL, Rear Exhaust Pipe.> <Ref. to EX(H4DOTC)-14, REMOVAL, Muffler.>
+15) Remove the propeller shaft. <Ref. to DS-10,
+REMOVAL, Propeller Shaft.>
+16) Remove the heat shield cover and fuel tank
+protector.
+17) Disconnect the connector from the rear ABS
+wheel speed sensor.
+
+FU-05694
+
+20) Remove the rear suspension assembly.
+WARNING:
+A helper is required to perform this work.
+(1) Support the rear differential with the transmission jack.
+(2) Remove the bolt and nut which secures rear
+shock absorber to rear suspension arm.
+
+FU-03359
+FU-03277
+
+FU(H4DOTC)-68
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+(3) Remove the bolts which secure the rear
+suspension assembly to the body.
+
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+(a)
+
+FU-06554
+
+(4) Remove the rear suspension assembly.
+21) Disconnect the evaporation hose (B) from connector (A).
+
+(a)
+
+(A)
+
+(a)
+EC-02281
+(B)
+
+FU-05719
+
+(a) Retainer
+
+22) Disconnect the quick connector of the evaporation hose from the evaporation pipe.
+
+FU-04627
+
+23) Disconnect the fuel filler hose (A) and evaporation hose (B).
+(A)
+
+(B)
+
+FU-05720
+
+FU(H4DOTC)-69
+
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+24) Support the fuel tank with a transmission jack,
+remove the fuel tank band, and remove the fuel
+tank from the vehicle.
+WARNING:
+• A helper is required to perform this work.
+• Fuel may remain in the fuel tank. This will
+cause the left and right sides to be unbalanced.
+Be careful not to drop the fuel tank.
+
+2) Securely insert the fuel filler hose (A) and evaporation hose (B) until the hose end contacts the
+spool, then attach the clamp or clip as shown in the
+figure.
+Tightening torque:
+2.5 N·m (0.3 kgf-m, 1.8 ft-lb)
+(A)
+
+(B)
+
+FU-05720
+FU-06555
+
+(1)
+
+(3)
+
+(2)
+
+(4)
+
+B: INSTALLATION
+1) Support the fuel tank with a transmission jack,
+set the fuel tank and the fuel tank band in place,
+and temporarily tighten the bolts of the fuel tank
+band.
+L/2
+
+WARNING:
+A helper is required to perform this work.
+
+L
+
+FU-05646
+
+(1)
+(2)
+(3)
+(4)
+
+FU-06555
+
+FU(H4DOTC)-70
+
+Hose
+Clamp or clip
+Spool
+Pipe
+
+12FO_US.book
+
+71 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Connect the quick connector of the evaporation
+hose to the evaporation pipe.
+CAUTION:
+• Check that there is no damage or dust on the
+quick connector. If necessary, clean the seal
+surface of the pipe.
+• When connecting the quick connector, securely insert the pipe all the way before locking
+the retainer.
+• When it is difficult to lock the retainer, make
+sure that the pipe is securely inserted.
+• Make sure that the quick connector is securely connected.
+
+4) Connect evaporation hose (B) to connector (A).
+
+(A)
+
+(B)
+
+FU-05719
+
+5) Tighten the bolts of the fuel tank band in the order shown in the figure.
+Tightening torque:
+33 N·m (3.4 kgf-m, 24.3 ft-lb)
+1
+
+2
+
+(a)
+
+3
+
+4
+FU-03596
+
+6) Install the rear suspension assembly.
+
+(a)
+
+(a)
+EC-02295
+
+WARNING:
+A helper is required to perform this work.
+(1) Support the rear differential with the transmission jack.
+(2) Support the rear suspension assembly and
+install the rear suspension assembly to the
+body.
+Tightening torque:
+T1: 70 N·m (7.1 kgf-m, 51.6 ft-lb)
+T2: 145 N·m (14.8 kgf-m, 106.9 ft-lb)
+
+(a) Retainer
+
+T1
+
+T1
+
+T2
+FU-04627
+FU-06556
+
+FU(H4DOTC)-71
+
+12FO_US.book
+
+72 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+(3) Install the rear shock absorber to the rear
+suspension arm.
+
+9) Connect the connector to the rear ABS wheel
+speed sensor.
+NOTE:
+Prevent the harness identification (line) from being
+twisted when installing. (RH: Aqua line, LH: Brown
+line)
+
+NOTE:
+Use a new self-locking nut.
+Tightening torque:
+120 N·m (12.2 kgf-m, 88.5 ft-lb)
+
+FU-03277
+
+FU-03359
+
+7) Install the rear vehicle height sensor and connect the connector (A) to the rear vehicle height
+sensor. (model with auto headlight beam leveler,
+left side only)
+
+10) Install the heat shield cover.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+11) Install the fuel tank protector.
+NOTE:
+Use a new self-locking nut.
+
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+(A)
+
+FU-05694
+
+8) Install the parking brake cable clamp to the
+body.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+Tightening torque:
+Nut: 9 N·m (0.9 kgf-m, 6.6 ft-lb)
+Bolt: 18 N·m (1.8 kgf-m, 13.3 ft-lb)
+12) Install the propeller shaft. <Ref. to DS-11, INSTALLATION, Propeller Shaft.>
+13) Install the rear exhaust pipe and muffler. <Ref.
+to EX(H4DOTC)-12, INSTALLATION, Rear Exhaust Pipe.> <Ref. to EX(H4DOTC)-14, INSTALLATION, Muffler.>
+14) Lower the vehicle.
+15) Connect the parking brake cable to the parking
+brake assembly. <Ref. to PB-7, INSTALLATION,
+Parking Brake Assembly (Rear Disc Brake).>
+16) Install the rear disc brake assembly.
+Tightening torque:
+66 N·m (6.7 kgf-m, 48.7 ft-lb)
+
+FU-03278
+FU-04153
+
+17) Install the rear brake hose bracket to the rear
+housing.
+
+FU(H4DOTC)-72
+
+12FO_US.book
+
+73 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+Tightening torque:
+33 N·m (3.4 kgf-m, 24.3 ft-lb)
+
+FU-06553
+FU-04088
+
+22) Attach the service hole cover of the fuel pump,
+and attach the connector and clip.
+
+18) Attach the rear ABS wheel speed sensor to the
+rear housing.
+(C)
+
+NOTE:
+Prevent the harness identification (line) from being
+twisted when installing. (RH: Aqua line, LH: Brown
+line)
+
+(C)
+
+(B)
+(D)
+
+(A)
+
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+FU-06552
+
+(A)
+(B)
+(C)
+(D)
+
+FU-03357
+
+Connector
+Clip
+Screw
+Grommet
+
+23) Install the rear seat cushion. <Ref. to SE-18,
+INSTALLATION, Rear Seat.>
+24) Connect the battery ground terminal.
+
+19) Install the rear wheels.
+Tightening torque:
+100 N·m (10.2 kgf-m, 73.8 ft-lb)
+20) Connect the quick connector of fuel delivery
+tube (A) and fuel return tube (B). <Ref. to
+FU(H4DOTC)-91, INSTALLATION, Fuel Delivery,
+Return and Evaporation Lines.>
+NOTE:
+When connecting, be careful not to reverse the delivery side and return side.
+
+(B)
+
+IN-00203
+
+25) Inspect the wheel alignment and adjust if necessary.
+26) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+C: INSPECTION
+(A)
+
+FU-05675
+
+21) Install the service hole cover of fuel sub level
+sensor.
+
+1) Check that the fuel tank and fuel pipe have no
+deformation, cracks and other damages.
+2) Check that the fuel hose has no cracks, damage
+or loose part.
+
+FU(H4DOTC)-73
+

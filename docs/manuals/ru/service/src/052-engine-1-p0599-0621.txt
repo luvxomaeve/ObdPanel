@@ -1,0 +1,813 @@
+12FO_US.book
+
+231 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+22.Cylinder Block
+A: REMOVAL
+1) Remove the engine from the vehicle. <Ref. to ME(H4DO)-44, REMOVAL, Engine Assembly.>
+2) Remove the intake manifold. <Ref. to FU(H4DO)-23, REMOVAL, Intake Manifold.>
+3) Remove the tumble generator valve assembly. <Ref. to FU(H4DO)-84, REMOVAL, Tumble Generator
+Valve Assembly.>
+4) Remove the chain cover. <Ref. to ME(H4DO)-90, REMOVAL, Chain Cover.>
+5) Remove the rocker cover. <Ref. to ME(H4DO)-140, REMOVAL, Rocker Cover.>
+6) Remove the cam carrier. <Ref. to ME(H4DO)-154, REMOVAL, Cam Carrier.>
+7) Remove the cylinder head. <Ref. to ME(H4DO)-197, REMOVAL, Cylinder Head.>
+8) Remove the crank sprocket. <Ref. to ME(H4DO)-138, REMOVAL, Crank Sprocket.>
+9) Remove the engine rear hanger from cylinder block RH.
+
+ME-05968
+
+ME(H4DO)-231
+
+12FO_US.book
+
+232 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+10) Remove the bolts securing the water pipe assembly and PCV connector to the cylinder block, and remove the water pipe assembly and PCV connector as a set from cylinder block.
+
+ME-05969
+
+11) Remove the O-ring from the cylinder block and PCV connector.
+
+ME-05970
+
+ME(H4DO)-232
+
+12FO_US.book
+
+233 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+12) Remove the knock sensor from cylinder block LH.
+
+ME-05284
+
+13) Remove the PCV hose assembly (A) and the vacuum hose (B) from cylinder block and PCV valve.
+NOTE:
+Pinch the clamp of the PCV hose assembly (A) by fitting the cut out in the ST with the protrusion on the clamp
+as shown in the figure, and unlock the clamp.
+ST 18353AA000 CLAMP PLIERS
+ST
+
+ST
+(B)
+
+(A)
+
+ME-05971
+
+ME(H4DO)-233
+
+12FO_US.book
+
+234 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+14) Remove the PCV valve from the cylinder block RH.
+
+ME-05286
+
+15) Remove the crankshaft position sensor plate with drive plate. (AT model) <Ref. to 4AT-73, REMOVAL,
+Drive Plate.>
+16) Remove the clutch disc and cover. (MT model) <Ref. to CL-10, REMOVAL, Clutch Disc and Cover.>
+17) Remove the crankshaft position sensor plate with flywheel. (MT model) <Ref. to CL-12, REMOVAL, Flywheel.>
+18) Remove the bolts securing the crankshaft position sensor holder from the cylinder block LH, and remove
+the crankshaft position sensor with crankshaft position sensor holder.
+
+ME-05287
+
+ME(H4DO)-234
+
+12FO_US.book
+
+235 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+19) Set the cylinder block so that the oil pan is on the upper side, remove the ST1, ST2, ST3 and ST4 from
+cylinder block and oil pan upper.
+ST1 498457000 ENGINE STAND ADAPTER RH
+ST2 498457100 ENGINE STAND ADAPTER LH
+ST3 18362AA020 ADAPTER
+ST4 499817100 ENGINE STAND
+ST4
+
+ST2
+
+ST1
+
+ST3
+
+ME-05288
+
+20) Remove the thermostat cover from oil pan upper, and then remove the thermostat.
+
+ME-05289
+
+ME(H4DO)-235
+
+12FO_US.book
+
+236 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+21) Remove the oil pan upper with oil pan from cylinder block.
+
+ME-05290
+
+22) Remove the O-ring from the cylinder block.
+
+ME-05291
+
+ME(H4DO)-236
+
+12FO_US.book
+
+237 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+23) Install the A/C compressor bracket bolts and the power steering pump bracket bolts at the locations
+shown in the figure.
+NOTE:
+• This procedure is required to prevent the knock pin damage when the cylinder block is raised in the next
+step.
+• Use the same length bolt for the four bolts.
+
+ME-05292
+
+24) Raise the cylinder block so that the rear oil seal is on the lower side.
+25) Add a front mark on the piston using a marker as shown in the figure.
+RH
+
+LH
+(A)
+(C)
+
+(E)
+
+(A)
+
+(B)
+
+(D)
+
+(B)
+
+(F)
+
+(B)
+
+(B)
+
+ME-05811
+
+(A)
+(B)
+
+Front of engine
+Front mark
+
+(C)
+(D)
+
+# 1 piston
+# 2 piston
+
+ME(H4DO)-237
+
+(E)
+(F)
+
+# 3 piston
+# 4 piston
+
+12FO_US.book
+
+238 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+26) Remove the #1 and #4 connecting rod caps and pistons from the cylinder block.
+NOTE:
+Mark each connecting rod cap and piston with a cylinder number.
+(1) Turn the crankshaft so that the #1 connecting rod cap (A) and #4 connecting rod cap (B) is located at
+the position shown in the figure using ST.
+ST 18252AA000 CRANKSHAFT SOCKET
+ST
+
+(A)
+
+(B)
+ME-05294
+
+(2) Using ST, loosen the #1 connecting rod cap bolt, and remove the #1 connecting rod cap bolt and #1
+connecting rod cap.
+ST 18270AA010 SOCKET (when using TORX® E12)
+ST 18270AA020 SOCKET (when using TORX® E14)
+
+ST
+
+ME-05632
+
+ME(H4DO)-238
+
+12FO_US.book
+
+239 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(3) Using ST, loosen the #4 connecting rod cap bolt, and remove the #4 connecting rod cap bolt and #4
+connecting rod cap.
+ST 18270AA010 SOCKET (when using TORX® E12)
+ST 18270AA020 SOCKET (when using TORX® E14)
+
+ST
+
+ME-05633
+
+(4) Using the ST, turn the crankshaft clockwise and separate the positions of the #1 crank pin (A) and the
+large end of the #1 connecting rod (B).
+ST 18252AA000 CRANKSHAFT SOCKET
+ST
+
+(A)
+
+(B)
+
+ME-05297
+
+ME(H4DO)-239
+
+12FO_US.book
+
+240 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(5) Push the #1 connecting rod in the direction of the arrow, and remove the #1 piston with #1 connecting
+rod from the cylinder block.
+
+ME-05298
+
+(6) Using the ST, turn the crankshaft counterclockwise and separate the positions of the #4 crank pin (A)
+and the large end of the #4 connecting rod (B).
+ST 18252AA000 CRANKSHAFT SOCKET
+ST
+
+(A)
+
+(B)
+
+ME(H4DO)-240
+
+ME-05299
+
+12FO_US.book
+
+241 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(7) Push the #4 connecting rod in the direction of the arrow, and remove the #4 piston with #4 connecting
+rod from the cylinder block.
+
+ME-05300
+
+ME(H4DO)-241
+
+12FO_US.book
+
+242 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+27) Remove the #2 and #3 connecting rod caps and pistons from the cylinder block.
+NOTE:
+Mark each connecting rod cap and piston with a cylinder number.
+(1) Turn the crankshaft so that the #2 connecting rod cap (A) and #3 connecting rod cap (B) is located at
+the position shown in the figure using ST.
+ST 18252AA000 CRANKSHAFT SOCKET
+ST
+
+(A)
+
+(B)
+
+ME-05301
+
+(2) Using ST, loosen the #2 connecting rod cap bolt, and remove the #2 connecting rod cap bolt and #2
+connecting rod cap.
+ST 18270AA010 SOCKET (when using TORX® E12)
+ST 18270AA020 SOCKET (when using TORX® E14)
+
+ST
+
+ME-05635
+
+ME(H4DO)-242
+
+12FO_US.book
+
+243 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(3) Using ST, loosen the #3 connecting rod cap bolt, and remove the #3 connecting rod cap bolt and #3
+connecting rod cap.
+ST 18270AA010 SOCKET (when using TORX® E12)
+ST 18270AA020 SOCKET (when using TORX® E14)
+
+ST
+
+ME-05636
+
+(4) Using the ST, turn the crankshaft counterclockwise and separate the positions of the #2 crank pin (A)
+and the large end of the #2 connecting rod (B).
+ST 18252AA000 CRANKSHAFT SOCKET
+ST
+
+(A)
+
+(B)
+
+ME-05304
+
+ME(H4DO)-243
+
+12FO_US.book
+
+244 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(5) Push the #2 connecting rod in the direction of the arrow, and remove the #2 piston with #2 connecting
+rod from the cylinder block.
+
+ME-05305
+
+(6) Using the ST, turn the crankshaft clockwise and separate the positions of the #3 crank pin (A) and the
+large end of the #3 connecting rod (B).
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+(B)
+
+(A)
+
+ME-05306
+
+ME(H4DO)-244
+
+12FO_US.book
+
+245 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(7) Push the #3 connecting rod in the direction of the arrow, and remove the #3 piston with #3 connecting
+rod from the cylinder block.
+
+ME-05307
+
+28) Set the cylinder block so that the oil pan side is on the upper side, and remove the A/C compressor bracket bolts and the power steering pump bracket bolts attached at the locations shown in the figure.
+
+ME-05292
+
+ME(H4DO)-245
+
+12FO_US.book
+
+246 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+29) Set the part so that the cylinder block RH is on the upper side, and separate the cylinder block.
+CAUTION:
+• Place a wood board wrapped with a waste cloth to prevent the knock pin damage and to stabilize
+the cylinder block before work.
+• Be careful not to scratch the mating surface of cylinder block during work.
+(1) Remove the bolt shown in the figure.
+
+ME-05308
+
+ME(H4DO)-246
+
+12FO_US.book
+
+247 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(2) Loosen the cylinder block mounting bolts in numerical order as shown in the figure, and separate the
+cylinder block RH and LH.
+NOTE:
+Lift the cylinder block RH slightly, and confirm that the crankshaft is remaining in the cylinder block LH. If the
+cylinder block RH is lifted carelessly when separating, the crankshaft may stick to cylinder block RH, then fall
+off.
+
+(5)
+
+(10)
+
+(8)
+
+(2)
+
+(7)
+
+(9)
+
+(6)
+
+(4)
+
+(3)
+
+(1)
+
+ME-05309
+
+30) Remove the crankshaft from cylinder block LH, and remove the rear oil seal.
+
+ME(H4DO)-247
+
+12FO_US.book
+
+248 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+31) Remove the O-ring from the cylinder block LH.
+
+ME-05310
+
+32) Remove the crankshaft bearings from the cylinder block.
+NOTE:
+• Be careful not to confuse the crankshaft bearing combination.
+• Press the bearing at the end opposite to locking lip (A).
+RH
+
+LH
+(A)
+
+(A)
+
+(A)
+
+(A)
+ME-05311
+
+33) Remove the liquid gasket from cylinder block.
+
+ME(H4DO)-248
+
+12FO_US.book
+
+249 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+B: INSTALLATION
+1) Apply engine oil to the crankshaft bearing, and install the crankshaft bearing to the cylinder block.
+CAUTION:
+• Place a wood board wrapped with a waste cloth to prevent the knock pin damage and to stabilize
+the cylinder block before work.
+• Be careful not to scratch the mating surface of cylinder block during work.
+RH
+
+LH
+
+ME-05312
+
+2) Install O-rings to the cylinder block LH.
+NOTE:
+Use new O-rings.
+
+ME-05310
+
+ME(H4DO)-249
+
+12FO_US.book
+
+250 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+3) Apply engine oil to the crankshaft journal, and set the crankshaft to the cylinder block LH.
+
+ME-05313
+
+ME(H4DO)-250
+
+12FO_US.book
+
+251 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+4) Apply liquid gasket to the mating surface of cylinder block RH as shown in the figure.
+CAUTION:
+Do not let the liquid gasket overflow to the oil passage, journal groove, because the engine seizure
+may result.
+NOTE:
+• Before applying liquid gasket, degrease the old liquid gasket seal surface of the cylinder block RH and cylinder block LH.
+• Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100) or equivalent
+Liquid gasket applying diameter:
+Mating surfaces other than ranges A and B
+1±0.5 mm (0.0394±0.0197 in)
+Mating surfaces of ranges A and B
+4±0.5 mm (0.1575±0.0197 in)
+:(A)
+:(B)
+
+A-A(C)
+
+(I)
+
+(E)
+(F)
+
+(G)
+
+B-B(D)
+(H)
+(F)
+
+(G)
+
+(G)
+(J)
+A
+A
+B
+A
+
+B
+
+A
+
+(A)
+(B)
+(C)
+
+(D)
+
+Range A
+Range B
+Liquid gasket applying position of
+mating surfaces (other than the
+edge) of range B
+Liquid gasket applying position of
+mating surfaces (the edge) of
+range B
+
+(E)
+(F)
+(G)
+
+1 mm (0.0394 in) or less
+φ4±0.5 mm (0.1575±0.0197 in)
+Chamfer edge
+
+(H)
+
+2 mm (0.0787 in)
+
+5) Install the cylinder block RH to the cylinder block LH.
+
+ME(H4DO)-251
+
+(I)
+(J)
+
+ME-05698
+
+36 mm (1.4173 in)
+2.5 mm (0.0984 in)
+
+12FO_US.book
+
+252 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+6) Join the cylinder blocks.
+(1) Apply a coat of engine oil to the washers and cylinder block mounting bolt threads.
+NOTE:
+To prevent mixture of engine oil into the water jacket, do not apply a large amount.
+(2) Install the cylinder head bolt at the locations shown in the figure.
+NOTE:
+This procedure is required to tighten the cylinder block mounting bolts with specified angle using ST.
+
+ME-05315
+
+ME(H4DO)-252
+
+12FO_US.book
+
+253 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(3) Tighten all mounting bolts with a torque of 35 N·m (3.6 kgf-m, 25.8 ft-lb) in numerical order as shown
+in the figure.
+CAUTION:
+When tightening the mounting bolts with specified torque, hold the cylinder block LH while not holding the cylinder block RH to ensure the joint accuracy of the cylinder block.
+
+(6)
+
+(1)
+
+(3)
+
+(9)
+
+(4)
+
+(2)
+
+(5)
+
+(7)
+
+(8)
+
+(10)
+
+ME-05316
+
+ME(H4DO)-253
+

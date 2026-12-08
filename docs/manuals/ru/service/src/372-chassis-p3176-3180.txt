@@ -1,0 +1,387 @@
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+BRAKE
+
+16.General Diagnostic Table
+A: INSPECTION
+Trouble and possible cause
+1. Insufficient braking (1) Fluid leakage from the hydraulic mechanism
+
+2. Unstable or uneven
+braking
+
+(2) Entry of air into the hydraulic mechanism
+(3) Wear, deteriorated surface material, water or fluid on
+lining
+(4) Improper operation of master cylinder, disc caliper,
+brake booster or check valve
+(1) Fluid on lining or rotor
+(2) Rotor defective
+(3) Improper lining contact, deteriorated surface, deteriorated or worn lining material
+(4) Deformed back plate
+(5) Overinflation of tires
+(6) Defective wheel alignment
+(7) Loose back plate or support installation bolt
+(8) Faulty wheel bearing
+(9) Defective hydraulic system
+(10) Unstable performance of the parking brake
+
+3. Excessive pedal
+stroke
+
+4. Brake dragging or
+improper brake
+return
+
+5. Brake noise (1)
+(creaking sound)
+
+6. Brake noise (2)
+(hissing sound)
+7. Brake noise (3)
+(click sound)
+
+(1) Entry of air into the hydraulic mechanism
+(2) Excessive play in the master cylinder push rod
+(3) Fluid leakage from the hydraulic mechanism
+
+(4) Improper lining contact or worn lining
+(1) Insufficient pedal play
+(2) Improper master cylinder return
+(3) Clogged hydraulic system
+(4) Improper return or adjustment of parking brake
+(5) Weakened spring tension or breakage of shoe return
+spring
+(6) Improper disc caliper operation
+(7) Faulty wheel bearing
+(1) Hardened or deteriorated brake pad
+(2) Worn brake pad
+(3) Loose back plate or support installation bolt
+(4) Loose wheel bearing
+(5) Dirty rotor
+(1) Worn brake pad
+(2) Improperly installed pad
+(3) Loose or bent rotor
+Excessively worn pad or support
+
+BR-42
+
+Corrective action
+Correct or replace. (cup, piston seal, piston
+boot, master cylinder piston kit, pipe or
+hose)
+Bleed air.
+Replace, grind or clean.
+Correct or replace.
+Correct the cause of fluid leakage, and
+clean or replace.
+Repair or replace the rotor.
+Repair by grinding, or replace.
+Correct or replace.
+Adjust the air pressure.
+Adjust alignment.
+Tighten to the specified torque.
+Replace.
+Replace the cylinder, brake pipe or hose.
+Check, adjust or replace the rear brake and
+cable system.
+Bleed air.
+Adjust.
+Correct or replace. (cup, piston seal, piston
+boot, master cylinder piston kit, pipe or
+hose)
+Correct or replace.
+Adjust play.
+Clean or replace the cylinder.
+Replace.
+Repair or adjust.
+Replace the spring.
+Correct or replace.
+Replace.
+Replace the pad.
+Replace the pad.
+Tighten to the specified torque.
+Tighten to the specified torque.
+Clean the rotor, or clean and replace brake
+assembly.
+Replace the pad.
+Correct or replace the pad.
+Retighten or replace.
+Replace the pad or the support.
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PARKING BRAKE
+
+PB
+1.
+2.
+3.
+4.
+5.
+
+Page
+General Description ...................................................................................2
+Parking Brake Lever ...................................................................................4
+Parking Brake Cable ..................................................................................5
+Parking Brake Assembly (Rear Disc Brake) ..............................................6
+General Diagnostic Table ...........................................................................9
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+PARKING BRAKE
+
+1. General Description
+A: SPECIFICATION
+Model
+Type
+Effective drum
+mm (in)
+diameter
+Lining dimensions
+(Length × Width ×
+mm (in)
+Thickness)
+Clearance adjustment
+Lever stroke
+Notches/N (kgf, lbf)
+
+Rear disc brake
+Mechanical, drum in disc rear brakes
+190 (7.48)
+165.8 × 30.0 × 2.8
+(6.53 × 1.181 × 0.11)
+Manual adjustment
+7 — 8/200 (20.4, 45)
+
+B: COMPONENT
+1. PARKING BRAKE (REAR DISC BRAKE)
+(1)
+
+(2)
+
+(16)
+(3)
+(7)
+
+(15)
+
+(5)
+(6)
+
+(8)
+
+(10)
+
+(9)
+
+(11)
+
+(4)
+
+(12)
+(14)
+(13)
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+Back plate
+Retainer
+Lever
+Parking brake shoe (Primary)
+Parking brake shoe (Secondary)
+Strut spring
+
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+
+Strut
+Shoe guide plate
+Primary return spring
+Secondary return spring
+Adjusting screw
+Adjusting spring
+
+PB-2
+
+(13)
+(14)
+(15)
+(16)
+
+Shoe hold-down cup
+Shoe hold-down spring
+Shoe hold-down pin
+Wave washer
+
+PB-00127
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+PARKING BRAKE
+
+2. PARKING BRAKE LEVER AND CABLE
+(8)
+
+(7)
+
+T
+(8)
+T
+T
+
+(1)
+
+(6)
+
+(5)
+
+(3)
+
+T
+T
+
+T
+
+(9)
+
+T
+
+(4)
+(2)
+
+T
+T
+PB-00131
+
+(1)
+(2)
+(3)
+(4)
+
+Parking brake lever
+Parking brake switch
+Adjusting nut (self-locking nut)
+Equalizer
+
+(5)
+(6)
+(7)
+(8)
+
+Bracket
+Clamp
+Parking brake cable RH
+Clamp
+
+(9)
+
+Parking brake cable LH
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 18 (1.84, 13.3)
+
+C: CAUTION
+• Wear appropriate work clothing, including a helmet, protective goggles and protective shoes when performing any work.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Use SUBARU genuine grease etc. or equivalent. Do not mix grease etc. of different grades or manufacturers.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Make sure grease does not come into contact with the parking shoes.
+
+PB-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Parking Brake Lever
+PARKING BRAKE
+
+2. Parking Brake Lever
+A: REMOVAL
+1) Set the wheel stoppers to tires.
+2) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+3) Disconnect the parking brake switch connector.
+4) Remove the parking cable adjusting nut (selflocking nut).
+5) Remove the bolt, and then detach the parking
+brake lever.
+
+PB-00053
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+Tightening torque:
+Parking brake lever
+18 N·m (1.84 kgf-m, 13.3 ft-lb)
+2) Install a new adjusting nut (self-locking nut).
+3) Be sure to adjust the lever stroke. <Ref. to PB-4,
+ADJUSTMENT, Parking Brake Lever.>
+
+C: INSPECTION
+1) Operate the parking brake lever 3 to 4 times and
+fully return the lever.
+2) While slowly pulling the parking brake lever upward, count the notches.
+Lever stroke:
+7 to 8 notches when pulled with a force of 200
+N (20.4 kgf, 45 lbf)
+3) Adjust the parking brake if the inspection result
+is not within the standard value. <Ref. to PB-8, ADJUSTMENT, Parking Brake Assembly (Rear Disc
+Brake).>
+
+D: ADJUSTMENT
+Adjust the parking lever stroke. <Ref. to PB-8, LEVER STROKE, ADJUSTMENT, Parking Brake Assembly (Rear Disc Brake).>
+
+PB-4
+

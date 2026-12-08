@@ -1,0 +1,460 @@
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Hub Unit Bearing
+DRIVE SHAFT SYSTEM
+
+4. Front Hub Unit Bearing
+
+7) Remove the four bolts from the housing (A).
+
+A: REMOVAL
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Lift the crimped section of axle nut.
+
+(A)
+
+DS-00231
+
+CAUTION:
+• Do not get closer the tool which charged
+magnetism to magnetic encoder.
+• Be careful not to damage the magnetic encoder.
+
+DS-00038
+
+3) Remove the axle nut using a socket wrench
+while depressing the brake pedal.
+
+(2)
+(1)
+
+CAUTION:
+Remove the wheel before loosening the axle
+nut. Failure to follow this rule may damage the
+wheel bearings.
+4) Remove the front ABS wheel speed sensor.
+
+DS-00250
+
+(1) Magnetic encoder
+(2) Front hub unit bearing
+
+DS-00249
+
+5) Remove the disc brake caliper from the housing,
+and suspend it from strut using a wire.
+6) Remove the disc rotor from the hub.
+
+8) Remove the front hub unit bearing. If it is hard to
+remove, use the ST.
+ST1 926470000 AXLE SHAFT PULLER
+ST2 28099PA110 AXLE SHAFT PULLER
+PLATE
+
+NOTE:
+If it is difficult to remove the disc rotor from the hub,
+drive the 8 mm bolt into the threaded end of rotor,
+and then remove the rotor.
+
+ST1
+
+ST2
+DS-00145
+
+DS-00041
+
+DS-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Hub Unit Bearing
+DRIVE SHAFT SYSTEM
+
+B: INSTALLATION
+
+C: DISASSEMBLY
+
+1) Place the disc cover between housing (A) and
+front hub unit, and tighten the four bolts.
+
+Using the ST and a hydraulic press, push out the
+hub bolts.
+CAUTION:
+• Be careful not to hammer the hub bolts. This
+may deform the hub.
+• Do not reuse the hub bolt.
+ST 28399AG000 HUB STAND
+
+(A)
+
+NOTE:
+Since the hub unit bearing (1) can not be disassembled, only hub bolts can be removed.
+(1)
+
+DS-00231
+
+Tightening torque:
+65 N·m (6.63 kgf-m, 47.9 ft-lb)
+2) Install the front drive shaft. <Ref. to DS-26, INSTALLATION, Front Drive Shaft.>
+3) Tighten the axle nut temporarily.
+4) Install the disc rotor to hub.
+5) Install the disc brake caliper on the housing.
+Tightening torque:
+80 N·m (8.16 kgf-m, 59.0 ft-lb)
+6) Install the front ABS wheel speed sensor on the
+housing.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+7) While depressing the brake pedal, tighten a new
+axle nut to the specified torque and lock it securely.
+
+ST
+
+DS-00252
+
+D: ASSEMBLY
+1) Attach the hub to the ST securely.
+ST 927080000
+HUB STAND
+(1)
+
+CAUTION:
+• Do not install wheel and let it touch the
+ground before tightening the axle nut. Failure to
+follow this rule may damage the axle bearing.
+• Do not overtighten the nuts as this may damage the axle bearing.
+Tightening torque:
+220 N·m (22.43 kgf-m, 162.3 ft-lb)
+8) After tightening the axle nut, lock it securely.
+
+ST
+
+DS-00253
+
+(1) Front hub unit bearing
+
+2) Using a press, press the new hub bolts until their
+seating surfaces contact the hub.
+NOTE:
+Use the 12 mm (0.47 in) dia. holes in the HUB
+STAND to prevent bolts from tilting.
+
+E: INSPECTION
+Refer to “Front Axle” for inspection procedures.
+<Ref. to DS-16, INSPECTION, Front Axle.>
+DS-00048
+
+9) Install the wheel.
+
+CAUTION:
+If there is any fault in the bearing, replace hub
+unit bearing.
+
+Tightening torque:
+100 N·m (10.20 kgf-m, 73.8 ft-lb)
+
+DS-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Axle
+DRIVE SHAFT SYSTEM
+
+5. Rear Axle
+
+7) Remove the disc brake caliper from the rear
+housing, and suspend it from vehicle using a string.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Lift up the vehicle, and then remove the rear
+wheels.
+3) Lift the crimped section of axle nut.
+
+FU-03358
+
+8) Remove the rear disc rotor.
+9) Remove the four bolts from the rear housing.
+
+DS-00038
+
+4) Remove the axle nut using a socket wrench
+while depressing the brake pedal.
+CAUTION:
+Remove the wheel before loosening the axle
+nut. Failure to follow this rule may damage the
+wheel bearings.
+5) Disconnect the connector, and then remove the
+nut to remove the rear vehicle height sensor. (model with auto headlight beam leveler, left side only)
+
+RS-00259
+
+6) Remove the brake hose bracket and the rear
+ABS wheel speed sensor.
+
+DS-00412
+
+DS-19
+
+DS-00414
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Axle
+DRIVE SHAFT SYSTEM
+
+10) Remove the rear hub unit bearing.
+CAUTION:
+• Be careful not to damage the magnetic encoder.
+• Do not get closer the tool which charged
+magnetism to magnetic encoder.
+
+11) Remove the snap pin and nut from the front lateral link.
+(1)
+
+(2)
+
+(2)
+(1)
+
+RS-00189
+
+(1) Snap pin
+(2) Nut
+DS-00251
+
+(1) Magnetic encoder
+(2) Rear hub unit bearing
+
+12) Separate the rear housing and the ball joint using the puller.
+
+RS-00190
+
+DS-00360
+
+13) Separate the upper arm, trailing link and rear
+lateral link from the rear housing.
+
+NOTE:
+If it is hard to remove, use the ST.
+ST1 926470000 AXLE SHAFT PULLER
+ST2 28099PA110 AXLE SHAFT PULLER
+PLATE
+
+ST1
+
+ST2
+DS-00415
+
+14) Remove the rear axle.
+
+DS-00122
+
+DS-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Axle
+DRIVE SHAFT SYSTEM
+
+B: INSTALLATION
+
+6) Tighten the four bolts of the rear housing.
+
+1) Temporarily tighten the rear housing to the upper arm.
+2) Aligning with the mounting hole of the rear brake
+back plate, temporarily tighten the rear hub unit
+bearing to the rear housing.
+
+Tightening torque:
+65 N·m (6.63 kgf-m, 47.9 ft-lb)
+
+CAUTION:
+• Be careful not to damage the magnetic encoder.
+• Do not get closer the tool which charged
+magnetism to magnetic encoder.
+(2)
+DS-00414
+(1)
+
+7) Install the rear disc rotor.
+8) Install the rear disc brake caliper on the rear
+housing.
+Tightening torque:
+66 N·m (6.73 kgf-m, 48.7 ft-lb)
+9) Install the brake hose bracket and rear ABS
+wheel speed sensor.
+
+DS-00251
+
+Tightening torque:
+Brake hose bracket
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+Rear ABS wheel speed sensor
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+10) Install the rear vehicle height sensor. (model
+with auto headlight beam leveler, left side only)
+
+(1) Magnetic encoder
+(2) Rear hub unit bearing
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+11) While pressing the brake pedal, tighten the new
+axle nuts to the specified torque.
+DS-00360
+
+3) Attach the rear drive shaft to the rear hub unit
+bearing.
+4) Tighten the new axle nut temporarily.
+CAUTION:
+Use new axle nuts.
+5) Attach the links to the rear housing and tighten
+them to the specified torque.
+
+CAUTION:
+• Do not apply weight to the rear axle before
+tightening the axle nut. Doing so may damage
+the hub bearing.
+• Do not overtighten the nuts as this may damage the hub bearing.
+Tightening torque:
+190 N·m (19.37 kgf-m, 140.1 ft-lb)
+12) After tightening the axle nut, lock it securely.
+
+Tightening torque:
+Upper arm
+80 N·m (8.16 kgf-m, 59.0 ft-lb)
+Front lateral link
+60 N·m (6.12 kgf-m, 44.3 ft-lb)
+Rear lateral link
+80 N·m (8.16 kgf-m, 59.0 ft-lb)
+Trailing link
+90 N·m (9.18 kgf-m, 66.4 ft-lb)
+
+DS-00048
+
+DS-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Axle
+DRIVE SHAFT SYSTEM
+
+13) Install the rear wheels.
+
+D: ASSEMBLY
+
+Tightening torque:
+100 N·m (10.20 kgf-m, 73.8 ft-lb)
+14) Connect the battery ground terminal.
+15) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+16) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+1. REAR HUB UNIT BEARING
+
+C: DISASSEMBLY
+1. REAR HUB UNIT BEARING
+1) Remove the four bolts from the rear housing,
+and remove the rear hub unit bearing and back
+plate.
+
+Assemble each part in the reverse order of disassembly.
+Tightening torque:
+Rear hub unit bearing
+65 N·m (6.63 kgf-m, 47.9 ft-lb)
+
+2. BUSHING
+For the installation procedure of bushing, refer to
+“Rear Trailing Link” in “REAR SUSPENSION”.
+<Ref. to RS-12, REAR HOUSING BUSHING, ASSEMBLY, Rear Trailing Link.>
+
+E: INSPECTION
+1) Moving the rear tire up and down by hand, check
+that there is no backlash in bearing, and check that
+the wheel rotates smoothly.
+
+DS-00414
+
+CAUTION:
+• Be careful not to damage the magnetic encoder.
+• Do not get closer the tool which charged
+magnetism to magnetic encoder.
+(2)
+
+DS-00183
+
+2) Inspect the lean of axis direction using a dial
+gauge. Replace the bearing if the load range exceeds the limitation.
+Service limit:
+Maximum: 0.05 mm (0.0020 in)
+
+(1)
+
+DS-00251
+DS-00062
+
+(1) Magnetic encoder
+(2) Rear hub unit bearing
+
+2) Disassemble the rear hub unit bearing. <Ref. to
+DS-24, DISASSEMBLY, Rear Hub Unit Bearing.>
+
+2. BUSHING
+For the removal procedure of bushing, refer to
+“Rear Trailing Link” in “REAR SUSPENSION”.
+<Ref. to RS-11, REAR HOUSING BUSHING, DISASSEMBLY, Rear Trailing Link.>
+
+DS-22
+

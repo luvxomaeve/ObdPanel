@@ -1,0 +1,792 @@
+12FO_US.book
+
+254 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(4) Loosen all mounting bolts by 180° in numerical order as shown in the figure.
+CAUTION:
+When loosening the mounting bolts, hold the cylinder block LH while not holding the cylinder block
+RH to ensure the joint accuracy of the cylinder block.
+
+(5)
+
+(10)
+
+(8)
+
+(2)
+
+(7)
+
+(9)
+
+(6)
+
+(4)
+
+(3)
+
+(1)
+
+ME-05309
+
+ME(H4DO)-254
+
+12FO_US.book
+
+255 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(5) Tighten all mounting bolts with a torque of 35 N·m (3.6 kgf-m, 25.8 ft-lb) in numerical order as shown
+in the figure.
+CAUTION:
+When tightening the mounting bolts with specified torque, hold the cylinder block LH while not holding the cylinder block RH to ensure the joint accuracy of the cylinder block.
+
+(6)
+
+(1)
+
+(3)
+
+(9)
+
+(4)
+
+(2)
+
+(5)
+
+(7)
+
+(8)
+
+(10)
+
+ME-05316
+
+ME(H4DO)-255
+
+12FO_US.book
+
+256 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(6) Loosen the mounting bolts (4 places) by 180° in numerical order as shown in the figure.
+CAUTION:
+When loosening the mounting bolts, hold the cylinder block LH while not holding the cylinder block
+RH to ensure the joint accuracy of the cylinder block.
+
+(1)
+
+(4)
+
+(3)
+
+(2)
+
+ME-05317
+
+ME(H4DO)-256
+
+12FO_US.book
+
+257 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(7) Tighten the mounting bolts (4 places) with a torque of 17 N·m (1.7 kgf-m, 12.5 ft-lb) in numerical order
+as shown in the figure.
+CAUTION:
+When tightening the mounting bolts with specified torque, hold the cylinder block LH while not holding the cylinder block RH to ensure the joint accuracy of the cylinder block.
+
+(4)
+
+(1)
+
+(2)
+
+(3)
+
+ME-05467
+
+ME(H4DO)-257
+
+12FO_US.book
+
+258 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(8) Using ST, tighten the mounting bolts (4 places) with specified angle in numerical order as shown in the
+figure.
+CAUTION:
+When tightening the mounting bolts with specified angle, hold the cylinder block LH while not holding the cylinder block RH to ensure the joint accuracy of the cylinder block.
+NOTE:
+Attach the magnet used for securing the ST (ANGLE GAUGE) to the cylinder head bolt attached in step (2).
+ST 18854AA000 ANGLE GAUGE
+Tightening angle:
+60°±2°
+
+ST
+
+(4)
+(1)
+
+(3)
+
+(2)
+
+ME-05318
+
+ME(H4DO)-258
+
+12FO_US.book
+
+259 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(9) Loosen the mounting bolts (6 places) by 180° in numerical order as shown in the figure.
+CAUTION:
+When loosening the mounting bolts, hold the cylinder block LH while not holding the cylinder block
+RH to ensure the joint accuracy of the cylinder block.
+
+(6)
+
+(4)
+
+(5)
+
+(2)
+
+(1)
+
+(3)
+
+ME-05319
+
+ME(H4DO)-259
+
+12FO_US.book
+
+260 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(10) Tighten the mounting bolts (6 places) with a torque of 17 N·m (1.7 kgf-m, 12.5 ft-lb) in numerical order as shown in the figure.
+CAUTION:
+When tightening the mounting bolts with specified torque, hold the cylinder block LH while not holding the cylinder block RH to ensure the joint accuracy of the cylinder block.
+
+(1)
+
+(3)
+
+(2)
+
+(5)
+
+(6)
+
+(4)
+
+ME-05320
+
+ME(H4DO)-260
+
+12FO_US.book
+
+261 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(11) Using ST, tighten the mounting bolts (6 places) with specified angle in numerical order as shown in
+the figure.
+CAUTION:
+When tightening the mounting bolts with specified angle, hold the cylinder block LH while not holding the cylinder block RH to ensure the joint accuracy of the cylinder block.
+NOTE:
+Attach the magnet used for securing the ST (ANGLE GAUGE) to the cylinder head bolt attached in step (2).
+ST 18854AA000 ANGLE GAUGE
+Tightening angle:
+60°±2°
+
+ST
+
+(3)
+(6)
+
+(1)
+
+(4)
+(2)
+
+(5)
+
+ME-05321
+
+ME(H4DO)-261
+
+12FO_US.book
+
+262 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(12) Remove the cylinder head bolt attached at the locations shown in the figure.
+
+ME-05315
+
+ME(H4DO)-262
+
+12FO_US.book
+
+263 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(13) Install the bolt shown in the figure.
+NOTE:
+After tightening, if the liquid gasket is squeezed out in the seal surface area of the chain cover and oil pan upper, completely remove any liquid gasket that is squeezed out. Any liquid gasket on the chamfer area, however, should not be removed.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+ME-05308
+
+7) Set the part so that the oil pan side of cylinder block is on the upper side.
+
+ME(H4DO)-263
+
+12FO_US.book
+
+264 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+8) Apply a coat of engine oil to the oil seal inner periphery and outer periphery, and install the rear oil seal using ST1 and ST2.
+NOTE:
+Use a new rear oil seal.
+ST1 18671AA020 OIL SEAL GUIDE
+ST2 18657AA030 OIL SEAL INSTALLER
+
+ST2
+
+ST1
+
+(A)
+
+(B)
+
+ME-05322
+
+(A)
+
+Rear oil seal
+
+(B)
+
+Drive plate or flywheel mounting
+bolt
+
+ME(H4DO)-264
+
+12FO_US.book
+
+265 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+9) Install the A/C compressor bracket bolts and the power steering pump bracket bolts at the locations shown
+in the figure.
+NOTE:
+• This procedure is required to prevent the knock pin damage when the cylinder block is raised in the next
+step.
+• Use the same length bolt for the four bolts.
+
+ME-05292
+
+10) Raise the cylinder block so that the rear oil seal is on the lower side.
+
+ME(H4DO)-265
+
+12FO_US.book
+
+266 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+11) Align the ring closed gaps of piston ring and oil ring for each piston.
+NOTE:
+• Make sure ring gaps do not face the same direction.
+• Check that the piston ring mark of top ring and second ring faces the top side of the piston.
+• Check that the ring gaps is not positioned within the range of piston skirt extended line.
+(1) Set the ring gap of the top ring to the position (A) in the figure.
+
+(A)
+
+ME-05818
+
+(2) Position the ring gap of second ring at (B) in the figure on the 180° opposite direction of (A).
+180
+
+(A)
+
+(B)
+
+ME-05819
+
+ME(H4DO)-266
+
+12FO_US.book
+
+267 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(3) Set the ring gap of the upper rail to the position (C) in the figure.
+
+25
+(C)
+
+ME-05820
+
+(4) Align the upper rail spin stopper (E) to the side hole (D) on the piston.
+(E)
+
+(D)
+
+ME-05682
+
+ME(H4DO)-267
+
+12FO_US.book
+
+268 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(5) Position the ring gap of expander at (F) in the figure on the 180° opposite direction of (C).
+180
+
+(F)
+
+(C)
+
+ME-05821
+
+(6) Set the ring gap of lower rail at position (G), located 120° clockwise from (C) in the figure.
+
+(G)
+
+(C)
+
+120
+
+ME(H4DO)-268
+
+ME-05822
+
+12FO_US.book
+
+269 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+12) Install the piston and connecting rod to the cylinder block.
+(1) Apply engine oil to the outer circumference of each piston, crank pin, and in the cylinder block.
+(2) Turn the crankshaft so that the #1 crank pin (A) is positioned at TDC using ST.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+(A)
+
+ME-05326
+
+ME(H4DO)-269
+
+12FO_US.book
+
+270 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(3) Compress the piston ring using piston ring compressor, and insert the #1 connecting rod with #1 piston into cylinder block.
+CAUTION:
+• Be careful not to damage the cylinder liner and #1 crank pin by the #1 connecting rod large end.
+• Be careful not to apply strong impact when inserting to prevent connecting rod bearing from falling off.
+NOTE:
+• Face the piston front mark (arrow) towards the front of the engine.
+
+(a)
+
+ME-05823
+
+(a)
+
+Front mark
+
+• Insert while lightly tapping the crown of the piston with the handle of a plastic hammer.
+
+ME-05328
+
+ME(H4DO)-270
+
+12FO_US.book
+
+271 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(4) Turn the crankshaft counterclockwise so that the #1 crank pin and the large end of #1 connecting rod
+(A) are positioned as shown in the figure using ST, while pressing the #1 piston crown, and then set the
+#1 connecting rod cap and #1 connecting rod cap bolt.
+NOTE:
+• Each connecting rod has its own mating cap. Make sure that they are assembled correctly by checking
+their matching symbol.
+• Use a new connecting rod cap bolt.
+• Apply a coat of engine oil to the #1 connecting rod cap seat and the connecting rod cap bolt threads.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+(A)
+
+ME-05329
+
+ME(H4DO)-271
+
+12FO_US.book
+
+272 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(5) Using ST, tighten the #1 connecting rod cap bolts to 10 N·m (1.0 kgf-m, 7.4 ft-lb) in numerical order
+as shown in the figure, then retighten the bolts to 22 N·m (2.2 kgf-m, 16.2 ft-lb) in numerical order as
+shown in the figure.
+ST 18270AA010 SOCKET (when using TORX® E12)
+ST 18270AA020 SOCKET (when using TORX® E14)
+
+ST
+
+(1)
+
+(2)
+
+ME-05651
+
+ST
+
+(6) Turn the crankshaft clockwise so that the #2 crank pin (A) is positioned at TDC using ST.
+18252AA000 CRANKSHAFT SOCKET
+ST
+
+(A)
+
+ME-05331
+
+ME(H4DO)-272
+
+12FO_US.book
+
+273 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(7) Compress the piston ring using piston ring compressor, and insert the #2 connecting rod with #2 piston into cylinder block.
+CAUTION:
+• Be careful not to damage the cylinder liner and #2 crank pin by the #2 connecting rod large end.
+• Be careful not to apply strong impact when inserting to prevent connecting rod bearing from falling off.
+NOTE:
+• Face the piston front mark (arrow) towards the front of the engine.
+
+(a)
+
+ME-05824
+
+(a)
+
+Front mark
+
+• Insert while lightly tapping the crown of the piston with the handle of a plastic hammer.
+
+ME-05332
+
+ME(H4DO)-273
+
+12FO_US.book
+
+274 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(8) Turn the crankshaft clockwise so that the #2 crank pin and the large end of #2 connecting rod (A) are
+positioned as shown in the figure using ST, while pressing the #2 piston crown, and then set the #2 connecting rod cap and #2 connecting rod cap bolt.
+NOTE:
+• Each connecting rod has its own mating cap. Make sure that they are assembled correctly by checking
+their matching symbol.
+• Use a new connecting rod cap bolt.
+• Apply a coat of engine oil to the #2 connecting rod cap seat and the connecting rod cap bolt threads.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+(A)
+
+ME-05333
+
+ME(H4DO)-274
+
+12FO_US.book
+
+275 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(9) Using ST, tighten the #2 connecting rod cap bolts to 10 N·m (1.0 kgf-m, 7.4 ft-lb) in numerical order
+as shown in the figure, then retighten the bolts to 22 N·m (2.2 kgf-m, 16.2 ft-lb) in numerical order as
+shown in the figure.
+ST 18270AA010 SOCKET (when using TORX® E12)
+ST 18270AA020 SOCKET (when using TORX® E14)
+
+ST
+
+(2)
+
+(1)
+
+ME-05653
+
+ST
+
+(10) Turn the crankshaft clockwise so that the #3 crank pin (A) is positioned at TDC using ST.
+18252AA000 CRANKSHAFT SOCKET
+ST
+
+(A)
+
+ME-05335
+
+ME(H4DO)-275
+
+12FO_US.book
+
+276 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(11) Compress the piston ring using piston ring compressor, and insert the #3 connecting rod with #3 piston into cylinder block.
+CAUTION:
+• Be careful not to damage the cylinder liner and #3 crank pin by the #3 connecting rod large end.
+• Be careful not to apply strong impact when inserting to prevent connecting rod bearing from falling off.
+NOTE:
+• Face the piston front mark (arrow) towards the front of the engine.
+
+(a)
+
+ME-05823
+
+(a)
+
+Front mark
+
+• Insert while lightly tapping the crown of the piston with the handle of a plastic hammer.
+
+ME-05336
+
+ME(H4DO)-276
+
+12FO_US.book
+
+277 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(12) Turn the crankshaft counterclockwise so that the #3 crank pin and the large end of #3 connecting rod
+(A) are positioned as shown in the figure using ST, while pressing the #3 piston crown, and then set the
+#3 connecting rod cap and #3 connecting rod cap bolt.
+NOTE:
+• Each connecting rod has its own mating cap. Make sure that they are assembled correctly by checking
+their matching symbol.
+• Use a new connecting rod cap bolt.
+• Apply a coat of engine oil to the #3 connecting rod cap seat and the connecting rod cap bolt threads.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+(A)
+
+ME-05337
+
+ME(H4DO)-277
+

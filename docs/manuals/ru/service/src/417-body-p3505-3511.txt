@@ -1,0 +1,586 @@
+12FO_US.book
+
+123 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+AX:DTC 6E BELT PRETENSIONER LH FAILURE
+DTC DETECTING CONDITION:
+• Seat belt pretensioner (LH) circuit is open.
+• Pretensioner (LH) is faulty.
+• Pretensioner harness (LH) is faulty.
+• Airbag control module is faulty.
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the airbag warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+WIRING DIAGRAM:
+
+AB17
+AB17
+AIRBAG CM
+
+5
+
+6
+
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24
+
+AB21
+2
+
+1
+
+AB21
+
+1 2
+
+PRETENSIONER LH
+
+AB-02616
+
+AB(diag)-123
+
+12FO_US.book
+
+124 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+Replace the airbag Go to step 2.
+TORS.
+rear harness along
+Check for poor contact of the connectors
+with body harness.
+between the airbag control module and the seat
+belt pretensioner LH.
+CHECK SEAT BELT PRETENSIONER.
+Does the airbag warning light Replace the seat Go to step 3.
+1) Turn the ignition switch to OFF, disconnect illuminate for 6 seconds and go belt pretensioner
+the battery ground cable, and wait for 60 sec- off?
+(LH). <Ref. to SBonds or more.
+17, Front Seat
+2) Disconnect the connector (AB21) from seat
+Belt.>
+belt pretensioner (LH).
+3) Connect the connector (1N) in the test harness N to the connector (AB21).
+4) Connect the airbag resistor to the connector
+(2N) of test harness N.
+5) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK AIRBAG REAR HARNESS (PREIs the resistance less than 10 Go to step 4.
+Replace the airbag
+TENSIONER HARNESS LH).
+Ω?
+rear harness along
+1) Turn the ignition switch to OFF, disconnect
+with body harness.
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the airbag resistor from the connector (2N) of test harness N.
+3) Disconnect connector (AB19) from side airbag module (LH).
+4) Disconnect the connector (AB31) from curtain airbag module (LH).
+5) Disconnect the connectors (AB6, AB17,
+AB18) from airbag control module.
+6) Connect the connector (1AG) in the test harness AG to the connectors (AB6, AB17, AB18).
+7) Measure the resistance between connector
+(3AG) in the test harness AG and connector
+(2N) in the test harness N.
+Connector & terminal
+(3AG) No. 10 — (2N) No. 1:
+(3AG) No. 12 — (2N) No. 2:
+CHECK AIRBAG CONTROL MODULE.
+Is the same DTC displayed?
+Replace the airbag Go to step 5.
+1) Connect all connectors.
+control module.
+2) Clear the memory.
+<Ref. to AB-25,
+3) Perform the Inspection Mode.
+Airbag Control
+4) Read the DTC.
+Module.>
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+Check DTC using Finish the diagno“List of Diagnostic sis.
+Trouble Code
+(DTC)”. <Ref. to
+AB(diag)-38, List
+of Diagnostic Trouble Code (DTC).>
+
+AB(diag)-124
+
+12FO_US.book
+
+125 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+AY:DTC 71 DRIVER’S AIRBAG FAILURE
+NOTE:
+Be sure to properly identify the airbag system type prior to performing any diagnostics.
+
+1. TYPE A
+DTC DETECTING CONDITION:
+• Airbag main harness circuit is open, shorted or shorted to ground.
+• Airbag module harness (driver’s side) circuit is open, shorted or shorted to ground.
+• Roll connector circuit is open, shorted or shorted to ground.
+• Driver’s airbag module is faulty.
+• Airbag control module is faulty.
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+NOTE:
+Prior to starting work, prepare two AIRBAG RESISTORs (98299PA040).
+WIRING DIAGRAM:
+AB6
+AB6
+
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+
+8
+7
+
+5
+6
+
+AIRBAG CM
+
+21 22 23 24 25 26 27 28 29 30
+
+2
+1
+
+4
+3
+
+AB2
+AB7
+AB2
+
+2
+1
+
+AB37
+
+2
+1
+
+ROLL
+CONNECTOR
+
+1 2 3 4
+
+AB38
+
+DRIVER'S AIRBAG MODULE
+
+AB37
+
+AB38
+
+1 2
+
+1 2
+
+AB-02487
+
+AB(diag)-125
+
+12FO_US.book
+
+126 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+TORS.
+Check for poor contact of the connectors
+between the airbag control module and the
+driver’s airbag module.
+CHECK DRIVER’S AIRBAG MODULE.
+Does the airbag warning light
+1) Turn the ignition switch to OFF, disconnect illuminate for six seconds and
+the battery ground cable, and wait for 60 sec- go off?
+onds or more.
+2) Remove the driver’s airbag module.
+3) Connect the connector (1N) in the test harness N to the connector (AB38).
+4) Connect the airbag resistor to the connector
+(2N) of test harness N.
+5) Connect the connector (1Q) in the test harness Q to connector (AB37).
+6) Connect the airbag resistor to the connector
+(2Q) in the test harness Q.
+7) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK ROLL CONNECTOR.
+Does the airbag warning light
+1) Turn the ignition switch to OFF, disconnect illuminate for six seconds and
+the battery ground cable, and wait for 60 sec- go off?
+onds or more.
+2) Disconnect the test harness N from connector (AB38).
+3) Disconnect the test harness Q from connector (AB37).
+4) Remove the instrument panel lower cover
+and disconnect the connector (AB7) from
+(AB2).
+5) Connect the connector (1P) in the test harness P to connector (AB2).
+6) Connect the airbag resistor to the connectors (2P) and (3P) of test harness P.
+7) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK AIRBAG MAIN HARNESS (DRIVIs the resistance less than 10
+ER’S AIRBAG HARNESS).
+Ω?
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the airbag resistor from the connectors (2P) and (3P) of test harness P.
+3) Remove the console front panel and disconnect the connectors (AB10) and (AB9).
+4) Disconnect the connectors (AB6, AB17,
+AB18) from the airbag control module, and connect the connector (1AG) in the test harness
+AG.
+5) Measure the resistance between connector
+(3AG) in the test harness AG and connectors
+(2P) and (3P) in the test harness P.
+Connector & terminal
+(3AG) No. 2 — (3P) No. 3:
+(3AG) No. 4 — (3P) No. 4:
+
+AB(diag)-126
+
+Yes
+No
+Replace the airbag Go to step 2.
+main harness
+along with body
+harness.
+Replace the
+Go to step 3.
+driver’s airbag
+module. <Ref. to
+AB-18, Driver’s Airbag Module.>
+
+Replace the roll
+Go to step 4.
+connector. <Ref. to
+AB-30, Roll Connector.>
+
+Go to step 5.
+
+Replace the airbag
+main harness
+along with body
+harness.
+
+12FO_US.book
+
+127 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+5
+
+6
+
+7
+
+Step
+Check
+CHECK AIRBAG MAIN HARNESS (DRIVIs the resistance 1 MΩ or
+ER’S AIRBAG HARNESS).
+more?
+Measure the resistance between connectors
+(3AG) in the test harness AG, and between connector (3AG) and chassis ground.
+Connector & terminal
+(3AG) No. 1 — (3AG) No. 3:
+(3AG) No. 3 — Chassis ground:
+(3AG) No. 1 — Chassis ground:
+(3AG) No. 2 — (3AG) No. 4:
+(3AG) No. 2 — Chassis ground:
+(3AG) No. 4 — Chassis ground:
+(3AG) No. 1 — (3AG) No. 2:
+(3AG) No. 1 — (3AG) No. 4:
+(3AG) No. 2 — (3AG) No. 3:
+(3AG) No. 3 — (3AG) No. 4:
+CHECK AIRBAG CONTROL MODULE.
+Is the same DTC displayed?
+1) Connect all connectors.
+2) Clear the memory.
+3) Perform the Inspection Mode.
+4) Read the DTC.
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+AB(diag)-127
+
+Yes
+Go to step 6.
+
+No
+Replace the airbag
+main harness
+along with body
+harness.
+
+Replace the airbag Go to step 7.
+control module.
+<Ref. to AB-25,
+Airbag Control
+Module.>
+Check DTC using Finish the diagno“List of Diagnostic sis.
+Trouble Code
+(DTC)”. <Ref. to
+AB(diag)-38, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+128 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+2. TYPE B
+DTC DETECTING CONDITION:
+• Airbag main harness circuit is shorted to ground.
+• Airbag module harness (driver’s side) circuit is shorted to ground.
+• Roll connector circuit is shorted to ground.
+• Driver’s airbag module is faulty.
+• Airbag control module is faulty.
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+NOTE:
+Prior to starting work, prepare two AIRBAG RESISTORs (98299PA040).
+WIRING DIAGRAM:
+AB6
+AB6
+
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+
+8
+7
+
+5
+6
+
+AIRBAG CM
+
+21 22 23 24 25 26 27 28 29 30
+
+2
+1
+
+4
+3
+
+AB2
+AB7
+AB2
+
+2
+1
+
+AB37
+
+2
+1
+
+ROLL
+CONNECTOR
+
+1 2 3 4
+
+AB38
+
+DRIVER'S AIRBAG MODULE
+
+AB37
+
+AB38
+
+1 2
+
+1 2
+
+AB-02487
+
+AB(diag)-128
+
+12FO_US.book
+
+129 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+TORS.
+Check for poor contact of the connectors
+between the airbag control module and the
+driver’s airbag module.
+CHECK DRIVER’S AIRBAG MODULE.
+Does the airbag warning light
+1) Turn the ignition switch to OFF, disconnect illuminate for six seconds and
+the battery ground cable, and wait for 60 sec- go off?
+onds or more.
+2) Remove the driver’s airbag module.
+3) Connect the connector (1N) in the test harness N to the connector (AB38).
+4) Connect the airbag resistor to the connector
+(2N) of test harness N.
+5) Connect the connector (1Q) in the test harness Q to connector (AB37).
+6) Connect the airbag resistor to the connector
+(2Q) in the test harness Q.
+7) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK ROLL CONNECTOR.
+Does the airbag warning light
+1) Turn the ignition switch to OFF, disconnect illuminate for six seconds and
+the battery ground cable, and wait for 60 sec- go off?
+onds or more.
+2) Disconnect the test harness N from connector (AB38).
+3) Disconnect the test harness Q from connector (AB37).
+4) Remove the instrument panel lower cover
+and disconnect the connector (AB7) from
+(AB2).
+5) Connect the connector (1P) in the test harness P to connector (AB2).
+6) Connect the airbag resistor to the connectors (2P) and (3P) of test harness P.
+7) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK AIRBAG MAIN HARNESS (DRIVIs the resistance 1 MΩ or
+ER’S AIRBAG HARNESS).
+more?
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the airbag resistor from the connectors (2P) and (3P) of test harness P.
+3) Remove the console front panel and disconnect the connector (AB9).
+4) Disconnect the connectors (AB6, AB17,
+AB18) from the airbag control module, and connect the connector (1AG) in the test harness
+AG.
+5) Measure the resistance between connector
+(3AG) in the test harness AG and chassis
+ground.
+Connector & terminal
+(3AG) No. 2 — Chassis ground:
+(3AG) No. 4 — Chassis ground:
+
+AB(diag)-129
+
+Yes
+No
+Replace the airbag Go to step 2.
+main harness
+along with body
+harness.
+Replace the
+Go to step 3.
+driver’s airbag
+module. <Ref. to
+AB-18, Driver’s Airbag Module.>
+
+Replace the roll
+Go to step 4.
+connector. <Ref. to
+AB-30, Roll Connector.>
+
+Go to step 5.
+
+Replace the airbag
+main harness
+along with body
+harness.
+

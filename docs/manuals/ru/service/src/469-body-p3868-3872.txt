@@ -1,0 +1,259 @@
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Security Control Module
+SECURITY AND LOCKS
+
+17.Security Control Module
+A: NOTE
+The control of security system is carried out in body
+integrated unit. For operation procedures, refer to
+“Body Integrated Unit”.
+• Removal: <Ref. to SL-44, REMOVAL, Body Integrated Unit.>
+• Installation: <Ref. to SL-44, INSTALLATION,
+Body Integrated Unit.>
+
+SL-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Impact Sensor
+SECURITY AND LOCKS
+
+18.Impact Sensor
+A: REMOVAL
+1) Remove the key from ignition switch.
+2) Close all the doors and the rear gate.
+3) Press the UNLOCK button of the keyless transmitter.
+4) Disconnect the ground cable from the battery.
+5) Remove the impact sensor.
+6) Change the setting of impact sensor using Subaru Select Monitor.
+
+B: INSTALLATION
+1) Remove the key from ignition switch.
+2) Close all the doors and the rear gate.
+3) Press the UNLOCK button of the keyless transmitter.
+4) Disconnect the ground cable from the battery.
+5) Install the impact sensor.
+6) Change the setting of impact sensor using Subaru Select Monitor.
+
+C: OPERATION
+1. IMPACT SENSOR SETTING USING SUBARU SELECT MONITOR
+1) Connect the Subaru Select Monitor to data link
+connector.
+2) Turn the ignition switch to ON (engine OFF) and
+run the “PC application for Subaru Select Monitor”.
+3) On «System Selection Menu» display, select {Integ. unit mode}.
+4) Select {ECM customizing}.
+5) Make a impact monitor setting.
+• When installing: ON
+• When removing: OFF
+6) Make a impact monitor ON/OFF setting.
+• When installing: ON
+• When removing: OFF
+7) Turn the ignition switch to OFF, and then remove
+the Subaru Select Monitor.
+
+D: ADJUSTMENT
+1. CHECK IMPACT SENSOR
+1) Remove the key from ignition switch.
+2) Close all the windows.
+3) Close all the doors and the rear gate. Leave
+open the front hood.
+4) Press the LOCK button of the keyless transmitter from outside of vehicle.
+5) Check that the security indicator light blinks
+twice within 0.5 second in 2 seconds cycles after 30
+seconds.
+
+6) Hit all windows with the palm with force repeatedly, to check for whether the security alarm operates. Lift up the front hood approx. 12 cm (4.7 in) or
+more, and then drop it off to check the operation of
+security alarm.
+7) If NG, adjust the impact sensitivity.
+
+2. IMPACT SENSITIVITY ADJUSTMENT
+1) Connect the Subaru Select Monitor to data link
+connector.
+2) Turn the ignition switch to ON (engine OFF) and
+run the “PC application for Subaru Select Monitor”.
+3) On the «System Selection Menu», select the
+{Impact Sensor}.
+4) Make a {Sensitivity Adjustment Mode}.
+• Sensitivity can be adjusted in 11 levels (0 to 10).
+• Initial setting is 5.
+• Smaller number means more sensitive.
+• Larger number means less sensitive.
+5) Turn the ignition switch to OFF, and then remove
+the Subaru Select Monitor.
+NOTE:
+• Set the sensor so that it is not triggered by normal vibrations (someone reclining on the door, hit
+by a ball, etc.).
+• Set the sensor to operate the alarm when the
+windshield glass or door is hit hard repeatedly, etc,
+where it can be assumed that there is an attempt to
+damage the car by a burglar, etc.
+• Even if there is no burglary attempt, if there is vibration (road construction, elevated parking lots,
+passage of trains or boarding of ferries), the alarm
+can be triggered. Because of this, ask the customer
+about their parking conditions, and set an appropriate sensitivity level after discussion.
+• The impact sensitivity can also be adjusted on
+the manufacturer’s optional display, and it can be
+set in 11 levels from 0 to 10. The sensitivity is set to
+5 by default. (Unlike the specification of the Subaru
+Select Monitor, the setting becomes duller as the
+setting value becomes smaller, and more sensitive
+as the number becomes larger.)
+• If the sensitivity setting was not performed properly, a buzzer will sound four times. In this case,
+check the following:
+• Is there an error in CAN communication?
+• Is there an open circuit in the harness between
+the body integrated unit and the impact sensor?
+• Is there a malfunction in the display, body integrated unit or impact sensor?
+
+SL-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry Control Module
+SECURITY AND LOCKS
+
+19.Keyless Entry Control Module
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the left rear quarter trim. <Ref. to EI-60,
+REMOVAL, Rear Quarter Trim.>
+3) Disconnect the keyless entry control module
+harness connector.
+4) Remove the bolt and then remove the keyless
+entry control module.
+
+SL-00903
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+13 N·m (1.33 kgf-m, 9.6 ft-lb)
+
+SL-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Buzzer
+SECURITY AND LOCKS
+
+20.Keyless Buzzer
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+3) Remove the bolt, and then remove the keyless
+buzzer.
+
+SL-00773
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+2) Adjust the fog light beam. <Ref. to LI-26, FOG
+LIGHT AIMING, ADJUSTMENT, Front Fog Light
+Assembly.>
+
+C: INSPECTION
+Using the Subaru Select Monitor, perform forced
+operation of the keyless buzzer. <Ref. to LAN(diag)-30, Function Check.>
+NOTE:
+If it does not sound, replace the buzzer.
+
+SL-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Body Integrated Unit
+SECURITY AND LOCKS
+
+21.Body Integrated Unit
+
+C: INSTALLATION
+
+A: NOTE
+
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+1. WHEN REPLACING THE BODY INTEGRATED UNIT
+1) Check and record the current setting. <Ref. to
+LAN(diag)-27, CONFIRMATION OF CURRENT
+SETTING, OPERATION, Registration Body Integrated Unit.>
+2) Prepare the following.
+• Security ID plate
+• Required number of registered immobilizer keys
+or new immobilizer keys.
+
+NOTE:
+Make sure that there are no differences from the
+contents of the current settings after installation.
+<Ref. to LAN(diag)-27, CONFIRMATION OF CURRENT SETTING, OPERATION, Registration Body
+Integrated Unit.>
+
+2. AFTER REPLACING THE BODY INTEGRATED UNIT
+1) Register the immobilizer. For detailed operation
+procedures, refer to “PC application help for Subaru Select Monitor”.
+2) Set the current settings as recorded.
+
+B: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the driver’s side instrument panel lower
+cover. <Ref. to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+3) Remove the bolts, and remove the knee guard
+panel.
+4) Disconnect the harness connector of body integrated unit.
+CAUTION:
+Be careful to keep water and other foreign materials away from body integrated unit.
+5) Remove the mounting bolt for the body integrated unit bracket, and remove the body integrated
+unit.
+
+SL-00834
+
+SL-44
+

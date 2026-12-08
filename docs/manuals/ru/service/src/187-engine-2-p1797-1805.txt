@@ -1,0 +1,1910 @@
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+
+5. Engine Control Module (ECM) I/O Signal
+A: ELECTRICAL SPECIFICATION
+
+TO A:
+
+B134
+
+7 6 5 4 3 2 1
+17 16 15 14 13 12 11 10 9 8
+27 26 25 24 23 22 21 20 19 18
+34 33
+32 31 30 29 28
+
+TO B:
+
+B135
+
+TO C:
+
+7 6 5 4 3
+2 1
+19 18 17 16 15 14 13 12 11 10 9 8
+27 26
+25 24
+23 22 21 20
+35 34
+33 32
+31 30 29 28
+
+B136
+
+TO D:
+
+6 5
+4 3 2 1
+16 15 14 13 12 11 10 9 8 7
+27 26 25 24 23 22 21 20 19 18 17
+30 29 28
+35 34 33 32 31
+
+B137
+
+7 6 5 4 3 2 1
+17 16 15 14 13 12 11 10 9 8
+25 24
+23 22 21 20 19 18
+31 30
+29 28
+27 26
+
+EN-05288
+
+Crankshaft
+position
+sensor
+Front oxygen
+(A/F) sensor
+
+Rear oxygen
+sensor
+
+Signal (V)
+Ignition SW ON
+Engine ON
+(engine OFF)
+(idling)
+0
+–7 — +7
+0
+0
+0
+0
+
+Connector
+No.
+
+Terminal
+No.
+
+Signal (+)
+Signal (–)
+Shield
+
+B137
+B137
+B137
+
+17
+25
+31
+
+Signal (+)
+Signal (–)
+Shield
+Signal
+Shield
+
+B136
+B136
+B136
+B136
+B136
+
+19
+18
+9
+20
+9
+
+2.8 — 3.2
+2.4 — 2.7
+0
+0
+0
+
+2.8 — 3.2
+2.4 — 2.7
+0
+0 — 0.9
+0
+
+—
+—
+—
+—
+—
+
+B135
+
+30
+
+0
+
+0
+
+—
+
+B136
+
+6
+
+—
+
+—
+
+Waveform
+
+B136
+
+5
+
+—
+
+—
+
+Waveform
+
+B135
+
+6
+
+0 — 13
+
+12 — 14
+
+Waveform
+
+B137
+
+22
+
+1.0 — 1.4
+
+1.0 — 1.4
+
+After engine is warmed up.
+
+B134
+
+29
+
+0
+
+0
+
+After engine is warmed up.
+
+B136
+B136
+B136
+
+22
+10
+11
+
+—
+0
+0
+
+0.3 — 4.5
+0
+0
+
+—
+—
+—
+
+B136
+
+31
+
+0.3 — 4.6
+
+0.3 — 4.6
+
+—
+
+Description
+
+Ground
+(sensor)
+Signal 1
+
+Front oxygen
+(A/F) sensor
+Signal 2
+heater
+Rear oxygen sensor heater
+signal
+
+Note
+Waveform
+—
+—
+
+Signal
+Ground
+(sensor)
+Signal
+Air flow sensor Shield
+Ground
+Intake air temperature
+sensor signal
+Wastegate control solenoid
+valve
+Starter switch
+
+B134
+
+33
+
+0 or 10 — 13
+
+0 or 12 — 14
+
+Waveform
+
+B136
+
+16
+
+B136
+
+29
+
+Ignition switch
+
+B136
+
+30
+
+0
+ON: 12 — 14
+OFF: 0
+12 — 14
+
+Cranking: 8 — 14
+
+A/C switch
+
+0
+ON: 10 — 13
+OFF: 0
+10 — 13
+
+Engine coolant temperature sensor
+
+EN(H4DOTC)(diag)-19
+
+—
+—
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+Signal (V)
+Ignition SW ON
+Engine ON
+(engine OFF)
+(idling)
+ON: 0
+ON: 0
+OFF: 10 — 13
+OFF: 12 — 14
+
+Connector
+No.
+
+Terminal
+No.
+
+B136
+
+35
+
+B136
+
+34
+
+10 — 13
+
+13 — 14
+
+When connected: 0
+
+B137
+B137
+
+2
+8
+
+2.8
+0
+
+2.8
+0
+
+Back-up power supply
+
+B136
+
+2
+
+10 — 13
+
+12 — 14
+
+Control module power
+supply
+
+B136
+B137
+B134
+B134
+B134
+B134
+B134
+B134
+B134
+B134
+B134
+B136
+
+1
+7
+19
+21
+22
+31
+32
+10
+11
+12
+13
+33
+
+10 — 13
+10 — 13
+5
+0
+0
+0
+0
+10 — 13
+10 — 13
+10 — 13
+10 — 13
+0 or 5
+
+12 — 14
+12 — 14
+5
+0 or 5
+0 or 5
+0 or 5
+0 or 5
+1 — 14
+1 — 14
+1 — 14
+1 — 14
+0 or 5
+
+—
+—
+Ignition switch “OFF”:
+10 — 13
+—
+—
+—
+Waveform
+Waveform
+Waveform
+Waveform
+Waveform
+Waveform
+Waveform
+Waveform
+Waveform
+
+B135
+
+10
+
+10 — 13
+
+12 — 14
+
+—
+
+A/C relay control
+
+B135
+
+35
+
+Main fan relay control
+
+B135
+
+12
+
+ON: 0.5 or less
+OFF: 10 — 13
+ON: 0.5 or less
+OFF: 10 — 13
+
+ON: 0.5 or less
+OFF: 12 — 14
+ON: 0.5 or less
+OFF: 12 — 14
+
+Sub fan relay control
+
+B135
+
+11
+
+ON: 0.5 or less
+OFF: 10 — 13
+
+ON: 0.5 or less
+OFF: 12 — 14
+
+Engine speed output
+Purge control solenoid
+valve 1
+Purge control solenoid
+valve 2
+Signal
+Manifold
+Power
+absolute pres- supply
+sure sensor
+Ground
+(sensor)
+Power steering oil pressure
+switch
+SSM/GST communication
+line
+
+B135
+
+15
+
+B137
+
+6
+
+B137
+
+15
+
+B137
+
+20
+
+—
+ON: 1 or less
+OFF: 10 — 13
+ON: 1 or less
+OFF: 10 — 13
+1.7 — 2.4
+
+0 — 13 or more
+ON: 1 or less
+OFF: 12 — 14
+ON: 1 or less
+OFF: 12 — 14
+1.1 — 1.6
+
+B134
+
+19
+
+5
+
+5
+
+B134
+
+29
+
+0
+
+0
+
+B137
+
+28
+
+10 — 13
+
+ON: 0
+OFF: 12 — 14
+
+—
+
+B135
+
+14
+
+1 or less ←→ 4 or
+more
+
+1 or less ←→ 4 or
+more
+
+—
+
+B137
+
+16
+
+0 or 5
+
+0 or 5
+
+Waveform
+
+B137
+
+24
+
+0 or 5
+
+0 or 5
+
+Waveform
+
+B137
+
+30
+
+0
+
+0
+
+—
+
+Description
+
+Neutral position switch
+Delivery (test) mode
+connector
+Signal
+Knock sensor
+Shield
+
+Sensor power supply
+#1
+#2
+Ignition control
+#3
+#4
+#1
+#2
+Fuel injector
+#3
+#4
+Control
+Fuel pump
+Diagnostic
+control unit
+signal
+
+Intake camshaft position
+sensor (LH)
+Intake camshaft position
+sensor (RH)
+Intake camshaft position
+sensor ground
+
+EN(H4DOTC)(diag)-20
+
+Note
+
+—
+
+—
+—
+—
+Waveform
+Waveform
+Waveform
+
+—
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+Signal (V)
+Ignition SW ON
+Engine ON
+(engine OFF)
+(idling)
+Approx. 0.9
+Approx. 0.6 — 0.7
+(After engine is
+(After engine is
+warmed up.)
+warmed up.)
+Approx. 1.7
+Approx. 1.5 — 1.6
+(After engine is
+(After engine is
+warmed up.)
+warmed up.)
+
+Connector
+No.
+
+Terminal
+No.
+
+Main
+
+B134
+
+18
+
+Sub
+
+B134
+
+28
+
+B134
+
+19
+
+5
+
+5
+
+—
+
+B134
+
+29
+
+0
+
+0
+
+—
+
+B134
+
+2
+
+Duty waveform
+
+Duty waveform
+
+Drive frequency: 500 Hz
+
+B134
+
+1
+
+Duty waveform
+
+Duty waveform
+
+Drive frequency: 500 Hz
+
+B135
+
+7
+
+10 — 13
+
+12 — 14
+
+—
+
+B135
+
+17
+
+ON: 0
+OFF: 10 — 13
+
+ON: 0
+OFF: 12 — 14
+
+When ignition switch is
+turned to ON: ON
+
+B134
+
+17
+
+B134
+
+16
+
+B134
+
+34
+
+ON: 10 — 13
+OFF: 0
+0
+ON: 10 — 13
+OFF: 0
+
+ON: 12 — 14
+OFF: 0
+0
+ON: 12 — 14
+OFF: 0
+
+B134
+
+27
+
+0
+
+0
+
+—
+
+B135
+
+23
+
+Fully closed: 1
+Fully opened: 3.3
+
+Fully closed: 1
+Fully opened: 3.3
+
+—
+
+B135
+
+21
+
+5
+
+5
+
+—
+
+B135
+
+29
+
+0
+
+0
+
+—
+
+B136
+
+4
+31
+
+0
+Fully closed: 1
+Fully opened: 3.3
+
+—
+
+B135
+
+0
+Fully closed: 1
+Fully opened: 3.3
+
+B135
+
+22
+
+5
+
+5
+
+—
+
+B135
+
+30
+
+0
+
+0
+
+—
+
+Starter relay
+
+B135
+
+26
+
+A/C middle pressure switch
+
+B136
+
+7
+
+ON: 0
+OFF: 10 — 13
+ON: 0
+OFF: 10 — 13
+
+ON: 0
+OFF: 12 — 14
+ON: 0
+OFF: 12 — 14
+
+Blower fan switch
+
+B135
+
+19
+
+ON: 0
+OFF: 10 — 13
+
+ON: 0
+OFF: 12 — 14
+
+Manual A/C model
+
+15
+
+When brake pedal is
+depressed: 0
+When brake pedal is
+released: 10 — 13
+
+When brake pedal is
+depressed: 0
+When brake pedal is
+released: 12 — 14
+
+—
+
+Description
+
+Electronic
+throttle control
+
+Power
+supply
+Ground
+(sensor)
+Electronic throttle control
+motor (+)
+Electronic throttle control
+motor (–)
+Electronic throttle control
+motor power supply
+Electronic throttle control
+motor relay
+Intake oil flow
+Signal (+)
+control solenoid valve (LH) Signal (–)
+Intake oil flow
+Signal (+)
+control solenoid valve
+Signal (–)
+(RH)
+Main sensor signal
+Main
+power supply
+
+Accelerator
+pedal position
+sensor
+
+Brake switch 1
+(brake switch)
+
+Ground
+(main
+sensor)
+Shield
+Sub sensor signal
+Sub power
+supply
+Ground
+(sub
+sensor)
+
+B136
+
+EN(H4DOTC)(diag)-21
+
+Note
+
+Fully closed: Approx. 0.6
+Fully open: Approx. 4.0
+Fully closed: Approx. 1.5
+Fully open: Approx. 4.2
+
+—
+—
+—
+
+—
+
+ON: cranking
+—
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+
+Description
+
+Brake switch 2
+(stop light switch)
+
+Connector
+No.
+
+B136
+
+Terminal
+No.
+
+3
+
+Signal (V)
+Ignition SW ON
+Engine ON
+(engine OFF)
+(idling)
+
+Note
+
+When brake pedal is
+depressed: 10 — 13
+When brake pedal is
+released: 0
+When operating
+nothing: 3.5 — 4.5
+When operating RES/
+ACC: 2.5 — 3.5
+When operating SET/
+COAST: 0.5 — 1.5
+When operating
+CANCEL: 0 — 0.5
+
+When brake pedal is
+depressed: 12 — 14
+When brake pedal is
+released: 0
+
+—
+
+When operating
+nothing: 3.5 — 4.5
+When operating RES/
+ACC: 2.5 — 3.5
+When operating SET/
+COAST: 0.5 — 1.5
+When operating
+CANCEL: 0 — 0.5
+
+—
+
+ON: 0
+OFF: 5
+2.3 — 2.7
+ON: 1 or less
+OFF: 10 — 13
+
+ON: 0
+OFF: 5
+2.3 — 2.7
+ON: 1 or less
+OFF: 12 — 14
+
+Cruise control command
+switch
+
+B136
+
+12
+
+Cruise control main switch
+
+B136
+
+13
+
+Fuel tank pressure sensor
+Pressure control solenoid
+valve assembly
+
+B136
+
+21
+
+B135
+
+3
+
+Drain valve
+
+B135
+
+4
+
+ON: 1 or less
+OFF: 10 — 13
+
+ON: 1 or less
+OFF: 12 — 14
+
+Fuel temperature sensor
+
+B136
+
+23
+
+2.5 — 3.8
+
+2.5 — 3.8
+
+Signal 1
+Signal 2
+CAN communication (Hi)
+CAN communication (Lo)
+
+B135
+B135
+B136
+B136
+
+25
+24
+17
+28
+
+—
+—
+—
+—
+
+—
+—
+—
+—
+
+Blow-by leak diagnosis
+
+B137
+
+12
+
+0
+
+0
+
+11
+
+Fully closed:
+0.4 — 1.2
+Fully opened:
+2.8 — 4.6
+
+Fully closed:
+0.4 — 1.2
+Fully opened:
+2.8 — 4.6
+
+—
+
+B137
+
+10
+
+Fully closed:
+0.4 — 1.2
+Fully opened:
+2.8 — 4.6
+
+Fully closed:
+0.4 — 1.2
+Fully opened:
+2.8 — 4.6
+
+—
+
+B134
+
+26
+
+0 or 10 — 13
+
+0 or 12 — 14
+
+—
+
+B134
+
+24
+
+0 or 10 — 13
+
+0 or 12 — 14
+
+—
+
+B134
+
+25
+
+0 or 10 — 13
+
+0 or 12 — 14
+
+—
+
+B134
+
+23
+
+0 or 10 — 13
+
+0 or 12 — 14
+
+—
+
+B137
+
+9
+
+2.2 — 2.8
+
+2.2 — 2.8
+
+When secondary air is
+inducted: 3.2 — 4.9
+
+B134
+
+19
+
+5.12
+
+5.12
+
+—
+
+B134
+
+29
+
+0
+
+0
+
+—
+
+B135
+
+8
+
+B135
+
+20
+
+ON: 0
+OFF: 10 — 13
+ON: 0
+OFF: 10 — 13
+
+ON: 0
+OFF: 12 — 14
+ON: 0
+OFF: 12 — 14
+
+Immobilizer
+
+Tumble generator valve
+position sensor signal (RH)
+
+Tumble generator valve
+position sensor signal (LH)
+Tumble generator valve
+(RH closed)
+Tumble generator valve
+(LH closed)
+Tumble generator valve
+(RH open)
+Tumble generator valve
+(LH open)
+Signal
+Secondary air
+pipe pressure
+sensor
+
+Power
+supply
+Ground
+(sensor)
+Secondary air combination
+valve relay 1
+Secondary air combination
+valve relay 2
+
+B137
+
+EN(H4DOTC)(diag)-22
+
+—
+—
+—
+—
+Ambient temperature:
+25°C (77°F)
+—
+—
+—
+—
+At the time of open circuit
+(fault): 5
+
+—
+—
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+
+Description
+
+Connector
+No.
+
+Terminal
+No.
+
+Secondary air pump relay
+
+B135
+
+27
+
+Self-shutoff control
+Ground (engine 1)
+Ground (engine 2)
+Ground (engine 3)
+Ground (engine 4)
+Ground (engine 5)
+Ground (body)
+
+B135
+B134
+B134
+B134
+B137
+B137
+B136
+
+13
+6
+4
+3
+1
+3
+4
+
+Signal (V)
+Ignition SW ON
+Engine ON
+(engine OFF)
+(idling)
+ON: 0
+ON: 0
+OFF: 10 — 13
+OFF: 12 — 14
+10 — 13
+12 — 14
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+Note
+
+—
+—
+—
+—
+—
+—
+—
+—
+
+Input/output name:
+• Crankshaft position sensor
+• Intake camshaft position sensor RH
+• Intake camshaft position sensor LH
+Measuring condition:
+• After warming-up
+• At idling
+
+CRANKSHAFT
+POSITION SENSOR
+
+0
+
+ONE CRANKSHAFT ROTATION
+
+INTAKE CAMSHAFT
+0
+POSITION SENSOR RH
+
+ONE CAMSHAFT ROTATION
+
+INTAKE CAMSHAFT
+0
+POSITION SENSOR LH
+10ms
+5V
+
+EN-07429
+
+EN(H4DOTC)(diag)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+
+F/B FUSE No. 4
+DATA LINK
+CONNECTOR
+C2
+
+M/B FUSE No. 13
+
+B14
+
+C16
+
+STARTER MOTOR
+P
+
+B15
+
+N
+
+INHIBITOR
+SWITCH
+
+COMBINATION METER
+
+3
+POWER STEERING
+OIL PRESSURE SWITCH
+C35
+
+IGNITION SWITCH
+
+B26
+
+F/B FUSE No. 21
+
+D28
+
+STARTER
+RELAY
+
+A17
+INTAKE OIL FLOW
+CONTROL SOLENOID VALVE LH
+
+C34
+
+A16
+
+TEST MODE
+SUB CONNECTOR
+
+A34
+INTAKE OIL FLOW
+CONTROL SOLENOID VALVE RH
+
+DELIVERY (TEST)
+MODE CONNECTOR
+
+A27
+C30
+
+F/B FUSE No. 12
+
+C4
+FUEL PUMP
+RELAY
+
+C33
+B10
+
+FUEL PUMP
+CONTROL UNIT
+
+B23
+
+FUEL
+TEMPERATURE
+SENSOR
+
+ACCELERATOR PEDAL
+POSITION SENSOR
+
+M/B FUSE No. 11
+
+B21
+FUEL
+PUMP
+
+C23
+
+B31
+
+1
+
+A21
+IGNITION COIL No. 1
+
+B29
+B22
+
+A22
+
+B30
+
+IGNITION COIL No. 2
+
+1
+
+A31
+
+4 5 6
+
+IGNITION COIL No. 3
+
+A32
+IGNITION COIL No. 4
+C21
+
+FUEL TANK
+PRESSURE SENSOR
+
+2
+EN-09258
+
+EN(H4DOTC)(diag)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+
+MAIN RELAY
+
+15A
+
+15A
+
+SBF-7
+SBF-5
+
+C6
+
+A/F, OXYGEN
+SENSOR
+RELAY
+
+C5
+FRONT
+OXYGEN
+(A/F)
+SENSOR
+
+C19
+B13
+
+C18
+
+8
+
+C9
+
+ELECTRONIC
+THROTTLE
+CONTROL RELAY
+
+5
+B7
+
+C20
+
+B17
+REAR
+OXYGEN
+SENSOR
+B6
+C1
+D7
+
+PURGE CONTROL
+SOLENOID VALVE 1
+
+D6
+
+PURGE CONTROL
+SOLENOID VALVE 2
+
+D15
+
+D16
+INTAKE CAMSHAFT
+POSITION SENSOR LH
+
+D24
+D30
+WASTEGATE CONTROL
+SOLENOID VALVE
+
+A33
+
+B3
+
+4
+MASS AIR FLOW &
+INTAKE AIR
+TEMPERATURE
+SENSOR
+
+INTAKE CAMSHAFT
+POSITION SENSOR RH
+
+B4
+
+PRESSURE CONTROL
+SOLENOID VALVE
+
+DRAIN VALVE
+
+C31
+C11
+C10
+C22
+
+D12
+
+PCV HOSE ASSY
+
+9
+
+7
+
+EN-09259
+
+EN(H4DOTC)(diag)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+
+7
+
+6
+A10
+
+FUEL INJECTOR No. 1
+
+A18
+
+A11
+
+FUEL INJECTOR No. 2
+
+A28
+
+ELECTRONIC
+THROTTLE
+CONTROL
+
+A1
+A12
+
+FUEL INJECTOR No. 3
+
+A2
+A19
+A29
+A13
+
+FUEL INJECTOR No. 4
+
+MANIFOLD
+ABSOLUTE
+PRESSURE
+SENSOR
+
+D20
+RELAY HOLDER
+
+FUSE 60A
+
+RELAY HOLDER
+
+FUSE 10A
+ENGINE
+COOLANT
+TEMPERATURE
+SENSOR
+
+D22
+
+SECONDARY
+AIR
+COMBINATION
+VALVE
+
+SECONDARY AIR
+PUMP RELAY
+
+SECONDARY AIR
+COMBINATION
+VALVE RELAY 2
+
+SECONDARY AIR
+COMBINATION
+VALVE RELAY 1
+
+A23
+
+SECONDARY
+AIR PUMP
+
+A24
+TUMBLE
+GENERATOR
+VALVE ASSY LH
+
+D10
+
+B27
+A25
+A26
+B20
+
+TUMBLE
+GENERATOR
+VALVE ASSY RH
+
+D11
+
+11
+12
+B8
+D17
+
+CRANKSHAFT
+POSITION SENSOR
+
+D25
+D31
+SECONDARY AIR
+COMBINATION VALVE
+(WITH BUILT-IN
+PRESSURE SENSOR)
+
+11
+12
+D9
+
+KNOCK SENSOR
+
+D2
+D8
+
+13
+
+10
+
+EN-09260
+
+EN(H4DOTC)(diag)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+ENGINE (DIAGNOSTICS)
+
+B25
+BODY INTEGRATED UNIT
+(IMMOBILIZER)
+
+B24
+
+B19
+
+MA
+A/C CONTROL PANEL
+
+C17
+
+C29
+
+AA
+
+CAN COMMUNICATION
+C28
+
+MA
+
+STOP LIGHT SWITCH
+
+C3
+
+C7
+
+BRAKE SWITCH
+
+EVAPORATOR SENSOR
+
+PRESSURE SWITCH
+
+C15
+B35
+
+A/C RELAY
+
+MA : MANUAL A/C
+AA : AUTO A/C
+C13
+
+CRUISE CONTROL SWITCH
+C12
+
+3
+
+9
+
+2
+
+13
+
+8
+
+10
+
+A4
+MAIN FAN RELAY
+
+B12
+
+D3
+A6
+A3
+D1
+
+SUB FAN RELAY
+
+B11
+
+ENGINE
+GROUND
+
+ENGINE
+GROUND
+
+EN-09261
+
+EN(H4DOTC)(diag)-27
+

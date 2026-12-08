@@ -1,0 +1,433 @@
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Breather Hose
+AUTOMATIC TRANSMISSION
+
+21.Air Breather Hose
+A: REMOVAL
+1) Remove the air intake boot assembly. (non-turbo model) <Ref. to IN(H4DO)-13, REMOVAL, Air
+Intake Boot.>
+2) Remove the intercooler. (turbo model) <Ref. to
+IN(H4DOTC)-13, REMOVAL, Intercooler.>
+3) Disconnect the air breather hose.
+
+AT-00098
+
+(A) Air breather hose (Transmission case)
+(B) Air breather hose (Oil pump housing)
+
+B: INSTALLATION
+1) Install the air breather hose.
+
+AT-00098
+
+(A) Air breather hose (Transmission case)
+(B) Air breather hose (Oil pump housing)
+
+2) Install the air intake boot assembly. (non-turbo
+model) <Ref. to IN(H4DO)-13, INSTALLATION, Air
+Intake Boot.>
+3) Install the intercooler. (turbo model) <Ref. to
+IN(H4DOTC)-14, INSTALLATION, Intercooler.>
+
+C: INSPECTION
+Check that the air breather hose is not cracked or
+clogged.
+
+4AT-70
+
+12FO_US.book
+
+71 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Charge Pipe
+AUTOMATIC TRANSMISSION
+
+22.Oil Charge Pipe
+
+C: INSPECTION
+
+A: REMOVAL
+
+Make sure the oil charge pipe is not deformed or
+damaged.
+
+1) Remove the air intake boot assembly. (non-turbo model) <Ref. to IN(H4DO)-13, REMOVAL, Air
+Intake Boot.>
+2) Remove the intercooler. (turbo model) <Ref. to
+IN(H4DOTC)-13, REMOVAL, Intercooler.>
+3) Remove the starter.
+4) Remove the oil charge pipe, and then remove
+the O-ring from the flange side.
+(A)
+
+(B)
+AT-04677
+
+(A) ATF level gauge
+(B) Oil charge pipe
+
+B: INSTALLATION
+1) Install the oil charge pipe with O-ring.
+NOTE:
+• Use new gaskets and O-rings.
+• Apply ATF to the O-ring.
+Tightening torque:
+38 N·m (3.9 kgf-m, 28.0 ft-lb)
+(A)
+
+(B)
+AT-04677
+
+(A) ATF level gauge
+(B) Oil charge pipe
+
+2) Install the starter.
+3) Install the air intake boot assembly. (non-turbo
+model) <Ref. to IN(H4DO)-13, INSTALLATION, Air
+Intake Boot.>
+4) Install the intercooler. (turbo model) <Ref. to
+IN(H4DOTC)-14, INSTALLATION, Intercooler.>
+
+4AT-71
+
+12FO_US.book
+
+72 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Torque Converter Clutch Assembly
+AUTOMATIC TRANSMISSION
+
+23.Torque Converter Clutch Assembly
+
+3) Apply ATF to the O-ring, insert the input shaft
+while rotating the shaft slowly by hand, and check
+the amount of protrusion.
+
+A: REMOVAL
+
+NOTE:
+Use new O-rings.
+
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Pull out the torque converter clutch assembly
+and oil pump shaft horizontally.
+
+Normal protrusion A:
+50 — 55 mm (1.97 — 2.17 in)
+
+NOTE:
+Be sure not to scratch the inside of bushing in oil
+pump shaft.
+
+A
+
+AT-02384
+
+AT-00113
+
+3) Remove the input shaft.
+NOTE:
+When the torque converter clutch assembly is removed, the input shaft will also come off.
+
+4) While holding the torque converter clutch assembly by hand, carefully install it to the torque
+converter case. Take care not to damage the bushing. Do not allow the oil pump shaft bushing to
+touch the stator shaft section of the oil pump cover
+inappropriately.
+5) Slowly rotate the shaft by hand to engage the
+splines securely, then check that dimension “A” is
+within the specified range.
+Dimension A:
+2.7 — 2.9 mm (0.106 — 0.114 in)
+A
+
+AT-00114
+
+4) Remove the oil pump shaft from torque converter clutch assembly as necessary.
+
+B: INSTALLATION
+1) When the oil pump shaft is removed, install the
+shaft to converter case.
+2) Install the oil pump shaft to the torque converter
+clutch assembly, and make sure the clip is secured
+on the groove.
+
+AT-04448
+
+6) Install the transmission assembly to the vehicle.
+<Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+C: INSPECTION
+Make sure the ring gear and protrusion of the
+torque converter clutch assembly end are not deformed or damaged.
+
+4AT-72
+
+12FO_US.book
+
+73 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Plate
+AUTOMATIC TRANSMISSION
+
+24.Drive Plate
+
+2) Set the ST.
+ST 498497300
+
+A: REMOVAL
+
+CRANKSHAFT STOPPER
+
+1. NON-TURBO MODEL
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Use the ST to lock the crankshaft, and remove
+the drive plate.
+ST 498497300
+CRANKSHAFT STOPPER
+
+ST
+
+AT-06248
+
+3) Tighten the drive plate mounting bolt in two stages.
+(1) Tighten the drive plate mounting bolt.
+Tightening torque:
+30 N·m (3.1 kgf-m, 22.1 ft-lb)
+(2) While checking the tightening angle with the
+ST, further tighten the drive plate mounting
+bolts.
+
+ST
+
+AT-06246
+
+2. TURBO MODEL
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Use the ST to lock the crankshaft, and remove
+the drive plate.
+ST 498497100
+CRANKSHAFT STOPPER
+
+Tightening angle:
+30° — 35°
+ST 18854AA000 ANGLE GAUGE
+
+ST
+
+AT-06249
+
+4) Install the transmission assembly to the vehicle.
+<Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+AT-06247
+
+2. TURBO MODEL
+
+B: INSTALLATION
+1. NON-TURBO MODEL
+1) Temporarily tighten the crankshaft position sensor plate, drive plate and reinforcement drive plate.
+
+1) Temporarily tighten the drive plate and reinforcement drive plate.
+2) Set the ST.
+ST 498497100
+CRANKSHAFT STOPPER
+
+NOTE:
+Align the knock pin hole of the crankshaft position
+sensor plate to the crankshaft knock pin to secure
+the knock pin.
+
+AT-06250
+
+4AT-73
+
+12FO_US.book
+
+74 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Plate
+AUTOMATIC TRANSMISSION
+
+3) Tighten the drive plate mounting bolt in three
+stages.
+(1) Tighten the drive plate mounting bolt.
+Tightening torque:
+10 N·m (1.0 kgf-m, 7.4 ft-lb)
+(2) Additionally tighten the drive plate mounting
+bolts.
+Tightening torque:
+40 N·m (4.1 kgf-m, 29.5 ft-lb)
+(3) While checking the tightening angle with the
+ST, further tighten the drive plate mounting
+bolts.
+Tightening angle:
+30°±5°
+ST 18854AA000 ANGLE GAUGE
+4) Install the transmission assembly to the vehicle.
+<Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+4AT-74
+
+12FO_US.book
+
+75 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Extension Case
+AUTOMATIC TRANSMISSION
+
+25.Extension Case
+
+C: DISASSEMBLY
+
+A: REMOVAL
+
+1) Hit the extension case lightly with a plastic hammer, and take out the transfer clutch.
+
+1) Remove the transmission assembly. <Ref. to
+4AT-35, REMOVAL, Automatic Transmission Assembly.>
+2) Separate the transmission case and extension
+case section.
+
+NOTE:
+Be careful not to damage the oil seal of the extension case.
+
+(B)
+
+(A)
+AT-04656
+AT-04584
+
+(A) Transfer clutch
+(B) Extension case
+
+B: INSTALLATION
+1) Apply vaseline to the contact surface, and attach
+the selected thrust needle bearing to the end surface of the reduction drive gear.
+NOTE:
+Install the thrust needle bearing in the correct direction.
+2) Install a new gasket.
+3) Install the extension case to transmission case.
+4) Tighten bolts to secure the extension case.
+
+2) Remove the transfer clutch pipe from the extension case.
+NOTE:
+Be careful not to deform the transfer clutch pipe.
+(A)
+
+(B)
+
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+AT-00120
+
+(A) Extension case
+(B) Transfer clutch pipe
+
+3) Remove the dust cover from extension case.
+4) Remove the oil seal from the extension case.
+AT-04584
+
+5) Install the transmission assembly. <Ref. to 4AT41, INSTALLATION, Automatic Transmission Assembly.>
+
+4AT-75
+
+12FO_US.book
+
+76 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Extension Case
+AUTOMATIC TRANSMISSION
+
+D: ASSEMBLY
+1) Press-fit the oil seal using the ST and press.
+NOTE:
+Use a new oil seal.
+ST 498057300
+INSTALLER
+2) Press-fit the dust cover.
+3) Install the transfer clutch pipe to the extension
+case.
+NOTE:
+Be careful not to deform the transfer clutch pipe.
+(A)
+
+(B)
+
+AT-00120
+
+(A) Extension case
+(B) Transfer clutch pipe
+
+4) Install the transfer clutch assembly to the extension case.
+NOTE:
+• Be careful not to damage the seal ring.
+• Insert the transfer clutch assembly all the way to
+the bottom of the bearing shoulder.
+(A)
+
+(B)
+AT-00125
+
+(A) Transfer clutch ASSY
+(B) Extension case
+
+E: INSPECTION
+• Blow with compressed air to make sure the
+transfer clutch pipe and extension case routes are
+not clogged or leaking.
+• Inspect the extension end play, and adjust it to
+within the standard value. <Ref. to 4AT-80, ADJUSTMENT, Transfer Clutch.>
+
+4AT-76
+

@@ -1,0 +1,805 @@
+12FO_US.book
+
+77 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+Detect the trouble by calculating the time from the completion of the fuel cut to the beginning of the rear oxygen sensor voltage starting to rise.
+(C)
+
+Rear oxygen sensor (V)
+
+(D)
+
+(E)
+
+(A)
+
+(B)
+
+Fuel cut on deceleration
+EN-09347
+
+(A)
+(D)
+
+0.3 V
+Normal
+
+(B)
+(E)
+
+0V
+Malfunction
+
+(C)
+
+Diagnostic parameter
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+The number of times that the rear oxygen sensor voltage changed to 0.3 V after the fuel cut has completed
+(time counter)
+
+Threshold Value
+> 3750 time(s)
+
+Time Needed for Diagnosis: 10 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+
+Judgment Value
+Malfunction Criteria
+The number of times that the rear oxygen sensor voltage changed to 0.3 V after the fuel cut has completed
+(time counter)
+
+Threshold Value
+≤ 3750 time(s)
+
+Time Needed for Diagnosis: 10 seconds
+
+GD(H4DO)-77
+
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AJ:DTC P0140 O2 SENSOR CIRCUIT NO ACTIVITY DETECTED (BANK1
+SENSOR2)
+1. OUTLINE OF DIAGNOSIS
+Detect the rear oxygen sensor open or short circuit. Judge as NG when the rear oxygen sensor voltage can
+be determined to be abnormal considering conditions such as intake air amount, engine coolant temperature, main feedback control and deceleration fuel cut.
+
+2. COMPONENT DESCRIPTION
+
+(E)
+(3)
+V
+
+(1)
+
+(F)
+
+(A)
+
+(2)
+
+(2)
+
+(C)
+
+(B)
+
+(D)
+
+EN-01696
+
+(A)
+(D)
+
+Electromotive force
+Lean
+
+(B)
+(E)
+
+Air fuel ratio
+Theoretical air fuel ratio
+
+(C)
+(F)
+
+Rich
+Comparative voltage
+
+(1)
+
+Atmosphere
+
+(2)
+
+Exhaust gas
+
+(3)
+
+Electromotive force
+
+3. ENABLE CONDITION (USED ONLY FOR MALFUNCTION JUDGMENT)
+Secondary Parameters
+Closed loop control at the rear oxygen sensor
+Target output voltage of rear oxygen sensor
+Amount of intake air
+Engine coolant temperature
+Misfire detection every 200 rotations
+Front oxygen (A/F) sensor compensation coefficient
+Battery voltage
+Deceleration fuel cut of 5000 ms or more.
+
+Enable Conditions
+In operation
+≥ 0.55 V + 0.05 V
+≥ 10 g/s (0.35 oz/s)
+≥ 75 °C (167 °F)
+< 65535 time(s)
+Not in limit value
+≥ 10.9 V
+Experienced
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis once after starting the engine.
+
+GD(H4DO)-78
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Minimum output voltage
+or
+Maximum output voltage
+
+Threshold Value
+> 0.15 V
+< 0.55 V
+
+Time Needed for Diagnosis: 200000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Threshold Value
+Diagnosis of the rear oxygen sensor volt- Incomplete
+age low side
+Minimum output voltage
+≤ 0.15 V
+Maximum output voltage
+≥ 0.55 V
+
+GD(H4DO)-79
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AK:DTC P0141 O2 SENSOR HEATER CIRCUIT (BANK1 SENSOR2)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of rear oxygen sensor heater.
+While observing the engine condition, judge as NG if the rear oxygen sensor impedance is great.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+EN-08983
+
+(1)
+(2)
+
+Element cover (outer)
+Element cover (inner)
+
+(3)
+(4)
+
+Sensor element
+Ceramic heater
+
+(5)
+
+Sensor housing
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+Engine coolant temperature
+A/F sensor element impedance
+A/F sensor heater control duty
+Rear oxygen sensor heater control duty
+
+Enable Conditions
+≥ 10.9 V
+≥ 1000 ms
+≥ 75 °C (167 °F)
+≤ 50 Ω
+≤ 75 %
+< 70 %
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after 1000 ms seconds or more have passed since the engine started.
+
+GD(H4DO)-80
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output terminal for heater characteristics
+failure detection
+
+Threshold Value
+Low
+
+Time Needed for Diagnosis: 4 ms × 2500 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output terminal for heater characteristics
+failure detection
+
+Threshold Value
+High
+
+Time Needed for Diagnosis: 4 ms × 2500 time(s)
+
+GD(H4DO)-81
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AL:DTC P014C O2 SENSOR SLOW RESPONSE - RICH TO LEAN (BANK 1 SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the slow response of front oxygen (A/F) sensor.
+For diagnosis, detect the trouble by processing the λ waveform in normal driving without forcibly changing
+the target air fuel ratio.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(A)
+
+(1)
+
+(C)
+
+(2)
+
+(B)
+
+(D)
+
+EN-09361
+
+(A)
+(D)
+
+Electromotive force
+Rich
+
+(B)
+
+Air fuel ratio
+
+(1)
+
+Exhaust gas
+
+(2)
+
+ZrO2
+
+(C)
+
+Lean
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Closed loop control with main feedback
+Front oxygen (A/F) sensor impedance
+
+Elapsed time after starting the engine
+Engine coolant temperature
+Engine speed
+Amount of intake air
+After fuel cut
+Learning value of EVAP conc. during purge
+Total time of operating canister purge
+Engine load change
+Idle switch
+
+Enable Conditions
+> 10.9 V
+Operation
+≥0Ω
+and
+< 50 Ω
+≥ 40000 ms
+≥ 0 °C (32 °F)
+≥ 1000 rpm
+≥ 10 g/s (0.35 oz/s)
+≥ 3000 ms
+< 0.2
+≥ 20 s
+< 0.02 g/rev (0 oz/rev)
+OFF
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis only once in a city driving including normal acceleration and deceleration.
+
+GD(H4DO)-82
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD 1
+Detect the malfunction by checking “Cumulative value of time when λ changes from lean → rich” in comparison to “Time during which diagnosis is in progress”.
+
+(Sensor output)
+Lean
+
+Rich
+
+Accumulated time
+
+(A)
+
+(B)
+
+time
+EN-09340
+
+(A)
+
+Time during which diagnosis is in
+progress
+
+(B)
+
+Cumulative value of time when λ
+changes from lean → rich
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+(Cumulative value of time when λ changes from lean → rich) /
+(Time during which diagnosis is in progress)
+
+Threshold Value
+< 0.39
+> 0.63
+
+DTC
+P014C
+P014D
+
+Time Needed for Diagnosis: 90 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+(Cumulative value of time when λ changes from lean → rich) /
+(Time during which diagnosis is in progress)
+
+Threshold Value
+≥ 0.39
+≤ 0.63
+
+Time Needed for Diagnosis: 90 seconds
+
+GD(H4DO)-83
+
+DTC
+P014C
+P014D
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+6. DIAGNOSTIC METHOD 2
+Detect the malfunction by the cumulative value obtained from the amount of variation in λ change.
+(Sensor output)
+
+n-2
+
+n-1
+
+n
+EN-09341
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Cumulative value obtained from the amount of variation in λ change
+Σ |(lambda(n) – lambda(n-1)) – (lambda(n-1) – lambda(n-2))|
+
+Threshold Value
+< Value from Map
+
+DTC
+P014C and P014D
+
+0.00
+
+4.50
+
+0.50
+
+2.00
+
+Map
+Cumulative value obtained from the amount of variation in λ
+Σ |lambda(n) – lambda(n-1)|
+Cumulative value obtained from the amount of variation in λ change
+
+Time Needed for Diagnosis: 90 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Cumulative value obtained from the amount of variation in λ change
+Σ |(lambda(n) – lambda(n-1)) – (lambda(n-1) – lambda(n-2))|
+
+Threshold Value
+≥ Value from Map
+
+DTC
+P014C and P014D
+
+Time Needed for Diagnosis: 90 seconds
+
+AM:DTC P014D O2 SENSOR SLOW RESPONSE - LEAN TO RICH (BANK 1 SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P014C. <Ref. to GD(H4DO)-82, DTC P014C O2 SENSOR SLOW
+RESPONSE - RICH TO LEAN (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-84
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AN:DTC P015A O2 SENSOR DELAYED RESPONSE - RICH TO LEAN (BANK 1
+SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the slow response of front oxygen (A/F) sensor.
+For diagnosis, detect the trouble by processing the λ waveform in normal driving without forcibly changing
+the target air fuel ratio.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(A)
+
+(1)
+
+(C)
+
+(2)
+
+(B)
+
+(D)
+
+EN-09361
+
+(A)
+(D)
+
+Electromotive force
+Rich
+
+(B)
+
+Air fuel ratio
+
+(1)
+
+Exhaust gas
+
+(2)
+
+ZrO2
+
+(C)
+
+Lean
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Closed loop control with main feedback
+Front oxygen (A/F) sensor impedance
+
+Elapsed time after starting the engine
+Engine coolant temperature
+Engine speed
+Amount of intake air
+After fuel cut
+Learning value of EVAP conc. during
+purge
+Total time of operating canister purge
+Engine load change
+Idle switch
+
+Enable Conditions
+> 10.9 V
+Operation
+≥0Ω
+and
+< 50 Ω
+≥ 40000 ms
+≥ 0 °C (32 °F)
+≥ 1000 rpm
+≥ 10 g/s (0.35 oz/s)
+≥ 3000 ms
+< 0.2
+≥ 20 s
+< 0.02 g/rev (0 oz/rev)
+OFF
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis only once in a city driving including normal acceleration and deceleration.
+
+GD(H4DO)-85
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD 1
+Detect the malfunction depending on the average value of time necessary for λ to inverse the air fuel ratio
+from “Lean → Rich → Lean” to “Rich → Lean → Rich”.
+
+(Sensor output)
+Lean
+
+Rich
+time
+
+EN-09342
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Average value of time necessary for λ to
+inverse the air fuel ratio to Lean → Rich
+→ Lean.
+Average value of time necessary for λ to
+inverse the air fuel ratio to Rich → Lean
+→ Rich.
+
+Threshold Value
+> 500 ms
+
+DTC
+P015A
+
+> 400 ms
+
+P015B
+
+Time Needed for Diagnosis: 50 times of inversion
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Average value of time necessary for λ to
+inverse the air fuel ratio to Lean → Rich
+→ Lean.
+Average value of time necessary for λ to
+inverse the air fuel ratio to Rich → Lean
+→ Rich.
+
+Threshold Value
+≤ 500 ms
+
+P015A
+
+≤ 400 ms
+
+P015B
+
+Time Needed for Diagnosis: 50 times of inversion
+
+GD(H4DO)-86
+
+DTC
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+6. DIAGNOSTIC METHOD 2
+Detect the malfunction by calculating the average amplitude of λ.
+
+(Sensor output)
+Lean
+
+Amplitude
+
+Rich
+time
+
+EN-09343
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Average value for λ amplitude
+
+Threshold Value
+> 0.06
+
+DTC
+P015A and P015B
+
+Time Needed for Diagnosis: 60 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Average value for λ amplitude
+
+Threshold Value
+≤ 0.06
+
+DTC
+P015A and P015B
+
+Time Needed for Diagnosis: 60 seconds
+
+AO:DTC P015B O2 SENSOR DELAYED RESPONSE - LEAN TO RICH (BANK 1
+SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P015A. <Ref. to GD(H4DO)-85, DTC P015A O2 SENSOR DELAYED RESPONSE - RICH TO LEAN (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-87
+

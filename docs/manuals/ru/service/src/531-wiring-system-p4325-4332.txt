@@ -1,0 +1,1753 @@
+12FO_US.book
+
+185 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+WIRING SYSTEM
+
+52.Cruise Control System
+A: WIRING DIAGRAM
+C/C(NA)-01
+
+C/C(NA)-01
+
+1. NON-TURBO MODEL
+TO POWER SUPPLY CIRCUIT
+FB-32
+F/B FUSE NO. 4
+(IG)
+
+GY
+
+GY
+
+WL
+
+FB-3
+F/B FUSE NO. 8
+(B)
+
+1
+
+B440
+MULTI JOINT
+CONNECTOR
+
+1
+
+A C/C(NA)-02
+
+GY
+
+1
+
+B441
+
+WL
+
+GY
+
+2
+
+4
+
+GY
+
+B445
+
+STOP LIGHT &
+BRAKE SWITCH
+
+3
+
+1
+
+BrW
+
+Y
+
+B65
+
+F9 BrW
+
+B C/C(NA)-02
+
+BrR F5
+
+FUSE &
+RELAY BOX (F/B)
+F: B159
+
+FUSE
+(RELAY BLOCK)
+
+MULTI JOINT
+CONNECTOR
+
+7.5A
+BrR
+
+1
+
+2
+
+Lg
+
+1
+3
+
+2
+4
+
+(BLACK)
+
+(PINK) B434
+
+B441
+
+(BLUE) B437
+
+B445 (VIOLET)
+
+2
+
+2
+
+B434
+
+B225
+B65
+
+Lg
+
+B437
+
+F: B159 (BROWN)
+1
+5
+
+2
+6
+
+7
+
+3
+8
+
+4
+9
+
+(ORANGE) B440
+1 2 3 4 5
+
+C C/C(NA)-02
+
+Lg
+
+B225 (BLACK)
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+RELAY BLOCK
+
+WI-25224
+
+WI-185
+
+12FO_US.book
+
+186 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+
+C/C(NA)-02
+
+C/C(NA)-02
+
+WIRING SYSTEM
+
+TO POWER SUPPLY CIRCUIT
+FB-38
+F/B FUSE NO. 12
+(IG)
+GR
+
+MT MODEL : GB
+* 1 : AT
+MODEL : WR
+
+ROLL
+CONNECTOR
+
+C/C(NA)-01 A
+
+W
+
+11
+
+Br
+
+8
+
+YL
+
+10
+
+Gr
+
+7
+
+CRUISE CONTROL SWITCH
+MAIN SW
+CANCEL
+
+SET/COAST
+
+GY
+
+RES/ACC
+
+1
+
+BL
+
+B
+
+4
+
+B68
+
+ST1
+
+6
+ST3
+
+CLUTCH
+SWITCH
+
+C/C(NA)-01 B
+
+B107
+
+D C/C(NA)-04
+2
+
+C/C(NA)-01 C
+
+RY
+
+NEUTRAL POSITION
+SWITCH
+GB
+
+2
+
+1
+T2
+
+T2
+
+BOr
+
+E C/C(NA)-04
+
+B25
+
+MT
+
+B25
+
+B25
+
+(BROWN)
+
+B107 (BLUE)
+1 2
+
+C: B136
+
+ST3
+
+B68
+
+1 2 3 4 5 6 7 8
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14
+
+*1
+
+F C/C(NA)-04
+
+C35
+
+C12 YL
+
+W
+
+RY
+B9
+B: B135
+
+C13
+
+Y
+C15
+
+C30 GR
+
+Lg
+C3
+
+AT
+
+ECM
+
+B: B135
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+28 29 30 31
+32 33
+34 35
+
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+WI-31149
+
+WI-186
+
+12FO_US.book
+
+187 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+C/C(NA)-03
+
+C/C(NA)-03
+
+WIRING SYSTEM
+
+WR
+
+MB-24
+SBF-7
+(B)
+WL
+
+MB-23
+SBF-7
+(B)
+
+BrW
+
+TO POWER SUPPLY CIRCUIT
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+FUSE (RELAY BLOCK)
+15A
+3
+
+4
+
+BrW
+
+WR
+
+WL
+
+SET
+INDICATOR
+LIGHT
+
+LCD
+CRUISE
+SET
+
+I/F
+
+CRUISE
+INDICATOR
+LIGHT
+
+WL
+
+WL
+37
+
+NM
+
+39
+
+2
+
+B220
+
+MAIN RELAY
+
+COMBINATION
+METER
+
+B220
+
+i10
+
+WL
+
+22
+BY
+
+29
+
+21
+BY
+
+YB
+
+26
+L
+
+38
+YB
+
+BY
+
+ELECTRONIC
+THROTTLE CONTROL
+RELAY
+
+B: B135
+
+C: B136
+
+D: B137
+
+B: B135
+
+D: B137
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+30
+B7
+
+LR
+
+32
+YB
+
+B17 RL
+
+YB
+
+REF. TO GND
+[GND-06]
+
+C1
+
+B220
+
+D7
+
+L
+C28
+
+31
+
+27
+P
+
+LM : LUMINESCENT METER
+
+B13 Lg
+
+R
+C17
+
+REF. TO
+ENGINE ELECTRICAL
+SYSTEM [E/G(NA)-03]
+
+NM : NORMAL METER
+
+REF. TO CAN
+COMMUNICATION
+SYSTEM
+[CAN-01]
+
+REF. TO CAN
+COMMUNICATION SYSTEM
+[CAN-02]
+
+CAN TRANSCEIVER &
+RECEIVER
+
+40
+
+DRIVE CIRCUIT
+
+Lg
+
+LM
+MICRO COMPUTER
+
+ECM
+
+B220 (BLACK)
+
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+31 32 33 34 35
+28 29 30
+
+i10
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+RELAY BLOCK
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+WI-31150
+
+WI-187
+
+12FO_US.book
+
+188 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+
+C/C(NA)-04
+
+A1
+
+A29
+
+A6
+
+GY
+
+Y
+
+BL
+
+Y
+
+BL
+
+A2
+
+WB
+
+GY
+
+A28
+B
+B
+
+ECM
+
+WB
+
+A18
+W
+W
+
+C: B136
+
+BrW A19
+
+C4
+BL
+
+A: B134
+
+28 BrW
+
+C/C(NA)-04
+
+WIRING SYSTEM
+
+B122
+JOINT CONNECTOR
+
+C/C(NA)-02 D
+
+*1
+BOr
+*1
+BL
+
+C/C(NA)-02 E
+
+MT
+
+*1 BL
+*1 SB
+
+TERMINAL No. OPTIONAL
+*1 :ARRANGEMENT
+WB
+
+REF. TO
+STARTER SYSTEM
+[ST(NA)-01]
+
+11
+
+B12
+
+36
+
+6
+
+38
+R
+
+BY
+
+R
+
+BY
+
+2
+
+BY
+
+BrW
+BrW
+1
+
+39
+
+BL
+BL
+
+24
+L
+
+N
+
+E2
+
+L
+
+INHIBITOR
+SWITCH
+
+R
+
+B21
+
+P
+
+P
+
+P
+
+25
+
+9
+
+BW
+
+T3
+
+T7
+
+C/C(NA)-02 F
+
+AT
+
+B
+E57
+
+3
+
+5
+
+4
+
+B12
+6
+
+WR
+
+12
+
+T3
+
+BY
+
+BY
+
+6
+
+D
+
+ELECTRONIC THROTTLE CONTROL
+GE-1
+
+E57
+
+(BLACK)
+
+1 2 3 4 5 6
+
+B122
+
+T7
+
+1 2 3 4
+5 6 7 8
+
+1 2 3 4 5
+6 7 8 9
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+B12
+
+(BLACK)
+
+(LIGHT GRAY)
+
+1 2 3 4
+5 6 7 8
+9 10 11 12
+C: B136
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+B21 (BLACK)
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+WI-31151
+
+WI-188
+
+12FO_US.book
+
+189 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+WIRING SYSTEM
+
+C/C(TB)-01
+
+C/C(TB)-01
+
+2. TURBO MODEL
+TO POWER SUPPLY CIRCUIT
+FB-32
+F/B FUSE NO. 4
+(IG)
+GY
+
+WL
+
+FB-3
+F/B FUSE NO. 8
+(B)
+
+1
+
+B440
+
+1
+
+MULTI
+JOINT
+CONNECTOR
+
+WL
+
+GY
+
+2
+
+4
+
+B445
+
+STOP
+LIGHT &
+BRAKE
+SWITCH
+
+3
+
+1
+
+BrW
+
+Y
+
+B65
+
+F9 BrW
+
+A C/C(TB)-02
+
+F: B159
+
+BrR F5
+
+FUSE &
+RELAY
+BOX (F/B)
+
+FUSE
+(RELAY BLOCK)
+
+MULTI JOINT
+CONNECTOR
+
+7.5A
+BrR
+
+1
+
+2
+
+Lg
+
+1
+3
+
+2
+4
+
+(BLACK)
+
+(PINK) B434
+
+B440 (ORANGE)
+
+(BLUE) B437
+
+B445 (VIOLET)
+
+2
+
+2
+
+B434
+
+B225
+
+B65
+
+Lg
+
+B437
+
+F: B159 (BROWN)
+1
+5
+
+2
+6
+
+7
+
+3
+8
+
+4
+9
+
+1 2 3 4 5
+
+B C/C(TB)-02
+
+Lg
+
+B225 (BLACK)
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+RELAY BLOCK
+
+WI-31152
+
+WI-189
+
+12FO_US.book
+
+190 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+C/C(TB)-02
+
+C/C(TB)-02
+
+WIRING SYSTEM
+
+TO POWER SUPPLY CIRCUIT
+
+GR
+
+FB-38
+F/B FUSE NO. 12
+(IG)
+
+ROLL
+CONNECTOR
+W
+
+11
+
+Br
+
+8
+
+YL
+
+10
+
+Gr
+
+7
+
+CRUISE CONTROL SWITCH
+MAIN SW
+CANCEL
+
+SET/COAST
+
+RES/ACC
+
+BL
+B68
+
+C/C(TB)-01 A
+
+4
+
+B
+ST1
+
+6
+ST3
+
+C/C(TB)-01 B
+
+C C/C(TB)-04
+
+ST3
+
+B68
+
+1 2 3 4 5 6 7 8
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14
+
+ECM
+
+C35 WR
+
+C12 YL
+
+C: B136
+
+W
+C13
+
+Y
+C15
+
+C30 GR
+
+Lg
+C3
+
+D C/C(TB)-04
+
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+WI-31153
+
+WI-190
+
+12FO_US.book
+
+191 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+C/C(TB)-03
+
+C/C(TB)-03
+
+WIRING SYSTEM
+
+MB-23
+SBF-7
+(B)
+WR
+
+MB-24
+SBF-7
+(B)
+WL
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+BrW
+
+TO POWER SUPPLY CIRCUIT
+
+FUSE (RELAY BLOCK)
+15A
+3
+
+4
+
+BrW
+
+WR
+
+WL
+
+I/F
+
+SET
+INDICATOR
+LIGHT
+
+LCD
+CRUISE
+SET
+
+CRUISE
+INDICATOR
+LIGHT
+
+WL
+
+WL
+21
+
+NM
+
+23
+
+2
+
+B220
+
+MAIN
+RELAY
+
+COMBINATION
+METER
+
+B220
+
+i10
+22
+YB
+
+WL
+
+22
+BY
+
+29
+
+21
+BY
+
+YB
+
+26
+L
+
+31
+
+27
+P
+
+LM : LUMINESCENT METER
+
+B: B135
+
+D: B137
+
+C: B136
+
+D: B137
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+30
+B7
+
+LR
+
+32
+YB
+
+B17 RL
+
+YB
+
+ECM
+
+B: B135
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+C1
+
+REF. TO GND
+[GND-06]
+
+D7
+
+BY
+
+B220
+
+B13 Lg
+
+L
+C28
+
+NM : NORMAL METER
+
+ELECTRONIC
+THROTTLE
+CONTROL RELAY
+REF. TO
+CAN COMMUNICATION
+SYSTEM [CAN-01]
+
+R
+C17
+
+REF. TO
+CAN COMMUNICATION
+SYSTEM [CAN-02]
+
+CAN TRANSCEIVER &
+RECEIVER
+
+24
+
+DRIVE CIRCUIT
+
+Lg
+
+LM
+MICRO COMPUTER
+
+B220 (BLACK)
+
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+31 32 33 34 35
+28 29 30
+
+i10
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+RELAY BLOCK
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+WI-31154
+
+WI-191
+
+12FO_US.book
+
+192 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+C/C(TB)-04
+
+BL
+
+A6
+
+YG A29
+
+A2
+
+A28
+L
+
+ECM
+
+GY
+
+A18
+W
+
+C: B136
+
+BrW A19
+
+C4
+BL
+
+A: B134
+
+WB A1
+
+C/C(TB)-04
+
+WIRING SYSTEM
+
+JOINT
+CONNECTOR
+
+C/C(TB)-02 C
+
+BL
+
+*1
+
+* 1 BL
+* 1 SB
+
+C/C(TB)-02 D
+WR
+
+B122
+
+12
+
+B12
+
+BY
+
+T3
+
+6
+
+TERMINAL No. OPTIONAL
+* 1 :ARRANGEMENT
+
+P
+
+BL
+
+YG
+
+WB
+
+GY
+
+36
+
+6
+
+38
+
+24
+
+B21
+
+L
+
+BL
+
+B
+
+W
+
+BY
+
+L
+
+BL
+
+B
+
+W
+
+BY
+
+B
+
+G
+G
+
+E2
+
+BW
+
+BW
+
+9
+
+25
+
+D
+
+39
+
+W
+
+T7
+
+L
+
+N
+
+28 BrW
+
+INHIBITOR
+SWITCH
+
+R
+
+REF. TO
+STARTER
+SYSTEM
+[ST(TB)-01]
+E57
+
+(BLACK)
+
+1 2 3 4 5 6
+
+3
+
+2
+
+1
+
+5
+
+ELECTRONIC THROTTLE
+CONTROL
+GE
+
+(BLACK)
+
+B122
+
+T7
+
+1 2 3 4
+5 6 7 8
+
+1 2 3 4 5
+6 7 8 9
+
+A: B134
+
+4
+
+6
+
+E57
+
+B12
+
+(LIGHT GRAY)
+
+B21
+
+(BLACK)
+
+1 2 3 4
+5 6 7 8
+9 10 11 12
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+C: B136
+
+34
+42
+
+35
+43
+48
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+B
+
+B12
+
+B
+
+WB
+
+11
+
+T3
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+WI-192
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+WI-31155
+

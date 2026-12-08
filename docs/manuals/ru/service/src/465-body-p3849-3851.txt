@@ -1,0 +1,424 @@
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+6
+
+Step
+Check
+CHECK KEY WARNING SWITCH.
+Is the resistance 1 MΩ or
+1) Remove the key from ignition switch.
+more?
+2) Measure the resistance between key warning switch terminals.
+Connector & terminal
+(B350) No. 3 — No. 4:
+
+Yes
+No
+Check the follow- Replace the key
+ing:
+warning switch.
+• Harness for
+open circuits and
+shorts between the
+key warning switch
+and fuse
+• Harness for
+open or short
+between the body
+integrated unit and
+key warning switch
+
+7. CHECK ROOM LIGHT OPERATION
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+CHECK ROOM LIGHT OPERATION.
+Does the room light illuminate
+Make sure the room light illuminates when the or go off?
+room light switch is ON, and goes off when the
+switch is OFF.
+
+Yes
+Go to step 2.
+
+CHECK ROOM LIGHT OPERATION.
+Does the room light illuminate Go to step 3.
+1) Turn the room light switch to the “DOOR”
+←→ go off (including off delay)
+when the door is opened and
+position.
+2) Open and close any door.
+closed?
+CHECK KEYLESS ENTRY OPERATION.
+Does it operate properly?
+Room light is norPress the LOCK/UNLOCK button of the keyless
+mal.
+transmitter.
+
+CHECK ROOM LIGHT.
+Is room light normal?
+1) Disconnect the harness connector of the
+room light.
+2) Check the room light. <Ref. to LI-37,
+INSPECTION, Room Light.>
+CHECK HARNESS.
+Is harness normal?
+1) Disconnect the harness connector of body
+integrated unit.
+2) Check the harness between body integrated unit and room light.
+Connector & terminal
+(B279) No. 5 — (R52) No. 2:
+CHECK HARNESS.
+Is the voltage 10 V or more?
+Measure the voltage between room light and
+chassis ground.
+Connector & terminal
+Model without sunroof
+(R52) No. 1 (+) — Chassis ground (–):
+Model with sunroof
+(R52) No. 3 (+) — Chassis ground (–):
+
+SL-21
+
+Go to step 5.
+
+No
+Check the room
+light circuit. <Ref.
+to LI-37, INSPECTION, Room
+Light.>
+Go to step 4.
+
+Check keyless
+entry system.
+<Ref. to SL-15,
+SYMPTOM
+CHART, INSPECTION, Keyless
+Entry System.>
+Replace the bulb
+or room light
+assembly.
+
+Go to step 6.
+
+Repair or replace
+the harness.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Repair or replace
+the harness.
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+8. CHECK HAZARD LIGHT OPERATION
+1
+
+2
+
+3
+
+Step
+Check
+CHECK HAZARD LIGHT OPERATION.
+Does the hazard light blink?
+Make sure the hazard light blinks when hazard
+switch is turned to ON.
+CHECK OUTPUT TO HAZARD LIGHT.
+Is output signal present when
+1) Turn the ignition switch to OFF.
+operating the transmitter
+2) Disconnect the key warning switch harness LOCK/UNLOCK button?
+connector.
+3) Prepare the Subaru Select Monitor kit.
+4) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+5) On «System Selection Menu» display,
+select {Integ. unit mode}.
+6) Select {Integ. Unit customizing}.
+7) Check {Emergency light setup}, and then
+switch to ON setting if necessary.
+8) Select the {Current Data Display & Save}.
+9) Remove the key from ignition switch.
+10) Select the {Hazard Output}.
+CHECK HARNESS BETWEEN HAZARD
+Is the resistance less than 10
+LIGHT AND BODY INTEGRATED UNIT.
+Ω?
+1) Disconnect the harness connector of body
+integrated unit.
+2) Disconnect the turn signal and hazard unit
+harness connector.
+3) Measure the resistance between body integrated unit and turn signal & hazard unit.
+Connector & terminal
+(B281) No. 22 — (B32) No. 8:
+
+Yes
+Go to step 2.
+
+No
+Check the hazard
+light circuit.
+
+The hazard light
+Go to step 3.
+operation circuit is
+OK.
+
+Check body integrated unit. <Ref.
+to LAN(diag)-2,
+Basic Diagnostic
+Procedure.>
+
+Repair or replace
+the harness.
+
+Yes
+Go to step 2.
+
+No
+Change the setting
+to ON. <Ref. to
+LAN(diag)-25,
+OPERATION, User
+Customizing.>
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+9. CHECK KEYLESS BUZZER
+1
+
+2
+
+3
+
+Step
+Is it ON?
+CHECK FUNCTION.
+Using the Subaru Select Monitor, check
+{Buzzer beeping setup}. <Ref. to LAN(diag)-20,
+OPERATION, Read Current Data.>
+
+Check
+
+CHECK OUTPUT TO KEYLESS BUZZER.
+Does display change from OFF Go to step 3.
+1) Remove the key from ignition switch.
+→ ON?
+2) Display the {Keyless Buzzer Output} of the
+body integrated unit using the Subaru Select
+Monitor. <Ref. to LAN(diag)-18, OPERATION,
+Read Diagnostic Trouble Code (DTC).>
+3) Press the LOCK/UNLOCK button of the
+keyless transmitter.
+NOTE:
+Due to the screen refresh timing of the Subaru
+Select Monitor, repeat the operation a few times
+to confirm, as there may be no change of OFF
+→ ON at first.
+CHECK KEYLESS BUZZER.
+Does the keyless buzzer
+Go to step 4.
+1) Remove the keyless buzzer.
+sound?
+2) Install the keyless buzzer to another vehicle
+which operates keyless buzzer normally, check
+the buzzer sounds.
+
+SL-22
+
+Replace the keyless buzzer.
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+4
+
+5
+
+Step
+Check
+CHECK HARNESS.
+Is the resistance less than 10
+1) Disconnect the harness connector of body Ω?
+integrated unit.
+2) Disconnect the keyless buzzer harness connector.
+3) Measure the resistance between body integrated unit and keyless buzzer.
+Connector & terminal
+(B279) No. 24 — (B164) No. 1:
+CHECK HARNESS.
+Is the resistance less than 10
+Measure the resistance between keyless
+Ω?
+buzzer and chassis ground.
+Connector & terminal
+(B164) No. 2 — Chassis ground:
+
+Yes
+Go to step 5.
+
+No
+Repair or replace
+the harness.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Repair or replace
+the harness.
+
+10.CHECK DOOR LOCK SWITCH
+For diagnostic procedures, refer to the “INSPECTION OF DOOR LOCK SWITCH” of the “Door Lock Control
+System”. <Ref. to SL-9, CHECK DOOR LOCK SWITCH, INSPECTION, Door Lock Control System.>
+
+11.CHECK IGNITION SWITCH ILLUMINATION
+1
+2
+3
+
+4
+
+5
+
+6
+
+Step
+CHECK IGNITION CIRCUIT.
+Check the ignition circuit.
+CHECK DOOR SWITCH CIRCUIT.
+Inspect door switch circuit.
+CHECK FUSE.
+Remove and visually check fuse No. 14 (in the
+main fuse box).
+CHECK HARNESS.
+1) Disconnect the ignition switch illumination
+harness connector.
+2) Measure the voltage between ignition
+switch illumination and chassis ground.
+Connector & terminal
+(B224) No. 2 (+) — Chassis ground (–):
+CHECK IGNITION SWITCH ILLUMINATION
+CIRCUIT.
+1) Disconnect the harness connector of body
+integrated unit and ignition switch illumination
+harness connector.
+2) Check the harness between body integrated unit connector terminal and ignition
+switch illumination connector terminal.
+Connector & terminal
+(B281) No. 23 — (B224) No. 1:
+CHECK IGNITION SWITCH ILLUMINATION
+BULB.
+Apply battery voltage to the bulb.
+
+Check
+Is the circuit normal?
+
+Yes
+Go to step 2.
+
+No
+Repair or replace.
+
+Is the circuit normal?
+
+Go to step 3.
+
+Repair or replace.
+
+Is the fuse blown out?
+
+Replace the fuse
+with a new part.
+
+Go to step 4.
+
+Is the voltage 10 V or more?
+
+Go to step 5.
+
+Check the harness
+for open or short
+circuits between
+the ignition switch
+illumination and
+fuse.
+
+Is harness normal?
+
+Go to step 6.
+
+Check the harness
+for open circuits
+and shorts
+between the body
+integrated unit and
+ignition switch illumination.
+
+Does the bulb illuminate?
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Replace the ignition switch illumination bulb. <Ref.
+to LI-40,
+REMOVAL, Ignition Switch Illumination.>
+
+SL-23
+

@@ -1,0 +1,774 @@
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+5. Oil Pan and Strainer
+
+8) Support the engine with a lifting device and wire
+ropes.
+
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+LU-00222
+
+9) Lift up the vehicle.
+IN-00203
+
+3) Remove the air intake duct (Rear). <Ref. to
+IN(H4DOTC)-10, REMOVAL, Air Intake Duct.>
+4) Remove the air intake boot.
+
+CAUTION:
+When lifting up the vehicle, raise up wire ropes
+at the same time.
+10) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+11) Drain the engine oil. <Ref. to LU(H4DOTC)-10,
+REPLACEMENT, Engine Oil.>
+12) Remove the front exhaust pipe. <Ref. to
+EX(H4DOTC)-5, REMOVAL, Front Exhaust Pipe.>
+13) Remove the nuts which secure the engine
+mounting to the front crossmember.
+
+LU-02397
+
+5) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+6) Remove the pitching stopper.
+LU-02470
+
+14) Remove the bolts which secure oil pan on cylinder block with the engine raised up.
+15) Insert an oil pan cutter blade between cylinder
+block-to-oil pan clearance and remove the oil pan.
+
+EX-02520
+
+7) Remove the radiator upper brackets.
+
+CAUTION:
+Do not use a screwdriver or similar tool in place
+of oil pan cutter.
+16) Remove the oil strainer.
+
+CO-02451
+
+LU(H4DOTC)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+B: INSTALLATION
+
+17) Remove the baffle plate.
+
+NOTE:
+Before installing the oil pan, clean the mating surface of oil pan and cylinder block.
+1) Make sure that the seals (A) are installed securely on the baffle plate in a direction as shown in
+the figure below.
+
+(D)
+
+NOTE:
+Use a new seal.
+(C)
+(A)
+
+(B)
+
+(A)
+
+LU-00052
+
+2) Install the baffle plate.
+LU-02334
+
+(A)
+(B)
+(C)
+(D)
+
+Oil pan
+Oil strainer
+Baffle plate
+Cylinder block
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+3) Install the oil strainer to cylinder block.
+NOTE:
+Use new O-rings.
+Tightening torque:
+10 N·m (1.0 kgf-m, 7.4 ft-lb)
+4) Tighten the oil strainer stay together with the baffle plate.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+5) Apply liquid gasket to the mating surfaces of oil
+pan, and install the oil pan.
+NOTE:
+• Use a new gasket.
+• Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100)
+or equivalent
+
+(A)
+LU-02353
+
+(A) Gasket
+
+LU(H4DOTC)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+6) Tighten the bolts which install oil pan to cylinder
+block.
+Tightening torque:
+T1: 5 N·m (0.5 kgf-m, 3.7 ft-lb)
+T2: 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+T3: 10 N·m (1.0 kgf-m, 7.4 ft-lb)
+
+9) Install the front exhaust pipe. <Ref. to
+EX(H4DOTC)-5, INSTALLATION, Front Exhaust
+Pipe.>
+10) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+11) Lower the vehicle.
+CAUTION:
+When lowering the vehicle, lower the lift up device and wire ropes at the same time.
+12) Remove the lifting device and wire ropes.
+
+(D)
+
+(C)
+
+T2
+
+(B)
+
+LU-00222
+
+T2
+T3
+
+13) Install the pitching stopper.
+
+T1
+
+(A)
+
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 58 N·m (5.9 kgf-m, 42.8 ft-lb)
+
+T1
+
+LU-02335
+
+(A)
+(B)
+(C)
+(D)
+
+Oil pan
+Oil strainer
+Baffle plate
+Cylinder block
+
+T2
+
+7) Lower the engine onto front crossmember.
+8) Install the nuts which hold the engine mounting
+to the front crossmember.
+NOTE:
+Make sure that the engine mounting nuts (A) and
+locator (B) are securely installed.
+
+T1
+ME-03565
+
+14) Install the radiator upper brackets.
+Tightening torque:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+Tightening torque:
+85 N·m (8.7 kgf-m, 62.7 ft-lb)
+
+CO-02451
+
+(B) (A)
+
+15) Install the intercooler. <Ref. to IN(H4DOTC)14, INSTALLATION, Intercooler.>
+
+(A) (B)
+ME-03704
+
+LU(H4DOTC)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+16) Install the air intake boot.
+Tightening torque:
+2.5 N·m (0.3 kgf-m, 1.8 ft-lb)
+
+LU-02397
+
+17) Install the air intake duct (rear). <Ref. to
+IN(H4DOTC)-10, INSTALLATION, Air Intake
+Duct.>
+18) Connect the battery ground terminal.
+
+IN-00203
+
+19) Install the collector cover.
+20) Refill the engine oil. <Ref. to LU(H4DOTC)-10,
+REPLACEMENT, Engine Oil.>
+
+C: INSPECTION
+Check that the oil pan, oil strainer and baffle plate
+do not have deformation, cracks or damage.
+
+LU(H4DOTC)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pressure Switch
+LUBRICATION
+
+6. Oil Pressure Switch
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Apply liquid gasket to the oil pressure switch
+threads.
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+Liquid gasket:
+THREE BOND 1324 (Part No. 004403042) or
+equivalent
+
+IN-00203
+
+3) Remove the generator from the bracket. <Ref. to
+SC(H4DO)-35, REMOVAL, Generator.>
+4) Disconnect the terminal from oil pressure switch.
+
+LU-00038
+
+2) Install the oil pressure switch to cylinder block.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+LU-00036
+
+5) Remove the oil pressure switch.
+LU-00037
+
+3) Connect the terminal to the oil pressure switch.
+
+LU-00037
+
+LU-00036
+
+4) Install the generator to the bracket. <Ref. to
+SC(H4DO)-40, INSTALLATION, Generator.>
+
+LU(H4DOTC)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pressure Switch
+LUBRICATION
+
+5) Connect the battery ground terminal.
+
+IN-00203
+
+6) Install the collector cover.
+
+C: INSPECTION
+1) Check that the oil pressure switch does not have
+deformation, cracks or damage.
+2) Check the oil pressure switch installation portion
+for oil leakage and oil seepage.
+
+LU(H4DOTC)-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pipe
+LUBRICATION
+
+7. Oil Pipe
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+LU-02521
+
+6) Remove the turbocharger stay.
+
+IN-00203
+
+3) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+4) Remove the turbocharger upper cover.
+
+LU-02691
+
+7) Remove the turbocharger oil pipe.
+
+LU-02694
+
+5) Remove the oil inlet pipe from the turbocharger.
+CAUTION:
+In order to prevent damaging the oil pipe on the
+cylinder head side, fix the section (a) shown in
+the figure when loosing the oil inlet pipe flare
+nut, and avoid the part from rotating together
+while loosening the nut.
+
+(B)
+(A)
+
+(B) (C)
+LU-02697
+
+(A) Union bolt without filter (without protrusion)
+(B) Gasket
+(C) Turbocharger oil pipe
+
+8) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+9) Remove the secondary air pump. (Oil pipe LH
+only) <Ref. to EC(H4DOTC)-29, REMOVAL, Secondary Air Pump.>
+
+(a)
+
+IN-02627
+
+LU(H4DOTC)-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pipe
+LUBRICATION
+
+10) Remove the blow-by pipe and water pipe assembly. (Oil pipe RH only)
+
+17) Remove the timing belt cover No. 2 LH.
+
+NOTE:
+Do not remove the vacuum hose, radiator inlet
+hose, and heater outlet hose.
+
+(A)
+(B)
+
+CO-02908
+
+18) Remove the oil pipe.
+(B)
+(C)
+
+(A)
+(E )
+(E )
+
+(E )
+
+(C)
+(C)
+
+(B)
+ME-05055
+(E )
+
+(A) Water tank pipe ASSY
+(B) Water pipe ASSY
+(C) O-ring
+
+(D)
+
+(A)
+
+11) Remove the radiator main fan and radiator sub
+fan. <Ref. to CO(H4DOTC)-25, REMOVAL, Radiator Main Fan and Fan Motor.> <Ref. to
+CO(H4DOTC)-27, REMOVAL, Radiator Sub Fan
+and Fan Motor.>
+12) Remove the V-belts. <Ref. to ME(H4DOTC)39, REMOVAL, V-belt.>
+13) Remove the crank pulley. <Ref. to
+ME(H4DOTC)-47, REMOVAL, Crank Pulley.>
+14) Remove the timing belt cover. <Ref. to
+ME(H4DOTC)-49, REMOVAL, Timing Belt Cover.>
+15) Remove
+the
+timing
+belt.
+<Ref.
+to
+ME(H4DOTC)-50, TIMING BELT, REMOVAL, Timing Belt.>
+16) Remove the cam sprocket LH. <Ref. to
+ME(H4DOTC)-58, REMOVAL, Cam Sprocket.>
+
+(E )
+ME-05030
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+LU(H4DOTC)-23
+
+Union bolt with filter (with protrusion)
+Union bolt without filter (without protrusion)
+Oil pipe RH
+Oil pipe LH
+Gasket
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pipe
+LUBRICATION
+
+B: INSTALLATION
+
+3) Install the timing belt cover No. 2 LH.
+
+1) Inspect the union bolt with filter. <Ref. to
+LU(H4DOTC)-27, INSPECTING UNION BOLT
+WITH FILTER, INSPECTION, Oil Pipe.>
+2) Install the oil pipe.
+
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+NOTE:
+• Be careful of the install location of the union bolt;
+the location will differ depending on the presence of
+filter.
+• Use a new gasket.
+Tightening torque:
+T1: 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+T2: 29 N·m (3.0 kgf-m, 21.4 ft-lb)
+(B)
+T2
+(C)
+
+T2
+
+T1
+
+(A)
+
+CO-02908
+
+T2
+
+(E )
+(E )
+
+(E )
+
+(B)
+(E )
+(D)
+
+4) Install the cam sprocket LH. <Ref. to
+ME(H4DOTC)-58, INSTALLATION, Cam Sprocket.>
+5) Install the timing belt. <Ref. to ME(H4DOTC)-53,
+TIMING BELT, INSTALLATION, Timing Belt.>
+6) Install the timing belt cover. <Ref. to
+ME(H4DOTC)-49, INSTALLATION, Timing Belt
+Cover.>
+7) Install the crank pulley. <Ref. to ME(H4DOTC)47, INSTALLATION, Crank Pulley.>
+8) Install the V-belts. <Ref. to ME(H4DOTC)-39,
+INSTALLATION, V-belt.>
+9) Install the radiator main fan and the radiator sub
+fan. <Ref. to CO(H4DOTC)-26, INSTALLATION,
+Radiator Main Fan and Fan Motor.> <Ref. to
+CO(H4DOTC)-27, INSTALLATION, Radiator Sub
+Fan and Fan Motor.>
+
+(A)
+
+T2
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+(E )
+LU-02710
+
+Union bolt with filter (with protrusion)
+Union bolt without filter (without protrusion)
+Oil pipe RH
+Oil pipe LH
+Gasket
+
+LU(H4DOTC)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pipe
+LUBRICATION
+
+10) Install the blow-by pipe and water pipe assembly. (Oil pipe RH only)
+Tightening torque:
+6.5 N·m (0.7 kgf-m, 4.8 ft-lb)
+
+13) Install the turbocharger oil pipe.
+NOTE:
+Use a new gasket.
+Tightening torque:
+T1: 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+T2: 29 N·m (3.0 kgf-m, 21.4 ft-lb)
+
+(A)
+(B)
+
+T1
+T2
+(A)
+
+(B)
+(B) (C)
+LU-02699
+
+(C)
+
+(A) Union bolt without filter (without protrusion)
+(B) Gasket
+(C) Turbocharger oil pipe
+
+(C)
+
+14) Install the turbocharger stay.
+
+LU-02720
+
+(A) Water tank pipe ASSY
+(B) Water pipe ASSY
+(C) O-ring
+
+11) Install the secondary air pump. (Oil pipe LH
+only) <Ref. to EC(H4DOTC)-29, INSTALLATION,
+Secondary Air Pump.>
+12) Install the intake manifold. <Ref. to
+FU(H4DOTC)-22, INSTALLATION, Intake Manifold.>
+
+LU-02691
+
+15) Temporarily tighten the bolts and flare nuts
+which secure the oil inlet pipe to the turbocharger.
+NOTE:
+Use a new gasket.
+
+LU-02521
+
+LU(H4DOTC)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pipe
+LUBRICATION
+
+16) Tighten the union bolts and flare nuts which secure the oil inlet pipe to the turbocharger.
+CAUTION:
+In order to prevent damaging the oil pipe on the
+cylinder head side, fix the section (a) shown in
+the figure when tightening the oil inlet pipe flare
+nut, and avoid the part from rotating together
+while tightening the nut.
+
+18) Attach the turbocharger upper cover.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+LU-02694
+
+19) Install the intercooler. <Ref. to IN(H4DOTC)14, INSTALLATION, Intercooler.>
+20) Connect the battery ground terminal.
+
+(a)
+
+IN-02627
+
+Tightening torque:
+T1: 16 N·m (1.6 kgf-m, 11.8 ft-lb)
+T2: 20 N·m (2.0 kgf-m, 14.8 ft-lb)
+T1
+
+IN-00203
+
+21) Install the collector cover.
+T2
+LU-02522
+
+17) Tighten the bolts which hold the oil inlet pipe
+stay to the turbocharger.
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+LU-02523
+
+LU(H4DOTC)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pipe
+LUBRICATION
+
+C: INSPECTION
+1. INSPECTING UNION BOLT WITH FILTER
+Check the filter part of union bolt for clogging or
+damage, and if defective, replace the union bolt
+with filter with the new part.
+(B)
+(C)
+
+(A)
+(E )
+(E )
+
+(E )
+
+(B)
+(E )
+(D)
+
+(A)
+(E )
+ME-05030
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Union bolt with filter (with protrusion)
+Union bolt without filter (without protrusion)
+Oil pipe RH
+Oil pipe LH
+Gasket
+
+2. OTHER INSPECTIONS
+1) Check that the oil pipe and union bolt have no
+deformation, cracks and other damages.
+2) Check that there are no oil leaks or oil oozing
+from the oil pipe attachment section.
+
+LU(H4DOTC)-27
+

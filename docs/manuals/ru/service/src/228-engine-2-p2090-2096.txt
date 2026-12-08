@@ -1,0 +1,958 @@
+12FO_US.book
+
+312 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+19
+
+20
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 20.
+REAR OXYGEN SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM and
+rear oxygen sensor.
+3) Measure the resistance of harness between
+ECM and rear oxygen sensor connector.
+Connector & terminal
+(B136) No. 20 — (T6) No. 3:
+(B135) No. 30 — (T6) No. 4:
+
+CHECK HARNESS BETWEEN ECM AND
+REAR OXYGEN SENSOR CONNECTOR.
+1) Connect the connector to ECM.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between rear oxygen
+sensor connector and chassis ground.
+Connector & terminal
+(T6) No. 3 (+) — Chassis ground (–):
+
+Is the voltage 0.2 — 0.5 V?
+
+EN(H4DOTC)(diag)-312
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and rear oxygen sensor connector
+• Poor contact of
+coupling connector
+Replace the rear
+Repair the harness
+oxygen sensor.
+and connector.
+<Ref. to
+NOTE:
+FU(H4DOTC)-55, In this case, repair
+Rear Oxygen Sen- the following item:
+sor.>
+• Open circuit in
+harness between
+ECM and rear oxygen sensor connector
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+313 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EB:DTC P2097 POST CATALYST FUEL TRIM SYSTEM TOO RICH (BANK 1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-232, DTC P2097 POST CATALYST FUEL TRIM SYSTEM TOO RICH (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+2
+
+42
+
+11
+12
+
+SBF-5
+1
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+B220
+
+4
+
+E
+FRONT OXYGEN
+(A/F) SENSOR
+E23
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+
+3
+1
+
+2
+
+B138
+
+B21
+E2
+
+B220
+
+E23
+BATTERY
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+26
+15
+
+43
+
+E2
+B21
+
+*
+*
+
+E
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+C18
+C19
+
+C5
+C6
+
+B138
+
+A: B134
+C: B136
+
+C:
+
+B136
+
+ECM
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D1
+A3
+A6
+D3
+A4
+
+D: B137
+
+D:
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+40
+
+B21
+34
+35
+36
+
+B137
+
+E2
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+EN-08891
+
+EN(H4DOTC)(diag)-313
+
+12FO_US.book
+
+314 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+B220
+
+B19
+
+B83
+
+T6
+
+B138
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+
+1
+
+2
+
+B19
+
+B220
+
+T5
+2
+
+11
+12
+
+2
+
+BATTERY
+SBF-5
+
+E
+
+REAR OXYGEN
+SENSOR
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+4
+
+3
+
+1
+
+T6
+
+1
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+4
+
+3
+
+1
+
+T5
+B19
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B83
+
+*
+*
+*
+*
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+B30
+
+B6
+
+C20
+
+B138
+
+B: B135
+
+A: B134
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+B: B135
+ECM
+C: B136
+D: B137
+D1
+A3
+A6
+D3
+A4
+
+C: B136
+
+40
+
+34
+35
+36
+
+B21
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E2
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+D: B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+E
+
+EN-08892
+
+1
+
+2
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+CHECK FRONT OXYGEN (A/F) SENSOR
+CONNECTOR AND COUPLING CONNECTOR.
+
+Yes
+No
+Check DTC using Go to step 2.
+“List of Diagnostic
+Trouble Code
+(DTC)”. <Ref. to
+EN(H4DOTC)(diag
+)-80, List of Diagnostic Trouble
+Code (DTC).>
+Has water entered the connec- Completely
+Go to step 3.
+tor?
+remove any water
+inside.
+
+EN(H4DOTC)(diag)-314
+
+12FO_US.book
+
+315 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 4.
+FRONT OXYGEN (A/F) SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+front oxygen (A/F) sensor.
+3) Measure the resistance of harness between
+ECM and front oxygen (A/F) sensor connector.
+Connector & terminal
+(B136) No. 19 — (E23) No. 1:
+(B136) No. 18 — (E23) No. 3:
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and front oxygen (A/F) sensor
+connector
+• Poor contact of
+coupling connector
+Repair the ground
+short circuit of harness between
+ECM and front oxygen (A/F) sensor
+connector.
+
+CHECK HARNESS BETWEEN ECM AND
+FRONT OXYGEN (A/F) SENSOR CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 19 — Chassis ground:
+(B136) No. 18 — Chassis ground:
+CHECK OUTPUT SIGNAL FOR ECM.
+1) Connect the connector to ECM.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between front oxygen
+(A/F) sensor connector and chassis ground.
+Connector & terminal
+(E23) No. 1 (+) — Chassis ground (–):
+CHECK OUTPUT SIGNAL FOR ECM.
+Measure the voltage between front oxygen (A/
+F) sensor connector and chassis ground.
+Connector & terminal
+(E23) No. 3 (+) — Chassis ground (–):
+CHECK OUTPUT SIGNAL FOR ECM.
+Measure the voltage between front oxygen (A/
+F) sensor connector and chassis ground.
+Connector & terminal
+(E23) No. 3 (+) — Chassis ground (–):
+(E23) No. 1 (+) — Chassis ground (–):
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 5.
+
+Is the voltage 4.5 V or more?
+
+Go to step 7.
+
+Go to step 6.
+
+Is the voltage 4.95 V or more? Go to step 7.
+
+Go to step 8.
+
+8
+
+CHECK EXHAUST SYSTEM.
+
+9
+
+CHECK AIR INTAKE SYSTEM.
+
+Are there holes or loose bolts
+on exhaust system?
+Are there holes, loose bolts or
+disconnection of hose on air
+intake system?
+
+5
+
+6
+
+7
+
+Is the voltage 8 V or more?
+
+EN(H4DOTC)(diag)-315
+
+Repair the short
+Repair the poor
+circuit to power in contact of ECM
+the harness
+connector.
+between ECM and
+front oxygen (A/F)
+sensor connector.
+After repair,
+replace the ECM.
+<Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+Repair the exhaust Go to step 9.
+system.
+Repair the air
+Go to step 10.
+intake system.
+
+12FO_US.book
+
+316 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+10
+
+11
+
+12
+
+Step
+Check
+Yes
+CHECK FUEL PRESSURE.
+Is the measured value 284 — Go to step 11.
+314 kPa (2.9 — 3.2 kgf/cm2, 41
+WARNING:
+Place “NO OPEN FLAMES” signs near the — 46 psi)?
+working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Connect the front oxygen (A/F) sensor connector.
+2) Measure the fuel pressure while disconnecting pressure regulator vacuum hose from
+intake manifold. <Ref. to ME(H4DOTC)-25,
+INSPECTION, Fuel Pressure.>
+CAUTION:
+Release fuel pressure before removing the
+fuel pressure gauge.
+NOTE:
+If fuel pressure does not increase, squeeze the
+fuel return hose 2 to 3 times, then measure fuel
+pressure again.
+CHECK FUEL PRESSURE.
+Is the measured value 230 — Go to step 12.
+After connecting the pressure regulator vacuum 260 kPa (2.35 — 2.65 kgf/cm2,
+33 — 38 psi)?
+hose, measure fuel pressure. <Ref. to
+ME(H4DOTC)-25, INSPECTION, Fuel Pressure.>
+CAUTION:
+Release fuel pressure before removing the
+fuel pressure gauge.
+NOTE:
+• If fuel pressure does not increase, squeeze
+fuel return hose 2 to 3 times, then measure fuel
+pressure again.
+• If the measured value at this step is out of
+specification, check or replace pressure regulator and pressure regulator vacuum hose.
+
+CHECK ENGINE COOLANT TEMPERATURE Is the value of «Coolant Temp.» Go to step 13.
+SENSOR.
+75°C (167°F) or more?
+1) Start the engine and warm up completely.
+2) Read the value of «Coolant Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+EN(H4DOTC)(diag)-316
+
+No
+Repair the following item.
+Fuel pressure is
+too high:
+• Clogged fuel
+return line or bent
+hose
+Fuel pressure is
+too low:
+• Improper fuel
+pump discharge
+• Clogged fuel
+supply line
+
+Repair the following item.
+Fuel pressure is
+too high:
+• Faulty pressure
+regulator
+• Clogged fuel
+return line or bent
+hose
+Fuel pressure is
+too low:
+• Faulty pressure
+regulator
+• Improper fuel
+pump discharge
+• Clogged fuel
+supply line
+Replace the
+engine coolant
+temperature sensor. <Ref. to
+FU(H4DOTC)-34,
+Engine Coolant
+Temperature Sensor.>
+
+12FO_US.book
+
+317 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+13
+
+14
+
+Step
+Check
+Yes
+CHECK MASS AIR FLOW AND INTAKE AIR Is the value in «Mass Air Flow» Go to step 14.
+TEMPERATURE SENSOR.
+2.0 — 5.0 g/s (0.26 — 0.66 lb/s)?
+1) Start the engine and warm up engine until
+coolant temperature is higher than 75°C
+(167°F).
+2) Place the select lever in “P” range or “N”
+range.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Read the value of «Mass Air Flow» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK MASS AIR FLOW AND INTAKE AIR Subtract ambient temperature Go to step 15.
+TEMPERATURE SENSOR.
+from «Intake Air Temp.». Is the
+1) Start the engine and warm up engine until obtained value –10 — 50°C
+coolant temperature is higher than 75°C
+(–18 — 90°F)?
+(167°F).
+2) Place the select lever in “P” range or “N”
+range.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Open the front hood.
+6) Measure the ambient temperature.
+7) Read the value of «Intake Air Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+EN(H4DOTC)(diag)-317
+
+No
+Replace the mass
+air flow and intake
+air temperature
+sensor. <Ref. to
+FU(H4DOTC)-42,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+Check the mass air
+flow and intake air
+temperature sensor. <Ref. to
+FU(H4DOTC)-42,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+12FO_US.book
+
+318 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+15
+
+16
+
+17
+
+18
+
+Step
+Check
+Yes
+No
+CHECK REAR OXYGEN SENSOR DATA.
+Is the value of «Rear O2 Sen- Go to step 16.
+Go to step 17.
+1) Warm up the engine until engine coolant
+sor» 0.490 V or more?
+temperature is higher than 75°C (167°F), and
+keep the engine speed at 3,000 rpm. (2 minutes
+maximum)
+2) Read the value of «Rear O2 Sensor» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK REAR OXYGEN SENSOR DATA.
+Is the value of «Rear O2 Sen- Go to step 18.
+Go to step 17.
+1) Warm up the engine until engine coolant
+sor» 0.250 V or less?
+temperature is higher than 75°C (167°F), and
+rapidly reduce the engine speed from 3,000
+rpm.
+2) Read the value of «Rear O2 Sensor» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK REAR OXYGEN SENSOR CONNEC- Has water entered the connec- Completely
+Go to step 19.
+TOR AND COUPLING CONNECTOR.
+tor?
+remove any water
+inside.
+CHECK FRONT OXYGEN (A/F) SENSOR US- Is the value in «Rear O2 Sen- Replace the front Go to step 19.
+ING REAR OXYGEN SENSOR SIGNAL.
+sor» kept at 0.8 V or more for 5 oxygen (A/F) sen1) Warm up the engine until engine coolant
+minutes or more?
+sor. <Ref. to
+temperature is higher than 75°C (167°F), then
+FU(H4DOTC)-53,
+keep the engine idling for 5 minutes or more.
+Front Oxygen (A/F)
+2) Read the value of «Rear O2 Sensor» using
+Sensor.>
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+EN(H4DOTC)(diag)-318
+

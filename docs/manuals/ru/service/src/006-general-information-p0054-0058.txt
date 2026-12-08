@@ -1,0 +1,600 @@
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Recommended Materials
+RECOMMENDED MATERIALS
+
+1. Recommended Materials
+A: RECOMMENDED MATERIALS
+1. GENERAL
+To insure the best performance, always use the specified oil, gasoline, adhesive, sealant, etc. or a substitute
+of equivalent quality.
+
+2. FUEL
+• Use unleaded gasoline to reduce air pollution, because using leaded gasoline will damage the catalytic
+converter.
+• Do not use the low quality gasoline, or improper fuel such as diesel fuel, fuel alcohol, or gasoline additive
+because they will adversely affect on engine components.
+• Always use gasoline that is equivalent to that prescribed in the instruction manual or that of high octane
+value. There is the possibility of damaging or improper operation of the engine and fuel injection system if the
+specifications are not observed. Use the prescribed gasoline type to maintain proper vehicle performance.
+
+3. LUBRICANTS
+Use the lubricants shown in the table below, or equivalent. See the table below to choose the correct SAE
+viscosity.
+Lubricant
+Engine oil
+Choose oil suitable for the standard
+from the right.
+
+Recommended materials
+API standard
+ILSAC standard
+SN or SM grade “Resource conserving” or
+GF-5 or GF-4
+“Energy conserving”
+TR OLEUM
+
+C
+
+ER
+
+T I F IE
+
+TUTE
+
+FOR
+GASOLINE
+ENGINES
+
+ST I
+
+AM ER I CA
+
+IN
+
+N
+
+PE
+
+D
+RM-00002
+
+RM-00076
+
+Those with the above API service labels
+Manual transmission gear oil
+Front differential gear oil
+Rear differential gear oil
+
+GL-5
+GL-5
+GL-5
+
+RM-2
+
+Those with the above ILSAC certification
+mark (Starburst mark)
+—
+—
+—
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Recommended Materials
+RECOMMENDED MATERIALS
+SAE viscosity No. and applicable temperature
+Engine oil
+Non-turbo model
+
+(˚C)
+
+–30
+
+–20
+
+–10
+
+0
+
+10
+
+20
+
+30
+
+40
+
+(˚F)
+
+–22
+
+–4
+
+14
+
+32
+
+50
+
+68
+
+86
+
+104
+
+(1)
+
+RM-00075
+
+(1) 0W-20 (synthetic oil) Required
+Turbo model
+
+(˚C)
+
+–30
+
+–20
+
+–10
+
+0
+
+10
+
+20
+
+30
+
+40
+
+(˚F)
+
+–22
+
+–4
+
+14
+
+32
+
+50
+
+68
+
+86
+
+104
+
+(1)
+
+RM-00075
+
+(1) 5W-30 (synthetic oil) Required
+
+RM-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Recommended Materials
+RECOMMENDED MATERIALS
+SAE viscosity No. and applicable temperature
+Manual transmission gear oil, rear differential gear oil and AT front differential gear oil
+(˚C)
+
+–30
+
+–20
+
+–10
+
+0
+
+10
+
+20
+
+30
+
+40
+
+(˚F)
+
+–22
+
+–4
+
+14
+
+32
+
+50
+
+68
+
+86
+
+104
+
+90
+
+85W
+
+80W
+
+75W-90
+RM-00004
+
+4. FLUID
+Use the fluids specified in the table below. Do not mix two different kinds or makes of fluid.
+CAUTION:
+For AT model, be sure to use the recommended ATF or equivalent. Otherwise it will cause trouble.
+Fluid
+Automatic transmission fluid
+Power steering fluid
+Brake fluid
+Clutch fluid
+
+Recommended materials
+SUBARU ATF
+SUBARU ATF
+FMVSS No. 116 DOT3, or
+DOT4
+FMVSS No. 116 DOT3
+
+Item number
+—
+—
+
+Alternative
+IDEMITSU: ATF HP
+DEXRON III
+
+—
+
+—
+
+—
+
+FMVSS No. 116 DOT4
+
+Item number
+
+Alternative
+
+5. ENGINE COOLANT
+Use genuine engine coolant to protect the engine.
+Engine coolant
+Coolant
+
+Water for dilution
+Cooling system protective
+agent
+
+Recommended materials
+SUBARU SUPER COOLANT
+(Concentrated type)
+SUBARU SUPER COOLANT
+(Diluted type)
+Distilled water
+Cooling system conditioner
+
+RM-4
+
+—
+—
+K0670Y0001
+—
+
+Soft water or tap water
+
+SOA345001
+
+—
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Recommended Materials
+RECOMMENDED MATERIALS
+
+6. REFRIGERANT
+Standard air conditioners on Subaru vehicles use HFC134a refrigerant. Do not mix it with other refrigerants.
+Also, do not use any air compressor oil except for DH-PR.
+Air conditioner
+Refrigerant
+Compressor oil
+
+Recommended materials
+HFC134a
+DH-PR
+
+Item number
+—
+—
+
+Alternative
+—
+—
+
+7. GREASE
+Use grease and supplementary lubricants shown in the table below.
+Grease
+Supplementary
+lubricants
+Grease
+
+Application point
+Oxygen sensor
+
+Recommended materials
+
+Item number
+
+Alternative
+
+Spray type lubricant
+
+—
+
+—
+
+—
+
+—
+
+004404003
+
+—
+
+—
+
+—
+
+—
+
+—
+
+004404002
+
+—
+
+003608001
+
+ONE LUBER SG
+
+000041000
+
+—
+
+K0777YA010
+K0770YA000
+
+—
+—
+
+—
+—
+—
+
+—
+—
+—
+
+• MT main shaft (spline parts)
+• MT main shaft (oil seal lip)
+• Clutch release lever
+NICHIMOLY N-130
+• Clutch release bearing (inner circumference)
+• Clutch operating cylinder
+Clutch master cylinder push rod
+SILICONE GREASE G-40M
+• Gear shift lever
+• Select lever (except shift lock)
+NIGTIGHT LYW
+• Clutch pedal
+No. 2
+• Brake pedal
+Select lever (shift lock)
+SANKOL
+• Door latch
+SILICONE GREASE G-30M
+• Door striker
+Steering gearbox
+VALIANT GREASE M2
+Disc brake (Lock pin, guide pin,
+Brake grease
+piston boot)
+(NIGLUBE RX-2)
+Between brake pad and shim
+Molykote AS-880N
+Brake shoe (Parking brake)
+Molykote M7439
+Front axle PTJ
+Rear axle EBJ
+Rear axle DOJ
+
+NKG302
+NKG106
+NKG205
+
+RM-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Recommended Materials
+RECOMMENDED MATERIALS
+
+8. ADHESIVE
+Use the adhesives shown in the table below, or equivalent.
+Adhesive
+Adhesive
+
+Application point
+Windshield glass, rear
+quarter glass, rear gate
+glass and body
+Bottom of rear gate
+molding
+Rearview mirror base
+
+Recommended materials
+Dow Automotive
+Adhesive: ESSEX U-400HV or equivalent
+Glass primer: U-401 and U-402
+Paint surface primer: U-413
+
+Item number
+
+Alternative
+
+—
+
+—
+
+Cemedine 3000 (jelly type)
+
+—
+
+—
+
+REPAIR KIT IN MR
+
+65029FC000
+
+—
+
+9. SEAL MATERIAL
+Use the seal material shown in the table below, or equivalent.
+Seal material
+
+Seal material
+
+Application point
+• AT converter case
+• MT transmission case
+• MT extension case
+Transmission oil pan (AT
+model)
+• Rear differential
+• Oil pressure switch
+• PCV valve (non-turbo
+model)
+• Rear differential
+• Service hole plug
+• PCV nipple (turbo
+model)
+Steering adjusting screw
+• Front sealing cover
+• Rear sealing cover
+• Engine oil pan
+• Separator cover
+• Camshaft cap
+• Cylinder block
+• Oil pump (turbo
+model)
+• Rocker cover
+• Chain cover (nonturbo model)
+• Oil pan upper (nonturbo model)
+• Cylinder head (nonturbo model)
+• Camshaft carrier
+(non-turbo model)
+• Camshaft bearing cap
+(non-turbo model)
+Rear differential
+
+Recommended
+materials
+
+Item number
+
+Alternative
+
+THREE BOND 1215
+
+004403007
+
+DOW CORNING No. 7038
+
+THREE BOND 1217B
+
+K0877YA020
+
+—
+
+THREE BOND 1324
+
+004403042
+
+—
+
+THREE BOND 1105
+
+004403010
+
+DOW CORNING No. 7038
+
+THREE BOND 1102
+
+004403006
+
+THREE BOND 1215
+
+3M Butyl Rubber 8626
+
+—
+
+—
+
+THREE BOND 1217G
+
+K0877Y0100
+
+—
+
+THREE BOND 1110B
+
+K0879Y0020
+
+—
+
+RM-6
+

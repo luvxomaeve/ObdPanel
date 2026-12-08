@@ -1,0 +1,598 @@
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+IMMOBILIZER (DIAGNOSTICS)
+
+3. Electrical Component Location
+A: LOCATION
+(2)
+
+(4)
+(1)
+
+(3)
+
+IM-00308
+
+(1)
+(2)
+
+Antenna
+Security indicator light (LED bulb)
+
+(3)
+
+Body integrated unit
+
+IM(diag)-6
+
+(4)
+
+Transponder
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Immobilizer Control Module I/O Signal
+IMMOBILIZER (DIAGNOSTICS)
+
+4. Immobilizer Control Module I/
+O Signal
+A: WIRING DIAGRAM
+1. IMMOBILIZER
+<Ref. to WI-180, WIRING DIAGRAM, Immobilizer
+System.>
+
+IM(diag)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+IMMOBILIZER (DIAGNOSTICS)
+
+5. Subaru Select Monitor
+A: OPERATION
+1. HOW TO USE SUBARU SELECT MONITOR
+1) Prepare the Subaru Select Monitor kit.
+2) Connect the diagnosis cable to Subaru Select
+Monitor.
+3) Connect the Subaru Select Monitor to data link
+connector.
+(1) Data link connector is located in the lower
+portion of the instrument panel (on the driver’s
+side).
+
+9) After diagnostic results, it is determined that the
+circuit is not shorted. Finish the communication line
+check.
+10) If a problem is detected, repair the trouble
+cause. <Ref. to IM(diag)-19, DTC P1572 IMM CIRCUIT FAILURE (EXCEPT ANTENNA CIRCUIT),
+Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+IM-00275
+
+(2) Connect the diagnosis cable to data link
+connector.
+CAUTION:
+Do not connect scan tools other than the Subaru Select Monitor.
+4) Turn the ignition switch to ON and start the Subaru Select Monitor.
+5) Using the Subaru Select Monitor, call up DTCs
+and various data, then record them.
+
+2. COMMUNICATION LINE CHECK
+NOTE:
+Use “System Operation Check Mode” to check the
+communication line between ECM and the body integrated unit. This is called “communication line
+check”.
+1) Connect the Subaru Select Monitor.
+2) On «Main Menu» display, select {Each System
+Check}.
+3) On «System Selection Menu» display, select
+{Engine Control System}.
+4) After engine type information is displayed, select
+[OK].
+5) On «Engine Diagnosis» display, select {System
+Operation Check Mode}.
+6) On «System Operation Check Mode» display,
+select {Immobilizer System}.
+7) Start the communication line check.
+8) Is «OK» displayed on screen?
+If displayed, go to step 9).
+If not, go to step 10).
+
+IM(diag)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Diagnostic Trouble Code (DTC)
+IMMOBILIZER (DIAGNOSTICS)
+
+6. Read Diagnostic Trouble
+Code (DTC)
+A: OPERATION
+1. ECM
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Engine Control System}.
+3) Select [OK] after the information of engine type
+is displayed.
+4) On «Engine Diagnosis» display, select {Diagnostic Code(s) Display}.
+5) On «Diagnostic Code(s) Display» display, select
+{Current DTC} or {Past DTC}.
+NOTE:
+• For detailed operation procedures, refer to “PC
+application help for Subaru Select Monitor”.
+• For detailed concerning DTC, refer to the List of
+Diagnostic Trouble Codes (DTC). <Ref. to IM(diag)-14, LIST, List of Diagnostic Trouble Code
+(DTC).>
+
+2. BODY INTEGRATED UNIT
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select {Integ. Unit}.
+3) After {Integ. unit} is displayed, select [OK].
+4) On «Integ. unit mode failure diag.» display, select {Diagnostic Code(s) Display}.
+NOTE:
+• For detailed operation procedures, refer to “PC
+application help for Subaru Select Monitor”.
+• For detailed concerning DTC, refer to the List of
+Diagnostic Trouble Codes (DTC). <Ref. to IM(diag)-14, LIST, List of Diagnostic Trouble Code
+(DTC).>
+
+IM(diag)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+IMMOBILIZER (DIAGNOSTICS)
+
+7. Clear Memory Mode
+A: OPERATION
+1. ECM
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Engine Control System}.
+3) After engine type information is displayed, select
+[OK].
+4) On «Engine Diagnosis» display, select {Clear
+Memory}.
+5) When “Done” is displayed on the display, end
+the Subaru Select Monitor and turn the ignition
+switch to OFF.
+NOTE:
+• Initial diagnosis of electronic throttle control is
+performed after memory clearance. Wait for 10
+seconds or more after turning the ignition switch to
+ON, and then start the engine.
+• For detailed operation procedures, refer to “PC
+application help for Subaru Select Monitor”.
+
+2. BODY INTEGRATED UNIT
+1) On the «Main Menu», select {Each System
+Check}.
+2) On the «System Selection Menu», select {Integ.
+Unit}.
+3) After {Integ. Unit} is displayed, select [OK].
+4) On the «Integ. unit mode», select {Clear Memory}.
+5) When “Done” is displayed on the display screen,
+end the Subaru Select Monitor and turn the ignition
+switch to OFF.
+NOTE:
+For detailed operation procedure, refer to the “PC
+application help for Subaru Select Monitor”.
+
+IM(diag)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics Chart for Security Indicator Light
+IMMOBILIZER (DIAGNOSTICS)
+
+8. Diagnostics Chart for Security Indicator Light
+A: INSPECTION
+1. CHECK SECURITY INDICATOR LIGHT CIRCUIT
+WIRING DIAGRAM:
+BATTERY
+SBF-8
+
+MAIN SBF
+
+F/B No. 7
+
+COMBINATION METER
+
+R167
+3
+
+M/B No. 8
+
+i10
+
+i102
+
+SECURITY/
+IMMOBILIZER
+INDICATOR
+LIGHT
+1
+
+A10
+
+B6
+
+C2
+
+A28
+
+D27
+
+C20
+
+B17
+
+39
+
+BODY INTEGRATED UNIT
+A:
+
+E
+
+E
+
+E
+
+i84
+
+C: B281
+
+B: B280
+
+D: B279
+
+D: B279
+
+C: B281
+
+4 5 6 7
+1 2 3
+8 9 10 11 12 13 14 15 16 17 18 19
+27 28
+22 23
+24 25 26
+20 21
+
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 2 2
+23 24 25
+26 27
+2 8 2 9 30
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+i84
+
+i10
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+i102
+
+A:
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+B: B280
+
+IM-00386
+
+Step
+1
+
+CHECK FUSE.
+1) Remove the ignition key from ignition
+switch.
+2) Check the fuse (M/B No. 8).
+
+Check
+Is the fuse OK?
+
+IM(diag)-11
+
+Yes
+Go to step 2.
+
+No
+Replace the fuse. If
+the replaced fuse
+blows out easily,
+repair the short circuit in the harness
+between the fuse
+and body integrated unit.
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics Chart for Security Indicator Light
+IMMOBILIZER (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+No
+CHECK SECURITY INDICATOR LIGHT.
+Does the security indicator light Go to step 3.
+Go to step 5.
+1) Disconnect the connector from body inte- illuminate?
+grated unit.
+2) Connect the resistor (100 Ω) between the
+body integrated unit connector terminal (i84)
+No. 10 and chassis ground.
+CHECK BODY INTEGRATED UNIT GROUND Is the resistance less than 10 Go to step 4.
+Repair the open
+CIRCUIT.
+Ω?
+circuit of the body
+Measure the resistance between the body inteintegrated unit
+grated unit connector terminal and chassis
+ground circuit.
+ground.
+Connector & terminal
+(i84) No. 28 — Chassis ground:
+(B280) No. 17 — Chassis ground:
+(B281) No. 20 — Chassis ground:
+(B279) No. 27 — Chassis ground:
+CHECK BODY INTEGRATED UNIT POWER Is the voltage 10 V or more?
+Replace the body Check the harness
+SUPPLY CIRCUIT.
+integrated unit
+for open or short
+1) Turn the ignition switch to OFF.
+<Ref. to SL-44,
+circuit between
+2) Measure the voltage between the body inteBody Integrated
+body integrated
+grated unit connector terminal and chassis
+Unit.> Register all unit and fuse.
+ground.
+ignition keys (tranConnector & terminal
+sponders). Refer to
+(B280) No. 6 (+) — Chassis ground (–):
+the “PC application
+(B281) No. 2 (+) — Chassis ground (–):
+help for Subaru
+Select Monitor”.
+CHECK COMBINATION METER CIRCUIT.
+Is the voltage 10 V or more?
+Go to step 6.
+Check for an open
+1) Remove the combination meter. <Ref. to
+or short circuit in
+IDI-22, Combination Meter.>
+the harness
+2) Measure the voltage between combination
+between the commeter connector terminal and chassis ground.
+bination meter and
+Connector & terminal
+fuse.
+(i10) No. 1 (+) — Chassis ground (–):
+CHECK COMBINATION METER CIRCUIT.
+Is the resistance less than 10 LED bulb is defec- Repair the harness
+Measure the resistance between the body inte- Ω?
+tive. Replace the or connector.
+grated unit connector terminal and combination
+combination meter
+meter connector terminal.
+case assembly.
+Connector & terminal
+<Ref. to IDI-22,
+(i84) No. 10 — (i10) No. 39:
+DISASSEMBLY,
+Combination
+Meter.>
+
+IM(diag)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics Chart for Security Indicator Light
+IMMOBILIZER (DIAGNOSTICS)
+
+2. CHECK KEY SWITCH CIRCUIT
+WIRING DIAGRAM:
+BATTERY
+M/B No.14
+B350
+
+3
+
+1 2 3 4
+
+KEY WARNING
+SWITCH
+B350
+
+4
+
+D: B279
+
+D2
+
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+23 24 25
+26 27
+28 29 30
+21 22
+
+D: B279
+
+BODY INTEGRATED
+UNIT
+
+IM-00278
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+No
+CHECK POWER SUPPLY CIRCUIT.
+Is the voltage 10 V or more?
+Go to step 2.
+Check the harness
+1) Disconnect the connector from key warning
+for an open or
+switch.
+short between the
+2) Measure the voltage between key warning
+key warning switch
+switch connector terminal and chassis ground.
+and fuse.
+Connector & terminal
+(B350) No. 3 (+) — Chassis ground (–):
+CHECK KEY WARNING SWITCH.
+Is the resistance less than 1 Ω? Go to step 3.
+Replace the key
+1) Insert the ignition key in the ignition switch.
+warning switch.
+(OFF or ACC)
+2) Measure the resistance between key warning switch connector terminals.
+Connector & terminal
+No. 3 — No. 4:
+CHECK KEY WARNING SWITCH.
+Is the resistance 1 MΩ or
+Go to step 4.
+Replace the key
+1) Remove the ignition key from ignition
+more?
+warning switch.
+switch.
+2) Measure the resistance between key warning switch connector terminals.
+Connector & terminal
+No. 3 — No. 4:
+CHECK HARNESS BETWEEN KEY WARN- Is the resistance less than 10 Replace the body Repair the harness
+ING SWITCH AND BODY INTEGRATED
+Ω?
+integrated unit
+between key warnUNIT.
+<Ref. to SL-44,
+ing switch and
+1) Disconnect the connector from body inteBody Integrated
+body integrated
+grated unit.
+Unit.> Register all unit.
+2) Measure the resistance between key warnignition keys (traning switch connector terminal and body intesponders). Refer to
+grated unit connector terminal.
+the “PC application
+Connector & terminal
+help for Subaru
+(B350) No. 4 — (B279) No. 2:
+Select Monitor”.
+
+IM(diag)-13
+

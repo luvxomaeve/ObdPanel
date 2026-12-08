@@ -1,0 +1,316 @@
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Driver’s Airbag Module
+AIRBAG SYSTEM
+
+4. Driver’s Airbag Module
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+• Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+• Do not allow harness and connectors to interfere or get tangled up with other parts.
+Install each part in the reverse order of removal.
+
+CAUTION:
+Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+1) Position the front wheels straight ahead. (After
+moving a vehicle 5 m (16 ft) or more with front
+wheels positioned straight ahead, make sure that
+the vehicle moves straight ahead.)
+2) Turn the ignition switch to OFF.
+3) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+4) Using TORX® bit T30 (1), remove the two
+TORX® bolts on the side of the steering wheel.
+
+(1)
+
+CC-00018
+
+Tightening torque:
+10 N·m (1.02 kgf-m, 7.4 ft-lb)
+
+C: INSPECTION
+CAUTION:
+• Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+• Do not allow harness and connectors to interfere or get tangled up with other parts.
+Check for the following, and replace the damaged
+parts with new parts. <Ref. to AB-16, DRIVER’S
+AIRBAG MODULE, INSPECTION, Inspection Locations after a Collision.>
+• Airbag module
+• Harness
+• Connector
+• Mounting bracket
+
+5) Disconnect the horn harness.
+6) Disconnect the airbag connector on the back of
+airbag module, and then remove the airbag module. <Ref. to AB-10, PROCEDURE, Airbag Connector.>
+
+AB-00622
+
+7) For handling of the removed airbag module, refer to “CAUTION”. <Ref. to AB-5, CAUTION, General Description.>
+
+AB-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Passenger’s Airbag Module
+AIRBAG SYSTEM
+
+5. Passenger’s Airbag Module
+A: REMOVAL
+CAUTION:
+Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the instrument panel. <Ref. to EI-53,
+REMOVAL, Instrument Panel Assembly.>
+4) Remove the claw, and remove the passenger’s
+airbag module.
+
+AB-01901
+
+5) For handling of the removed airbag module, refer to “CAUTION”. <Ref. to AB-5, CAUTION, General Description.>
+
+B: INSTALLATION
+CAUTION:
+Do not allow harness and connectors to interfere or get tangled up with other parts.
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+C: INSPECTION
+CAUTION:
+Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+Check for the following, and replace the damaged
+parts with new parts. <Ref. to AB-16, PASSENGER’S AIRBAG MODULE, INSPECTION, Inspection Locations after a Collision.>
+• Airbag module
+• Harness
+• Connector
+• Mounting bracket
+
+AB-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Side Airbag Module
+AIRBAG SYSTEM
+
+6. Side Airbag Module
+
+8) Remove the hog rings of backrest cover.
+
+A: REMOVAL
+
+CAUTION:
+Be careful not to tear the vinyl inside the seat
+when removing the hog rings.
+If torn, replace with a new part.
+
+CAUTION:
+Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+NOTE:
+Remove the passenger’s side by referring to driver’s side.
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the front seat from vehicle. <Ref. to SE7, REMOVAL, Front Seat.>
+4) Remove the clip from reverse side of seat cushion assembly and slide rail, and then remove the
+side airbag harness.
+5) Remove the side airbag harness from backrest
+frame assembly.
+6) Remove the plastic fastener at the back side
+(bottom) of backrest.
+
+SE-00794
+
+9) Remove the pad (A), and remove the mounting
+nut from the side airbag module.
+
+(A)
+
+SE-00796
+
+10) Remove the side airbag harness from backrest
+frame assembly.
+SE-00300
+
+7) Open the fastener at the rear side of backrest.
+
+SE-00804
+
+AB-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Side Airbag Module
+AIRBAG SYSTEM
+
+B: INSTALLATION
+CAUTION:
+• Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+• Be sure to perform the system calibration for
+occupant detection system after passenger’s
+seat installation. <Ref. to OD(diag)-18, OPERATION, System Calibration (Rezeroing).>
+• When installing the side airbag module assembly, be sure to put the side airbag module
+between backrest cover and airbag guide cloth.
+(B)
+
+(A)
+
+(C)
+(A)
+(B)
+
+SE-00797
+
+(A) Airbag guide cloth
+(B) Backrest cover
+(C) Side airbag module ASSY
+
+Besides, when the backrest cover is not installed securely, the side airbag module may
+not be activated properly, therefore keep strictly to the following procedure.
+• Be careful not to stain or damage the backrest cover during assembly.
+• Do not reuse hog rings.
+• Secure the hog ring using hog ring pliers.
+• Install the hog rings to the specified points
+securely and make sure that no wrinkle or
+twisting on backrest cover.
+1) Make sure that there is no foreign matter on side
+airbag module.
+2) Install the side airbag module (A) to backrest
+frame assembly.
+Tightening torque:
+6 N·m (0.61 kgf-m, 4.4 ft-lb)
+3) Install the side airbag harness to backrest frame
+assembly.
+4) Install the backrest cover.
+5) Install the side airbag harness to the clips on the
+back of the seat cushion assembly and on the slide
+rail.
+6) Recline the seat or slide it backward and forward, and check there is no contact between the
+seat backrest assembly, cushion cover assembly
+and side airbag harness.
+7) Install the front seat to the vehicle body.
+
+(1)
+
+Tightening torque:
+Front seat assembly: <Ref. to SE-2, FRONT
+SEAT LH, COMPONENT, General Description.>
+
+(2)
+
+(5)
+
+(3)
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+(4)
+AB-01905
+
+Backrest frame ASSY
+Airbag guide cloth
+Backrest cover
+Side airbag module ASSY
+Hexagon cap nut
+
+AB-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Side Airbag Module
+AIRBAG SYSTEM
+
+C: INSPECTION
+CAUTION:
+Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+Check for the following, and replace damaged
+parts with new parts. <Ref. to AB-16, SIDE AIRBAG MODULE, INSPECTION, Inspection Locations after a Collision.>
+1) With side collision (when side airbag is activated)
+• Side airbag module assembly
+• Satellite safing sensor
+• Side airbag sensor
+• Curtain airbag sensor
+• Backrest pad assembly
+• Backrest frame assembly
+• Backrest cover assembly
+2) When damage is found by visual check
+• Headrest assembly
+• Headrest lock bushing
+• Outer slide rail
+• Inner slide rail
+• Seat hinge cover
+• Seat lifter lever
+• Reclining lever
+• Side airbag harness and connector on body side
+• Satellite safing sensor cover (model without rear
+seat center table)
+3) With side collision (when side airbag is not activated)
+Check the seat, airbag module, sensor visually,
+and then replace them with new parts if damaged
+or cracked.
+Specially inspect the damage of airbag module
+body, mounting bracket and harness connector.
+4) Without side collision (dirt and damage of cover)
+Replace the corresponding part with a new part.
+
+AB-22
+

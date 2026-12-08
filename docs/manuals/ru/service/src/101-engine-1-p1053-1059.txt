@@ -1,0 +1,984 @@
+12FO_US.book
+
+181 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+CHECK POWER SUPPLY OF CAMSHAFT
+Is the voltage 10 V or more?
+POSITION SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from camshaft
+position sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between camshaft
+position sensor connector and engine ground.
+Connector & terminal
+(E35) No. 1 (+) — Engine ground (–):
+
+Yes
+Go to step 2.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit or
+short circuit to
+ground in harness
+between main relay connector and
+camshaft position
+sensor connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and camshaft
+position
+sensor
+connector
+• Poor contact of
+coupling connector
+Repair short circuit to ground in
+harness between
+ECM and camshaft
+position sensor
+connector.
+
+2
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 3.
+CAMSHAFT POSITION SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM and
+camshaft position sensor connector.
+Connector & terminal
+(B137) No. 16 — (E35) No. 2:
+(B137) No. 30 — (E35) No. 3:
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+CAMSHAFT POSITION SENSOR CONNECTOR.
+Measure the resistance between camshaft
+position sensor connector and engine ground.
+Connector & terminal
+(E35) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+CAMSHAFT POSITION SENSOR CONNECTOR.
+Measure the voltage between camshaft position sensor connector and engine ground.
+Connector & terminal
+(E35) No. 2 (+) — Engine ground (–):
+CHECK CONDITION OF CAMSHAFT POSITION SENSOR.
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 4.
+
+Is the voltage 5 V or more?
+
+Repair the short
+Go to step 5.
+circuit to power in
+the harness
+between ECM and
+camshaft position
+sensor connector.
+
+CHECK CAMSHAFT POSITION SENSOR.
+Check the waveform of the camshaft position
+sensor. <Ref. to EN(H4DO)(diag)-18, Engine
+Control Module (ECM) I/O Signal.>
+
+Is there any abnormality in
+waveform?
+
+4
+
+5
+
+6
+
+Is the camshaft position sensor Go to step 6.
+installation bolt tightened
+securely?
+
+EN(H4DO)(diag)-181
+
+Tighten the camshaft position sensor installation bolt
+securely.
+Replace the cam- Repair the followshaft position sen- ing item.
+sor. <Ref. to
+• Poor contact of
+FU(H4DO)-59,
+ECM connector
+Camshaft Position • Poor contact of
+Sensor.>
+camshaft position
+sensor connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+182 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BK:DTC P0351 IGNITION COIL A PRIMARY/SECONDARY CIRCUIT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-122, DTC P0351 IGNITION COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+SBF-7
+
+FUSE
+(RELAY BLOCK)
+ECM
+
+E
+
+32
+
+IG RELAY
+
+31
+
+6
+
+21
+
+5
+
+22
+
+BATTERY
+
+B134
+
+21
+22
+B220
+10
+
+31
+
+20
+
+9
+
+49
+
+B21
+
+3
+
+2
+
+1
+
+E33
+
+3
+
+2
+
+E32
+
+1
+
+3
+
+2
+
+E31
+
+1
+
+3
+
+2
+
+1
+
+E2
+
+E34
+
+E
+IGNITION
+COIL No. 1
+
+IGNITION
+COIL No. 2
+
+IGNITION
+COIL No. 3
+
+IGNITION
+COIL No. 4
+
+B21
+
+B220
+E31
+
+E32
+
+E33
+
+E34
+
+B134
+
+1
+2
+3
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08817
+
+EN(H4DO)(diag)-182
+
+12FO_US.book
+
+183 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+CHECK IGNITION COIL POWER SUPPLY
+Is the voltage 10 V or more?
+CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ignition coil.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ignition coil
+connector and engine ground.
+Connector & terminal
+DTC P0351; (E31) No. 1 (+) — Engine
+ground (–):
+DTC P0352; (E32) No. 1 (+) — Engine
+ground (–):
+DTC P0353; (E33) No. 1 (+) — Engine
+ground (–):
+DTC P0354; (E34) No. 1 (+) — Engine
+ground (–):
+
+Yes
+Go to step 2.
+
+CHECK HARNESS OF IGNITION COIL
+Is the resistance less than 5 Ω? Go to step 3.
+GROUND CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Measure the resistance of harness between
+ignition coil connector and engine ground.
+Connector & terminal
+DTC P0351; (E31) No. 3 — Engine ground:
+DTC P0352; (E32) No. 3 — Engine ground:
+DTC P0353; (E33) No. 3 — Engine ground:
+DTC P0354; (E34) No. 3 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND IG- Is the resistance 1 MΩ or
+Go to step 4.
+NITION COIL CONNECTOR.
+more?
+1) Disconnect the connector from ECM.
+2) Measure the resistance between ignition
+coil connector and engine ground.
+Connector & terminal
+DTC P0351; (E31) No. 2 — Engine ground:
+DTC P0352; (E32) No. 2 — Engine ground:
+DTC P0353; (E33) No. 2 — Engine ground:
+DTC P0354; (E34) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND IG- Is the resistance less than 1 Ω? Go to step 5.
+NITION COIL CONNECTOR.
+Measure the resistance of harness between
+ECM connector and ignition coil connector.
+Connector & terminal
+DTC P0351; (B134) No. 21 — (E31) No. 2:
+DTC P0352; (B134) No. 22 — (E32) No. 2:
+DTC P0353; (B134) No. 31 — (E33) No. 2:
+DTC P0354; (B134) No. 32 — (E34) No. 2:
+
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM connector.
+
+Is there poor contact of ECM
+connector?
+
+Repair the poor
+contact of ECM
+connector.
+CHECK SPARK PLUG CONDITION.
+Is the spark plug condition nor- Replace the igni1) Remove the spark plug of the correspond- mal?
+tion coil. <Ref. to
+ing cylinder. <Ref. to IG(H4DO)-4, REMOVAL,
+IG(H4DO)-9, IgniSpark Plug.>
+tion Coil.>
+2) Check the spark plug condition. <Ref. to
+IG(H4DO)-6, INSPECTION, Spark Plug.>
+
+EN(H4DO)(diag)-183
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit or
+short circuit to
+ground in harness
+of power supply
+circuit
+• Blown out of fuse
+• Poor contact of
+IG relay connector
+• Poor contact of
+coupling connector
+• Faulty IG relay
+Repair the open
+circuit in harness
+between ignition
+coil connector and
+engine grounding
+terminal.
+
+Repair the ground
+short circuit of harness between
+ECM connector
+and ignition coil
+connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM
+connector
+and the ignition coil
+connector
+• Poor contact of
+coupling connector
+Go to step 6.
+
+Replace the spark
+plug. <Ref. to
+IG(H4DO)-4,
+Spark Plug.>
+
+12FO_US.book
+
+184 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BL:DTC P0352 IGNITION COIL B PRIMARY/SECONDARY CIRCUIT
+NOTE:
+For the diagnostic procedure, refer to DTC P0351. <Ref. to EN(H4DO)(diag)-182, DTC P0351 IGNITION
+COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+BM:DTC P0353 IGNITION COIL C PRIMARY/SECONDARY CIRCUIT
+NOTE:
+For the diagnostic procedure, refer to DTC P0351. <Ref. to EN(H4DO)(diag)-182, DTC P0351 IGNITION
+COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+BN:DTC P0354 IGNITION COIL D PRIMARY/SECONDARY CIRCUIT
+NOTE:
+For the diagnostic procedure, refer to DTC P0351. <Ref. to EN(H4DO)(diag)-182, DTC P0351 IGNITION
+COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-184
+
+12FO_US.book
+
+185 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BO:DTC P0400 EXHAUST GAS RECIRCULATION FLOW
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-124, DTC P0400 EXHAUST GAS RECIRCULATION
+FLOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Movement performance problem when engine is low speed.
+• Improper idling
+• Movement performance problem
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+CHECK CURRENT DATA.
+Is the value of «Mani. Absolute
+1) Start the engine.
+Pressure» 53.3 kPa (400
+2) Read the value of «Mani. Absolute PresmmHg, 15.75 inHg) or more?
+sure» using the Subaru Select Monitor or a general scan tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK EGR CONTROL VALVE.
+Are there any holes, clogged
+Remove the EGR control valve.
+lines or foreign matters in the
+EGR system?
+
+EN(H4DO)(diag)-185
+
+Yes
+No
+Make sure that the Go to step 2.
+EGR control valve,
+manifold absolute
+pressure sensor
+and throttle body
+are installed
+securely.
+
+Repair the EGR
+system.
+
+Replace EGR control valve. <Ref. to
+EC(H4DO)-26,
+EGR Control
+Valve.>
+
+12FO_US.book
+
+186 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BP:DTC P0420 CATALYST SYSTEM EFFICIENCY BELOW THRESHOLD (BANK
+1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-127, DTC P0420 CATALYST SYSTEM EFFICIENCY BELOW THRESHOLD (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Idle mixture is out of specifications.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+FUSE
+B220 (RELAY BLOCK)
+
+BATTERY
+SBF-5
+
+9
+
+2
+
+B83
+
+E22
+
+B22
+
+B138
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+9 10 11 12
+13 14 15 16
+
+1 2 3
+4 5 6
+
+1
+
+A: B134
+
+10
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+11
+REAR OXYGEN
+SENSOR
+
+4
+
+3
+
+1
+2
+
+B: B135
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+E22
+
+C: B136
+15
+
+10
+
+9
+16
+
+E3
+
+*
+*
+*
+*
+C9
+
+B30
+
+C20
+
+B6
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+B83
+
+B22
+
+E
+
+E
+
+D: B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+B138
+
+A: B134
+
+B220
+
+B: B135
+ECM
+
+*
+
+C: B136
+
+: TERMINAL No. OPTIONAL
+ARRANGEMENT
+
+A4
+40
+
+A6
+
+D3
+37
+
+36
+
+A3
+
+D1
+
+D: B137
+
+35
+
+B220
+
+34
+
+12
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+B21
+
+E2
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+E
+
+E
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08822
+
+EN(H4DO)(diag)-186
+
+12FO_US.book
+
+187 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+CHECK EXHAUST SYSTEM.
+Is there any fault in exhaust
+Check for gas leaks or air suction caused by
+system?
+loose or dislocated nuts and bolts, and open
+hole at exhaust pipes.
+NOTE:
+Check the following positions.
+• Between cylinder head and front exhaust
+pipe
+• Between front exhaust pipe and front catalytic
+converter
+• Between front catalytic converter and rear
+catalytic converter
+• Loose or improperly attached front oxygen
+(A/F) sensor or rear oxygen sensor
+CHECK WAVEFORM DATA ON THE SUBA- Is a normal waveform disRU SELECT MONITOR (WHILE DRIVING).
+played?
+1) Drive at a constant speed between 80 —
+112 km/h (50 — 70 MPH).
+2) After 5 minutes have elapsed in the condition of step 1), use the Subaru Select Monitor
+while still driving to read the waveform data.
+• At normal condition
+1
+REAR OXYGEN
+SENSOR VOLTAGE
+(V)
+0
+1.5
+A/F SENSOR
+OUTPUT LAMBDA 1
+0.5
+10 sec/div
+
+EN-06666
+
+• At abnormal condition (numerous inversion)
+1
+REAR OXYGEN
+SENSOR VOLTAGE
+(V)
+0
+1.5
+A/F SENSOR
+OUTPUT LAMBDA 1
+
+0.5
+10 sec/div
+
+EN-06667
+
+EN(H4DO)(diag)-187
+
+Yes
+No
+Repair or replace Go to step 2.
+the exhaust system. <Ref. to
+EX(H4DO)-2, General Description.>
+
+Even if DTC is
+Go to step 3.
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+

@@ -1,0 +1,1363 @@
+12FO_US.book
+
+98 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AY:DTC P0222 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT
+LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of throttle position sensor 2.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-98
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+99 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+≤ 1.11 V
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+> 1.11 V
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DO)-99
+
+12FO_US.book
+
+100 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AZ:DTC P0223 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT
+HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of throttle position sensor 2.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-100
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+101 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+≥ 4.858 V
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+< 4.858 V
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DO)-101
+
+12FO_US.book
+
+102 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BA:DTC P0301 CYLINDER 1 MISFIRE DETECTED
+1. OUTLINE OF DIAGNOSIS
+Detect the presence of misfire occurrence. (Revolution fluctuation method)
+Monitoring Misfire which influences exhaust deterioration (1.5 times of FTP) and catalyst damage is made
+obligatory by the law. Misfire affecting these two has two patterns below:
+• Intermittent misfire (The same cylinder misfires in random, or different cylinders misfire in random.): FTP
+1.5 times misfire
+• Every time misfire (The same cylinder misfires every time.): FTP 1.5 times misfire, Catalyst damage misfire
+The following detecting methods are adopted for these detection.
+1) Intermittent misfire: FTP 1.5 times misfire
+• 180° Interval Difference Method (MT: 1,800 rpm or less, AT: None)
+• 360° Interval Difference Method (whole range)
+• 720° Interval Difference Method (3,000 rpm or more)
+2) Misfire every time: FTP 1.5 times misfire, Catalyst damage misfire
+• 360° Interval Difference Method
+
+2. ENABLE CONDITION
+Secondary Parameters
+All secondary parameters enable conditions
+Intake manifold pressure change at 180°CA
+Throttle position change during 16 milliseconds
+Fuel shut-off function
+Fuel level
+Vehicle dynamic control or AT torque control
+Evaporative system leak check
+Engine speed
+Intake manifold pressure
+Battery voltage
+Fuel parameter determination
+Elapsed time after starting the engine
+
+Enable Conditions
+≥ 1024 ms
+< Value of Map 1
+< 21 °
+Not in operation
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+Not in operation
+Not in operation
+450 rpm — 6400 rpm
+≥ Value from Map 2
+≥8V
+Not extremely low volatility
+≥ 0 ms
+
+Engine speed change during 32 milliseconds
+
+< 1000 rpm
+
+Map 1
+• AT model
+rpm
+kPa
+(mmHg,
+inHg)
+
+700
+26.7
+(200,
+7.9)
+
+1000
+26.7
+(200,
+7.9)
+
+1500
+26.7
+(200,
+7.9)
+
+2000
+26.7
+(200,
+7.9)
+
+2500
+26.7
+(200,
+7.9)
+
+3000
+26.7
+(200,
+7.9)
+
+3500
+26.7
+(200,
+7.9)
+
+4000
+26.7
+(200,
+7.9)
+
+4500
+26.7
+(200,
+7.9)
+
+5000
+26.7
+(200,
+7.9)
+
+5500
+26.7
+(200,
+7.9)
+
+6000
+26.7
+(200,
+7.9)
+
+6300
+26.7
+(200,
+7.9)
+
+1000
+26.7
+(200,
+7.9)
+
+1500
+26.7
+(200,
+7.9)
+
+2000
+26.7
+(200,
+7.9)
+
+2500
+26.7
+(200,
+7.9)
+
+3000
+26.7
+(200,
+7.9)
+
+3500
+26.7
+(200,
+7.9)
+
+4000
+26.7
+(200,
+7.9)
+
+4500
+26.7
+(200,
+7.9)
+
+5000
+26.7
+(200,
+7.9)
+
+5500
+26.7
+(200,
+7.9)
+
+6000
+26.7
+(200,
+7.9)
+
+6300
+26.7
+(200,
+7.9)
+
+• MT model
+rpm
+kPa
+(mmHg,
+inHg)
+
+650
+26.7
+(200,
+7.9)
+
+GD(H4DO)-102
+
+12FO_US.book
+
+103 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Map 2 (AT model)
+• Normal ignition
+
+700
+1000
+1500
+2000
+2500
+3000
+Engine
+speed
+(rpm)
+
+3500
+4000
+4500
+5000
+5500
+6000
+6400
+
+66.7
+(500, 19.7)
+
+76.6
+(575, 22.6)
+
+Barometric pressure (kPa (mmHg, inHg))
+80
+84
+86.6
+(600, 23.6)
+(630, 24.8)
+(650, 25.6)
+
+24.2
+(181.4, 7.1)
+20.4
+(152.8, 6)
+19.8
+(148.5, 5.8)
+20
+(150.0, 5.9)
+19.8
+(148.5, 5.8)
+20.9
+(156.7, 6.2)
+24.2
+(181.6, 7.1)
+25.5
+(191.6, 7.5)
+27
+(202.7, 8)
+30.7
+(230.6, 9.1)
+33
+(247.8, 9.8)
+37
+(277.8, 10.9)
+40.6
+(304.8, 12)
+
+24.2
+(181.4, 7.1)
+20.4
+(152.8, 6)
+19.8
+(148.5, 5.8)
+20
+(150.0, 5.9)
+19.8
+(148.5, 5.8)
+20.9
+(156.7, 6.2)
+24.2
+(181.6, 7.1)
+25.5
+(191.6, 7.5)
+27
+(202.7, 8)
+30.7
+(230.6, 9.1)
+33
+(247.8, 9.8)
+37
+(277.8, 10.9)
+40.6
+(304.8, 12)
+
+25.1
+(188.6, 7.4)
+21.1
+(158.4, 6.2)
+20.5
+(153.9, 6.1)
+20.7
+(155.0, 6.1)
+20.5
+(153.8, 6.1)
+21.4
+(160.6, 6.3)
+25
+(187.4, 7.4)
+26.5
+(198.5, 7.8)
+27.9
+(209.3, 8.2)
+31.6
+(237.0, 9.3)
+34
+(255.3, 10.1)
+37.5
+(281.0, 11.1)
+41.8
+(313.4, 12.3)
+
+26
+(195.2, 7.7)
+21.3
+(159.7, 6.3)
+20.9
+(156.7, 6.2)
+21.4
+(160.6, 6.3)
+21.4
+(160.7, 6.3)
+22.2
+(166.2, 6.5)
+25.6
+(192.4, 7.6)
+27.1
+(203.1, 8)
+28.6
+(214.7, 8.5)
+31.5
+(236.0, 9.3)
+34.3
+(257.0, 10.1)
+37.7
+(282.9, 11.1)
+43.4
+(325.3, 12.8)
+
+GD(H4DO)-103
+
+26.4
+(197.8, 7.8)
+22.3
+(167.1, 6.6)
+21.6
+(162.0, 6.4)
+21.9
+(164.2, 6.5)
+21.7
+(162.7, 6.4)
+22.8
+(170.9, 6.7)
+26.4
+(198.1, 7.8)
+27.7
+(208.1, 8.2)
+29.3
+(219.6, 8.6)
+32.7
+(245.1, 9.6)
+35.6
+(267.3, 10.5)
+39.4
+(295.4, 11.6)
+43.2
+(323.9, 12.8)
+
+92
+(690, 27.2)
+
+100.2
+(752, 29.6)
+
+27.8
+29.2
+(208.8, 8.2)
+(218.9, 8.6)
+23.3
+24.8
+(174.6, 6.9)
+(185.9, 7.3)
+22.7
+23.5
+(170.1, 6.7)
+(176.5, 6.9)
+22.9
+23.8
+(171.9, 6.8)
+(178.6, 7)
+22.8
+23.6
+(171.4, 6.7)
+(176.9, 7)
+24
+24.4
+(180.0, 7.1)
+(183.0, 7.2)
+27.5
+28.2
+(206.6, 8.1)
+(211.5, 8.3)
+28.9
+29.1
+(216.5, 8.5)
+(218.0, 8.6)
+30.2
+30.5
+(226.2, 8.9)
+(228.5, 9)
+33.8
+34.3
+(253.2, 10)
+(257.5, 10.1)
+36.7
+37.6
+(275.4, 10.8) (282.3, 11.1)
+41.1
+41.6
+(308.5, 12.1) (312.0, 12.3)
+46.5
+46.3
+(349.0, 13.7) (347.7, 13.7)
+kPa (mmHg, inHg)
+
+12FO_US.book
+
+104 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Idling ignition
+
+700
+1000
+1500
+2000
+2500
+3000
+Engine
+speed
+(rpm)
+
+3500
+4000
+4500
+5000
+5500
+6000
+6400
+
+66.7
+(500, 19.7)
+24.2
+(181.4, 7.1)
+22.4
+(168.0, 6.6)
+21.9
+(164.6, 6.5)
+20.8
+(156.0, 6.1)
+20.1
+(150.7, 5.9)
+20.7
+(155.2, 6.1)
+24.8
+(185.9, 7.3)
+25.6
+(192.3, 7.6)
+27.2
+(203.8, 8)
+30.3
+(227.4, 9)
+32.5
+(243.7, 9.6)
+37.1
+(278.1, 10.9)
+41.1
+(308.1, 12.1)
+
+76.6
+(575, 22.6)
+24.2
+(181.4, 7.1)
+22.4
+(168.0, 6.6)
+21.9
+(164.6, 6.5)
+20.8
+(156.0, 6.1)
+20.1
+(150.7, 5.9)
+20.7
+(155.2, 6.1)
+24.8
+(185.9, 7.3)
+25.6
+(192.3, 7.6)
+27.2
+(203.8, 8)
+30.3
+(227.4, 9)
+32.5
+(243.7, 9.6)
+37.1
+(278.1, 10.9)
+41.1
+(308.1, 12.1)
+
+Barometric pressure (kPa (mmHg, inHg))
+80
+84
+86.6
+(600, 23.6)
+(630, 24.8)
+(650, 25.6)
+25.1
+26
+26.4
+(188.6, 7.4)
+(195.2, 7.7)
+(197.8, 7.8)
+23.4
+24.3
+24.7
+(175.9, 6.9)
+(182.0, 7.2)
+(185.5, 7.3)
+23.1
+23.7
+24.4
+(173.1, 6.8)
+(178.0, 7)
+(183.2, 7.2)
+21.9
+22.4
+23
+(164.1, 6.5)
+(168.3, 6.6)
+(172.6, 6.8)
+21.1
+21.8
+22.2
+(158.0, 6.2)
+(163.5, 6.4)
+(166.9, 6.6)
+21.6
+22.2
+22.9
+(172.1, 6.8)
+(162.4, 6.4)
+(166.2, 6.5)
+25.7
+26.5
+27
+(192.6, 7.6)
+(198.8, 7.8)
+(202.4, 8)
+26.7
+27.1
+27.9
+(200.0, 7.9)
+(203.5, 8)
+(209.5, 8.2)
+28
+28.7
+29.4
+(209.9, 8.3)
+(215.2, 8.5)
+(220.2, 8.7)
+31.1
+31.5
+32.2
+(233.6, 9.2)
+(236.2, 9.3)
+(241.2, 9.5)
+34.1
+34.2
+35.2
+(255.7, 10.1) (256.4, 10.1) (264.3, 10.4)
+37.7
+39
+39.2
+(282.7, 11.1) (292.4, 11.5) (294.1, 11.6)
+43.4
+44.5
+42.7
+(320.3, 12.6) (325.9, 12.8) (334.1, 13.2)
+
+GD(H4DO)-104
+
+92
+100.2
+(690, 27.2)
+(752, 29.6)
+27.8
+29.2
+(208.8, 8.2)
+(218.9, 8.6)
+26.1
+26.7
+(195.5, 7.7)
+(200.2, 7.9)
+25.7
+26.1
+(192.6, 7.6)
+(196.0, 7.7)
+24.2
+25.7
+(181.5, 7.1)
+(192.9, 7.6)
+23.2
+24.2
+(174.4, 6.9)
+(181.3, 7.1)
+23.9
+24.7
+(179.0, 7)
+(185.3, 7.3)
+28.3
+28.6
+(212.5, 8.4)
+(214.9, 8.5)
+29.7
+29.2
+(222.8, 8.8)
+(219.4, 8.6)
+30.3
+30.6
+(227.1, 8.9)
+(229.3, 9)
+33.7
+34.3
+(252.9, 10) (257.5, 10.1)
+38.1
+37.6
+(285.7, 11.2) (282.3, 11.1)
+41
+41.6
+(307.8, 12.1) (312.0, 12.3)
+46.9
+46.3
+(351.7, 13.8) (347.7, 13.7)
+kPa (mmHg, inHg)
+
+12FO_US.book
+
+105 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Map 2 (MT model)
+• Normal ignition
+
+700
+1000
+1500
+2000
+2500
+3000
+Engine
+speed
+(rpm)
+
+3500
+4000
+4500
+5000
+5500
+6000
+6400
+
+66.7
+(500, 19.7)
+
+76.6
+(575, 22.6)
+
+Barometric pressure (kPa (mmHg, inHg))
+80
+84
+86.6
+(600, 23.6)
+(630, 24.8)
+(650, 25.6)
+
+24
+(180.4, 7.1)
+19.4
+(145.3, 5.7)
+18.2
+(136.4, 5.4)
+18.4
+(138.4, 5.4)
+18.2
+(136.5, 5.4)
+18.8
+(141.3, 5.6)
+22.3
+(167.2, 6.6)
+23.6
+(177.1, 7)
+25.2
+(189.3, 7.5)
+29
+(217.7, 8.6)
+31
+(232.8, 9.2)
+32.8
+(246.2, 9.7)
+38.6
+(289.6, 11.4)
+
+24
+(180.4, 7.1)
+19.4
+(145.3, 5.7)
+18.2
+(136.4, 5.4)
+18.4
+(138.4, 5.4)
+18.2
+(136.5, 5.4)
+18.8
+(141.3, 5.6)
+22.3
+(167.2, 6.6)
+23.6
+(177.1, 7)
+25.2
+(189.3, 7.5)
+29
+(217.7, 8.6)
+31
+(232.8, 9.2)
+32.8
+(246.2, 9.7)
+38.6
+(289.6, 11.4)
+
+24.4
+(183.4, 7.2)
+20
+(150, 5.9)
+18.6
+(139.9, 5.5)
+19.1
+(143.4, 5.6)
+18.5
+(139.1, 5.5)
+19.3
+(144.6, 5.7)
+23
+(172.2, 6.8)
+24
+(179.9, 7.1)
+25.4
+(190.3, 7.5)
+29.1
+(218.2, 8.6)
+31
+(232.2, 9.1)
+33.8
+(253.7, 10)
+38.2
+(286.8, 11.3)
+
+25.6
+(192.2, 7.6)
+20.6
+(154.7, 6.1)
+19.6
+(146.8, 5.8)
+19.1
+(143.3, 5.6)
+19.1
+(143.1, 5.6)
+19.7
+(147.9, 5.8)
+23.6
+(177, 7)
+24.5
+(183.6, 7.2)
+25.8
+(193.8, 7.6)
+29.2
+(218.7, 8.6)
+31.2
+(234.3, 9.2)
+34.2
+(256.4, 10.1)
+38.3
+(287.2, 11.3)
+
+GD(H4DO)-105
+
+26.3
+(197, 7.8)
+20.9
+(156.9, 6.2)
+19.8
+(148.8, 5.9)
+20.3
+(152.2, 6)
+19.8
+(148.2, 5.8)
+20.5
+(153.8, 6.1)
+24.5
+(183.9, 7.2)
+25.2
+(189.1, 7.4)
+26.3
+(197.3, 7.8)
+30.4
+(228, 9)
+32.2
+(241.6, 9.5)
+34.9
+(261.9, 10.3)
+39.3
+(294.8, 11.6)
+
+92
+(690, 27.2)
+
+100
+(750, 29.5)
+
+26.4
+26.7
+(198, 7.8)
+(200, 7.9)
+22.2
+22.1
+(166.2, 6.5)
+(166, 6.5)
+20.9
+21.5
+(156.9, 6.2)
+(161, 6.3)
+21.2
+21.6
+(159.3, 6.3)
+(162, 6.4)
+20.8
+21.3
+(155.7, 6.1)
+(160, 6.3)
+21.5
+22
+(161.2, 6.3)
+(165, 6.5)
+25.3
+27.1
+(190, 7.5)
+(203, 8)
+26.2
+25.6
+(196.5, 7.7)
+(192, 7.6)
+27.2
+27.5
+(204.2, 8)
+(206, 8.1)
+31
+30.3
+(232.7, 9.2)
+(227, 8.9)
+33.1
+33.6
+(248.4, 9.8)
+(252, 9.9)
+36.1
+36.7
+(270.8, 10.7) (275, 10.8)
+40.5
+41.3
+(303.6, 12)
+(310, 12.2)
+kPa (mmHg, inHg)
+
+12FO_US.book
+
+106 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Idling ignition
+
+700
+1000
+1500
+2000
+2500
+3000
+3500
+Engine
+speed
+(rpm)
+
+4000
+4500
+
+5000
+
+5500
+
+6000
+
+6400
+
+Barometric pressure (kPa (mmHg, inHg))
+80
+84
+86.6
+(600, 23.6)
+(630, 24.8)
+(650, 25.6)
+24.4
+25.6
+26.3
+(183.4, 7.2)
+(192.2, 7.6)
+(197, 7.8)
+22.4
+23.1
+23.5
+(167.7, 6.6)
+(173.1, 6.8)
+(176.6, 7)
+21.6
+22.3
+23
+(162.4, 6.4)
+(167, 6.6)
+(172.6, 6.8)
+21.6
+22.3
+22.7
+(161.9, 6.4)
+(167.4, 6.6)
+(170.1, 6.7)
+21.2
+22.1
+22.6
+(158.8, 6.3)
+(165.9, 6.5)
+(169.2, 6.7)
+21.7
+22.6
+22.7
+(170.3, 6.7)
+(162.5, 6.4)
+(169.2, 6.7)
+29.7
+30.4
+30.8
+(223.1, 8.8)
+(228.2, 9)
+(231.2, 9.1)
+28.7
+29.4
+29.1
+(214.94, 8.5)
+(220.4, 8.7)
+(218.62, 8.6)
+
+66.7
+76.6
+92
+100
+(500, 19.7)
+(575, 22.6)
+(690, 27.2)
+(750, 29.5)
+24
+24
+26.4
+26.7
+(180.4, 7.1)
+(180.4, 7.1)
+(198, 7.8)
+(200, 7.9)
+21.4
+21.4
+24.5
+26.8
+(160.6, 6.3)
+(160.6, 6.3)
+(183.6, 7.2)
+(201.1, 7.9)
+20.9
+20.9
+24
+26
+(157, 6.2)
+(157, 6.2)
+(179.7, 7.1)
+(194.8, 7.7)
+20.7
+20.7
+24
+25.6
+(155.5, 6.1)
+(155.5, 6.1)
+(179.8, 7.1)
+(192.3, 7.6)
+20.5
+20.5
+23.4
+25
+(153.7, 6.1)
+(153.7, 6.1)
+(175.6, 6.9)
+(187.6, 7.4)
+24.3
+25.2
+21.1
+21.1
+(182, 7.2)
+(189, 7.4)
+(158.1, 6.2)
+(158.1, 6.2)
+28.9
+28.9
+32.2
+32.5
+(216.5, 8.5)
+(216.5, 8.5)
+(241.9, 9.5)
+(243.7, 9.6)
+27.7
+27.7
+31.2
+31.7
+(207.9, 8.2)
+(207.9, 8.2)
+(234.02, 9.2) (238.02, 9.4)
+29.2
+29.2
+30.1
+30.5
+31.5
+29.4
+32.8
+(219.1233333, (219.1233333,
+(225.6166667, (228.8866667, (236.2466667,
+(220.89, 8.7)
+(245.77, 9.7)
+8.6)
+8.6)
+8.9)
+9)
+9.3)
+32.2
+32.2
+32.6
+32.9
+33.4
+34.6
+34.9
+(241.7961538, (241.7961538, (244.7865385, (247.1711538, (250.6826923, (259.2192308, (261.5903846,
+9.5)
+9.5)
+9.6)
+9.7)
+9.9)
+10.2)
+10.3)
+32.5
+32.5
+33
+33.6
+35.4
+36.1
+33.9
+(244.0153846, (244.0153846, (247.7076923, (252.0230769,
+(265.2461538, (270.4615385,
+(254.2, 10)
+9.6)
+9.6)
+9.8)
+9.9)
+10.4)
+10.6)
+34.8
+35.1
+35.8
+37.1
+37.9
+33.7
+33.7
+(261.0958333, (263.5458333,
+(268.775,
+(278.3416667, (284.2333333,
+(252.825, 10) (252.825, 10)
+10.3)
+10.4)
+10.6)
+11)
+11.2)
+39.4
+39.4
+39
+39.4
+40.2
+41.4
+41.8
+(295.2666667, (295.2666667, (292.4458333, (295.5541667, (301.4458333, (310.8083333, (313.6291667,
+11.6)
+11.6)
+11.5)
+11.6)
+11.9)
+12.2)
+12.3)
+kPa (mmHg, inHg)
+
+3. GENERAL DRIVING CYCLE
+• If conditions are met, it is possible to detect the misfires from idling to high engine speed. However, to
+avoid excessive load or harm to the engine, perform diagnosis at idle.
+• Perform the diagnosis continuously.
+
+GD(H4DO)-106
+

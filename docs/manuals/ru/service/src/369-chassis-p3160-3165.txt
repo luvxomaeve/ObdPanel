@@ -1,0 +1,567 @@
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Master Cylinder
+BRAKE
+
+8. Master Cylinder
+
+C: REPLACEMENT
+
+A: REMOVAL
+
+1) Remove mud and dirt from the surface of brake
+master cylinder.
+2) Secure the master cylinder in a vise.
+
+CAUTION:
+Do not allow brake fluid to come in contact with
+vehicle body. If it does, wash off with water and
+wipe away completely.
+1) Drain brake fluid from the reservoir tank completely.
+2) Disconnect the harness connector of the fluid
+level gauge.
+3) Remove the brake pipe from the master cylinder.
+4) Remove the master cylinder mounting nuts, and
+carefully remove the master cylinder from the brake
+booster.
+
+CAUTION:
+To avoid damaging the master cylinder, place
+between aluminum plates or other material
+when holding with a vise.
+3) Remove the pin which secures the master cylinder and reservoir tank, then remove the reservoir
+tank and seal.
+
+B: INSTALLATION
+1) Replace the O-ring for the master cylinder with a
+new part.
+CAUTION:
+Be careful not to install the O-ring in the wrong
+location.
+
+BR-00364
+
+4) While pushing in the primary piston, remove the
+C-ring using pliers.
+
+(3)
+(2)
+(1)
+
+BR-00363
+
+(1) Primary piston
+(2) O-ring
+(3) Do not install the O-ring on this groove.
+
+BR-00169
+
+2) Install each part in the reverse order of removal.
+
+5) While pushing in the primary piston, remove the
+cylinder pin (1) from the port on the reservoir tank
+attachment location using a magnet pick-up tool.
+(1)
+
+Tightening torque:
+Master cylinder mounting nut
+13 N·m (1.33 kgf-m, 9.6 ft-lb)
+Piping flare nut
+19 N·m (1.94 kgf-m, 14 ft-lb)
+CAUTION:
+Be sure to use recommended brake fluid.
+3) Bleed air from the brake system. <Ref. to BR-33,
+PROCEDURE, Air Bleeding.>
+
+BR-00069
+
+6) Extract the primary piston assembly and secondary piston assembly straight out while taking
+care not to scratch the inner surface of the cylinder.
+7) Clean the inside of master cylinder with brake
+fluid. Check the inside of the cylinder for damage,
+deformation and wear. Replace the master cylinder
+as an assembly if faulty.
+
+BR-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Master Cylinder
+BRAKE
+
+8) Apply brake fluid to the inner surface of master
+cylinder and piston assembly.
+9) Make sure that the inner surface of master cylinder and the piston assembly are free of foreign
+matter. Install the primary piston assembly and the
+secondary piston assembly to master cylinder,
+while taking care not to scratch the master cylinder
+inner surface.
+10) While pushing-in the primary piston, install the
+cylinder pin.
+11) While pushing-in the primary piston, install the
+C-ring to the groove using pliers.
+
+D: INSPECTION
+Inspect for brake fluid leakage from the master cylinder.
+NOTE:
+After replacing the piston kit, if an brake fluid leakage is found even though there is no damage or
+scratches on the inside of the cylinder, the master
+cylinder inner wall may be worn. In this case, replace the master cylinder as an assembly.
+
+CAUTION:
+Make sure the C-ring is installed to the groove
+securely.
+
+BR-00169
+
+12) Install the seal (1) to reservoir tank.
+
+(1)
+
+BR-00072
+
+13) Install the reservoir tank to the master cylinder,
+and secure with pin.
+14) Replace the O-ring for the master cylinder with
+a new part.
+(3)
+(2)
+(1)
+
+BR-00363
+
+(1) Primary piston
+(2) O-ring
+(3) Do not install the O-ring on this groove.
+
+BR-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Booster
+BRAKE
+
+9. Brake Booster
+
+3) Remove the brake booster while avoiding the
+brake pipe.
+
+A: REMOVAL
+1) Remove or disconnect the following parts in the
+engine compartment.
+(1) Disconnect the connector of brake fluid level
+gauge.
+(2) Remove the brake pipe from the master cylinder.
+(3) Remove the master cylinder installation nut.
+(4) Disconnect the vacuum hose from brake
+booster.
+2) Remove the following parts from the pedal
+bracket.
+(1) Snap pin and clevis pin
+(2) Four brake booster installation nuts
+
+CAUTION:
+• Do not disassemble the brake booster.
+• If external force (1) is applied from above
+when brake booster is placed in this position,
+the resin portion as indicated by “P” may become damaged.
+(1)
+
+P
+
+BR-00075
+
+NOTE:
+• Make sure that the booster shell and vacuum
+pipe are not subject to strong impacts.
+• Be careful not to drop the brake booster. If the
+booster is dropped, replace it.
+• Use special care when handling the operating
+rod. If excessive force is applied to the operating
+rod, the angle may change by ±3°, and it may result
+in damage to power piston cylinder.
+• Be careful when placing the brake booster on
+floor.
+• Do not change the push rod length.
+
+(1)
+
+(3)
+
+B: INSTALLATION
+
+(4)
+
+1) Check and adjust the operating rod of the brake
+booster.
+
+(2)
+(5)
+BR-00685
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Nut
+Clevis pin
+Snap pin
+Operating rod
+Brake pedal
+
+Specification L:
+136.3 mm (5.37 in)
+If it is out of specification, adjust it with the brake
+booster operating rod.
+L
+
+BR-00076
+
+2) Mount the brake booster in position.
+
+BR-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Booster
+BRAKE
+
+3) Install clevis pin and snap pin which secure the
+operating rod to the brake pedal.
+
+8) Apply grease to the operating rod connecting pin
+to prevent it from wear.
+9) Bleed air from the brake system. <Ref. to BR-33,
+PROCEDURE, Air Bleeding.>
+10) Perform a road test to make sure the brakes do
+not drag.
+
+C: INSPECTION
+NOTE:
+On the model with brake assist mechanism, the following phenomena occur when the brake pedal is
+depressed. However, those are not malfunction but
+the phenomena that occur when the brake assist
+mechanism functions properly.
+• Brake feel is soft when brake pedal is depressed
+hard or quicker than usual.
+• ABS operating sound is heard when brake pedal
+is depressed hard or quicker than usual.
+
+(1)
+
+(3)
+(4)
+
+1. OPERATION CHECK (WITHOUT GAUGES)
+
+(2)
+
+CAUTION:
+When checking operation, be sure to apply the
+parking brake securely.
+
+(5)
+BR-00685
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+• CHECK WITHOUT GAUGES
+
+Nut
+Clevis pin
+Snap pin
+Operating rod
+Brake pedal
+
+This method can not determine exactly what part is
+defective. But it is possible to identify the outline of
+the defect by performing the check according to the
+following procedures.
+
+NOTE:
+• Replace with a new clevis pin.
+• Apply NIGTIGHT LYW No. 2 grease to the clevis
+pin.
+4) Connect the vacuum hose to the brake booster.
+5) After replacing the O-ring, install the master cylinder to brake booster.
+
+• AIR TIGHTNESS CHECK
+Start the engine, and idle it for 1 to 2 minutes, then
+turn it OFF. Depress the brake pedal several times
+applying the normal pedal force. The pedal stroke
+should be the longest at the 1st depression, and it
+should become shorter at each successive depression. If no change occurs in the pedal height when
+pressed, the brake booster is faulty.
+
+(3)
+(2)
+
+(2)
+
+(1)
+(1)
+
+(5)
+(4)
+(3)
+
+BR-00363
+
+BR-00080
+
+(1) Primary piston
+(2) O-ring
+(3) Do not install the O-ring on this groove.
+
+6) Connect the brake pipes to the master cylinder.
+7) Connect the connector of the brake fluid level
+gauge.
+
+BR-29
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Normal
+Not OK
+1st
+2nd
+3rd
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Booster
+BRAKE
+
+NOTE:
+• In case of defective operation, inspect the condition of the check valve and vacuum hose as well.
+• Replace them if faulty, and perform the test
+again.
+• If no improvement is observed, check precisely
+with gauges.
+• CHECK OPERATION
+1) While the engine is OFF, depress the brake pedal several times applying the same pedal force, to
+check for a change in pedal height.
+(1)
+
+2. OPERATION CHECK (WITH GAUGE)
+CAUTION:
+When checking operation, be sure to apply the
+parking brake securely.
+• CHECK WITH GAUGE
+Connect the gauge as shown in the figure. After
+bleeding air from the pressure gauge, perform each
+check.
+(1)
+
+(2)
+(3)
+
+(4)
+
+(5)
+
+(2)
+
+BR-00082
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+BR-00081
+
+(1) When engine is stopped
+(2) When engine is started
+
+2) With the brake pedal depressed, start the engine.
+3) As the engine starts, the brake pedal should
+move slowly toward the floor. If the pedal height
+does not change, the brake booster is faulty.
+NOTE:
+If faulty, check precisely with gauges.
+
+Pressure gauge
+Vacuum gauge
+Adapter hose
+Vacuum hose
+Pedal force gauge
+
+• AIR TIGHTNESS CHECK
+1) Start the engine and keep it running until vacuum pressure indicates point A of the vacuum gauge
+= 66.7 kPa (500 mmHg, 19.69 inHg). Do not depress the brake pedal at this time.
+(1)
+
+(2)
+
+A
+
+• LOADED AIR TIGHTNESS CHECK
+Depress the brake pedal while the engine is running, and turn the engine to OFF while the pedal is
+depressed. Keep the pedal depressed for 30 seconds. If the pedal height does not change, the function of brake booster is normal. If the pedal height
+increases, it is faulty.
+NOTE:
+If faulty, check precisely with gauges.
+
+BR-00083
+
+(1) Pressure gauge
+(2) Vacuum gauge
+
+BR-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Booster
+BRAKE
+
+2) Stop the engine and check the gauge. If the vacuum pressure drop within 15 seconds after stopping the engine is 3.3 kPa (25 mmHg, 0.98 inHg) or
+less, the function of brake booster is normal.
+If faulty, the cause may be one of the following.
+• Check valve malfunction
+• Leak from vacuum hose
+• Leak from shell joint section or stud bolt welded
+section
+• Damaged diaphragm
+• Leak from valve body seal and bearing section
+• Leak from plate and seal assembly section
+• Leak from poppet valve assembly section
+
+• BOOSTING ACTION CHECK
+Set the vacuum gauge reading to 66.7 kPa (500
+mmHg, 19.69 inHg) with the engine running. Then,
+check the fluid pressure when the brake pedal is
+depressed. The pressure must be greater than the
+specification listed.
+
+• LOADED AIR TIGHTNESS CHECK
+1) Start the engine and depress the brake pedal
+with a pedal force of 196 N (20 kgf, 44 lbf). Keep the
+engine running and keep the pedal pressed until a
+vacuum of point B = 66.7 kPa (500 mmHg, 19.69
+inHg) is indicated on the vacuum gauge.
+(1)
+
+B
+
+(2)
+
+(3)
+
+(4)
+
+BR-00084
+
+(1)
+(2)
+(3)
+(4)
+
+Pressure gauge
+Vacuum gauge
+Pedal force gauge
+Depressed
+
+2) Stop the engine and check the vacuum gauge.
+If the vacuum pressure drop within 15 seconds after stopping the engine is 3.3 kPa (25 mmHg, 0.98
+inHg) or less, the function of brake booster is normal.
+If defective, refer to “AIR TIGHTNESS CHECK”.
+<Ref. to BR-29, INSPECTION, Brake Booster.>
+3) If the brake booster is faulty, replace it with a
+new part.
+• LACK OF BOOST ACTION CHECK
+Turn the engine OFF, and set the value of the vacuum gauge to “0”. Then, check the fluid pressure
+when the brake pedal is depressed. The pressure
+must be greater than the specification listed.
+Brake pedal operation
+force
+N (kgf, lbf)
+Fluid pressure
+kPa (kgf/cm2, psi)
+
+147 (15, 33)
+
+294 (30, 66)
+
+545 (6, 79)
+
+1,564
+(16, 227)
+
+BR-31
+
+Brake pedal operation
+force
+N (kgf, lbf)
+Fluid pressure
+kPa (kgf/cm2, psi)
+
+147 (15, 33)
+
+294 (30, 66)
+
+6,400
+(65, 928)
+
+11,273
+(115, 1,635)
+

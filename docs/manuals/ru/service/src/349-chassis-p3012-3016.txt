@@ -1,0 +1,423 @@
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+VDC Sequence Control
+VEHICLE DYNAMICS CONTROL (VDC)
+
+4. VDC Sequence Control
+A: OPERATION
+1) While the VDC sequence control is performed, the operation of the hydraulic unit can be checked using
+the brake tester or pressure gauge after the hydraulic unit solenoid valve is operated.
+2) VDC sequence control can be started by Subaru Select Monitor.
+
+1. VDC SEQUENCE CONTROL WITH SUBARU SELECT MONITOR
+NOTE:
+In the event of any trouble, sequence control will not operate.
+1) Connect the Subaru Select Monitor to data link connector under the driver’s side instrument panel lower
+cover.
+2) Turn the ignition switch to ON.
+3) Run the “PC application for Subaru Select Monitor”.
+4) Set the Subaru Select Monitor to “Brake Control System” mode.
+5) When the “VDC Inspection Mode” is selected from the “Function Check Sequence” menu, the “VDC sequence control” will start.
+6) Press “OK” after “Press “OK”” is displayed.
+7) Operation points will be displayed on Subaru Select Monitor.
+
+VDC-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+VDC Sequence Control
+VEHICLE DYNAMICS CONTROL (VDC)
+
+2. CONDITIONS FOR VDC SEQUENCE CONTROL
+V max < 4 km/h (2.5 MPH)
+V max < 10 km/h (6 MPH)
+
+(1)
+
+(2)
+
+(3)
+
+OFF
+
+(22)
+
+(4)
+(37)
+(5)
+(6)
+(7)
+
+(20)
+
+ON (21)
+
+(24)
+
+(25)
+
+(24)
+
+(26)
+
+(23)
+
+(22)
+
+(23)
+
+(22)
+
+(23)
+
+(22)
+
+VDC
+
+(23)
+(22)
+
+(22)
+
+OFF
+OFF
+
+ON
+
+(8)
+
+(9)
+
+(10)
+(11)
+(12)
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+
+(29) (25) (30) (31)
+
+OFF
+(29) (25) (30) (31)
+
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+ON
+(27)
+
+(28)
+
+(32)
+(33)
+(34)
+(35)
+(36)
+VDC00607
+
+VDC-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+VDC Sequence Control
+VEHICLE DYNAMICS CONTROL (VDC)
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+
+All wheel speed
+Ignition key
+ABS warning light
+VDC warning light
+Stop light switch
+Valve relay
+VDC switching valve 1 FL
+VDC switching valve 1 FR
+VDC switching valve 2 FL
+VDC switching valve 2 FR
+FL decompression valve
+
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+
+FR compression valve
+RR decompression valve
+RR compression valve
+RL decompression valve
+RL compression valve
+Pump motor
+1.5 seconds
+Approx. 3 seconds
+Light OFF
+Light ON
+3.4 seconds
+
+(12)
+(13)
+
+FL compression valve
+FR decompression valve
+
+(25)
+(26)
+
+1 second
+1.6 seconds
+
+(27)
+(28)
+(29)
+(30)
+(31)
+(32)
+(33)
+(34)
+(35)
+(36)
+(37)
+
+Point A
+Reset
+0.8 seconds
+1.2 seconds
+0.4 seconds
+Master cylinder pressure
+FR wheel cylinder pressure
+FL wheel cylinder pressure
+RL wheel cylinder pressure
+RR wheel cylinder pressure
+Hill start assist warning light (MT
+vehicles only)
+
+NOTE:
+The control operation starts at point A.
+
+B: SPECIFICATION
+1. CONDITIONS FOR COMPLETION OF VDC SEQUENCE CONTROL
+When the following conditions develop, the VDC sequence control stops and VDC operation is returned to
+the normal control mode.
+• When the speed of at least one wheel reaches 10 km/h (6 MPH).
+• When the brake pedal is pressed during sequence control and the stop light switch is set to ON.
+• After completion of VDC sequence control.
+• When a malfunction is detected.
+
+VDC-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Yaw Rate and G Sensor
+VEHICLE DYNAMICS CONTROL (VDC)
+
+5. Yaw Rate and G Sensor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the console box. <Ref. to EI-49, Console Box.>
+3) Disconnect the connector from yaw rate & G
+sensor.
+4) Remove the nut and remove the yaw rate & G
+sensor.
+CAUTION:
+Do not drop or hit the yaw rate & G sensor.
+
+VDC00453
+
+B: INSTALLATION
+CAUTION:
+After completion of installation, set the following two positions.
+• Positioning to the center of steering angle
+sensor
+• Positioning the yaw rate & G sensors to zero
+The above procedure is required VDCCM&H/U
+to identify the vehicle position afterward. For
+the setting procedures of the 2 steps above, refer to “VDC Control Module and Hydraulic Control Unit (VDCCM&H/U)”. <Ref. to VDC-12,
+ADJUSTMENT, VDC Control Module and Hydraulic Control Unit (VDCCM&H/U).>
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+VDC-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Yaw Rate and G Sensor
+VEHICLE DYNAMICS CONTROL (VDC)
+
+C: INSPECTION
+1. YAW RATE & G SENSOR SIGNAL
+1
+
+2
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+CHECK YAW RATE & G SENSOR.
+Are the indicated values as fol- Go to step 2.
+1) Turn the ignition switch to OFF.
+lows when the vehicle is placed
+2) Connect the Subaru Select Monitor connec- horizontally? Lateral G sensor:
+tor to the data link connector.
+–1.5 — 1.5 m/s2, Yaw rate sensor:
+–4 — 4 deg/s
+3) Turn the ignition switch to ON.
+4) Set the Subaru Select Monitor to “Brake
+Control System” mode.
+5) Select {Current Data Display & Save}.
+6) Read the output of yaw rate & G sensor.
+CHECK VEHICLE.
+Is the vehicle an AT model?
+Go to step 5.
+Go to step 4.
+CHECK G SENSOR.
+Is the value 6.8 — 12.8 m/s2
+when the yaw rate & G sensor
+1) Remove the console box.
+2) Remove the yaw rate & G sensor from vehi- is inclined 90° to the forward?
+cle without disconnecting the connector.
+3) Read the display of Subaru Select Monitor.
+NOTE:
+When the yaw rate & G sensor is moved with its
+power supply on, DTC of yaw rate & G sensor
+may be recorded.
+CHECK G SENSOR.
+Is the value –6.8 — –12.8 m/s2 Go to step 5.
+when the yaw rate & G sensor
+Read the display of Subaru Select Monitor.
+is inclined 90° to the rearward?
+NOTE:
+When the yaw rate & G sensor is moved with its
+power supply on, DTC of yaw rate & G sensor
+may be recorded.
+Go to step 6.
+CHECK G SENSOR.
+Is the value 6.8 — 12.8 m/s2
+1) Remove the console box. (AT model only) when the yaw rate & G sensor
+2) Remove the yaw rate & G sensor from vehi- is inclined 90° to the right?
+cle without disconnecting the connector. (AT
+model only)
+3) Read the display of Subaru Select Monitor.
+NOTE:
+When the yaw rate & G sensor is moved with its
+power supply on, DTC of yaw rate & G sensor
+may be recorded.
+CHECK G SENSOR.
+Is the value –6.8 — –12.8 m/s2 Yaw rate & G senwhen the yaw rate & G sensor sors are normal.
+Read the display of Subaru Select Monitor.
+is inclined 90° to the left?
+NOTE:
+When the yaw rate & G sensor is moved with its
+power supply on, DTC of yaw rate & G sensor
+may be recorded.
+
+VDC-20
+
+No
+Repair the harness
+connector between
+yaw rate & G sensor and
+VDCCM&H/U. Or
+replace yaw rate &
+G sensor.
+
+Go to step 3.
+Repair the harness
+connector between
+yaw rate & G sensor and
+VDCCM&H/U. Or
+replace yaw rate &
+G sensor.
+
+Repair the harness
+connector between
+yaw rate & G sensor and
+VDCCM&H/U. Or
+replace yaw rate &
+G sensor.
+Repair the harness
+connector between
+yaw rate & G sensor and
+VDCCM&H/U. Or
+replace yaw rate &
+G sensor.
+
+Repair the harness
+connector between
+yaw rate & G sensor and
+VDCCM&H/U. Or
+replace yaw rate &
+G sensor.
+

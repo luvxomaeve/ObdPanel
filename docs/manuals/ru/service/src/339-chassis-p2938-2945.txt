@@ -1,0 +1,519 @@
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential Front Oil Seal
+DIFFERENTIALS
+
+5. Rear Differential Front Oil
+Seal
+
+8) Remove the heat shield cover.
+
+A: INSPECTION
+Check that there is no leakage from front oil seal
+portion. If there is any leakage replace the oil seal
+and inspect the propeller shaft.
+
+B: REPLACEMENT
+1) Shift the select lever or gear shift lever to neutral.
+2) Release the parking brake.
+3) Disconnect the ground cable from battery.
+4) Lift up the vehicle.
+5) Remove the drain plug and filler plug, and drain
+the gear oil.
+(A)
+
+AT-04522
+
+9) Remove the propeller shaft. <Ref. to DS-10, REMOVAL, Propeller Shaft.>
+10) Check the initial torque and write it down.
+11) Remove the self-locking nut while holding the
+companion flange with ST.
+ST 498427200
+FLANGE WRENCH
+ST
+
+(B)
+
+DI-00522
+
+(A) Filler plug
+(B) Drain plug
+
+DI-00194
+
+12) Extract the companion flange using ST.
+ST 399703600
+PULLER ASSY
+
+6) Install the drain plug.
+NOTE:
+Apply liquid gasket to the drain plug.
+
+ST
+
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or
+equivalent
+Tightening torque:
+49 N·m (5.0 kgf-m, 36.1 ft-lb)
+7) Remove the rear exhaust pipe and muffler.
+• Non-turbo model
+<Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust
+Pipe.> <Ref. to EX(H4DO)-16, REMOVAL, Muffler.>
+• Turbo model
+<Ref. to EX(H4DOTC)-12, REMOVAL, Rear Exhaust Pipe.> <Ref. to EX(H4DOTC)-14, REMOVAL, Muffler.>
+
+DI-00196
+
+13) Remove the oil seal using ST or screwdriver.
+ST 398527700
+PULLER ASSY
+
+ST
+
+DI-00197
+
+DI-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential Front Oil Seal
+DIFFERENTIALS
+
+14) Using the ST, install the oil seal.
+NOTE:
+• Use a new oil seal.
+• Apply differential gear oil to the oil seal lips.
+ST 498447120
+INSTALLER
+
+ST
+
+DI-00292
+
+15) Install the companion flange.
+NOTE:
+Use a plastic hammer to install companion flange.
+16) Tighten the self-locking nut to the specified
+torque so that the initial torque of the companion
+flange is the same value as that before replacing
+the oil seal.
+NOTE:
+• Use a new self-locking nut.
+• Before installing the self-locking nut, apply seal
+material to self-locking nut threads.
+Seal material:
+THREE BOND 1324 (Part No. 004403042) or
+equivalent
+Tightening torque:
+167 — 196 N·m (17.0 — 20.0 kgf-m, 123.2 —
+144.6 ft-lb)
+ST 498427200
+FLANGE WRENCH
+ST
+
+DI-00199
+
+17) Hereafter, reassemble in the reverse order of
+disassembly.
+18) After installing, fill the differential carrier with
+gear oil up to the bottom of the filler plug hole. <Ref.
+to DI-16, REPLACEMENT, Differential Gear Oil.>
+
+DI-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential Side Oil Seal
+DIFFERENTIALS
+
+6. Rear Differential Side Oil Seal
+A: INSPECTION
+Inspect for oil leakage from the side oil seal. If there
+is oil leakage, replace the oil seal.
+
+B: REPLACEMENT
+1) Remove the rear differential. <Ref. to DI-18, REMOVAL, Rear Differential.>
+2) Remove the rear differential side oil seal using a
+ST or screwdriver wrapped with vinyl tape to prevent the side retainer from scratching.
+ST 398527700
+PULLER ASSY
+ST
+
+DI-00208
+
+3) Using the ST, install the oil seal to the side retainer.
+NOTE:
+• Use a new oil seal.
+• Apply differential gear oil to the oil seal lips.
+ST 398437700
+DRIFT
+ST
+
+DI-00209
+
+4) Install the rear differential. <Ref. to DI-20, INSTALLATION, Rear Differential.>
+
+DI-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential Front Member
+DIFFERENTIALS
+
+7. Rear Differential Front Member
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Lift up the vehicle.
+3) Support the rear differential using transmission
+jack, and then remove the rear differential front
+member.
+
+(A)
+
+DI-00293
+
+(A) Rear differential front member
+
+B: INSTALLATION
+Install the rear differential front member with a new
+self-locking nut.
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 110 N·m (11.2 kgf-m, 81.1 ft-lb)
+
+T2
+
+T1
+DI-00294
+
+C: INSPECTION
+1) Check the rear differential front member for
+damage, bend and corrosion. If damage, bend or
+corrosion is excessive, replace the rear differential
+front member.
+2) Check the bushings of rear differential member
+for cracking, hardening and damage. If cracking,
+hardening or damage is excessive, replace rear differential front member.
+
+DI-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential Mount Bushing
+DIFFERENTIALS
+
+8. Rear Differential Mount Bushing
+A: INSPECTION
+Check the rear differential mount bushing for
+cracks, hardening or damage. If cracking, hardening or damage is excessive, replace rear differential mount bushing.
+
+4) Set ST1, ST2, ST3, ST4 and ST5 as shown in
+the figure.
+ST1 41399FG091 SPECIAL TOOL SHAFT
+ST2 41399FG070 SPECIAL TOOL NUT
+ST3 41399FG050 SPECIAL TOOL SLEEVE
+ST4 41399FG080 SPECIAL TOOL BEARING
+ST5 41399FG010 SPECIAL TOOL A
+ST2
+
+ST3
+
+ST4
+
+ST5
+
+ST1
+
+B: REPLACEMENT
+CAUTION:
+If there was so much rust in the rear differential
+mount bushing, remove the rust before starting
+work.
+1) Remove the rear differential. <Ref. to DI-18, REMOVAL, Rear Differential.>
+2) Fit the ST to the periphery of the sub frame cylinder, and make sure that the ST does not contact
+with welded spots or spatters.
+ST 41399FG010 SPECIAL TOOL A
+(A)
+
+ST
+
+(A)
+DI-00656
+
+(A) 5 mm (0.2 in) or less
+
+5) Fit and hold the ST1 and ST2 to the rear differential mount bushing from the rear side of vehicle.
+ST1 41399FG031 SPECIAL TOOL C
+ST2 41399FG061 SPECIAL TOOL RING
+ST1
+(A)
+
+DI-00655
+
+ST2
+
+(A) Welded spot
+
+3) If the ST contacts with welded spots or spatters,
+remove the excessive welds or spatters with sander or the equivalent so that the ST contacts the cylinder peripheral part.
+CAUTION:
+Performing the operation with the ST contacting with welded spots or spatters may break the
+ST. Be sure to remove excessive welds or spatters before the operation.
+
+DI-42
+
+DI-00657
+
+(A) Front side of vehicle
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential Mount Bushing
+DIFFERENTIALS
+
+6) Insert the ST set in the step 4) through the rear
+differential mount bushing hole from the front side
+of vehicle, and screw in the ST1 by hand till the
+front end of ST1 comes out slightly from the rear
+end of ST2.
+ST1 41399FG091 SPECIAL TOOL SHAFT
+ST2 41399FG061 SPECIAL TOOL RING
+ST2
+ST1
+
+8) Hold the ST1 with a tool to prevent it from rotating, and screw in the ST2 to remove the rear differential mount bushing.
+CAUTION:
+• Rotation of ST1 will damage the screw at the
+rear end of rear differential mount bushing.
+Never rotate the ST1.
+• If the ST starts to tilt while removing the rear
+differential mount bushing, stop the work and
+set the ST again.
+ST1 41399FG091 SPECIAL TOOL SHAFT
+ST2 41399FG070 SPECIAL TOOL NUT
+ST2
+
+ST1
+
+ST2
+
+ST1
+
+DI-00660
+
+9) Set ST1, ST2, ST3, ST4, ST5 and rear differential mount bushing as shown in the figure.
+
+DI-00708
+
+7) Hold the ST1 to prevent it from rotating, and
+screw in the ST3 by hand till there is no loose fit on
+the ST2.
+
+NOTE:
+• Set the ST2 nut near to the end of ST1 screw.
+• Hold the rear differential mount bushing with the
+marked side facing toward the rear of the vehicle,
+and set the rear differential mount bushing to the
+ST so that the arrow mark faces upward.
+
+CAUTION:
+When setting the ST to the vehicle, always
+make sure that the ST2 fits the periphery of the
+sub frame cylinder and is not tilted.
+ST1 41399FG091 SPECIAL TOOL SHAFT
+ST2 41399FG010 SPECIAL TOOL A
+ST3 41399FG070 SPECIAL TOOL NUT
+ST2
+ST1
+
+ST3
+DI-00659
+
+DI-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential Mount Bushing
+DIFFERENTIALS
+
+• Mark the bottom end of rear differential mount
+bushing to identify the installing direction.
+ST1 41399FG091 SPECIAL TOOL SHAFT
+ST2 41399FG070 SPECIAL TOOL NUT
+ST3 41399FG050 SPECIAL TOOL SLEEVE
+ST4 41399FG080 SPECIAL TOOL BEARING
+ST5 41399FG020 SPECIAL TOOL B
+ST1
+
+ST3
+
+10) Attach ST1 to the ST2, and fit and hold the STs
+as a unit to the sub frame from the rear side of vehicle.
+ST1 41399FG061 SPECIAL TOOL RING
+ST2 41399FG041 SPECIAL TOOL D
+
+ST1
+
+ST5
+
+Z
+
+ST2
+
+ST2
+
+ST4
+
+(A)
+
+(D)
+
+ST2
+
+(B)
+UP
+
+ST1
+(C)
+DI-00662
+Z
+DI-00661
+
+(A)
+(B)
+(C)
+(D)
+
+8 mm (0.31 in) or more
+Arrow mark
+Mark
+Marked position
+
+DI-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential Mount Bushing
+DIFFERENTIALS
+
+11) Insert the ST and rear differential mount bushing set in the step 9) through the sub frame from the
+front side of vehicle, and screw in the ST1 by hand
+till the front end of ST1 comes out slightly from the
+rear end of ST2.
+CAUTION:
+Set the rear differential mount bushing with its
+mark facing the bottom end direction.
+ST1 41399FG091 SPECIAL TOOL SHAFT
+ST2 41399FG061 SPECIAL TOOL RING
+
+13) Screw in the ST2 while holding the ST1 with a
+tool to prevent it from rotating, and press-fit the rear
+differential mount bushing to the front end of sub
+frame cylinder.
+ST1 41399FG091 SPECIAL TOOL SHAFT
+ST2 41399FG070 SPECIAL TOOL NUT
+ST2
+
+ST1
+
+ST1
+DI-00665
+
+14) Make sure that the rear differential mount bushing is inserted to the front end of sub frame cylinder.
+
+(A)
+(A)
+
+ST1
+
+ST2
+DI-00666
+
+(A) Front side of vehicle
+DI-00709
+
+15) Install the rear differential. <Ref. to DI-20, INSTALLATION, Rear Differential.>
+
+(A) Mark
+
+12) Hold the ST1 to prevent it from rotating, and
+screw in the ST2 by hand till there is no loose fit on
+the ST and the rear differential mount bushing.
+CAUTION:
+Make sure that the ST and rear differential
+mount bushing are not tilted.
+ST1 41399FG091 SPECIAL TOOL SHAFT
+ST2 41399FG070 SPECIAL TOOL NUT
+ST2
+
+ST1
+
+DI-00664
+
+DI-45
+

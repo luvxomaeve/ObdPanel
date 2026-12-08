@@ -1,0 +1,552 @@
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Subaru Select Monitor Communication
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+14.Diagnostic Procedure for Subaru Select Monitor Communication
+A: COMMUNICATION FOR INITIALIZING IMPOSSIBLE
+DIAGNOSIS:
+Defective harness connector
+TROUBLE SYMPTOM:
+Subaru Select Monitor communication failure
+WIRING DIAGRAM:
+B442
+
+B440
+
+B436
+BATTERY
+
+1 2 3 4 5
+
+MAIN SBF
+
+B11
+
+M/B No.13
+
+B135 ECM
+
+3 4
+
+2
+
+8
+
+6 7
+
+11 12
+14 15
+13
+16
+17 18
+19 20
+9 10
+
+E
+
+B40
+
+14
+
+M/B No.12
+
+SBF-6
+
+1
+5
+
+IGNITION
+SWITCH
+
+1 2 3 4 5 6 7 8
+
+2
+
+9 10 11 12 13 14 15 16
+B442
+
+16
+
+B436
+
+2
+3
+
+F/B No. 12
+
+MULTI
+JOINT
+CONNECTOR
+
+7
+
+DATA LINK
+CONNECTOR
+
+5
+
+B440
+
+B40
+
+4
+
+B135
+
+B54
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+28 29 30 31
+32 33
+34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+C4
+
+8
+
+1
+
+2
+
+27
+
+26
+
+25
+
+A: B134
+
+A: B134
+ECM
+
+C: B136
+C: B136
+
+A6
+
+B11
+
+B21
+
+B21
+
+*
+
+36
+
+21
+
+20
+
+TCM
+
+20
+
+22
+19
+
+23
+
+B54
+
+E2
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+E2
+
+T4
+
+E
+
+B21
+
+E
+
+E
+
+E
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+CONTROL VALVE BODY
+NON-TURBO MODEL : 34
+* : TURBO
+MODEL : 40
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+AT-06222
+
+1
+
+Step
+CHECK INSTALLATION OF TCM CONNECTOR.
+Turn the ignition switch to OFF.
+
+Check
+Yes
+Is TCM connector connected to Go to step 2.
+TCM?
+
+4AT(diag)-28
+
+No
+Connect the TCM
+connector to TCM.
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Subaru Select Monitor Communication
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+6
+
+7
+
+8
+
+Step
+Check
+CHECK SUBARU SELECT MONITOR POW- Is the voltage 10 V or more?
+ER SUPPLY CIRCUIT.
+Measure the voltage between data link connector and chassis ground.
+Connector & terminal
+(B40) No. 16 (+) — Chassis ground (–):
+
+Yes
+Go to step 3.
+
+No
+Repair harness
+connector between
+the battery and
+data link connector, and poor contact of the
+connector.
+Repair the open
+circuit of harness
+between data link
+connector and
+ECM.
+
+CHECK SUBARU SELECT MONITOR
+Is the resistance less than 1 Ω? Go to step 4.
+GROUND CIRCUIT.
+1) Disconnect the connector from ECM.
+2) Measure the resistance of harness between
+data link connector and ECM.
+Connector & terminal
+(B40) No. 4 — Chassis ground:
+(B40) No. 5 — (B136) No. 6:
+CHECK SUBARU SELECT MONITOR
+Is the resistance 1 MΩ or
+Go to step 5.
+Repair the short
+more?
+circuit of harness
+GROUND CIRCUIT.
+between data link
+Measure the resistance of harness between
+data link connector and chassis ground.
+connector and
+Connector & terminal
+ground terminals.
+(B40) No. 16 — Chassis ground:
+CHECK ENGINE GROUND CIRCUIT.
+Is the engine ground circuit nor- Go to step 6.
+Repair ground cirCheck the engine ground circuit.
+mal?
+cuit of ECM.
+CHECK COMMUNICATION OF SUBARU SE- Is the name of system disGo to step 11.
+Go to step 7.
+played on Subaru Select MoniLECT MONITOR.
+1) Turn the ignition switch to ON.
+tor?
+2) Check communication with the transmission.
+CHECK COMMUNICATION OF SUBARU SE- Is the name of system disGo to step 9.
+Go to step 8.
+LECT MONITOR.
+played on Subaru Select Moni1) Turn the ignition switch to OFF.
+tor?
+2) Disconnect the TCM connector.
+3) Turn the ignition switch to ON.
+4) Check communication with the engine system.
+CHECK OUTPUT SIGNAL OF TCM.
+Check each control Go to step 9.
+Is the name of system dis1) Turn the ignition switch to OFF.
+played on Subaru Select Moni- module.
+2) Connect the connector to TCM.
+tor?
+3) From the data link connector (B40) No. 7,
+disconnect the connectors of control modules
+other than the TCM and ECM.
+CAUTION:
+When disconnecting the connector from airbag control module, always follow the precautions on AB section. <Ref. to AB-5,
+CAUTION, General Description.>
+4) Turn the ignition switch to ON.
+5) Check communication with the transmission
+system.
+
+4AT(diag)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Subaru Select Monitor Communication
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+Check
+Yes
+No
+Step
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 10.
+Check harness
+EACH CONTROL MODULE AND DATA LINK more?
+and connector
+CONNECTOR.
+between each con1) Turn the ignition switch to OFF.
+trol module and
+2) Disconnect the connectors of all control
+data link connecmodules connected to the data link connector
+tor.
+(B40) No. 7.
+3) Measure the resistance between data link
+connector and chassis ground.
+Connector & terminal
+(B40) No. 7 — Chassis ground:
+CHECK OUTPUT SIGNAL OF TCM.
+Is the voltage 1 V or more?
+Check harness
+Go to step 11.
+1) Turn the ignition switch to ON.
+and connector
+2) Measure the voltage between data link conbetween each connector and chassis ground.
+trol module and
+Connector & terminal
+data link connec(B40) No. 7 (+) — Chassis ground (–):
+tor.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 12.
+Check the harness
+TCM AND DATA LINK CONNECTOR.
+and connector
+Measure the resistance between TCM connecbetween TCM and
+tor and data link connector.
+data link connecConnector & terminal
+tor.
+(B40) No. 7 — (B54) No. 8:
+Go to step 13.
+Connect the bulkCHECK INSTALLATION OF TRANSMISSION Is the transmission harness
+HARNESS CONNECTOR.
+connector connected to bulkhead harness conhead harness connector?
+nector to
+transmission harness connector.
+CHECK POOR CONTACT OF CONNECIs there poor contact of control Repair the poor
+Go to step 14.
+TORS.
+module power supply and data contact.
+link connector?
+CHECK TCM POWER SUPPLY.
+Is the voltage 10 — 13 V?
+Go to step 16.
+Go to step 15.
+1) Disconnect the connector from TCM.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between TCM connector and chassis ground.
+Connector & terminal
+(B54) No. 25 (+) — Chassis ground (–):
+(B54) No. 26 (+) — Chassis ground (–):
+(B54) No. 27 (+) — Chassis ground (–):
+CHECK M/B FUSE (NO. 12).
+Is the fuse (No. 12) blown out? Replace the fuse. If Repair the open
+1) Turn the ignition switch to OFF.
+the replaced fuse circuit of harness
+2) Remove the fuse (No. 12).
+has blown out eas- between fuse and
+ily, repair short cir- TCM, or fuse and
+cuit of harness
+battery, and poor
+between fuse and contact of the conTCM.
+nector.
+CHECK IGNITION POWER SUPPLY CIRGo to step 17.
+Is the voltage 10 — 13 V?
+Go to step 18.
+CUIT.
+1) Turn the ignition switch to ON.
+2) Measure the ignition power supply voltage
+between TCM connector and chassis ground.
+Connector & terminal
+(B54) No. 1 (+) — Chassis ground (–):
+(B54) No. 2 (+) — Chassis ground (–):
+
+4AT(diag)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Subaru Select Monitor Communication
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+17
+
+18
+
+19
+
+20
+
+Step
+CHECK F/B FUSE (NO. 12).
+Remove the fuse (No. 12).
+
+Check
+Yes
+No
+Is the fuse (No. 12) blown out? Replace the fuse. If Repair the open
+the replaced fuse circuit of harness
+has blown out eas- between fuse and
+ily, repair short cir- TCM, or fuse and
+cuit of harness
+battery, and poor
+between fuse and contact of the conTCM.
+nector.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 19.
+Repair the open
+TCM AND TRANSMISSION.
+circuit of harness
+1) Turn the ignition switch to OFF.
+between TCM and
+2) Disconnect the connectors from TCM and
+transmission hartransmission.
+ness connector,
+3) Measure the resistance of harness between
+and poor contact of
+TCM and transmission connector.
+connector.
+Connector & terminal
+(B54) No. 20 — (B11) No. 20:
+(B54) No. 21 — (B11) No. 20:
+(B54) No. 22 — (B11) No. 19:
+(B54) No. 23 — (B11) No. 19:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 20.
+Repair the open
+TRANSMISSION AND TRANSMISSION
+circuit of the harGROUND.
+ness between
+Measure the resistance of the harness between
+transmission and
+transmission and transmission ground.
+transmission
+Connector & terminal
+ground.
+(T4) No. 19 — Transmission ground:
+(T4) No. 20 — Transmission ground:
+Repair the connec- Replace the TCM.
+CHECK POOR CONTACT OF CONNECIs there poor contact of TCM
+<Ref. to 4AT-66,
+TORS.
+power supply, ground and data tor.
+Transmission Conlink connector?
+trol Module
+(TCM).>
+
+4AT(diag)-31
+

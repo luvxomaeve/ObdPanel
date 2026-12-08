@@ -1,0 +1,434 @@
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Hose and Pipe
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+19.Hose and Pipe
+A: REMOVAL
+CAUTION:
+• When disconnecting hoses, do not apply excessive force.
+• Seal the disconnected hose with a plug or vinyl tape to prevent foreign matter from entering.
+1) Disconnect the ground cable from battery.
+2) Using the refrigerant recovery system, drain the
+refrigerant. <Ref. to AC-23, PROCEDURE, Refrigerant Recovery Procedure.>
+3) Remove the bolts and detach the hoses and
+pipes.
+
+B: INSTALLATION
+CAUTION:
+• Replace the O-rings with new parts.
+• When connecting hoses, do not apply an excessive force to them. After installing, check
+that no torsion or excessive tension applied to
+the hoses.
+1) Install each part in the reverse order of removal.
+2) Charge refrigerant. <Ref. to AC-24, PROCEDURE, Refrigerant Charging Procedure.>
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to AC-10, AIR CONDITIONING
+UNIT, COMPONENT, General Description.>
+
+C: INSPECTION
+Check the hoses for cracks, damage and expansion, and then replace it with a new part if defective.
+
+AC-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Relay and Fuse
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+20.Relay and Fuse
+
+2. RELAY
+1) Connect terminal No. 4 to the battery positive
+terminal and the terminal No. 3 to the battery negative terminal, and check the resistance value between the relay terminals.
+
+A: LOCATION
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+(E)
+
+(4)
+
+(1)
+
+(A)
+
+LI-00001
+(B)
+(3)
+
+(D)
+(C)
+(1)
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(2)
+
+AC-01570
+
+(4)
+
+SL-01317
+
+(1) Joint box
+(2) Main fuse box
+Main fan relay 1
+Main fan relay 2
+Sub fan relay
+A/C relay
+A/C Fuse
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Continuity
+Yes
+No
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+
+2) Replace the relay if the inspection result is not
+within the standard value.
+
+B: INSPECTION
+1. FUSE
+1) Remove and visually inspect the fuses.
+2) Replace any fuse if the fuse is blown out.
+
+AC-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pressure Switch (Triple Pressure Switch)
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+21.Pressure Switch (Triple Pressure Switch)
+A: INSPECTION
+1) Connect the manifold gauge to the service valve on the high-pressure side.
+2) Disconnect the pressure switch connector.
+3) Start the air conditioner, and check the operating pressure of switch by turning the compressor (magnet
+clutch) to ON/OFF. Operation of each switch is as follows.
+(1)
+
+(10)
+
+(5)
+
+(4)
+
+(11)
+(10)
+
+(6)
+
+(7)
+(2)
+(11)
+(10)
+
+(9)
+(3)
+
+(8)
+(11)
+(12)
+(13)
+
+(13)
+(15)
+
+(14)
+
+AC-02346
+
+(1)
+
+High pressure switch
+
+(6)
+
+(2)
+
+Middle pressure switch
+
+(7)
+
+(3)
+
+Low pressure switch
+
+(8)
+
+(4)
+
+2,350±200 kPa
+(24.00±2.04 kg/cm2, 340.7±29.0 psi)
+2,940±200 kPa
+(29.98±2.04 kg/cm2, 426.3±29.0 psi)
+
+(9)
+
+(5)
+
+(10)
+
+(11)
+1,770±100 kPa
+(18.05±1.02 kg/cm2, 256.65±14.5 psi)
+1,470±120 kPa
+(12)
+(14.99±1.22 kg/cm2, 213.15±17.4
+psi)
+
+Operative range of compressor
+
+(13)
+
+Inoperative range of compressor
+
+(14)
+
+Low pressure
+
+(15)
+
+High pressure
+
+206±30 kPa
+(2.10±0.31 kg/cm2, 29.9±4.3 psi)
+177±25 kPa
+(1.80±0.25 kg/cm2, 25.7±3.6 psi)
+ON
+
+OFF
+
+NOTE:
+• High pressure switch turns the compressor (magnet clutch) to OFF when the refrigerant pressure becomes extremely high to prevent the evaporator, air conditioner piping and expansion valve from getting
+damaged or frozen, etc.
+• Middle pressure switch effectively controls the radiator fan output by judging high load/low load in normal
+range.
+• The low pressure switch detects a refrigerant shortage and deactivates the compressor (magnet clutch) if
+the refrigerant pressure is abnormally low. (Because any further compressor operation in such a state may
+lead to compressor seizure)
+
+AC-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ambient Sensor (Auto A/C Model)
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+22.Ambient Sensor (Auto A/C Model)
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Disconnect the ambient sensor connector.
+3) Remove the ambient sensor from the radiator lower panel.
+
+AC-01749
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+AC-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ambient Sensor (Auto A/C Model)
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+C: INSPECTION
+UNIT INSPECTION
+Preparation tool: Circuit tester
+1) Visually check the ambient sensor for dirt or damage, and clean or replace as necessary.
+2) Check the resistance between ambient sensor terminals.
+CAUTION:
+During inspection, be careful not to touch the sensor end in order to avoid misjudgment due to body
+temperature.
+: STANDARD (MAX TOLERANCE)
+: STANDARD (MIN TOLERANCE)
+6.50
+6.00
+5.50
+
+2 1
+
+RESISTANCE VALUE
+
+5.00
+4.50
+4.00
+3.50
+3.00
+2.50
+2.00
+1.50
+1.00
+0.50
+0(32)
+
+10
+(50)
+
+20
+(68)
+
+30
+(86)
+
+40
+(104)
+
+50
+60
+(122)
+(140)
+
+TEMPERATURE
+
+Terminal No.
+
+1—2
+
+Inspection conditions
+10°C
+15°C
+20°C
+25°C
+30°C
+35°C
+40°C
+45°C
+50°C
+55°C
+60°C
+
+AC-02727
+
+Standard
+5.82 — 6.18 kΩ
+4.58 — 4.87 kΩ
+3.64 — 3.86 kΩ
+2.91 — 3.09 kΩ
+2.35 — 2.49 kΩ
+1.9 — 2.02 kΩ
+1.56 — 1.65 kΩ
+1.28 — 1.36 kΩ
+1.06 — 1.12 kΩ
+0.88 — 0.93 kΩ
+0.74 — 0.78 kΩ
+
+3) Replace the ambient sensor if the inspection result is not within the standard value.
+
+AC-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Sunload Sensor (Auto A/C Model)
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+23.Sunload Sensor (Auto A/C
+Model)
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the audio. (model with audio) <Ref. to
+ET-9, REMOVAL, Audio.>
+3) Remove the navigation unit. (model with navigation) <Ref. to ET-17, PROCEDURE, Navigation
+Body.>
+4) Push out the sunload sensor from the back side
+of the instrument panel.
+
+AC-01872
+
+5) Disconnect the harness connector and remove
+the sunload sensor.
+CAUTION:
+Be careful not to damage the interior trims
+when removing the sensor.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+Refer to “Sunload Sensor” of “HVAC SYSTEM
+(AUTO A/C) (DIAGNOSTICS)” section. <Ref. to
+AC(diag)-40, SUNLOAD SENSOR, Diagnostic
+Procedure for Sensors.>
+
+AC-52
+

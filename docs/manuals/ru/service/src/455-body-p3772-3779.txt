@@ -1,0 +1,863 @@
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+INSTRUMENTATION/DRIVER INFO
+
+1. General Description
+A: SPECIFICATION
+Model with normal meter
+• Combination meter
+Meter, display
+Speedometer
+Tachometer
+Fuel gauge
+ABS warning light
+AT oil temperature warning light (AT model)
+Seat belt warning light
+Door open warning light
+Tire pressure warning light (U.S. model)
+AWD warning light (AT model)
+Hill start assist warning light (MT model)
+Engine coolant temperature indicator light
+VDC warning light/VDC operation indicator light
+VDC OFF indicator light
+HI-beam indicator light
+CRUISE indicator light
+CRUISE SET indicator light
+Front fog light indicator light
+SPORT indicator light (AT model)
+Light illumination indicator light
+Malfunction indicator light
+Meter illumination back light
+
+Operation
+method, display
+method
+
+Drive control
+
+When checking the
+indicator needle operation/needle reading
+operation
+
+Stepping motor
+type
+
+Combination meter
+
+—
+
+On/Off
+
+Combination meter
+
+LED
+Light ON
+
+LCD back light
+Engine coolant temperature warning light (red)
+Engine coolant temperature indicator light (blue)
+
+Light ON
+On (red)/Off
+Off/On (blue)
+On/Off
+(Turns on near E)
+
+Fuel level warning light
+Oil pressure warning light
+Airbag warning light
+Charge warning light
+Turn signal indicator light
+Security/immobilizer indicator light
+
+Oil pressure switch
+Airbag CM
+Generator
+Turn signal and hazard unit
+Body integrated unit
+
+Turns on or off
+according to module
+control
+
+Parking brake/brake fluid level warning light
+
+Combination meter/brake
+fluid level switch
+
+On/Turns on or off
+according to module
+control
+
+Combination meter
+
+—
+
+Odo/Trip indicator
+Shift indicator (AT model)
+AT select lever position indicator (AT model)
+
+LCD
+
+IDI-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+INSTRUMENTATION/DRIVER INFO
+
+• Clock
+Display
+Average fuel economy, Ambient air temperature, Current time,
+Malfunction warning display
+Passenger’s airbag indicator light (U.S. model)
+Passenger’s airbag ON indicator
+Passenger’s airbag OFF indicator
+Passenger’ seat belt warning light
+
+Display method
+VFD
+
+LED
+
+Model with luminescent meter
+• Combination meter
+Meter, display
+Speedometer
+Tachometer
+Engine coolant temperature gauge
+ECO gauge
+ABS warning light
+ATF temperature warning light
+Seat belt warning light
+Door open warning light
+Tire pressure warning light (U.S. model)
+AWD warning light
+VDC warning light/VDC operation indicator light
+VDC OFF indicator light
+HI-beam indicator light
+Front fog light indicator light
+Light illumination indicator light
+Fuel level warning light
+Malfunction indicator light (except for C6 model)
+Meter illumination back light
+LCD back light
+Malfunction indicator light (C6 model)
+
+Operation method,
+display method
+
+Drive control
+
+When checking the
+indicator needle
+operation/needle
+reading operation
+
+Stepping motor type
+
+Combination meter
+
+—
+
+On/Off
+Combination meter
+
+LED
+Light ON
+Light ON
+ECM
+
+Oil pressure warning light
+Airbag warning light
+Charge warning light
+Turn signal indicator light
+Security/immobilizer indicator light
+
+Oil pressure switch
+Airbag CM
+Generator
+Turn signal and hazard unit
+Body integrated unit
+
+Parking brake/brake fluid level warning light
+
+Combination meter/brake
+fluid level switch
+
+On/Turns on or off
+according to module
+control
+
+Combination meter
+
+—
+
+Odo indicator
+Trip indicator
+Shift indicator
+AT select lever position indicator
+Fuel gauge
+CRUISE indicator
+CRUISE SET indicator
+SPORT indicator
+
+LCD
+
+IDI-3
+
+Turns on or off
+according to module
+control
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+INSTRUMENTATION/DRIVER INFO
+
+• Clock
+Display
+Average fuel economy, Ambient air temperature, Current time,
+Malfunction warning display
+Passenger’s airbag indicator light (U.S. model)
+Passenger’s airbag ON indicator
+Passenger’s airbag OFF indicator
+Passenger’ seat belt warning light
+
+Display method
+VFD
+
+LED
+
+B: CAUTION
+• Before disassembling or reassembling parts, always disconnect the battery ground cable from battery.
+When replacing the audio, control module and other parts provided with memory functions, record the memory contents before disconnecting the battery ground cable. Otherwise, the memory is cleared.
+• Reassemble the parts in the reverse order of disassembly procedure unless otherwise indicated.
+• Use gloves to avoid damage and getting fingerprints on the glass surface and meter surfaces.
+• Do not apply an excessive force on the printed circuit.
+• Do not drop or otherwise apply impact.
+• Connect the connectors securely during reassembly.
+• After reassembly, make sure that the functional parts operate normally.
+• When the combination meter has been replaced, be sure to perform the registration of immobilizer.
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance and voltage.
+
+IDI-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+2. Combination Meter System
+A: WIRING DIAGRAM
+Refer to “Combination Meter System” in the wiring diagram. <Ref. to WI-159, WIRING DIAGRAM, Combination Meter System.>
+
+B: INSPECTION
+1. SELF-DIAGNOSIS
+The self-diagnosis (checking of each meter, warning light, indicator light, illumination, LCD) of combination
+meter can be performed in the following procedure.
+CAUTION:
+Perform the steps described in 2) through 4) within 10 seconds.
+1) Within 3 seconds after turning the ignition switch to ON, set the lighting switch to tail light or headlight position.
+2) Press the odo/trip meter knob three times.
+3) Turn the lighting switch to OFF, and press the odo/trip meter knob three times.
+4) Set the lighting switch to tail light or headlight position again, and press the odo/trip meter knob three
+times.
+NOTE:
+• When pressing the odo/trip meter knob four times, the display changes to DTC display mode. <Ref. to IDI16, DTC DISPLAY MODE, INSPECTION, Combination Meter System.>
+• Warning light, indicator light, and LCD display checks are performed when self-diagnosis is performed. After this, every time the odo/trip meter knob is pressed, the buzzer will sound for 0.5 seconds, and operation
+checks for meter operation, meter readings, and the LCD are performed in this order. Turn the ignition switch
+to OFF to cancel the self-diagnosis function.
+• The self-diagnosis function is not canceled if the engine is started during diagnosis. However, the self-diagnosis function is canceled automatically for safety when you start to drive the vehicle.
+5) Go to “Check meter indicator operation”.
+Check meter operation, warning light, indicator light, and LCD.
+NOTE:
+• “dIAGS.1” (model with normal meter) or “_S_1” (model with luminescent meter) is displayed on the LCD
+for one second. After that, the meter indicator operation check mode is initiated.
+• Each of the meter indicator operation display and LCD display switches every 6 seconds.
+Meter indicator
+
+LCD display, illumination
+
+Warning light,
+indicator light
+
+MIN indication
+↓
+MAX indication
+MAX indication
+↓
+MIN indication
+
+ILL1 (Min. brightness)
+↓*4
+ILL6 (Max. brightness)
+ILL6 (Max. brightness)
+↓*4
+ILL1 (Min. brightness)
+
+*1, *2, *3
+
+*1
+
+: Warning lights and indicator lights controlled by the meter drive circuit are illuminated. <Ref. to IDI-2,
+SPECIFICATION, General Description.>
+*2: Warning lights and indicator lights controlled by other module are turned on/off according to the module
+control. <Ref. to IDI-2, SPECIFICATION, General Description.>
+*3
+: Engine coolant temperature warning light illuminates in red. (models with normal meters)
+*4: Display for one second for each level
+6) Press the odo/trip meter knob once.
+
+IDI-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+7) Go to “Meter Indicator Needle Indication Check”.
+Check meter operation, warning light, indicator light, and LCD.
+NOTE:
+• Meter indicator switches every 1.5 seconds for each indication.
+• ILL indication illuminates at the same brightness as when entering “Meter Indicator Needle Indication
+Check”.
+• During operation, “dIAGS.2” (model with normal meter) or “_S_2” (model with luminescent meter) is displayed on the LCD.
+Model with normal meter
+Speedometer
+(km/h)
+
+Tachometer
+(rpm)
+
+Fuel gauge
+
+0
+0
+40
+100
+40
+0
+
+0
+0
+1000
+4000
+1000
+0
+
+Lowest point
+E
+1/2
+F
+1/2
+E
+
+Fuel level warning
+light
+Light ON
+Light ON
+Light OFF
+Light OFF
+Light OFF
+Light ON
+
+Warning light,
+indicator light
+
+*1, *2, *3
+
+Model with luminescent meter
+Speedometer
+(km/h)
+
+Tachometer
+(rpm)
+
+Engine coolant temperature gauge
+
+0
+0
+40
+
+0
+0
+1000
+
+100
+40
+
+4000
+1000
+
+0
+
+0
+
+Lowest point
+C
+Starting point of the
+red line
+H
+Starting point of the
+red line
+C
+
+ECO gauge
+
+Warning light,
+indicator light
+
+Lowest point
+–Max
+0
++Max
+0
+
+*1, *2
+
+–Max
+
+*1: Warning lights and indicator lights controlled by the meter drive circuit turn off. <Ref. to IDI-2, SPECIFI-
+
+CATION, General Description.>
+*2: Warning lights and indicator lights controlled by other module are turned on/off according to the module
+control. <Ref. to IDI-2, SPECIFICATION, General Description.>
+*3
+: Engine coolant temperature indicator light illuminates in blue. (models with normal meters)
+8) Press the odo/trip meter knob once.
+9) Go to “Check LCD display”.
+Check the LCD.
+NOTE:
+• “dIAGS.3” (model with normal meter) or “_S_3” (model with luminescent meter) is displayed on the LCD
+for one second. After that, the LCD display check mode is initiated.
+• LCD display switches every 1 second.
+• Warning lights and indicator lights controlled by the meter drive circuit turn off. <Ref. to IDI-2, SPECIFICATION, General Description.>
+• Warning lights and indicator lights controlled by other module are turned on/off according to the module
+control. <Ref. to IDI-2, SPECIFICATION, General Description.>
+• The meter indication remains at the same level as “Meter Indicator Needle Indication Check”.
+• ILL indication illuminates at ILL6 level (max. brightness).
+• After No. 13 is displayed in the illumination order, display is repeated from No. 1 again. (models with normal meters)
+• After No. 14 is displayed in the illumination order, display is repeated from No. 1 again. (models with luminescent meter)
+
+IDI-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+Model with normal meter
+ORDER
+
+AT/SS
+
+TRIP/ODO
+
+ODO TRIP A B
+
+1
+
+88888.8
+
+2
+
+111111
+
+3
+
+22222.2
+
+4
+
+333333
+
+ODO
+
+TRIP A
+
+5
+
+44444.4
+
+6
+
+555555
+TRIP
+
+B
+
+7
+
+66666.6
+
+8
+
+777777
+
+9
+
+88888.8
+
+10
+
+999999
+
+11
+
+12
+
+13
+
+TRIP A
+
+00000.0
+888888
+TRIP
+
+B
+
+88888.8
+
+IDI00373
+
+IDI-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+Model with luminescent meter
+ORDER
+
+1
+
+2
+
+AT/SS
+
+TRIP/ODO
+S/I/S#
+
+SPORT/SHIFT UP
+CRUISE/SET
+
+SPORT
+
+CRUISE
+SET
+
+888.8
+888888
+[S] [I] S#
+
+FUEL METER
+
+LFW
+
+A
+B
+
+111.1
+111111
+
+OFF
+
+222.2
+222222
+[S]
+
+OFF
+
+ON
+
+A
+
+3
+
+4
+
+SPORT
+
+333.3
+333333
+
+OFF
+
+444.4
+444444
+[I]
+
+ON
+
+OFF
+
+B
+
+5
+
+6
+
+555.5
+555555
+
+OFF
+
+666.6
+666666
+S#
+
+OFF
+
+OFF
+
+A
+
+CRUISE
+
+7
+
+8
+
+777.7
+777777
+
+OFF
+
+888.8
+888888
+[S]
+
+OFF
+
+OFF
+
+B
+
+9
+
+10
+
+SET
+
+999.9
+999999
+
+OFF
+
+000.0
+000000
+[I]
+
+OFF
+
+OFF
+
+A
+
+11
+
+12
+
+13
+
+14
+
+SPORT
+
+888.8
+888888
+
+OFF
+
+CRUISE
+SET
+
+888.8
+888888
+S#
+
+OFF
+
+OFF
+
+B
+
+888.8
+888888
+
+OFF
+
+ON
+
+OFF
+
+IDI00374
+
+IDI-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+2. SYMPTOM CHART
+CAUTION:
+When measuring the voltage and resistance of each control module or sensor, use a tapered pin with
+a diameter of less than 0.64 mm (0.025 in) in order to avoid poor contact. Do not insert the pin more
+than 2 mm (0.08 in).
+Symptoms
+Combination meter assembly
+does not operate.
+Speedometer does not operate.
+
+Tachometer does not operate.
+
+Fuel gauge does not operate.
+
+Engine coolant temperature
+gauge or engine coolant temperature indicator light/engine coolant temperature warning light
+does not operate.
+ECO gauge does not operate.
+(model with luminescent meter)
+
+Repair order
+1. Power supply
+2. Ground circuit
+3. Combination meter
+1. VDC C/M
+2. Harness
+3. Combination meter
+
+Note
+<Ref. to IDI-10, CHECK POWER SUPPLY AND
+GROUND CIRCUIT, INSPECTION, Combination
+Meter System.>
+<Ref. to IDI-10, CHECK VDC CONTROL MODULE,
+INSPECTION, Combination Meter System.>
+
+1. ECM
+2. Harness
+3. Combination meter
+1. Communication circuit
+2. Harness
+3. Body integrated unit
+4. Fuel level sensor
+5. Combination meter
+1. Communication circuit
+2. Engine coolant temperature sensor
+3. Harness
+4. Combination meter
+1. Communication circuit
+2. Combination meter
+
+<Ref. to IDI-11, CHECK ENGINE CONTROL MODULE (ECM), INSPECTION, Combination Meter System.>
+<Ref. to IDI-12, CHECK FUEL LEVEL SENSOR,
+INSPECTION, Combination Meter System.>
+
+Warning buzzer for key left in igni- 1. Communication circuit
+tion does not sound.
+2. Combination meter
+
+IDI-9
+
+<Ref. to IDI-14, CHECK ENGINE COOLANT TEMPERATURE SENSOR, INSPECTION, Combination
+Meter System.>
+
+<Ref. to IDI-14, CHECK ECO GAUGE (MODEL WITH
+LUMINESCENT METER), INSPECTION, Combination Meter System.>
+NOTE:
+The ECO gauge does not operate unless the vehicle is
+driven at least 1 km after the trip meter is reset.
+<Ref. to IDI-15, CHECK WARNING BUZZER FOR
+KEY LEFT IN IGNITION, INSPECTION, Combination
+Meter System.>
+

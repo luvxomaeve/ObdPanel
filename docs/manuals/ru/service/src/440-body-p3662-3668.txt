@@ -1,0 +1,438 @@
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Turn Signal Light Bulb
+LIGHTING SYSTEM
+
+22.Rear Turn Signal Light Bulb
+A: REMOVAL
+1) Remove the rear combination light assembly.
+<Ref. to LI-30, REMOVAL, Rear Combination Light
+Assembly.>
+2) Turn socket (A) and remove the bulb.
+
+(A)
+
+LI-00873
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Back-up Light Bulb
+LIGHTING SYSTEM
+
+23.Back-up Light Bulb
+A: REMOVAL
+1) Remove the rear combination light assembly.
+<Ref. to LI-30, REMOVAL, Rear Combination Light
+Assembly.>
+2) Turn socket (A) and remove the bulb.
+
+(A)
+
+LI-00875
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+License Plate Light
+LIGHTING SYSTEM
+
+24.License Plate Light
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the screw and remove the license light
+cover.
+
+LI-00877
+
+3) Remove the bulb.
+
+LI-00950
+
+4) Remove the rear gate trim. <Ref. to EI-67, REMOVAL, Rear Gate Trim.>
+5) Remove the license plate light assembly harness.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+High-mounted Stop Light
+LIGHTING SYSTEM
+
+25.High-mounted Stop Light
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the caps and screws, then detach the
+high-mounted stop light cover.
+
+LI-00878
+
+3) Remove the high-mounted stop light.
+
+LI-00879
+
+(1) Remove the screws.
+(2) Disconnect the harness connector.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Install the high-mounted stop light to test if it illuminates normally.
+2) If it fails to illuminate normally, replace the highmounted stop light with a new part.
+NOTE:
+Since LED (Light Emitting Diode) is used for the
+high-mounted stop light, replace the high-mounted
+stop light assembly if the LED burns out.
+
+LI-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Spot Map Light
+LIGHTING SYSTEM
+
+26.Spot Map Light
+
+2. SPOT MAP LIGHT SWITCH
+
+A: REMOVAL
+
+1) Measure the resistance between spot map light
+terminals.
+
+NOTE:
+The spot map light is a single unit with the overhead
+console.
+1) Disconnect the ground cable from battery.
+2) Push and open the rear end of the overhead
+console lid, and remove the screws.
+
+3
+2 1
+8 7 6 5 4
+
+LI-00953
+
+Switch position
+OFF
+ON
+LI-00880
+
+3) Disconnect the harness connector and remove
+the overhead console assembly.
+4) Remove the spot map light lens.
+
+Terminal No.
+—
+7 and 8
+
+Standard
+1 MΩ or more
+1.5±0.5 Ω
+
+2) Replace the overhead console assembly if the
+inspection result is not within the standard value.
+
+3. SPOT MAP LIGHT SLIDE SWITCH
+1) Turn the spot map light switch to OFF.
+2) Measure the resistance between spot map light
+slide switch terminals.
+
+3
+2 1
+8 7 6 5 4
+
+LI-00951
+
+5) Remove the bulb.
+LI-00954
+
+Switch position
+OFF
+DOOR
+
+Terminal No.
+—
+6 and 7
+
+Standard
+1 MΩ or more
+1.5±0.5 Ω
+
+Replace the overhead console assembly if the inspection result is not within the standard value.
+
+4. OVERHEAD CONSOLE ILLUMINATION
+LIGHT BULB
+
+LI-00952
+
+1) Install the overhead console assembly to test if it
+illuminates normally.
+2) If it does not illuminate normally, replace the
+overhead console assembly.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1. SPOT MAP LIGHT BULB
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+NOTE:
+Since LEDs (Light Emitting Diode) are used for the
+overhead console illumination light bulb, replace
+the overhead console assembly if an LED burns
+out.
+
+LI-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Room Light
+LIGHTING SYSTEM
+
+27.Room Light
+
+2. ROOM LIGHT SWITCH
+
+A: REMOVAL
+
+1) Measure the resistance between room light
+switch terminals.
+
+1) Disconnect the ground cable from battery.
+2) Remove the lens (A) and room light mounting
+screws (B).
+• Model without sunroof
+
+(A)
+3 2 1
+
+(A)
+
+(B)
+3 2 1
+LI-00315
+
+LI-00882
+
+(A) Model without sunroof
+(B) Model with sunroof
+
+(B)
+LI-00316
+
+• Model with sunroof
+
+Switch position
+OFF
+ON
+DOOR
+
+(B)
+(B)
+(A)
+LI-00040
+
+3) Disconnect the harness connector and remove
+the room light.
+4) Remove the bulb.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+Standard
+1 MΩ or more
+1.5±0.5 Ω
+1.5±0.5 Ω
+
+2) Check the room light illumination condition.
+• Model without sunroof
+Connect terminal No. 3 to the battery positive terminal and terminal No. 1 and No. 2 to the battery
+ground terminal.
+• Model with sunroof
+Connect terminal No. 1 to the battery positive terminal and terminal No. 2 and No. 3 to the battery
+ground terminal.
+Switch position
+OFF
+ON
+DOOR
+
+C: INSPECTION
+1. ROOM LIGHT BULB
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+Terminal No.
+—
+1 and 3
+2 and 3: Models
+without sunroof
+1 and 2: Model
+with sunroof
+
+Light status
+Light OFF
+Light ON
+Light ON
+
+3) Replace the room light if it is found defective.
+
+LI-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Luggage Room Light
+LIGHTING SYSTEM
+
+28.Luggage Room Light
+
+C: INSPECTION
+
+A: REMOVAL
+
+1. LUGGAGE ROOM LIGHT BULB
+
+1) Disconnect the ground cable from battery.
+2) Insert a flat tip screwdriver into the edge of the
+luggage room light body to remove the luggage
+room light.
+
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+2. LUGGAGE ROOM LIGHT SWITCH
+1) Measure the resistance between luggage room
+light switch terminals.
+
+3 2 1
+LI-00883
+
+3) Disconnect the harness connector and remove
+the luggage room light.
+4) Insert a flat tip screwdriver to remove the luggage room light.
+
+LI-00884
+
+Switch position
+OFF
+ON
+DOOR
+
+Terminal No.
+—
+1 and 2
+2 and 3
+
+Standard
+1 MΩ or more
+Less than 1 Ω
+Less than 1 Ω
+
+2) Replace the luggage room light if the inspection
+result is not within the standard value.
+
+LI-00955
+
+5) Remove the bulb.
+
+LI-00956
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+LI-38
+

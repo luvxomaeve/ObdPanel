@@ -1,0 +1,800 @@
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+C: CHECK SHIFT INDICATOR
+DIAGNOSIS:
+Output signal circuit of shift indicator is open or shorted.
+TROUBLE SYMPTOM:
+• Shift indicator does not display or remains displayed.
+• Shift indicator display does not change.
+WIRING DIAGRAM:
+TO POWER SUPPLY CIRCUIT
+
+i10
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+2
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+A:
+LCD
+SHIFT INDICATOR
+(MANUAL SHIFT)
+
+I/F
+
+COMBINATION
+METER
+
+i10
+
+i84
+
+5 6
+1 2
+3 4
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+30 31 32 33
+34 35
+26 27 28 29
+
+MICRO COMPUTER
+CAN TRANSCEIVER & RECEIVER
+
+i84
+
+26
+A9
+B: B280 BODY INTEGRATED
+UNIT
+
+18
+
+17
+
+B3
+
+A:
+
+B55
+
+B9
+
+A1
+
+27
+
+B: B280
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+B55
+
+TCM
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+AT-06545
+
+1
+
+2
+
+3
+
+4
+
+Step
+CHECK BODY INTEGRATED UNIT.
+Check DTC of body integrated unit.
+
+Check
+Yes
+No
+Is DTC of CAN communication Perform the diag- Go to step 2.
+displayed?
+nosis according to
+DTC.
+CHECK TCM.
+Is the gear position “1”?
+Go to step 3.
+Replace the TCM.
+1) Turn the ignition switch to OFF.
+<Ref. to 4AT-66,
+2) Connect the Subaru Select Monitor to data
+Transmission Conlink connector.
+trol Module
+3) Turn the ignition switch to ON.
+(TCM).>
+4) Run the Subaru Select Monitor.
+5) Shift the select lever to manual mode.
+6) Read the «Gear Position» data of TCM
+using Subaru Select Monitor.
+CHECK TCM.
+Is the gear position “2”?
+Go to step 4.
+Replace the TCM.
+1) Shift up the select lever.
+<Ref. to 4AT-66,
+2) Read the «Gear Position» data of TCM
+Transmission Control Module
+using Subaru Select Monitor.
+(TCM).>
+CHECK BODY INTEGRATED UNIT.
+Is “1” displayed?
+Go to step 5.
+Check body integrated unit.
+Read the data of «Shift Position» using Subaru
+Select Monitor.
+
+4AT(diag)-84
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+5
+
+Step
+CHECK COMBINATION METER.
+<Ref. to IDI-5, INSPECTION, Combination
+Meter System.>
+
+Check
+Is the shift indicator OK?
+
+4AT(diag)-85
+
+Yes
+No
+Check the buzzer. Replace the com<Ref. to 4AT(diag)- bination meter
+86, CHECK
+assembly. <Ref. to
+BUZZER, DiagIDI-22, Combinanostic Procedure tion Meter.>
+without Diagnostic
+Trouble Code
+(DTC).>
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+D: CHECK BUZZER
+DIAGNOSIS:
+Output signal circuit of buzzer is open or shorted.
+TROUBLE SYMPTOM:
+Buzzer remains beeping.
+WIRING DIAGRAM:
+TO POWER SUPPLY CIRCUIT
+
+i10
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+2
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+A:
+BUZZER
+I/F
+DRIVE
+CIRCUIT
+
+COMBINATION
+METER
+
+i10
+
+i84
+
+5 6
+1 2
+3 4
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+30 31 32 33
+34 35
+26 27 28 29
+
+MICRO COMPUTER
+CAN TRANSCEIVER & RECEIVER
+
+A9
+
+A1
+
+26
+
+27
+
+B: B280
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+B: B280
+
+BODY
+INTEGRATED
+UNIT
+B55
+
+17
+
+B9
+
+i84
+
+18
+
+B3
+
+A:
+
+B55
+
+TCM
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+AT-06343
+
+1
+
+2
+
+Step
+Check
+CHECK BODY INTEGRATED UNIT.
+Is “ON” displayed?
+1) Turn the ignition switch to OFF.
+2) Connect the Subaru Select Monitor to data
+link connector.
+3) Turn the ignition switch to ON.
+4) Run the Subaru Select Monitor.
+5) Read the “SPORT Shift (buzzer 1)” and
+“SPORT Shift (buzzer 2)” data using Subaru
+Select Monitor.
+CHECK COMBINATION METER.
+Is the buzzer OK?
+<Ref. to IDI-5, INSPECTION, Combination
+Meter System.>
+
+4AT(diag)-86
+
+Yes
+No
+Replace the TCM. Go to step 2.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+
+Refer to “Diagnos- Replace the comtics with Phenome- bination meter
+non”. <Ref. to
+assembly. <Ref. to
+4AT(diag)-87,
+IDI-22, CombinaDiagnostics with
+tion Meter.>
+Phenomenon.>
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+18.Diagnostics with Phenomenon
+A: INSPECTION
+Symptoms
+
+Faulty parts
+
+• Inhibitor switch
+Starter does not operate when select lever is in “P” or “N”
+• Select cable
+range. Starter operates when select lever is in “R” or “D” range. • Select lever
+• Starter motor and harness
+• Strainer
+• Transfer duty solenoid
+Abnormal noise when select lever is in “P” or “N”.
+• Oil pump
+• Drive plate
+• ATF level too high or too low
+• Strainer
+Hissing noise occurs during standing start.
+• ATF level too high or too low
+Noise occurs while driving in “D1”.
+• Final gear
+• Planetary gear
+• Reduction gear
+Noise occurs while driving in “D2”.
+• Differential gear oil level too high or too low
+• Final gear
+• Low & reverse brake
+Noise occurs while driving in “D3”.
+• Reduction gear
+• Differential gear oil level too high or too low
+• Final gear
+• Low & reverse brake
+Noise occurs while driving in “D4”.
+• Planetary gear
+• Reduction gear
+• Differential gear oil level too high or too low
+• Select cable
+• Inhibitor switch
+Vehicle moves when select lever is in “N” range.
+• TCM
+• Low clutch
+• Accelerator pedal position sensor
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Low clutch duty solenoid
+Shock occurs when select lever is shifted from “N” to “D” range. • Low clutch
+• TCM
+• Harness
+• Control valve
+• ATF deterioration
+• Control valve
+• Low clutch
+Excessive time lag occurs when select lever is shifted from “N”
+• Line pressure linear solenoid
+to “D” range.
+• Seal ring
+• Front gasket of transmission case
+• Accelerator pedal position sensor
+• ATF temperature sensor
+• Line pressure linear solenoid
+Shock occurs when select lever is shifted from “N” to “R” range. • TCM
+• Harness
+• Control valve
+• ATF deterioration
+• Control valve
+• Low & reverse clutch
+Excessive time lag occurs when select lever is shifted from “N” • Reverse clutch
+to “R” range.
+• Line pressure linear solenoid
+• Seal ring
+• Front gasket of transmission case
+
+4AT(diag)-87
+
+12FO_US.book
+
+88 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+Symptoms
+Vehicle does not start in any shift range. (Engine stalls)
+
+Vehicle does not start in any shift range. (Engine operates)
+
+Vehicle does not start in “R” range only. (Engine operates)
+
+Vehicle does not start in “R” range only. (Engine stalls)
+
+Vehicle does not start in “D” range. (Engine operates)
+Vehicle does not start in “D” range. (Engine stalls)
+Vehicle does not start in “R” range only. (Engine operates)
+
+Acceleration during standing start is poor. (High rpm stall)
+
+Acceleration during standing start is poor. (Low rpm stall)
+
+Acceleration is poor when select lever is in “D” range. (Normal
+rpm stall)
+
+Acceleration is poor when select lever is in “R” range. (Normal
+rpm stall)
+
+Will not shift from 1st to 2nd gear.
+
+Will not shift from 2nd to 3rd gear.
+
+Faulty parts
+• Parking brake mechanism
+• Planetary gear
+• Strainer
+• Line pressure linear solenoid
+• Control valve
+• Drive pinion
+• Hypoid gear
+• Axle shaft
+• Differential gear
+• Oil pump
+• Input shaft
+• Output shaft
+• Planetary gear
+• Drive plate
+• ATF level is too low
+• Front gasket of transmission case
+• Select cable
+• Select lever
+• Line pressure linear solenoid
+• Control valve
+• Low & reverse clutch
+• Reverse clutch
+• Low clutch
+• 2-4 brake
+• Planetary gear
+• Parking brake mechanism
+• Low clutch
+• One-way clutch
+• Reverse clutch
+• Control valve
+• Control valve
+• Low clutch
+• Reverse clutch
+• ATF level is too low
+• ATF deterioration
+• Front gasket of transmission case
+• Differential gear oil level too high or too low
+• Oil pump
+• Torque converter one-way clutch
+• Engine performance
+• TCM
+• Control valve
+• High clutch
+• 2-4 brake
+• Planetary gear
+• Control valve
+• High clutch
+• 2-4 brake
+• Planetary gear
+• TCM
+• Front vehicle speed sensor
+• Accelerator pedal position sensor
+• Control valve
+• 2-4 brake
+• TCM
+• Control valve
+• High clutch
+
+4AT(diag)-88
+
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+Symptoms
+Will not shift from 3rd to 4th gear.
+
+Engine brake is not effected when select lever is shifted from
+4th gear to 3rd gear.
+Engine brake is not effected when select lever is shifted from
+3rd gear to 2nd gear.
+Engine brake is not effected when select lever is shifted from
+2nd gear to 1st gear.
+
+Shift characteristics are erroneous.
+
+No lock-up occurs.
+
+Parking brake does not function.
+Shift lever cannot be moved or is hard to move from “P” range.
+ATF spurts out.
+Differential oil spurts out.
+Differential oil level changes excessively.
+
+Odor is produced from ATF supply pipe.
+
+Shock occurs when shifting from 1st to 2nd gear.
+
+Slippage occurs when shifting from 1st to 2nd gear.
+
+Faulty parts
+• TCM
+• ATF temperature sensor
+• Control valve
+• 2-4 brake
+• Inhibitor switch
+• TCM
+• Accelerator pedal position sensor
+• Control valve
+• Control valve
+• Control valve
+• Low & reverse brake
+• Inhibitor switch
+• TCM
+• Front vehicle speed sensor
+• Accelerator pedal position sensor
+• Control valve
+• Ground
+• TCM
+• Accelerator pedal position sensor
+• ATF temperature sensor
+• Control valve
+• Lock-up facing
+• Engine speed signal
+• Select cable
+• Select lever
+• Parking mechanism
+• ATF level too high
+• Differential gear oil level too high
+• Seal pipe
+• Double oil seal
+• High clutch
+• 2-4 brake
+• Low & reverse clutch
+• Reverse clutch
+• Lock-up facing
+• ATF deterioration
+• TCM
+• Torque converter turbine speed sensor
+• Accelerator pedal position sensor
+• 2-4 brake duty solenoid
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Control valve
+• 2-4 brake
+• ATF deterioration
+• Engine performance
+• Low & reverse duty solenoid
+• TCM
+• Accelerator pedal position sensor
+• 2-4 brake duty solenoid
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Control valve
+• 2-4 brake
+
+4AT(diag)-89
+
+12FO_US.book
+
+90 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+Symptoms
+
+Shock occurs when shifting from 2nd to 3rd gear.
+
+Slippage occurs when shifting from 2nd to 3rd gear.
+
+Shock occurs when shifting from 3rd to 4th gear.
+
+Slippage occurs when shifting from 3rd to 4th gear.
+
+Shock occurs when shifting from 3rd to 2nd gear.
+
+Shock occurs when shifting from 2nd to 1st gear.
+
+Faulty parts
+• TCM
+• Torque converter turbine speed sensor
+• Accelerator pedal position sensor
+• 2-4 brake duty solenoid
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Low & reverse duty solenoid
+• Control valve
+• High clutch
+• 2-4 brake
+• ATF deterioration
+• Engine performance
+• High clutch duty solenoid
+• TCM
+• Accelerator pedal position sensor
+• 2-4 brake duty solenoid
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Control valve
+• High clutch
+• 2-4 brake
+• Low & reverse duty solenoid
+• TCM
+• Torque converter turbine speed sensor
+• Accelerator pedal position sensor
+• 2-4 brake duty solenoid
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Control valve
+• Low clutch duty solenoid
+• 2-4 brake
+• ATF deterioration
+• Engine performance
+• TCM
+• Accelerator pedal position sensor
+• 2-4 brake duty solenoid
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Control valve
+• 2-4 brake
+• TCM
+• Torque converter turbine speed sensor
+• Accelerator pedal position sensor
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Control valve
+• 2-4 brake duty solenoid
+• 2-4 brake
+• ATF deterioration
+• High clutch duty solenoid
+• TCM
+• Torque converter turbine speed sensor
+• Accelerator pedal position sensor
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Control valve
+• Low & reverse clutch
+• ATF deterioration
+• 2-4 brake duty solenoid
+• Low & reverse brake duty solenoid
+
+4AT(diag)-90
+
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+Symptoms
+
+Shock occurs when accelerator pedal is released from medium
+speed.
+
+Vibration occurs during straight-forward operation.
+
+Vibration occurs during turns. (Tight corner braking phenomenon)
+
+Front wheel slippage occurs during standing starts.
+
+It is not set in FWD mode.
+
+Select lever does not shift smoothly.
+Select lever is excessively hard to move. (Unreasonable resistance)
+Select lever slips out of selected shift position during acceleration or while driving on rough terrain.
+
+Manual mode can not be set.
+
+Gear does not change though the select lever is operated in
+manual mode.
+
+Faulty parts
+• TCM
+• Accelerator pedal position sensor
+• ATF temperature sensor
+• Line pressure linear solenoid
+• Control valve
+• Lock-up damper
+• Engine performance
+• TCM
+• Lock-up duty solenoid
+• Lock-up facing
+• Lock-up damper
+• TCM
+• Front vehicle speed sensor
+• Accelerator pedal position sensor
+• ATF temperature sensor
+• Transfer clutch
+• Control valve
+• Transfer duty solenoid
+• ATF deterioration
+• Harness
+• TCM
+• Front vehicle speed sensor
+• Accelerator pedal position sensor
+• ATF temperature sensor
+• Control valve
+• Transfer clutch
+• Control valve
+• Transfer pipe
+• Transfer duty solenoid
+• TCM
+• Transfer clutch
+• Control valve
+• Transfer duty solenoid
+• Select cable
+• Select lever
+• Detent spring
+• Manual plate
+• Detent spring
+• Manual plate
+• Select cable
+• Select lever
+• Detent spring
+• Manual plate
+• Sport/manual mode switch
+• TCM
+• Body integrated unit
+• Up shift switch
+• Down shift switch
+• TCM
+• Body integrated unit
+
+4AT(diag)-91
+

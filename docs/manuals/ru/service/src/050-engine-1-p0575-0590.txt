@@ -1,0 +1,694 @@
+12FO_US.book
+
+207 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+3) Attach the cylinder head gasket LH.
+NOTE:
+Check that liquid gasket is squeezed out from the cylinder head gasket LH.
+4) Install the cylinder head LH to the cylinder block LH.
+CAUTION:
+Be careful not to scratch the mating surface of cylinder head LH and cylinder block LH.
+(1) Clean the cylinder head bolt threads and apply sufficient engine oil to the washer and cylinder head
+bolts threads.
+(2) Mount the cylinder head LH onto the cylinder block LH, then tighten all bolts with a torque of 29 N·m
+(3.0 kgf-m, 21.4 ft-lb) in numerical order as shown in the figure.
+
+(3)
+
+(1)
+
+(6)
+
+(5)
+
+(2)
+
+(4)
+
+ME-05465
+
+(3) Tighten all cylinder head bolts further with a torque of 100 N·m (10.2 kgf-m, 73.8 ft-lb) in numerical order as shown in the figure.
+CAUTION:
+If the bolt makes stick-slip sound during tightening, repeat the procedure from step 1). In that case,
+the cylinder head gasket LH can be reused. But it is necessary to remove liquid gasket completely
+from cylinder block LH, cylinder head LH and cylinder head gasket LH and re-apply to them.
+
+(3)
+
+(1)
+
+(6)
+
+(5)
+
+(2)
+
+(4)
+
+ME-05257
+
+ME(H4DO)-207
+
+12FO_US.book
+
+208 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+(4) Loosen all cylinder head bolts 180° in numerical order as shown in the figure, and then loosen all cylinder head bolts 180° further in numerical order as shown in the figure.
+
+(4)
+
+(6)
+
+(1)
+
+(2)
+
+(5)
+
+(3)
+
+ME-05248
+
+(5) Tighten all cylinder head bolts with a torque of 42 N·m (4.3 kgf-m, 31.0 ft-lb) in numerical order as
+shown in the figure.
+
+(3)
+
+(1)
+
+(6)
+
+(5)
+
+(2)
+
+(4)
+
+ME-05257
+
+ME(H4DO)-208
+
+12FO_US.book
+
+209 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+(6) Using ST2, tighten all cylinder head bolts with specified angle in numerical order as shown in the figure.
+NOTE:
+Attach the magnet used for securing the ST2 (ANGLE GAUGE) to ST1.
+ST1 499817100 ENGINE STAND
+ST2 18854AA000 ANGLE GAUGE
+Tightening angle:
+80°±2°
+ST2
+
+(3)
+
+(5)
+
+(1)
+
+(2)
+
+(6)
+
+ST1
+
+(4)
+
+ME-05258
+
+ME(H4DO)-209
+
+12FO_US.book
+
+210 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+(7) Using ST2, tighten the cylinder head bolts (2 places) with specified angle in numerical order as shown
+in the figure.
+NOTE:
+Attach the magnet used for securing the ST2 (ANGLE GAUGE) to ST1.
+ST1 499817100 ENGINE STAND
+ST2 18854AA000 ANGLE GAUGE
+Tightening angle:
+75°±2°
+ST2
+
+(1)
+
+ST1
+
+(2)
+
+ME-05259
+
+(8) Using ST2, tighten the cylinder head bolts (4 places) with specified angle in numerical order as shown
+in the figure.
+NOTE:
+• After tightening, if the liquid gasket is squeezed out onto the seal surface of the chain cover, completely remove any squeezed-out liquid gasket.
+• Attach the magnet used for securing the ST2 (ANGLE GAUGE) to ST1.
+ST1 499817100 ENGINE STAND
+ST2 18854AA000 ANGLE GAUGE
+
+ME(H4DO)-210
+
+12FO_US.book
+
+211 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+Tightening angle:
+30°±2°
+
+ST1
+
+ST2
+(4)
+
+(1)
+
+(2)
+
+(3)
+
+ME-05260
+
+5) Set the A/C compressor bracket to the cylinder head LH, and tighten the bolts in numerical order as shown
+in the figure.
+Tightening torque:
+36 N·m (3.7 kgf-m, 26.6 ft-lb)
+(5)
+
+(3)
+
+(4)
+
+(1)
+
+(2)
+ME-05261
+
+6) Install the cam carrier LH. <Ref. to ME(H4DO)-174, CAM CARRIER LH, INSTALLATION, Cam Carrier.>
+7) Install the rocker cover LH. <Ref. to ME(H4DO)-149, ROCKER COVER LH, INSTALLATION, Rocker Cover.>
+8) Install the chain cover. <Ref. to ME(H4DO)-95, INSTALLATION, Chain Cover.>
+
+ME(H4DO)-211
+
+12FO_US.book
+
+212 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+9) Install the tumble generator valve assembly LH. <Ref. to FU(H4DO)-86, INSTALLATION, Tumble Generator Valve Assembly.>
+10) Install the intake manifold. <Ref. to FU(H4DO)-32, INSTALLATION, Intake Manifold.>
+11) Install the engine to the vehicle. <Ref. to ME(H4DO)-57, INSTALLATION, Engine Assembly.>
+
+C: DISASSEMBLY
+1) Remove the chain cover securing bolt from the cylinder head LH.
+
+ME-05262
+
+2) Remove the stud bolts from the cylinder head.
+
+ME-05263
+
+ME(H4DO)-212
+
+12FO_US.book
+
+213 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+3) Remove the valve collet, valve, valve spring retainer, valve spring and valve spring seat from the cylinder
+head RH.
+CAUTION:
+During work, place a waste cloth, etc. to avoid scratching the mating surface of the cylinder head RH.
+NOTE:
+• Mark each part to prevent confusion.
+• Keep all the removed parts in order for re-installing in their original positions.
+(1) Compress the valve spring and remove the valve collet using ST.
+ST 0920287002000 REMOVER AND REPLACER
+
+ST
+
+ME-06099
+
+(2) Remove valve, valve spring retainer, valve spring and valve spring seat.
+4) Remove the valve collet, valve, valve spring retainer, valve spring and valve spring seat from the cylinder
+head LH.
+
+ME(H4DO)-213
+
+12FO_US.book
+
+214 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+5) Remove the valve oil seal from the valve guide.
+CAUTION:
+• During work, place a waste cloth, etc. to avoid scratching the mating surface of the cylinder head
+RH.
+• Use special care not to damage the cylinder head RH and guide during work.
+NOTE:
+For removal of valve guide, refer to INSPECTION. <Ref. to ME(H4DO)-221, VALVE GUIDE, INSPECTION,
+Cylinder Head.>
+
+ME-06078
+
+6) For cylinder head LH, remove the valve oil seal in the same manner.
+
+ME(H4DO)-214
+
+12FO_US.book
+
+215 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+D: ASSEMBLY
+(1)
+
+(3)
+(2)
+
+(13)
+
+(14)
+
+(11)
+(12)
+
+(4)
+
+(5)
+(6)
+
+(4)
+
+(7)
+
+(10)
+
+(8)
+(9)
+
+(6)
+(7)
+(8)
+(9)
+
+(14)
+
+(13)
+
+ME-06077
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Exhaust valve
+Intake valve
+Cylinder head
+Valve spring seat
+Intake valve oil seal
+
+(6)
+(7)
+(8)
+(9)
+(10)
+
+Valve spring
+Valve spring retainer
+Valve collet
+Valve shim
+Exhaust valve oil seal
+
+ME(H4DO)-215
+
+(11)
+(12)
+(13)
+(14)
+
+Intake valve guide
+Exhaust valve guide
+Roller rocker arm pivot
+Roller rocker arm
+
+12FO_US.book
+
+216 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+1) Using the ST, install the valve oil seal to the valve guide.
+CAUTION:
+• During work, place a waste cloth, etc. to avoid scratching the mating surface of the cylinder head
+RH.
+• Use special care not to damage the cylinder head RH and guide during work.
+• When installing the valve oil seal, press the ST with hands to install it and never drive the ST with
+a plastic hammer, otherwise the valve oil seal can be damaged.
+NOTE:
+• Use a new valve oil seal.
+• Apply engine oil to valve oil seal before installing.
+• The intake valve oil seals and exhaust valve oil seals are distinguished by their colors.
+Identification colors:
+Intake [Gray]
+Exhaust [Green]
+• For installation of valve guide, refer to INSPECTION. <Ref. to ME(H4DO)-221, VALVE GUIDE, INSPECTION, Cylinder Head.>
+ST 18261AA010 VALVE OIL SEAL GUIDE
+ST
+
+ME-06079
+
+2) For cylinder head LH, install the valve oil seal in the same manner.
+3) Install the valve spring seat, valve spring, valve spring retainer, valve and valve collet to the cylinder head
+RH.
+CAUTION:
+During work, place a waste cloth, etc. to avoid scratching the mating surface of the cylinder head RH.
+(1) Set the valve spring seat, valve spring and valve spring retainer onto the cylinder head RH.
+NOTE:
+Be sure to install the valve spring with its close-coiled end facing the cylinder head side.
+(2) Coat the valve stem of each valve with engine oil and insert the valve into valve guide.
+NOTE:
+When inserting the valve into valve guide, use special care not to damage the oil seal lip.
+
+ME(H4DO)-216
+
+12FO_US.book
+
+217 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+ST
+
+(3) Compress the valve spring and install the valve collet using ST.
+0920287002000 REMOVER AND REPLACER
+
+ST
+
+ME-06099
+
+4) Install the valve spring seat, valve spring, valve spring retainer, valve and valve collet to the cylinder head
+LH.
+5) Lightly tap the valve spring retainer with a plastic hammer, and make sure that the valve collet is securely
+attached.
+6) Install the stud bolts onto cylinder heads.
+Tightening torque:
+T1: 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+T2: 18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+T1
+
+T2
+
+T2
+
+ME(H4DO)-217
+
+ME-05375
+
+12FO_US.book
+
+218 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+7) Install the chain cover securing bolt to the cylinder head LH.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05262
+
+ME(H4DO)-218
+
+12FO_US.book
+
+219 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+E: INSPECTION
+1. CYLINDER HEAD
+1) Visually inspect to make sure that there are no cracks, scratches or other damage.
+2) Use liquid penetrant tester on the important sections to check for fissures.
+3) Check that there are no marks of gas leaking or water leaking on gasket attachment surface.
+4) Check the warping of the cylinder head mating surface that mates with cylinder block using a straight edge
+(A) and thickness gauge (B) at the locations shown in the figure. If it exceeds the limit, correct the surface by
+grinding it with a surface grinder or replace the cylinder head.
+NOTE:
+Measurement should be performed at a temperature of 20°C (68°F).
+Warping limit:
+0.020 mm (0.0008 in)
+Grinding limit:
+0.1 mm (0.004 in)
+Standard height of cylinder head:
+98.5 mm (3.878 in)
+NOTE:
+If the cylinder head bolt tightening torques and angle tightening is uneven, warpage of the cylinder head may
+occur. During installation work, make sure that tightening torque and angle tightening work is performed precisely so that it is tightened evenly.
+
+(A)
+
+(B)
+
+(A)
+
+(B)
+
+ME-05265
+
+ME(H4DO)-219
+
+12FO_US.book
+
+220 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+2. VALVE SEAT
+Inspect the intake and exhaust valve seats of cylinder head, and correct the contact surfaces with a valve
+seat cutter if they are defective or when valve guides are replaced.
+Contacting width W between valve and valve seat:
+Intake
+Standard
+0.8 — 1.6 mm (0.031 — 0.063 in)
+Exhaust
+Standard
+1.1 — 1.7 mm (0.043 — 0.067 in)
+EX
+
+IN
+
+W
+
+W
+
+90
+
+90
+
+120
+
+120
+
+ME-05266
+
+ME-05267
+
+ME(H4DO)-220
+
+12FO_US.book
+
+221 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+3. VALVE GUIDE
+1) Check the clearance between valve guide and valve stem. Check the clearance between valve guide and
+valve stem by measuring the outer diameter of valve stem and the inner diameter of valve guide respectively.
+(1) Measure the outer diameter of valve stem with a micrometer. If it is not within the standard, replace the
+valve.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Measure the outer diameter of the valve stem at the three locations as shown in the figure, and read the
+value of most worn location.
+• If the valve is replaced, put a small amount of grinding compound on the valve seat surface of cylinder
+head, and lap the valve and valve seat surfaces.
+Valve stem outer diameters:
+Intake
+Standard
+5.455 — 5.470 mm (0.2148 — 0.2154 in)
+Exhaust
+Standard
+5.445 — 5.460 mm (0.2144 — 0.2150 in)
+
+ME-05268
+
+ME(H4DO)-221
+
+12FO_US.book
+
+222 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+(2) Using a caliper gauge, measure the inner diameter of valve guide. If it is not within the standard, replace the valve guide. For replacement procedure, refer to step 2).
+NOTE:
+Measurement should be performed at a temperature of 20°C (68°F).
+Valve guide inner diameter:
+Standard
+5.500 — 5.512 mm (0.2165 — 0.2170 in)
+
+ME-05269
+
+(3) Calculate the clearance between valve guide and valve stem.
+Clearance between the valve guide and valve stem:
+Intake
+Standard
+0.030 — 0.057 mm (0.0012 — 0.0022 in)
+Exhaust
+Standard
+0.040 — 0.067 mm (0.0016 — 0.0026 in)
+2) If the clearance between valve guide and valve stem exceeds the standard, replace the valve guide or
+valve, whichever shows the greater amount of wear or damage. For replacement procedure of valve guide,
+refer to the following.
+NOTE:
+If the valve is replaced, put a small amount of grinding compound on the valve seat surface of cylinder head,
+and lap the valve and valve seat surfaces.
+(1) Insert ST into the valve guide with the combustion chamber upward and remove the valve guide using
+plastic hammer.
+CAUTION:
+• Place a wood board wrapped with a waste cloth to stabilize the cylinder head before work.
+• Use special care not to damage the cylinder head during work.
+
+ME(H4DO)-222
+

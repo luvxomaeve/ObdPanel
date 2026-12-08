@@ -1,0 +1,538 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Lock Control System
+SECURITY AND LOCKS
+
+2. Door Lock Control System
+A: WIRING DIAGRAM
+Refer to “Keyless Entry System” in the wiring diagram. <Ref. to WI-181, WIRING DIAGRAM, Keyless Entry
+System.>
+
+B: ELECTRICAL SPECIFICATION
+1. BODY INTEGRATED UNIT
+Refer to “Control Module I/O Signal” of “LAN SYSTEM (DIAGNOSTICS)” section. <Ref. to LAN(diag)-10,
+ELECTRICAL SPECIFICATION, Control Module I/O Signal.>
+
+C: INSPECTION
+1. SYMPTOM CHART
+Symptom
+The door lock control system does
+not operate.
+
+Repair order
+1. Remove the following fuses and inspect visually.
+• No. 3 (In fuse & relay box)
+• No. 7 (In fuse & relay box)
+• No. 8 (in main fuse box)
+
+2. Check the power supply and ground circuit for
+body integrated unit.
+
+3. Check the door lock switch and the circuit.
+
+4. Check the rear gate opener button and circuit.
+
+A specific door lock actuator does not
+operate.
+
+Reference
+If the fuse is blown out, replace the
+fuse with a new part.
+Check the power supply and ground
+circuit, if the fuse has no abnormality. <Ref. to SL-9, CHECK POWER
+SUPPLY & GROUND CIRCUIT,
+INSPECTION, Door Lock Control
+System.>
+<Ref. to SL-9, CHECK POWER
+SUPPLY & GROUND CIRCUIT,
+INSPECTION, Door Lock Control
+System.>
+<Ref. to SL-9, CHECK DOOR LOCK
+SWITCH, INSPECTION, Door Lock
+Control System.>
+<Ref. to SL-10, CHECK REAR
+GATE OPENER BUTTON CIRCUIT,
+INSPECTION, Door Lock Control
+System.>
+
+5. Check the door lock actuator and the circuit.
+
+<Ref. to SL-11, CHECK DOOR
+LOCK ACTUATOR & CIRCUIT,
+INSPECTION, Door Lock Control
+System.>
+
+Check the door lock actuator and circuit.
+
+<Ref. to SL-11, CHECK DOOR
+LOCK ACTUATOR & CIRCUIT,
+INSPECTION, Door Lock Control
+System.>
+
+SL-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Lock Control System
+SECURITY AND LOCKS
+
+2. CHECK POWER SUPPLY & GROUND CIRCUIT
+1
+
+2
+
+Step
+Check
+CHECK POWER SUPPLY.
+Is the voltage 9 V or more?
+1) Disconnect the harness connector of body
+integrated unit.
+2) Measure the voltage between body integrated unit connector and chassis ground.
+Connector & terminal
+(i84) No. 34 (+) — Chassis ground (–):
+(B280) No. 6 (+) — Chassis ground (–):
+(B281) No. 2 (+) — Chassis ground (–):
+CHECK GROUND CIRCUIT.
+Is the resistance less than 10
+Measure the resistance between body inteΩ?
+grated unit connector and chassis ground.
+Connector & terminal
+(i84) No. 28 — Chassis ground:
+(B280) No. 17 — Chassis ground:
+(B281) No. 20 — Chassis ground:
+(B279) No. 27 — Chassis ground:
+
+Yes
+Go to step 2.
+
+No
+Check the harness
+for open or short
+circuit between
+body integrated
+unit and fuse.
+
+The power supply Repair or replace
+and ground circuit the harness.
+are OK.
+
+3. CHECK DOOR LOCK SWITCH
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK DOOR LOCK SWITCH.
+Does the display switch
+Go to step 2.
+1) Prepare the Subaru Select Monitor kit.
+between OFF ←→ ON when
+2) Turn the ignition switch to ON (engine OFF) each door lock switch is moved
+and run the “PC application for Subaru Select to LOCK?
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select {Current Data Display & Save}.
+5) Select {Manual lock SW input}.
+CHECK DOOR LOCK SWITCH.
+Does the display switch
+The door lock
+From the condition in step 1), operate each door between OFF ←→ ON?
+switch is OK.
+lock switch (driver’s and passenger’s) in the
+UNLOCK direction.
+CHECK DOOR LOCK SWITCH.
+Did the indicator change from Go to step 4.
+1) Disconnect the door lock switch harness
+“No continuity” (1 MΩ or more)
+connector.
+to “Continuity exists” (less than
+2) Check the continuity when the door lock
+10 Ω)?
+switch is operated to the LOCK direction.
+Connector & terminal
+Driver’s side:
+Without auto-reverse function:
+(D102) No. 2 — (D102) No. 3:
+With auto-reverse function:
+(D7) No. 10 — (D102) No. 3:
+Passenger’s side:
+(D125) No. 4 — (D125) No. 5:
+CHECK DOOR LOCK SWITCH.
+Did the indicator change from Go to step 5.
+Check the continuity when the door lock switch “No continuity” (1 MΩ or more)
+is operated to the UNLOCK direction.
+to “Continuity exists” (less than
+Connector & terminal
+10 Ω)?
+Driver’s side:
+Without auto-reverse function:
+(D102) No. 1 — (D102) No. 3:
+With auto-reverse function:
+(D7) No. 2 — (D102) No. 3:
+Passenger’s side:
+(D125) No. 2 — (D125) No. 5:
+
+SL-9
+
+No
+Go to step 3.
+
+Go to step 4.
+
+Replace the power
+window main
+switch or door lock
+switch. <Ref. to
+GW-8, Power Window Control
+Switch.>
+
+Replace the power
+window main
+switch or door lock
+switch. <Ref. to
+GW-8, Power Window Control
+Switch.>
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Lock Control System
+SECURITY AND LOCKS
+
+5
+
+6
+
+Step
+Check
+CHECK HARNESS.
+Is the resistance less than 10
+Measure the resistance between the door lock Ω?
+switch connector and chassis ground.
+Connector & terminal
+Driver’s side:
+(D102) No. 3 — Chassis ground:
+Passenger’s side:
+(D125) No. 5 — Chassis ground:
+CHECK HARNESS.
+Is harness normal?
+1) Disconnect the harness connector of body
+integrated unit.
+2) Check the harness between body integrated unit connector and door lock switch.
+Connector & terminal
+Driver’s side:
+Without auto-reverse function:
+(D102) No. 2 — (i84) No. 15:
+(D102) No. 1 — (i84) No. 29:
+With auto-reverse function:
+(D7) No. 10 — (i84) No. 15:
+(D7) No. 2 — (i84) No. 29:
+Passenger’s side:
+(D125) No. 4 — (i84) No. 15:
+(D125) No. 2 — (i84) No. 29:
+
+Yes
+Go to step 6.
+
+No
+Repair or replace
+the harness.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Repair or replace
+the harness.
+
+4. CHECK REAR GATE OPENER BUTTON CIRCUIT
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK REAR GATE OPENER BUTTON.
+Does the display change to
+Rear gate opener
+1) Prepare the Subaru Select Monitor kit.
+button is normal.
+OFF ←→ ON, when the rear
+2) Turn the ignition switch to ON (engine OFF) gate opener button is operand run the “PC application for Subaru Select ated?
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select {Current Data Display & Save}.
+5) Select the {R Gate SW input}.
+CHECK HARNESS.
+Is harness normal?
+Go to step 3.
+Check the harness between the body integrated unit and rear gate opener button.
+Connector & terminal
+(B281) No. 24 — (D99) No. 5:
+Is the resistance less than 10 Go to step 4.
+CHECK HARNESS.
+Measure the resistance between the rear gate Ω?
+opener button and chassis ground.
+Connector & terminal
+(D99) No. 6 — Chassis ground:
+CHECK REAR GATE OPENER BUTTON.
+Is the resistance less than 10 Ω Replace the body
+Measure the resistance between connector ter- when the switch is pressed and integrated unit.
+minals when the rear gate opener button is
+1 MΩ or more when not
+<Ref. to SL-44,
+pressed, and when it is released.
+Body Integrated
+pressed?
+Connector & terminal
+Unit.>
+(D99) No. 5 — (D99) No. 6:
+
+SL-10
+
+No
+Go to step 2.
+
+Repair or replace
+the harness.
+
+Repair or replace
+the harness.
+
+Replace the rear
+gate opener button. <Ref. to SL34, Rear Gate
+Opener Button.>
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Lock Control System
+SECURITY AND LOCKS
+
+5. CHECK DOOR LOCK ACTUATOR & CIRCUIT
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+CHECK HARNESS (DOOR LOCK).
+Is harness normal?
+1) Disconnect the body integrated unit connector and each door lock actuator.
+2) Check the harness between body integrated unit and each door lock actuator.
+Connector & terminal
+Front door LH
+(i84) No. 7 — (D18) No. 1:
+Front door RH
+(i84) No. 7 — (D72) No. 1:
+Rear door LH
+(i84) No. 7 — (D26) No. 1:
+Rear door RH
+(i84) No. 7 — (D32) No. 1:
+CHECK HARNESS (DOOR UNLOCK).
+Is harness normal?
+Check the harness between body integrated
+unit and each door lock actuator.
+Connector & terminal
+Front door LH
+(i84) No. 23 — (D18) No. 2:
+Front door RH
+(i84) No. 8 — (D72) No. 2:
+Rear door LH
+(i84) No. 8 — (D26) No. 2:
+Rear door RH
+(i84) No. 8 — (D32) No. 2:
+CHECK HARNESS (REAR GATE UNLOCK). Is harness normal?
+Check the harness between the body integrated unit and rear gate lock actuator.
+Connector & terminal
+(i84) No. 22 — (D46) No. 1:
+CHECK HARNESS (REAR GATE UNLOCK). Is the resistance less than 10
+Measure the resistance between the rear gate Ω?
+lock actuator and chassis ground.
+Connector & terminal
+(D46) No. 2 — Chassis ground:
+CHECK BODY INTEGRATED UNIT OUTPUT Does the voltage change from
+SIGNAL.
+less than 1 V → 9 V or more?
+Measure the voltage between terminals of the (During lock output)
+body integrated unit connector when operating
+the door lock switch to LOCK direction.
+Connector & terminal
+Except for front door LH
+(i84) No. 7 (+) — (i84) No. 8 (–):
+Front door LH
+(i84) No. 7 (+) — (i84) No. 23 (–):
+CHECK OUTPUT SIGNAL OF BODY INTEDoes the voltage change from
+GRATED UNIT.
+less than 1 V → 9 V or more?
+Measure the voltage between terminals of the (During unlock output)
+body integrated unit connector when operating
+the door lock switch to UNLOCK direction.
+Connector & terminal
+Except for front door LH
+(i84) No. 8 (+) — (i84) No. 7 (–):
+Front door LH
+(i84) No. 23 (+) — (i84) No. 7 (–):
+
+SL-11
+
+Yes
+Go to step 2.
+
+No
+Repair or replace
+the harness.
+
+Go to step 3.
+
+Repair or replace
+the harness.
+
+Go to step 4.
+
+Repair or replace
+the harness.
+
+Go to step 5.
+
+Repair or replace
+the harness.
+
+Go to step 6.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Go to step 7.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Lock Control System
+SECURITY AND LOCKS
+
+7
+
+8
+
+9
+
+Step
+Check
+CHECK OUTPUT SIGNAL OF BODY INTEDoes the voltage change from
+GRATED UNIT.
+less than 1 V → 9 V or more?
+Measure the voltage between body integrated (During unlock output)
+unit and chassis ground when operating the
+rear gate opener button.
+Connector & terminal
+(i84) No. 22 (+) — Chassis ground (–):
+CHECK DOOR LOCK ACTUATOR.
+Is the door lock actuator OK?
+Check the door lock actuator.
+• Front door lock actuator: <Ref. to SL-30,
+INSPECTION, Front Door Latch and Door Lock
+Actuator Assembly.>
+• Rear door lock actuator: <Ref. to SL-33,
+INSPECTION, Rear Door Latch and Door Lock
+Actuator Assembly.>
+CHECK REAR GATE LOCK ACTUATOR.
+Is the rear gate lock actuator
+Check the rear gate lock actuator. <Ref. to SL- normal?
+35, Rear Gate Latch and Actuator Assembly.>
+
+SL-12
+
+Yes
+Go to step 8.
+
+No
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Go to step 9.
+
+Replace the door
+latch and door lock
+actuator assembly.
+
+Check the connec- Replace the rear
+gate latch and
+tion status of the
+harness and con- actuator assembly.
+nector that may
+have a temporary
+poor contact.
+

@@ -1,0 +1,411 @@
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Function Check
+LAN SYSTEM (DIAGNOSTICS)
+
+12.Function Check
+A: OPERATION
+NOTE:
+In order to check the body integrated unit function,
+inspect the body integrated unit and actuator using
+Subaru Select Monitor without operating switches.
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select {Integ. unit mode}.
+3) On «Integ. unit mode failure diag.» display, select {Function check}.
+4) Select the item to be operated on the «Function
+check» display screen with “UP/Down key” and
+press the [Next] button.
+5) Pressing [Next] starts, [End] cancels the operation and [OK] returns to the System Operation
+Check Mode display screen.
+NOTE:
+• If not equipped (based on area or condition), process will not go on.
+• For detailed operation procedures, refer to “PC
+application help for Subaru Select Monitor”.
+
+LAN(diag)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+13.List of Diagnostic Trouble Code (DTC)
+A: LIST
+DTC
+B1100
+
+Item
+Integ. Unit System Error
+
+Content of diagnosis
+Memory read out error in
+body integrated unit
+
+Note
+<Ref. to LAN(diag)-34, DTC B1100 INTEG.
+UNIT SYSTEM ERROR, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+
+B1101
+
+BATT p/supply malfunction cont.
+
+• Open or short in battery
+power supply control circuit
+• Voltage malfunction
+caused by poor contact
+
+<Ref. to LAN(diag)-35, DTC B1101 BATT P/
+SUPPLY MALFUNCTION CONT, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+
+B1102
+
+BATT p/supply malfunction backup
+
+<Ref. to LAN(diag)-37, DTC B1102 BATT P/
+SUPPLY MALFUNCTION BACKUP, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+
+B1103
+
+Ignition power failure
+
+B1104
+
+ACC power failure
+
+B1105
+
+Key interlock circuit abnormal
+
+• Battery power supply
+backup circuit is open or
+shorted.
+• Voltage malfunction
+caused by poor contact
+• IGN power supply circuit
+is open or shorted.
+• Voltage malfunction
+caused by poor contact
+• ACC power supply circuit is open or shorted.
+• Voltage malfunction
+caused by poor contact
+GND-output short of key
+interlock circuit
+
+B1106
+
+shift lock circuit Failure
+
+U1201
+
+CAN-HS counter abnormal
+
+U1202
+
+CAN-HS bus off
+
+U1211
+
+CAN-HS ECM data abnormal
+
+U1212
+
+CAN-HS TCM data abnormal
+
+U1213
+
+CAN-HS VDC/ABS data abnormal
+
+U1221
+
+CAN-HS ECM no-receive data
+
+U1222
+
+CAN-HS TCM no-receive Data
+
+U1223
+
+CAN-HS VDC/ABS no-receive
+data
+
+<Ref. to LAN(diag)-39, DTC B1103 IGNITION
+POWER FAILURE, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+<Ref. to LAN(diag)-40, DTC B1104 ACC
+POWER FAILURE, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+<Ref. to LAN(diag)-41, DTC B1105 KEY
+INTERLOCK CIRCUIT ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to LAN(diag)-43, DTC B1106 SHIFT
+Open or power supplyoutput short, GND-output LOCK CIRCUIT FAILURE, Diagnostic Proceshort in shift lock circuit
+dure with Diagnostic Trouble Code (DTC).>
+<Ref. to LAN(diag)-45, DTC U1201 CAN-HS
+Communication is unstable because of high speed COUNTER ABNORMAL, Diagnostic Procedure
+CAN communication error. with Diagnostic Trouble Code (DTC).>
+<Ref. to LAN(diag)-49, DTC U1202 CAN-HS
+Integrated unit communiBUS OFF, Diagnostic Procedure with Diagnoscation is shut down
+tic Trouble Code (DTC).>
+because of high speed
+CAN communication error.
+Received error data from
+<Ref. to LAN(diag)-52, DTC U1211 CAN-HS
+ECM.
+ECM DATA ABNORMAL, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+Received error data from
+<Ref. to LAN(diag)-54, DTC U1212 CAN-HS
+TCM.
+TCM DATA ABNORMAL, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+Received error data from
+<Ref. to LAN(diag)-56, DTC U1213 CAN-HS
+VDC/ABS module.
+VDC/ABS DATA ABNORMAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Not received data from
+<Ref. to LAN(diag)-58, DTC U1221 CAN-HS
+ECM.
+ECM NO-RECEIVE DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Not received data from
+<Ref. to LAN(diag)-61, DTC U1222 CAN-HS
+TCM.
+TCM NO-RECEIVE DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Not received data from
+<Ref. to LAN(diag)-63, DTC U1223 CAN-HS
+VDC/ABS CM.
+VDC/ABS NO-RECEIVE DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+LAN(diag)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+DTC
+U1300
+
+Item
+CAN-LS malfunction
+
+U1301
+
+CAN-LS counter abnormal
+
+U1302
+
+CAN-LS bus off
+
+U1311
+
+CAN-LS meter unit data abnormal
+
+U1321
+
+CAN-LS meter no-receive data
+
+B1401
+
+M Collation NG
+
+B1402
+
+Immobilizer Key Collation NG
+
+B1403
+
+E/G request NG
+
+B1500
+
+Keyless UART com. Malfunction
+
+Content of diagnosis
+CAN-LS circuit is open or
+shorted.
+
+Note
+<Ref. to LAN(diag)-65, DTC U1300 CAN-LS
+MALFUNCTION, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+Communication is unsta<Ref. to LAN(diag)-68, DTC U1301 CAN-LS
+ble because of low speed COUNTER ABNORMAL, Diagnostic Procedure
+CAN communication error. with Diagnostic Trouble Code (DTC).>
+Integrated unit communi<Ref. to LAN(diag)-71, DTC U1302 CAN-LS
+cation is shut down
+BUS OFF, Diagnostic Procedure with Diagnosbecause of low speed
+tic Trouble Code (DTC).>
+CAN communication error.
+Received error data from
+<Ref. to LAN(diag)-74, DTC U1311 CAN-LS
+meter.
+METER UNIT DATA ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+Not received data from
+<Ref. to LAN(diag)-75, DTC U1321 CAN-LS
+meter.
+METER NO-RECEIVE DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Malfunction related immo- <Ref. to IM(diag)-25, DTC B1401 M COLLAbilizer
+TION NG, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Malfunction related immo- <Ref. to IM(diag)-25, DTC B1402 IMMOBIbilizer
+LIZER KEY COLLATION NG, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Malfunction related immo- <Ref. to IM(diag)-25, DTC B1403 E/G
+bilizer
+REQUEST NG, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+Open or short circuit in
+<Ref. to LAN(diag)-77, DTC B1500 KEYLESS
+keyless UART circuit
+UART COM. MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+LAN(diag)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+1. DTC TABLE
+NOTE:
+When more than two DTC codes are recorded, referring to their combination will make it easy to identify the
+possible cause. Refer to the list for typical examples.
+DTC to Check
+B1100 <Ref. to LAN(diag)34, DTC B1100 INTEG.
+UNIT SYSTEM ERROR,
+Diagnostic Procedure with
+Diagnostic Trouble Code
+(DTC).>
+U1221 <Ref. to LAN(diag)58, DTC U1221 CAN-HS
+ECM NO-RECEIVE DATA,
+Diagnostic Procedure with
+Diagnostic Trouble Code
+(DTC).>
+U1222 <Ref. to LAN(diag)61, DTC U1222 CAN-HS
+TCM NO-RECEIVE DATA,
+Diagnostic Procedure with
+Diagnostic Trouble Code
+(DTC).>
+U1223 <Ref. to LAN(diag)63, DTC U1223 CAN-HS
+VDC/ABS NO-RECEIVE
+DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+U1321 <Ref. to LAN(diag)75, DTC U1321 CAN-LS
+METER NO-RECEIVE
+DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+B1500 <Ref. to LAN(diag)77, DTC B1500 KEYLESS
+UART COM. MALFUNCTION, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+Diagnostic Code that was displayed.
+Body inteVDC/ABS
+ECM
+TCM
+grated unit
+CM
+
+Probable cause
+
+B1100
+
+—
+
+—
+
+—
+
+U1221
+
+—
+
+P1718
+
+C0047
+
+It is possible that the ECM is faulty.
+
+U1222
+
+U0101
+
+—
+
+C0047
+
+It is possible that the TCM is faulty.
+
+U1223
+
+U0122
+
+P1718
+
+—
+
+It is possible that the VDC/ABS CM is
+faulty.
+
+U1321
+
+—
+
+—
+
+—
+
+It is possible that the combination meter is
+faulty.
+
+B1500
+
+—
+
+—
+
+—
+
+It's possible that there is an internal problem in the keyless entry control module, or
+a problem in the communication line.
+
+LAN(diag)-33
+
+There could be a problem in the body integrated unit.
+

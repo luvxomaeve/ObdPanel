@@ -1,0 +1,861 @@
+12FO_US.book
+
+131 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+4. DIAGNOSTIC METHOD
+First diagnosis
+Pressure decreases when the purge is introduced compared with when the purge is not performed. By using
+this, judge if the purge is correctly performed. If there is no pressure decrease, go to the second diagnosis.
+
+purge duty
+
+Malfunction
+
+Evap. Pressure
+(1)
+OK
+
+cpfokt measuring time
+OK
+(2)
+cpfokt (timer)
+
+Malfunction
+EN-08947
+
+(1)
+
+0.0045 V
+
+(2)
+
+2000 ms
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+ELCM pressure sensor output voltage when purge is
+not performed – ELCM pressure sensor output voltage
+when purge is performed
+The accumulated time while the above conditions are
+met: cpfokt
+
+Threshold Value
+> 0.0045 V
+
+< 2000 ms
+
+Time Needed for Diagnosis: 26 seconds
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+ELCM pressure sensor output voltage when purge is
+not performed – ELCM pressure sensor output voltage
+when purge is performed
+The accumulated time while the above conditions are
+met: cpfokt
+
+Threshold Value
+> 0.0045 V
+
+≥ 2000 ms
+
+Time Needed for Diagnosis: 26 seconds
+
+GD(H4DO)-131
+
+12FO_US.book
+
+132 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Second diagnosis
+Close the ELCM switching valve, and close the fuel tank completely, and perform the forced purging. If pressure change amount is 0.7 kPa (5 mmHg, 0.2 inHg) or less, judge as malfunction of purge flow.
+
+monitoring
+purge duty
+
+ON (Close)
+Switching Valve
+
+Malfunction
+
+Evap. Pressure
+
+OK
+(1)
+
+EN-08948
+
+(1)
+
+0.7 kPa (5 mmHg, 0.2 inHg)
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+ELCM pressure sensor output voltage when purge is
+not performed – ELCM pressure sensor output voltage
+when purge is performed
+
+Threshold Value
+< 0.7 kPa (5 mmHg, 0.2 inHg)
+
+Time of negative pressure introduction
+
+≥ 30000 ms
+
+Time Needed for Diagnosis: 21 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+ELCM pressure sensor output voltage when purge is
+not performed – ELCM pressure sensor output voltage
+when purge is performed
+
+Threshold Value
+≥ 0.7 kPa (5 mmHg, 0.2 inHg)
+
+Time Needed for Diagnosis: Less than 21 second
+
+GD(H4DO)-132
+
+12FO_US.book
+
+133 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BR:DTC P0451 EVAPORATIVE EMISSION SYSTEM PRESSURE SENSOR/
+SWITCH RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of ELCM pressure sensor output properties.
+Judge as NG when the ELCM pressure sensor output value is largely different from the intake manifold pressure when the ignition switch is ON.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+(4)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+Pressure sensor
+
+(5)
+(6)
+(7)
+
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+
+Intake manifold
+
+(9)
+(10)
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Ignition switch
+Engine speed
+Vehicle speed
+Soaking time
+Variation value of intake manifold pressure (absolute
+pressure) since ignition switch is turned to ON
+ELCM vacuum pump
+ELCM switching valve
+Purge control
+
+Enable Conditions
+ON
+< 300 rpm
+< 1 km/h (0.621 MPH)
+≥ 60 s
+< 1.332 kPa (9.99 mmHg, 0.39 inHg)
+Not in operation
+Open
+Not in operation
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis once at ignition ON.
+
+GD(H4DO)-133
+
+Fuel tank
+Canister
+
+12FO_US.book
+
+134 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+|ELCM pressure sensor output value – intake manifold
+pressure (absolute pressure) when ignition switch is ON|
+
+Threshold Value
+> 4.226 kPa (31.7 mmHg, 1.25 inHg)
+
+Time Needed for Diagnosis: 328 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+|ELCM pressure sensor output value – intake manifold
+pressure (absolute pressure) when ignition switch is ON|
+
+Threshold Value
+≤ 4.226 kPa (31.7 mmHg, 1.25 inHg)
+
+Time Needed for Diagnosis: 262 ms
+
+GD(H4DO)-134
+
+12FO_US.book
+
+135 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BS:DTC P0452 EVAPORATIVE EMISSION SYSTEM PRESSURE SENSOR/
+SWITCH LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the ELCM pressure sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+(4)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+Pressure sensor
+
+(5)
+(6)
+(7)
+
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+
+Intake manifold
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-135
+
+(9)
+(10)
+
+Fuel tank
+Canister
+
+12FO_US.book
+
+136 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 0.973 V
+
+Time Needed for Diagnosis: 1000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 0.973 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-136
+
+12FO_US.book
+
+137 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BT:DTC P0453 EVAPORATIVE EMISSION SYSTEM PRESSURE SENSOR/
+SWITCH HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the ELCM pressure sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+(4)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+Pressure sensor
+
+(5)
+(6)
+(7)
+
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+
+Intake manifold
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-137
+
+(9)
+(10)
+
+Fuel tank
+Canister
+
+12FO_US.book
+
+138 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.095 V
+
+Time Needed for Diagnosis: 1000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.095 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-138
+
+12FO_US.book
+
+139 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BU:DTC P0455 EVAPORATIVE EMISSION SYSTEM LEAK DETECTED (LARGE
+LEAK)
+1. OUTLINE OF DIAGNOSIS
+This diagnosis judges whether the ELCM operation is normal or not, and whether the evaporative emission
+system has leak and clogging or not.
+To purge the canister, after driving of 10 minutes or more, perform the five hours soaking after ignition switch
+OFF in order to stabilize the evaporative gas status. After five hours passed, ECM is activated by soaking timer, and the leak check is started.
+Judges whether the ELCM operation is normal or not, by measuring the reference pressure status via reference orifice (0.02 inch orifice). Judge as malfunction if the reference pressure is out of specified range. Then,
+judge whether there is a leak or not, by comparing the pressure (leak pressure) when the reference pressure
+and the evaporative emission system are in negative pressure condition. Judge as system leak in the evaporative emission system if the leak pressure is higher than reference pressure. Judge as clogging of pipe if
+the leak pressure becomes lower than the reference pressure within the specified amount of time.
+0.02 inch leak and 0.04 inch leak can be distinguished by measuring the leak pressure.
+The diagnosis results are stored inside ECM until the engine is started again.
+Diagnostic item
+Vacuum pump stuck
+Switching valve stuck to open
+Switching valve stuck to close
+Reference orifice flow large
+Reference orifice flow small
+Large leak
+• 0.04 inch leak
+• Fuel cap loose
+• Fuel cap off
+• System malfunction
+Very small leak
+• 0.02 inch leak
+—
+
+ELCM system (ELCM body)
+
+Leak check
+
+Clogging of pipe
+
+OUTLINE OF DIAGNOSIS
+5 hours after ignition switch turned off.
+ON
+ECM
+
+OFF
+ON
+
+Vacuum Pump
+
+OFF
+ON:Evap. side
+
+Switching Valve
+
+OFF:Orifice side
+Leak detection pump stuck
+
+Large leak
+
+Pressure Sensor
+
+Vent valve stuck close
+
+Very small leak
+Pref
+
+Reference orifice high flow
+Pref
+
+Pipe clogging
+Reference orifice low flow
+
+Vent valve stuck open
+
+GD(H4DO)-139
+
+Pleak
+
+EN-08949
+
+12FO_US.book
+
+140 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+2. COMPONENT DESCRIPTION
+ELCM consists of the pressure sensor, the reference orifice (diameter of 0.02 inch), the vacuum pump which
+introduces the negative pressure into evaporative emission system, and the switching valve which switches
+the passage to introduce the negative pressure.
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+
+(4)
+(5)
+(6)
+(7)
+
+Pressure sensor
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+(9)
+(10)
+
+Intake manifold
+Fuel tank
+Canister
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Activation of soaking timer
+Battery voltage
+Ignition switch
+Engine coolant temperature
+
+Enable Conditions
+Completed
+≥ 10.9 V
+OFF
+≥ 4.4 °C (39.9 °F)
+and
+< 45 °C (113 °F)
+≥ 4.4 °C (39.9 °F)
+and
+< 200 °C (392 °F)
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+and
+< 110 kPa (825 mmHg, 32.5 inHg)
+< 100 2 (26.42 US gal, 22 Imp gal)
+Done
+≤ 0.2
+≥ Value of Map 1
+Completed*
+
+Intake air temperature
+
+Atmospheric pressure
+
+Fuel level
+EVAP conc. learning during previous driving cycle
+Learning value of EVAP conc. during previous driving cycle
+Accumulated purge amount during previous driving cycle
+Soaking timer IC diagnosis
+
+*: Engine running time of 600 s or more is required during previous driving cycle
+
+Map 1
+Engine coolant temperature
+°C (°F)
+Accumulated purge amount during previous driving cycle
+g (oz)
+
+0 (32)
+
+30 (86)
+
+50 (122)
+
+500 (17.64)
+
+500 (17.64)
+
+8000
+(282.16)
+
+GD(H4DO)-140
+
+12FO_US.book
+
+141 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis only once when five hours has passed after ignition switch is OFF.
+
+5. DIAGNOSTIC METHOD
+Activated by soak timer
+ON
+ECM
+
+OFF
+ON
+
+Vacuum Pump
+
+OFF
+ON:Evap. side
+
+Switching Valve
+
+OFF:Orifice side
+
+Pressure Sensor
+
+Judge the leak is occurred or
+not by comparing the pressures.
+Evap. System
+target pressure calculation
+Mode
+A
+
+B
+
+C
+
+D
+
+E
+EN-08950
+
+Mode
+A
+
+Explanation of Mode
+Vacuum pump operation confirmation and characteristics stability
+Measurement of reference pressure for setting the target negative pressure
+Switching valve operation confirmation
+Clogging of pipe diagnosis and leak pressure measurement
+Reference pressure measurement for judgment
+
+B
+C
+D
+E
+
+ENABLE
+CONDITION
+
+satisfied
+
+not satisfied
+
+Mode
+A
+NG
+
+OK
+
+Mode
+B
+NG
+
+OK
+
+Mode
+C
+
+OK
+
+NG
+
+Mode
+D
+NG
+
+Diagnosis Period
+7 s or less & 300 s
+40 s or less
+12 s or less
+900 s or less
+40 s or less
+
+OK
+
+Mode
+E
+
+OK
+END
+
+NG
+
+EN-08956
+
+GD(H4DO)-141
+

@@ -1,0 +1,413 @@
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Pipe
+BRAKE
+
+13.Brake Pipe
+
+C: INSPECTION
+
+A: REMOVAL
+
+Make sure there are no cracks, breakage or damage on hoses. Check the joint for fluid leakage. If
+any cracks, breakage, damage or fluid leakage is
+found, repair or replace the pipes.
+
+CAUTION:
+• Yellow connectors and harnesses with yellow tapes around them are the connectors and
+harnesses for the airbag system. Using a tester
+above such circuits may cause malfunction of
+airbag system. Follow the cautions for the airbag system in this case. <Ref. to AB-5, CAUTION, General Description.>
+• Be careful not to damage the airbag system
+wiring harness when servicing the center brake
+pipe.
+• When removing the brake pipe, do not bend.
+
+NOTE:
+Use a mirror when inspecting back sides and other
+locations which are hard to see.
+
+NOTE:
+The airbag system wiring harness is routed near
+the center brake pipe.
+
+B: INSTALLATION
+CAUTION:
+• Yellow connectors and harnesses with yellow tapes around them are the connectors and
+harnesses for the airbag system. Using a tester
+above such circuits may cause malfunction of
+airbag system. Follow the cautions for the airbag system in this case. <Ref. to AB-5, CAUTION, General Description.>
+• Be careful not to damage the airbag system
+wiring harness when servicing the center brake
+pipe.
+• When installing the brake pipe, do not bend.
+• After installing the brake pipe and hose, perform air bleed.
+• After installing the brake hoses, make sure
+that they do not contact the tires or suspension
+assembly, etc.
+NOTE:
+The airbag system wiring harness is routed near
+the center brake pipe.
+Brake pipe tightening torque:
+Refer to “COMPONENT” of “General Description”.
+Front brake pipes & hoses: <Ref. to BR-7,
+FRONT BRAKE PIPES AND HOSES, COMPONENT, General Description.>
+Center and rear brake pipes & hoses: <Ref.
+to BR-8, CENTER AND REAR BRAKE
+PIPES & HOSES, COMPONENT, General
+Description.>
+
+BR-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Pedal
+BRAKE
+
+14.Brake Pedal
+
+2. AT MODEL
+
+A: REMOVAL
+1. MT MODEL
+1) Remove the steering column. <Ref. to PS-16,
+REMOVAL, Steering Column.>
+2) Disconnect the connector from clutch switch.
+3) Disconnect the connector from stop light switch.
+4) Remove the clevis pin which secures the pedal
+and operating rod.
+
+1) Remove the steering column. <Ref. to PS-16,
+REMOVAL, Steering Column.>
+2) Disconnect the connector from stop light switch.
+3) Remove the clevis pin which secures the brake
+pedal and operating rod.
+
+(2)
+(3)
+
+(1)
+(2)
+(4)
+
+(3)
+
+BR-00686
+(1)
+
+(1)
+(2)
+(3)
+(4)
+
+(4)
+BR-00686
+
+(1)
+(2)
+(3)
+(4)
+
+Clevis pin
+Snap pin
+Operating rod
+Pedal
+
+Clevis pin
+Snap pin
+Operating rod
+Brake pedal
+
+4) Remove the bolts and nuts which secure the
+brake pedal bracket.
+
+5) Remove the nut which secures the clutch master
+cylinder.
+6) Remove the bolt and nut which secures the pedal bracket.
+
+BR-00724
+
+BR-00128
+
+BR-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Pedal
+BRAKE
+
+B: INSTALLATION
+1) Install the bolt and nut which secure the brake
+pedal bracket.
+
+Deflection of brake pedal:
+Limit
+5.0 mm (0.197 in) or less
+
+Tightening torque:
+18 N·m (1.84 kgf-m, 13.3 ft-lb)
+2) Install clevis pin and snap pin which secure the
+operating rod to the brake pedal.
+
+(1)
+
+NOTE:
+• Replace with a new clevis pin.
+• Apply NIGTIGHT LYW No. 2 grease to the clevis
+pin.
+BR-00105
+
+(1) Brake pedal
+
+(2)
+
+2) Check the position of the pedal pad.
+
+(3)
+
+Pedal height L:
+150 — 160 mm (5.91 — 6.29 in)
+
+(1)
+
+Brake pedal free play A:
+0.5 — 2 mm (0.020 — 0.079 in) [When pulling
+the brake pedal upward with a force of less
+than 10 N (1 kgf, 2 lbf).]
+
+(4)
+BR-00686
+
+(1)
+(2)
+(3)
+(4)
+
+Clevis pin
+Snap pin
+Operating rod
+Brake pedal
+
+(1)
+(4)
+
+3) Connect the stop light switch connector.
+4) Check that the brake light operate properly.
+5) Check the brake pedal after installation. <Ref. to
+BR-39, INSPECTION, Brake Pedal.>
+
+(3)
+
+(2)
+
+A
+
+L
+
+C: INSPECTION
+
+PM-00452
+
+1) Move the brake pedal pads in a horizontal direction with a force of approx. 10 N (1 kgf, 2 lbf), and
+check that the pedal deflection is in the range of
+specifications.
+CAUTION:
+If excessive deflection is noted, replace with a
+new bushing.
+
+(1)
+(2)
+(3)
+(4)
+
+Stop light switch
+Mat
+Toe board
+Brake booster operating rod
+
+3) If the inspection result is not within the specification, loosen the lock nuts of brake booster operating rod, and rotate the rod to adjust the pedal height
+L within the specification.
+4) Tighten the lock nut.
+Tightening torque:
+22 N·m (2.24 kgf-m, 16.2 ft-lb)
+
+BR-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Stop Light Switch
+BRAKE
+
+15.Stop Light Switch
+
+C: INSPECTION
+
+A: REMOVAL
+
+1. INSPECT THE SPECIFIED POSITION
+
+1) Disconnect the ground cable from battery.
+2) Disconnect the stop light switch connector.
+3) Loosen the nuts, remove the screw of the stop
+light switch (1), and remove stop light switch.
+
+1) If the stop light switch does not operate properly
+(or if it is not secured at the specified position), replace with a new part.
+Specified position L:
+2 mm (0.079 in)
+
+L
+(1)
+
+BR-00107
+
+B: INSTALLATION
+
+BR-00109
+
+1) Install the stop light switch onto the bracket with
+screws and position it with the nut.
+2) Adjust the stop light switch position, and then
+tighten the nut.
+<Ref. to BR-41, ADJUSTMENT, Stop Light
+Switch.>
+
+2) Measure the clearance between the threaded
+end of the stop light switch and the stopper.
+CAUTION:
+Be careful not to rotate the stop light switch.
+Stop light switch clearance A:
+0.3 mm (0.012 in)
+
+Tightening torque:
+8 N·m (0.82 kgf-m, 5.9 ft-lb)
+
+(1)
+
+A
+
+(2)
+T
+
+(3)
+BR-00110
+
+(1) Stop light switch
+(2) Stopper
+(3) Brake pedal
+
+BR-00108
+
+3) Adjust the position of the stop light switch if the
+inspection result is not within the standard value.
+CAUTION:
+Be careful not to rotate the stop light switch.
+
+BR-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Stop Light Switch
+BRAKE
+
+2. INSPECT THE RESISTANCE
+1) If the stop light switch does not operate properly,
+replace with a new part.
+2) Measure the resistance between stop light
+switch terminals.
+
+2 1
+4 3
+
+BR-00711
+
+Pedal
+Released
+Depressed
+
+Terminal No.
+
+Standard
+1 MΩ or more
+Less than 1 Ω
+
+2 and 3
+
+3) Replace the stop light switch if the inspection result is not within the standard value.
+
+D: ADJUSTMENT
+Loosen the lock nut, and adjust the stop light switch
+position until the clearance (A) between the threaded end of the stop light switch and stopper becomes 0.3 mm (0.012 in). Then, tighten the lock
+nut.
+Tightening torque:
+8 N·m (0.82 kgf-m, 5.9 ft-lb)
+(1)
+(2)
+(3)
+A
+
+(4)
+(5)
+BR-00111
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Stop light switch
+Lock nut A
+Lock nut B
+Stopper
+Brake pedal
+
+NOTE:
+Tighten lock nut B until the threaded end of switch
+contacts with stopper. Hold the switch so that it
+does not rotate, then loosen the lock nut B approx.
+60°. The clearance (A) will become approximately
+0.3 mm (0.012 in).
+
+BR-41
+

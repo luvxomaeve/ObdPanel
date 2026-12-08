@@ -1,0 +1,442 @@
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Thermostat
+COOLING
+
+5. Thermostat
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Lift up the vehicle.
+3) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+4) Drain engine coolant. <Ref. to CO(H4DO)-13, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+5) Remove the front exhaust pipe. <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+6) Disconnect the radiator outlet hose from thermostat cover.
+
+CO-02788
+
+CO(H4DO)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Thermostat
+COOLING
+
+7) Remove the thermostat cover, and then remove the gasket and thermostat.
+
+(C)
+
+(B)
+(A)
+
+CO-02810
+
+(A)
+
+Thermostat cover
+
+(B)
+
+Gasket
+
+(C)
+
+Thermostat
+
+B: INSTALLATION
+1) Install a gasket to thermostat.
+NOTE:
+Use a new gasket.
+2) Install the thermostat and thermostat cover.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(C)
+
+(B)
+(A)
+
+CO-02812
+
+(A)
+
+Thermostat cover
+
+(B)
+
+Gasket
+
+CO(H4DO)-20
+
+(C)
+
+Thermostat
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Thermostat
+COOLING
+
+3) Connect the radiator outlet hose to thermostat cover.
+
+CO-02788
+
+4) Install the front exhaust pipe. <Ref. to EX(H4DO)-8, INSTALLATION, Front Exhaust Pipe.>
+5) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+6) Lower the vehicle.
+7) Connect the battery ground terminal.
+
+SC-02510
+
+8) Fill engine coolant. <Ref. to CO(H4DO)-13, FILLING OF ENGINE COOLANT, REPLACEMENT, Engine
+Coolant.>
+
+CO(H4DO)-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Thermostat
+COOLING
+
+C: INSPECTION
+1) Check that the thermostat does not have deformation, cracks or damage.
+2) Check that the thermostat valve closes completely at an ambient temperature.
+3) Immerse the thermostat and a thermometer in water. Raise water temperature gradually, and check the
+temperature and valve lift when the valve begins to open and when the valve is fully opened. Replace the
+thermostat if faulty.
+NOTE:
+• During the test, agitate the water for even temperature distribution.
+• Leave the thermostat in the boiling water for five minutes or more before measuring the valve lift.
+• Hold the thermostat with a wire or the like to avoid contacting with container bottom.
+Starting temperature to open:
+86 — 90°C (187 — 194°F)
+Full open temperature:
+95°C (203°F)
+Total valve lift:
+8.0 mm (0.315 in) or more
+
+(A)
+
+(B)
+
+CO-02795
+
+(A)
+
+Thermometer
+
+(B)
+
+Thermostat
+
+CO(H4DO)-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+6. Radiator
+A: REMOVAL
+CAUTION:
+The radiator is pressurized when the engine and radiator are hot. Wait until engine and radiator cool
+down before working on the radiator.
+1) Remove the V-belt covers.
+
+SC-02480
+
+2) Disconnect the ground cable from battery.
+
+SC-02510
+
+3) Lift up the vehicle.
+4) Drain engine coolant. <Ref. to CO(H4DO)-13, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+
+CO(H4DO)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+5) Disconnect the radiator outlet hose from thermostat cover.
+
+CO-02811
+
+6) Disconnect the ATF radiator hose from ATF pipe. (AT model)
+NOTE:
+Plug the ATF pipe to prevent ATF from leaking.
+
+CO-02853
+
+7) Lower the vehicle.
+8) Remove the air intake duct (rear). <Ref. to IN(H4DO)-14, REMOVAL, Air Intake Duct.>
+9) Remove the reservoir tank. <Ref. to CO(H4DO)-40, REMOVAL, Reservoir Tank.>
+
+CO(H4DO)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+10) Disconnect the connector (A) from the main fan motor assembly and the connector (B) from the sub fan
+motor assembly.
+
+(A)
+
+CO-02789
+
+(B)
+
+CO-02813
+
+CO(H4DO)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+11) Disconnect the radiator inlet hose from the water pipe assembly.
+
+CO-02792
+
+12) Remove the radiator upper brackets.
+
+CO-02793
+
+13) Lift the radiator up and away from vehicle.
+
+CO(H4DO)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+B: INSTALLATION
+1) Attach the radiator lower cushion to the radiator lower bracket.
+
+CO-02808
+
+2) Install the radiator to vehicle.
+NOTE:
+Make pins on the lower side of radiator be fitted into the radiator lower cushions.
+3) Install the radiator upper brackets.
+Tightening torque:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+CO-02793
+
+CO(H4DO)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+4) Connect the radiator inlet hose to the water pipe assembly.
+
+CO-02792
+
+5) Connect the connector (A) to the main fan motor assembly and the connector (B) to the sub fan motor assembly.
+
+(A)
+
+CO-02789
+
+CO(H4DO)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+(B)
+
+CO-02813
+
+6) Install the reservoir tank. <Ref. to CO(H4DO)-40, INSTALLATION, Reservoir Tank.>
+7) Install the air intake duct (rear). <Ref. to IN(H4DO)-14, INSTALLATION, Air Intake Duct.>
+8) Lift up the vehicle.
+9) Connect the ATF radiator hose to the ATF pipe. (AT model)
+NOTE:
+Use a new ATF radiator hose.
+
+CO-02853
+
+CO(H4DO)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+10) Connect the radiator outlet hose.
+
+CO-02811
+
+11) Lower the vehicle.
+12) Connect the battery ground terminal.
+
+SC-02510
+
+CO(H4DO)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+13) Install the V-belt cover.
+Tightening torque:
+13 N·m (1.3 kgf-m, 9.6 ft-lb)
+
+SC-02480
+
+14) Fill engine coolant. <Ref. to CO(H4DO)-13, FILLING OF ENGINE COOLANT, REPLACEMENT, Engine
+Coolant.>
+15) Check the ATF level. (AT model) <Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+
+C: INSPECTION
+1) Check that the radiator does not have deformation, cracks or damage.
+2) Check that the hose has no cracks, damage or loose part.
+3) Remove the radiator cap, fill the radiator with engine coolant, and then install the radiator cap tester to the
+filler neck of radiator.
+
+CO-02801
+
+CO(H4DO)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+4) Apply a pressure of 157 kPa (1.6 kgf/cm2, 23 psi) to the radiator, and check the following items.
+• Leakage from the radiator or its vicinity
+• Leakage from the hose or its connections
+CAUTION:
+• Engine should be turned off.
+• Wipe engine coolant from check points in advance.
+• Be careful not to deform the filler neck of radiator when installing and removing the radiator cap
+tester.
+• Be careful of engine coolant from spurting out when removing the radiator cap tester.
+
+CO(H4DO)-32
+

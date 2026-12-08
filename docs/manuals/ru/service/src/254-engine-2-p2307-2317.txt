@@ -1,0 +1,725 @@
+12FO_US.book
+
+153 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+≥ 1 second
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-153
+
+12FO_US.book
+
+154 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BY:DTC P0448 EVAPORATIVE EMISSION CONTROL SYSTEM VENT CONTROL
+CIRCUIT SHORTED
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the drain valve.
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(19)
+
+(14)
+
+(9)
+
+(10)
+
+(15)
+
+(11)
+
+(16)
+
+(12)
+
+(8)
+
+(13)
+
+(17)
+
+(7)
+
+(4)
+
+(5)
+
+(2)
+
+(1)
+
+(19)
+
+(6)
+
+(18)
+
+(3)
+EN-02294
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Bobbin
+Coil
+Diode
+Stator core
+End plate
+Body
+Yoke
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Magnetic plate
+Shaft
+Plate
+Valve
+Housing
+Filter
+Retainer
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-154
+
+(15)
+(16)
+(17)
+(18)
+(19)
+
+Diaphragm
+Movable core
+Spring
+Cover
+O-ring
+
+12FO_US.book
+
+155 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+≥ 1 second
+High
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+≥ 1 second
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-155
+
+12FO_US.book
+
+156 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BZ:DTC P0451 EVAPORATIVE EMISSION CONTROL SYSTEM PRESSURE
+SENSOR
+1. OUTLINE OF DIAGNOSIS
+Detect malfunctions of tank pressure sensor output property by the following two diagnoses.
+• DRIFT DIAGNOSIS
+To detect drift malfunction and offset malfunction of tank pressure sensor, activate ECM in the predetermined
+soaking time after turning the ignition switch OFF, and check that the tank pressure sensor input value is
+equivalent to the barometric pressure.
+For vehicles equipped with pressure control valve, be sure to open the pressure control valve when performing the diagnosis, because the pressure inside the tank increases if the ambient temperature rises during
+soaking.
+• Stuck Diagnosis
+When there is no pressure variation, which should have occurred in the tank considering the operation status, judge as NG.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+(2)
+
+(A)
+
+(B)
+
+(C)
+
+EN-03875
+
+(A)
+
+Output voltage
+
+(B)
+
+Input voltage
+
+(1)
+
+Connector
+
+(2)
+
+Terminals
+
+GD(H4DOTC)-156
+
+(C)
+
+To fuel tank
+
+12FO_US.book
+
+157 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+<DRIFT DIAGNOSIS>
+Secondary Parameters
+Soaking time
+Ignition switch
+Battery voltage
+Atmospheric pressure
+Fuel temperature
+Intake air temperature
+
+Cumulative amount of purge during previous
+driving cycle
+Fuel level when the ignition switch is OFF
+
+Enable Conditions
+≥ 3600 s × 3 time(s)
+OFF
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+< 55 °C (131 °F)
+> –10 °C (14 °F)
+and
+< 55 °C (131 °F)
+≥ Value from Map
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+and
+< 54.4 2 (14.37 US gal, 11.97 Imp gal)
+
+Map
+Ambient air temperature
+°C (°F)
+Cumulative amount of purge
+during previous driving cycle
+g (oz)
+
+25
+(77)
+
+35
+(95)
+
+40
+(104)
+
+45
+(113)
+
+500 (17.64)
+
+2200
+(77.59)
+
+3000
+(105.81)
+
+3800
+(134.03)
+
+<Stuck Diagnosis>
+Secondary Parameters
+Elapsed time after starting the engine
+Fuel level
+Fuel temperature
+Battery voltage
+Atmospheric pressure
+
+Enable Conditions
+≥ 60 s
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+< 55 °C (131 °F)
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+
+4. GENERAL DRIVING CYCLE
+<DRIFT DIAGNOSIS>
+Perform the diagnosis only once when 3600 s × 3 time(s) has passed after the ignition switch is OFF.
+<Stuck Diagnosis>
+• Perform the diagnosis continuously after 60 s have passed since the engine started.
+• Pay attention to the fuel level and temperature.
+
+GD(H4DOTC)-157
+
+12FO_US.book
+
+158 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+<DRIFT DIAGNOSIS>
+Abnormality Judgment
+Judge as NG when one of the following conditions is established.
+Judgment Value
+Malfunction Criteria
+Tank pressure sensor learning value
+
+Tank pressure sensor measured value – Tank pressure sensor learning value
+
+Threshold Value
+≥ 0.7 kPa (5.181 mmHg, 0.2 inHg)
+or
+< –0.7 kPa (–5.181 mmHg, –0.2 inHg)
+≥ 0.3 kPa (2.161 mmHg, 0.1 inHg)
+or
+< –0.3 kPa (–2.161 mmHg, –0.1 inHg)
+
+Time Needed for Diagnosis: 10 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Tank pressure sensor learning value
+
+Tank pressure sensor measured value – Tank pressure sensor learning value
+
+Threshold Value
+< 0.7 kPa (5.181 mmHg, 0.2 inHg)
+and
+≥ –0.7 kPa (–5.181 mmHg, –0.2 inHg)
+< 0.3 kPa (2.161 mmHg, 0.1 inHg)
+and
+≥ –0.3 kPa (–2.161 mmHg, –0.1 inHg)
+
+Time Needed for Diagnosis: 10 seconds
+<Stuck Diagnosis>
+Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Number of times that the difference between the Max. fuel level every 60 s and
+Min. fuel level every 60 s is 2 2 (0.53 US gal, 0.44 Imp gal) or more (with
+enable condition established)
+Maximum – Minimum tank pressure (with enable condition completed)
+Maximum – Minimum fuel temperature (with enable condition completed)
+
+Threshold Value
+≥ 16 time(s)
+
+< 0 kPa (0.375 mmHg, 0 inHg)
+≥ 7 °C (12.6°F)
+
+If the difference between the Max. fuel level every 60 s and Min. fuel level every 60 s is less than 2 2 (0.53
+US gal, 0.44 Imp gal), extend 60 s and make judgment with the Max. and Min. values for the fuel level in 60
+s × 2. If there is no difference after the extension of 60 s, extend the time (60 s × 3, 60 s × 4, 60 s × 5) and
+continue the judgment. If the difference between the Max. fuel level every 60 s and Min. fuel level every 60
+s is 2 2 (0.53 US gal, 0.44 Imp gal) or more, the diagnosis counter counts up.
+Time Needed for Diagnosis: 60 s × 16 time(s) or more
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Maximum – Minimum tank pressure
+
+Threshold Value
+≥ 0 kPa (0.375 mmHg, 0 inHg)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-158
+
+12FO_US.book
+
+159 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CA:DTC P0452 EVAPORATIVE EMISSION CONTROL SYSTEM PRESSURE
+SENSOR LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the fuel tank pressure sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+(2)
+
+(A)
+
+(B)
+
+(C)
+
+EN-03875
+
+(A)
+
+Output voltage
+
+(B)
+
+Input voltage
+
+(1)
+
+Connector
+
+(2)
+
+Terminals
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-159
+
+(C)
+
+To fuel tank
+
+12FO_US.book
+
+160 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Fuel tank pressure
+Battery voltage
+
+Threshold Value
+< –7.5 kPa (–55.9 mmHg, –2.2 inHg)
+≥ 10.9 V
+
+Time Needed for Diagnosis: 15000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Fuel tank pressure
+Battery voltage
+
+Threshold Value
+≥ –7.5 kPa (–55.9 mmHg, –2.2 inHg)
+≥ 10.9 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-160
+
+12FO_US.book
+
+161 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CB:DTC P0453 EVAPORATIVE EMISSION CONTROL SYSTEM PRESSURE
+SENSOR HIGH INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the fuel tank pressure sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+(2)
+
+(A)
+
+(B)
+
+(C)
+
+EN-03875
+
+(A)
+
+Output voltage
+
+(B)
+
+Input voltage
+
+(1)
+
+Connector
+
+(2)
+
+Terminals
+
+(C)
+
+3. ENABLE CONDITION
+Secondary Parameters
+Time needed for all secondary parameters to be in enable conditions
+Vehicle speed
+All conditions of EVAP canister purge
+Learning value of evaporation gas concentration (left and right)
+Main feedback compensation coefficient
+(left and right)
+Battery voltage
+
+Enable Conditions
+≥ 5000 ms
+≥ 2 km/h (1.2 MPH)
+Completed
+< 0.08
+≥ 0.9
+≥ 10.9 V
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis when purging enable conditions are met without idling.
+
+GD(H4DOTC)-161
+
+To fuel tank
+
+12FO_US.book
+
+162 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Fuel tank pressure
+Fuel temperature
+Barometric pressure
+
+Threshold Value
+≥ 7.9 kPa (59.6 mmHg, 2.3 inHg)
+< 55 °C (131 °F)
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+
+Time Needed for Diagnosis: 15000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Fuel tank pressure
+
+Threshold Value
+< 7.9 kPa (59.6 mmHg, 2.3 inHg)
+
+Time Needed for Diagnosis: Less than 1 second
+
+CC:DTC P0456 EVAPORATIVE EMISSION CONTROL SYSTEM LEAK DETECTED (VERY SMALL LEAK)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0442. <Ref. to GD(H4DOTC)-136, DTC P0442 EVAPORATIVE
+EMISSION CONTROL SYSTEM LEAK DETECTED (SMALL LEAK), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+CD:DTC P0457 EVAPORATIVE EMISSION CONTROL SYSTEM LEAK DETECTED (FUEL CAP LOOSE/OFF)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0442. <Ref. to GD(H4DOTC)-136, DTC P0442 EVAPORATIVE
+EMISSION CONTROL SYSTEM LEAK DETECTED (SMALL LEAK), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-162
+
+12FO_US.book
+
+163 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CE:DTC P0458 EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE
+CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the purge control solenoid valve.
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(B)
+
+(A)
+
+EN-02197
+
+(A)
+
+To canister
+
+(B)
+
+To intake manifold
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+
+Enable Conditions
+≥ 10.9 V
+≥ 1 second
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis after starting the engine.
+
+GD(H4DOTC)-163
+

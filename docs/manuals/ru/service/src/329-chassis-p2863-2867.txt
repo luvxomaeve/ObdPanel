@@ -1,0 +1,318 @@
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire Pressure Monitoring System
+WHEEL AND TIRE SYSTEM
+
+5. Tire Pressure Monitoring
+System
+
+2. TPMS & KEYLESS ENTRY CONTROL
+MODULE
+
+A: REMOVAL
+1. TRANSMITTER (SNAP IN TYPE)
+1) Remove the wheels from the vehicle. <Ref. to
+WT-4, REMOVAL, Tire and Wheel.>
+2) Remove the tires from wheels.
+CAUTION:
+Use a tire changer when removing the tire from
+the wheel.
+3) Loosen the screw to remove the transmitter from
+the valve stem.
+
+NOTE:
+TPMS control module is integrated into keyless entry control module.
+1) Disconnect the ground cable from battery.
+2) Remove the left rear quarter trim. <Ref. to EI-60,
+REMOVAL, Rear Quarter Trim.>
+3) Disconnect the harness connector.
+4) Remove the bolt and then remove the TPMS &
+keyless entry control module.
+
+NOTE:
+Replace the valve and screw with a new part when
+reusing transmitter.
+(3)
+(2)
+
+(4)
+SL-00903
+
+(1)
+
+WT-00125
+
+(1)
+(2)
+(3)
+(4)
+
+Wheel
+Transmitter
+Screw
+Valve
+
+4) Remove the valve from the wheel.
+
+WT-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire Pressure Monitoring System
+WHEEL AND TIRE SYSTEM
+
+B: INSTALLATION
+1. TRANSMITTER (SNAP IN TYPE)
+CAUTION:
+Use the new transmitter assembly or replace
+the new valve and screw, when installing.
+1) Replace the valve and screw with a new part
+when reusing transmitter.
+
+2. TPMS & KEYLESS ENTRY CONTROL
+MODULE
+Install each part in the reverse order of removal.
+Tightening torque:
+13 N·m (1.33 kgf-m, 9.6 ft-lb)
+
+(2)
+
+(1)
+
+4) Install the wheels to vehicle. <Ref. to WT-4, INSTALLATION, Tire and Wheel.>
+5) Register the transmitter ID to the tire pressure
+monitoring control module. <Ref. to TPM(diag)-13,
+Register Transmitter (ID).>
+
+C: ADJUSTMENT
+(3)
+
+Re-register the transmitter ID when transmitter has
+been replaced. <Ref. to TPM(diag)-13, Register
+Transmitter (ID).>
+Re-register the keyless transmitter when TPMS &
+keyless entry control module has been replaced.
+<Ref. to SL-45, REGISTRATION OF KEYLESS
+TRANSMITTER WITH SUBARU SELECT MONITOR, REPLACEMENT, Transmitter.>
+
+WT-00167
+
+(1) Screw
+(2) Transmitter
+(3) Valve
+
+Tightening torque:
+1.4 N·m (0.14 kgf-m, 1.0 ft-lb)
+2) Install the transmitter to the wheel by aligning it
+with valve hole.
+NOTE:
+When using the jig that pulls the valve cap by hooking its neck part, use another short-type cap.
+3) Install the tires to wheels.
+CAUTION:
+• Use a tire changer when installing tire to
+wheel.
+• To prevent damaging the transmitter, set the
+tire changer boom in the position as shown in
+the figure.
+(4)
+(3)
+
+(2)
+
+(5)
+(6)
+
+(1)
+WT-00130
+
+(1) Transmitter
+(2) Direction of turn table rotation
+(3)
+(4)
+(5)
+(6)
+
+135°
+Tire changer boom
+90°
+Starting point for fitting the bead to the rim
+
+WT-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+WHEEL AND TIRE SYSTEM
+
+6. General Diagnostic Table
+A: INSPECTION
+Symptoms
+Wheel is out of balance.
+
+Possible cause
+Improperly inflated tire.
+Uneven wear
+
+Corrective action
+Adjust the tire pressure.
+Check the tire referring to Abnormal tire wear in this
+table, carry out the procedure and replace the tire.
+Check the front wheel alignment. <Ref. to FS-7,
+INSPECTION, Wheel Alignment.>
+Check the rear wheel alignment. <Ref. to RS-8,
+INSPECTION, Wheel Alignment.>
+Check the front strut. <Ref. to FS-23, INSPECTION,
+Front Strut.>
+Check the rear shock absorber. <Ref. to RS-14,
+INSPECTION, Rear Shock Absorber.>
+Check the front axle. <Ref. to DS-16, INSPECTION,
+Front Axle.>
+Check the front hub unit bearing. <Ref. to DS-18,
+INSPECTION, Front Hub Unit Bearing.>
+Check the rear hub unit bearing. <Ref. to DS-25,
+INSPECTION, Rear Hub Unit Bearing.>
+Adjust the tire pressure.
+Check the tire referring to Abnormal tire wear in this
+table, carry out the procedure and replace the tire.
+Inspect the front stabilizer. <Ref. to FS-15, INSPECTION, Front Stabilizer.>
+Check the front wheel alignment. <Ref. to FS-7,
+INSPECTION, Wheel Alignment.>
+Check the rear wheel alignment. <Ref. to RS-8,
+INSPECTION, Wheel Alignment.>
+Adjust the tire pressure.
+Check the tire referring to Abnormal tire wear in this
+table, carry out the procedure and replace the tire.
+Check the wheel balance. <Ref. to WT-6, WHEEL BALANCING, INSPECTION, Tire and Wheel.>
+Check the front axle. <Ref. to DS-16, INSPECTION,
+Front Axle.>
+Check the front hub unit bearing. <Ref. to DS-18,
+INSPECTION, Front Hub Unit Bearing.>
+Check the rear hub unit bearing. <Ref. to DS-25,
+INSPECTION, Rear Hub Unit Bearing.>
+Adjust the tire pressure.
+Check the wheel balance. <Ref. to WT-6, WHEEL BALANCING, INSPECTION, Tire and Wheel.>
+Check the front wheel alignment. <Ref. to FS-7,
+INSPECTION, Wheel Alignment.>
+Check the rear wheel alignment. <Ref. to RS-8,
+INSPECTION, Wheel Alignment.>
+
+Front wheel alignment
+Rear wheel alignment
+Front strut
+Rear shock absorber
+Front axle
+Front hub unit bearing
+Rear hub unit bearing
+Vehicle is abnormally out of
+balance.
+
+Improperly inflated tire.
+Uneven wear
+Front stabilizer
+Front wheel alignment
+Rear wheel alignment
+
+Abnormal wheel vibration
+
+Improperly inflated tire.
+Uneven wear
+Improper wheel balancing
+Front axle
+Front hub unit bearing
+Rear hub unit bearing
+
+Abnormal tire wear
+
+Improperly inflated tire.
+Improper wheel balancing
+Front wheel alignment
+Rear wheel alignment
+
+WT-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+WHEEL AND TIRE SYSTEM
+
+WT-12
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+TIRE PRESSURE MONITORING SYSTEM
+(DIAGNOSTICS)
+
+TPM(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+General Description ...................................................................................3
+Electrical Component Location ..................................................................5
+Control Module I/O Signal ..........................................................................6
+Subaru Select Monitor ................................................................................7
+Read Diagnostic Trouble Code (DTC) .....................................................10
+Clear Memory Mode .................................................................................11
+Read Current Data ...................................................................................12
+Register Transmitter (ID) ..........................................................................13
+Display Transmitter (ID) ...........................................................................14
+Inspection Mode .......................................................................................15
+Tire Pressure Warning Light / Trouble Indicator Light Illumination Pattern .. 16
+List of Diagnostic Trouble Code (DTC) ....................................................21
+Diagnostic Procedure with Diagnostic Trouble Code (DTC) ....................23
+General Diagnostic Table .........................................................................33
+

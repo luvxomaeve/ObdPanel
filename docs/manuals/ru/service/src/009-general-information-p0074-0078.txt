@@ -1,0 +1,436 @@
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+29.STARTING CONDITION
+
+36.AUDIO
+
+Start the engine and check that the engine starts
+smoothly. If the battery voltage is low, recharge or
+replace the battery. If any noises are observed, immediately stop the engine and check and repair the
+abnormal components.
+
+1) Check if the AM/FM radio broadcasting can be
+heard.
+2) Check that all the radio functions work properly
+and the noise level is normal.
+3) Check the CD and AUX for normal operation.
+4) Check that the AUX is installed into the console
+without looseness.
+
+30.EXHAUST SYSTEM
+Listen to the exhaust noise to see if no exhaust gas
+leak or abnormal noises are observed.
+
+37.ACCESSORY POWER SUPPLY SOCKET
+
+Check that all indicator lights and warning lights operate normally.
+
+1) Check operation of the accessory power supply
+socket in console box.
+2) Check operation of the accessory power supply
+socket in luggage room.
+
+32.HEATER & VENTILATION
+
+38.LIGHTING SYSTEM
+
+Operate the heater & ventilation system to check
+for normal airflow outlet control, air inlet control, airflow capacity and heating performance.
+
+1) Check the headlight operations.
+2) Check the stop light operation.
+3) Check other lights for normal operations.
+
+33.AIR CONDITIONER
+
+39.WINDOW WASHER
+
+Operate the air conditioner. Check that the A/C
+compressor operates normally and enough cooling
+is provided.
+
+Check that the window washer system injects
+washer fluid to the specified area of the windshield
+and rear window glass shown in the figure.
+
+NOTE:
+To prevent the insufficient lubrication of the air conditioner, operate the air conditioner for five minutes
+at idling.
+
+Front injection position:
+A: 250 mm (9.84 in)
+B: 279 mm (10.99 in)
+
+31.INDICATOR AND WARNING LIGHTS
+
+(2)
+
+34.CLOCK
+Check the clock for normal operations and enough
+accuracy.
+
+35.ANTENNA
+B
+
+Install the antenna.
+1) Remove the cap from the antenna base.
+2) Tighten the antenna rod on the rear seat by hand
+in the direction indicated by the arrow to install.
+
+(1)
+
+A
+
+(1)
+
+A
+
+PI-00672
+
+(1) Washer nozzle
+(2) Center of lower nozzle
+
+Rear injection position:
+A: 72°
+B: 45 mm (1.8 in)
+C: 36 mm (1.4 in)
+PI-00510
+
+3) Make sure that radio reception operates correctly after installation.
+
+B
+
+C
+A
+
+WW-00564
+
+PI-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+40.NAVIGATION SYSTEM
+
+48.SHIFT CONTROL
+
+1) Check all display functions for normal operation.
+(Refer to the owner’s manual for the operation procedures.)
+2) Check that the navigation and audio systems operate normally.
+3) Check that the noise level is acceptable and the
+CD and AUX units operate normally.
+4) Check that the AUX is installed into the console
+without looseness.
+
+• AT MODEL
+
+41.WIPER
+Check the front and rear wipers for normal operations.
+
+1) Turn the ignition switch to ON.
+2) While brake pedal is not depressed, check if the
+select lever does not move from “P” range.
+3) While brake pedal is depressed, check if the select lever moves from “P” range.
+4) Set the select lever to other than “P” range.
+5) When the ignition switch is turned to OFF, check
+if the ignition key switch cannot be removed.
+6) Set the AT selector lever to each gear position
+while checking that the demanded gear position is
+correctly attained.
+
+42.POWER WINDOW
+Operate the power window switches one by one to
+check that each of the power windows goes up and
+down without noises.
+
+43.SUNROOF
+Check that the sunroof operates normally.
+
+44.REAR DEFOGGER SYSTEM
+Check that the rear defogger system operates normally.
+
+PI-00449
+
+Selector
+position
+
+45.DOOR MIRROR
+Check that the remote control door mirror operates
+normally.
+
+D
+Manual
+mode
+
+46.PARKING BRAKE
+
+1st
+OK
+
+Gear position
+2nd
+3rd
+OK
+OK
+
+4th
+OK
+
+OK
+
+OK
+
+OK
+
+OK
+
+Check the parking brake for normal operations.
+When pulling the parking brake lever with a force of
+196 N (20 kgf, 44 lb), check that the lever stroke of
+parking brake lever is 7 to 8 notches.
+
+• MT MODEL
+
+47.BRAKE TEST
+
+Operate the cruise control system. Check that the
+system is activated and deactivated correctly.
+
+Check the foot brake for normal operations.
+
+Check for smooth operation to each position.
+
+49.CRUISE CONTROL
+
+PI-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+50.ATF LEVEL
+
+52.FLUID LEAKAGE
+
+CAUTION:
+If the ATF is spilt over exhaust pipe, wipe it off
+with cloth to avoid emitting smoke or causing a
+fire.
+After selecting all positions (P, R, N, D), set the select lever in P range. Idle the engine for one or two
+minutes, and measure the ATF level. If the amount
+of ATF is insufficient, check that no leaks are found.
+Then, add the necessary amount of recommended
+ATF.
+
+Check entire areas of the vehicle for any trace of
+coolant/oil (such as engine and gear oil)/fluid (such
+as transmission and brake) leaks.
+
+CAUTION:
+Fill completely with the recommended ATF.
+<Ref. to RM-4, FLUID, RECOMMENDED MATERIALS, Recommended Materials.>
+
+(C)
+
+L
+F
+HOT
+
+(A)
+
+(B)
+
+(E)
+
+COLD
+L
+
+F
+
+(D)
+
+(C)
+(D)
+PM-00491
+
+(A) Level gauge
+(B) Inspection position when “HOT” (70 — 80°C
+(158 — 176°F))
+(C) Upper level
+(D) Lower level
+(E) Inspection position when “COLD” (20 — 30°C
+(68 — 86°F))
+
+51.POWER STEERING FLUID LEVEL
+CAUTION:
+If any power steering fluid is spilt over the exhaust pipe, wipe it off with a cloth to avoid emitting smoke or causing a fire.
+Check that the power steering fluid level is normal.
+If insufficient, check for leaks. Then add the necessary amount of the specified power steering fluid.
+
+53.WATER LEAKAGE
+Spray the vehicle with water using a hose and
+check that no water enters the passenger compartment.
+• Before performing the water leakage test, remove anything that may obstruct the operation or
+which must be kept dry.
+• Close all the windows and doors securely. Close
+the front hood before starting the test.
+• Connect a hose to a tap, and spray water on the
+vehicle. The rate of water spray must be approx. 20
+to 25 2 (5.3 — 6.6 US gal, 4.4 — 5.5 Imp gal) per
+minute.
+When spraying water on areas adjacent to the floor
+and wheel house, increase the pressure. When
+spraying water on areas other than the floor and
+wheel house, decrease the pressure. But the force
+of water must be made strong occasionally by
+pressing the end of the hose.
+NOTE:
+Be sure to keep the hose at least 10 cm (3.9 in)
+away from vehicle.
+Check the following areas.
+• Front window and body framework mating portion
+• Door mating portions
+• Glass mating portions
+• Rear quarter window mating portions
+• Rear window and body framework mating portion
+• Around roof drips
+If any dampness in the compartments is discovered
+after the water has been applied, carefully check all
+the areas that may have possibly contributed to the
+leak.
+
+HOT MAX
+COLD MAX
+HOT MIN
+COLD MIN
+PS-00463
+
+PI-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+54.APPEARANCE 2
+1) If protective coating (lap guard) is applied, remove it.
+NOTE:
+• It is easier to remove the wrap guard using
+steam.
+• For the vehicle left for a long time or at low temperature, sprinkle some water heated 50 — 60°C
+(122 — 140°F) over the vehicle to raise its surface
+temperature before peeling off the wrap guard. Do
+not use the water heated to over 60°C (140°F).
+• If the adhesive remains exist on the coated surface, soak a flannel rag, etc. with a small amount of
+coating wax or solvent such as oil benzene and
+IPA, put the soaked cloth on the remains lightly,
+and then wipe them off with a flannel rag etc.
+• Keep solvent from touching the resin or rubber
+parts. Do not use coating wax or solvent while the
+component surface temperature is high due to hot
+weather etc.
+• If the coated surface is swollen out due to seams
+or moisture, expose the vehicle to the sunlight for a
+few hours or heat the seam and swollen portions
+using a dryer etc.
+• Dispose of the peeled wrap guard as burnable
+industrial garbage.
+• If a yellow label is attached to the fog light lens,
+remove it.
+2) Check the whole vehicle body for flaking paint,
+damage by transportation, corrosion, dirt, cracks or
+blisters.
+
+5) Check each portion of body and all of the exterior parts for deformation or distortion. Also, check
+each light lens for cracks.
+6) Peel the protective tape, vinyl wrapping and
+identification seal attached to the following places.
+• Seat
+• Door trim
+• Floor carpet
+• Side sill
+• Front hood lock release lever
+• Rear wiper
+• Roof rail
+• Door mirror
+• Headlight washer cover
+• Side under mirror
+• Front pillar
+• Instrument panel
+• Rear combination light housing
+• High-mounted stop light
+
+NOTE:
+• It is better to determine an inspection pattern in
+order to avoid missing an area, since the total inspection area is wide.
+• Do not repair the body paint unless absolutely
+necessary. Also, if the vehicle is in need of repair to
+remove scratches or corroded paint, the repair area
+must be limited to the minimum. Re-painting and
+spray painting must be avoided as much as possible.
+3) Check each window glass for scratches carefully. Slight damage may be removed by polishing
+with cerium oxide. (Fill a cup half with cerium oxide,
+and add warm water to it. Then agitate the content
+until it turns to wax. Apply this wax to a soft cloth,
+and polish the glass with it.)
+4) Check each portion of the vehicle body and underside components for the formation of rust. If rust
+is discovered, remove it with sandpaper of #80 to
+#180 and treat the surface with rust preventive. After this treatment is completed, flush the portion
+thoroughly, and prepare the surface for repair
+painting.
+
+PI-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+PI-20
+

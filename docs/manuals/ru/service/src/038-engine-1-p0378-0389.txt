@@ -1,0 +1,972 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+
+Rocker cover RH
+Rocker cover gasket RH
+Front camshaft cap RH
+Intake center camshaft cap RH
+Exhaust center camshaft cap RH
+Intake camshaft cap RH
+Exhaust rear camshaft cap RH
+Intake camshaft RH
+
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+
+O-ring
+Cylinder head plate
+Cylinder head RH
+Cylinder head gasket RH
+Cylinder head gasket LH
+Cylinder head LH
+Cam carrier LH
+Intake camshaft LH
+
+(9)
+
+Exhaust camshaft RH
+
+(21)
+
+Exhaust camshaft LH
+
+(10)
+
+Cam carrier RH
+
+(22)
+
+Front camshaft cap LH
+
+(11)
+
+Cylinder head bolt
+
+(23)
+
+Intake center camshaft cap LH
+
+(12)
+
+Spark plug pipe gasket
+
+ME(H4DO)-10
+
+(24)
+(25)
+(26)
+(27)
+(28)
+
+Exhaust center camshaft cap LH
+Intake rear camshaft cap LH
+Exhaust rear camshaft cap LH
+Rocker cover gasket LH
+Rocker cover LH
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: <Ref. to ME(H4DO)-200,
+INSTALLATION, Cylinder
+Head.>
+T2: <Ref. to ME(H4DO)-164,
+INSTALLATION, Cam Carrier.>
+T3: <Ref. to ME(H4DO)-188,
+ASSEMBLY, Cam Carrier.>
+T4: <Ref. to ME(H4DO)-146,
+INSTALLATION, Rocker
+Cover.>
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+
+4. CYLINDER HEAD AND VALVE ASSEMBLY
+(1)
+
+(3)
+(2)
+
+(13)
+
+(14)
+
+(11)
+(12)
+
+(4)
+
+(5)
+(6)
+
+(4)
+
+(7)
+
+(10)
+
+(8)
+(9)
+
+(6)
+(7)
+(8)
+(9)
+
+(14)
+
+(13)
+
+ME-06077
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Exhaust valve
+Intake valve
+Cylinder head
+Valve spring seat
+Intake valve oil seal
+
+(6)
+(7)
+(8)
+(9)
+(10)
+
+Valve spring
+Valve spring retainer
+Valve collet
+Valve shim
+Exhaust valve oil seal
+
+ME(H4DO)-11
+
+(11)
+(12)
+(13)
+(14)
+
+Intake valve guide
+Exhaust valve guide
+Roller rocker arm pivot
+Roller rocker arm
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+
+5. CYLINDER BLOCK
+T3
+T4
+(3)
+(2)
+T6
+
+(4)
+
+T7
+
+(7)
+T1
+
+(8)
+(5)
+
+T6
+
+(1)
+(5)
+T6
+(9)
+(6)
+(11)
+
+(5)
+T6
+
+T1
+T2
+(12)
+(10)
+
+(13)
+
+T1
+(14)
+(16)
+(15)
+
+T1
+
+T7
+
+(17)
+
+T7
+(18)
+(19)
+T8
+T5
+
+ME(H4DO)-12
+
+ME-06074
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Cylinder block RH
+Washer
+Engine rear hanger
+Oil separator cover
+Main gallery plug
+O-ring
+Rear oil seal
+
+(11)
+(12)
+(13)
+(14)
+(15)
+(16)
+(17)
+
+O-ring
+Oil pan upper
+Baffle plate
+O-ring
+Oil strainer
+Oil pan seal ring
+Oil pan
+
+(8)
+
+Crankshaft position sensor holder
+
+(18)
+
+Drain plug gasket
+
+(9)
+
+Cylinder block LH
+
+(19)
+
+Drain plug
+
+(10)
+
+Cylinder block plate
+
+ME(H4DO)-13
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 18 (1.8, 13.3)
+T3: 21 (2.1, 15.5)
+T4: 25 (2.5, 18.4)
+T5: 41.7 (4.3, 30.8)
+T6: <Ref. to ME(H4DO)-299, CYLINDER BLOCK, ASSEMBLY, Cylinder Block.>
+T7: <Ref. to ME(H4DO)-249,
+INSTALLATION, Cylinder
+Block.>
+T8: <Ref. to LU(H4DO)-17, OIL
+PAN, INSTALLATION, Oil Pan
+and Strainer.>
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+
+6. CRANKSHAFT AND PISTON
+T2
+
+(2)
+
+(1)
+
+(3)
+
+T3
+
+(4)
+
+(9)
+(3)
+
+(10)
+(5)
+(6)
+
+(12)
+(7)
+(9)
+
+(13)
+
+(8)
+
+(15)
+(13)
+
+T1
+
+(12)
+
+(11)
+(14)
+
+(13)
+(8)
+
+(13)
+(14)
+
+(9)
+(7)
+
+(16)
+
+(6)
+(10)
+
+(11)
+
+(5)
+
+T1
+
+(9)
+(19)
+(18)
+(17)
+(18)
+(17)
+ME-05692
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+Reinforcement (AT model)
+Drive plate (AT model)
+Crankshaft position sensor plate
+Flywheel (MT model)
+Top ring
+Second ring
+
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Circlip
+Piston pin
+Connecting rod cap bolt
+Connecting rod
+Connecting rod bearing
+Connecting rod cap
+
+(7)
+
+Oil ring
+
+(15)
+
+Crankshaft
+
+(8)
+
+Piston
+
+(16)
+
+Woodruff key
+
+ME(H4DO)-14
+
+(17)
+(18)
+(19)
+
+Crankshaft bearing #1, #3
+Crankshaft bearing #2, #4
+Crankshaft bearing #5
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: <Ref. to ME(H4DO)-249,
+INSTALLATION, Cylinder
+Block.>
+T2: <Ref. to 4AT-73, INSTALLATION, Drive Plate.>
+T3: <Ref. to CL-12, INSTALLATION,
+Flywheel.>
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+
+7. ENGINE MOUNTING
+
+T2
+
+T2
+
+(2)
+
+(2)
+T1
+
+T1
+T1
+T1
+(1)
+
+(1)
+
+T3
+T3
+
+ME-05113
+
+(1)
+
+Front cushion rubber
+
+(2)
+
+Front engine mounting bracket
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 35 (3.6, 25.8)
+T2: 42 (4.3, 31.0)
+T3: 85 (8.7, 62.7)
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+
+ME(H4DO)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+
+• All parts should be thoroughly cleaned, paying special attention to engine oil passages, pistons and bearings.
+• Rotating parts and sliding parts such as piston, bearing and gear should be coated with oil prior to assembly.
+• Be careful not to let oil, grease or coolant contact the clutch disc and flywheel.
+• All removed parts, if to be reused, should be reinstalled in the original positions and directions.
+• Bolts, nuts and washers should be replaced with new parts as required.
+• Even if necessary inspections have been made in advance, proceed with assembly work while making rechecks.
+• Remove or install the engine in an area where chain hoists, lifting devices, etc. are available for ready use.
+• Be sure not to damage coated surfaces of body panels with tools, or not to stain seats and windows with
+coolant or oil. Place a cover over fender, as required, for protection.
+• Prior to starting work, prepare the following:
+Service tools, clean cloth, containers to catch coolant and oil, wire ropes, chain hoist, transmission jacks, etc.
+• Lift up or lower the vehicle when necessary. Make sure to support the correct positions.
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+0920287002000
+
+DESCRIPTION
+REMOVER AND
+REPLACER
+
+REMARKS
+Used for removing and installing valve spring.
+
+398437700
+
+OIL SEAL
+INSTALLER
+
+Used for installing the front oil seal of engine.
+
+498277200
+
+STOPPER SET
+
+Used for preventing the torque converter from falling when removing and installing the engine.
+
+ST0920287002000
+
+ST-398437700
+
+ST-498277200
+
+ME(H4DO)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+ILLUSTRATION
+
+TOOL NUMBER
+498457000
+
+DESCRIPTION
+ENGINE STAND
+ADAPTER RH
+
+REMARKS
+• Used for disassembling and assembling
+engine.
+• Used together with ENGINE STAND
+(499817100) and ADAPTER (18362AA020).
+
+498457100
+
+ENGINE STAND
+ADAPTER LH
+
+• Used for disassembling and assembling
+engine.
+• Used together with ENGINE STAND
+(499817100) and ADAPTER (18362AA020).
+
+499765700
+
+VALVE GUIDE
+REMOVER AND
+INSTALLER
+
+Used for removing and installing valve guide.
+
+499765900
+
+VALVE GUIDE
+REAMER
+
+Used for reaming valve guides.
+
+499817100
+
+ENGINE STAND
+
+• Used for disassembling and assembling
+engine.
+• Used together with ADAPTER (18362AA020),
+ENGINE STAND ADAPTER RH (498457000)
+and LH (498457100).
+
+ST-498457000
+
+ST-498457100
+
+ST-499765700
+
+ST-499765900
+
+ST-499817100
+
+ME(H4DO)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+ILLUSTRATION
+
+TOOL NUMBER
+18252AA000
+
+DESCRIPTION
+CRANKSHAFT
+SOCKET
+
+REMARKS
+Used for rotating crankshaft.
+
+18261AA010
+
+VALVE OIL SEAL
+GUIDE
+
+Used for press-fitting of intake valve guide stem
+seals and exhaust valve guide stem seals.
+
+18270AA010
+
+SOCKET
+
+Used for removing and installing connecting rod
+cap bolt TORX® E12.
+
+18270AA020
+
+SOCKET
+
+Used for removing and installing connecting rod
+cap bolt TORX® E14.
+
+18334AA000
+
+PULLEY WRENCH
+PIN SET
+
+• Used for removing and installing the crank pulley.
+• Used together with PULLEY WRENCH
+(18355AA000).
+
+ST18252AA000
+
+ST18261AA010
+
+ST18270AA010
+
+ST18270AA020
+
+ST18334AA000
+
+ME(H4DO)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+ILLUSTRATION
+
+TOOL NUMBER
+18334AA020
+
+DESCRIPTION
+PULLEY WRENCH
+PIN SET
+
+REMARKS
+• Used for removing and installing exhaust cam
+sprocket LH.
+• Used together with PULLEY WRENCH
+(18355AA000).
+
+18334AA030
+
+PULLEY WRENCH
+PIN SET
+
+• Used for removing and installing water pump
+pulley and intake cam sprocket.
+• Used together with PULLEY WRENCH
+(18355AA000).
+
+18350AA000
+
+CONNECTING
+ROD BUSHING
+REMOVER AND
+INSTALLER
+
+Used for removing and installing the connecting
+rod bushing at connecting rod small end.
+
+18353AA000
+
+CLAMP PLIERS
+
+• Used for removing and installing the PCV hose.
+• This tool is made by the French company CAILLAU. (code) 54.0.000.205
+To make it easier to obtain, it has been provided
+with a tool number.
+
+18355AA000
+
+PULLEY WRENCH
+
+• Used for installing and removing the water
+pump pulley.
+• Used for removing and installing the crank pulley.
+• Used for removing and installing intake cam
+sprocket and exhaust cam sprocket LH.
+• Used together with PULLEY WRENCH PIN
+SET (18334AA030), PULLEY WRENCH PIN
+SET (18334AA000) or PULLEY WRENCH PIN
+SET (18334AA020).
+
+ST18334AA020
+
+ST18334AA030
+
+ST18350AA000
+
+ST18353AA000
+
+ST18355AA000
+
+ME(H4DO)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+ILLUSTRATION
+
+TOOL NUMBER
+18362AA020
+
+DESCRIPTION
+ADAPTER
+
+REMARKS
+• Used for disassembling and assembling
+engine.
+• Used together with STAND (499817100),
+ENGINE STAND ADAPTER RH (498457000)
+and LH (498457100).
+• Bolt used: M10 × 50 (SUBARU genuine Part
+No.: 010410500)
+
+18471AA000
+
+FUEL PIPE
+ADAPTER
+
+Used for inspecting the fuel pressure.
+
+18657AA030
+
+OIL SEAL
+INSTALLER
+
+• Used for installing the rear oil seal of engine.
+• Used together with OIL SEAL GUIDE
+(18671AA020).
+
+18671AA020
+
+OIL SEAL GUIDE
+
+• Used for installing the rear oil seal of engine.
+• Used together with OIL SEAL INSTALLER
+(18657AA030).
+
+18854AA000
+
+ANGLE GAUGE
+
+Used for angle tightening.
+
+ST18362AA020
+
+ST18471AA000
+
+ST18657AA030
+
+ST18671AA020
+
+ST18854AA000
+
+ME(H4DO)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+ILLUSTRATION
+
+TOOL NUMBER
+
+DESCRIPTION
+
+42099AE000
+
+QUICK CONNECTOR RELEASE
+
+Used for removing the quick connector.
+
+REMARKS
+
+42075AG690
+
+FUEL HOSE
+
+Used for inspecting the fuel pressure.
+NOTE:
+This is the SUBARU genuine part.
+
+18270KA010
+
+SOCKET
+
+Used for installing and removing intake cam
+sprocket and exhaust cam sprocket.
+
+1B022XU0
+
+SUBARU SELECT
+MONITOR III KIT
+
+Used for various inspections.
+
+ST42099AE000
+
+ST42075AG690
+
+ST18270KA010
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Compression gauge
+Vacuum gauge
+Oil pressure gauge
+Fuel pressure gauge
+Piston ring compressor
+Thickness gauge
+
+REMARKS
+Used for measuring compression.
+Used for measuring intake manifold vacuum.
+Used for measuring engine oil pressure.
+Used for measuring fuel pressure.
+Used for installing the piston into the cylinder block.
+Used for various inspections.
+
+ME(H4DO)-21
+

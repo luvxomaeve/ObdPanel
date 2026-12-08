@@ -1,0 +1,329 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+IMMOBILIZER (DIAGNOSTICS)
+
+IM(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+General Description ...................................................................................4
+Electrical Component Location ..................................................................6
+Immobilizer Control Module I/O Signal .......................................................7
+Subaru Select Monitor ................................................................................8
+Read Diagnostic Trouble Code (DTC) .......................................................9
+Clear Memory Mode .................................................................................10
+Diagnostics Chart for Security Indicator Light ..........................................11
+List of Diagnostic Trouble Code (DTC) ....................................................14
+Diagnostic Procedure with Diagnostic Trouble Code (DTC) ....................15
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+IMMOBILIZER (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+Step
+CHECK SECURITY INDICATOR LIGHT.
+1) Turn the ignition switch to “OFF” or “ACC”.
+2) Wait at least 60 seconds.
+
+Check
+Yes
+Does the security indicator light Go to step 2.
+blink?
+
+2
+
+CHECK KEY SWITCH.
+Remove the key from ignition switch.
+
+Does the security indicator light Go to step 3.
+begin to blink within 1 second
+after the key is removed?
+
+3
+
+CHECK SECURITY INDICATOR LIGHT.
+Turn the ignition switch to ON.
+CHECK ENGINE START.
+Turn the ignition switch to START.
+
+1
+
+4
+
+5
+
+6
+7
+
+No
+Check the security
+indicator light circuit. <Ref. to
+IM(diag)-11,
+CHECK SECURITY INDICATOR
+LIGHT CIRCUIT,
+INSPECTION,
+Diagnostics Chart
+for Security Indicator Light.>
+Check the key
+switch circuit.
+<Ref. to IM(diag)13, CHECK KEY
+SWITCH CIRCUIT,
+INSPECTION,
+Diagnostics Chart
+for Security Indicator Light.>
+Go to step 4.
+
+Does the security indicator light Go to step 5.
+go off?
+Does the starter operate?
+Check the LAN
+Go to step 7.
+communication
+system. <Ref. to
+LAN(diag)-2, Basic
+Diagnostic Procedure.>
+CHECK ENGINE START.
+Does the starter operate?
+Go to step 6.
+Check the LAN
+Turn the ignition switch to START.
+communication
+system. <Ref. to
+LAN(diag)-2, Basic
+Diagnostic Procedure.>
+CHECK ENGINE START.
+Does the engine start?
+Immobilizer sysGo to step 8.
+Turn the ignition switch to START.
+tem is normal.
+CHECK DTC.
+Is the DTC displayed on
+Go to step 10.
+Replace the body
+1) Turn the ignition switch to OFF.
+screen?
+integrated unit
+2) Connect the Subaru Select Monitor to data
+<Ref. to SL-44,
+link connector. <Ref. to IM(diag)-8, Subaru
+Body Integrated
+Select Monitor.>
+Unit.> Register all
+3) Turn the ignition switch and Subaru Select
+ignition keys (tranMonitor switch to ON.
+sponders). Refer to
+4) Read the DTC of the body integrated unit.
+the “PC application
+help for Subaru
+Select Monitor”.
+
+IM(diag)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+IMMOBILIZER (DIAGNOSTICS)
+
+8
+
+9
+
+10
+
+Step
+Check
+CHECK DTC.
+Is the DTC displayed on
+1) Turn the ignition switch to OFF.
+screen?
+2) Connect the Subaru Select Monitor to data
+link connector. <Ref. to IM(diag)-8, Subaru
+Select Monitor.>
+3) Turn the ignition switch and Subaru Select
+Monitor switch to ON.
+4) Read the DTC of the ECM.
+
+Yes
+Go to step 9.
+
+CHECK FREEZE FRAME DATA.
+Using the Subaru Select Monitor, check the
+Freeze Frame Data.
+PERFORM DIAGNOSIS.
+1) Inspect using the “Diagnostic Procedure
+with Diagnostic Trouble Code (DTC)”. <Ref. to
+IM(diag)-15, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+2) Repair the trouble cause.
+3) Perform the Clear Memory Mode.
+4) Read DTCs again.
+
+Was the Freeze Frame Data
+recorded?
+
+Record the data.
+Go to step 10.
+
+Is the DTC displayed on
+screen?
+
+Inspect using the Finish the diagno“Diagnostic Proce- sis.
+dure with Diagnostic Trouble Code
+(DTC)”. <Ref. to
+IM(diag)-15, Diagnostic Procedure
+with Diagnostic
+Trouble Code
+(DTC).>
+
+IM(diag)-3
+
+No
+Perform the diagnosis for engine
+system. <Ref. to
+EN(H4DO)(diag)70, PROCEDURE, Diagnostics for Engine
+Starting Failure.>
+<Ref. to
+EN(H4DOTC)(diag
+)-67, PROCEDURE, Diagnostics for Engine
+Starting Failure.>
+Go to step 10.
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+IMMOBILIZER (DIAGNOSTICS)
+
+2. General Description
+A: CAUTION
+CAUTION:
+• Do not use the electrical test equipment on
+the airbag system wiring harnesses and connector circuits.
+• Be careful not to damage the airbag system
+wiring harness.
+• While diagnostic items are being checked, do
+not operate radios, portable telephones, etc.
+which emit electromagnetic waves near or inside the vehicle.
+
+• When repeatedly turning the ignition switch
+to ON or OFF while diagnostic items are being
+checked, it should be switched in cycles of
+“ON” for at least 5 seconds → “OFF” for at least
+8 seconds.
+ON
+(1)
+OFF
+5
+
+8
+
+(2)
+
+IM-00003
+
+(1) Ignition switch position
+(2) Sec.
+
+NG
+IM-00211
+
+• When turning the ignition switch to ON or
+OFF while diagnostic items are being checked,
+do not allow keys with different ID codes close
+to the ignition switch. If the ignition key is on a
+key holder, remove it from the key holder before performing diagnoses.
+
+• If the engine fails to start with a registered ignition key, detach the ignition key from ignition
+switch and wait for approx. 1 second until security indicator light begins to flash. And then
+start the engine again.
+• Before performing the diagnostics, obtain all
+keys for the vehicle from the owner.
+• Do not install or register a body integrated
+unit already registered to another vehicle to diagnose failures or inspect functions.
+
+NG
+IM-00212
+
+IM(diag)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+IMMOBILIZER (DIAGNOSTICS)
+
+B: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance, voltage and current.
+
+IM(diag)-5
+

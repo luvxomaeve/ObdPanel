@@ -1,0 +1,945 @@
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AB:DTC C0045 TCM MALFUNCTION
+DTC DETECTING CONDITION:
+Defective TCM
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+1
+
+Step
+CHECK AT SYSTEM.
+1) Start the engine.
+2) Check the DTC in AT system.
+
+2
+
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+3
+
+CHECK OTHER DTC DETECTION.
+
+Check
+Yes
+No
+Is DTC of AT system displayed? Repair the AT sys- Go to step 2.
+tem. <Ref. to
+4AT(diag)-32, List
+of Diagnostic Trouble Code (DTC).>
+Is the same DTC displayed?
+Replace the
+Go to step 3.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Is any other DTC displayed?
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-62
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AC:DTC C0047 CAN COMMUNICATION
+DTC DETECTING CONDITION:
+CAN communication line circuit is open or shorted.
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+1 2 3 4
+
+B310
+22
+
+1
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+2
+
+Step
+Check
+CHECK LAN SYSTEM.
+Is there any fault in LAN sysPerform the diagnosis for LAN system. <Ref. to tem?
+LAN(diag)-18, OPERATION, Read Diagnostic
+Trouble Code (DTC).>
+
+CHECK POOR CONTACT OF CONNECTORS.
+
+Is there poor contact of
+VDCCM&H/U connector?
+
+VDC(diag)-63
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC for LAN system. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+Repair the connec- Go to step 3.
+tor.
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+3
+
+Step
+Check
+Yes
+CHECK OUTPUT OF STEERING ANGLE
+Does the output signal change? Go to step 4.
+SENSOR WITH SUBARU SELECT MONITOR.
+1) Select “Current Data Display & Save” on the
+Subaru Select Monitor.
+2) Check the steering angle sensor output.
+
+4
+
+CHECK OUTPUT OF YAW RATE & G SEN- Does the output signal change? Go to step 5.
+SOR WITH SUBARU SELECT MONITOR.
+1) Select “Current Data Display & Save” on the
+Subaru Select Monitor.
+2) Check the yaw rate & G sensor output.
+
+5
+
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+Is the same DTC displayed?
+
+VDC(diag)-64
+
+Replace the
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+
+No
+Check output of
+the steering angle
+sensor. <Ref. to
+VDC(diag)-85,
+DTC C0071
+STEER ANGLE
+SENSOR OP,
+Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+Check output of
+the yaw rate & G
+sensor. <Ref. to
+VDC(diag)-95,
+DTC C0072 YAW
+RATE SENSOR
+COMMUNICATION, Diagnostic
+Procedure with
+Diagnostic Trouble
+Code (DTC).>
+Temporary poor
+contact occurs.
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AD:DTC C0051 VALVE RELAY
+DTC DETECTING CONDITION:
+Defective valve relay
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• EBD does not operate.
+• VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+No.1
+
+SBF-6
+
+MAIN SBF
+
+E
+
+M
+
+PUMP MOTOR
+
+SECONDARY SUCTION
+
+PRIMARY SUCTION
+
+SECONDARY CUT
+
+PRIMARY CUT
+
+RR INLET
+
+RR OUTLET
+
+RL INLET
+
+RL OUTLET
+
+FR INLET
+
+FR OUTLET
+
+FL INLET
+
+VALVE RELAY
+
+FL OUTLET
+
+28
+
+SOLENOID VALVE
+
+MOTOR RELAY
+
+VDCCM & H/U
+
+24
+
+B310
+
+25
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B310
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00466
+
+VDC(diag)-65
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK VDCCM&H/U INPUT VOLTAGE.
+Is the voltage 10 — 15 V?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the
+VDCCM&H/U.
+3) Run the engine at idle.
+4) Measure the voltage between VDCCM&H/U
+connector and chassis ground.
+Connector & terminal
+(B310) No. 28 (+) — Chassis ground (–):
+(B310) No. 24 (+) — Chassis ground (–):
+CHECK VDCCM&H/U INPUT VOLTAGE.
+Is the voltage difference
+Calculate the voltage difference measured in
+between A and B 2 V or more?
+step 1.
+A: (B310) No. 28 (+) — Chassis ground (–):
+B: (B310) No. 24 (+) — Chassis ground (–):
+CHECK VDCCM&H/U GROUND CIRCUIT.
+Is the resistance less than 10
+Ω?
+1) Turn the ignition switch to OFF.
+2) Measure the resistance between
+VDCCM&H/U connector and chassis ground.
+Connector & terminal
+(B310) No. 25 — Chassis ground:
+CHECK VDCCM&H/U VALVE RELAY.
+Is the resistance 1 MΩ or
+Measure the resistance between VDCCM&H/U more?
+terminals.
+Terminals
+No. 24 — No. 25:
+
+5
+
+CHECK POOR CONTACT OF CONNECTORS.
+
+6
+
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+7
+
+CHECK OTHER DTC DETECTION.
+
+Yes
+Go to step 2.
+
+No
+Repair the power
+supply circuit.
+
+Repair the power
+supply circuit.
+
+Go to step 3.
+
+Go to step 4.
+
+Repair the
+VDCCM&H/U
+ground harness.
+
+Replace the
+VDCCM&H/U.
+<Ref. to VDC-7,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Is there poor contact of connec- Repair the connec- Go to step 6.
+tor between generator, battery tor.
+and VDCCM&H/U?
+Is the same DTC displayed?
+Replace the
+Go to step 7.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-66
+
+Go to step 5.
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AE:DTC C0052 MOTOR AND MOTOR RELAY OFF FAILURE
+DTC DETECTING CONDITION:
+• Defective motor and motor relay
+• Defective harness connector
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+• EBD may not operate.
+WIRING DIAGRAM:
+BATTERY
+MAIN SBF
+
+SBF-6
+
+SBF-1
+
+E
+
+M
+
+PUMP MOTOR
+
+25
+SECONDARY CUT
+
+SECONDARY SUCTION
+
+PRIMARY SUCTION
+
+PRIMARY CUT
+
+RR INLET
+
+RR OUTLET
+
+RL INLET
+
+RL OUTLET
+
+FR INLET
+
+FR OUTLET
+
+FL INLET
+
+VALVE RELAY
+
+FL OUTLET
+
+28
+
+SOLENOID VALVE
+
+MOTOR RELAY
+
+VDCCM & H/U
+
+23
+
+B310
+
+22
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+E
+
+B310
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00467
+
+VDC(diag)-67
+
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+CHECK VDCCM&H/U INPUT VOLTAGE.
+Is the voltage 10 — 15 V?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the
+VDCCM&H/U.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between VDCCM&H/U
+connector and chassis ground.
+Connector & terminal
+(B310) No. 23 (+) — Chassis ground (–):
+(B310) No. 28 (+) — Chassis ground (–):
+CHECK INSTALLATION OF MOTOR
+Is the motor ground terminal
+GROUND.
+installation bolt tightened 33
+N·m (3.4 kgf-m, 24.3 ft-lb)?
+CHECK VDCCM&H/U GROUND CIRCUIT.
+Is the resistance less than 10
+1) Turn the ignition switch to OFF.
+Ω?
+2) Measure the resistance between
+VDCCM&H/U connector and chassis ground.
+Connector & terminal
+(B310) No. 25 — Chassis ground:
+(B310) No. 22 — Chassis ground:
+Is the resistance 1 MΩ or
+CHECK VDCCM&H/U MOTOR RELAY.
+Measure the resistance between VDCCM&H/U more?
+terminals.
+Terminals
+No. 23 — No. 22:
+
+CHECK POOR CONTACT OF CONNECTORS.
+Turn the ignition switch to OFF.
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+CHECK OTHER DTC DETECTION.
+
+Yes
+Go to step 2.
+
+No
+Repair the
+VDCCM&H/U
+power supply circuit.
+
+Go to step 3.
+
+Tighten the motor
+ground terminal
+installation bolt.
+Repair the
+VDCCM&H/U
+ground harness.
+
+Go to step 4.
+
+Replace the
+VDCCM&H/U.
+<Ref. to VDC-7,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Is there poor contact of connec- Repair the connec- Go to step 6.
+tor between generator, battery tor.
+and VDCCM&H/U?
+Is the same DTC displayed?
+Replace the
+Go to step 7.
+VDCCM&H/U.
+<Ref. to VDC-7,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+NOTE:
+VDC(diag)-34, List Though the ABS
+of Diagnostic Trou- warning light reble Code (DTC).> mains on at this
+time, this is normal.
+Drive the vehicle at
+12 km/h (7 MPH)
+or more in order to
+turn ABS warning
+light off. Be sure to
+drive the vehicle
+and check that the
+warning light goes
+off.
+
+VDC(diag)-68
+
+Go to step 5.
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AF:DTC C0052 MOTOR AND MOTOR RELAY ON FAILURE
+DTC DETECTING CONDITION:
+• Defective motor relay
+• Defective harness connector
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+• EBD may not operate.
+WIRING DIAGRAM:
+BATTERY
+MAIN SBF
+
+SBF-6
+
+SBF-1
+
+E
+
+M
+
+PUMP MOTOR
+
+25
+SECONDARY CUT
+
+SECONDARY SUCTION
+
+PRIMARY SUCTION
+
+PRIMARY CUT
+
+RR INLET
+
+RR OUTLET
+
+RL INLET
+
+RL OUTLET
+
+FR INLET
+
+FR OUTLET
+
+FL INLET
+
+VALVE RELAY
+
+FL OUTLET
+
+28
+
+SOLENOID VALVE
+
+MOTOR RELAY
+
+VDCCM & H/U
+
+23
+
+B310
+
+22
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+E
+
+B310
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00467
+
+1
+
+Step
+CHECK INSTALLATION OF MOTOR
+GROUND.
+
+Check
+Is the motor ground terminal
+installation bolt tightened 33
+N·m (3.4 kgf-m, 24.3 ft-lb)?
+
+VDC(diag)-69
+
+Yes
+Go to step 2.
+
+No
+Tighten the motor
+ground terminal
+installation bolt.
+
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+Step
+CHECK VDCCM&H/U MOTOR RELAY.
+1) Disconnect the connector from the
+VDCCM&H/U.
+2) Measure the resistance between
+VDCCM&H/U terminals.
+Terminals
+No. 23 — No. 22:
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+Check
+Is the resistance 1 MΩ or
+more?
+
+Yes
+Go to step 3.
+
+No
+Replace the
+VDCCM&H/U.
+<Ref. to VDC-7,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Go to step 4.
+
+Is the same DTC displayed?
+
+CHECK OTHER DTC DETECTION.
+
+Is any other DTC displayed?
+
+Replace the
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+NOTE:
+VDC(diag)-34, List Though the ABS
+of Diagnostic Trou- warning light reble Code (DTC).> mains on at this
+time, this is normal.
+Drive the vehicle at
+12 km/h (7 MPH)
+or more in order to
+turn ABS warning
+light off. Be sure to
+drive the vehicle
+and check that the
+warning light goes
+off.
+
+AG:DTC C0052 MOTOR MALFUNCTION
+DTC DETECTING CONDITION:
+• Defective motor
+• Defective motor relay
+• Defective harness connector
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+• EBD may not operate.
+NOTE:
+For the diagnostic procedure, refer to DTC C0052 “MOTOR/MOTOR RELAY OFF FAILURE”. <Ref. to
+VDC(diag)-67, DTC C0052 MOTOR AND MOTOR RELAY OFF FAILURE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-70
+

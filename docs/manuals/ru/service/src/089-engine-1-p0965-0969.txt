@@ -1,0 +1,454 @@
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+DTC
+P2135
+
+P2138
+
+P2401
+
+P2402
+
+P2404
+
+P2419
+
+P2420
+
+P2610
+
+U0073
+U0101
+U0122
+U0140
+
+Item
+Throttle/Pedal Position Sensor/Switch
+“A”/“B” Voltage Correlation
+
+Note
+<Ref. to EN(H4DO)(diag)-292, DTC P2135 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “A”/“B” VOLTAGE CORRELATION, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+Throttle/Pedal Position Sensor/Switch <Ref. to EN(H4DO)(diag)-295, DTC P2138 THROTTLE/PEDAL POSITION
+“D”/“E” Voltage Correlation
+SENSOR/SWITCH “D”/“E” VOLTAGE CORRELATION, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Leak
+<Ref. to EN(H4DO)(diag)-297, DTC P2401 EVAPORATIVE EMISSION SYSDetection Pump Control Circuit Low
+TEM LEAK DETECTION PUMP CONTROL CIRCUIT LOW, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Leak
+<Ref. to EN(H4DO)(diag)-299, DTC P2402 EVAPORATIVE EMISSION SYSDetection Pump Control Circuit High
+TEM LEAK DETECTION PUMP CONTROL CIRCUIT HIGH, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Leak
+<Ref. to EN(H4DO)(diag)-301, DTC P2404 EVAPORATIVE EMISSION SYSDetection Pump Sense Circuit Range/ TEM LEAK DETECTION PUMP SENSE CIRCUIT RANGE/PERFORMANCE,
+Performance
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Switch- <Ref. to EN(H4DO)(diag)-304, DTC P2419 EVAPORATIVE EMISSION SYSing Valve Control Circuit Low
+TEM SWITCHING VALVE CONTROL CIRCUIT LOW, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Switch- <Ref. to EN(H4DO)(diag)-306, DTC P2420 EVAPORATIVE EMISSION SYSing Valve Control Circuit High
+TEM SWITCHING VALVE CONTROL CIRCUIT HIGH, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+ECM/PCM Internal Engine Off Timer <Ref. to EN(H4DO)(diag)-308, DTC P2610 ECM/PCM INTERNAL ENGINE
+Performance
+OFF TIMER PERFORMANCE, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+CAN Failure, Bus ‘Off’ Detection
+<Ref. to EN(H4DO)(diag)-308, DTC U0073 CAN FAILURE, BUS ‘OFF’
+DETECTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+CAN (TCU) Data Not Loaded
+<Ref. to EN(H4DO)(diag)-308, DTC U0101 CAN (TCU) DATA NOT LOADED,
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+CAN (VDC) Data Not Loaded
+<Ref. to EN(H4DO)(diag)-308, DTC U0122 CAN (VDC) DATA NOT LOADED,
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+CAN (BCU) Data Not Loaded
+<Ref. to EN(H4DO)(diag)-308, DTC U0140 CAN (BCU) DATA NOT LOADED,
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+U0402
+
+CAN (TCU) Data Abnormal
+
+U0416
+
+CAN (VDC) Data Abnormal
+
+U0422
+
+CAN (BCU) Data Abnormal
+
+<Ref. to EN(H4DO)(diag)-308, DTC U0402 CAN (TCU) DATA ABNORMAL,
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-308, DTC U0416 CAN (VDC) DATA ABNORMAL,
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-308, DTC U0422 CAN (BCU) DATA ABNORMAL,
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-93
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+20.Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+A: DTC P0011 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR
+SYSTEM PERFORMANCE (BANK 1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-10, DTC P0011 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+3
+
+Step
+Check
+IDENTIFYING FAULTY PART.
+Did the detected DTC shift to
+1) Perform the Clear Memory Mode. <Ref. to the location where the oil conEN(H4DO)(diag)-55, Clear Memory Mode.>
+trol solenoid was replaced?
+2) Replace the defective oil control solenoid by
+the other (RH or LH, intake side or exhaust side)
+oil control solenoid.
+3) Perform appropriate drive cycle test. <Ref.
+to EN(H4DO)(diag)-48, Drive Cycle.>
+4) Make sure that the fault occurrence (DTC
+and incorrect advancing) has shifted to the
+other location.
+Is the value of «VVT Adv. Ang.
+CHECK CURRENT DATA.
+1) Start the engine and let it idle.
+Amount R» approx. 0 deg?
+2) Read the value of «VVT Adv. Ang. Amount
+R» using the Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+Yes
+No
+Replace the faulty Go to step 2.
+oil control solenoid.
+
+Check the following item and repair
+or replace if necessary.
+• Intake cam
+sprocket (clog or
+dirt of oil routing,
+setting of spring)
+• Intake camshaft
+(dirt, damage of
+camshaft)
+CHECK CURRENT DATA.
+When the value of «OCV Duty Check the follow- Perform the follow1) Drive with acceleration and deceleration at R» increases more than 10%, ing item and repair ing procedures,
+80 km/h (50 MPH) or less.
+is the value of «VVT Adv. Ang. or replace if neces- and clean the oil
+Amount R» approx. 0 deg?
+sary.
+routing.
+NOTE:
+• Intake cam
+Replace the
+Drive to an extent that the duty output of oil flow
+sprocket (clog or
+engine oil and idle
+control solenoid valve increases.
+dirt of oil routing, the engine for 5
+2) Read the values of «OCV Duty R» and
+setting of spring) minutes, and then
+«VVT Adv. Ang. Amount R» using the Subaru
+• Intake camshaft replace the oil filter
+Select Monitor.
+(dirt, damage of
+and engine oil.
+NOTE:
+camshaft)
+<Ref. to
+For detailed operation procedures, refer to
+LU(H4DO)-11,
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+REPLACEMENT,
+to EN(H4DO)(diag)-35, Subaru Select MoniEngine Oil.> <Ref.
+tor.>
+to LU(H4DO)-27,
+Engine Oil Filter.>
+
+EN(H4DO)(diag)-94
+
+Go to step 3.
+
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+B: DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-12, DTC P0016 CRANKSHAFT POSITION - CAMSHAFT
+POSITION CORRELATION (BANK1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK CURRENT DATA.
+Is the value of «VVT Adv. Ang.
+1) Start the engine and let it idle.
+Amount R» approx. 0 deg, and
+2) Read the values of «VVT Adv. Ang. Amount the value of «OCV Duty R»
+R» and «OCV Duty R» using the Subaru Select approx. 10%?
+Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+EN(H4DO)(diag)-95
+
+Yes
+No
+Perform the follow- Check the following procedures,
+ing item and repair
+and clean the oil
+or replace if necesrouting.
+sary.
+Replace the
+• Intake cam
+engine oil and idle sprocket (clog or
+the engine for 5
+dirt of oil routing,
+minutes, and then setting of spring)
+replace the oil filter • Intake camshaft
+and engine oil.
+(dirt, damage of
+<Ref. to
+camshaft)
+LU(H4DO)-11,
+• Timing chain
+REPLACEMENT, (matching of timing
+Engine Oil.> <Ref. mark)
+to LU(H4DO)-27,
+Engine Oil Filter.>
+
+12FO_US.book
+
+96 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+C: DTC P0018 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK2)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-13, DTC P0018 CRANKSHAFT POSITION - CAMSHAFT
+POSITION CORRELATION (BANK2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK CURRENT DATA.
+Is the value of «VVT Adv. Ang.
+1) Start the engine and let it idle.
+Amount L» approx. 0 deg, and
+2) Read the values of «VVT Adv. Ang. Amount the value of «OCV Duty L»
+L» and «OCV Duty L» using the Subaru Select approx. 10%?
+Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+EN(H4DO)(diag)-96
+
+Yes
+No
+Perform the follow- Check the following procedures,
+ing item and repair
+and clean the oil
+or replace if necesrouting.
+sary.
+Replace the
+• Intake cam
+engine oil and idle sprocket (clog or
+the engine for 5
+dirt of oil routing,
+minutes, and then setting of spring)
+replace the oil filter • Intake camshaft
+and engine oil.
+(dirt, damage of
+<Ref. to
+camshaft)
+LU(H4DO)-11,
+• Timing chain
+REPLACEMENT, (matching of timing
+Engine Oil.> <Ref. mark)
+to LU(H4DO)-27,
+Engine Oil Filter.>
+
+12FO_US.book
+
+97 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+D: DTC P0021 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR
+SYSTEM PERFORMANCE (BANK 2)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-13, DTC P0021 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+3
+
+Step
+Check
+IDENTIFYING FAULTY PART.
+Did the detected DTC shift to
+1) Perform the Clear Memory Mode. <Ref. to the location where the oil conEN(H4DO)(diag)-55, Clear Memory Mode.>
+trol solenoid was replaced?
+2) Replace the defective oil control solenoid by
+the other (RH or LH, intake side or exhaust side)
+oil control solenoid.
+3) Perform appropriate drive cycle test. <Ref.
+to EN(H4DO)(diag)-48, Drive Cycle.>
+4) Make sure that the fault occurrence (DTC
+and incorrect advancing) has shifted to the
+other location.
+CHECK CURRENT DATA.
+Is the value of «VVT Adv. Ang.
+1) Start the engine and let it idle.
+Amount L» approx. 0 deg?
+2) Read the value of «VVT Adv. Ang. Amount
+L» using the Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+Yes
+No
+Replace the faulty Go to step 2.
+oil control solenoid.
+
+Check the following item and repair
+or replace if necessary.
+• Intake cam
+sprocket (clog or
+dirt of oil routing,
+setting of spring)
+• Intake camshaft
+(dirt, damage of
+camshaft)
+CHECK CURRENT DATA.
+When the value of «OCV Duty Check the follow- Perform the follow1) Drive with acceleration and deceleration at L» increases more than 10%, is ing item and repair ing procedures,
+80 km/h (50 MPH) or less.
+the value of «VVT Adv. Ang.
+or replace if neces- and clean the oil
+Amount L» approx. 0 deg?
+sary.
+routing.
+NOTE:
+• Intake cam
+Replace the
+Drive to an extent that the duty output of oil flow
+sprocket (clog or
+engine oil and idle
+control solenoid valve increases.
+dirt of oil routing, the engine for 5
+2) Read the values of «OCV Duty L» and «VVT
+setting of spring) minutes, and then
+Adv. Ang. Amount L» using the Subaru Select
+• Intake camshaft replace the oil filter
+Monitor.
+(dirt, damage of
+and engine oil.
+NOTE:
+camshaft)
+<Ref. to
+For detailed operation procedures, refer to
+LU(H4DO)-11,
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+REPLACEMENT,
+to EN(H4DO)(diag)-35, Subaru Select MoniEngine Oil.> <Ref.
+tor.>
+to LU(H4DO)-27,
+Engine Oil Filter.>
+
+EN(H4DO)(diag)-97
+
+Go to step 3.
+

@@ -1,0 +1,788 @@
+12FO_US.book
+
+234 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+CT:DTC P1449 EVAPORATIVE EMISSION CONT. SYS. AIR FILTER CLOG
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-182, DTC P1449 EVAPORATIVE EMISSION CONT.
+SYS. AIR FILTER CLOG, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+2
+
+CHECK DRAIN TUBE OF LEAK CHECK
+VALVE ASSEMBLY.
+
+3
+
+CHECK HOSES BETWEEN LEAK CHECK
+VALVE ASSY AND DRAIN SEPARATOR.
+
+4
+
+CHECK DRAIN SEPARATOR.
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DO)(diag)86, List of Diagnostic Trouble Code
+(DTC).>
+Is the drain tube of leak check Replace the drain Go to step 3.
+valve assembly clogged?
+tube of leak check
+valve assembly.
+<Ref. to
+EC(H4DO)-40,
+Leak Check Valve
+Assembly.>
+Are the hoses between the leak Replace the hose Go to step 4.
+check valve assembly and drain between leak
+separator clogged?
+check valve
+assembly and
+drain separator.
+<Ref. to
+EC(H4DO)-9, Canister.> <Ref. to
+EC(H4DO)-46,
+Drain Separator.>
+Is the drain separator clogged? Replace the drain Replace the leak
+separator. <Ref. to check valve
+EC(H4DO)-46,
+assembly. <Ref. to
+Drain Separator.> EC(H4DO)-40,
+Leak Check Valve
+Assembly.>
+
+EN(H4DO)(diag)-234
+
+12FO_US.book
+
+235 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+CU:DTC P1451 EVAPORATIVE EMISSION CONT. SYS.
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-184, DTC P1451 EVAPORATIVE EMISSION CONT.
+SYS., Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+No
+CHECK DRAIN TUBE BETWEEN CANISTER Is the drain tube between canis- Replace the drain Go to step 2.
+AND LEAK CHECK VALVE ASSEMBLY.
+ter and leak check valve
+tube between the
+assembly clogged?
+canister and leak
+check valve
+assembly. <Ref. to
+EC(H4DO)-9, Canister.>
+CHECK HOSES BETWEEN CANISTER AND Are the hoses between the can- Replace the hoses Replace the canisFUEL TANK.
+ister and fuel tank clogged?
+between the canis- ter. <Ref. to
+ter and fuel tank. EC(H4DO)-9, Can<Ref. to
+ister.>
+EC(H4DO)-9, Can- After the operation
+ister.> <Ref. to
+is complete, go to
+FU(H4DO)-112,
+the next step. Go to
+Fuel Tank.>
+step 3.
+CHECK EVAPORATIVE EMISSION CONIs DTC P1451 displayed on the Replace the leak End.
+TROL SYSTEM.
+display?
+check valve
+Perform drive cycle I. <Ref. to EN(H4DO)(diag)assembly. <Ref. to
+52, DRIVE CYCLE I, PROCEDURE, Drive
+EC(H4DO)-40,
+Leak Check Valve
+Cycle.>
+Assembly.>
+
+EN(H4DO)(diag)-235
+
+12FO_US.book
+
+236 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+CV:DTC P1492 EGR SOLENOID VALVE SIGNAL #1 CIRCUIT MALFUNCTION
+(LOW INPUT)
+NOTE:
+For the diagnostic procedure, refer to DTC P1498. <Ref. to EN(H4DO)(diag)-237, DTC P1498 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+CW:DTC P1493 EGR SOLENOID VALVE SIGNAL #1 CIRCUIT MALFUNCTION
+(HIGH INPUT)
+NOTE:
+For the diagnostic procedure, refer to DTC P1499. <Ref. to EN(H4DO)(diag)-240, DTC P1499 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+CX:DTC P1494 EGR SOLENOID VALVE SIGNAL #2 CIRCUIT MALFUNCTION
+(LOW INPUT)
+NOTE:
+For the diagnostic procedure, refer to DTC P1498. <Ref. to EN(H4DO)(diag)-237, DTC P1498 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+CY:DTC P1495 EGR SOLENOID VALVE SIGNAL #2 CIRCUIT MALFUNCTION
+(HIGH INPUT)
+NOTE:
+For the diagnostic procedure, refer to DTC P1499. <Ref. to EN(H4DO)(diag)-240, DTC P1499 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+CZ:DTC P1496 EGR SOLENOID VALVE SIGNAL #3 CIRCUIT MALFUNCTION
+(LOW INPUT)
+NOTE:
+For the diagnostic procedure, refer to DTC P1498. <Ref. to EN(H4DO)(diag)-237, DTC P1498 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+DA:DTC P1497 EGR SOLENOID VALVE SIGNAL #3 CIRCUIT MALFUNCTION
+(HIGH INPUT)
+NOTE:
+For the diagnostic procedure, refer to DTC P1499. <Ref. to EN(H4DO)(diag)-240, DTC P1499 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+EN(H4DO)(diag)-236
+
+12FO_US.book
+
+237 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DB:DTC P1498 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION
+(LOW INPUT)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-185, DTC P1492 EGR SOLENOID VALVE SIGNAL #1
+CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.> <Ref. to
+GD(H4DO)-189, DTC P1494 EGR SOLENOID VALVE SIGNAL #2 CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.> <Ref. to GD(H4DO)-189, DTC P1496 EGR SOLENOID VALVE SIGNAL #3 CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.> <Ref. to GD(H4DO)-189, DTC P1498 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT
+MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+• Engine breathing
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+
+EN(H4DO)(diag)-237
+
+12FO_US.book
+
+238 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+37
+38
+
+4
+
+3
+
+39
+40
+ECM
+
+8
+9
+20
+30
+
+B220
+B134
+
+48
+44
+46
+47
+50
+
+B21
+
+2
+5
+3
+1
+4
+6
+
+E2
+
+E18
+
+EGR
+CONTROL
+VALVE
+
+E
+
+B21
+
+B220
+B134
+E18
+1 2 3
+4 5 6
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08834
+
+1
+
+Step
+Check
+CHECK POWER SUPPLY TO EGR CONIs the voltage 10 V or more?
+TROL VALVE.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the EGR
+control valve.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between EGR control
+valve connector and engine ground.
+Connector & terminal
+(E18) No. 2 (+) — Engine ground (–):
+(E18) No. 5 (+) — Engine ground (–):
+
+EN(H4DO)(diag)-238
+
+Yes
+Go to step 2.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+EGR control valve
+and main relay
+connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+239 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 3.
+EGR CONTROL VALVE CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM and
+EGR control valve connector.
+Connector & terminal
+DTC P1492; (B134) No. 8 — (E18) No. 3:
+DTC P1494; (B134) No. 9 — (E18) No. 1:
+DTC P1496; (B134) No. 20 — (E18) No. 4:
+DTC P1498; (B134) No. 30 — (E18) No. 6:
+CHECK HARNESS BETWEEN ECM AND
+EGR CONTROL VALVE CONNECTOR.
+1) Disconnect the connector from ECM.
+2) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+DTC P1492; (B134) No. 8 — Chassis
+ground:
+DTC P1494; (B134) No. 9 — Chassis
+ground:
+DTC P1496; (B134) No. 20 — Chassis
+ground:
+DTC P1498; (B134) No. 30 — Chassis
+ground:
+CHECK FOR POOR CONTACT.
+Check poor contact between ECM and EGR
+control valve connector.
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 4.
+
+Is there poor contact in ECM or Repair the poor
+EGR control valve connector? contact of ECM or
+EGR control valve
+connector.
+
+EN(H4DO)(diag)-239
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and EGR
+control valve connector
+• Poor contact of
+coupling connector
+Repair the ground
+short in harness
+between ECM and
+EGR control valve
+connector.
+
+Replace EGR control valve. <Ref. to
+EC(H4DO)-26,
+EGR Control
+Valve.>
+
+12FO_US.book
+
+240 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DC:DTC P1499 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION
+(HIGH INPUT)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-187, DTC P1493 EGR SOLENOID VALVE SIGNAL #1
+CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.> <Ref. to
+GD(H4DO)-189, DTC P1495 EGR SOLENOID VALVE SIGNAL #2 CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.> <Ref. to GD(H4DO)-189, DTC P1497 EGR SOLENOID VALVE SIGNAL #3 CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.> <Ref. to GD(H4DO)-189, DTC P1499 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT
+MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+• Engine breathing
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+
+EN(H4DO)(diag)-240
+
+12FO_US.book
+
+241 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+37
+38
+
+4
+
+3
+
+39
+40
+ECM
+
+8
+9
+20
+30
+
+B220
+B134
+
+48
+44
+46
+47
+50
+
+B21
+
+2
+5
+3
+1
+4
+6
+
+E2
+
+E18
+
+EGR
+CONTROL
+VALVE
+
+E
+
+B21
+
+B220
+B134
+E18
+1 2 3
+4 5 6
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08834
+
+1
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+EGR CONTROL VALVE CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM and
+EGR control valve.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+DTC P1493; (B134) No. 8 (+) — Chassis
+ground (–):
+DTC P1495; (B134) No. 9 (+) — Chassis
+ground (–):
+DTC P1497; (B134) No. 20 (+) — Chassis
+ground (–):
+DTC P1499; (B134) No. 30 (+) — Chassis
+ground (–):
+
+EN(H4DO)(diag)-241
+
+Yes
+No
+Repair the short
+Go to step 2.
+circuit to power in
+the harness
+between the ECM
+and EGR control
+valve connector.
+
+12FO_US.book
+
+242 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+2
+
+Step
+CHECK EGR CONTROL VALVE.
+Measure the resistance between EGR control
+valve terminals.
+Terminals
+DTC P1493; No. 2 — No. 3:
+DTC P1495; No. 2 — No. 1:
+DTC P1497; No. 5 — No. 4:
+DTC P1499; No. 5 — No. 6:
+
+Check
+Yes
+Is the resistance 20 Ω or more? Repair the poor
+contact of ECM
+connector.
+
+EN(H4DO)(diag)-242
+
+No
+Replace EGR control valve. <Ref. to
+EC(H4DO)-26,
+EGR Control
+Valve.>
+

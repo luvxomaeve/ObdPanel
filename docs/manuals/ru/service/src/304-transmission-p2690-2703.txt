@@ -1,0 +1,1186 @@
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+4AT(diag)-92
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+5MT
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+
+Page
+General Description ...................................................................................2
+Transmission Gear Oil .............................................................................22
+Manual Transmission Assembly ..............................................................23
+Transmission Mounting System ...............................................................30
+Oil Seal .....................................................................................................32
+Differential Side Retainer Oil Seal ............................................................33
+Switches and Harness .............................................................................34
+Preparation for Overhaul ..........................................................................36
+Transfer Case and Extension Case Assembly .........................................37
+Transfer Drive Gear .................................................................................43
+Transfer Driven Gear ...............................................................................45
+Center Differential ....................................................................................47
+Reverse Check Sleeve .............................................................................48
+Transmission Case ..................................................................................51
+Main Shaft Assembly for Single-Range ...................................................55
+Drive Pinion Shaft Assembly ....................................................................60
+Front Differential Assembly ......................................................................70
+Reverse Idler Gear ...................................................................................78
+Shifter Fork and Rod ................................................................................80
+General Diagnostic Table .........................................................................84
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+1. General Description
+A: SPECIFICATION
+1. MANUAL TRANSMISSION AND DIFFERENTIAL
+Model
+Type
+1st
+2nd
+3rd
+Transmission gear ratio
+4th
+5th
+Rev.
+Type of gear
+Front reduction
+Final
+gear
+Gear ratio
+Type of gear
+Transfer
+Gear ratio
+Rear reduction
+gear
+Type of gear
+Final
+Gear ratio
+Front differential
+Type and number of gear
+Center differential Type and number of gear
+Transmission gear oil
+Transmission gear oil capacity
+
+2.5 L non-turbo
+5-forward speeds and 1-reverse (all stage with synchromesh)
+3.454
+2.062
+1.448
+1.088
+0.780
+3.333
+Hypoid
+4.111
+Helical
+1.000
+Hypoid
+4.111
+Straight bevel gear (bevel pinion: 2, bevel gear: 2)
+Straight bevel gear (bevel pinion: 2, bevel gear: 2 and viscous coupling)
+GL-5
+3.5 2 (3.7 US qt, 3.1 Imp qt)
+
+2. TRANSMISSION GEAR OIL
+Recommended oil:
+GL-5 (75W-90) or equivalent
+
+5MT-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+B: COMPONENT
+1. TRANSMISSION CASE
+
+(7)
+(6)
+(8)
+
+(5)
+
+(9)
+
+(4)
+
+(1)
+
+(2)
+(3)
+T
+MT-02723
+
+(1)
+(2)
+
+Transmission case ASSY
+Gasket
+
+(6)
+(7)
+
+Clamp
+Pitching stopper bracket
+
+(3)
+
+Drain plug
+
+(8)
+
+Oil level gauge
+
+(4)
+
+Harness bracket
+
+(9)
+
+Harness clip
+
+(5)
+
+Transmission radio ground cord
+
+5MT-3
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 44 (4.5, 32.5) (Aluminum gasket,
+silver)
+70 (7.1, 51.6) (Copper gasket,
+brown)
+70 (7.1, 51.6) (Metal gasket,
+black)
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+Transmission case tightening torque
+Bolt No.
+(9)
+
+(5)
+
+(7)
+
+(16)
+
+(5) — (15)
+
+(17)
+
+Tightening torque: N·m (kgf-m,
+ft-lb)
+25 (2.5, 18.4)
+
+10
+
+39 (4.0, 28.8)
+
+(11)
+
+(13)
+(1)
+
+(3)
+
+(1) — (4)
+(16), (17)
+
+(2)
+
+(15)
+
+(4)
+(14)
+
+Bolt size
+mm
+8
+
+(10) (6)
+
+(8) (12)
+MT-00003
+
+5MT-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+2. DRIVE PINION ASSEMBLY
+(4) (5)
+(3)
+(2)
+
+(1)
+
+(17)
+(16)
+(15)
+
+(11)
+
+(37)
+
+(8)
+(36)
+
+(7)
+
+(35)
+(14)
+(13)
+(12)
+(10)
+(28)
+
+(9)
+(6)
+
+T3
+
+(27)
+
+(26)
+T1
+(25)
+(24)
+(23)
+T2
+
+(22)
+
+(34)
+
+(21)
+(20)
+(19)
+(18)
+(29)
+
+(32)
+(31)
+(29)
+(30)
+
+(33)
+
+MT-02031
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Drive pinion shaft
+Roller bearing
+Washer
+Thrust bearing
+Needle bearing
+Driven shaft
+Key
+Woodruff key
+Drive pinion collar
+Needle bearing
+Snap ring (Outer)
+Washer
+Sub gear
+1st driven gear
+
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+(25)
+(26)
+(27)
+(28)
+
+1st-2nd synchronizer hub
+Ball detent
+Reverse driven gear
+Outer baulk ring
+Synchro cone
+Inner baulk ring
+2nd driven gear
+2nd driven gear bushing
+3rd-4th driven gear
+Driven pinion shim
+Roller bearing
+5th driven gear
+Lock washer
+Lock nut
+
+5MT-5
+
+(29)
+(30)
+(31)
+(32)
+(33)
+(34)
+(35)
+(36)
+(37)
+
+Adjusting washer
+Thrust bearing
+Differential bevel gear sleeve
+Washer
+Lock washer
+Lock nut
+Inner baulk ring
+Synchro cone
+Outer baulk ring
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 30 (3.1, 22.1)
+T2: 120 (12.2, 88.5)
+T3: 260 (26.5, 191.8)
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+3. MAIN SHAFT FOR SINGLE-RANGE
+
+(3)
+
+(1)
+
+(17)
+
+(2)
+
+(16)
+(15)
+(13)
+(11)
+
+(14)
+
+(12)
+
+(10)
+(9)
+(8)
+(7)
+(6)
+
+(5)
+(4)
+
+T
+(27)
+(26)
+(25)
+(24)
+(23)
+
+(32)
+
+(22)
+(20)
+
+(31)
+(30)
+
+(21)
+
+(29)
+
+(19)
+
+(28)
+
+(18)
+
+MT-02366
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+
+Oil seal
+Needle bearing
+Transmission main shaft
+Needle bearing
+3rd drive gear
+Inner baulk ring
+3rd synchro cone
+Outer baulk ring
+3rd-4th coupling sleeve
+3rd-4th synchronizer hub
+3rd-4th shifting insert key
+4th baulk ring
+
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+
+4th drive gear
+4th needle bearing race
+Needle bearing
+4th gear thrust washer
+Ball bearing
+5th gear thrust washer
+5th needle bearing race
+Needle bearing
+Main shaft rear plate
+5th drive gear
+5th baulk ring
+Baulk lever
+
+5MT-6
+
+(25)
+(26)
+(27)
+(28)
+(29)
+(30)
+(31)
+(32)
+
+5th hub & sleeve No. 2
+Lock washer
+Lock nut
+Straight pin
+Reverse idler gear shaft
+Washer
+Reverse idler gear
+Washer
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 120 (12.2, 88.5)
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+4. SHIFTER FORK AND SHIFTER ROD
+(1)
+(2)
+
+(8)
+(7)
+
+(4)
+
+(6)
+(5)
+T
+
+(3)
+(12)
+(18)
+(9)
+(10)
+
+(10)
+(7)
+
+(6)
+(5)
+
+(17)
+(16)
+
+T
+
+(8)
+(10)
+
+(11)
+
+(3)
+
+(6)
+
+(15)
+
+(5)
+
+(14)
+
+T
+
+(8)
+(7)
+(3)
+
+(13)
+MT-01985
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Shifter arm
+5th shifter fork
+Straight pin
+Reverse fork rod
+Checking ball plug
+Gasket
+Checking ball spring
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Ball
+3rd-4th fork rod
+Interlock plunger
+1st-2nd fork rod
+3rd-4th shifter fork
+1st-2nd shifter fork
+Ball
+
+5MT-7
+
+(15)
+(16)
+(17)
+(18)
+
+Spring
+Snap ring (Outer)
+Reverse fork rod arm
+Reverse shifter lever
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 20 (2.0, 14.8)
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+5. TRANSFER CASE AND EXTENSION
+T3
+T3
+
+(7)
+
+(4) (5)
+
+T2
+
+(40)
+(6)
+(3)
+
+(39)
+
+(2)
+
+(8)
+
+(1)
+
+T3
+
+(20)
+(21)
+
+(38)
+
+T1
+
+T5
+(23)
+(22)
+(9)
+
+(39)
+
+T5
+
+(11)
+(13)
+(15)
+
+(17)
+(19)
+
+(10)
+
+(35)
+
+(12)
+
+T1
+(14)
+(16)
+
+(34)
+
+(18)
+
+(36)
+
+T3
+
+T6
+
+(26) (27)
+(25)
+(24)
+(31)
+
+T6
+
+(30)
+(37)
+
+(29)
+
+(33)
+
+(32)
+
+(28)
+T4
+
+MT-02577
+
+5MT-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+(15)
+(16)
+
+Oil guide
+Gasket
+Transfer case
+Ball
+Reverse accent spring
+Gasket
+Plug
+Oil seal
+Snap ring (inner)
+Reverse check plate
+Reverse check spring
+Reverse return spring
+Reverse check cam
+Reverse accent shaft
+Return spring cap
+Return spring
+
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+(25)
+(26)
+(27)
+(28)
+(29)
+(30)
+(31)
+(32)
+
+O-ring
+Adjusting select shim
+Reverse check sleeve
+Gasket
+Neutral position switch
+Gasket
+Back-up light switch
+Roller bearing
+Transfer driven gear
+Roller bearing
+Thrust washer
+Ball bearing
+Center differential
+Thrust washer
+Transfer drive gear
+Ball bearing
+
+5MT-9
+
+(33)
+(34)
+(35)
+(36)
+(37)
+(38)
+(39)
+(40)
+
+Extension case
+Oil seal
+Dust cover
+Shift bracket
+Snap ring
+Precoat bolt
+Roller bearing
+Transmission hanger
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 9.75 (1.0, 7.2)
+T3: 24.5 (2.5, 18.1)
+T4: 26 (2.7, 19.2)
+T5: 32.3 (3.3, 23.8)
+T6: 40 (4.1, 29.5)
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+6. FRONT DIFFERENTIAL
+
+(7)
+(5)
+
+(6)
+
+(1)
+(6)
+(5)
+(2)
+
+(8)
+
+(7)
+(3)
+
+(4)
+T2
+
+(8)
+(11)
+(10)
+
+(10)
+
+(12)
+(12)
+(9)
+
+(13)
+T1
+
+(13)
+
+(11)
+
+T1
+
+MT-02399
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+Drive pinion shaft
+Hypoid driven gear
+Pinion shaft
+Straight pin
+Washer
+Differential bevel gear
+
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+
+Differential bevel pinion
+Roller bearing
+Differential case
+Oil seal
+Differential side retainer
+O-ring
+
+5MT-10
+
+(13)
+
+Retainer lock plate
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 25 (2.5, 18.4)
+T2: 62 (6.3, 45.7)
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+7. TRANSMISSION MOUNTING
+
+(6)
+(4)
+
+(5)
+
+(3)
+T3
+(2)
+
+T2
+
+T4
+T1
+
+(10)
+
+(1)
+
+(8)
+
+(3)
+(9)
+(2)
+(11)
+
+(7)
+T1
+
+T4
+T4
+
+T5
+
+MT-01795
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+Pitching stopper
+Spacer
+Cushion rubber
+Front plate
+Transmission cushion rubber
+Rear crossmember
+
+(7)
+(8)
+(9)
+(10)
+(11)
+
+Cushion rubber
+Center crossmember
+Front crossmember
+Rear cushion rubber
+Rear plate
+
+5MT-11
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 35 (3.6, 25.8)
+T2: 50 (5.1, 36.9)
+T3: 58 (5.9, 42.8)
+T4: 70 (7.1, 51.6)
+T5: 140 (14.3, 103.3)
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap,
+protective goggles and protective shoes when performing any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be
+sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• When disassembling the case and other light alloy parts, use a plastic hammer to force it apart. Do
+not pry apart with screwdrivers or other tools.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Use SUBARU genuine gear oil, grease or equivalent. Do not mix gear oil, grease, etc. of different
+grades or manufacturers.
+• Be sure to tighten fasteners including bolts and
+nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified
+points.
+• Apply gear oil onto sliding or revolving surfaces
+before installation.
+• Replace deformed or damaged snap rings with
+new parts.
+• Before installing O-rings or oil seals, apply sufficient amount of gear oil to avoid damage and deformation.
+• Be careful not to incorrectly install or fail to install
+O-rings, snap rings and other such parts.
+• Before securing a part on a vise, place cushioning material such as wood blocks, aluminum plate,
+or cloth between the part and the vise.
+• Avoid damaging the mating surface of the case.
+• Before applying liquid gasket, completely remove the old liquid gasket.
+
+5MT-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+399411700
+
+DESCRIPTION
+ACCENT BALL
+INSTALLER
+
+REMARKS
+Used for installing reverse shifter rail arm.
+
+899524100
+
+PULLER SET
+
+Used for removing and installing the front differential roller bearing.
+(1) Puller
+(2) Cap
+
+399780104
+
+WEIGHT
+
+Used for adjusting preload on the front differential roller bearing.
+
+498077000
+
+REMOVER
+
+• Used for removing the roller bearing of the
+drive pinion shaft.
+• Used for removing the roller bearing of the
+transfer driven gear.
+
+ST-399411700
+
+ST-899524100
+
+ST-399780104
+
+ST-498077000
+
+5MT-13
+

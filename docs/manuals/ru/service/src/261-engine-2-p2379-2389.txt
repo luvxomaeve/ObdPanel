@@ -1,0 +1,734 @@
+12FO_US.book
+
+225 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EC:DTC P2021 INTAKE MANIFOLD RUNNER POSITION SENSOR / SWITCH
+CIRCUIT LOW (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of tumble generator valve position sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(3)
+
+(4)
+(1)
+
+(2)
+
+EN-01768
+
+(1)
+(2)
+
+Rotor
+Return spring
+
+(3)
+
+Voltage (V)
+
+(4)
+
+Tumble generator valve opening
+(°)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 0.264 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 0.264 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-225
+
+12FO_US.book
+
+226 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+ED:DTC P2022 INTAKE MANIFOLD RUNNER POSITION SENSOR / SWITCH
+CIRCUIT HIGH (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of tumble generator valve position sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(3)
+
+(4)
+(1)
+
+(2)
+
+EN-01768
+
+(1)
+(2)
+
+Rotor
+Return spring
+
+(3)
+
+Voltage (V)
+
+(4)
+
+Tumble generator valve opening
+(°)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.783 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.783 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-226
+
+12FO_US.book
+
+227 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EE:DTC P2088 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+LOW (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the oil flow control solenoid valve.
+Judge as NG when the current is small even though the duty signal is large.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Oil flow control solenoid valve control
+duty
+Oil control solenoid valve control present
+current
+
+Threshold Value
+≥ 10.9 V
+≥ 99.61 %
+< 0.306 A
+
+Time Needed for Diagnosis: 2000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Threshold Value
+Battery voltage
+≥ 10.9 V
+Target current value of the oil flow control ≥ 0.14 A
+solenoid valve
+|Target current value of the oil flow con< 0.08 A
+trol solenoid valve – Oil flow control solenoid valve control current value|
+
+Time Needed for Diagnosis: 2000 ms
+
+GD(H4DOTC)-227
+
+12FO_US.book
+
+228 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EF:DTC P2089 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+HIGH (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of oil flow control solenoid valve.
+Judge as NG when the current is large even though the duty signal is small.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Oil flow control solenoid valve control
+duty
+Oil control solenoid valve control present
+current
+
+Threshold Value
+≥ 10.9 V
+< 0.39 %
+≥ 0.306 A
+
+Time Needed for Diagnosis: 2000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Threshold Value
+Battery voltage
+≥ 10.9 V
+|Target current value of the oil flow con< 0.08 A
+trol solenoid valve – Oil flow control solenoid valve control current value|
+
+Time Needed for Diagnosis: 2000 ms
+
+GD(H4DOTC)-228
+
+12FO_US.book
+
+229 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EG:DTC P2092 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+LOW (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P2088. <Ref. to GD(H4DOTC)-227, DTC P2088 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+EH:DTC P2093 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+HIGH (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P2089. <Ref. to GD(H4DOTC)-228, DTC P2089 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-229
+
+12FO_US.book
+
+230 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EI: DTC P2096 POST CATALYST FUEL TRIM SYSTEM TOO LEAN (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of fuel system from the size of the sub feedback learning value.
+Control the sub feedback learning and judge as NG when the learning value is in the lean zone.
+
+2. COMPONENT DESCRIPTION
+
+(E)
+(3)
+V
+
+(1)
+
+(F)
+
+(A)
+
+(2)
+
+(2)
+
+(C)
+
+(B)
+
+(D)
+
+EN-01696
+
+(A)
+(D)
+
+Electromotive force
+Lean
+
+(B)
+(E)
+
+Air fuel ratio
+Theoretical air fuel ratio
+
+(C)
+(F)
+
+Rich
+Comparative voltage
+
+(1)
+
+Atmosphere
+
+(2)
+
+Exhaust gas
+
+(3)
+
+Electromotive force
+
+3. ENABLE CONDITION
+Secondary Parameters
+Conditions for carrying out the sub feedback learning
+Continuous time when all conditions are
+established.
+
+Enable Conditions
+Completed
+≥1s
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously when the vehicle is idling or running at a constant speed of 80 km/h (50
+MPH) or more.
+
+GD(H4DOTC)-230
+
+12FO_US.book
+
+231 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sub feedback learning value
+
+Threshold Value
+< –0.04
+
+Time Needed for Diagnosis: 1 s × 1 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sub feedback learning value
+
+Threshold Value
+≥ –0.04 + 0.005
+
+Time Needed for Diagnosis: 1 s
+
+GD(H4DOTC)-231
+
+12FO_US.book
+
+232 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EJ:DTC P2097 POST CATALYST FUEL TRIM SYSTEM TOO RICH (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of fuel system from the size of the sub feedback learning value.
+Sub feedback learning is being performed. When the learning value goes to the rich side, judge as NG.
+
+2. COMPONENT DESCRIPTION
+
+(E)
+(3)
+V
+
+(1)
+
+(F)
+
+(A)
+
+(2)
+
+(2)
+
+(C)
+
+(B)
+
+(D)
+
+EN-01696
+
+(A)
+(D)
+
+Electromotive force
+Lean
+
+(B)
+(E)
+
+Air fuel ratio
+Theoretical air fuel ratio
+
+(C)
+(F)
+
+Rich
+Comparative voltage
+
+(1)
+
+Atmosphere
+
+(2)
+
+Exhaust gas
+
+(3)
+
+Electromotive force
+
+3. ENABLE CONDITION
+Secondary Parameters
+Conditions for carrying out the sub feedback learning
+Continuous time when all conditions are
+established.
+
+Enable Conditions
+Completed
+≥1s
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously when the vehicle is idling or running at a constant speed of 80 km/h (50
+MPH) or more.
+
+GD(H4DOTC)-232
+
+12FO_US.book
+
+233 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sub feedback learning value
+
+Threshold Value
+≥ 0.04
+
+Time Needed for Diagnosis: 1 s × 1 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sub feedback learning value
+
+Threshold Value
+< 0.04 + –0.005
+
+Time Needed for Diagnosis: 1 s
+
+GD(H4DOTC)-233
+
+12FO_US.book
+
+234 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EK:DTC P2101 THROTTLE ACTUATOR CONTROL MOTOR CIRCUIT RANGE/
+PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the motor current becomes large or drive circuit is heated.
+
+2. COMPONENT DESCRIPTION
+12V
+
+12V
+
+(1)
+
+(6)
+
+(2)
+
+(3)
+
+(7)
+
+(4)
+
+(2)
+
+(5)
+EN-01867
+
+(1)
+(2)
+(3)
+
+Engine control module (ECM)
+Detecting circuit
+Overcurrent detection circuit
+
+(4)
+(5)
+
+Drive circuit
+Temperature detection circuit
+
+(6)
+(7)
+
+Electronic throttle control relay
+Motor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Under control of electronic throttle control
+
+Enable Conditions
+ON
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+Motor current
+Drive circuit inner temperature
+
+Threshold Value
+≤8A
+≤ 175°C (347°F)
+
+Time Needed for Diagnosis:
+• 500 milliseconds (For NG)
+• 2000 milliseconds (For OK)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+
+GD(H4DOTC)-234
+
+12FO_US.book
+
+235 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EL:DTC P2102 THROTTLE ACTUATOR CONTROL MOTOR CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the electronic throttle control power is not supplied even when ECM sets the electronic
+throttle control relay to ON.
+
+2. COMPONENT DESCRIPTION
+12V
+
+12V
+
+(1)
+
+(4)
+
+(2)
+
+(5)
+
+(3)
+
+EN-01868
+
+(1)
+(2)
+
+Engine control module (ECM)
+Voltage detection circuit
+
+(3)
+(4)
+
+Drive circuit
+Electronic throttle control relay
+
+(5)
+
+Motor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Electronic control relay throttle output
+
+Enable Conditions
+ON
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+Motor power voltage
+
+Threshold Value
+≥5V
+
+Time Needed for Diagnosis:
+• 400 milliseconds (For NG)
+• 2000 milliseconds (For OK)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+
+GD(H4DOTC)-235
+

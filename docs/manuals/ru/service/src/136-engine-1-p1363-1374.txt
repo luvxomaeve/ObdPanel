@@ -1,0 +1,713 @@
+12FO_US.book
+
+181 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Opening variation after continuity is set to OFF
+
+Threshold Value
+<2°
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Opening variation after continuity is set to OFF
+
+Threshold Value
+≥2°
+
+Time Needed for Diagnosis: 3400 ms
+
+GD(H4DO)-181
+
+12FO_US.book
+
+182 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CU:DTC P1449 EVAPORATIVE EMISSION CONT. SYS. AIR FILTER CLOG
+1. OUTLINE OF DIAGNOSIS
+Detect the drain filter clogging by the pressure change during purge introduction.
+Judge as drain filter clogging malfunction if the pressure in the evaporative emission system piping suddenly
+decreases by the purging.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+(4)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+Pressure sensor
+
+(5)
+(6)
+(7)
+
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+
+Intake manifold
+
+(9)
+(10)
+
+Fuel tank
+Canister
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+Continuous time of |Pressure sensor output value – Pressure sensor
+output value 64 ms ago | ≤ 0.7 kPa (5 mmHg, 0.2 inHg)
+Establishing time for following conditions
+•ELCM vacuum pump
+•ELCM switching valve
+
+Enable Conditions
+≥ 10.9 V
+≥ 20000 ms
+≥ 5120 ms + 13000 ms
+≥ 10000 ms
+Not in operation
+Open
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously when purging is performed after 20000 ms have passed since the engine
+started.
+
+GD(H4DO)-182
+
+12FO_US.book
+
+183 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+
+purge duty
+5 seconds
+
+Evap. Pressure
+
+OK
+
+monitoring value
+
+Malfunction
+
+EN-08951
+
+Calculate the difference between the ELCM pressure sensor output value as of 5 seconds ago and the current one, and if the value is greater than judgment value, detect and judge as filter clogging trouble.
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+|Pressure sensor output value as of 5 seconds ago – Current pressure sensor output value|
+Number of above conditions established
+
+Threshold Value
+> Value from Map
+> 2 time(s)
+
+Map
+Vehicle speed
+km/h (MPH)
+
+0 (0)
+
+20 (12.4) 40 (24.9) 60 (37.3) 80 (49.7)
+
+100
+(62.1)
+
+120
+(74.6)
+
+300
+(186.4)
+
+|Pressure sensor output value as of 5
+seconds ago – Current pressure sensor output value|
+kPa (mmHg, inHg)
+
+0.8
+(5.864,
+0.2)
+
+0.8
+(5.864,
+0.2)
+
+1 (7.649,
+0.3)
+
+1 (7.649,
+0.3)
+
+1.6
+(11.647,
+0.5)
+
+0.9
+(6.757,
+0.3)
+
+1 (7.649,
+0.3)
+
+1 (7.649,
+0.3)
+
+Time Needed for Diagnosis: Approx. 5 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+|Pressure sensor output value as of 5 seconds ago – Current pressure sensor output value|
+
+GD(H4DO)-183
+
+Threshold Value
+≤ Value from Map
+
+12FO_US.book
+
+184 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CV:DTC P1451 EVAPORATIVE EMISSION CONT. SYS.
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0455. <Ref. to GD(H4DO)-139, DTC P0455 EVAPORATIVE
+EMISSION SYSTEM LEAK DETECTED (LARGE LEAK), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-184
+
+12FO_US.book
+
+185 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CW:DTC P1492 EGR SOLENOID VALVE SIGNAL #1 CIRCUIT MALFUNCTION
+(LOW INPUT)
+1. OUTLINE OF DIAGNOSIS
+• Detects open or short circuit of EGR.
+• Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(5)
+
+(1)
+(6)
+
+(3)
+(2)
+(4)
+
+EN-02051
+
+(1)
+(2)
+
+Engine control module (ECM)
+Computer unit (CPU)
+
+(3)
+(4)
+
+Detecting circuit
+Switch circuit
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Elapsed time after starting the engine
+EGR valve target position
+Battery voltage
+
+Enable Conditions
+≥ 1 second
+> 0 step
+≥ 10.9 V
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis continuously during EGR operation.
+
+GD(H4DO)-185
+
+(5)
+(6)
+
+Battery voltage
+Main relay
+
+12FO_US.book
+
+186 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Terminal voltage level when ECM outputs OFF signal
+or
+Terminal voltage level when EGR operates
+
+Threshold Value
+Low level
+
+Low level
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Terminal voltage level when ECM outputs OFF signal
+Terminal voltage level when EGR operates
+
+Threshold Value
+High level
+High level
+
+Time Needed for Diagnosis: 256 ms
+
+GD(H4DO)-186
+
+12FO_US.book
+
+187 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CX:DTC P1493 EGR SOLENOID VALVE SIGNAL #1 CIRCUIT MALFUNCTION
+(HIGH INPUT)
+1. OUTLINE OF DIAGNOSIS
+• Detects open or short circuit of EGR.
+• Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(5)
+
+(1)
+(6)
+
+(3)
+(2)
+(4)
+
+EN-02051
+
+(1)
+(2)
+
+Engine control module (ECM)
+Computer unit (CPU)
+
+(3)
+(4)
+
+Detecting circuit
+Switch circuit
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Elapsed time after starting the engine
+EGR valve target position
+Battery voltage
+
+Enable Conditions
+≥ 1 second
+> 0 step
+≥ 10.9 V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-187
+
+(5)
+(6)
+
+Battery voltage
+Main relay
+
+12FO_US.book
+
+188 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Terminal voltage level when ECM outputs ON signal
+or
+Terminal voltage level when EGR operates
+
+Threshold Value
+High level
+
+High level
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Terminal voltage level when ECM outputs ON signal
+Terminal voltage level when EGR operates
+
+Threshold Value
+Low level
+Low level
+
+Time Needed for Diagnosis: 256 ms
+
+GD(H4DO)-188
+
+12FO_US.book
+
+189 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CY:DTC P1494 EGR SOLENOID VALVE SIGNAL #2 CIRCUIT MALFUNCTION
+(LOW INPUT)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P1492. <Ref. to GD(H4DO)-185, DTC P1492 EGR SOLENOID
+VALVE SIGNAL #1 CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+CZ:DTC P1495 EGR SOLENOID VALVE SIGNAL #2 CIRCUIT MALFUNCTION
+(HIGH INPUT)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P1493. <Ref. to GD(H4DO)-187, DTC P1493 EGR SOLENOID
+VALVE SIGNAL #1 CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+
+DA:DTC P1496 EGR SOLENOID VALVE SIGNAL #3 CIRCUIT MALFUNCTION
+(LOW INPUT)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P1492. <Ref. to GD(H4DO)-185, DTC P1492 EGR SOLENOID
+VALVE SIGNAL #1 CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DB:DTC P1497 EGR SOLENOID VALVE SIGNAL #3 CIRCUIT MALFUNCTION
+(HIGH INPUT)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P1493. <Ref. to GD(H4DO)-187, DTC P1493 EGR SOLENOID
+VALVE SIGNAL #1 CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+
+DC:DTC P1498 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION
+(LOW INPUT)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P1492. <Ref. to GD(H4DO)-185, DTC P1492 EGR SOLENOID
+VALVE SIGNAL #1 CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DD:DTC P1499 EGR SOLENOID VALVE SIGNAL #4 CIRCUIT MALFUNCTION
+(HIGH INPUT)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P1493. <Ref. to GD(H4DO)-187, DTC P1493 EGR SOLENOID
+VALVE SIGNAL #1 CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+
+GD(H4DO)-189
+
+12FO_US.book
+
+190 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DE:DTC P1518 STARTER SWITCH CIRCUIT LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of starter SW.
+Judge as OFF NG when it becomes after engine start despite no starter ON experience.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as OFF NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Vehicle speed
+Starter ON signal
+Engine condition
+Battery voltage
+
+Threshold Value
+< 1 km/h (0.6 MPH)
+Not detected
+Changed from before
+start to after start
+≥8V
+
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OFF OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Starter ON
+Starter ON diagnosis
+Battery voltage
+
+Threshold Value
+Experienced
+No diagnosis experience
+≥8V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-190
+
+12FO_US.book
+
+191 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DF:DTC P1560 BACK-UP VOLTAGE CIRCUIT MALFUNCTION
+1. OUTLINE OF DIAGNOSIS
+Detect the open/short circuit of back-up power supply circuit.
+Judge as NG when the backup power voltage is low.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Voltage of back-up power supply
+Battery voltage
+Engine condition
+
+Threshold Value
+Low
+≥ 10.9 V
+After engine starting
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Voltage of back-up power supply
+Battery voltage
+Engine condition
+
+Threshold Value
+High
+≥ 10.9 V
+After engine starting
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-191
+
+12FO_US.book
+
+192 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DG:DTC P1570 ANTENNA
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DO)-164, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DH:DTC P1571 REFERENCE CODE INCOMPATIBILITY
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DO)-164, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DI: DTC P1572 IMM CIRCUIT FAILURE (EXCEPT ANTENNA CIRCUIT)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DO)-164, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DJ:DTC P1574 KEY COMMUNICATION FAILURE
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DO)-164, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DK:DTC P1576 EGI CONTROL MODULE EEPROM
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DO)-164, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DL:DTC P1577 IMM CONTROL MODULE EEPROM
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DO)-164, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DM:DTC P1578 METER FAILURE
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DO)-164, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-192
+

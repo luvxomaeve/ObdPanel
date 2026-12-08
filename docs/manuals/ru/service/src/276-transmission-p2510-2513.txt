@@ -1,0 +1,312 @@
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+31) Install the ATF AT inlet and outlet hoses.
+
+2. TURBO MODEL
+
+NOTE:
+Use new ATF AT inlet and outlet hoses.
+
+1) Replace the differential side oil seal with a new
+part. <Ref. to 4AT-51, Differential Side Retainer Oil
+Seal.>
+NOTE:
+When a new oil seal has been installed, replacement is not required.
+2) Install the rear cushion rubber to the transmission assembly.
+Tightening torque:
+40 N·m (4.1 kgf-m, 29.5 ft-lb)
+3) Attach the ST to the converter case.
+ST 498277200
+STOPPER SET
+
+AT-06240
+
+32) Install the propeller shaft. <Ref. to DS-11, INSTALLATION, Propeller Shaft.>
+33) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+34) Install the center exhaust pipe. <Ref. to
+EX(H4DO)-12, INSTALLATION, Center Exhaust
+Pipe.>
+35) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+36) Lower the vehicle.
+37) Connect the transmission harness connector.
+
+ST
+AT-04864
+
+4) Strike and bend the transmission hanger of
+transmission rear with a rubber hammer etc. so that
+it gets in contact with the transmission case.
+CAUTION:
+Do not apply excessive load or impact to the
+transmission case.
+
+AT-06233
+
+38) Fill transmission with ATF through the oil
+charge pipe until the fluid level is between the upper and lower level on the “COLD” side of the level
+gauge. <Ref. to 4AT-27, Automatic Transmission
+Fluid.>
+39) Install the ATF level gauge.
+40) Install the air intake boot assembly.
+41) Connect the battery ground terminal.
+42) Check the differential gear oil level. <Ref. to
+4AT-29, INSPECTION, Differential Gear Oil.>
+43) Check the select lever operation. <Ref. to 4AT52, INSPECTION, Inhibitor Switch.>
+44) Bleed the air of control valve. <Ref. to 4AT-65,
+PROCEDURE, Air Bleeding of Control Valve.>
+45) Check the ATF level. <Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+46) Perform the diagnosis again. <Ref. to 4AT(diag)-20, PROCEDURE, Learning Control.>
+47) Perform the road test. <Ref. to 4AT-30, Road
+Test.>
+
+AT-06241
+
+5) Install the transmission onto the engine.
+(1) Lift up the transmission gradually using
+transmission jack.
+
+4AT-44
+
+AT-04857
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+(2) Insert the engine side stud bolt into the
+transmission bolt hole.
+(3) While raising the transmission jack gradually, turn the screw of engine support, then tilt the
+engine forward and connect.
+6) Install the transmission rear crossmember.
+
+12) Remove the ST from converter case.
+NOTE:
+When removing the ST, be careful not to drop it into
+converter case.
+13) Remove the ST.
+
+Tightening torque:
+T1: 35 N·m (3.6 kgf-m, 25.8 ft-lb)
+T2: 70 N·m (7.1 kgf-m, 51.6 ft-lb)
+T1
+T2
+
+T2
+
+ST
+
+AT-02167
+
+14) Install the torque converter clutch assembly to
+the drive plate.
+AT-03698
+
+7) Remove the transmission jack.
+8) Tighten the bolts and nuts which hold the lower
+side of transmission to the engine.
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+CAUTION:
+• Be careful not to damage the mounting bolts.
+• Be careful not to drop bolts into the converter
+case.
+(1) Tighten the bolts which hold the torque converter clutch to the drive plate.
+(2) Place the wrench on the crank pulley bolt,
+and tighten all the bolts while rotating the crank
+pulley a little bit at a time.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+AT-06262
+
+9) Install the clutch housing cover bolts.
+10) Lower the vehicle.
+11) Tighten the bolts which hold the upper side of
+the transmission to the engine.
+
+AT-00102
+
+(3) Fit the plug to service hole.
+15) Install the oil charge pipe.
+
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+NOTE:
+Use new O-rings.
+Tightening torque:
+38 N·m (3.9 kgf-m, 28.0 ft-lb)
+16) Install the starter. <Ref. to SC(H4DO)-11, INSTALLATION, Starter.>
+
+AT-06261
+
+4AT-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+17) Install the engine hanger.
+
+23) Attach the ST to side retainer.
+ST 28399SA010 OIL SEAL PROTECTOR
+
+Tightening torque:
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+
+ST
+AT-00110
+AT-04582
+
+18) Install the pitching stopper bracket and transmission radio ground cord.
+Tightening torque:
+41 N·m (4.2 kgf-m, 30.2 ft-lb)
+
+24) Align and insert the spline of the front drive
+shaft to the splines of the differential bevel gear,
+and remove the ST.
+25) Insert the front drive shaft into the transmission
+securely by pressing the front housing from the outside.
+
+(A)
+
+AT-06091
+
+AT-00111
+
+26) Install the ball joint into the front housing.
+27) Tighten the attachment bolts.
+
+(A) Pitching stopper bracket
+
+19) Install the pitching stopper.
+
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 58 N·m (5.9 kgf-m, 42.8 ft-lb)
+
+(B)
+T2
+
+(A)
+
+T1
+
+AT-00025
+
+20) Lift up the vehicle.
+21) Replace the circlip of the front drive shaft with a
+new part.
+22) Apply grease to the oil seal lip.
+
+4AT-46
+
+(A) Front arm
+(B) Ball joint
+
+MT-01652
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+28) Attach the stabilizer link to the front arm.
+
+36) Connect the following connectors and terminals.
+
+Tightening torque:
+45 N·m (4.6 kgf-m, 33.2 ft-lb)
+
+(3)
+
+(1)
+
+(2)
+AT-04580
+
+MT-01655
+
+29) Install the shift select cable onto the select lever. <Ref. to CS-26, INSTALLATION, Select Cable.>
+30) Connect the ATF AT inlet and outlet hose to the
+pipe.
+NOTE:
+Use new ATF AT inlet and outlet hoses.
+
+(1) Rear oxygen sensor connector
+(2) Transmission harness connectors
+(3) Transmission radio ground terminal
+
+37) Fill transmission with ATF through the oil
+charge pipe until the fluid level is between the upper and lower level on the “COLD” side of the level
+gauge. <Ref. to 4AT-27, Automatic Transmission
+Fluid.>
+38) Install the ATF level gauge.
+
+AT-04831
+
+31) Install the propeller shaft. <Ref. to DS-11, INSTALLATION, Propeller Shaft.>
+32) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+33) Install the center exhaust pipe. <Ref. to
+EX(H4DOTC)-8, INSTALLATION, Center Exhaust
+Pipe.>
+34) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+35) Lower the vehicle.
+
+AT-04521
+
+39) Install the intercooler.
+40) Connect the battery ground terminal.
+41) Check the differential gear oil level. <Ref. to
+4AT-29, INSPECTION, Differential Gear Oil.>
+42) Check the select lever operation. <Ref. to 4AT52, INSPECTION, Inhibitor Switch.>
+43) Bleed the air of control valve. <Ref. to 4AT-65,
+PROCEDURE, Air Bleeding of Control Valve.>
+44) Check the ATF level. <Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+45) Perform the diagnosis again. <Ref. to 4AT(diag)-20, PROCEDURE, Learning Control.>
+46) Perform the road test. <Ref. to 4AT-30, Road
+Test.>
+
+4AT-47
+

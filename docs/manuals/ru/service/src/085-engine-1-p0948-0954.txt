@@ -1,0 +1,1100 @@
+12FO_US.book
+
+76 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+CHECK GROUND CIRCUIT FOR ECM.
+Is the resistance less than 5 Ω? Go to step 3.
+1) Disconnect the connector from ECM.
+2) Measure the resistance of harness between
+ECM and chassis ground.
+Connector & terminal
+(B134) No. 3 — Chassis ground:
+(B134) No. 4 — Chassis ground:
+(B134) No. 6 — Chassis ground:
+(B137) No. 1 — Chassis ground:
+(B137) No. 3 — Chassis ground:
+
+CHECK INPUT VOLTAGE OF ECM.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 2 (+) — Chassis ground (–):
+(B136) No. 30 (+) — Chassis ground (–):
+CHECK INPUT VOLTAGE OF MAIN RELAY.
+Measure the voltage between main relay connector and chassis ground.
+Connector & terminal
+(B220) No. 37 (+) — Chassis ground (–):
+(B220) No. 39 (+) — Chassis ground (–):
+CHECK INPUT VOLTAGE OF ECM.
+1) Turn the ignition switch to OFF.
+2) Install the main relay.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B135) No. 13 (+) — Chassis ground (–):
+CHECK INPUT VOLTAGE OF ECM.
+1) Turn the ignition switch to OFF.
+2) Connect the connector to ECM.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 1 (+) — Chassis ground (–):
+(B137) No. 7 (+) — Chassis ground (–):
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM
+connector
+and engine ground
+terminal.
+• Poor contact of
+coupling connector
+Repair the open or
+ground short circuit
+of harness of
+power supply circuit.
+
+Is the voltage 10 V or more?
+
+Go to step 4.
+
+Is the voltage 10 V or more?
+
+Go to step 5.
+
+Repair the open or
+ground short circuit
+of harness of
+power supply circuit.
+
+Is the voltage 10 V or more?
+
+Go to step 6.
+
+Repair the open
+circuit in harness
+between ECM and
+main relay connector.
+
+Is the voltage 10 V or more?
+
+Check ignition con- Repair the harness
+trol system. <Ref. and connector.
+to
+NOTE:
+EN(H4DO)(diag)- In this case, repair
+77, IGNITION
+the following item:
+CONTROL SYS- • Open circuit in
+TEM, Diagnostics harness between
+for Engine Starting ECM and main reFailure.>
+lay connector
+• Poor contact of
+main relay connector
+• Poor contact of
+ECM connector
+
+EN(H4DO)(diag)-76
+
+12FO_US.book
+
+77 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+D: IGNITION CONTROL SYSTEM
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+SBF-7
+
+FUSE
+(RELAY BLOCK)
+ECM
+
+E
+
+32
+
+IG RELAY
+
+31
+
+6
+
+21
+
+5
+
+22
+
+BATTERY
+
+B134
+
+21
+22
+B220
+10
+
+31
+
+20
+
+9
+
+49
+
+B21
+
+3
+
+2
+
+1
+
+E33
+
+3
+
+2
+
+E32
+
+1
+
+3
+
+2
+
+E31
+
+1
+
+3
+
+2
+
+1
+
+E2
+
+E34
+
+E
+IGNITION
+COIL No. 1
+
+IGNITION
+COIL No. 2
+
+IGNITION
+COIL No. 3
+
+IGNITION
+COIL No. 4
+
+B21
+
+B220
+E31
+
+E32
+
+E33
+
+E34
+
+B134
+
+1
+2
+3
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08817
+
+1
+
+Step
+Check
+Yes
+CHECK SPARK PLUG CONDITION.
+Is the spark plug condition nor- Go to step 2.
+1) Remove the spark plug. <Ref. to IG(H4DO)- mal?
+4, REMOVAL, Spark Plug.>
+2) Check the spark plug condition. <Ref. to
+IG(H4DO)-6, INSPECTION, Spark Plug.>
+
+EN(H4DO)(diag)-77
+
+No
+Replace the spark
+plug. <Ref. to
+IG(H4DO)-4,
+Spark Plug.>
+
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+Yes
+CHECK IGNITION SYSTEM FOR SPARKS. Does spark occur at each cylin- Check fuel pump
+1) Connect the spark plug to ignition coil.
+der?
+system. <Ref. to
+2) Release the fuel pressure. <Ref. to
+EN(H4DO)(diag)FU(H4DO)-109, RELEASING OF FUEL PRES79, FUEL PUMP
+SURE, PROCEDURE, Fuel.>
+CIRCUIT, Diag3) Contact the spark plug thread portion to
+nostics for Engine
+engine.
+Starting Failure.>
+4) While opening the throttle valve fully, crank
+the engine to check that spark occurs at each
+cylinder.
+CHECK IGNITION COIL POWER SUPPLY
+Is the voltage 10 V or more?
+Go to step 4.
+CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ignition coil.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ignition coil
+connector and engine ground.
+Connector & terminal
+(E31) No. 1 (+) — Engine ground (–):
+(E32) No. 1 (+) — Engine ground (–):
+(E33) No. 1 (+) — Engine ground (–):
+(E34) No. 1 (+) — Engine ground (–):
+CHECK HARNESS OF IGNITION COIL
+Is the resistance less than 5 Ω? Go to step 5.
+GROUND CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Measure the resistance of harness between
+ignition coil connector and engine ground.
+Connector & terminal
+(E31) No. 3 — Engine ground:
+(E32) No. 3 — Engine ground:
+(E33) No. 3 — Engine ground:
+(E34) No. 3 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND IG- Is the resistance less than 1 Ω? Go to step 6.
+NITION COIL CONNECTOR.
+1) Disconnect the connector from ECM.
+2) Measure the resistance of harness between
+ECM and ignition coil connector.
+Connector & terminal
+(B134) No. 21 — (E31) No. 2:
+(B134) No. 22 — (E32) No. 2:
+(B134) No. 31 — (E33) No. 2:
+(B134) No. 32 — (E34) No. 2:
+CHECK HARNESS BETWEEN ECM AND IG- Is the resistance 1 MΩ or
+NITION COIL CONNECTOR.
+more?
+Measure the resistance of harness between
+ECM and engine ground.
+Connector & terminal:
+(B134) No. 21 — Engine ground:
+(B134) No. 22 — Engine ground:
+(B134) No. 31 — Engine ground:
+(B134) No. 32 — Engine ground:
+CHECK FOR POOR CONTACT.
+Is there poor contact of ECM
+Check for poor contact of ECM connector.
+connector?
+
+EN(H4DO)(diag)-78
+
+Go to step 7.
+
+Repair the poor
+contact of ECM
+connector.
+
+No
+Go to step 3.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit or
+short circuit to
+ground in harness
+of power supply
+circuit
+• Poor contact of
+coupling connector
+• Blown out of fuse
+Repair the open
+circuit in harness
+between ignition
+coil connector and
+engine grounding
+terminal.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and ignition
+coil connector
+• Poor contact of
+coupling connector
+Repair the ground
+short circuit of harness between
+ECM and ignition
+coil connector.
+
+Replace the ignition coil. <Ref. to
+IG(H4DO)-9, Ignition Coil.>
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+E: FUEL PUMP CIRCUIT
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+No. 11
+
+B72
+
+IGNITION
+SWITCH
+
+BATTERY
+SBF-6
+
+No. 12
+1
+
+FUEL PUMP RELAY
+
+MAIN SBF
+
+3
+
+13
+15
+16
+14
+
+33
+
+ECM
+
+B220
+B136
+
+4
+
+B97
+R1
+
+FUEL PUMP CONDENSER
+
+FUEL PUMP
+
+M
+
+5
+
+5
+
+1
+
+6
+
+1
+
+2
+
+R58
+
+R57
+
+R15
+
+R142
+
+E
+
+E
+
+B220
+
+R142
+1
+2
+
+B72
+
+1 2 3
+4 5 6
+
+R58
+1 2
+3 4
+5 6
+
+B97
+
+B136
+
+R57
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08818
+
+1
+
+Step
+Check
+CHECK OPERATING SOUND OF FUEL
+Does the fuel pump emit operPUMP.
+ating sound?
+Check if the fuel pump operates for two seconds
+when turning the ignition switch to ON.
+NOTE:
+Fuel pump operation can be executed using the
+Subaru Select Monitor.
+For the procedures, refer to “Compulsory Valve
+Operation
+Check
+Mode”.
+<Ref.
+to
+EN(H4DO)(diag)-56, Compulsory Valve Operation Check Mode.>
+
+EN(H4DO)(diag)-79
+
+Yes
+Check the fuel
+injector circuit.
+<Ref. to
+EN(H4DO)(diag)82, FUEL INJECTOR CIRCUIT,
+Diagnostics for
+Engine Starting
+Failure.>
+
+No
+Go to step 2.
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+Yes
+CHECK GROUND CIRCUIT OF FUEL PUMP. Is the resistance less than 5 Ω? Go to step 3.
+1) Turn the ignition switch to OFF.
+2) Remove the fuel pump access hole lid.
+3) Disconnect the connector from fuel pump.
+4) Measure the resistance of harness between
+fuel pump and chassis ground.
+Connector & terminal
+(R58) No. 6 — Chassis ground:
+
+CHECK POWER SUPPLY TO FUEL PUMP. Is the voltage 10 V or more?
+Replace the fuel
+1) Turn the ignition switch to ON.
+pump. <Ref. to
+2) Measure the voltage of power supply circuit
+FU(H4DO)-138,
+between fuel pump connector and chassis
+Fuel Pump.>
+ground.
+Connector & terminal
+(R58) No. 5 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN FUEL PUMP Is the resistance less than 1 Ω? Go to step 5.
+AND FUEL PUMP RELAY CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Measure the resistance of harness between
+fuel pump connector and fuel pump relay connector.
+Connector & terminal
+(R58) No. 5 — (B220) No. 14:
+
+CHECK HARNESS BETWEEN FUEL PUMP Is the resistance 1 MΩ or
+Go to step 6.
+AND FUEL PUMP RELAY CONNECTOR.
+more?
+Measure the resistance of harness between
+fuel pump connector and fuel pump relay connector.
+Connector & terminal
+(R58) No. 5 — Chassis ground:
+CHECK FUEL PUMP RELAY.
+Is the resistance less than 1 Ω? Go to step 7.
+1) Remove the fuel pump relay.
+2) Connect the battery to fuel pump relay terminals No. 15 and No. 16.
+3) Measure the resistance between fuel pump
+relay terminals.
+Terminals
+No. 13 — No. 14:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 8.
+FUEL PUMP RELAY CONNECTOR.
+1) Disconnect the connector from ECM.
+2) Measure the resistance of harness between
+ECM and fuel pump relay connector.
+Connector & terminal
+(B136) No. 33 — (B220) No. 16:
+
+EN(H4DO)(diag)-80
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+fuel pump connector and chassis
+grounding terminal
+• Poor contact of
+coupling connector
+Go to step 4.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+fuel pump connector and fuel pump
+relay connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+fuel pump connector and fuel pump
+relay connector.
+Replace the fuel
+pump relay. <Ref.
+to FU(H4DO)-105,
+Fuel Pump Relay.>
+
+Repair the open
+circuit of harness
+between ECM and
+fuel pump relay
+connector.
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+8
+
+Step
+CHECK POWER SUPPLY OF FUEL PUMP
+RELAY.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between fuel pump
+relay connector and chassis ground.
+Connector & terminal
+(B220) No. 13 (+) — Chassis ground (–):
+(B220) No. 15 (+) — Chassis ground (–):
+
+Check
+Is the voltage 10 V or more?
+
+EN(H4DO)(diag)-81
+
+Yes
+Repair the poor
+contact of ECM
+connector.
+
+No
+Repair the open or
+ground short circuit
+of harness of
+power supply circuit.
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+F: FUEL INJECTOR CIRCUIT
+CAUTION:
+• Check or repair only faulty parts.
+• After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+B220
+
+13
+
+B134
+
+B21
+
+51
+
+12
+52
+
+11
+53
+
+54
+
+48
+
+10
+
+ECM
+
+E17
+
+1
+
+2
+
+E6
+
+1
+
+E16
+
+2
+
+1
+
+2
+
+E5
+
+1
+
+2
+
+E2
+
+E
+FUEL INJECTOR
+No. 1
+
+FUEL INJECTOR
+No. 2
+
+FUEL INJECTOR
+No. 4
+
+FUEL INJECTOR
+No. 3
+
+B21
+
+B220
+B134
+E5
+
+E16
+
+E6
+
+E17
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08819
+
+1
+
+Step
+Check
+CHECK OPERATION OF EACH FUEL INJEC- Does the fuel pump emit operTOR.
+ating sound?
+While cranking the engine, check each fuel
+injector emits operating sound. Use a sound
+scope or attach a screwdriver to the injector to
+listen to sounds for this check.
+
+EN(H4DO)(diag)-82
+
+Yes
+No
+Check the fuel
+Go to step 2.
+pressure. <Ref. to
+ME(H4DO)-30,
+INSPECTION,
+Fuel Pressure.>
+

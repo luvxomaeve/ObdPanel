@@ -1,0 +1,872 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Fan System
+COOLING
+
+2. Radiator Fan System
+A: WIRING DIAGRAM
+TO POWER SUPPLY CIRCUIT
+MB-4
+M/B FUSE NO. 3
+(B)
+
+F/B FUSE NO. 26
+(IG)
+
+FB-46
+M/B FUSE NO. 22
+(IG)
+
+B19
+
+M/B FUSE NO. 2
+(B)
+
+B: B143
+
+1
+
+SUB
+FAN
+RELAY
+
+RELAY HOLDER
+F27
+
+12
+
+11
+
+18
+
+19
+
+2
+
+F17
+
+B360
+
+13
+
+10
+
+C11
+21
+MAIN
+FAN
+RELAY 2
+
+B7
+20
+
+MAIN FAN
+MOTOR
+
+THROUGH JOINT
+CONNECTOR
+16
+F108
+
+B361
+11
+
+1
+
+2
+
+F16
+
+7
+
+12
+
+1
+
+M
+
+22
+
+F36
+C10
+
+E:
+
+10
+F109
+
+E5
+
+F35
+
+E6
+
+C:
+
+THROUGH JOINT
+CONNECTOR
+
+MAIN
+FAN
+RELAY 1
+
+MAIN FUSE
+BOX (M/B)
+
+E
+M
+
+B135
+ECM
+
+SUB FAN MOTOR
+F16
+
+B361
+
+F17
+
+4 5 6
+1 2 3
+7 8 9 10 11 12 13 14
+
+F27
+
+B360
+
+F108
+
+F109
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+1 2 3 4
+5 6 7 8
+9 10 11 12 13 14 15 16 17 18
+
+6 7 8 9 10 11
+1 2 3 4 5
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+1 2
+B135
+B: B143
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+C:
+
+F35
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+E:
+
+F36
+
+1 2
+4 5
+
+6
+
+3
+7
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+26 27
+24 25
+34 35
+32 33
+28 29 30 31
+
+8
+10 11
+
+12
+13
+
+3 4 5
+6
+7
+9
+14 15
+
+16
+17
+
+1
+2
+18
+19
+20 21 22
+
+CO-02773
+
+CO(H4DOTC)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Fan System
+COOLING
+
+B: INSPECTION
+OPERATING CONDITION:
+Engine coolant temperature
+Vehicle speed
+
+During acceleration:
+19 km/h (12 MPH) or less
+During deceleration:
+10 km/h (6 MPH) or less
+During acceleration:
+20 — 69 km/h (12 — 43 MPH)
+During deceleration:
+11 — 64 km/h (7 — 40 MPH)
+During acceleration:
+70 — 105 km/h (43 — 65 MPH)
+During deceleration:
+65 — 100 km/h (40 — 62 MPH)
+During acceleration:
+106 km/h (66 MPH) or more
+During deceleration:
+101 km/h (63 MPH) or more
+
+A/C
+compressor
+load
+
+Increase: 94°C (201°F)
+or less
+Decrease: 93°C (199°F)
+or less
+
+Increase: 97°C (207°F)
+Increase: 95 — 96°C
+or more
+(203 — 205°F)
+Decrease: 95°C (203°F)
+Decrease: 94°C (201°F)
+or more
+Radiator fan operation
+Radiator fan operation
+Low-Speed
+High-Speed
+Low-Speed
+High-Speed
+
+OFF
+Low
+
+Radiator fan operation
+OFF
+Low-Speed
+
+High
+
+High-Speed
+
+High-Speed
+
+High-Speed
+
+OFF
+Low
+
+OFF
+High-Speed
+
+Low-Speed
+High-Speed
+
+High-Speed
+High-Speed
+
+High
+
+High-Speed
+
+High-Speed
+
+High-Speed
+
+OFF
+
+OFF
+
+Low-Speed
+
+High-Speed
+
+Low
+
+High-Speed
+
+High-Speed
+
+High-Speed
+
+High
+
+High-Speed
+
+High-Speed
+
+High-Speed
+
+OFF
+Low
+
+OFF
+High-Speed
+
+High-Speed
+High-Speed
+
+High-Speed
+High-Speed
+
+High
+
+High-Speed
+
+High-Speed
+
+High-Speed
+
+DIAGNOSIS:
+Radiator main fan and radiator sub fans do not rotate under the above operating conditions.
+1
+
+Step
+Check
+CHECK OPERATION OF RADIATOR FAN.
+Do the radiator main fans and
+1) Connect the delivery (test) mode connector. radiator sub fans rotate at low
+2) Turn the ignition switch to ON.
+speed?
+3) Perform the compulsory operation check for
+the radiator fan relay using Subaru Select Monitor.
+NOTE:
+• When performing a forced operation radiator
+fan relay check using the Subaru Select Monitor, the radiator main fan and radiator sub fan
+will repeat low speed revolution → high speed
+revolution → OFF in this order.
+• Subaru Select Monitor
+Refer to “Compulsory Valve Operation Check
+Mode” for detailed procedures. <Ref. to
+EN(H4DOTC)(diag)-56, Compulsory Valve Operation Check Mode.>
+
+CO(H4DOTC)-9
+
+Yes
+Go to step 2.
+
+No
+Go to step 3.
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Fan System
+COOLING
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+CHECK OPERATION OF RADIATOR FAN.
+Do the radiator main fans and Radiator main fan
+1) Connect the delivery (test) mode connector. radiator sub fans rotate at high system is normal.
+2) Turn the ignition switch to ON.
+speed?
+3) Perform the compulsory operation check for
+the radiator fan relay using Subaru Select Monitor.
+NOTE:
+• When performing a forced operation radiator
+fan relay check using the Subaru Select Monitor, the radiator main fan and radiator sub fan
+will repeat low speed revolution → high speed
+revolution → OFF in this order.
+• Subaru Select Monitor
+Refer to “Compulsory Valve Operation Check
+Mode” for detailed procedures. <Ref. to
+EN(H4DOTC)(diag)-56, Compulsory Valve Operation Check Mode.>
+CHECK POWER SUPPLY TO SUB FAN RE- Is the voltage 10 V or more?
+Go to step 4.
+LAY.
+1) Turn the ignition switch to OFF.
+2) Remove the sub fan relay from the relay
+holder.
+3) Measure the voltage between sub fan relay
+connector and chassis ground.
+Connector & terminal
+(F27) No. 10 (+) — Chassis ground (–):
+CHECK POWER SUPPLY TO SUB FAN RE- Is the voltage 10 V or more?
+Go to step 7.
+LAY.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between sub fan relay
+connector and chassis ground.
+Connector & terminal
+(F27) No. 13 (+) — Chassis ground (–):
+CHECK FUSE.
+Is the fuse blown out?
+Replace the fuse.
+1) Turn the ignition switch to OFF.
+2) Remove the fuse No. 3.
+3) Check the condition of fuse.
+Is the fuse blown out?
+Replace the fuse.
+CHECK FUSE.
+1) Turn the ignition switch to OFF.
+2) Remove the fuse No. 22.
+3) Check the condition of fuse.
+CHECK SUB FAN RELAY.
+Is the resistance 1 MΩ or
+Go to step 8.
+1) Turn the ignition switch to OFF.
+more?
+2) Measure the resistance between sub fan
+relay terminals.
+Terminals
+No. 10 — No. 11:
+CHECK SUB FAN RELAY.
+Is the resistance less than 1 Ω? Go to step 9.
+1) Connect the battery to terminals No. 12 and
+No. 13 of the sub fan relay.
+2) Measure the resistance between sub fan
+relay terminals.
+Terminals
+No. 10 — No. 11:
+
+CO(H4DOTC)-10
+
+No
+Go to step 27.
+
+Go to step 5.
+
+Go to step 6.
+
+Repair the power
+supply line.
+
+Repair the power
+supply line.
+
+Replace the sub
+fan relay.
+
+Replace the sub
+fan relay.
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Fan System
+COOLING
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+Step
+Check
+Yes
+No
+CHECK HARNESS BETWEEN SUB FAN RE- Is the resistance less than 1 Ω? Go to step 10.
+Repair the open
+LAY CONNECTOR AND SUB FAN MOTOR
+circuit of harness
+CONNECTOR.
+between sub fan
+1) Disconnect the connector from the sub fan
+relay connector
+motor.
+and sub fan motor
+2) Measure the resistance of harness between
+connector.
+sub fan relay connector and sub fan motor connector.
+Connector & terminal
+(F16) No. 1 — (F27) No. 11:
+CHECK HARNESS BETWEEN SUB FAN MO- Is the resistance less than 1 Ω? Go to step 11.
+Repair the open
+TOR CONNECTOR AND MAIN FAN RELAY 2
+circuit of the harCONNECTOR.
+ness between sub
+1) Remove main fan relay 2 from the relay
+fan motor connecholder.
+tor and main fan
+2) Measure the resistance of harness between
+relay 2 connector.
+sub fan motor connector and main fan relay 2
+connector.
+Connector & terminal
+(F16) No. 2 — (F27) No. 18:
+CHECK FOR POOR CONTACT.
+Is there poor contact of the sub Repair the poor
+Go to step 12.
+Check poor contact of sub fan motor connector. fan motor connector?
+contact of sub fan
+motor connector.
+Does the radiator sub fan
+Go to step 13.
+Replace the sub
+CHECK SUB FAN MOTOR.
+fan motor.
+Connect the battery positive (+) terminal to ter- rotate?
+minal No. 1 of the sub fan motor, and the ground
+(–) terminal to terminal No. 2.
+CHECK MAIN FAN RELAY 2.
+Is the resistance less than 1 Ω? Go to step 14.
+Replace the main
+Measure the resistance between main fan relay
+fan relay 2.
+2 terminals.
+Terminals
+No. 21 — No. 18:
+CHECK HARNESS BETWEEN MAIN FAN
+Is the resistance less than 1 Ω? Go to step 15.
+Repair the open
+RELAY 2 CONNECTOR AND MAIN FAN MOcircuit of the harTOR CONNECTOR.
+ness between
+1) Disconnect the connector from the main fan
+main fan relay 2
+motor.
+connector and
+2) Measure the resistance of the harness
+main fan motor
+between main fan relay 2 connector and main
+connector.
+fan motor connector.
+Connector & terminal
+(F17) No. 1 — (F27) No. 21:
+CHECK MAIN FAN MOTOR AND GROUND Is the resistance less than 5 Ω? Go to step 16.
+Repair the open
+CIRCUIT.
+circuit of the harMeasure the resistance between main fan
+ness between
+motor connector and chassis ground.
+main fan motor
+Connector & terminal
+connector and
+(F17) No. 2 — Chassis ground:
+chassis ground.
+Go to step 17.
+CHECK FOR POOR CONTACT.
+Is there poor contact of the
+Repair the poor
+contact of main fan
+Check poor contact of main fan motor connec- main fan motor connector?
+motor connector.
+tor.
+CHECK MAIN FAN MOTOR.
+Does the radiator main fan
+Go to step 18.
+Replace the main
+Connect the battery positive (+) terminal to ter- rotate?
+fan motor.
+minal No. 1 of the main fan motor, and the
+ground (–) terminal to terminal No. 2.
+
+CO(H4DOTC)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Fan System
+COOLING
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+25
+
+26
+
+27
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN SUB FAN RE- Is the resistance less than 1 Ω? Go to step 19.
+LAY CONNECTOR AND ECM.
+1) Disconnect the connector from ECM.
+2) Measure the resistance between the sub
+fan relay connector and ECM connector.
+Connector & terminal
+(B135) No. 11 — (F27) No. 12:
+CHECK FOR POOR CONTACT.
+Is there poor contact of ECM
+Repair the poor
+Check for poor contact of ECM connector.
+connector?
+contact of ECM
+connector.
+
+CHECK MAIN FAN RELAY 1.
+Is the resistance 1 MΩ or
+Go to step 21.
+1) Turn the ignition switch to OFF.
+more?
+2) Remove main fan relay 1 from the main fuse
+box.
+3) Measure the resistance between terminals
+of main fan relay 1 switch.
+CHECK MAIN FAN RELAY 1.
+Is the resistance less than 1 Ω? Go to step 22.
+1) Connect the main fan relay 1 coil side terminal to the battery.
+2) Measure the resistance between terminals
+of main fan relay 1 switch.
+CHECK HARNESS BETWEEN MAIN FAN
+Is the resistance less than 1 Ω? Go to step 23.
+RELAY 1 CONNECTOR AND MAIN FAN MOTOR CONNECTOR.
+1) Disconnect the connector from the main fan
+motor.
+2) Measure the resistance of the harness
+between main fan relay 1 connector and main
+fan motor connector.
+Connector & terminal
+(F17) No. 1 — (F36) No. 6:
+CHECK HARNESS BETWEEN MAIN FAN
+Is the resistance less than 1 Ω? Go to step 24.
+RELAY 1 CONNECTOR AND ECM.
+1) Disconnect the connector from ECM.
+2) Measure the resistance between the main
+fan relay 1 connector and ECM connector.
+Connector & terminal
+(B135) No. 12 — (B143) No. 7:
+CHECK HARNESS BETWEEN MAIN FAN
+Is the resistance less than 1 Ω? Go to step 25.
+RELAY 2 CONNECTOR AND ECM.
+Measure the resistance between the main fan
+relay 2 connector and ECM connector.
+Connector & terminal
+(B135) No. 12 — (F27) No. 22:
+CHECK FUSE.
+Is the fuse blown out?
+Replace the fuse.
+1) Turn the ignition switch to OFF.
+2) Remove the fuse No. 2 and No. 26.
+3) Check the condition of fuse.
+Repair the poor
+CHECK FOR POOR CONTACT.
+Is there poor contact of ECM
+contact of ECM
+Check for poor contact of ECM connector.
+connector?
+connector.
+CHECK OPERATION OF RADIATOR FAN.
+Does the radiator sub fan
+Go to step 20.
+If the both fans do not rotate at high speed in the rotate?
+condition of step 2, check whether the radiator
+sub fan is rotating.
+
+CO(H4DOTC)-12
+
+No
+Repair the open
+circuit of harness
+between sub fan
+relay connector
+and ECM.
+
+Check the DTC.
+Repair the trouble
+cause. <Ref. to
+EN(H4DOTC)(diag
+)-42, Read Diagnostic Trouble
+Code (DTC).>
+Replace the main
+fan relay 1.
+
+Replace the main
+fan relay 1.
+
+Repair the open
+circuit of the harness between
+main fan relay 1
+connector and
+main fan motor
+connector.
+
+Repair the open
+circuit of the harness between
+main fan relay 1
+connector and
+ECM.
+Repair the open
+circuit of the harness between
+main fan relay 2
+connector and
+ECM.
+Go to step 26.
+
+Repair the power
+supply circuit to the
+main fuse box.
+Go to step 28.
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Fan System
+COOLING
+
+28
+
+29
+
+30
+
+31
+
+Step
+Check
+Yes
+CHECK GROUND CIRCUIT OF MAIN FAN
+Is the resistance less than 1 Ω? Go to step 29.
+RELAY 2.
+1) Remove main fan relay 2 from the relay
+holder.
+2) Measure the resistance between main fan
+relay 2 connector and chassis ground.
+Connector & terminal
+(F27) No. 19 — Chassis ground:
+CHECK POWER SUPPLY TO MAIN FAN RE- Is the voltage 10 V or more?
+Go to step 30.
+LAY 2.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between main fan relay
+2 connector and chassis ground.
+Connector & terminal
+(F27) No. 20 (+) — Chassis ground (–):
+CHECK MAIN FAN RELAY 2.
+Is the resistance 1 MΩ or
+Go to step 31.
+1) Turn the ignition switch to OFF.
+more?
+2) Remove the main fan relay 2.
+3) Measure the resistance between main fan
+relay 2 terminals.
+Terminals
+No. 18 — No. 19:
+CHECK MAIN FAN RELAY 2.
+Is the resistance less than 1 Ω? Go to step 23.
+1) Connect the battery to terminals No. 20 and
+No. 22 of the main fan relay 2.
+2) Measure the resistance between main fan
+relay 2 terminals.
+Terminals
+No. 18 — No. 19:
+
+CO(H4DOTC)-13
+
+No
+Repair the open
+circuit of harness
+between main fan
+relay 2 connector
+and chassis
+ground.
+
+Repair the power
+supply line.
+
+Replace the main
+fan relay 2.
+
+Replace the main
+fan relay 2.
+

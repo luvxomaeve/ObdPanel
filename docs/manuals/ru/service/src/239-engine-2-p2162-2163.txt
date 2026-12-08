@@ -1,0 +1,275 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+P2009
+
+P2011
+
+P2012
+
+P2016
+
+P2017
+
+P2021
+
+P2022
+
+P2088
+
+P2089
+
+P2092
+
+P2093
+
+P2096
+
+P2097
+
+P2101
+
+P2102
+P2103
+P2109
+
+P2122
+
+P2123
+
+Item
+Intake Manifold Runner Control Circuit Low (Bank 1)
+
+Index
+<Ref. to GD(H4DOTC)-220, DTC P2009 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+Intake Manifold Runner Control Cir- <Ref. to GD(H4DOTC)-221, DTC P2011 INTAKE MANIFOLD RUNNER CONcuit / Open (Bank 2)
+TROL CIRCUIT / OPEN (BANK 2), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+Intake Manifold Runner Control Cir- <Ref. to GD(H4DOTC)-222, DTC P2012 INTAKE MANIFOLD RUNNER CONcuit Low (Bank 2)
+TROL CIRCUIT LOW (BANK 2), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+Intake Manifold Runner Position
+<Ref. to GD(H4DOTC)-223, DTC P2016 INTAKE MANIFOLD RUNNER POSISensor / Switch Circuit Low (Bank
+TION SENSOR / SWITCH CIRCUIT LOW (BANK 1), Diagnostic Trouble Code
+1)
+(DTC) Detecting Criteria.>
+Intake Manifold Runner Position
+<Ref. to GD(H4DOTC)-224, DTC P2017 INTAKE MANIFOLD RUNNER POSISensor / Switch Circuit High (Bank 1) TION SENSOR / SWITCH CIRCUIT HIGH (BANK 1), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Intake Manifold Runner Position
+<Ref. to GD(H4DOTC)-225, DTC P2021 INTAKE MANIFOLD RUNNER POSISensor / Switch Circuit Low (Bank 2) TION SENSOR / SWITCH CIRCUIT LOW (BANK 2), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Intake Manifold Runner Position
+<Ref. to GD(H4DOTC)-226, DTC P2022 INTAKE MANIFOLD RUNNER POSISensor / Switch Circuit High (Bank 2) TION SENSOR / SWITCH CIRCUIT HIGH (BANK 2), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Intake Camshaft Position Actuator
+<Ref. to GD(H4DOTC)-227, DTC P2088 INTAKE CAMSHAFT POSITION
+Control Circuit Low (Bank 1)
+ACTUATOR CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Intake Camshaft Position Actuator
+<Ref. to GD(H4DOTC)-228, DTC P2089 INTAKE CAMSHAFT POSITION
+Control Circuit High (Bank 1)
+ACTUATOR CONTROL CIRCUIT HIGH (BANK 1), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Intake Camshaft Position Actuator
+<Ref. to GD(H4DOTC)-229, DTC P2092 INTAKE CAMSHAFT POSITION
+Control Circuit Low (Bank 2)
+ACTUATOR CONTROL CIRCUIT LOW (BANK 2), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Intake Camshaft Position Actuator
+<Ref. to GD(H4DOTC)-229, DTC P2093 INTAKE CAMSHAFT POSITION
+Control Circuit High (Bank 2)
+ACTUATOR CONTROL CIRCUIT HIGH (BANK 2), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Post Catalyst Fuel Trim System Too <Ref. to GD(H4DOTC)-230, DTC P2096 POST CATALYST FUEL TRIM SYSLean (Bank 1)
+TEM TOO LEAN (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Post Catalyst Fuel Trim System Too <Ref. to GD(H4DOTC)-232, DTC P2097 POST CATALYST FUEL TRIM SYSRich (Bank 1)
+TEM TOO RICH (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Throttle Actuator Control Motor Cir- <Ref. to GD(H4DOTC)-234, DTC P2101 THROTTLE ACTUATOR CONTROL
+cuit Range/Performance
+MOTOR CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Throttle Actuator Control Motor Cir- <Ref. to GD(H4DOTC)-235, DTC P2102 THROTTLE ACTUATOR CONTROL
+cuit Low
+MOTOR CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Throttle Actuator Control Motor Cir- <Ref. to GD(H4DOTC)-236, DTC P2103 THROTTLE ACTUATOR CONTROL
+cuit High
+MOTOR CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Throttle/Pedal Position Sensor “A”
+<Ref. to GD(H4DOTC)-237, DTC P2109 THROTTLE/PEDAL POSITION SENMinimum Stop Performance
+SOR “A” MINIMUM STOP PERFORMANCE, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Throttle/Pedal Position Sensor/
+<Ref. to GD(H4DOTC)-238, DTC P2122 THROTTLE/PEDAL POSITION SENSwitch “D” Circuit Low Input
+SOR/SWITCH “D” CIRCUIT LOW INPUT, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Throttle/Pedal Position Sensor/
+<Ref. to GD(H4DOTC)-240, DTC P2123 THROTTLE/PEDAL POSITION SENSwitch “D” Circuit High Input
+SOR/SWITCH “D” CIRCUIT HIGH INPUT, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+
+GD(H4DOTC)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+P2127
+
+Item
+Throttle/Pedal Position Sensor/
+Switch “E” Circuit Low Input
+
+P2128
+
+Throttle/Pedal Position Sensor/
+Switch “E” Circuit High Input
+
+P2135
+
+Throttle/Pedal Position Sensor/
+Switch “A”/“B” Voltage Correlation
+
+P2138
+
+Throttle/Pedal Position Sensor/
+Switch “D”/“E” Voltage Correlation
+
+P219A
+
+Bank 1 Air-Fuel Ratio Imbalance
+
+P2431
+
+Secondary Air Injection System Air
+Flow /Pressure Sensor Circuit
+Range/Performance
+Secondary Air Injection System Air
+Flow /Pressure Sensor Circuit Low
+
+P2432
+
+P2433
+
+Secondary Air Injection System Air
+Flow /Pressure Sensor Circuit High
+
+P2440
+
+U0073
+
+Secondary Air Injection System
+Switching Valve Stuck Open
+(Bank1)
+Secondary Air Injection System
+Switching Valve Stuck Closed
+(Bank1)
+Secondary Air Injection System
+Switching Valve Stuck Open
+(Bank2)
+Secondary Air Injection System
+Switching Valve Stuck Closed
+(Bank2)
+Secondary Air Injection System
+Pump Stuck On
+ECM/PCM Internal Engine Off
+Timer Performance
+CAN Failure, Bus ‘Off’ Detection
+
+U0101
+
+CAN (TCU) Data Not Loaded
+
+U0122
+
+CAN (VDC) Data Not Loaded
+
+U0140
+
+CAN (BCU) Data Not Loaded
+
+U0402
+
+CAN (TCU) Data Abnormal
+
+U0416
+
+CAN (VDC) Data Abnormal
+
+U0422
+
+CAN (BCU) Data Abnormal
+
+P2441
+
+P2442
+
+P2443
+
+P2444
+P2610
+
+Index
+<Ref. to GD(H4DOTC)-242, DTC P2127 THROTTLE/PEDAL POSITION SENSOR/SWITCH “E” CIRCUIT LOW INPUT, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DOTC)-244, DTC P2128 THROTTLE/PEDAL POSITION SENSOR/SWITCH “E” CIRCUIT HIGH INPUT, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DOTC)-246, DTC P2135 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A”/“B” VOLTAGE CORRELATION, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-248, DTC P2138 THROTTLE/PEDAL POSITION SENSOR/SWITCH “D”/“E” VOLTAGE CORRELATION, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-250, DTC P219A BANK 1 AIR-FUEL RATIO IMBALANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-252, DTC P2431 SECONDARY AIR INJECTION SYSTEM AIR FLOW /PRESSURE SENSOR CIRCUIT RANGE/PERFORMANCE,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-253, DTC P2432 SECONDARY AIR INJECTION SYSTEM AIR FLOW /PRESSURE SENSOR CIRCUIT LOW, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-254, DTC P2433 SECONDARY AIR INJECTION SYSTEM AIR FLOW /PRESSURE SENSOR CIRCUIT HIGH, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-255, DTC P2440 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE STUCK OPEN (BANK1), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-255, DTC P2441 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE STUCK CLOSED (BANK1), Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-255, DTC P2442 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE STUCK OPEN (BANK2), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-255, DTC P2443 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE STUCK CLOSED (BANK2), Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-256, DTC P2444 SECONDARY AIR INJECTION SYSTEM PUMP STUCK ON, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-257, DTC P2610 ECM/PCM INTERNAL ENGINE OFF
+TIMER PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-265, DTC U0073 CAN FAILURE, BUS ‘OFF’ DETECTION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-266, DTC U0101 CAN (TCU) DATA NOT LOADED,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-267, DTC U0122 CAN (VDC) DATA NOT LOADED,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-267, DTC U0140 CAN (BCU) DATA NOT LOADED,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-268, DTC U0402 CAN (TCU) DATA ABNORMAL,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-269, DTC U0416 CAN (VDC) DATA ABNORMAL,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-269, DTC U0422 CAN (BCU) DATA ABNORMAL,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-9
+

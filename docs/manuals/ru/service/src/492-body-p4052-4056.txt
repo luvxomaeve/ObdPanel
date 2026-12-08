@@ -1,0 +1,315 @@
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+IMMOBILIZER (DIAGNOSTICS)
+
+E: DTC P1574 KEY COMMUNICATION FAILURE
+DTC DETECTING CONDITION:
+Communication failure between key and body integrated unit
+1
+
+2
+
+Step
+CHECK BODY INTEGRATED UNIT FUNCTION.
+Insert the key into the ignition switch (LOCK
+position), then measure changes in voltage
+between the antenna connector and the chassis ground.
+Connector & terminal
+(B415) No. 1 (+) — Chassis ground (–):
+
+Check
+Yes
+Is the maximum voltage more Go to step 2.
+than 40 V? (Approx. 0.1 second
+after inserting the key) Is the
+voltage 0 V? (Approx. 1 second
+after inserting the key)
+
+CHECK IGNITION KEY (TRANSPONDER).
+1) Remove the key from ignition switch.
+2) Start the engine using other key which is
+already registered.
+
+Does the engine start?
+
+IM(diag)-22
+
+No
+Replace the body
+integrated unit
+<Ref. to SL-44,
+Body Integrated
+Unit.> Register all
+ignition keys (transponders). Refer to
+the “PC application
+help for Subaru
+Select Monitor”.
+Replace the body
+Register ignition
+integrated unit
+keys (transponders). Refer to the <Ref. to SL-44,
+“PC application
+Body Integrated
+help for Subaru
+Unit.> Register all
+Select Monitor”.
+ignition keys (transponders). Refer to
+the “PC application
+help for Subaru
+Select Monitor”.
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+IMMOBILIZER (DIAGNOSTICS)
+
+F: DTC P1576 EGI CONTROL MODULE EEPROM
+DTC DETECTING CONDITION:
+• ECM malfunctioning
+• Inaccessible ROM in ECM during key registration.
+1
+
+Step
+PERFORM REGISTRATION ON IGNITION
+KEY.
+Perform registration on all keys of the vehicle.
+Refer to the “PC application help for Subaru
+Select Monitor”.
+
+2
+
+PERFORM REGISTRATION ON IGNITION
+KEY.
+Perform registration on all keys of the vehicle.
+Refer to the “PC application help for Subaru
+Select Monitor”.
+
+3
+
+PERFORM REGISTRATION ON IGNITION
+KEY.
+Perform registration on all keys of the vehicle.
+Refer to the “PC application help for Subaru
+Select Monitor”.
+
+Check
+Yes
+No
+Is registration for all keys com- Make sure it is pos- Go to step 2.
+plete?
+sible to start the
+engine with all keys
+that have been
+taught. This completes the work.
+Is registration for all keys com- Make sure it is pos- Go to step 3.
+plete?
+sible to start the
+engine with all keys
+that have been
+taught. This completes the work.
+Is registration for all keys com- Make sure it is pos- Replace the ECM.
+plete?
+sible to start the
+<Ref. to
+engine with all keys FU(H4DOTC)-57,
+that have been
+Engine Control
+taught. This com- Module (ECM).>
+pletes the work.
+Perform the registration procedure
+next. Refer to the
+“PC application
+help for Subaru
+Select Monitor”.
+
+IM(diag)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+IMMOBILIZER (DIAGNOSTICS)
+
+G: DTC P1577 IMM CONTROL MODULE EEPROM
+DTC DETECTING CONDITION:
+• Body integrated unit malfunctioning
+• Failed to access the ROM inside the body integrated unit.
+1
+
+Step
+Check
+PERFORM IGNITION KEY REGISTRATION. Is registration of all keys comPerform registration to all keys used for the vehi- plete?
+cle. Refer to the “PC application help for Subaru
+Select Monitor”.
+
+2
+
+PERFORM IGNITION KEY REGISTRATION. Is registration of all keys comPerform registration to all keys used for the vehi- plete?
+cle. Refer to the “PC application help for Subaru
+Select Monitor”.
+
+3
+
+PERFORM IGNITION KEY REGISTRATION. Is registration of all keys comPerform registration to all keys used for the vehi- plete?
+cle. Refer to the “PC application help for Subaru
+Select Monitor”.
+
+IM(diag)-24
+
+Yes
+No
+Using the all regis- Go to step 2.
+tered keys, make
+sure that the
+engine can start.
+This completes the
+work.
+Using the all regis- Go to step 3.
+tered keys, make
+sure that the
+engine can start.
+This completes the
+work.
+Using the all regis- Replace the body
+tered keys, make integrated unit
+sure that the
+<Ref. to SL-44,
+engine can start. Body Integrated
+This completes the Unit.> Register all
+work.
+ignition keys (transponders). Refer to
+the “PC application
+help for Subaru
+Select Monitor”.
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+IMMOBILIZER (DIAGNOSTICS)
+
+H: DTC P1578 METER FAILURE
+DTC DETECTING CONDITION:
+• Reference code incompatibility between combination meter and body integrated unit
+• Communication failure between body integrated unit and ECM
+Step
+CHECK DTC.
+Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+Check
+Is DTC B1401 detected?
+
+2
+
+CHECK LAN COMMUNICATION SYSTEM.
+Inspect LAN communication system. <Ref. to
+LAN(diag)-2, Basic Diagnostic Procedure.>
+
+3
+
+CHECK COMBINATION METER.
+1) Perform the registration of immobilizer.
+Refer to the “PC application help for Subaru
+Select Monitor”.
+2) Start the engine.
+
+Is DTC U1300, U1301, U1302, Perform the diagB1100 or B1101 of the body
+nosis according to
+integrated unit displayed?
+the DTC. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+Does the engine start?
+System is normal. Replace the combination meter.
+<Ref. to IDI-22,
+REMOVAL, Combination Meter.>
+
+1
+
+Yes
+Go to step 2.
+
+No
+<Ref. to IM(diag)19, DTC P1572
+IMM CIRCUIT
+FAILURE
+(EXCEPT
+ANTENNA CIRCUIT), Diagnostic
+Procedure with
+Diagnostic Trouble
+Code (DTC).>
+Go to step 3.
+
+NOTE:
+• When the combination meter has been replaced, be sure to perform the registration procedure of immobilizer.
+• When the combination meter and body integrated unit are replaced at a time, the registration can not be
+completed. In this case, it is necessary to rewrite the ID into the body integrated unit.
+
+I:
+
+DTC B1401 M COLLATION NG
+
+NOTE:
+For the diagnostic procedure, refer to DTC P1578 “METER FAILURE”. <Ref. to IM(diag)-25, DTC P1578
+METER FAILURE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+J: DTC B1402 IMMOBILIZER KEY COLLATION NG
+NOTE:
+Refer to the following inspection for diagnostic procedure.
+• DTC P0513 “INCORRECT IMMOBILIZER KEY”. <Ref. to IM(diag)-15, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+• DTC P1570 “ANTENNA”. <Ref. to IM(diag)-16, DTC P1570 ANTENNA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+• DTC P1574 “KEY COMMUNICATION FAILURE”. <Ref. to IM(diag)-22, DTC P1574 KEY COMMUNICATION FAILURE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+K: DTC B1403 E/G REQUEST NG
+NOTE:
+For the diagnostic procedure, refer to DTC P1572 “IMM CIRCUIT FAILURE (EXCEPT ANTENNA CIRCUIT)”. <Ref. to IM(diag)-19, DTC P1572 IMM CIRCUIT FAILURE (EXCEPT ANTENNA CIRCUIT), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+IM(diag)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+IMMOBILIZER (DIAGNOSTICS)
+
+IM(diag)-26
+

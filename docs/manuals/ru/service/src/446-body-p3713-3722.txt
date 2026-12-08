@@ -1,0 +1,771 @@
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Antenna
+ENTERTAINMENT
+
+8. Antenna
+A: REMOVAL
+1. ROOF ANTENNA
+1) Remove the roof trim. <Ref. to EI-64, REMOVAL, Roof Trim.>
+2) Disconnect the harness connector and terminal,
+and remove the mounting nut (A).
+(A)
+
+ET-00056
+
+3) Pull out the antenna from the roof top.
+
+ET-00057
+
+2. FEEDER CORD
+1) Remove the roof trim. <Ref. to EI-64, REMOVAL, Roof Trim.>
+2) Remove the feeder cord from the roof trim.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+NOTE:
+For how to attach the feeder cord, refer to the “Roof
+Trim” section. <Ref. to EI-65, INSTALLATION,
+Roof Trim.>
+
+C: INSPECTION
+Check for cracks or damages.
+Replace the antenna if defective.
+
+ET-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Satellite Switch
+ENTERTAINMENT
+
+9. Steering Satellite Switch
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install each part in the reverse order of removal.
+
+CAUTION:
+Before handling the airbag module, refer to
+“CAUTION” of “General Description” in “AIRBAG SYSTEM”. <Ref. to AB-5, CAUTION, General Description.>
+1) Set the front wheels in straight ahead position.
+2) Turn the ignition switch to OFF.
+3) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+4) Using TORX® bit T30 (1), loosen two TORX®
+bolts which secure the driver’s airbag module.
+
+C: INSPECTION
+1) Remove the airbag module from the steering
+wheel. <Ref. to AB-18, REMOVAL, Driver’s Airbag
+Module.>
+2) Check the resistance between satellite switch
+connector terminals.
+• Model with normal audio and navigation
+
+1 2 3 4 5 6 7 8
+
+CC-00487
+(1)
+
+CC-00018
+
+5) Disconnect the airbag module connector on
+back of the airbag module. <Ref. to AB-10, PROCEDURE, Airbag Connector.>
+6) Remove the steering wheel. <Ref. to PS-13, REMOVAL, Steering Wheel.>
+7) Remove the screws to remove the lower cover
+from steering wheel.
+
+Switch
+Mute
+Volume (+)
+Volume (–)
+Mode
+SEEK ( )
+SEEK ( )
+Mute
+Volume (+)
+Volume (–)
+Mode
+Preset CH UP/
+SEEK ( )
+Preset CH
+DOWN/SEEK
+( )
+
+CC-00650
+
+8) Loosen the screws on the backside of the steering wheel and remove the satellite switch.
+
+CC-00516
+
+ET-14
+
+Position
+
+Terminal No.
+
+Standard
+
+All OFF
+
+4 and 5
+
+Approx. 4.7 kΩ
+
+ON
+ON
+ON
+ON
+
+4 and 5
+4 and 5
+4 and 5
+4 and 5
+
+Approx. 22 Ω
+Approx. 90 Ω
+Approx. 200 Ω
+Approx. 360 Ω
+
+ON
+
+4 and 5
+
+Approx. 690 Ω
+
+ON
+
+4 and 5
+
+Approx. 1.5 kΩ
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Satellite Switch
+ENTERTAINMENT
+
+• Model with premium audio (Bluetooth applicable)
+
+1 2 3 4 5 6 7 8
+9 10 11 12 13
+ET-00482
+
+Switch
+Volume (+)
+Volume (–)
+Mode
+SEEK ( )
+SEEK ( )
+
+Position
+
+Terminal No.
+
+Standard
+
+All OFF
+
+4 and 5
+5 and 11
+
+Approx. 100 kΩ
+
+Volume (+)
+
+ON
+
+4 and 5
+
+Volume (–)
+
+ON
+
+4 and 5
+
+Mode
+SEEK ( )
+SEEK ( )
+
+ON
+ON
+ON
+
+5 and 11
+4 and 5
+4 and 5
+
+Approx. 1010
+Ω
+Approx. 3.21
+kΩ
+Less than 1 Ω
+Less than 1 Ω
+Approx. 330 Ω
+
+3) Replace the satellite switch if the inspection result is not within the standard value.
+
+ET-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Switch
+ENTERTAINMENT
+
+10.Steering Switch
+
+C: INSPECTION
+
+A: REMOVAL
+
+1) Remove the airbag module from the steering
+wheel. <Ref. to AB-18, REMOVAL, Driver’s Airbag
+Module.>
+2) Connect the tester as shown in the figure, then
+check resistance between terminals when each
+switch is pressed.
+
+1) Set the front wheels in straight ahead position.
+2) Turn the ignition switch to OFF.
+3) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+4) Using TORX® bit T30 (1), loosen two TORX®
+bolts which secure the driver’s airbag module.
+
+6 7 8 9 10 11
+
+5 4 3 2 1
+
+(1)
+ET-00485
+CC-00018
+
+5) Disconnect the airbag module connector on
+back of the airbag module. <Ref. to AB-10, PROCEDURE, Airbag Connector.>
+6) Remove the steering wheel.
+7) Remove the screws, disconnect the steering
+switch connector, and remove the lower cover from
+steering wheel.
+
+Switch
+No switch pressed
+HOOK ON
+
+Resistance
+1 MΩ or more
+Approx. 330 Ω
+
+HOOK OFF
+TALK
+
+Approx. 1010 Ω
+Approx. 3.21 kΩ
+
+3) If internal resistance is out of specification
+shown in the above table, replace the steering
+switch.
+
+ET-00483
+
+8) Remove the screws and remove the steering
+switch.
+
+ET-00484
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+ET-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Navigation Body
+ENTERTAINMENT
+
+11.Navigation Body
+A: PROCEDURE
+For the removal and installation operation procedures of navigation unit, refer to the removal and installation procedures of the audio unit. <Ref. to ET9, Audio.>
+
+ET-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+GPS Antenna
+ENTERTAINMENT
+
+12.GPS Antenna
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the center panel. <Ref. to EI-50, CENTER PANEL, REMOVAL, Center Console.>
+3) Remove the navigation body. <Ref. to ET-17,
+PROCEDURE, Navigation Body.>
+4) Disconnect the connector (green) of GPS antenna.
+
+ET-00290
+
+NOTE:
+Attach a string of about 50 cm in length, etc. to the
+GPS antenna connector for easy installation work.
+5) Remove the combination meter assembly. <Ref.
+to IDI-22, REMOVAL, Combination Meter.>
+6) Remove the screw and harness clamp to remove the GPS antenna.
+
+ET-00409
+
+NOTE:
+When the GPS antenna harness connector is
+pulled out, remove the string attached to the connector in step 4).
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+ET-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rearview Camera System
+ENTERTAINMENT
+
+13.Rearview Camera System
+
+5) Remove the rearview camera assembly.
+(1) Disconnect the connector.
+
+A: WIRING DIAGRAM
+Refer to “Rearview Camera System” in the wiring
+diagram. <Ref. to WI-144, WIRING DIAGRAM,
+Rearview Camera System.>
+
+B: REMOVAL
+CAUTION:
+• Do not drop or apply any impact to the rearview camera because it is a precision equipment.
+• When removing the rearview camera, remove
+the screws located at the specified position
+only. Do not remove the screws attaching the
+bracket. Removing them will decrease the rearview camera attaching force.
+
+ET-00399
+
+(2) Pull out the harness, and then remove the
+screws.
+
+NG
+NG
+
+ET-00401
+
+(3) Rotate the camera harness to remove the
+rearview camera.
+
+ET-00400
+
+1) Disconnect the ground cable from battery.
+2) Remove the rear gate trim. <Ref. to EI-67, REMOVAL, Rear Gate Trim.>
+3) Remove the rear wiper motor. <Ref. to WW-23,
+REMOVAL, Rear Wiper Motor.>
+4) Remove the rear gate garnish. <Ref. to EI-69,
+REMOVAL, Rear Gate Garnish.>
+
+ET-00402
+
+C: INSTALLATION
+CAUTION:
+• If the urethane foam of connector is removed
+during removal, be sure to apply new urethane
+foam.
+• Be sure to confirm the marker position,
+whenever the rearview camera is removed/installed/replaced.
+Install each part in the reverse order of removal.
+Tightening torque:
+Rear gate garnish: 4.5 N·m (0.46 kgf-m, 3.3 ftlb)
+Rear wiper motor & wiper arm: <Ref. to WW4, REAR WIPER, COMPONENT, General Description.>
+
+ET-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rearview Camera System
+ENTERTAINMENT
+
+D: INSPECTION
+
+E: ADJUSTMENT
+
+1) Park the vehicle at the level place where there
+are enough area at the rear of the vehicle.
+2) Attach the tape as the target point for standard at
+the floor rearward of the vehicle as shown in the figure below.
+
+1. MARKER ADJUSTMENT MODE
+
+250 mm
+(9.84 in)
+
+(C)
+(C)
+
+90
+
+1) Prepare the target point. <Ref. to ET-20, INSPECTION, Rearview Camera System.>
+2) With the main power OFF, press and hold the
+button (c) for 3 seconds or more while pressing the
+buttons (a) and (b) simultaneously.
+
+500 mm (19.69 in)
+
+250 mm
+(9.84 in)
+
+NOTE:
+Standard tape width is about 30 — 50 mm (1.18 —
+1.97 in) and brilliant color shall be used.
+
+• Navigation system
+
+(a)
+(b)
+(c)
+
+ET-00672
+
+NOTE:
+Pressing the button (a) for 3 seconds or more, or
+turning the ignition switch from ACC OFF to ON position can exit the diagnostic mode.
+3) Line Diag screen is displayed.
+
+(B)
+
+(A)
+
+Line Diag
+Connectivity Check
+
+GPS
+MIC
+Rr_CAM
+AUX
+USB
+SAT
+
+ET-00398
+
+(A) Vehicle body center line
+(B) Rear edge of bumper
+(C) Target point
+
+Vehicle Signal Check
+
+OK
+OK
+OK
+OK
+OK
+OK
+
+Camera Setting
+
+ILL +
+
+OFF
+OFF
+ON
+OFF
+
+SPD
+PKB
+REV
+
+Audio Check
+ET-00673
+
+3) Confirm the following before checking the corresponding items.
+• If the display is blank.
+Rearview camera image is not displayed. (Navigation screen or display audio screen is displayed
+normally.)
+1. Check the condition of back sensor connection. <Ref. to ET-7, CHECK EACH VEHICLE
+SIGNAL, INSPECTION, Navigation System.>
+2. Check the condition of rearview camera connection. <Ref. to ET-7, CHECK EACH CONNECTION, INSPECTION, Navigation System.>
+• If the marker position is not aligned.
+Adjust the marker position according to the MARKER ADJUSTMENT MODE. <Ref. to ET-20, MARKER ADJUSTMENT MODE, ADJUSTMENT,
+Rearview Camera System.>
+
+4) Touch {Camera Setting} key to display «Camera
+Setting» screen.
+5) Touch {S} key.
+Return
+
+Line Diag
+Camera Setting
+
+G 4D
+
+WR
+
+G 5D
+
+Y
+
+G XUV
+
+E1
+
+S
+
+E2
+ET-00675
+
+6) Shift the select lever to the “R” position to display
+the image of the rearview camera.
+
+ET-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rearview Camera System
+ENTERTAINMENT
+
+7) Touch the adjustment keys (d), (e), (f) and (g) on
+the display screen to adjust the marker line.
+Camera Setting
+
+Default
+(i)
+
+(h)
+
+CAUTION:
+When replacing the audio unit, be sure to replace with specified audio unit. The marker adjustment can not be performed correctly if
+replacing with unspecified audio unit.
+1) With the main power OFF, turn the TUNE/
+TRACK/CH dial (b) by 30 clicks while pressing the
+preset 6 key (a).
+
+Set
+
+Return
+
+(a)
+
+• Display audio
+
+(b)
+
+(c)
+
+(d)
+
+(e)
+
+(f)
+
+(g)
+
+ET-00676
+(b)
+
+(a) Returns to vehicle selection screen.
+(b) Rotates the cross line on the center
+of the screen counterclockwise by
+0.25°.
+(c) Rotates the cross line on the center
+of the screen clockwise by 0.25°.
+(d) Moves the guide line and cross line to
+the left.
+(e) Moves the guide line and cross line to
+the right.
+(f) Moves the guide line and cross line
+downward.
+(g) Moves the guide line and cross line
+upward.
+(h) Saves settings for vehicle selection
+and guide line.
+(i) Resets the adjustment value to the
+default condition.
+
+(a)
+ET-00596
+
+2) When the version information screen is displayed, press the MENU/ENTER key (c).
+
+(c)
+
+(1) Confirm that the target point position in the
+display screen is identified.
+(2) Adjust by touching the adjustment keys so
+that the cross line and target point join together.
+8) Turn the ignition switch to OFF and wait for 60
+seconds or more before turning the ignition switch
+to ON again.
+
+ET-00597
+
+3) When the uploader screen is displayed, press
+the MENU/ENTER key (c).
+
+CAUTION:
+If the ignition switch is turned to OFF, be sure to
+wait for 60 seconds or more before turning the
+ignition switch to ON again.
+If turning the ignition switch to ON again or disconnecting the ground cable from battery within 60 seconds after turning the ignition switch
+to OFF, the navigation unit data updating can
+not be performed correctly.
+9) Shift the select lever to the “R” position to display
+the image of the rearview camera.
+10) Confirm that the marker line position is correctly adjusted before turning the ignition switch to
+OFF, then finish the procedures.
+
+ET-21
+
+(c)
+
+ET-00597
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rearview Camera System
+ENTERTAINMENT
+
+4) When the rearview camera marker adjust screen
+is displayed, press and hold the MENU/ENTER key
+(c).
+
+(c)
+
+6) Turn the ignition switch to OFF and wait for 60
+seconds or more before finishing the procedures.
+CAUTION:
+Do not turn the ignition switch to ON or disconnect the ground cable from battery within 60
+seconds after turning the ignition switch to
+OFF. The audio unit data updating can not be
+performed correctly.
+
+ET-00597
+
+NOTE:
+When the ENTER key (c) is tapped, the version information screen is displayed again.
+5) With the image of the rearview camera displayed, adjust the rearview camera marker.
+CAUTION:
+Operate the keys shown in the table only.
+
+(c)
+
+(a)
+
+(c)
+(d)
+
+(a)
+(b)
+(c)
+(d)
+
+(b)
+
+ET-00598
+
+Line marker line
+Center marker
+Bumper marker
+Warning message display position
+
+Key operation
+TUNE/TRACK/CH
+dial CCW
+TUNE/TRACK/CH
+dial CW
+» key
+« key
+
+Contents
+Line marker moves upward.
+Line marker moves downward.
+
+Line marker moves to the right.
+Line marker moves to the left.
+Modified line marker position is deterMENU/ENTER key mined, and then rearview camera
+marker screen is displayed.
+
+ET-22
+

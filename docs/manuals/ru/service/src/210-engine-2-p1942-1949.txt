@@ -1,0 +1,886 @@
+12FO_US.book
+
+164 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+6
+
+Step
+Check
+CHECK WASTEGATE CONTROL SOLEIs the resistance 10 — 100 Ω?
+NOID VALVE.
+1) Remove the wastegate control solenoid
+valve.
+2) Measure the resistance between wastegate
+control solenoid valve terminals.
+Terminals
+No. 1 — No. 2:
+
+EN(H4DOTC)(diag)-164
+
+Yes
+Repair poor contact of wastegate
+control solenoid
+valve connector.
+
+No
+Replace the wastegate control solenoid valve. <Ref. to
+FU(H4DOTC)-51,
+Wastegate Control
+Solenoid Valve.>
+
+12FO_US.book
+
+165 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AZ:DTC P0246 TURBO/SUPER CHARGER WASTEGATE SOLENOID “A” HIGH
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-102, DTC P0246 TURBO/SUPER CHARGER
+WASTEGATE SOLENOID “A” HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+15A
+
+21
+22
+
+BATTERY
+B220
+
+SBF-7
+
+4
+
+3
+
+23
+24
+B220
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+E
+B134
+
+ECM
+
+33
+
+B134
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+E64
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+48
+50
+
+B21
+E2
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+1
+2
+
+E64
+
+WASTEGATE CONTROL
+SOLENOID VALVE
+
+EN-08729
+
+EN(H4DOTC)(diag)-165
+
+12FO_US.book
+
+166 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+Yes
+No
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+Repair short cirGo to step 2.
+WASTEGATE CONTROL SOLENOID VALVE
+cuit to power in the
+CONNECTOR.
+harness between
+1) Turn the ignition switch to OFF.
+ECM and waste2) Disconnect the connectors from ECM and
+gate control solewastegate control solenoid valve.
+noid valve
+3) Turn the ignition switch to ON.
+connector.
+4) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 33 (+) — Chassis ground (–):
+CHECK WASTEGATE CONTROL SOLEIs the resistance less than 1 Ω? Replace the waste- Repair the poor
+NOID VALVE.
+gate control sole- contact of ECM
+1) Turn the ignition switch to OFF.
+noid valve. <Ref. to connector.
+2) Measure the resistance between wastegate
+FU(H4DOTC)-51,
+control solenoid valve terminals.
+Wastegate Control
+Terminals
+Solenoid Valve.>
+No. 1 — No. 2:
+
+BA:DTC P0301 CYLINDER 1 MISFIRE DETECTED
+NOTE:
+For the diagnostic procedure, refer to DTC P0304. <Ref. to EN(H4DOTC)(diag)-167, DTC P0304 CYLINDER 4 MISFIRE DETECTED, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+BB:DTC P0302 CYLINDER 2 MISFIRE DETECTED
+NOTE:
+For the diagnostic procedure, refer to DTC P0304. <Ref. to EN(H4DOTC)(diag)-167, DTC P0304 CYLINDER 4 MISFIRE DETECTED, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+BC:DTC P0303 CYLINDER 3 MISFIRE DETECTED
+NOTE:
+For the diagnostic procedure, refer to DTC P0304. <Ref. to EN(H4DOTC)(diag)-167, DTC P0304 CYLINDER 4 MISFIRE DETECTED, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+EN(H4DOTC)(diag)-166
+
+12FO_US.book
+
+167 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BD:DTC P0304 CYLINDER 4 MISFIRE DETECTED
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• Immediately at fault recognition (A misfire which could damage catalyst occurs.)
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-109, DTC P0304 CYLINDER 4 MISFIRE DETECTED,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+• Rough driving
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+
+15A
+
+SBF-7
+
+4
+
+21
+22
+
+3
+
+23
+24
+
+E
+
+13
+
+12
+52
+
+11
+
+ECM
+
+53
+
+54
+
+48
+
+10
+
+B134
+
+51
+
+B220
+
+B21
+E2
+
+#2
+
+#1
+
+#3
+
+2
+
+1
+
+E17
+
+2
+
+E6
+1
+
+2
+
+E16
+1
+
+2
+
+1
+
+E5
+
+#4
+
+FUEL INJECTOR
+
+E5
+
+E6
+
+E16
+
+E17
+
+1 2
+
+B21
+
+B134
+
+B220
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+EN-08889
+
+EN(H4DOTC)(diag)-167
+
+12FO_US.book
+
+168 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+CHECK OUTPUT SIGNAL OF ECM.
+Is the voltage 10 V or more?
+Go to step 6.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between ECM and
+chassis ground on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 (+) — Chassis ground (–
+):
+#2 (B134) No. 11 (+) — Chassis ground (–
+):
+#3 (B134) No. 12 (+) — Chassis ground (–
+):
+#4 (B134) No. 13 (+) — Chassis ground (–
+):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 3.
+FUEL INJECTOR CONNECTOR.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from fuel injector
+on faulty cylinders.
+3) Measure the resistance between fuel injector connector and engine ground on faulty cylinders.
+Connector & terminal
+#1 (E5) No. 2 — Engine ground:
+#2 (E16) No. 2 — Engine ground:
+#3 (E6) No. 2 — Engine ground:
+#4 (E17) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 4.
+FUEL INJECTOR CONNECTOR.
+Measure the resistance of harness between
+ECM and fuel injector connector on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 — (E5) No. 2:
+#2 (B134) No. 11 — (E16) No. 2:
+#3 (B134) No. 12 — (E6) No. 2:
+#4 (B134) No. 13 — (E17) No. 2:
+CHECK FUEL INJECTOR.
+Measure the resistance between fuel injector
+terminals on faulty cylinder.
+Terminals
+No. 1 — No. 2:
+CHECK POWER SUPPLY LINE.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between fuel injector
+connector of faulty cylinders and engine
+ground.
+Connector & terminal
+#1 (E5) No. 1 (+) — Engine ground (–):
+#2 (E16) No. 1 (+) — Engine ground (–):
+#3 (E6) No. 1 (+) — Engine ground (–):
+#4 (E17) No. 1 (+) — Engine ground (–):
+
+Is the resistance 5 — 20 Ω?
+
+Go to step 5.
+
+Is the voltage 10 V or more?
+
+Repair the poor
+contact of all connectors in fuel
+injector circuit.
+
+EN(H4DOTC)(diag)-168
+
+No
+Go to step 2.
+
+Repair the short
+circuit to ground in
+harness between
+ECM and fuel
+injector connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and fuel injector connector
+• Poor contact of
+coupling connector
+Replace the faulty
+fuel injector. <Ref.
+to FU(H4DOTC)45, Fuel Injector.>
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+the main relay connector and fuel injector connector on
+faulty cylinders
+• Poor contact of
+coupling connector
+• Poor contact of
+main relay connector
+
+12FO_US.book
+
+169 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+Step
+Check
+Yes
+No
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+Repair the short
+Go to step 7.
+FUEL INJECTOR CONNECTOR.
+circuit to power in
+1) Turn the ignition switch to OFF.
+harness between
+2) Disconnect the connector from fuel injector
+ECM and fuel
+on faulty cylinders.
+injector connector.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ECM and
+chassis ground on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 (+) — Chassis ground (–
+):
+#2 (B134) No. 11 (+) — Chassis ground (–
+):
+#3 (B134) No. 12 (+) — Chassis ground (–
+):
+#4 (B134) No. 13 (+) — Chassis ground (–
+):
+CHECK FUEL INJECTOR.
+Is the resistance 5 — 20 Ω?
+Go to step 8.
+Replace the faulty
+1) Turn the ignition switch to OFF.
+fuel injector. <Ref.
+2) Measure the resistance between fuel injecto FU(H4DOTC)tor terminals on faulty cylinder.
+45, Fuel Injector.>
+Terminals
+No. 1 — No. 2:
+CHECK INSTALLATION OF CAMSHAFT PO- Is the camshaft position sensor Tighten the cam- Go to step 9.
+SITION SENSOR/CRANKSHAFT POSITION or crankshaft position sensor
+shaft position senSENSOR.
+loosely installed?
+sor or crankshaft
+position sensor.
+CHECK CRANK SPROCKET.
+Is the crank sprocket rusted or Replace the crank Go to step 10.
+Remove the timing belt cover.
+does it have broken teeth?
+sprocket. <Ref. to
+ME(H4DOTC)-59,
+Crank Sprocket.>
+CHECK INSTALLATION CONDITION OF
+Is the timing belt dislocated
+Repair the installa- Go to step 11.
+TIMING BELT.
+from its proper position?
+tion condition of
+Turn the crankshaft, and align alignment mark
+timing belt. <Ref. to
+on crank sprocket with alignment mark on cylinME(H4DOTC)-50,
+der block.
+Timing Belt.>
+ST 499987500
+CRANKSHAFT
+SOCKET
+CHECK FUEL LEVEL.
+Is the fuel meter indication
+Go to step 12.
+Refill the fuel so
+higher than the “Lower” level?
+that the fuel meter
+indication is higher
+than the “Lower”
+level, and proceed
+to the next step. Go
+to step 12.
+CHECK STATUS OF MALFUNCTION INDIDoes the malfunction indicator Go to step 14.
+Go to step 13.
+CATOR LIGHT.
+light illuminate or blink?
+1) Clear the memory using the Subaru Select
+Monitor or general scan tool. <Ref. to
+EN(H4DOTC)(diag)-55, Clear Memory Mode.>
+2) Start the engine, and drive the vehicle 10
+minutes or more.
+
+EN(H4DOTC)(diag)-169
+
+12FO_US.book
+
+170 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+13
+
+Step
+CHECK CAUSE OF MISFIRE.
+
+Check
+Yes
+Was the cause of misfire identi- Finish diagnostics
+fied when the engine is runoperation, if the
+ning?
+engine has no
+abnormality.
+
+14
+
+CHECK AIR INTAKE SYSTEM.
+
+Is there any fault in air intake
+system?
+
+15
+
+CHECK MISFIRE SYMPTOM.
+1) Turn the ignition switch to ON.
+2) Check for DTC. <Ref. to
+EN(H4DOTC)(diag)-42, Read Diagnostic Trouble Code (DTC).>
+CHECK DTC.
+Is DTC P0301 and P0303 displayed on the Subaru Select
+Monitor or general scan tool?
+CHECK DTC.
+Is DTC P0302 and P0304 displayed on the Subaru Select
+Monitor or general scan tool?
+ONLY ONE CYLINDER.
+Is there any fault in the cylinder?
+
+16
+
+17
+
+18
+
+No
+Repair the poor
+contact of connector.
+NOTE:
+In this case, repair
+the following item:
+• Poor contact of
+ignition coil connector
+• Poor contact of
+fuel injector connector on faulty
+cylinders
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 15.
+
+Repair the air
+intake system.
+NOTE:
+Check the following items.
+• Are there air
+leaks or air suction
+caused by loose or
+dislocated
+nuts
+and bolts?
+• Are there cracks
+or any disconnection of hoses?
+Go to step 16.
+Does the Subaru Select Moni- Go to step 18.
+tor or general scan tool indicate
+only one DTC?
+
+EN(H4DOTC)(diag)-170
+
+Go to step 19.
+
+Go to step 17.
+
+Go to step 20.
+
+Go to step 21.
+
+Repair or replace Go to DTC P0171.
+faulty parts.
+<Ref. to
+EN(H4DOTC)(diag
+NOTE:
+Check the follow- )-143, DTC P0171
+SYSTEM TOO
+ing items.
+LEAN (BANK 1),
+• Spark plug
+Diagnostic Proce• Ignition coil
+dure with Diagnos• Fuel injector
+• Compression ra- tic Trouble Code
+(DTC).>
+tio
+
+12FO_US.book
+
+171 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+19
+
+Step
+GROUP OF #1 AND #3 CYLINDERS.
+
+Check
+Are there any faults in #1 and
+#3 cylinders?
+
+20
+
+GROUP OF #2 AND #4 CYLINDERS.
+
+Are there any faults in #2 and
+#4 cylinders?
+
+21
+
+CYLINDER AT RANDOM.
+
+Is the engine idle rough?
+
+EN(H4DOTC)(diag)-171
+
+Yes
+No
+Repair or replace Go to DTC P0171.
+faulty parts.
+<Ref. to
+EN(H4DOTC)(diag
+NOTE:
+Check the follow- )-143, DTC P0171
+SYSTEM TOO
+ing items.
+LEAN (BANK 1),
+• Spark plug
+Diagnostic Proce• Fuel injector
+dure with Diagnos• Ignition coil
+• Compression ra- tic Trouble Code
+(DTC).>
+tio
+• Skipping timing
+belt teeth
+Repair or replace Go to DTC P0171.
+faulty parts.
+<Ref. to
+EN(H4DOTC)(diag
+NOTE:
+Check the follow- )-143, DTC P0171
+SYSTEM TOO
+ing items.
+LEAN (BANK 1),
+• Spark plug
+Diagnostic Proce• Ignition coil
+dure with Diagnos• Fuel injector
+• Compression ra- tic Trouble Code
+(DTC).>
+tio
+• Skipping timing
+belt teeth
+Go to DTC P0171. Repair or replace
+<Ref. to
+faulty parts.
+EN(H4DOTC)(diag NOTE:
+)-143, DTC P0171 Check the followSYSTEM TOO
+ing items.
+LEAN (BANK 1), • Spark plug
+Diagnostic Proce- • Ignition coil
+dure with Diagnos- • Fuel injector
+tic Trouble Code
+• Compression ra(DTC).>
+tio
+

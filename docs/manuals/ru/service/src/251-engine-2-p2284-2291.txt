@@ -1,0 +1,757 @@
+12FO_US.book
+
+130 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Map 6
+Amount of intake air when RH comb. valve switches (g (oz)/s)
+Battery voltage when RH comb. valve switches (V)
+11
+12
+13
+14
+
+10
+(0.35)
+0.025
+0.035
+0.05
+0.05
+
+15
+(0.53)
+0.025
+0.035
+0.05
+0.05
+
+20
+(0.71)
+0.025
+0.035
+0.05
+0.05
+
+25
+(0.88)
+0.005
+0.015
+0.025
+0.025
+
+26
+(0.92)
+0
+0
+0
+0
+(V)
+
+10
+(0.35)
+0.025
+0.035
+0.05
+0.05
+
+15
+(0.53)
+0.025
+0.035
+0.05
+0.05
+
+20
+(0.71)
+0.025
+0.035
+0.05
+0.05
+
+25
+(0.88)
+0.005
+0.015
+0.025
+0.025
+
+26
+(0.92)
+0
+0
+0
+0
+(V)
+
+2
+(0.07)
+345
+345
+345
+390
+420
+
+25
+(0.88)
+345
+345
+345
+390
+420
+(L/min)
+
+2
+(0.07)
+345
+345
+345
+390
+420
+
+25
+(0.88)
+345
+345
+345
+390
+420
+(L/min)
+
+0
+(0)
+0
+0
+
+60
+(2.12)
+0
+0
+
+Map 7
+Amount of intake air when LH comb. valve switches (g (oz)/s)
+Battery voltage when LH comb. valve switches (V)
+11
+12
+13
+14
+
+Map 8
+Amount of intake air when P0R is measuring (g (oz)/s)
+Battery voltage when P0R measuring (V)
+11.5
+12.5
+13.5
+14.5
+15.5
+
+Map 9
+Amount of intake air when P0L is measuring (g (oz)/s)
+Battery voltage when P0L measuring (V)
+11.5
+12.5
+13.5
+14.5
+15.5
+
+Map 10
+Amount of intake air (g (oz)/s)
+Engine speed (rpm)
+500
+5000
+
+BP:DTC P0411 SECONDARY AIR INJECTION SYSTEM INCORRECT FLOW DETECTED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0410. <Ref. to GD(H4DOTC)-121, DTC P0410 SECONDARY AIR
+INJECTION SYSTEM, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-130
+
+12FO_US.book
+
+131 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BQ:DTC P0413 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “A”
+CIRCUIT OPEN
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Ignition
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+ON
+LOW
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Ignition
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+ON
+HIGH
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-131
+
+12FO_US.book
+
+132 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BR:DTC P0414 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “A”
+CIRCUIT SHORTED
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Ignition
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+ON
+HIGH
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Ignition
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+ON
+LOW
+
+Time Needed for Diagnosis: Less than 1 second
+
+BS:DTC P0416 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “B”
+CIRCUIT OPEN
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0413. <Ref. to GD(H4DOTC)-131, DTC P0413 SECONDARY AIR
+INJECTION SYSTEM SWITCHING VALVE “A” CIRCUIT OPEN, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+
+BT:DTC P0417 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “B”
+CIRCUIT SHORTED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0414. <Ref. to GD(H4DOTC)-132, DTC P0414 SECONDARY AIR
+INJECTION SYSTEM SWITCHING VALVE “A” CIRCUIT SHORTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-132
+
+12FO_US.book
+
+133 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BU:DTC P0418 SECONDARY AIR INJECTION SYSTEM CONTROL “A” CIRCUIT
+OPEN
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Ignition
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+ON
+LOW
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Ignition
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+ON
+HIGH
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-133
+
+12FO_US.book
+
+134 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BV:DTC P0420 CATALYST SYSTEM EFFICIENCY BELOW THRESHOLD (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the deterioration of the catalyst function.
+Though the front oxygen sensor output would change slowly with a new catalyst, the sensor output with a deteriorated catalyst becomes high and the inversion time is shortened.
+For this reason, the catalyst diagnosis is carried out by monitoring the front oxygen sensor output and comparing it with the front oxygen (A/F) sensor output.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(A)
+
+(3)
+
+(B)
+
+(3)
+
+(C)
+
+(D)
+
+EN-01713
+
+(A)
+
+Normal
+
+(D)
+
+Output waveform from the rear
+oxygen Sensor
+
+(1)
+
+Front oxygen (A/F) sensor
+
+(B)
+
+Deterioration
+
+(C)
+
+Output waveform from the front
+oxygen (A/F) sensor
+
+(2)
+
+Front oxygen sensor
+
+(3)
+
+Catalytic converter
+
+GD(H4DOTC)-134
+
+12FO_US.book
+
+135 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Atmospheric pressure
+Engine coolant temperature
+Estimated catalyst temperature
+Misfire detection every 200 rotations
+Learning value of evaporation gas density
+Sub feedback
+Evaporative system diagnosis
+Time of difference (< 0.10) between actual
+lambda and target lambda
+Vehicle speed
+Amount of intake air
+
+Engine load change every 0.5 engine revs.
+Rear oxygen output change from 660 mV or
+less to 660 mV or more
+Elapsed time after starting the engine
+Purge execution calculated time
+
+Enable Conditions
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+≥ 70 °C (158 °F)
+≥ 460 °C (860 °F)
+< 65535 time(s)
+< 0.2
+In operation
+Not in operation
+≥ 1000 ms
+> 60 km/h (37.3 MPH)
+≥ 7 g/s (0.25 oz/s)
+and
+< 50 g/s (1.76 oz/s)
+< 0.02 g/rev (0 oz/rev)
+Experienced after fuel cut
+≥ 230 second
+≥5s
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis only once at a constant 60 km/h (37.3 MPH) or higher.
+
+5. DIAGNOSTIC METHOD
+After the enable conditions have been established, calculate the front oxygen (A/F) sensor lambda value deviation sum value (Σ |(sglmdn – sglmdn–1)|), and rear oxygen sensor output voltage deviation sum value (Σ
+|(ro2sadn – ro2sadn–1)|) in every 32 ms × 4 times. If the front oxygen (A/F) sensor lambda value deviation
+sum value (Σ |(sglmdn – sglmdn–1 )|) is the predetermined value or more, calculate the diagnostic value.
+• Abnormality Judgment
+If the duration of time while the following conditions are met is within the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Σ |(ro2sadn – ro2sadn–1)| / Σ |(sglmdn – sglmdn–1)|
+
+Threshold Value
+> 8.75
+
+Time Needed for Diagnosis: 30 — 55 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is within
+the predetermined time.
+Judgment Value
+Malfunction Criteria
+Σ |(ro2sadn – ro2sadn–1)| / Σ |(sglmdn – sglmdn–1)|
+
+Threshold Value
+≤ 8.75
+
+Time Needed for Diagnosis: 30 — 55 seconds
+
+GD(H4DOTC)-135
+
+12FO_US.book
+
+136 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BW:DTC P0442 EVAPORATIVE EMISSION CONTROL SYSTEM LEAK DETECTED (SMALL LEAK)
+1. OUTLINE OF DIAGNOSIS
+The evaporative system monitor detects leak up to 0.020 inch in the fuel tank and evaporative emissions system. If the fuel cap is not present or has not been correctly tightened after a refueling event, a malfunction is
+also detected. These malfunctions are detected by monitoring the fuel tank and system pressure during an
+intrusive pull-down pressure test. Pull down is accomplished via the purge valve while the engine is running.
+Monitors run during the first idle after engine start and while driving.
+The diagnostic is classified into two monitors. The first monitor detects a 0.040 inch leak, fuel cap loose/off,
+and canister purge valve stuck open/close whilst the other monitor detects a 0.020 inch leak when the vehicle
+is moving or during the first idle. Failures, DTCs and monitor methods are as follows.
+P0457
+P0442
+P0456
+
+Fuel cap loose/off or CPC valve stuck open/
+close
+0.040 inch leak
+0.020 inch leak
+
+Monitor 1
+Monitor 1
+Monitor 2
+
+(3)
+(4)
+(1)
+
+(5)
+
+(2)
+
+(6)
+(16)
+
+(15)
+(8)
+
+(17)
+
+(10)
+(9)
+(11)
+
+(14)
+
+(13)
+
+(12)
+
+(7)
+EN-05372
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+Fuel gauge
+Intake manifold
+Throttle body
+Purge control solenoid valve (CPC
+valve)
+Purge control solenoid valve 2
+(CPC valve)
+Engine control module (ECM)
+
+(7)
+(8)
+(9)
+(10)
+
+Canister
+Pressure control solenoid valve
+Drain valve (CCV)
+Drain filter
+
+(13)
+(14)
+(15)
+(16)
+
+Fuel level sensor
+Fuel tank
+Fuel cut valve
+Fuel tank pressure sensor
+
+(11)
+
+Shut-off valve
+
+(17)
+
+Vent valve
+
+(12)
+
+Fuel temperature sensor
+
+GD(H4DOTC)-136
+
+12FO_US.book
+
+137 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Monitor 1
+• P0457 Fuel cap loose/off or CPC valve stuck open/close
+• P0442 0.040 inch leak check
+This monitor detects CPC valve stuck open/close, fuel cap loose/off, and 0.040 inch leak in the evaporative
+emission system by monitoring the fuel tank system pressure an intrusive pull-down pressure test. The monitor consists of Modes Z, A, B, C and D. There are three judgment times for these malfunctions. CPC valve
+stuck open is performed in Mode Z, CPC valve stuck closed or fuel cap loose/off is in Mode B, 0.040 inch leak
+is in Mode D.
+Mode
+
+Description of each mode
+
+Required time for
+each mode
+
+Mode Z
+(Monitoring of CPC stuck
+open)
+
+CPC valve: Closed
+CCV: Closed
+The system requires 3000 ms to measure the pressure difference.
+(1) Pressure difference < 0.9 kPa (6.5 mmHg, 0.3 inHg)
+→ Judged as “Fail of CPC stuck open” [P0457]
+(2) Pressure difference ≥ 0.4 kPa (3 mmHg, 0.1 inHg)
+→ Move to Mode A
+
+3000 ms
+
+Mode A
+(Estimation of Evap.
+Generation)
+
+The system requires 10000 ms to measure the pressure increase
+(evpp1), and then move to Mode B.
+
+10000 ms
+
+Mode B
+(Negative Pressure Introduction/ Monitoring of Fuel cap off
+or CPC stuck close)
+
+Mode C
+(Keeping Negative Pressure /
+Pass in Mode C)
+
+CPC valve: Open
+Negative pressure is introduced to the fuel tank.
+(1) Elapsed time in Mode B ≥ 10000 ms
+and
+(Minimum tank pressure) – (Initial tank pressure) > –0.3 kPa (–2.5 mmHg,
+–0.1 inHg)
+→ Judged as “Fail of Fuel cap off or CPC stuck close” [P0457]
+(2) Elapsed time in Mode B ≥ 10000 ms + 25000 ms
+→ Judged as “Fail of Fuel cap off or CPC stuck close” [P0457]
+(3) Fuel tank pressure ≤ –1.4 kPa (–10.5 mmHg, –0.4 inHg)
+→ Move to Mode C
+CPC valve: Closed
+When the tank pressure comes up to the target pressure (–1.4 kPa (–
+10.5 mmHg, –0.4 inHg)), the monitor moves to Mode D.
+If the fuel tank pressure does not exceed the –1.4 kPa (–10.5 mmHg, –
+0.4 inHg) after 18600 ms, the system judges as “Pass in Mode C” and
+moves to “Final Judgment”.
+
+Average: 7 s
+(Depends on the
+tank condition)
+
+Average: 7 s
+(Depends on the
+tank condition)
+
+Mode D
+(Pressure Measurement /
+Pass Fail in Mode D)
+
+The monitor requires 10000 ms to measure the pressure change (evpp2)
+and calculates the monitor value (evpp2 – 1.5 × evpp1), where Mode A
+(evpp1) is the generated vapor pressure. The calculated value (evpp2 –
+1.5 × evpp1) is then compared to a calibrated threshold table as a function of fuel temperature and fuel level. The system judges as a “Pass/Fail
+in Mode D” and then moves to “Final Judgment”.
+(1) evpp2 – 1.5 × evpp1 > Fail Threshold (Map 1) → “Fail in Mode D”
+(2) evpp2 – 1.5 × evpp1 ≤ Pass Threshold (Map 1) → “Pass in Mode D”
+
+10000 ms
+
+Final Judgment
+(Pass / Fail)
+
+The monitor is completed in the following order
+(1) Judged as “Fail in Mode D” → “Fail of 0.040 inch leak” [P0442]
+(2) Judged as “Pass in Mode C / Mode D” → “Pass of 0.040 inch leak”
+
+0.128 s
+
+GD(H4DOTC)-137
+

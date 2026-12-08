@@ -1,0 +1,386 @@
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Security System
+SECURITY AND LOCKS
+
+4. Security System
+A: WIRING DIAGRAM
+Refer to “Security System” in the wiring diagram. <Ref. to WI-177, WIRING DIAGRAM, Security System.>
+
+B: ELECTRICAL SPECIFICATION
+1. BODY INTEGRATED UNIT
+Refer to “Control Module I/O Signal” of “LAN SYSTEM (DIAGNOSTICS)” section. <Ref. to LAN(diag)-10,
+ELECTRICAL SPECIFICATION, Control Module I/O Signal.>
+
+C: INSPECTION
+1. BASIC DIAGNOSTIC PROCEDURE
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+INITIAL CHECK.
+Check keyless entry system.
+
+Check
+Yes
+Does the keyless entry system Go to step 2.
+operate normally?
+
+CHECK SECURITY ON/OFF SETTING.
+Is the security indicator light
+Go to step 5.
+1) Press the LOCK button of the keyless trans- blinking patterns as follows? /
+mitter.
+When monitoring lag is set to 0
+2) Check the security indicator light blinking
+seconds: flashes twice within
+patterns.
+0.5 seconds, in 2 second intervals / When monitoring lag is
+set to 30 seconds: flashes 3
+times within 1 second, in 0.4
+second intervals.
+Go to step 4.
+CHANGE SETTING OF SECURITY SYSTEM. Is setting change completed
+Change the setting of security system to ON. correctly?
+<Ref. to SL-26, SECURITY SYSTEM ON/OFF
+SETTING, INSPECTION, Security System.>
+
+CHECK SETTING CHANGE OF SECURITY Is the security indicator light
+Go to step 5.
+SYSTEM.
+blinking patterns as follows? /
+1) Remove the key from ignition switch, and
+When monitoring lag is set to 0
+then close all doors.
+seconds: flashes twice within
+2) Press the LOCK button of the keyless trans- 0.5 seconds, in 2 second intermitter.
+vals / When monitoring lag is
+3) Check the security indicator light blinking
+set to 30 seconds: flashes 3
+patterns.
+times within 1 second, in 0.4
+second intervals.
+CHECK SECURITY SYSTEM OPERATION. Does the security indicator light Go to step 6.
+Press the LOCK button of keyless transmitter, blink twice within 0.5 seconds in
+and wait for 30 seconds.
+2 second intervals?
+
+SL-24
+
+No
+Check keyless
+entry system.
+<Ref. to SL-15,
+INSPECTION,
+Keyless Entry System.>
+Go to step 3.
+
+• Check the ignition switch circuit.
+<Ref. to SL-27,
+CHECK IGNITION
+SWITCH CIRCUIT,
+INSPECTION,
+Security System.>
+• Check the door
+lock switch circuit.
+<Ref. to SL-23,
+CHECK DOOR
+LOCK SWITCH,
+INSPECTION,
+Keyless Entry System.>
+Check the security
+indicator light circuit. <Ref. to SL26, CHECK
+SECURITY INDICATOR LIGHT
+CIRCUIT,
+INSPECTION,
+Security System.>
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Security System
+SECURITY AND LOCKS
+
+6
+
+Step
+Check
+CHECK SECURITY ALARM OPERATION.
+Does the security alarm oper1) Unlock all doors using the door lock switch ate when opening any door or
+on driver’s door.
+rear gate?
+2) Open any door or rear gate.
+
+Yes
+Go to step 7.
+
+7
+
+CHECK SECURITY ALARM OPERATION.
+Check the security alarm operation.
+
+8
+
+CHECK SECURITY ALARM CANCEL OPER- Do all security alarms stop? /
+ATION.
+Horn / Hazard lights
+Press any button of transmitter while the security alarm is operating. Or turn the ignition
+switch to ON.
+
+9
+
+CHECK SECURITY SYSTEM CONDITION
+Does the system function prop- Go to step 10.
+MEMORY.
+erly when the battery is not conCheck that the system functions properly even nected temporarily?
+when the battery is not connected temporarily.
+<Ref. to SL-26, CHECK SECURITY SYSTEM
+CONDITION MEMORY, INSPECTION, Security System.>
+CHECK IMPACT SENSOR (DEALER OPIs the sensibility set properly? Press the
+Adjust the sensitivTION).
+UNLOCK button of ity. <Ref. to SL-41,
+Check the sensibility of impact sensor. <Ref. to
+keyless transmit- IMPACT SENSISL-41, CHECK IMPACT SENSOR, ADJUSTter, and finish the TIVITY ADJUSTMENT, Impact Sensor.>
+diagnosis.
+MENT,
+ADJUSTMENT,
+Impact Sensor.>
+
+10
+
+Do all security alarms operate? / Go to step 8.
+Horn sound / Hazard lights flash /
+Security indicator light illuminates
+
+No
+Check the door
+switch or rear gate
+latch switch. <Ref.
+to SL-26, CHECK
+DOOR SWITCH,
+INSPECTION,
+Security System.>
+• Check the horn.
+<Ref. to SL-27,
+CHECK HORN,
+INSPECTION,
+Security System.>
+• Check the hazard light. <Ref. to
+SL-27, CHECK
+HAZARD LIGHT
+OPERATION,
+INSPECTION,
+Security System.>
+Check the ignition
+switch circuit.
+<Ref. to SL-27,
+CHECK IGNITION
+SWITCH CIRCUIT,
+INSPECTION,
+Security System.>
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Go to step 9.
+
+NOTE:
+If the horn sounds when the security is turned on (monitor condition) using the keyless transmitter, check the
+function setting of the body integrated unit. As a cause, it is possible that the impact sensor present (ON) /
+not present (OFF) setting is set to ON in the customization function though there is no impact sensor. <Ref.
+to LAN(diag)-25, User Customizing.>
+
+SL-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Security System
+SECURITY AND LOCKS
+
+2. CHECK SECURITY SYSTEM CONDITION MEMORY
+1) Pull out the key from the ignition switch, or turn the ignition to OFF.
+2) Close all the doors and the rear gate.
+3) Open the front hood.
+4) Press the LOCK button of the keyless transmitter.
+NOTE:
+Wait until the security indicator light blinks twice within 0.5 seconds at 2 second intervals.
+If the 30 second monitoring lag has been set, wait 30 seconds.
+5) Disconnect the ground cable from the battery.
+6) Connect the ground cable to the battery.
+7) Check that the security indicator light blinks twice within 0.5 seconds at 2 second intervals. When it does
+not blink, replace the body integrated unit.
+
+3. SECURITY SYSTEM ON/OFF SETTING
+1) Close all doors and rear gate, and sit in the driver’s seat. Press the UNLOCK button of the keyless transmitter.
+2) Turn the ignition switch to ON.
+3) Push the centralized door lock switch down and open the driver’s side door at the same time, and hold in
+this condition for 10 seconds. (Keep the central door unlock switch pressed down.)
+4) If the security system is ON, it will turn OFF. If OFF, it will turn ON.
+Setting
+ON → OFF
+OFF → ON
+
+Horn activation
+Twice
+Once
+
+Meter display
+[AL_OF]
+[AL_ON]
+
+4. CHECK DOOR SWITCH
+For operation procedure, refer to “CHECK DOOR SWITCH” of “Keyless Entry System”. <Ref. to SL-19,
+CHECK DOOR SWITCH, INSPECTION, Keyless Entry System.>
+
+5. CHECK SECURITY INDICATOR LIGHT CIRCUIT
+For operation procedures, refer to “CHECK SECURITY INDICATOR LIGHT CIRCUIT” of “IMMOBILIZER
+(DIAGNOSTICS)” section. <Ref. to IM(diag)-11, CHECK SECURITY INDICATOR LIGHT CIRCUIT, INSPECTION, Diagnostics Chart for Security Indicator Light.>
+
+SL-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Security System
+SECURITY AND LOCKS
+
+6. CHECK HORN
+1
+
+2
+
+3
+
+Step
+Check
+CHECK HORN OPERATION.
+Does the horn sound?
+Check the horn sounds when the horn switch is
+pushed.
+CHECK OUTPUT TO HORN RELAY.
+Does the horn sound?
+1) Connect the Subaru Select Monitor kit.
+2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select {Function check}.
+5) Select {Horn Output} and execute.
+CHECK HORN RELAY CIRCUIT.
+Is the resistance less than 10
+1) Turn the ignition switch to OFF.
+Ω?
+2) Disconnect the harness connector of body
+integrated unit.
+3) Disconnect the harness connector of main
+fuse box.
+4) Measure the resistance between harness
+connector terminals.
+Connector & terminal
+(B279) No. 29 — (B186) No. 1:
+
+Yes
+Go to step 2.
+
+No
+Check the horn circuit.
+
+Horn circuit is OK. Go to step 3.
+
+Check body integrated unit. <Ref.
+to LAN(diag)-2,
+Basic Diagnostic
+Procedure.>
+
+Repair or replace
+the harness.
+
+7. CHECK HAZARD LIGHT OPERATION
+For operation procedure, refer to “CHECK HAZARD LIGHT OPERATION” of “Keyless Entry System”. <Ref.
+to SL-22, CHECK HAZARD LIGHT OPERATION, INSPECTION, Keyless Entry System.>
+
+8. CHECK IGNITION SWITCH CIRCUIT
+1
+
+2
+
+Step
+Check
+Yes
+No
+CHECK IGNITION SWITCH VOLTAGE.
+Is the {IG power supply voltage} The ignition switch Go to step 2.
+1) Prepare the Subaru Select Monitor kit.
+within ±1 V against {BATT volt- input circuit is OK.
+2) Turn the ignition switch to ON (engine OFF) age}?
+and run the “PC application for Subaru Select
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select the {Current Data Display & Save}.
+5) Check the {BATT voltage} and {IG power
+supply}.
+CHECK IGNITION SWITCH CIRCUIT.
+Is the voltage 10 V or more?
+Check body inte- Check the harness
+1) Turn the ignition switch to OFF.
+grated unit. <Ref. for open or short
+2) Disconnect the harness connector of body
+to LAN(diag)-2,
+circuit between
+integrated unit.
+Basic Diagnostic body integrated
+3) Turn the ignition switch to ON.
+unit and fuse.
+Procedure.>
+4) Measure the voltage between body integrated unit and chassis ground.
+Connector & terminal
+(B280) No. 1 (+) — Chassis ground (–):
+
+SL-27
+

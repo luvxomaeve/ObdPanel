@@ -1,0 +1,657 @@
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+7. Clear Memory Mode
+A: OPERATION
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Tire pressure monitor}.
+3) After the {Tire pressure monitor} is displayed,
+select [OK].
+4) On «Tire pressure monitor diagnosis» display,
+select {Clear Memory}.
+5) When “Done” and “Turn off the ignition switch.”
+are shown on the display screen, turn the Subaru
+Select Monitor and the ignition switch to OFF.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+TPM(diag)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Current Data
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+8. Read Current Data
+A: OPERATION
+1) On the «Main Menu», select {Each System Check}.
+2) On the «System Selection Menu», select {Tire pressure monitor}.
+3) After the {Tire pressure monitor} is displayed, select [OK].
+4) On the «Tire pressure monitor diagnosis», select the {Data Display}, and then necessary data will be displayed.
+
+B: LIST
+Display
+Tire 1 FN code
+
+Contents to be displayed
+
+Tire 2 FN code
+Tire 3 FN code
+LEARN, LOW BAT, OFF, WAKE, RE ME,
+NORMAL
+Tire 4 FN code
+
+Tire 1 air pressure
+Tire 2 air pressure
+Tire 3 air pressure
+Tire 4 air pressure
+Vehicle Speed
+Pressure warning
+Return pressure
+
+Value converted to tire pressure from data
+delivered from transmitter is displayed.
+(The figure may differ from the actual measured values.)
+Vehicle speed signal which is input in control
+module
+Threshold where tire pressure warning light
+illuminates
+Threshold where tire pressure warning light
+goes out
+
+TPM(diag)-12
+
+Unit of measure
+LEARN: Transmitted transmitter ID using the
+transmitter registration tool
+LOW BAT: Transmitter battery voltage running
+low
+OFF: Transmitter function stops (no data transmission)
+RE ME: Tire air changes ±8.4 kPa
+WAKE: When data transmission is started from a
+stopped state.
+NORMAL: Conditions other than above
+kPa, psig, mmHg, inHg
+kPa, psig, mmHg, inHg
+kPa, psig, mmHg, inHg
+kPa, psig, mmHg, inHg
+km/h, MPH
+kPa, psig, mmHg, inHg
+kPa, psig, mmHg, inHg
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Register Transmitter (ID)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+9. Register Transmitter (ID)
+A: OPERATION
+Perform the registration procedure of the transmitter in the following cases:
+• Transmitter replaced.
+• TPMS & keyless entry control module replaced.
+NOTE:
+• If registration of the transmitter ID is not possible
+after 2 attempts, replace TPMS & keyless entry
+control module. <Ref. to WT-9, TPMS & KEYLESS
+ENTRY CONTROL MODULE, REMOVAL, Tire
+Pressure Monitoring System.> <Ref. to WT-10,
+TPMS & KEYLESS ENTRY CONTROL MODULE,
+INSTALLATION, Tire Pressure Monitoring System.>
+• During the registration, turn the ignition switch to
+OFF and end the Subaru Select Monitor. Or if the
+registration is not performed for 5 minutes or more,
+the registration mode is cancelled.
+• When rotating tires, there is no affect on the performance or functions of the tire pressure monitoring control module even if the transmitter (ID) is not
+registered, however, the tire position displayed on
+the Subaru Select Monitor will be incorrect.
+1) Adjust all tire pressures to the specifications.
+2) Connect Subaru Select Monitor and select the
+{Each System Check} on the «Main Menu».
+3) On «System Selection Menu» display, select
+{Tire pressure monitor}.
+4) After the {Tire pressure monitor} is displayed,
+select [OK].
+5) On «Tire pressure monitor diagnosis» display,
+select {Transmitter ID regist confirm}.
+6) {ID registration mode When execute Registered
+ID is deleted. Continue?} is displayed, select [OK].
+7) Contact the transmitter registration tool to the
+side wall area near the air valve on the front left tire,
+and press the switch. The transmitter ID is sent to
+the TPMS & keyless entry control module. (At this
+time, the tire pressure warning light blinks to confirm that the registration has started.)
+
+NOTE:
+• The registration order of transmitter ID is not
+specified.
+• The transmitter registration tool is used by touching the side wall area near the transmitter.
+• If registration procedure stop in the halfway
+(turning ignition switch to OFF, wrong registration
+order, etc), proceed from step 5).
+8) When ID registration is completed, the tire pressure warning light remains lit for approximately 2
+seconds, to end the registration. Switch to the
+screen displaying the transmitter ID on the Subaru
+Select Monitor display. <Ref. to TPM(diag)-14, Display Transmitter (ID).>
+9) Check the transmitter ID that was registered,
+then perform a driving test. <Ref. to TPM(diag)-15,
+Inspection Mode.>
+
+(1)
+
+(2)
+TPM00006
+
+(1) Air valve (transmitter)
+(2) Transmitter registration tool
+
+TPM(diag)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Display Transmitter (ID)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+10.Display Transmitter (ID)
+A: OPERATION
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Tire pressure monitor}.
+3) After the {Tire pressure monitor} is displayed,
+select [OK].
+4) On «Tire pressure monitor diagnosis» display,
+select {Transmitter ID regist confirm}.
+5) Select the {Transmitter ID monitor} and then select [OK] to display the transmitter ID.
+
+TPM(diag)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+11.Inspection Mode
+A: PROCEDURE
+• Reproduce the malfunction occurrence condition
+as much as possible.
+• Drive the vehicle at 40 km/h (25 MPH) or faster
+for approx. ten minutes.
+
+TPM(diag)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire Pressure Warning Light / Trouble Indicator Light Illumination Pattern
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+12.Tire Pressure Warning Light / Trouble Indicator Light Illumination
+Pattern
+A: INSPECTION
+(4)
+(3)
+
+(1)
+
+(3)
+(2)
+
+(2)
+
+(6)
+(5)
+
+(7)
+(10)
+(10)
+(9)
+
+(9)
+(8)
+
+(19)
+
+(13)
+
+(12)
+
+(11)
+(10)
+
+(16)
+
+(19)
+
+(15)
+
+(14)
+
+(17)
+
+(18)
+
+(19)
+TPM00071
+
+(1)
+
+Ignition switch
+
+(8)
+
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+OFF
+ON
+Start
+Tire inflation pressure
+Meet the specification
+Less than standard value (For the
+pressure warning level, refer to
+“CURRENT DATA”.) <Ref. to
+TPM(diag)-12, LIST, Read Current
+Data.>
+
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Tire inflation pressure warning
+light (pressure condition)
+Light OFF
+Light ON
+System status
+Normal
+Malfunction
+Tire inflation pressure warning
+light (system condition)
+
+TPM(diag)-16
+
+(15)
+
+Light OFF
+
+(16)
+(17)
+(18)
+(19)
+
+Blink
+1 second
+Blinks 25 times
+2 seconds
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire Pressure Warning Light / Trouble Indicator Light Illumination Pattern
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+1) When the tire pressure warning light does not illuminate in accordance with this illumination pattern, there
+must be an electrical malfunction.
+2) If the tire pressure warning light does not go off, check the TPMS & keyless entry control module/warning
+light circuit and the combination meter circuit. <Ref. to TPM(diag)-18, TIRE PRESSURE WARNING LIGHT
+DOES NOT COME OFF, Tire Pressure Warning Light / Trouble Indicator Light Illumination Pattern.>
+NOTE:
+If the problem is fixed while driving at approximately 40 km/h (25 MPH) after the tire pressure warning light
+blinks/lights, the warning light goes out and the tire pressure monitor system operates normally. (If there is
+a decrease in tire pressure, or a malfunction of the system, the malfunction history is displayed.)
+
+B: TIRE PRESSURE WARNING LIGHT DOES NOT COME ON
+DETECTING CONDITION:
+Defective combination meter
+TROUBLE SYMPTOM:
+When the ignition switch is turned to ON, the tire pressure warning light does not turn on (for approx. 2 seconds).
+1
+
+Step
+CHECK DIAGNOSTIC TROUBLE CODE
+(DTC).
+Connect the Subaru Select Monitor, and read
+the Diagnostic Trouble Code. <Ref. to
+TPM(diag)-10, Read Diagnostic Trouble Code
+(DTC).>
+
+Check
+Yes
+No
+Is diagnostics code (DTC) dis- Perform the diag- Replace the complayed?
+nosis according to bination meter.
+the DTC. <Ref. to <Ref. to IDI-22,
+TPM(diag)-21, List REMOVAL, Comof Diagnostic Trou- bination Meter.>
+ble Code (DTC).>
+
+TPM(diag)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire Pressure Warning Light / Trouble Indicator Light Illumination Pattern
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+C: TIRE PRESSURE WARNING LIGHT DOES NOT COME OFF
+DETECTING CONDITION:
+• Defective combination meter
+• Tires pressure drop
+• Transmitter ID not registered
+TROUBLE SYMPTOM:
+Tire pressure warning light remains illuminating after engine starts.
+1
+
+2
+
+3
+
+Step
+CHECK DTC.
+Connect the Subaru Select Monitor, and read
+the Diagnostic Trouble Code. <Ref. to
+TPM(diag)-10, Read Diagnostic Trouble Code
+(DTC).>
+
+Check
+Is a DTC displayed?
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+the DTC. <Ref. to
+TPM(diag)-21, List
+of Diagnostic Trouble Code (DTC).>
+CHECK TRANSMITTER (ID).
+Is the transmitter ID registered? Go to step 3.
+Register the transDisplay the transmitter ID of the tire pressure
+mitter ID. <Ref. to
+monitor system. <Ref. to TPM(diag)-14, Display
+TPM(diag)-13,
+Transmitter (ID).>
+Register Transmitter (ID).>
+CHECK TRANSMITTER DATA OUTPUT.
+Is the warning light output ON? Replace the TPMS Replace the com1) Select data display of the tire pressure mon& keyless entry
+bination meter.
+itoring.
+control module.
+<Ref. to IDI-22,
+2) Start the engine and check the tire pressure
+<Ref. to WT-9,
+REMOVAL, Comwarning light output.
+TPMS & KEYbination Meter.>
+LESS ENTRY
+CONTROL MODULE, REMOVAL,
+Tire Pressure
+Monitoring System.>
+
+TPM(diag)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire Pressure Warning Light / Trouble Indicator Light Illumination Pattern
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+D: TIRE PRESSURE WARNING LIGHT IS 25 TIMES BLINKING AND TURN ON
+DETECTING CONDITION:
+• Defective TPMS & keyless entry control module
+• Defective harness
+• Transmitter is faulty.
+TROUBLE SYMPTOM:
+Every time the engine starts, tire pressure warning light blinks 25 times and then illuminates.
+WIRING DIAGRAM:
+
+TO POWER SUPPLY CIRCUIT
+FB-11
+M/B FUSE NO. 8
+(B)
+
+FB-48
+F/B FUSE NO. 4
+(IG)
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+i10
+
+2
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+I/F
+
+TIRE
+INFLATION
+PRESSURE
+WARNING
+LIGHT
+
+COMBINATION
+METER
+DRIVE
+CIRCUIT
+
+MICRO COMPUTER
+
+i102
+
+i10
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+34
+
+I/F
+
+17
+
+i102
+R221
+1 2 3 4 5 6
+7 8 9 10 11 12
+
+5
+
+2
+
+4
+
+6
+
+R167
+
+R221
+TPMS & KEYLESS ENTRY CM
+
+TPM00091
+
+Step
+1
+
+CHECK DTC.
+Connect the Subaru Select Monitor, and read
+the Diagnostic Trouble Code. <Ref. to
+TPM(diag)-10, Read Diagnostic Trouble Code
+(DTC).>
+
+2
+
+CHECK HARNESS.
+1) Connect the Subaru Select Monitor to the
+terminal No. 2 of the TPMS & keyless entry control module connector (R221).
+Connector & terminal
+(R221) No. 2 (+) — Chassis ground (–):
+2) Turn the ignition switch to ON, and select
+“Oscilloscope” from the Main Menu of Subaru
+Select Monitor.
+3) Check the voltage displayed.
+
+Check
+Yes
+No
+Is diagnostics code (DTC) dis- Perform the diag- Go to step 2.
+played?
+nosis according to
+the DTC. <Ref. to
+TPM(diag)-21, List
+of Diagnostic Trouble Code (DTC).>
+Is the voltage 10 V or more?
+Go to step 3.
+Go to step 4.
+
+TPM(diag)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire Pressure Warning Light / Trouble Indicator Light Illumination Pattern
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+3
+
+Step
+Check
+CHECK HARNESS.
+Is the pattern the same output
+1) Check the output waveform displayed in the waveform as shown in the figoscilloscope of Subaru Select Monitor.
+ure?
+(1) 400±9 ms Duty 50%
+High: Battery voltage
+Low:1.5 V or less
+High
+
+Yes
+No
+Check the combi- Replace the TPMS
+nation meter. <Ref. & keyless entry
+to IDI-5, INSPEC- control module.
+TION, Combina<Ref. to WT-9,
+tion Meter
+REMOVAL, Tire
+System.>
+Pressure Monitoring System.>
+
+Low
+(1)
+TPM00044
+
+4
+
+CHECK HARNESS.
+Is the voltage 10 V or more?
+1) Disconnect the TPMS & keyless entry control module connector.
+2) Connect the Subaru Select Monitor to the
+terminal No. 2 of the TPMS & keyless entry control module connector (R221).
+Connector & terminal
+(R221) No. 2 (+) — Chassis ground (–):
+3) Turn the ignition switch to ON, and select
+“Oscilloscope” from the Main Menu of Subaru
+Select Monitor.
+4) Check the voltage displayed.
+
+TPM(diag)-20
+
+Replace the TPMS The harness
+& keyless entry
+between the comcontrol module.
+bination meter
+<Ref. to WT-9,
+connector and the
+REMOVAL, Tire
+TPMS & keyless
+Pressure Monitor- entry control moding System.>
+ule connector is
+shorted or open.
+Repair or replace
+the harness.
+

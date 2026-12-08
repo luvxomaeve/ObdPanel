@@ -1,0 +1,407 @@
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Accessory Power Supply Socket
+ENTERTAINMENT
+
+14.Front Accessory Power Supply Socket
+A: WIRING DIAGRAM
+Refer to “Front Accessory Power Supply Socket
+System” in the wiring diagram. <Ref. to WI-135,
+WIRING DIAGRAM, Front Accessory Power Supply Socket System.>
+
+B: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Remove the instrument panel lower cover. <Ref.
+to EI-52, INSTRUMENT PANEL LOWER, REMOVAL, Center Console.>
+3) Disconnect the harness connectors and remove
+the front accessory power supply socket.
+
+ET-00313
+
+C: INSTALLATION
+Install each part in the reverse order of removal.
+
+ET-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Accessory Power Supply Socket
+ENTERTAINMENT
+
+15.Rear Accessory Power Supply Socket
+A: WIRING DIAGRAM
+Refer to “Rear Accessory Power Supply Socket
+System” in the wiring diagram. <Ref. to WI-136,
+WIRING DIAGRAM, Rear Accessory Power Supply Socket System.>
+
+B: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+3) Disconnect the harness connector, and remove
+the claws (two) in accessory power supply socket.
+4) Pull the accessory power supply socket out to
+remove.
+
+ET-00377
+
+C: INSTALLATION
+Install each part in the reverse order of removal.
+
+ET-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AUX Input Terminal
+ENTERTAINMENT
+
+16.AUX Input Terminal
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install each part in the reverse order of removal.
+
+1) Disconnect the ground cable from battery.
+2) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+3) Disconnect the harness connector.
+4) Remove the four claws to remove the AUX input
+terminal by pushing it into the console box.
+• AUX type
+
+ET-00477
+
+• AUX and USB type
+
+ET-00476
+
+ET-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Microphone
+ENTERTAINMENT
+
+17.Microphone
+A: PROCEDURE
+Refer to “Spot Map Light” for removal and installation procedures of microphone. <Ref. to LI-36, Spot
+Map Light.>
+
+B: INSPECTION
+1) Check the connection status of the microphone.
+2) Replace the spot map light assembly if the microphone is found defective. <Ref. to LI-36, REMOVAL, Spot Map Light.>
+
+ET-26
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+COMMUNICATION SYSTEM
+
+COM
+1.
+2.
+3.
+4.
+
+Page
+General Description ...................................................................................2
+Horn System ..............................................................................................3
+Horn ...........................................................................................................4
+Horn Switch ................................................................................................5
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+COMMUNICATION SYSTEM
+
+1. General Description
+A: COMPONENT
+
+(4)
+(3)
+
+(1)
+(5)
+(2)
+
+COM00090
+
+(1)
+(2)
+
+Lo side horn
+Hi side horn
+
+(3)
+(4)
+
+Roll connector
+Horn switch (Driver’s airbag module ASSY)
+
+(5)
+
+Horn relay
+
+B: CAUTION
+• Before disassembling or reassembling parts, always disconnect the battery ground cable from battery.
+When replacing the audio, control module and other parts provided with memory functions, record the memory contents before disconnecting the battery ground cable. Otherwise, the memory is cleared.
+• Reassemble the parts in the reverse order of disassembly procedure unless otherwise indicated.
+• Connect the connectors securely during reassembly.
+• After reassembly, make sure that the functional parts operate normally.
+
+C: PREPARATION TOOL
+1. GENERAL TOOL
+TOOL NAME
+Circuit tester
+TORX® T30
+
+REMARKS
+Used for measuring resistance and voltage.
+Used for removal/installation of drivers airbag module
+
+COM-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Horn System
+COMMUNICATION SYSTEM
+
+2. Horn System
+A: WIRING DIAGRAM
+Refer to “Horn System” in the wiring diagram. <Ref. to WI-147, WIRING DIAGRAM, Horn System.>
+
+B: INSPECTION
+Symptoms
+
+Inspection steps
+1. Check the fuse.
+2. Check the horn relay.
+3. Check the role connector.
+4. Check the horn switch.
+5. Check the horn assembly.
+6. Check the harness.
+
+Horn does not sound
+
+1. HORN RELAY
+1) Connect terminal No. 4 to the battery positive terminal and the terminal No. 3 to the battery negative terminal, and check the resistance value between the horn relay terminals.
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+COM00001
+
+Continuity
+Yes
+No
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+
+2) Replace the horn relay if the inspection result is not within the standard value.
+
+C: NOTE
+For procedure of each component in the horn system, refer to the respective section.
+• Horn assembly: <Ref. to COM-4, Horn.>
+• Horn switch: <Ref. to COM-5, Horn Switch.>
+
+COM-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Horn
+COMMUNICATION SYSTEM
+
+3. Horn
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+3) Disconnect the harness connector.
+4) Remove the horn bracket mounting bolt to remove the horn assembly.
+
+(2)
+
+(1)
+
+COM00056
+
+(1) Low side horn
+(2) High side horn
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+Tightening torque:
+Lo side: 18 N·m (1.84 kgf-m, 13.3 ft-lb)
+Hi side: 13 N·m (1.33 kgf-m, 9.6 ft-lb)
+2) Adjust the fog light beam. <Ref. to LI-26, FOG
+LIGHT AIMING, ADJUSTMENT, Front Fog Light
+Assembly.>
+
+C: INSPECTION
+1) Remove the horn. <Ref. to COM-4, REMOVAL,
+Horn.>
+2) Check the horn sounds when applying the battery voltage to the horn assembly.
+
+COM00064
+
+3) If it does not operate normally, replace the horn
+assembly.
+
+COM-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Horn Switch
+COMMUNICATION SYSTEM
+
+4. Horn Switch
+A: REMOVAL
+WARNING:
+Always refer to “CAUTION” of “General Description” in “AIRBAG SYSTEM” before handling the airbag module. <Ref. to AB-5,
+CAUTION, General Description.>
+NOTE:
+Horn switch is a unit with the driver’s airbag module.
+1) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+2) Remove the driver’s airbag module. <Ref. to AB18, REMOVAL, Driver’s Airbag Module.>
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Driver’s airbag module: 10 N·m (1.02 kgf-m,
+7.4 ft-lb)
+
+C: INSPECTION
+1) Remove the horn switch. <Ref. to COM-5, REMOVAL, Horn Switch.>
+2) Check the resistance between horn switch terminal and airbag module bracket.
+
+(1)
+(2)
+COM00037
+
+(1) Horn switch terminal
+(2) Airbag module bracket
+Switch position
+The airbag module bracket being
+pushed
+The airbag module bracket being
+separated
+
+Terminal No.
+
+Horn switch terminal and airbag
+module bracket
+
+Standard
+Less than 1 Ω
+
+1 MΩ or more
+
+3) Replace the driver’s airbag module if the inspection result is not within the standard value.
+
+COM-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Horn Switch
+COMMUNICATION SYSTEM
+
+COM-6
+

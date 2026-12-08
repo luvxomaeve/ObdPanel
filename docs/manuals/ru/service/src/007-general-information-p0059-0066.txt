@@ -1,0 +1,579 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PRE-DELIVERY INSPECTION
+
+PI
+1.
+
+Page
+Pre-delivery Inspection ...............................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+1. Pre-delivery Inspection
+A: GENERAL DESCRIPTION
+The purposes of the pre-delivery inspection (PDI)
+are as follows.
+• Remove the additional parts used for ensuring
+the vehicle quality during transportation and restore
+the vehicle to its normal condition.
+• Check the vehicle before delivery is in normal
+condition.
+• Check that there are no scratches on the vehicle
+and that none of the vehicle protective parts are
+missing when shipping or in storage.
+• Make sure to provide a complete vehicle to customer.
+For above reasons, all SOA service centers must
+carry out the PDIs before delivery of vehicle.
+Furthermore, all SOA service centers and PDI centers must inspect the status of all vehicles and clarify the responsible party.
+
+PI-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+B: PRE-DELIVERY INSPECTION (PDI) PROCEDURE
+Perform the procedures indicated in the table below.
+Static Checks Just after Vehicle Receipt
+Step
+1. Appearance
+
+2. Tire
+3. Fuses
+4. Lock/unlock and open/close operation
+checks of doors.
+
+5. Child safety lock
+6. Rear gate lock/unlock and open/close
+operations
+
+7. Fuel filler lid opener lever
+8. Towing hook (eyebolt)
+9. Accessory
+
+10. Front hood lock release system
+11. Battery
+12. Brake fluid
+13. Engine oil
+14. Transmission gear oil
+15. AT front differential gear oil
+16. Rear differential gear oil
+17. Engine coolant
+18. Clutch fluid
+19. Window washer fluid
+20. Front hood latch
+21. Keyless entry system
+22. Security system (Alarm system)
+23. Seat
+
+Check point
+1. If the vehicle is covered with protective coating, visually check the vehicle body
+for damage and dents. If the protective coating has been removed, visually check
+the painted body surfaces in detail for damage or rust.
+2. Visually check the glass and light lenses for any damage, cracks or excessive
+gaps between body panels.
+3. Visually check the exterior parts for any damage.
+4. Check the instrument panel, console and trim for stains or dirt.
+1. Check the tires for damage, defective, and dents on wheels.
+2. Check the tire air pressure.
+If the vehicle is about to be delivered to customer, attach the room light fuse.
+1. Using the key, check the door can be locked or unlocked normally.
+2. Open and close all doors to check that there are no problems.
+3. Operate the power door lock switch to check that all doors and the rear gate
+lock and unlock normally.
+Check the child safety lock system operates normally.
+1. Open and close the rear gate to check that there are no problems.
+2. Check if the rear gate can be unlocked normally through the emergency hole.
+3. Operate the power door lock switch to check that all doors and the rear gate
+lock and unlock normally.
+Operate the fuel filler lid opener to check that the fuel filler lid unlocks normally.
+At factory shipment, the towing hook (eyebolt) is installed to the rear bumper.
+Remove the towing hook (eyebolt), store it in the holder.
+Check that the following accessories are equipped.
+• Owner’s manual
+• Warranty booklet
+• Maintenance note
+• Spare key
+• Key No. plate
+• Jack
+• Tool set
+• Spare tire
+• Towing hook (eyebolt)
+• Security ID plate
+Operate the front hood lock release lever to check that the front hood opens normally.
+Check the battery for any abnormal conditions such as rust or traces of battery
+fluid leaks.
+Check the brake fluid amount.
+Check the engine oil amount.
+Check that the transmission gear oil level is normal.
+Check for leakage of AT front differential gear oil.
+Check for leakage of gear oil from the rear differential.
+Check the engine coolant level.
+Check the clutch fluid amount.
+Check the window washer fluid amount.
+Check that the front hood is closed normally and locked securely.
+Check that the keyless entry system operates normally.
+Check that the security system (alarm system) operates normally.
+1. Check the seat surfaces for stains or dirt.
+2. Check the seat installation conditions and functionality.
+3. Check that the occupant detection system for passenger’s seat operates normally.
+
+PI-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+Step
+24. Seat belt
+25. TPMS (U.S. model)
+
+26. ECM protector
+
+Check point
+1. Check the seat belt installation conditions and functionality.
+2. Check the seat belt warning system operates normally.
+1. Turn the TPMS transmitter power supply to ON.
+2. If the display of TPMS warning light does not operate normally, perform the
+diagnosis by referring to TPMS (Diagnosis).
+For Canada model, check the ECM protector installation conditions.
+
+Checks with the Engine Running
+Step
+27. Delivery (test) mode connector
+28. Immobilizer system
+
+41. Wiper
+42. Power window operation check
+43. Sunroof
+44. Rear defogger system
+
+Check point
+Check that the delivery (test) mode connector is separated.
+1. Check that the engine starts with all keys that are equipped on vehicle.
+2. 60 seconds after turning ignition switch from ON to ACC or OFF, or immediately
+after removing the key, check that the security indicator light is blinking.
+Start the engine and check that the engine starts smoothly.
+Check that the exhaust noise is normal and no leaks are found.
+Check that all indicator lights and warning lights are operating correctly.
+Check that the heater & ventilation system operates normally.
+Check that the air conditioner operates normally.
+Check that the clock operates normally.
+Install the antenna.
+Check the radio and AUX operate normally.
+Check that the accessory power supply socket operates normally.
+Check that the lighting system operates normally.
+Check that the window washer system operates normally.
+1. Check all display functions for normal operation.
+2. Check that the navigation and AUX systems operate normally.
+Check that the wiper system operates normally.
+Check that the power window operates normally.
+Check that the sunroof operates normally.
+Check that the rear defogger system operates normally.
+
+45. Door mirror
+46. Parking brake
+
+Check that the remote control door mirror operates normally.
+Check the parking brake for normal operations.
+
+29. Starting condition
+30. Exhaust system
+31. Indicator and warning lights
+32. Heater & ventilation
+33. Air conditioner
+34. Clock
+35. Antenna
+36. Audio
+37. Accessory power supply socket
+38. Lighting system
+39. Window washer
+40. Navigation system
+
+Dynamic Test with the Vehicle Running
+Step
+47. Brake test
+48. Shift control
+49. Cruise control
+
+Check point
+Check the foot brake for normal operations.
+Check that the AT and MT shift normally.
+Check that the cruise control system operates normally.
+
+Checks after Dynamic Test
+Step
+50. ATF level
+51. Power steering fluid level
+52. Fluid leakage
+53. Water leakage
+54. Appearance 2
+
+Check point
+Check that the ATF level is correct.
+Check that the power steering fluid level is normal.
+Check for fluid/oil leaks.
+Spray the vehicle with water and check for water leaks.
+1. Remove the protective coat. (If attached)
+2. Check the body paints for damage and stain.
+3. Visually check the exterior parts for any damage and rust.
+
+PI-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+1. APPEARANCE
+
+2) Close the door of driver seat completely, and
+place the door lock knob (A) to the lock position.
+Then pull the inner remote (B) to ensure that doors
+will not open.
+For other doors, place the door lock knob (A) to lock
+position and then pull the inner remote (B) to ensure that doors will not open.
+
+1) If the vehicle is covered with protective coating,
+visually check the vehicle body for damage and
+dents.
+2) When there is no protective coating, check the
+body paints for damage or stains in detail and repair as necessary.
+3) Check the window glass, door glass, and lights
+for any cracks or damage and replace the parts as
+necessary.
+4) Check the exterior parts such as the grilles and
+door knobs for damage or loss of gloss, and replace the parts as necessary.
+5) Check the instrument panel, console and trim for
+stains or dirt.
+
+(A)
+
+L
+O
+C
+K
+
+(B)
+
+2. TIRE
+PI-00516
+
+• Check for damage on the outside surface of the
+tires.
+• Check and correct the tire size, spare tire and tire
+air pressure described on the tire air pressure label
+(driver’s side).
+
+(A) Door lock knob
+(B) Inner remote
+
+3) Press the driver’s power door lock switch to the
+lock side. Check that all doors (including the rear
+gate) lock.
+
+3. FUSE
+Fuses for the room light circuit on initially delivered
+vehicles are removed to prevent battery discharge.
+Attach the 20 A fuse (A) as shown in the figure.
+
+(A)
+PI-00673
+
+4) Press the driver’s power door lock switch to the
+unlock side. Check that all doors (including the rear
+gate) unlock.
+
+PI-00474
+
+4. DOOR LOCK/UNLOCK AND OPEN/
+CLOSE OPERATIONS
+1) Using the key, lock and unlock the door several
+times to check for normal operation. Open and
+close the door several times for smooth movement.
+
+PI-00674
+(B)
+(A)
+
+PI-00600
+
+(A) Unlock
+(B) Lock
+
+PI-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+6. REAR GATE LOCK/UNLOCK AND
+OPEN/CLOSE OPERATIONS
+
+5) Check that the passenger’ power door lock
+switch locks and unlocks normally in the same
+manner.
+
+1) Open and close the rear gate several times for
+smooth movement.
+2) Operate the rear gate emergency lever to check
+that the rear gate unlocks normally.
+(1) Remove the cover inside the rear gate.
+
+PI-00675
+
+5. CHILD SAFETY LOCK
+1) Set the child safety lock on both rear doors to the
+lock position.
+2) Close the rear doors completely.
+3) Check that the lock levers of the rear doors are in
+the unlock position. Then, pull inner remote of rear
+doors to ensure that doors will not open.
+4) Pull the outer handles of the rear doors to ensure
+that doors will open.
+
+PI-00478
+
+(2) Using a screwdriver, check that the rear
+gate locks normally.
+
+(C)
+
+F
+
+(A)
+E
+RE
+
+L
+
+(1)
+
+K
+OC
+
+(B)
+
+PI-00522
+
+(1) Lever
+PI-00477
+
+3) Press the driver’s power door lock switch to the
+lock side. Check that all doors (including the rear
+gate) lock.
+
+(A) Unlock
+(B) Lock
+(C) Child safety lock
+
+PI-00673
+
+PI-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+4) Press the driver’s power door lock switch to the
+unlock side. Check that all doors (including the rear
+gate) unlock.
+
+2) Store the towing hook (eyebolt) to the holder in
+the spare tire.
+
+(A)
+
+(B)
+(C)
+PI-00677
+PI-00674
+
+(A) Spare tire
+(B) Holder
+(C) Towing hook (eyebolt)
+
+5) Lock all the doors including rear gate. Press the
+rear gate unlock button to unlock the rear gate.
+Check that the buzzer sounds twice, and the hazard lights flash twice. Press the release button to
+open the rear gate.
+
+3) Install the supplied rear hook cover to rear
+bumper.
+
+PI-00503
+
+PI-00678
+
+7. FUEL FILLER LID OPENER LEVER
+Operate the fuel filler lid opener to check that the
+fuel filler lid can be unlocked normally. Check that
+the fuel filler cap is securely closed.
+
+8. TOWING HOOK (EYEBOLT)
+NOTE:
+At factory shipment, the towing hook (eyebolt) is installed to the rear bumper for securing the vehicle
+during transportation. Follow the procedure below
+to store the towing hook (eyebolt) to the holder in
+the spare tire.
+1) Remove the towing hook (eyebolt) from the rear
+bumper.
+
+(A)
+
+PI-00676
+
+(A) Towing hook (eyebolt)
+
+PI-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pre-delivery Inspection
+PRE-DELIVERY INSPECTION
+
+9. ACCESSORY
+
+Operate the lever (A) and check that the front hood
+is opened normally.
+
+Check that the following accessories are provided.
+• Owner’s manual
+• Warranty booklet
+• Maintenance note
+• Spare key
+• Key number plate
+• Jack
+• Tool set
+• Spare tire
+• Towing hook (Eye bolt)
+
+(A)
+
+(B)
+(C)
+
+(A)
+
+(D)
+PI-00529
+
+(A)
+(B)
+(C)
+(D)
+
+Jack
+Jack handle
+Spare tire
+Towing hook (Eye bolt)
+
+PI-00511
+
+11.BATTERY
+Check the battery terminals to make sure that no
+rust or corrosions due to fluid leaks. Check that the
+battery caps are securely tightened.
+
+• Security ID plate
+
+10.FRONT HOOD LOCK RELEASE SYSTEM
+
+(A)
+
+Operate the front hood release knob to check that
+the front hood will unlock properly.
+
+(B)
+
+(C)
+PI-00012
+
+(A) Cap
+(B) Upper level
+(C) Lower level
+
+PI-00512
+
+12.BRAKE FLUID
+CAUTION:
+If the brake fluid is spilt over exhaust pipe, wipe
+it off with cloth to avoid emitting smoke or
+causing a fire.
+Check the brake fluid amount. If the amount is insufficient, carry out a brake line test to identify
+brake fluid leaks and check the brake operation. After that, refill the brake fluid tank with the specified
+type of fluid.
+
+PI-8
+

@@ -1,0 +1,945 @@
+12FO_US.book
+
+203 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+CA:DTC P0463 FUEL LEVEL SENSOR “A” CIRCUIT HIGH
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-154, DTC P0463 FUEL LEVEL SENSOR “A” CIRCUIT
+HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is DTC P0462 or P0463 displayed on the Subaru Select
+Monitor?
+
+EN(H4DO)(diag)-203
+
+Yes
+No
+Check the combi- Even if DTC is
+nation meter. <Ref. detected, the cirto IDI-12, CHECK cuit has returned to
+FUEL LEVEL
+a normal condition
+SENSOR,
+at this time. ReproINSPECTION,
+duce the failure,
+Combination Meter and then perform
+System.>
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+
+12FO_US.book
+
+204 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+CB:DTC P0500 VEHICLE SPEED SENSOR “A”
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-156, DTC P0500 VEHICLE SPEED SENSOR “A”, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+CHECK DTC OF VDC.
+Check DTC of VDC.
+
+Check
+Is DTC of VDC displayed?
+
+EN(H4DO)(diag)-204
+
+Yes
+No
+Perform the diag- Repair the poor
+nosis according to contact of ECM
+DTC. <Ref. to
+connector.
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+205 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+CC:DTC P0506 IDLE AIR CONTROL SYSTEM RPM LOWER THAN EXPECTED
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-157, DTC P0506 IDLE AIR CONTROL SYSTEM RPM
+LOWER THAN EXPECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Hard to start the engine.
+• Engine does not start.
+• Improper idling
+• Engine stalls.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+3
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DO)(diag)86, List of Diagnostic Trouble Code
+(DTC).>
+CHECK AIR CLEANER ELEMENT.
+Is there excessive clogging on Replace the air
+Go to step 3.
+1) Turn the ignition switch to OFF.
+air cleaner element?
+cleaner element.
+2) Check the air cleaner element.
+<Ref. to
+IN(H4DO)-4, Air
+Cleaner Element.>
+CHECK ELECTRONIC THROTTLE CONAre foreign matter found inside Remove foreign
+Perform the diagTROL.
+electronic throttle control?
+matter from elec- nosis of DTC
+1) Remove the electronic throttle control. <Ref.
+tronic throttle con- P2101. <Ref. to
+to FU(H4DO)-17, REMOVAL, Throttle Body.>
+trol.
+EN(H4DO)(diag)2) Check the electronic throttle control.
+275, DTC P2101
+THROTTLE
+ACTUATOR CONTROL MOTOR
+CIRCUIT RANGE/
+PERFORMANCE,
+Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+EN(H4DO)(diag)-205
+
+12FO_US.book
+
+206 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+CD:DTC P0507 IDLE AIR CONTROL SYSTEM RPM HIGHER THAN EXPECTED
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-158, DTC P0507 IDLE AIR CONTROL SYSTEM RPM
+HIGHER THAN EXPECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Engine keeps running at higher speed than specified idle speed.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+3
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+CHECK AIR INTAKE SYSTEM.
+Is there any fault in air intake
+1) Start and idle the engine.
+system?
+2) Check the following items.
+• Loose installation of intake manifold and
+throttle body
+• Cracks of intake manifold gasket and throttle
+body gasket
+• Disconnection of vacuum hoses
+CHECK ELECTRONIC THROTTLE CONAre foreign matter found inside
+TROL.
+electronic throttle control?
+1) Turn the ignition switch to OFF.
+2) Remove the electronic throttle control. <Ref.
+to FU(H4DO)-17, REMOVAL, Throttle Body.>
+3) Check the electronic throttle control.
+
+EN(H4DO)(diag)-206
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DO)(diag)86, List of Diagnostic Trouble Code
+(DTC).>
+Repair air suction Go to step 3.
+and leaks.
+
+Remove foreign
+matter from electronic throttle control.
+
+Perform the diagnosis of DTC
+P2101. <Ref. to
+EN(H4DO)(diag)275, DTC P2101
+THROTTLE
+ACTUATOR CONTROL MOTOR
+CIRCUIT RANGE/
+PERFORMANCE,
+Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+12FO_US.book
+
+207 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+CE:DTC P050A COLD START IDLE AIR CONTROL SYSTEM PERFORMANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-159, DTC P050A COLD START IDLE AIR CONTROL
+SYSTEM PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine keeps running at higher speed than specified idle speed.
+• Engine keeps running at a lower speed than the specified idle speed.
+• Engine stalls.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+B220
+
+13
+
+B134
+
+B21
+
+51
+
+12
+52
+
+11
+53
+
+54
+
+48
+
+10
+
+ECM
+
+E17
+
+1
+
+2
+
+E6
+
+1
+
+E16
+
+2
+
+1
+
+2
+
+E5
+
+1
+
+2
+
+E2
+
+E
+FUEL INJECTOR
+No. 1
+
+FUEL INJECTOR
+No. 2
+
+FUEL INJECTOR
+No. 4
+
+FUEL INJECTOR
+No. 3
+
+B21
+
+B220
+B134
+E5
+
+E16
+
+E6
+
+E17
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08819
+
+EN(H4DO)(diag)-207
+
+12FO_US.book
+
+208 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+BATTERY
+SBF-7
+
+ELECTRONIC THROTTLE
+B220
+CONTROL RELAY
+29
+31
+32
+30
+
+38
+
+37
+
+4
+
+3
+
+B220 FUSE
+(RELAY BLOCK)
+
+B7
+
+B17
+
+B220 MAIN RELAY
+
+ECM
+
+E
+
+D: B137
+C4
+
+A18
+
+C: B136
+
+A28
+
+B: B135
+A19
+A1
+A2
+A29
+
+D1
+A3
+A6
+D3
+A4
+
+A: B134
+
+*
+*
+B122
+
+25
+
+24
+
+28
+39
+38
+6
+
+34
+35
+36
+37
+40
+
+B21
+E2
+
+E
+
+E
+
+6
+
+4
+
+5
+1
+2
+3
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+E57
+
+E
+
+ELECTRONIC THROTTLE
+CONTROL
+
+A: B134
+
+B: B135
+B21
+
+B220
+
+E57
+1 2 3 4 5 6
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+C: B136
+
+B122
+1 2 3 4
+5 6 7 8
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+D: B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08826
+
+1
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+2
+
+CHECK ENGINE OIL.
+
+Is there a proper amount of
+engine oil?
+
+3
+
+CHECK EXHAUST SYSTEM.
+
+Are there holes or loose bolts
+on exhaust system?
+
+EN(H4DO)(diag)-208
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DO)(diag)86, List of Diagnostic Trouble Code
+(DTC).>
+Go to step 3.
+Replace engine oil.
+<Ref. to
+LU(H4DO)-11,
+REPLACEMENT,
+Engine Oil.>
+Repair the exhaust Go to step 4.
+system.
+
+12FO_US.book
+
+209 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+4
+
+5
+
+6
+
+7
+
+Step
+CHECK AIR INTAKE SYSTEM.
+
+Check
+Yes
+Are there holes, loose bolts or Repair the air
+disconnection of hose on air
+intake system.
+intake system?
+CHECK FUEL PRESSURE.
+Is the measured value 340 — Go to step 6.
+400 kPa (3.5 — 4.1 kg/cm2,
+WARNING:
+Place “NO OPEN FLAMES” signs near the 49 — 58 psi)?
+working area.
+CAUTION:
+Be careful not to spill fuel.
+Measure the fuel pressure. <Ref. to
+ME(H4DO)-30, INSPECTION, Fuel Pressure.>
+CAUTION:
+Release fuel pressure before removing the
+fuel pressure gauge.
+CHECK ENGINE COOLANT TEMPERATURE Is the value of «Coolant Temp.» Go to step 7.
+SENSOR.
+75°C (167°F) or more?
+1) Start the engine and warm up completely.
+2) Read the value of «Coolant Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK MASS AIR FLOW AND INTAKE AIR Is the value of «Mass Air Flow» Go to step 8.
+TEMPERATURE SENSOR.
+2.0 — 5.0 g/s (0.26 — 0.66 lb/m)?
+1) Start the engine and warm up engine until
+coolant temperature is higher than 75°C
+(167°F).
+2) For AT models, set the select lever to “P”
+range or “N” range, and for MT models, place
+the shift lever in the neutral position.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Read the value of «Mass Air Flow» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+EN(H4DO)(diag)-209
+
+No
+Go to step 5.
+
+Repair the following item.
+Fuel pressure is
+too high:
+• Clogged fuel line
+or bent hose
+Fuel pressure is
+too low:
+• Improper fuel
+pump discharge
+• Clogged fuel line
+Replace the
+engine coolant
+temperature sensor. <Ref. to
+FU(H4DO)-46,
+Engine Coolant
+Temperature Sensor.>
+
+Replace the mass
+air flow and intake
+air temperature
+sensor. <Ref. to
+FU(H4DO)-70,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+12FO_US.book
+
+210 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+8
+
+9
+
+10
+
+Step
+Check
+Yes
+CHECK MASS AIR FLOW AND INTAKE AIR Subtract ambient temperature Go to step 9.
+TEMPERATURE SENSOR.
+from «Intake Air Temp.». Is the
+1) Start the engine and warm up engine until obtained value –10 — 50°C
+coolant temperature is higher than 75°C
+(–18 — 90°F)?
+(167°F).
+2) For AT models, set the select lever to “P”
+range or “N” range, and for MT models, place
+the shift lever in the neutral position.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Open the front hood.
+6) Measure the ambient temperature.
+7) Read the value of «Intake Air Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK OUTPUT SIGNAL OF ECM.
+Is the voltage 10 V or more?
+Go to step 14.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between ECM and
+chassis ground on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 (+) — Chassis ground (–
+):
+#2 (B134) No. 11 (+) — Chassis ground (–
+):
+#3 (B134) No. 12 (+) — Chassis ground (–
+):
+#4 (B134) No. 13 (+) — Chassis ground (–
+):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 11.
+FUEL INJECTOR CONNECTOR.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from fuel injector
+on faulty cylinders.
+3) Measure the resistance between fuel injector connector and engine ground on faulty cylinders.
+Connector & terminal
+#1 (E5) No. 1 — Engine ground:
+#2 (E16) No. 1 — Engine ground:
+#3 (E6) No. 1 — Engine ground:
+#4 (E17) No. 1 — Engine ground:
+
+EN(H4DO)(diag)-210
+
+No
+Check the mass air
+flow and intake air
+temperature sensor. <Ref. to
+FU(H4DO)-70,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+Go to step 10.
+
+Repair the short
+circuit to ground in
+harness between
+ECM and fuel
+injector connector.
+

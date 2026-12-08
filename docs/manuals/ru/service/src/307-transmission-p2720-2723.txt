@@ -1,0 +1,300 @@
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Mounting System
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+4. Transmission Mounting System
+
+7) Remove the front crossmember and the rear
+crossmember.
+
+A: REMOVAL
+1. PITCHING STOPPER
+1) Disconnect the ground cable from battery.
+2) Remove the air intake boot. <Ref. to IN(H4DO)13, REMOVAL, Air Intake Boot.>
+3) Remove the pitching stopper.
+MT-01851
+
+8) Remove the transmission cushion rubber.
+
+B: INSTALLATION
+1. PITCHING STOPPER
+1) Install the pitching stopper.
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 58 N·m (5.9 kgf-m, 42.8 ft-lb)
+
+MT-02354
+
+2. CROSSMEMBER AND CUSHION RUBBER
+1) Disconnect the ground cable from battery.
+2) Lift up the vehicle.
+3) Remove the front and center exhaust pipes.
+<Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust
+Pipe.> <Ref. to EX(H4DO)-12, REMOVAL, Center
+Exhaust Pipe.>
+4) Remove the rear exhaust pipe and muffler.
+<Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust
+Pipe.> <Ref. to EX(H4DO)-16, REMOVAL, Muffler.>
+5) Remove the heat shield cover.
+
+T1
+T2
+MT-02368
+
+2) Install the air intake boot. <Ref. to IN(H4DO)-13,
+INSTALLATION, Air Intake Boot.>
+3) Connect the battery ground terminal.
+
+MT-01660
+
+6) Set the transmission jack under transmission.
+CAUTION:
+Always support the transmission case with a
+transmission jack.
+
+5MT-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Mounting System
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+C: INSPECTION
+
+2. CROSSMEMBER AND CUSHION RUBBER
+1) Install the transmission cushion rubber to the
+transmission, and tighten the bolt (A).
+2) Install the transmission cushion rubber to the
+center crossmember, and tighten the nut (B).
+Tightening torque:
+Bolt (A)
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+Nut (B)
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+
+Perform the following inspection procedures and
+repair or replace faulty parts.
+
+1. PITCHING STOPPER
+Check the pitching stopper for bends or damage.
+Check that the rubber is not stiff, cracked or otherwise damaged.
+
+2. CROSSMEMBER AND CUSHION RUBBER
+Check the crossmember for bends or damage.
+Check that the cushion rubber is not stiff, cracked
+or otherwise damaged.
+
+(A)
+(A)
+
+(B)
+
+MT-01676
+
+3) Install the front crossmember and rear crossmember.
+Tightening torque:
+T1: 70 N·m (7.1 kgf-m, 51.6 ft-lb)
+T2: 140 N·m (14.3 kgf-m, 103.3 ft-lb)
+T1
+T1
+
+T2
+
+T2
+
+MT-01672
+
+4) Remove the transmission jack.
+5) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+6) Install the front and center exhaust pipe. <Ref. to
+EX(H4DO)-8, INSTALLATION, Front Exhaust
+Pipe.> <Ref. to EX(H4DO)-12, INSTALLATION,
+Center Exhaust Pipe.>
+7) Install the rear exhaust pipe and muffler. <Ref. to
+EX(H4DO)-14, INSTALLATION, Rear Exhaust
+Pipe.> <Ref. to EX(H4DO)-17, INSTALLATION,
+Muffler.>
+8) Lower the vehicle.
+9) Connect the battery ground terminal.
+
+5MT-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Seal
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+5. Oil Seal
+
+8) Using the ST, remove the oil seal.
+ST 398527700
+PULLER ASSY
+
+A: INSPECTION
+Check for transmission gear oil leaks at oil seal area. If there is oil leakage, replace the oil seal with
+the new part and check the propeller shaft.
+
+ST
+
+(A)
+
+B: REPLACEMENT
+1) Lift up the vehicle.
+2) Clean the transmission exterior.
+3) Using the TORX® bit T70, remove the drain
+plug, and drain the transmission gear oil completely.
+4) Tighten the drain plug using TORX® bit T70.
+NOTE:
+Use a new gasket.
+
+MT-00098
+
+(A) Oil seal
+
+9) Using the ST, install the oil seal.
+
+Tightening torque:
+44 N·m (4.5 kgf-m, 32.5 ft-lb) (Aluminum gasket
+silver)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Copper gasket
+brown)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Metal gasket
+black)
+
+NOTE:
+• When grease is not applied to the oil seal lips,
+apply the transmission gear oil to the oil seal lips.
+• Use a new oil seal.
+ST 498057300
+INSTALLER
+ST
+
+MT-01299
+
+MT-01548
+
+5) Remove the rear exhaust pipe and muffler.
+<Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust
+Pipe.> <Ref. to EX(H4DO)-16, REMOVAL, Muffler.>
+6) Remove the heat shield cover.
+
+10) Install the propeller shaft. <Ref. to DS-11, INSTALLATION, Propeller Shaft.>
+11) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+12) Install the rear exhaust pipe and muffler. <Ref.
+to EX(H4DO)-14, INSTALLATION, Rear Exhaust
+Pipe.> <Ref. to EX(H4DO)-17, INSTALLATION,
+Muffler.>
+13) Lower the vehicle.
+14) Pour in transmission gear oil and check the oil
+level. <Ref. to 5MT-22, Transmission Gear Oil.>
+
+MT-01660
+
+7) Remove the propeller shaft. <Ref. to DS-10, REMOVAL, Propeller Shaft.>
+
+5MT-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Differential Side Retainer Oil Seal
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+6. Differential Side Retainer Oil
+Seal
+A: INSPECTION
+Check for transmission gear oil leaks at differential
+side retainer oil seal area. If there is oil leakage, replace the oil seal with the new part and check the
+drive shaft.
+
+B: REPLACEMENT
+1) Lift up the vehicle.
+2) Using the TORX® bit T70, remove the drain
+plug, and drain the transmission gear oil completely.
+
+6) Remove the differential side retainer oil seal.
+NOTE:
+• Be sure to replace the differential side retainer oil
+seal whenever the front drive shaft is removed from
+the transmission.
+• Use the ST 398527700 PULLER ASSY to remove the oil seal. If removing the oil seal with a flat
+tip screwdriver, be careful not to scratch the differential side retainer.
+7) Using the ST, install the differential side retainer
+oil seal by lightly tapping with a plastic hammer.
+CAUTION:
+Apply transmission gear oil to the oil seal lips,
+and install the oil seal while being careful not to
+deform the lip.
+ST 18675AA000 DIFFERENTIAL SIDE OIL
+SEAL INSTALLER
+ST
+
+MT-01548
+
+3) Tighten the drain plug using TORX® bit T70.
+NOTE:
+Use a new gasket.
+
+MT-00103
+
+Tightening torque:
+44 N·m (4.5 kgf-m, 32.5 ft-lb) (Aluminum gasket
+silver)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Copper gasket
+brown)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Metal gasket
+black)
+
+8) Install the front drive shaft. <Ref. to DS-26, INSTALLATION, Front Drive Shaft.>
+ST 28399SA010 OIL SEAL PROTECTOR
+9) Install the front and center exhaust pipe. <Ref. to
+EX(H4DO)-8, INSTALLATION, Front Exhaust
+Pipe.> <Ref. to EX(H4DO)-12, INSTALLATION,
+Center Exhaust Pipe.>
+10) Lower the vehicle.
+11) Add the transmission gear oil through the oil
+level gauge hole. <Ref. to 5MT-22, REPLACEMENT, Transmission Gear Oil.>
+
+MT-01548
+
+4) Remove the front and center exhaust pipes.
+<Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust
+Pipe.> <Ref. to EX(H4DO)-12, REMOVAL, Center
+Exhaust Pipe.>
+5) Separate the front drive shaft from the transmission. <Ref. to DS-26, REMOVAL, Front Drive
+Shaft.>
+
+5MT-33
+

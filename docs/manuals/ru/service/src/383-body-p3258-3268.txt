@@ -1,0 +1,632 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+4. AIR CONDITIONING UNIT
+• Non-turbo model
+
+T1
+
+(5)
+T1
+
+T2
+
+(5)
+(3)
+
+(5)
+
+(7)
+
+T2
+(4)
+(1)
+(5)
+
+(2)
+
+(5)
+
+(6)
+
+(5)
+
+T1
+T1
+
+AC-02568
+
+(1)
+(2)
+(3)
+(4)
+
+Condenser
+Hose (high-pressure)
+Hose (low-pressure)
+Compressor
+
+(5)
+(6)
+(7)
+
+O-ring
+Clamp
+Pipe
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.76, 5.5)
+T2: 10 (1.02, 7.4)
+
+AC-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+• Turbo model
+T1
+
+(5)
+T1
+
+T2
+
+(5)
+(5)
+(3)
+(7)
+
+(4)
+
+T2
+
+(1)
+
+(5)
+(2)
+
+(5)
+
+(6)
+
+(5)
+
+T1
+T1
+
+AC-02038
+
+(1)
+(2)
+(3)
+(4)
+
+Condenser
+Hose (high-pressure)
+Hose (low-pressure)
+Compressor
+
+(5)
+(6)
+(7)
+
+O-ring
+Clamp
+Pipe
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.76, 5.5)
+T2: 10 (1.02, 7.4)
+
+AC-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+5. COMPRESSOR
+• Non-turbo model
+T1
+
+(3)
+(2)
+(1)
+
+T1
+
+T2
+T2
+
+3
+
+T2
+
+4
+(4)
+
+5
+
+(5)
+
+1
+T2
+
+2
+T2
+AC-02471
+
+(1) Generator
+(4) V-belt (6 PK)
+(2) Generator bracket
+(5) Compressor bracket
+(3) Compressor
+* Tighten the compressor bracket in the numerical order as shown in the figure.
+
+AC-12
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 25 (2.55, 18.4)
+T2: 36 (3.67, 26.6)
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+• Turbo model
+T2
+(1)
+T2
+
+(2)
+T2
+
+T1
+T2
+
+(3)
+
+(4)
+T1
+AC-01828
+
+(1)
+(2)
+
+Compressor bracket
+Compressor
+
+(3)
+(4)
+
+V-belt (4 PK)
+Compressor bracket
+
+AC-13
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 26.5 (2.70, 19.5)
+T2: 36 (3.67, 26.6)
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+6. HEATER DUCT
+(1)
+(3)
+
+(2)
+
+(5)
+
+(6)
+(4)
+
+(9)
+
+(7)
+
+(8)
+AC-01969
+
+(1)
+(2)
+(3)
+
+Front defroster nozzle
+Side defroster duct
+Side vent duct (LH)
+
+(4)
+(5)
+(6)
+
+Side vent duct (RH)
+Center vent duct
+Center vent duct front
+
+AC-14
+
+(7)
+(8)
+(9)
+
+Rear heater duct (LH)
+Rear heater duct (RH)
+Rear heater duct center
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+C: CAUTION
+
+3. REFRIGERANT
+
+• Before disassembling or reassembling parts, always disconnect the battery ground cable from battery. When replacing the audio, control module and
+other parts provided with memory functions, record
+the memory contents before disconnecting the battery ground cable. Otherwise, the memory is
+cleared.
+• Reassemble the parts in the reverse order of disassembly procedure unless otherwise indicated.
+• Adjust parts to the given specifications.
+• Connect the connectors securely during reassembly.
+• After reassembly, make sure that the functional
+parts operate normally.
+
+• CFC-12 refrigerant cannot be used in a HFC134a A/C system. HFC-134a refrigerant, also cannot be used in a CFC-12 A/C system.
+• If an incorrect or no refrigerant is used, it will result in poor lubrication and the compressor itself
+may be damaged.
+
+1. HFC-134A A/C SYSTEM
+• The cooling system components for the HFC134a system such as the refrigerant and compressor oil are different from the conventional CFC-12
+system components and they are incompatible with
+each other.
+• Vehicles with the HFC-134a system can be identified by the label (A) attached to the vehicle.
+Before maintenance, check which A/C system is installed to the vehicle.
+
+(A)
+
+4. HANDLING OF REFRIGERANT
+• The refrigerant boils at approx. –30°C (–22°F).
+When handling it, be sure to wear protective goggles and protective gloves. Direct contact of the refrigerant with skin may cause frostbite.
+If the refrigerant gets into your eye, avoid rubbing
+your eyes with your hands. Wash your eye with
+plenty of water, and receive medical treatment from
+an eye doctor.
+• Do not heat a service can. If a service can is directly heated, or put into boiling water, the inside
+pressure will become extremely high. This may
+cause the can to explode. If a service can must be
+warmed up, use warm water of 40°C (104°F) or
+less.
+• Do not drop or impact a service can. (Observe
+the precautions and operation procedure described
+on the refrigerant can.)
+• When the engine is running, do not open the
+high-pressure valve of the manifold gauge. The
+high-pressure gas will back-flow resulting in an explosion of the can.
+• Provide good ventilation and do not work in a
+closed area.
+
+AC-01884
+
+2. COMPRESSOR OIL
+• HFC-134a compressor oil has no compatibility
+with that of CFC-12 system.
+• Use only the manufacturer-authorized compressor oil for the HFC-134a system; only use DH-PR
+(ZXL200PG).
+• Do not mix multiple compressor oils.
+If CFC-12 compressor oil is used in the HFC-134a
+A/C system, the compressor may become stuck
+due to poor lubrication, or the refrigerant may leak
+due to swelling of rubber parts.
+On the other hand, if HFC-134a compressor oil is
+used in a CFC-12 A/C system, the durability of the
+A/C system will be lowered.
+• HFC-134a compressor oil is very hygroscopic.
+When replacing or installing/removing A/C parts,
+immediately isolate the oil from atmosphere using a
+plug or tape. In order to avoid moisture, store the oil
+in a container with its cap tightly closed.
+
+AC-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+• In order to prevent global warming, avoid releasing HFC-134a into the atmosphere. Using a refrigerant recovery system, discharge and recycle the
+gas.
+
+(A)
+
+(C)
+
+(B)
+
+(D)
+
+5. O-RING CONNECTIONS
+• Always use a new O-ring.
+• In order to keep the O-rings free of lint which will
+cause a refrigerant gas leak, perform work without
+using gloves or waste cloths.
+• Before installation, apply compressor oil to Orings to avoid sticking.
+• Use a torque wrench to tighten the O-ring fittings.
+Over-tightening will result in damage of the O-ring
+and deformation of the pipe end.
+• If the work is interrupted before completing pipe
+connections, recap the pipes, components and fittings with a plug or tape to prevent foreign matter
+from entering.
+
+(F)
+(E)
+
+(A)
+
+AC-00008
+AC-00007
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+Goggles
+Gloves
+Avoid open flame
+No direct heat on container
+Do not discharge
+Loosen
+
+(A) Seal
+
+• Visually check the surfaces and mating surfaces
+of O-rings, threads and connecting points. If a failure is found, replace the applicable parts.
+• Install the O-rings straight against the pipe
+groove.
+(A)
+(B)
+(D)
+(C)
+
+(C)
+AC-00009
+
+(A)
+(B)
+(C)
+(D)
+
+AC-16
+
+O-ring
+OK
+NG
+Groove
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+• Use compressor oil specified in the service manual to lubricate the O-rings.
+Apply oil to the top and sides of O-rings before installation.
+Apply compressor oil to the pipe grooves.
+
+AC-00010
+
+• After tightening, use a clean cloth to remove excess compressor oil from the connections and any
+oil which may have run on the vehicle body or other
+parts.
+• If any leakage is suspected after tightening, do
+not tighten the connections further, but disconnect
+the connections, remove the O-rings, and check
+the O-rings, threads, and connections.
+
+AC-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+D: PREPARATION TOOL
+CAUTION:
+When working on vehicles with a HFC-134a system, only use HFC-134a specified tools and parts. Do
+not mix CFC-12 tools and parts. If HFC-134a and CFC-12 refrigerant or compressor oil is mixed, it will
+result in poor lubrication and the compressor itself may be damaged.
+In order to prevent the mixture of HFC-134a and CFC-12 parts and liquid, the type of tool and screw,
+and the replacement valves used are different. The gas leak detectors for the HFC-134a and CFC-12
+systems must also not be interchanged.
+HFC-134a
+Millimeter size
+Quick joint type
+
+Tool & screw type
+Valve type
+Illustration
+
+CFC-12
+Inch size
+Screw-in type
+Tools and Equipment
+
+Wrench
+Various WRENCHES will be required to service any A/C system. 7 —
+40 N·m (0.7 to 4.1 kgf-m, 5 to 30 ft-lb) torque wrench and various crowfoot wrenches will be needed. Open end or flare nut wrenches will be
+needed to affix the pipe and hose fittings.
+
+AC-00213
+
+Applicator bottle
+A small APPLICATOR BOTTLE is recommended to apply compressor
+oil to the various parts. It can be available at a hardware store.
+
+AC-00012
+
+Manifold gauge set
+A MANIFOLD GAUGE SET (with hoses) is available at either a refrigerant supplier or an automotive equipment supplier.
+
+AC-00013
+
+AC-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+Illustration
+
+Tools and Equipment
+Refrigerant recovery system
+A REFRIGERANT RECOVERY SYSTEM is used for the recovery and
+recycling of A/C system refrigerant after contaminants and moisture
+have been removed from the refrigerant.
+
+AC-00014
+
+Syringe
+A graduated plastic SYRINGE will be needed to add oil into the system
+again. A syringe can be available at a pharmacy or drug store.
+
+AC-00015
+
+Vacuum pump
+A VACUUM PUMP is necessary (for a good working condition), and
+may be available at either a refrigerant supplier or an automotive
+equipment supplier.
+
+AC-00016
+
+Can tap
+A CAN TAP for the 397 g (14 oz) can is available at an automotive
+equipment supplier.
+
+AC-00017
+
+Thermometer
+A Pocket THERMOMETER is available at either a industrial hardware
+store or a refrigerant supplier.
+
+AC-00018
+
+AC-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+Illustration
+
+Tools and Equipment
+Electronic leak detector
+An ELECTRONIC LEAK DETECTOR can be available at either a specialty tool supplier or an A/C equipment supplier.
+
+AC-00019
+
+Weight scale
+A WEIGHT SCALE such as an electronic charging scale or a bathroom scale with digital display will be needed, if a 13.6 kg (30 lb) refrigerant container is used.
+
+AC-00020
+
+AC-20
+

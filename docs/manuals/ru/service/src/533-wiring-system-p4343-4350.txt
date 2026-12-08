@@ -1,0 +1,1424 @@
+12FO_US.book
+
+203 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Bulkhead Wiring Harness (In Compartment)
+WIRING SYSTEM
+
+58.Bulkhead Wiring Harness (In Compartment)
+A: LOCATION
+No.
+B27
+B31
+B32
+B36
+B38
+B40
+B41
+B52
+B53
+B54
+B55
+B57
+B65
+B68
+B70
+B71
+B72
+B75
+B76
+B77
+B83
+B87
+B88
+B89
+B90
+B97
+B99
+B101
+B106
+B107
+B117
+B122
+B123
+B124
+B134
+B135
+B136
+B137
+B138
+B150
+
+Connector
+Pole
+Color
+4
+6
+8
+28
+28
+16
+Black
+2
+24
+20
+35
+35
+4
+4
+Black
+14
+18
+17
+6
+2
+Green
+2
+Green
+6
+Black
+6
+8
+2
+2
+Brown
+3
+2
+Black
+16
+24
+24
+8
+Black
+2
+2
+Blue
+10
+Gray
+8
+2
+Black
+2
+Black
+34
+35
+35
+31
+6
+8
+24
+
+Area
+B-3
+B-1
+C-2
+B-4
+B-2
+C-3
+B-2
+B-2
+C-3
+C-3
+C-3
+B-3
+C-2
+C-2
+C-2
+C-2
+C-2
+B-4
+B-4
+C-3
+C-4
+C-4
+B-4
+B-3
+B-3
+B-5
+B-5
+C-5
+C-1
+C-1
+C-2
+C-2
+C-4
+C-4
+C-1
+C-1
+C-4
+C-4
+C-4
+C-4
+C-4
+C-4
+C-2
+
+No.
+AB1
+i1
+i3
+
+Connecting to
+Description
+Blower Resistor (manual A/C)
+Airbag wiring harness
+Turn signal and hazard unit
+Instrument panel wiring harness
+Data link connector
+Power window circuit breaker
+Fuse & relay box (F/B)
+Joint connector
+TCM
+Power transistor (auto A/C)
+Stop light and brake switch
+Roll connector
+Combination switch
+Ignition switch
+
+B76
+B75
+
+R50
+R1
+R3
+D11
+
+B124
+B123
+
+Delivery (test) mode connector
+Mode door actuator (auto A/C)
+Joint connector (non-turbo model)
+Joint connector (turbo model)
+Blower motor
+Evaporator sensor (auto A/C)
+Evaporator sensor (manual A/C)
+Blower diode
+Roof cord
+Rear wiring harness
+Front door cord LH
+Clutch start switch
+Clutch switch
+AT select lever
+Joint connector
+Key lock
+
+ECM
+
+Joint connector (non-turbo model)
+Joint connector (turbo model)
+Auto headlight beam leveler CM
+
+WI-203
+
+12FO_US.book
+
+204 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Bulkhead Wiring Harness (In Compartment)
+WIRING SYSTEM
+
+No.
+
+Connector
+Pole
+Color
+
+Area
+
+B152
+B158
+B159
+B162
+B163
+B177
+B180
+B181
+B182
+
+10
+8
+9
+2
+6
+2
+24
+2
+2
+
+B-2
+B-2
+B-2
+B-2
+C-4
+B-5
+B-2
+B-2
+C-2
+
+Gray
+Brown
+Black
+
+B220
+
+40
+
+Black
+
+B224
+
+2
+
+B225
+
+40
+
+Black
+
+C-2
+
+B230
+B231
+
+4
+4
+
+Black
+Black
+
+D-4
+C-2
+
+B235
+
+6
+
+B239
+
+6
+
+B279
+B280
+B281
+B315
+B318
+B350
+B358
+B363
+B364
+B367
+B386
+B415
+
+30
+26
+28
+6
+4
+4
+2
+2
+2
+8
+4
+2
+
+Connecting to
+Description
+
+No.
+
+Fuse & relay box (F/B)
+
+Intake door actuator
+Wiper deicer
+Remote engine start CM
+B182
+B181
+
+Fuse (relay block)
+A/F, oxygen sensor relay
+Fuel pump relay
+IG relay (non-turbo model)
+Main relay
+Electronic throttle control relay
+Key illumination
+Fuse (relay block)
+Starter relay
+Front fog light relay
+Power window relay
+Wiper deicer relay
+Tail & Illumination relay
+Seat heater relay
+Yaw rate & G sensor
+Steering angle sensor
+Air mix door actuator LH (with left/right independent air conditioner) (auto A/C)
+Air mix door actuator (without left/right independent air conditioner) (auto A/C)
+Air mix door actuator RH (with left/right independent air conditioner) (auto A/C)
+
+B-4
+
+C-2
+
+B-3
+
+Black
+
+Dark gray
+Black
+
+Green
+Green
+
+Black
+
+B-3
+
+B-3
+B-3
+B-3
+C-3
+B-1
+C-2
+C-4
+B-1
+B-1
+C-2
+B-4
+B-2
+
+Short connector
+
+Body integrated unit
+Accelerator pedal position sensor
+VDC OFF switch
+Key warning switch & key lock solenoid
+AT select lever illumination
+B364
+B363
+
+Test mode sub connector
+Impact sensor
+Blower motor relay
+Immobilizer antenna
+
+WI-204
+
+12FO_US.book
+
+205 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Bulkhead Wiring Harness (In Compartment)
+WIRING SYSTEM
+Connector
+Pole
+Color
+5
+Pink
+5
+Brown
+5
+Yellow
+5
+Blue
+5
+Gray
+5
+Green
+5
+Orange
+5
+5
+Black
+5
+Red
+Light
+B444
+5
+green
+B445
+5
+Violet
+: White or natural color
+No.
+B434
+B435
+B436
+B437
+B438
+B439
+B440
+B441
+B442
+B443
+
+No.
+AB1
+AB2
+AB6
+AB9
+
+Connector
+Pole
+Color
+6
+Yellow
+4
+Yellow
+30
+Yellow
+4
+Yellow
+
+Area
+D-1
+D-1
+D-1
+D-1
+D-1
+D-1
+D-1
+D-1
+D-2
+D-2
+
+Connecting to
+Description
+
+No.
+
+Multi joint connector
+
+D-2
+D-2
+
+Area
+B-1
+C-2
+C-4
+C-4
+
+No.
+B31
+AB7
+
+Connecting to
+Description
+Bulkhead wiring harness
+Driver’s airbag module
+Airbag CM
+Passenger’s airbag module
+
+WI-205
+
+12FO_US.book
+
+206 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Bulkhead Wiring Harness (In Compartment)
+WIRING SYSTEM
+
+1
+
+2
+
+3
+
+4
+
+5
+
+A
+
+A
+B41
+
+B152
+
+GB-6
+
+B38
+
+B158
+
+B52
+
+B177
+
+B239
+B36
+
+B27
+
+B279
+
+B415
+
+B318
+
+B57
+
+GB-4
+
+B281
+
+B162
+
+B88
+
+GAB-1
+
+B280
+
+AB1
+B76
+
+B31
+B180
+
+B
+
+B75
+B220
+
+B90
+
+B87
+B386
+
+B
+
+B89
+
+B350
+GB-3
+
+B364
+B159
+
+B134
+
+B363
+B235
+
+B181
+
+GB-5
+
+GAB-2
+
+B123
+
+B150
+
+B163
+
+B315
+
+B97
+
+B77
+
+C
+
+B124
+
+B55
+
+B138
+
+B231
+
+B182
+
+B137
+B135
+
+B83
+B224
+
+C
+
+B136
+B122
+
+AB9
+
+B53
+B54
+B99
+
+B72
+
+B71
+
+AB2
+
+B40
+
+B225
+B32
+B101
+
+B367
+
+AB6
+
+B70
+
+B68
+
+B117
+
+B106
+B65
+
+B358
+
+B107
+
+B230
+B439
+
+D
+
+B445
+
+B438
+
+D
+
+B444
+
+B437
+
+B443
+
+B436
+
+B442
+
+B435
+
+B441
+B434
+
+1
+
+B440
+
+2
+
+3
+
+WI-206
+
+4
+
+5
+
+WI-31160
+
+12FO_US.book
+
+207 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Wiring Harness and Transmission Cord
+WIRING SYSTEM
+
+59.Engine Wiring Harness and Transmission Cord
+A: LOCATION
+1. NON-TURBO MODEL
+Connector
+No.
+Pole
+Color
+E2
+54
+Black
+E3
+16
+Brown
+E4
+2
+Blue
+E5
+2
+Dark gray
+E6
+2
+Dark gray
+E8
+2
+Black
+E10
+2
+Light gray
+E11
+1
+—
+E14
+2
+Black
+E16
+2
+Dark gray
+E17
+2
+Dark gray
+E18
+6
+Dark gray
+E19
+1
+E21
+3
+Black
+E22
+4
+Black
+E23
+4
+Light gray
+E31
+3
+E32
+3
+E33
+3
+Black
+E34
+3
+Black
+E35
+3
+Light gray
+E36
+3
+Light gray
+E37
+2
+Black
+E38
+2
+Black
+E51
+5
+Light gray
+E55
+5
+Light gray
+E57
+6
+Black
+E75
+2
+Black
+: White or natural color
+
+Area
+A-3
+A-3
+B-4
+B-2
+A-2
+B-2
+B-3
+B-3
+B-3
+C-4
+B-4
+A-3
+B-2
+A-3
+B-1
+B-1
+B-2
+B-4
+A-2
+B-4
+C-3
+B-1
+C-3
+B-1
+B-4
+A-2
+A-3
+B-3
+
+No.
+B21
+B22
+
+Connector
+Pole
+Color
+2
+Gray
+2
+Brown
+
+Area
+D-2
+D-2
+
+No.
+B24
+B25
+
+Connector
+Pole
+Color
+12
+Black
+20
+Gray
+9
+Black
+
+Area
+D-4
+D-4
+D-5
+
+No.
+B12
+B11
+
+Connecting to
+Description
+Bulkhead wiring harness
+Purge control solenoid valve
+Fuel injector No. 1
+Fuel injector No. 3
+Engine coolant temperature sensor
+Crankshaft position sensor
+Oil pressure switch
+Knock sensor
+Fuel injector No. 2
+Fuel injector No. 4
+EGR control valve
+Power steering oil pressure switch
+Manifold absolute pressure sensor
+Rear oxygen sensor
+Front oxygen (A/F) sensor
+Ignition coil No. 1
+Ignition coil No. 2
+Ignition coil No. 3
+Ignition coil No. 4
+Intake camshaft position sensor LH
+Intake camshaft position sensor RH
+Intake oil control solenoid LH
+Intake oil control solenoid RH
+Tumble generator valve actuator LH
+Tumble generator valve actuator RH
+Electronic throttle control
+Engine oil temperature sensor
+
+• MT model
+No.
+T1
+T2
+
+Connecting to
+Description
+Bulkhead wiring harness
+
+• AT model
+No.
+T3
+T4
+T7
+
+Connecting to
+Description
+Bulkhead wiring harness
+Inhibitor switch
+
+WI-207
+
+12FO_US.book
+
+208 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Wiring Harness and Transmission Cord
+WIRING SYSTEM
+
+1
+
+2
+
+3
+E3
+
+4
+
+5
+
+E2
+
+E55
+
+A
+
+A
+E6
+
+E57
+
+E33
+GE-1
+E18
+E31
+
+E23
+
+E51
+
+GE-2
+E21
+
+E5
+
+E4
+
+E10
+
+E8
+E14
+E17
+
+E19
+
+B
+
+B
+
+E36
+E22
+
+E34
+
+E75
+E38
+E11
+
+E32
+E16
+E35
+
+E37
+
+C
+
+C
+
+T2
+T7
+
+T1
+T3
+
+T4
+
+D
+
+D
+
+< MT >
+
+1
+
+< AT >
+
+2
+
+3
+
+WI-208
+
+4
+
+5
+
+WI-34122
+
+12FO_US.book
+
+209 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Wiring Harness and Transmission Cord
+WIRING SYSTEM
+
+2. TURBO MODEL
+Connector
+No.
+Pole
+Color
+E2
+54
+Black
+E4
+2
+Black
+E5
+2
+Dark gray
+E6
+2
+Dark gray
+E8
+2
+Black
+E10
+2
+Light gray
+E11
+1
+—
+E14
+2
+Gray
+E16
+2
+Dark gray
+E17
+2
+Dark gray
+E19
+1
+E21
+3
+Black
+E23
+4
+Dark gray
+E31
+3
+Gray
+E32
+3
+Gray
+E33
+3
+Gray
+E34
+3
+Gray
+E35
+3
+Light gray
+E36
+3
+Light gray
+E37
+2
+Blue
+E38
+2
+Blue
+E40
+2
+Black
+E41
+6
+Black
+E51
+5
+Light gray
+E52
+2
+Black
+E55
+5
+Light gray
+E57
+6
+Black
+E64
+2
+Blue
+E80
+2
+Dark gray
+E87
+2
+Dark gray
+E88
+2
+Dark gray
+: White or natural color
+
+Area
+A-2
+B-3
+B-2
+A-2
+B-2
+B-2
+B-2
+B-3
+B-3
+B-3
+B-2
+B-2
+B-1
+B-1
+C-4
+B-2
+B-4
+B-4
+A-2
+B-4
+B-2
+B-4
+A-3
+B-4
+B-2
+B-1
+B-3
+B-2
+A-3
+A-2
+B-4
+
+No.
+B21
+
+Area
+D-4
+D-4
+C-3
+D-5
+C-5
+
+No.
+B12
+B11
+B19
+
+Connecting to
+Description
+Bulkhead wiring harness
+Purge control solenoid valve 1
+Fuel injector No. 1
+Fuel injector No. 3
+Engine coolant temperature sensor
+Crankshaft position sensor
+Oil pressure switch
+Knock sensor
+Fuel injector No. 2
+Fuel injector No. 4
+Power steering oil pressure switch
+Manifold absolute pressure sensor
+Front oxygen (A/F) sensor
+Ignition coil No. 1
+Ignition coil No. 2
+Ignition coil No. 3
+Ignition coil No. 4
+Intake camshaft position sensor LH
+Intake camshaft position sensor RH
+Intake oil flow control solenoid valve LH
+Intake oil flow control solenoid valve RH
+Secondary air combination valve LH
+Secondary air combination valve RH
+Tumble generator valve assembly LH
+Purge control solenoid valve 2
+Tumble generator valve assembly RH
+Electronic throttle control
+Wastegate control solenoid valve
+Leak diagnosis connector 1
+Leak diagnosis connector 2
+Leak diagnosis connector 3
+
+• AT model
+No.
+T3
+T4
+T5
+T6
+T7
+
+Connector
+Pole
+Color
+12
+Black
+20
+Gray
+4
+Dark gray
+4
+Dark gray
+9
+Black
+
+Connecting to
+Description
+Bulkhead wiring harness
+Rear oxygen sensor
+Inhibitor switch
+
+WI-209
+
+12FO_US.book
+
+210 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Wiring Harness and Transmission Cord
+WIRING SYSTEM
+
+1
+
+2
+
+3
+
+4
+
+5
+
+E2
+E87
+
+E36
+
+A
+
+A
+
+E6
+E21
+
+E64
+
+E41
+
+E80
+E14
+
+E38
+
+E57
+E35
+
+E55
+
+E5
+
+B
+
+GE
+
+E52
+
+E33
+
+E40
+
+E19
+
+B
+
+E88
+
+E23
+E31
+
+E51
+E11
+
+E17
+
+E4
+E10
+
+E16
+
+E8
+
+E37
+
+E34
+
+E32
+
+C
+
+C
+
+T7
+
+T5
+
+T3
+T6
+T4
+
+D
+
+D
+
+1
+
+2
+
+3
+
+WI-210
+
+4
+
+5
+
+WI-34123
+

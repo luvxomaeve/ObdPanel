@@ -1,0 +1,604 @@
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Sealing Cover
+EXTERIOR BODY PANELS
+
+6. Front Sealing Cover
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+3) Remove the sealing cover.
+NOTE:
+• Carefully remove the butyl tape. Excessive force
+will easily break the cover.
+• If cover gets broken, replace it with a new part.
+
+EB-00018
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+2) When replacing the sealing cover, use the butyl
+tape.
+3) Press the butyl tape-applied area firmly to prevent any floating on surface.
+Butyl tape:
+3M8626 or the equivalent
+NOTE:
+• Apply a uniform bead of butyl tape.
+• Attach the sealing cover, keeping it from becoming wrinkled.
+• Breaks in the bead will allow water leakage and
+contamination.
+
+C: INSPECTION
+If the sealing cover gets damaged, replace it with a
+new part.
+
+EB-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Door
+EXTERIOR BODY PANELS
+
+7. Rear Door
+
+11) Pull the door harness connector inside the center pillar, then disconnect the connector.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the rear door trim. <Ref. to EI-44,
+REAR DOOR, REMOVAL, Door Trim.>
+3) Remove the rear speaker. <Ref. to ET-12, REMOVAL, Rear Speaker.>
+4) Remove the sealing cover. <Ref. to EB-21, REMOVAL, Rear Sealing Cover.>
+5) Remove the door sash and rear door glass.
+<Ref. to GW-18, REMOVAL, Rear Door Glass.>
+6) Remove the rear door regulator and motor assembly. <Ref. to GW-19, REMOVAL, Rear Regulator and Motor Assembly.>
+7) Remove the rear door latch. <Ref. to SL-33, REMOVAL, Rear Door Latch and Door Lock Actuator
+Assembly.>
+8) Remove the rear outer handle. <Ref. to SL-32,
+REMOVAL, Rear Outer Handle.>
+9) Remove the rear door weather strip.
+
+EB-00284
+
+12) Put a wooden block on jack and place jack under the rear door. Support the rear door with a jack
+to protect it from damage.
+
+NOTE:
+If the weather strip clip is removed with excessive
+force, the weather strip may be damaged. Be sure
+to use clip remover to remove.
+EB-00013
+
+13) Remove the door-side bolts for upper and lower hinges to remove the rear door panel.
+
+EB-00141
+
+10) Remove the bolts and nuts to remove the door
+checker.
+EB-00015
+
+14) Remove the door hinge from vehicle.
+
+EB-00388
+
+EB-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Door
+EXTERIOR BODY PANELS
+
+B: INSTALLATION
+
+C: ADJUSTMENT
+
+1) Put a wooden block on jack and place the rear
+door on that.
+
+1) Open the rear door, loosen the door-side bolts of
+upper and lower hinges to align the position for vertical and horizontal direction of rear door panel.
+
+EB-00013
+
+2) Apply grease to the moving part of door hinges.
+3) Install the rear door to upper hinge and lower
+hinge adjusting by jack.
+4) Tighten bolt of door checker.
+5) Connect door harness connector.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EB-9, REAR DOOR, COMPONENT, General Description.>
+6) Install while paying attention to make a uniform
+clearance around the rear door panel. For the dimension of clearance, refer to “SPECIFICATION”
+in “General Description”. <Ref. to EB-2, SPECIFICATION, General Description.>
+
+EB-00015
+
+2) Loosen the screw (A) and tap striker (B) using
+plastic hammer to adjust the gap between rear end
+surface of rear door panel and body surface.
+CAUTION:
+Do not use an impact wrench. Welding area on
+the striker nut plate is easily broken.
+
+(A)
+
+(B)
+
+EB-00017
+
+EB-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Sealing Cover
+EXTERIOR BODY PANELS
+
+8. Rear Sealing Cover
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the rear door trim. <Ref. to EI-44,
+REAR DOOR, REMOVAL, Door Trim.>
+3) Remove the rear speaker. <Ref. to ET-12, REMOVAL, Rear Speaker.>
+4) Remove the sealing cover.
+NOTE:
+• Carefully remove the butyl tape. Excessive force
+will easily break the cover.
+• If cover gets broken, replace it with a new part.
+
+EB-00018
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+2) When replacing the sealing cover, use the butyl
+tape.
+3) Press the butyl tape-applied area firmly to prevent any floating on surface.
+Butyl tape:
+3M8626 or the equivalent
+NOTE:
+• Apply a uniform bead of butyl tape.
+• Attach the sealing cover, keeping it from becoming wrinkled.
+• If the butyl tape is applied unevenly, it will cause
+water leakage and soiling.
+
+C: INSPECTION
+If the sealing cover gets damaged, replace it with a
+new part.
+
+EB-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Sash Tape
+EXTERIOR BODY PANELS
+
+9. Door Sash Tape
+
+2. REAR DOOR
+
+A: REMOVAL
+1. FRONT DOOR
+1) Disconnect the ground cable from battery.
+2) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+3) Remove the outer mirror assembly. <Ref. to
+GW-15, REMOVAL, Outer Mirror Assembly.>
+4) Remove the sealing cover. <Ref. to EB-18, REMOVAL, Front Sealing Cover.>
+5) Remove the front door glass. <Ref. to GW-11,
+REMOVAL, Front Door Glass.>
+6) Remove the glass run rubber.
+7) Remove the B pillar upper clip, and remove the
+front door weather strip.
+
+1) Disconnect the ground cable from battery.
+2) Remove the rear door trim. <Ref. to EI-44,
+REAR DOOR, REMOVAL, Door Trim.>
+3) Remove the sealing cover. <Ref. to EB-21, REMOVAL, Rear Sealing Cover.>
+4) Remove the rear door glass. <Ref. to GW-18,
+REMOVAL, Rear Door Glass.>
+5) Remove the glass run rubber.
+6) Remove the B pillar upper clip, and remove the
+rear door weather strip.
+
+EB-00424
+
+7) Loosen the screws and clips to remove the gusset cover outer.
+
+EB-00423
+
+8) Remove the screws, and remove the front door
+weather strip outer.
+CAUTION:
+• When removing the weather strip outer, be
+careful not to damage the vehicle.
+• If the weather strip outer is deformed, always
+replace with a new part.
+
+EB-00442
+
+8) Remove the rear door weather strip outer.
+
+A-A
+
+CAUTION:
+• When removing the weather strip outer, be
+careful not to damage the vehicle.
+• If the weather strip outer is deformed, always
+replace with a new part.
+A-A
+
+A-A
+
+EB-00398
+
+9) Peel the door sash tape from the door sash.
+NOTE:
+• If the tape is difficult to remove, warm the tape
+with a hairdryer, etc. to make the removal easier.
+Use a household hairdryer. Do not use industrial
+dryers.
+• If tape residue is remaining on the door sash,
+wipe clean.
+
+EB-22
+
+A-A
+EB-00443
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Sash Tape
+EXTERIOR BODY PANELS
+
+9) Peel the door sash tape from the door sash.
+
+1. FRONT DOOR
+
+NOTE:
+• If the tape is difficult to remove, warm the tape
+with a hairdryer, etc. to make the removal easier.
+Use a household hairdryer. Do not use industrial
+dryers.
+• If tape residue is remaining on the door sash,
+wipe clean.
+
+1) Match the upper area of the gusset and the cut
+area of the tape as shown in the figure. (Position of
+the arrow)
+
+B: INSTALLATION
+CAUTION:
+• Press evenly along the sash when applying
+the tape using a spatula or similar object to
+make sure no bubbles are formed.
+If air bubbles are formed, reapply the tape.
+• If the tape is wrinkled, etc. during application,
+replace the tape.
+• Be sure to press the ends of the tape firmly to
+adhere securely. If the tape comes off at the
+ends or where folded, the adhesive strength is
+weakened and the tape may peel off.
+• There are locations where the tape ends will
+overlap each other. When applying the tape, be
+careful of the order of their application.
+• Front
+
+(1)
+A-A
+A-A
+
+EB-00401
+
+(1) Front door sash tape - front
+(1)
+
+(2)
+
+EB-00407
+
+• Rear
+(2)
+
+(3)
+
+(1)
+
+EB-00409
+
+EB-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Sash Tape
+EXTERIOR BODY PANELS
+
+2) Apply tape from the front of the vehicle towards
+the rear.
+
+5) The lower end of the tape is to be aligned so that
+a space of approximately 3.7 mm (0.15 in) remains,
+so that the attachment holes of the weather strip
+outer are not blocked. (Position of the arrow)
+
+EB-00405
+
+NOTE:
+Apply the tape so that the end of the tape is within
+2.5±1.5 mm (0.1±0.06 in) from a line extending
+from the front door rear sash.
+
+C-C
+C-C
+(1)
+
+(2)
+2.5 +
+_1
+
+.5 mm
+
+(1)
+
+B-B
+
+3.7 mm
+EB-00404
+
+B-B
+
+(1) Front door sash tape - rear
+
+EB-00402
+
+(1) Front door sash tape - front
+(2) Line extending from the front door rear sash
+
+6) Apply tape from the top of the vehicle towards
+the bottom.
+
+3) Cut away both ends of the front door sash tape rear.
+
+EB-00406
+
+7) Fold the corners at the door upper end area in
+the order of (1) - (3).
+
+EB-00403
+
+4) Match the sash corner and the cut area of the
+tape as shown in the figure. (Position of the arrow)
+
+(2)
+
+(1)
+
+(3)
+
+EB-00408
+
+8) Thereafter, install door parts in the reverse order
+of disassembly.
+
+EB-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Sash Tape
+EXTERIOR BODY PANELS
+
+9) Install while paying attention to make a uniform
+clearance around the front door panel. For the dimension of clearance, refer to “SPECIFICATION”
+in “General Description”. <Ref. to EB-2, SPECIFICATION, General Description.>
+
+3) Apply tape from the top of the vehicle towards
+the bottom.
+
+2. REAR DOOR
+1) Cut away both ends of the rear door sash tape rear.
+
+EB-00414
+
+4) Match the rear door upper sash corner and the
+cut area of the tape as shown in the figure. (Position of the arrow)
+
+EB-00410
+
+2) Apply the tape so that the end of the tape is within 2.5±1.5 mm (0.1±0.06 in) of a line extending from
+the rear door upper sash.
+
+NOTE:
+Apply the tape so that the end of the tape is within
+2.5±1.5 mm (0.1±0.06 in) of a line extending from
+the rear door front sash.
+
+2.5 +
+_ 1.5 m
+
+m
+
+E-E
+
+(2)
+
+(1)
+
+(1)
+(2)
+
+B-B
+
+E-E
+2.5 +
+_ 1.5 m
+
+E-E
+
+m
+
+B-B
+
+EB-00416
+
+(1) Rear door sash tape - medium
+(2) Line extending from the front sash of the rear
+door
+
+EB-00444
+
+(1) Rear door sash tape - rear
+(2) Line extending from the rear door upper sash
+
+EB-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Sash Tape
+EXTERIOR BODY PANELS
+
+5) Apply tape from the rear of the vehicle towards
+the front.
+
+9) The lower end of the tape is to be aligned so that
+a space of approximately 3.7 mm (0.15 in) remains,
+so that the attachment holes of the weather strip
+outer are not blocked. (Position of the arrow)
+
+EB-00413
+
+6) Fold the corners at the door upper end area in
+the order of (1) - (3).
+
+D-D
+
+(1)
+
+D-D
+
+(3)
+
+(1)
+
+(2)
+
+3.7 mm
+EB-00417
+
+EB-00411
+
+7) Cut away both ends of the rear door sash tape front.
+
+(1) Rear door sash tape - front
+
+10) Apply tape from the top of the vehicle towards
+the bottom.
+
+EB-00410
+
+8) Match the sash corner and the cut area of the
+tape as shown in the figure. (Position of the arrow)
+
+EB-00412
+
+11) Fold the corners at the door upper end area in
+the order of (1) - (2).
+
+(1)
+
+(2)
+
+EB-00415
+
+EB-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Sash Tape
+EXTERIOR BODY PANELS
+
+12) Thereafter, install door parts in the reverse order of disassembly.
+13) Install while paying attention to make a uniform
+clearance around the rear door panel. For the dimension of clearance, refer to “SPECIFICATION”
+in “General Description”. <Ref. to EB-2, SPECIFICATION, General Description.>
+
+EB-27
+

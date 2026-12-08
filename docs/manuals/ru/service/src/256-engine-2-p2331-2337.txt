@@ -1,0 +1,823 @@
+12FO_US.book
+
+177 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CL:DTC P0506 IDLE AIR CONTROL SYSTEM RPM LOWER THAN EXPECTED
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction that actual engine speed is not close to target engine speed during idling. Judge as
+NG when actual engine speed is not close to target engine speed during idling.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Engine coolant temperature
+Battery voltage
+Barometric pressure
+Fuel level
+Elapsed time after starting the engine
+Feedback of ISC
+Lambda value (left and right)
+
+After switching air conditioner to ON/
+OFF
+After intake manifold pressure changes
+by 4 kPa (30 mmHg, 1.2 inHg) or more.
+Elapsed time after switching neutral
+position switch to ON/OFF
+Vehicle speed
+
+Enable Conditions
+≥ 70 °C (158 °F)
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+≥ 10.49 s
+In operation
+≥ 0.9
+and
+< 1.1
+≥ 5.1 s
+> 5.1 s
+> 5.1 s
+0 km/h (0 MPH)
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously at idling after warming up engine.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Actual engine speed – Targeted engine
+speed
+Feedback compensation for ISC
+
+Threshold Value
+< –100 rpm
+Max.
+
+Time Needed for Diagnosis: 10 s × 3 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Actual engine speed – Targeted engine
+speed
+
+Threshold Value
+≥ –100 rpm
+
+Time Needed for Diagnosis: 10 s
+
+GD(H4DOTC)-177
+
+12FO_US.book
+
+178 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CM:DTC P0507 IDLE AIR CONTROL SYSTEM RPM HIGHER THAN EXPECTED
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction that actual engine speed is not close to target engine speed during idling. Judge as
+NG when actual engine speed is not close to target engine speed during idling.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Engine coolant temperature
+Battery voltage
+Barometric pressure
+Fuel level
+Elapsed time after starting the engine
+Feedback of ISC
+Lambda value (left and right)
+
+After switching air conditioner to ON/
+OFF
+After intake manifold pressure changes
+by 4 kPa (30 mmHg, 1.2 inHg) or more.
+Elapsed time after switching neutral
+position switch to ON/OFF
+Vehicle speed
+
+Enable Conditions
+≥ 70 °C (158 °F)
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+≥ 10.49 s
+In operation
+≥ 0.9
+and
+< 1.1
+≥ 5.1 s
+> 5.1 s
+> 5.1 s
+0 km/h (0 MPH)
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously at idling after warming up engine.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Actual – Target engine speed
+Feedback compensation for ISC
+
+Threshold Value
+≥ 200 rpm
+Min.
+
+Time Needed for Diagnosis: 10 s × 3 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Actual – Target engine speed
+
+Threshold Value
+< 200 rpm
+
+Time Needed for Diagnosis: 10 s
+
+GD(H4DOTC)-178
+
+12FO_US.book
+
+179 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CN:DTC P050A COLD START IDLE AIR CONTROL SYSTEM PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+• When cold, the abnormality in the control of target engine speed increase is detected. (P050A)
+Judge as NG if the exhaust gas temperature diagnosis or idle speed diagnosis is NG.
+• Exhaust gas temperature diagnosis
+Judge as NG when the estimated exhausted gas temperature in 14 seconds after the cold start is below the
+specified value.
+• Idle speed diagnosis
+Judge as NG when actual engine speed is not close to target engine speed at cold start.
+• Detect malfunctions of the catalyst advanced idling retard angle control. (P050B)
+Judge as NG when ECM is not controlling the angle properly during catalyst advanced idling retard angle
+control.
+• Final ignition timing diagnosis
+Judge as NG when actual retard amount is under the specified value at cold start.
+
+GD(H4DOTC)-179
+
+12FO_US.book
+
+180 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+<Exhaust gas temperature diagnosis>
+Atmospheric pressure
+Battery voltage
+Engine condition
+Vehicle speed
+Elapsed time after gear position change
+(P ←→ D or N ←→ D)
+ISC feedback
+Throttle opening angle
+Fuel property
+Target retard amount
+<Idle speed diagnosis>
+Atmospheric pressure
+Battery voltage
+Engine condition
+Vehicle speed
+Engine coolant temperature
+Intake air amount sum value
+Elapsed time after gear position change
+(P ←→ D or N ←→ D)
+Throttle opening angle
+Fuel property
+Elapsed time after starting the engine
+<Final ignition timing diagnosis>
+Atmospheric pressure
+Battery voltage
+Engine condition
+Vehicle speed
+
+Enable Conditions
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+> 10.9 V
+In operation
+≤ 2 km/h (1.2 MPH)
+≥ 3000 ms
+In operation
+< 0.37 °
+Not extremely low volatility
+≥ 5 °CA
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+> 10.9 V
+In operation
+≤ 2 km/h (1.2 MPH)
+≤ 60 °C (140 °F)
+≤ Value of Map 1
+≥ 3000 ms
+< 0.37 °
+Not extremely low volatility
+≥ 2000 ms
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+> 10.9 V
+In operation
+≤ 2 km/h (1.2 MPH)
+≤ 60 °C (140 °F)
+≤ Value of Map 2
+≥ 3000 ms
+
+Engine coolant temperature
+Intake air amount sum value
+Elapsed time after gear position change
+(P ←→ D or N ←→ D)
+Throttle opening angle
+Fuel property
+Target retard amount
+
+< 0.37 °
+Not extremely low volatility
+≥ Value from Map 3
+
+Map 1
+Engine coolant temperature at
+engine starting
+°C (°F)
+
+–40
+(–40)
+
+–30
+(–22)
+
+–20
+(–4)
+
+–10
+(14)
+
+0
+(32)
+
+10
+(50)
+
+20
+(68)
+
+30
+(86)
+
+Intake air amount sum value
+g (oz)
+
+1300
+(45.85)
+
+1225
+(43.21)
+
+1150
+(40.56)
+
+810
+(28.57)
+
+560
+(19.75)
+
+400
+(14.11)
+
+310
+(10.93)
+
+260
+(9.17)
+
+40
+(104)
+
+50
+(122)
+
+60
+(140)
+
+70
+(158)
+
+80
+(176)
+
+90
+(194)
+
+100
+(212)
+
+110
+(230)
+
+240
+(8.46)
+
+230
+(8.11)
+
+220
+(7.76)
+
+220
+(7.76)
+
+220
+(7.76)
+
+220
+(7.76)
+
+220
+(7.76)
+
+220
+(7.76)
+
+Engine coolant temperature at
+engine starting
+°C (°F)
+Intake air amount sum value
+g (oz)
+
+GD(H4DOTC)-180
+
+12FO_US.book
+
+181 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Map 2
+Engine coolant temperature at
+engine starting
+°C (°F)
+Intake air amount sum value
+g (oz)
+
+–40
+(–40)
+
+–30
+(–22)
+
+–20
+(–4)
+
+–10
+(14)
+
+0
+(32)
+
+10
+(50)
+
+20
+(68)
+
+30
+(86)
+
+1300
+(45.85)
+
+1225
+(43.21)
+
+1150
+(40.56)
+
+810
+(28.57)
+
+560
+(19.75)
+
+400
+(14.11)
+
+310
+(10.93)
+
+260
+(9.17)
+
+Engine coolant temperature at
+engine starting
+°C (°F)
+
+40
+(104)
+
+50
+(122)
+
+60
+(140)
+
+70
+(158)
+
+80
+(176)
+
+90
+(194)
+
+100
+(212)
+
+110
+(230)
+
+Intake air amount sum value
+g (oz)
+
+240
+(8.46)
+
+230
+(8.11)
+
+220
+(7.76)
+
+220
+(7.76)
+
+220
+(7.76)
+
+220
+(7.76)
+
+220
+(7.76)
+
+220
+(7.76)
+
+Engine coolant tem- –40 °C –30 °C
+perature
+(–40 °F) (–22 °F)
+Target retard
+6 °CA
+6 °CA
+amount
+
+–20 °C
+(–4 °F)
+
+–10 °C
+(14 °F)
+
+0 °C
+(32 °F)
+
+10 °C
+(50 °F)
+
+20 °C
+(68 °F)
+
+30 °C
+(86 °F)
+
+40 °C
+50 °C
+60 °C
+(104 °F) (122 °F) (140 °F)
+
+6 °CA
+
+6 °CA
+
+6 °CA
+
+6 °CA
+
+6 °CA
+
+6 °CA
+
+6 °CA
+
+Map 3
+
+6 °CA
+
+6 °CA
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis at cold start.
+
+4. DIAGNOSTIC METHOD
+• Exhaust gas temperature diagnosis
+Abnormality Judgment
+Calculate the estimated exhaust gas temperature when the diagnostic enable condition is established. Judge
+as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Estimated exhaust gas temperature
+
+Threshold Value
+< Value of Map 4
+
+Map 4
+Engine coolant
+temperature at
+engine starting
+
+–40 °C
+(–40 °F)
+
+–30 °C
+(–22 °F)
+
+–20 °C
+(–4 °F)
+
+–10 °C
+(14 °F)
+
+0 °C
+(32 °F)
+
+10 °C
+(50 °F)
+
+Threshold Value
+
+200 °C
+(392 °F)
+
+200 °C
+(392 °F)
+
+200 °C
+(392 °F)
+
+200 °C
+(392 °F)
+
+95 °C
+(203 °F)
+
+95 °C
+89 °C
+83 °C
+79 °C
+79 °C
+(203 °F) (192.2 °F) (181.4 °F) (174.2 °F) (174.2 °F)
+
+20 °C
+(68 °F)
+
+30 °C
+(86 °F)
+
+40 °C
+(104 °F)
+
+45 °C
+(113 °F)
+
+Time Needed for Diagnosis: 14 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Estimated exhaust gas temperature
+
+Threshold Value
+≥ Value of Map 4
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-181
+
+12FO_US.book
+
+182 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Idle speed diagnosis
+Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Actual engine speed – Target engine speed
+
+Threshold Value
+< – 125 rpm
+
+Time Needed for Diagnosis: 5000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Actual engine speed – Target engine speed
+
+Threshold Value
+≥ – 125 rpm
+
+Time Needed for Diagnosis: 5000 ms
+• Final ignition timing diagnosis
+Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Threshold Value
+Final ignition timing – ignition timing during CSERS*
+> Value of Map 5
+*: Ignition timing during CSERS (Cold Start Emission Reduction Strategy) = Base ignition timing – retard amount
+
+Map 5
+Engine coolant
+temperature
+Threshold Value
+
+–40 °C –30 °C
+(–40 °F) (–22 °F)
+6 °CA
+6 °CA
+
+–20 °C
+(–4 °F)
+6 °CA
+
+–10 °C
+(14 °F)
+6 °CA
+
+0 °C
+(32 °F)
+6 °CA
+
+10 °C
+(50 °F)
+6 °CA
+
+20 °C
+(68 °F)
+6 °CA
+
+30 °C
+(86 °F)
+6 °CA
+
+40 °C
+50 °C
+60 °C
+(104 °F) (122 °F) (140 °F)
+6 °CA
+6 °CA
+6 °CA
+
+Time Needed for Diagnosis: 5000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Threshold Value
+Final ignition timing – ignition timing during CSERS*
+≤ Value of Map 5
+*: Ignition timing during CSERS (Cold Start Emission Reduction Strategy) = Base ignition timing – retard amount
+
+Time Needed for Diagnosis: 5000 ms
+
+CO:DTC P050B COLD START IGNITION TIMING PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P050A. <Ref. to GD(H4DOTC)-179, DTC P050A COLD START
+IDLE AIR CONTROL SYSTEM PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-182
+
+12FO_US.book
+
+183 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CP:DTC P0512 STARTER REQUEST CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of starter SW.
+Judge as ON NG when the starter SW signal remains ON.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Engine condition
+Starter OFF signal
+Battery voltage
+
+Threshold Value
+After engine starting
+Not detected
+≥8V
+
+Time Needed for Diagnosis: 30000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Starter OFF signal
+Battery voltage
+
+Threshold Value
+Detected
+≥8V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-183
+

@@ -1,0 +1,417 @@
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Instrument Panel Lower Cover
+EXTERIOR/INTERIOR TRIM
+
+15.Instrument Panel Lower Cover
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Detach the plastic hooks (A) and remove the instrument panel side cover LH.
+
+(A)
+EI-01884
+
+3) Remove the screws.
+
+EI-01885
+
+4) Disconnect the connectors and remove the instrument panel lower cover.
+
+EI-02134
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+EI-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Glove Box
+EXTERIOR/INTERIOR TRIM
+
+16.Glove Box
+A: REMOVAL
+NOTE:
+Refer to “Security and Locks” section for key cylinder replacement. <Ref. to SL-39, GLOVE BOX LID,
+REPLACEMENT, Key Lock Cylinders.>
+1) Disconnect the ground cable from battery.
+2) Remove the glove box damper.
+
+EI-01887
+
+3) Remove the stoppers and pull the glove box lid
+assembly forward to remove.
+
+EI-01831
+
+4) Remove the clips, and remove the glove box
+lower cover.
+
+EI-02125
+
+5) Remove the instrument panel lower. <Ref. to EI52, INSTRUMENT PANEL LOWER, REMOVAL,
+Center Console.>
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+EI-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Console Box
+EXTERIOR/INTERIOR TRIM
+
+17.Console Box
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Remove the parking brake lever boot.
+
+EI-01888
+
+3) Remove bolts (A), screw (B), and clips (C).
+(C)
+
+(B)
+(A)
+(C)
+(A)
+EI-02126
+
+4) Disconnect the connectors and remove the console box.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+2 N·m (0.20 kgf-m, 1.5 ft-lb)
+
+EI-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Console
+EXTERIOR/INTERIOR TRIM
+
+18.Center Console
+
+4) Remove the clips and screws, and remove the
+console side panel.
+
+A: REMOVAL
+1. CENTER PANEL
+1) Insert a plastic clip remover into the slit at the
+bottom edge of the center panel, and lift the panel.
+2) Disengage the tabs and plastic hooks, and remove the center panel.
+
+EI-02093
+
+EI-02012
+
+2. CONSOLE FRONT PANEL
+1) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+2) Remove the shift knob. (MT model)
+3) Detach the plastic hooks (A) and pull up on the
+console front panel.
+
+EI-02092
+
+NOTE:
+Pull towards the rear of the vehicle to remove.
+
+3. ORNAMENT PANEL
+• Driver’s side
+1) Detach the plastic hooks (A) and remove the instrument panel side cover LH.
+
+(A)
+
+EI-02127
+
+NOTE:
+Pull up towards the rear of the vehicle to remove.
+(A)
+EI-01884
+
+2) Remove the plastic hook (A), and detach the
+meter visor.
+
+(A)
+
+EI-01893
+
+EI-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Console
+EXTERIOR/INTERIOR TRIM
+
+NOTE:
+Pull the plastic hooks at the bottom of the meter visor towards you to remove.
+3) Detach the screws and the tabs to remove the
+ornament panel LH.
+
+5) Detach the plastic hooks (A) and remove the instrument panel side cover RH.
+
+(A)
+EI-01895
+
+6) Remove the glove box lid. (Manual air conditioning model) <Ref. to EI-48, REMOVAL, Glove Box.>
+7) On manual air conditioning models, remove the
+control cable.
+
+EI-01894
+
+• Passenger’s side
+1) Remove the instrument panel lower cover. <Ref.
+to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+2) Remove the plastic hook (A), and detach the
+meter visor.
+
+(A)
+
+EI-01893
+
+NOTE:
+Pull the plastic hooks at the bottom of the meter visor towards you to remove.
+3) Insert a plastic clip remover into the slit at the
+bottom edge of the center panel, and lift the panel.
+4) Remove the claws and resin hook and then remove the center panel.
+
+AC-01736
+
+8) Detach the screws and the plastic hooks to remove the ornament panel RH.
+
+EI-02012
+EI-01805
+
+9) Disconnect the connectors.
+
+EI-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Console
+EXTERIOR/INTERIOR TRIM
+
+4. INSTRUMENT PANEL LOWER
+1) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+2) Remove the center panel. <Ref. to EI-50, CENTER PANEL, REMOVAL, Center Console.>
+3) Remove the console front panel. <Ref. to EI-50,
+CONSOLE FRONT PANEL, REMOVAL, Center
+Console.>
+4) Remove the ornament panel RH. <Ref. to EI-50,
+ORNAMENT PANEL, REMOVAL, Center Console.>
+5) Remove the instrument panel lower cover. <Ref.
+to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+6) Remove the glove box lid and glove box lower
+cover. <Ref. to EI-48, REMOVAL, Glove Box.>
+7) Remove the screws and nuts to remove the instrument panel lower.
+NOTE:
+The screw indicated by the white arrow is installed
+on the reverse face.
+
+EI-01829
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+EI-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Instrument Panel Assembly
+EXTERIOR/INTERIOR TRIM
+
+19.Instrument Panel Assembly
+A: REMOVAL
+CAUTION:
+Be careful not to damage the airbag system
+harness when servicing the instrument panel.
+Damage may cause the system to malfunction.
+1) Disconnect the ground cable from battery.
+2) Remove the front pillar upper trim. <Ref. to EI58, REMOVAL, Upper Inner Trim.>
+3) Detach the plastic hooks (A) and remove the instrument panel side cover LH.
+
+8) Remove the instrument panel lower cover. <Ref.
+to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+9) Remove the glove box lid. (Manual air conditioning model) <Ref. to EI-48, REMOVAL, Glove Box.>
+10) On manual air conditioning models, remove the
+control cable.
+
+(A)
+EI-01884
+
+4) Detach the plastic hooks (A) and remove the instrument panel side cover RH.
+
+AC-01736
+
+11) Remove the steering shaft assembly. <Ref. to
+PS-16, REMOVAL, Steering Column.>
+12) Disconnect the connectors.
+NOTE:
+To make reassembly easier, place matching markings on connectors as necessary.
+
+(A)
+EI-01895
+
+5) Remove the clips, and remove the glove box
+lower cover.
+
+EI-02125
+
+6) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+7) Remove the console front panel. <Ref. to EI-50,
+CONSOLE FRONT PANEL, REMOVAL, Center
+Console.>
+
+EI-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Instrument Panel Assembly
+EXTERIOR/INTERIOR TRIM
+
+13) Remove the bolts on the driver’s side and fuse
+box.
+
+16) Remove the steering support beam bracket.
+
+EI-01855
+EI-01896
+
+B: INSTALLATION
+1) Install the parts in the reverse order of removal
+until the instrument panel assembly is formed.
+NOTE:
+Insulator installation procedures
+• Adhesive
+Use polyurethane adhesive. When assembling the
+instrument panel assembly, wait until the adhesive
+has evaporated to prevent filling of the smell in the
+compartment.
+• Double-sided tape
+Use commercial double-sided tape. (Use strong
+double-sided adhesive tape.)
+2) Insert the matching pins (three locations) on the
+body side into the instrument panel assembly.
+3) Check that the matching pins are inserted securely, and then route the harness.
+4) Install in the reverse order of removal.
+
+EI-01853
+
+14) Remove the bolts on the passenger’s side.
+
+Tightening torque:
+Steering support beam & steering support
+beam bracket: 25 N·m (2.55 kgf-m, 18.4 ft-lb)
+Steering shaft: <Ref. to PS-3, STEERING
+WHEEL AND COLUMN, COMPONENT, General Description.>
+Instrument panel lower: 7.5 N·m (0.76 kgf-m,
+5.5 ft-lb)
+
+EI-01897
+
+EI-01854
+
+15) Check that the connectors are disconnected,
+and remove the instrument panel from the vehicle.
+
+EI-54
+
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Instrument Panel Assembly
+EXTERIOR/INTERIOR TRIM
+
+C: DISASSEMBLY
+1) Remove the combination meter assembly. <Ref.
+to IDI-22, REMOVAL, Combination Meter.>
+2) Remove the audio. <Ref. to ET-9, REMOVAL,
+Audio.>
+3) Remove the GPS antenna. <Ref. to ET-18, REMOVAL, GPS Antenna.>
+4) Remove the heater vent duct. <Ref. to AC-57,
+REMOVAL, Heater Vent Duct.>
+5) Remove the bolts securing the passenger’s side
+airbag module to the steering support beam.
+
+EI-00610
+
+6) Remove the claw, and remove the passenger’s
+airbag module.
+
+AB-01901
+
+EI-55
+

@@ -1,0 +1,505 @@
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Select Cable
+CONTROL SYSTEMS
+
+4. Select Cable
+
+8) Remove the plate assembly from the transmission case.
+
+A: REMOVAL
+1) Shift the select lever to “N” range.
+2) Disconnect the ground cable from battery.
+3) Lift up the vehicle.
+4) Remove the front exhaust pipe. (non-turbo model) <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+5) Remove the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-7, REMOVAL, Center Exhaust Pipe.>
+6) Remove the heat shield cover.
+
+(B)
+
+(A)
+CS-00933
+
+(A) Select cable
+(B) Plate ASSY
+
+9) Disconnect the cable from arm COMPL.
+
+(B)
+
+AT-04522
+
+7) Remove the snap pin and washer from the
+shifter arm.
+(A)
+
+CS-00278
+
+(A) Adjusting nut
+(B) Arm COMPL
+
+(E)
+(B)
+
+10) Raise the claw of clamp to remove the cable
+from bracket.
+(D)
+
+(C)
+
+(A)
+CS-00932
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Shifter arm
+Snap pin
+Select cable
+Plate ASSY
+Washer
+
+(A)
+CS-00279
+
+(A) Claw
+
+11) Remove the select cable from plate assembly.
+
+CS-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Select Cable
+CONTROL SYSTEMS
+
+B: INSTALLATION
+
+5) Install new clamp paying attention to the installing direction.
+
+1) Install the select cable to plate assembly.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+C
+
+T
+
+(A)
+C
+
+(B)
+CS-00329
+
+T
+
+(A) Clamp
+(B) Forward
+
+CS-00607
+
+2) Install the select cable to the shifter arm.
+3) Install the plate assembly to transmission.
+
+6) Insert the tip of inner cable into connector hole of
+select lever, and fix the cable to bracket.
+
+Tightening torque:
+T: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+T
+(A)
+
+CS-00330
+(B)
+CS-00934
+
+(A) Select cable
+(B) Plate ASSY
+
+4) Install the washer and snap pin to the shifter
+arm.
+
+(E)
+(B)
+
+7) Shift the select lever to the “N” range, and then
+adjust the select cable position. <Ref. to CS-27,
+ADJUSTMENT, Select Cable.>
+8) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+9) Install the front exhaust pipe. (non-turbo model)
+<Ref. to EX(H4DO)-8, INSTALLATION, Front Exhaust Pipe.>
+10) Install the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-8, INSTALLATION,
+Center Exhaust Pipe.>
+11) Lower the vehicle.
+12) Connect the battery ground terminal.
+
+C: INSPECTION
+(D)
+
+(C)
+
+(A)
+CS-00932
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Shifter arm
+Snap pin
+Select cable
+Plate ASSY
+Washer
+
+Check the removed cable and replace or adjust if
+damaged, rusty or malfunctioning.
+1) Check the cable for smooth operation.
+2) Check the inner cable for damage and rust.
+3) Check the outer cable for damage, bends and
+cracks.
+4) Check the boot for damage, cracks, and deterioration.
+
+CS-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Select Cable
+CONTROL SYSTEMS
+
+5) Move the select lever from “P” to “D” range.
+Check the existence of feel to contact the detents in
+each range. If the detents cannot be felt or the position pointer is improperly aligned, adjust the cable.
+6) Check if the starter motor rotates when the select lever is set to “P” range.
+7) Check the back-up light illumination when the
+select lever is in “R” range.
+8) Check the parking lock operation when the select lever is in “P” range.
+
+8) Turn adjusting nut B until it lightly touches the
+connector.
+(B)
+
+(C)
+
+(A)
+
+(F)
+
+(D)
+
+D: ADJUSTMENT
+
+(E)
+
+1) Set the vehicle on a lift.
+2) Shift the select lever to “N” range.
+3) Lift up the vehicle.
+4) Remove the rear exhaust pipe. (non-turbo model) <Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust Pipe.>
+5) Remove the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-7, REMOVAL, Center Exhaust Pipe.>
+6) Remove the heat shield cover.
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+CS-00041
+
+Forward side
+Select lever
+Connector
+Adjusting nut B
+Contact point
+Adjusting nut A
+
+9) Set a spanner wrench to adjusting nut B so that
+it does not rotate, and then tighten the adjusting nut
+A.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+(A)
+
+AT-04522
+
+(B)
+
+7) Loosen the adjusting nuts on both sides.
+CS-00042
+
+(A) Adjusting nut A
+(B) Adjusting nut B
+
+10) After the completion of adjustment, confirm that
+the select lever operates normally at all ranges.
+11) Install in the reverse order of removal.
+(B)
+
+(A)
+CS-00040
+
+(A) Adjusting nut A
+(B) Adjusting nut B
+
+CS-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Shift Lock Solenoid and “P” Range Switch
+CONTROL SYSTEMS
+
+5. AT Shift Lock Solenoid and
+“P” Range Switch
+
+10) With detent spring lifted up, push the select lever backward and remove the solenoid unit.
+(A)
+
+A: REMOVAL
+
+(B)
+
+1) Disconnect the ground cable from battery.
+2) Remove the grip.
+3) Remove the parking brake lever boot.
+4) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+5) Remove the console side panel and console
+front panel. <Ref. to EI-50, CONSOLE FRONT
+PANEL, REMOVAL, Center Console.>
+6) Remove the indicator assembly.
+
+CS-01185
+
+(A) Detent spring
+(B) Solenoid unit
+
+11) Raise the claw of connector.
+
+CS-01182
+
+7) While pressing the shift lock release button, shift
+the select lever to the “N” range.
+8) Remove the spacer bolt and remove the plate
+guide COMPL.
+
+CS-00292
+
+12) Using a flat tip screwdriver with a thin tip, disconnect the terminals of “P” range switch and solenoid unit from the connector.
+(B)
+
+(A)
+
+4 3
+2 1
+10 9 8 7 6 5
+(C)
+CS-01072
+
+9) Using a flat tip screwdriver with a thin tip, remove
+the connector from the plate COMPL.
+
+CS-00293
+
+(A) “P” range switch terminal
+(B) Solenoid unit terminals
+(C) SPORT mode switch terminal
+
+CS-00800
+
+CS-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Shift Lock Solenoid and “P” Range Switch
+CONTROL SYSTEMS
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+• Refer to “COMPONENT” for each tightening
+torque. <Ref. to CS-3, COMPONENT, General Description.>
+• When installing the plate guide COMPL, set the
+select lever to the “D” range (normal mode position), and be careful for the following points.
+• Insert protrusion (B) of the plate guide COMPL
+into the hole on the solenoid unit (A).
+• Insert link (D) of the shift lock release into link
+(C) of the solenoid unit.
+a
+
+b
+
+a
+
+(B)
+
+(A)
+b
+
+(D)
+(C)
+
+CS-01073
+
+• Connect the switch and solenoid unit terminals to
+the connector.
+
+(D) (C)
+
+(B) (A)
+1
+5
+
+2
+6
+
+7
+(E)
+
+3 4
+8 9 10
+(F)
+
+CS-00386
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+“P” range switch (color code: red)
+“P” range switch (color code: red)
+Solenoid unit (color code: black)
+Solenoid unit (color code: blue/red)
+SPORT mode switch (color code: white)
+SPORT mode switch (color code: black)
+
+CS-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Shift Lock Solenoid and “P” Range Switch
+CONTROL SYSTEMS
+
+C: INSPECTION
+1
+
+2
+
+3
+
+4
+
+Step
+CHECK SHIFT LOCK SOLENOID.
+Measure the resistance of solenoid unit connector terminals.
+Terminals
+No. 4 — No. 3:
+CHECK SHIFT LOCK SOLENOID.
+Connect the battery to connector terminal of
+shift lock solenoid, and operate the shift lock
+solenoid.
+Terminals
+No. 3 (+) — No. 4 (–):
+CHECK “P” RANGE SWITCH.
+1) Shift the select lever to “P” range.
+2) Measure the resistance between “P” range
+switch connector terminals.
+Terminals
+No. 1 — No. 2:
+CHECK “P” RANGE SWITCH.
+1) Set the select lever to other than “P” range.
+2) Measure the resistance between “P” range
+switch connector terminals.
+Terminals
+No. 1 — No. 2:
+
+Check
+Is the resistance 19.8 — 24.2
+Ω?
+
+Yes
+Go to step 2.
+
+No
+Replace the solenoid unit.
+
+Does the shift lock solenoid
+operate normally?
+
+Go to step 3.
+
+Replace the solenoid unit.
+
+Is the resistance less than 1 Ω? Go to step 4.
+
+Replace the “P”
+range switch.
+
+Is the resistance 1 MΩ or
+more?
+
+Replace the plate
+guide COMPL.
+
+CS-30
+
+Normal
+

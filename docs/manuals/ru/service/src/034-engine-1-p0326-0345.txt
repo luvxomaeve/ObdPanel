@@ -1,0 +1,639 @@
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Control Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+6. EGR Control Valve
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the clip (A) from the air intake boot.
+3) Loosen the clamp (B) connecting the air intake boot and air cleaner case (rear).
+4) Loosen the clamp (C) which connects the air intake boot and throttle body.
+
+(C)
+(A)
+
+(B)
+
+IN-02979
+
+EC(H4DO)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Control Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+5) Remove the air intake boot from the throttle body, and move it to the left side wheel apron.
+
+FU-06482
+
+6) Disconnect the connector from the EGR control valve.
+
+EC-02943
+
+EC(H4DO)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Control Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+7) Remove the EGR control valve from the water pipe assembly.
+
+EC-02944
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use new O-rings and gaskets.
+Tightening torque:
+22 N·m (2.2 kgf-m, 16.2 ft-lb)
+
+EC-02944
+
+EC(H4DO)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Control Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+Tightening torque:
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+IN-03134
+
+C: INSPECTION
+1) Check that the EGR control valve has no deformation, cracks or other damages.
+2) Measure the resistance between EGR control valve terminals.
+
+3 2 1
+6 5 4
+
+EC-02819
+
+Terminal No.
+2 and 1
+2 and 3
+5 and 4
+5 and 6
+
+Standard
+22±2 Ω
+22±2 Ω
+22±2 Ω
+22±2 Ω
+
+EC(H4DO)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Pipe
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+7. EGR Pipe
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the clip (A) from the air intake boot.
+3) Loosen the clamp (B) connecting the air intake boot and air cleaner case (rear).
+4) Loosen the clamp (C) which connects the air intake boot and throttle body.
+
+(C)
+(A)
+
+(B)
+
+IN-02979
+
+EC(H4DO)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Pipe
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+5) Remove the air intake boot from the throttle body, and move it to the left side wheel apron.
+
+FU-06482
+
+6) Remove the EGR pipe assembly from the water pipe assembly and the cylinder head RH.
+
+EC-02793
+
+EC(H4DO)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Pipe
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+7) Remove the EGR pipe from EGR pipe adapter.
+
+EC-02849
+
+8) Disconnect the connector from the throttle body.
+
+EC-02945
+
+EC(H4DO)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Pipe
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+9) Remove the bolts which secure the throttle body and the blow-by hose stay to the intake manifold, and tilt
+the throttle body to the rear side of vehicle.
+
+EC-02795
+
+10) Remove the bolts and nuts that hold the EGR pipe to the intake manifold and the water pipe assembly,
+and remove the EGR pipe.
+
+EC-02843
+
+EC(H4DO)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Pipe
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+B: INSTALLATION
+1) Temporarily install the EGR pipe to the intake manifold and water pipe assembly, and tighten the EGR
+pipe in numerical order as shown in the figure.
+NOTE:
+Use a new gasket.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+2
+2
+
+1
+EC-02880
+
+2) Install the throttle body to the intake manifold together with the blow-by hose stay.
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+EC-02795
+
+EC(H4DO)-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Pipe
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+3) Connect the connector to the throttle body.
+
+EC-02945
+
+4) Temporarily install the EGR pipe to EGR pipe adapter.
+
+EC-02849
+
+EC(H4DO)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Pipe
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+5) Temporarily install the EGR pipe assembly to the water pipe assembly and cylinder head assembly, and
+tighten the EGR pipe assembly in numerical order as shown in the figure.
+Tightening torque:
+T1: 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+T2: 51 N·m (5.2 kgf-m, 37.6 ft-lb)
+T2
+
+3
+
+T2
+2
+
+T1
+
+T1
+1
+
+EC-02797
+
+6) Install the air intake boot. <Ref. to IN(H4DO)-13, INSTALLATION, Air Intake Boot.>
+7) Connect the battery ground terminal.
+
+SC-02510
+
+C: INSPECTION
+Check that the EGR pipe assembly and EGR pipe have no deformation, cracks or other damages.
+
+EC(H4DO)-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Level Sensor
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+8. Fuel Level Sensor
+A: REMOVAL
+For removal procedures, refer to the “FU(H4DO)” section. <Ref. to FU(H4DO)-143, REMOVAL, Fuel Level
+Sensor.>
+
+B: INSTALLATION
+For installation procedures, refer to the “FU(H4DO)” section. <Ref. to FU(H4DO)-143, INSTALLATION, Fuel
+Level Sensor.>
+
+C: INSPECTION
+For inspection procedures, refer to the “FU(H4DO)” section. <Ref. to FU(H4DO)-144, INSPECTION, Fuel
+Level Sensor.>
+
+EC(H4DO)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+9. Fuel Sub Level Sensor
+A: REMOVAL
+For removal procedures, refer to the “FU(H4DO)” section. <Ref. to FU(H4DO)-147, REMOVAL, Fuel Sub
+Level Sensor.>
+
+B: INSTALLATION
+For installation procedures, refer to the “FU(H4DO)” section. <Ref. to FU(H4DO)-150, INSTALLATION, Fuel
+Sub Level Sensor.>
+
+C: INSPECTION
+For inspection procedures, refer to the “FU(H4DO)” section. <Ref. to FU(H4DO)-151, INSPECTION, Fuel
+Sub Level Sensor.>
+
+EC(H4DO)-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drain Filter
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+10.Drain Filter
+A: SPECIFICATION
+The leak check valve assembly is a non-disassembled part. Do not remove the drain filter from the leak check
+valve assembly. Refer to “Canister” for removal and installation procedures. <Ref. to EC(H4DO)-9, REMOVAL, Canister.> <Ref. to EC(H4DO)-17, INSTALLATION, Canister.>
+
+EC(H4DO)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Leak Check Valve Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+11.Leak Check Valve Assembly
+A: REMOVAL
+Refer to “Canister” for removal procedures. <Ref. to EC(H4DO)-9, REMOVAL, Canister.>
+
+B: INSTALLATION
+Refer to “Canister” for installation procedures. <Ref. to EC(H4DO)-17, INSTALLATION, Canister.>
+
+C: DISASSEMBLY
+Disconnect the drain tube from the leak check valve assembly.
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+(a)
+
+EC-02771
+
+(a)
+
+Retainer
+
+EC-02800
+
+EC(H4DO)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Leak Check Valve Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+D: ASSEMBLY
+Assemble the parts in the reverse order of disassembly while being careful of the following.
+• Connect the quick connector as shown in the figure.
+CAUTION:
+• Check that there is no damage or dust on the quick connector. If necessary, clean the seal surface
+of the pipe.
+• When connecting the quick connector, securely insert the pipe all the way before locking the retainer.
+• When it is difficult to lock the retainer, make sure that the pipe is securely inserted.
+• Make sure that the quick connector is securely connected.
+
+(a)
+(a)
+
+(a)
+
+EC-02779
+
+(a)
+
+Retainer
+
+EC(H4DO)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Leak Check Valve Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+E: INSPECTION
+1. CHECK SWITCHING VALVE
+1) Check the resistance between switching valve terminals.
+
+4 3 2 1
+8 7 6 5
+
+EC-02813
+
+Terminal No.
+
+Standard
+27+3 –2 Ω (when 20°C (68°F))
+31±4 Ω (when 60°C (140°F))
+
+1 and 5
+
+2) Disconnect the drain tube from the leak check valve assembly.
+
+EC-02801
+
+EC(H4DO)-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Leak Check Valve Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+3) Check that air is discharged from (B) when air is blown into (A).
+
+(B)
+(A)
+
+EC-03409
+
+4) Connect the battery positive terminal to the terminal No. 5 and the battery negative terminal to the terminal
+No. 1. Check that air does not come out from (B) when air is blown into (A).
+
+4 3 2 1
+8 7 6 5
+(B)
+(A)
+
+EC-03410
+
+EC(H4DO)-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Leak Check Valve Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+2. CHECK VACUUM PUMP
+1) Connect the battery positive terminal to terminal No. 3 and the battery ground terminal to terminal No. 4,
+and inspect the vacuum pump operation.
+CAUTION:
+Do not operate the vacuum pump for 5 minutes or more.
+
+4 3 2 1
+8 7 6 5
+
+EC-02804
+
+3. CHECK PRESSURE SENSOR
+1) Connect dry-cell battery positive terminal to terminal No. 6 and dry-cell battery ground terminal to terminal
+No. 8, circuit tester positive terminal to terminal No. 7 and the circuit tester negative terminal to terminal No. 8.
+NOTE:
+• Use new dry-cell batteries.
+• Using circuit tester, check the voltage of a single dry-cell battery is 1.6 V or more. And also check the voltage of three batteries in series is between 4.8 V and 5.2 V.
+
+4 3 2 1
+8 7 6 5
+
+V
+1.5V
+
+1.5V
+
+1.5V
+4.8
+
+5.2V
+EC-02805
+
+EC(H4DO)-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Leak Check Valve Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+2) Check the voltage at a normal atmospheric pressure.
+NOTE:
+The atmospheric pressure at higher altitude is lower than normal. Therefore, the voltage is lower than the
+standard value.
+Terminal No.
+7 (+) and 8 (–)
+
+Standard
+Approx. 3.5 V (when 25°C (77°F))
+
+3) Connect the battery positive terminal to terminal No. 3 and the battery ground terminal to terminal No. 4,
+and check that there is a voltage drop from the voltage measured in Step 2) when the vacuum pump is operated.
+
+4 3 2 1
+8 7 6 5
+
+V
+1.5V
+
+1.5V
+
+1.5V
+4.8
+
+5.2V
+EC-02810
+
+4. OTHER INSPECTIONS
+Check that the drain tube has no cracks, damage or loose part.
+
+EC(H4DO)-45
+

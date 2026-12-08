@@ -1,0 +1,341 @@
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+• Flank contact
+Check item: Backlash is too small.
+Contact pattern
+
+• Toe contact (inside contact)
+Check item: Teeth contact area is too small.
+Contact pattern
+
+AT-00209
+
+AT-00210
+
+Corrective action: Reduce the thickness of pinion height adjusting washer according to the
+procedure for bringing drive pinion away from
+hypoid driven gear.
+
+AT-00213
+
+Corrective action: Reduce the thickness of pinion height adjusting washer according to the
+procedure for bringing drive pinion away from
+hypoid driven gear.
+
+AT-00213
+
+DI-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+• Heel contact (outside end contact)
+Check item: Teeth contact area is too small.
+Contact pattern
+
+(2) Hypoid gear backlash
+Backlash:
+0.10 — 0.20 mm (0.004 — 0.008 in)
+
+AT-00211
+
+DI-00099
+
+Corrective action: Increase thickness of pinion
+height adjusting washer according to the procedure for bringing drive pinion close to hypoid
+driven gear side.
+
+21) Remove the RH and LH side retainers.
+22) Install the O-ring to left and right side retainers.
+NOTE:
+Use new O-rings.
+23) Install the oil seal to the side retainer of both
+sides. <Ref. to DI-40, REPLACEMENT, Rear Differential Side Oil Seal.>
+24) Align the arrow mark on the differential carrier
+with the arrow mark on the side retainer when installing the side retainer.
+
+AT-00212
+
+20) If proper tooth contact is not obtained, readjust
+the drive pinion height by changing the RH and LH
+side retainer shims and the hypoid gear backlash.
+(1) Drive pinion height
+ST1 398507702 DUMMY SHAFT
+ST2 398507701 DIFFERENTIAL CARRIER
+GAUGE
+
+(B)
+
+DI-00543
+
+(A) Arrow mark (on the side retainer)
+(B) Arrow mark (on the differential carrier)
+
+ST2
+
+ST1
+
+DI-00084
+
+T = To + N – (H × 0.01) – 0.20 mm (0.008 in)
+T
+To
+N
+H
+
+(A)
+
+Thickness of pinion height adjusting washer mm (in)
+Thickness of washer temporarily inserted mm (in)
+Clearance of thickness gauge mm (in)
+Figure marked on drive pinion head
+
+DI-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+25) Apply liquid gasket to the bolts indicated by arrows, and tighten the bolts to the specified torque.
+Liquid gasket:
+THREE BOND 1110B (Part No. K0879Y0020)
+or equivalent
+
+27) Install the air breather cap.
+NOTE:
+When installing the air breather cap, do not tap section (A). Be sure to tap section (B) to install.
+
+Tightening torque:
+10.5 N·m (1.1 kgf-m, 7.7 ft-lb)
+
+(A)
+(B)
+
+DI-00461
+
+26) Install the gasket and rear cover, and tighten
+the bolts to specified torque.
+NOTE:
+Use a new gasket.
+Tightening torque:
+29.5 N·m (3.0 kgf-m, 21.8 ft-lb)
+
+DI-00674
+
+28) Install the drain plug.
+NOTE:
+Apply liquid gasket to the drain plug.
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or
+equivalent
+DI-00490
+
+Tightening torque:
+49 N·m (5.0 kgf-m, 36.1 ft-lb)
+29) Install the filler plug.
+NOTE:
+After installing the rear differential assembly to the
+vehicle, fill the gear oil, then apply liquid gasket,
+and install the rear differential assembly with specified torque. <Ref. to DI-16, REPLACEMENT, Differential Gear Oil.>
+
+DI-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+E: INSPECTION
+
+1. SIDE GEAR BACKLASH
+
+Wash all the disassembled parts clean, and examine them for wear, damage and other defects. Repair or replace the defective parts as necessary.
+1) Hypoid driven gear and drive pinion
+• If there is evidently an abnormal tooth contact,
+find out the cause and adjust until the teeth contact
+correctly. Replace the gear if there is an excessive
+worn or an incapable adjustment.
+• If crack, cutout or seizure is found, replace the
+parts as a set. Slight damage of some teeth can be
+corrected by oil stone or the like.
+2) Side gear and pinion mate gear
+• Replace if cracks, scoring or other defects are
+evident on the tooth surface.
+• Replace if thrust washer contact surface is worn
+or seized. Slight damages of the surface can be
+corrected by oil stones or equivalent.
+3) Bearing
+Replace if seizure, peeling, wear, rust, dragging
+during rotation, abnormal noise or other defect is
+evident.
+4) Thrust washer of the side gear and pinion mate
+gear:
+Replace if seized, flawed, abnormally worn or having other defects.
+5) Oil seal
+Replace if deformed or damaged, and at every disassembling.
+6) Differential carrier
+Replace if the bearing bores are worn or damaged.
+7) Differential case
+Replace if its sliding surfaces are abnormally worn,
+burned, or cracked.
+8) Companion flange
+Replace if the oil seal lip contact surface shows
+cracking.
+
+Using a dial gauge, check the backlash of side
+gear.
+Side gear backlash:
+0.10 — 0.20 mm (0.004 — 0.008 in)
+If the side gear backlash is not within the specification, select the side gear thrust washer and adjust
+the side gear backlash.
+
+DI-00315
+
+2. HYPOID DRIVEN GEAR BACKLASH
+Using a dial gauge, check the backlash of hypoid
+driven gear.
+Hypoid driven gear backlash:
+0.10 — 0.20 mm (0.004 — 0.008 in)
+If the hypoid driven gear backlash is not within the
+specification, adjust the side retainer shim or repair
+if necessary.
+
+DI-00099
+
+DI-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+3. HYPOID DRIVEN GEAR RUNOUT ON ITS
+BACK SURFACE
+Using a dial gauge, check the hypoid driven gear
+back surface runout.
+Hypoid driven gear back surface runout:
+0.05 mm (0.002 in)
+If the hypoid driven gear runout exceeds specification, replace the hypoid driven gear.
+
+6. COMPANION FLANGE
+1) If rust or dirt is attached to the companion flange,
+remove them.
+2) Set a dial gauge at a companion flange surface
+(mating surface of propeller shaft and companion
+flange), and then measure the companion flange
+runout.
+Limit of runout:
+0.08 mm (0.003 in)
+
+DI-00101
+DI-00360
+
+4. TOOTH CONTACT BETWEEN HYPOID
+DRIVEN GEAR AND DRIVE PINION
+Inspect the tooth contact between the hypoid driven gear and drive pinion. <Ref. to DI-24, ASSEMBLY, Rear Differential.>
+
+3) Set the gauge inside of the companion flange,
+and measure the runout.
+Limit of runout:
+0.08 mm (0.003 in)
+
+5. TOTAL PRELOAD
+Using a spring scale, check the total preload.
+Total preload:
+20.7 — 54.4 N (2.1 — 5.5 kgf, 4.7 — 12.2 lbf)
+If the total preload is not within the specification,
+adjust the side retainer shim.
+
+DI-00361
+
+DI-00117
+
+4) If either runout exceeds the limit, move the
+phase of companion flange and drive pinion 90°
+each, and find the point where the runout is within
+the limit.
+5) If the runout exceeds the limit after changing the
+phase, replace the companion flange and recheck
+the runout.
+6) If the runout exceeds the limit after replacing the
+companion flange, the drive pinion may be assembled incorrectly or bearing is faulty.
+
+DI-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+F: ADJUSTMENT
+1. SIDE GEAR BACKLASH
+Adjust the side gear backlash. <Ref. to DI-24, ASSEMBLY, Rear Differential.>
+
+2. HYPOID DRIVEN GEAR BACKLASH
+Adjust hypoid driven gear backlash. <Ref. to DI-24,
+ASSEMBLY, Rear Differential.>
+
+3. TOOTH CONTACT BETWEEN HYPOID
+DRIVEN GEAR AND DRIVE PINION
+Adjust the tooth contact between hypoid driven
+gear and drive pinion gear. <Ref. to DI-24, ASSEMBLY, Rear Differential.>
+
+4. TOTAL PRELOAD
+Adjust the side retainer shim. <Ref. to DI-24, ASSEMBLY, Rear Differential.>
+
+DI-37
+

@@ -1,0 +1,799 @@
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Input voltage (+)
+or
+Input voltage (–)
+
+Threshold Value
+> 3.589 V
+> 3.541 V
+
+Time Needed for Diagnosis:
+Input voltage (+): 1000 ms
+Input voltage (–): 1000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Input voltage (+)
+Input voltage (–)
+
+Threshold Value
+≤ 3.589 V
+≤ 3.541 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-61
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AB:DTC P0133 O2 SENSOR CIRCUIT SLOW RESPONSE (BANK 1 SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the slow response of front oxygen (A/F) sensor.
+Front oxygen (A/F) sensor cover has some ventilation holes for exhaust gas. Clogged ventilation holes are
+diagnosed.
+When the holes are clogged, the A/F output variation becomes slow comparing with the actual A/F variation
+because oxygen which reaches the zirconia layer is insufficient. Therefore, if the sensor cover holes are
+clogged, the rich to lean judgment in the ECM is delayed when the actual change from rich to lean occurs.
+Judge as NG when the actual movement in comparison to the ECM control amount is slow.
+
+(3)
+
+(1)
+
+(2)
+EN-08986
+
+(1)
+
+Cover
+
+(2)
+
+Zirconia
+
+(3)
+
+Clogging
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(A)
+
+(1)
+
+(C)
+
+(2)
+
+(B)
+
+(D)
+
+EN-09361
+
+(A)
+(D)
+
+Electromotive force
+Rich
+
+(B)
+
+Air fuel ratio
+
+(1)
+
+Exhaust gas
+
+(2)
+
+ZrO2
+
+GD(H4DOTC)-62
+
+(C)
+
+Lean
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Time needed for all secondary parameters to be in enable conditions
+Battery voltage
+Barometric pressure
+Closed loop control with main feedback
+Front oxygen (A/F) sensor impedance
+Elapsed time after starting the engine
+Engine coolant temperature
+Engine speed
+Vehicle speed
+Amount of intake air
+Engine load
+Learning value of EVAP conc. during purge
+Total time of operating canister purge
+
+Enable Conditions
+≥ 1024 ms
+≥ 10.9 V
+> 75 kPa (563 mmHg, 22.2 inHg)
+Operation
+0 Ω — 50 Ω
+≥ 120000 ms
+≥ 70 °C (158 °F)
+1000 rpm — 10000 rpm
+10 km/h — 200 km/h (6.2 MPH — 124.3 MPH)
+10 g/s — 31 g/s (0.35 oz/s — 1.09 oz/s)
+< 0.02 g/rev (0 oz/rev)
+< 0.2
+≥ 19.9 s
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis only once at a constant speed of 10 km/h — 200 km/h (6.2 MPH — 124.3 MPH) 120000
+ms or more after starting the engine.
+
+GD(H4DOTC)-63
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+Calculate faf difference every 32 ms × 4 , and the λ value difference. Calculate the diagnostic value after calculating 820 time(s).
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+parafca = td2faf/td2lmd
+where,
+td2faf (N) = td2faf (n–1) + |d2faf (n)|
+td2lmd (N) = td2lmd (n–1) + |d2lmd (n)|
+add up to 32 ms × 4 × 820 time(s).
+d2faf (n) = (faf (n) – faf (n–1)) – (faf (n–1) – faf (n–2))
+d2lmd (n) = (lmd (n) – lmd (n–1)) – (lmd (n–1) – lmd (n–2))
+faf = main feedback compensation coefficient every 128 milliseconds
+lmd = output lambda every 128 milliseconds
+
+Threshold Value
+> 0.22
+
+Time Needed for Diagnosis: 32 ms × 4 × 820 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+parafca = td2faf/td2lmd
+where,
+td2faf (N) = td2faf (n–1) + |d2faf (n)|
+td2lmd (N) = td2lmd (n–1) + |d2lmd (n)|
+add up to 32 ms × 4 × 820 time(s).
+d2faf (n) = (faf (n) – faf (n–1)) – (faf (n–1) – faf (n–2))
+d2lmd (n) = (lmd (n) – lmd (n–1)) – (lmd (n–1) – lmd (n–2))
+faf = main feedback compensation coefficient every 128 milliseconds
+lmd = output lambda every 128 milliseconds
+
+Threshold Value
+≤ 0.22
+
+Time Needed for Diagnosis: 32 ms × 4 × 820 time(s)
+
+GD(H4DOTC)-64
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AC:DTC P0134 O2 SENSOR CIRCUIT NO ACTIVITY DETECTED (BANK 1 SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+Detect open circuits of the sensor.
+Judge as NG when the impedance of the element is large.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(A)
+
+(1)
+
+(C)
+
+(2)
+
+(B)
+
+(D)
+
+EN-09361
+
+(A)
+(D)
+
+Electromotive force
+Rich
+
+(B)
+
+Air fuel ratio
+
+(1)
+
+Exhaust gas
+
+(2)
+
+ZrO2
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-65
+
+(C)
+
+Lean
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Time of heater control duty at 70 % or
+more
+Front oxygen (A/F) sensor impedance.
+
+Threshold Value
+≥ 10.9 V
+≥ 36000 ms
+> 500 Ω
+
+Time Needed for Diagnosis: 5000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Front oxygen (A/F) sensor impedance.
+
+Threshold Value
+≥ 10.9 V
+≤ 500 Ω
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-66
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AD:DTC P0137 O2 SENSOR CIRCUIT LOW VOLTAGE (BANK 1 SENSOR 2)
+1. OUTLINE OF DIAGNOSIS
+Detect continuity NG of the oxygen sensor. If the oxygen sensor voltage reading is not within the probable
+range considering the operating conditions, judge as NG.
+
+2. COMPONENT DESCRIPTION
+
+(E)
+(3)
+V
+
+(1)
+
+(F)
+
+(A)
+
+(2)
+
+(2)
+
+(C)
+
+(B)
+
+(D)
+
+EN-01696
+
+(A)
+(D)
+
+Electromotive force
+Lean
+
+(B)
+(E)
+
+Air fuel ratio
+Theoretical air fuel ratio
+
+(C)
+(F)
+
+Rich
+Comparative voltage
+
+(1)
+
+Atmosphere
+
+(2)
+
+Exhaust gas
+
+(3)
+
+Electromotive force
+
+GD(H4DOTC)-67
+
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Used for abnormality judgment
+Secondary Parameters
+
+Enable Conditions
+
+High
+Secondary air system
+Closed loop control at the oxygen sensor
+Misfire detection every 200 rotations
+Front oxygen (A/F) sensor compensation coefficient
+Battery voltage
+Engine coolant temperature
+Low (1)
+Secondary air system
+Closed loop control at the oxygen sensor
+Misfire detection every 200 rotations
+Front oxygen (A/F) sensor compensation coefficient
+Battery voltage
+Engine coolant temperature
+Amount of intake air
+Low (2)
+Secondary air system
+Closed loop control at the oxygen sensor
+Misfire detection every 200 rotations
+Front oxygen (A/F) sensor compensation coefficient
+Battery voltage
+Engine coolant temperature
+Amount of intake air
+Current continuation time of the rear oxygen sensor heater
+Low (3)
+Secondary air system
+Closed loop control at the oxygen sensor
+Misfire detection every 200 rotations
+Front oxygen (A/F) sensor compensation coefficient
+Battery voltage
+Engine coolant temperature
+Amount of intake air
+Current continuation time of the rear oxygen sensor heater
+Fuel cut
+
+Not in operation
+In operation
+< 65535 time(s)
+Not in limit value
+≥ 10.9 V
+≥ 70 °C (158 °F)
+Not in operation
+In operation
+< 65535 time(s)
+Not in limit value
+≥ 10.9 V
+≥ 70 °C (158 °F)
+≥ 10 g/s (0.35 oz/s)
+Not in operation
+In operation
+< 65535 time(s)
+Not in limit value
+≥ 10.9 V
+≥ 70 °C (158 °F)
+< 10 g/s (0.35 oz/s)
+≥ 25000 ms
+Not in operation
+In operation
+< 65535 time(s)
+Not in limit value
+≥ 10.9 V
+≥ 70 °C (158 °F)
+< 10 g/s (0.35 oz/s)
+≥ 25000 ms
+Experienced
+
+Used for normality judgment
+Secondary Parameters
+Secondary air system
+Closed loop control at the oxygen sensor
+Misfire detection every 200 rotations
+Front oxygen (A/F) sensor compensation coefficient
+Battery voltage
+Engine coolant temperature
+
+Enable Conditions
+Not in operation
+In operation
+< 65535 time(s)
+Not in limit value
+≥ 10.9 V
+≥ 70 °C (158 °F)
+
+4. GENERAL DRIVING CYCLE
+After starting the engine, continuously perform the diagnosis with the same engine condition.
+
+GD(H4DOTC)-68
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+High
+Sensor output voltage
+Low
+Sensor output voltage
+
+Threshold Value
+
+DTC
+P0138
+
+> 1.2 V
+P0137
+< 0.03 V
+
+Time Needed for Diagnosis:
+High: 2500 ms
+Low (1): 20000 ms
+Low (2): 150000 ms
+Low (3): Value from Map
+Map
+Fuel cut time (s)
+Time Needed for Diagnosis (s)
+
+0
+150000
+
+2000
+150000
+
+10000
+150000
+
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+High
+Sensor output voltage
+Low
+Sensor output voltage
+
+Threshold Value
+
+DTC
+P0138
+
+≤ 1.2 V
+P0137
+≥ 0.03 V
+
+Time Needed for Diagnosis:
+High: Less than 1 second
+Low (1): Less than 1 second
+Low (2): Less than 1 second
+Low (3): Less than 1 second
+
+AE:DTC P0138 O2 SENSOR CIRCUIT HIGH VOLTAGE (BANK 1 SENSOR 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0137. <Ref. to GD(H4DOTC)-67, DTC P0137 O2 SENSOR CIRCUIT LOW VOLTAGE (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-69
+
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AF:DTC P013A O2 SENSOR SLOW RESPONSE - RICH TO LEAN (BANK 1 SENSOR 2)
+1. OUTLINE OF DIAGNOSIS
+Detect the slow response of rich → lean for rear oxygen sensor output.
+When the deceleration fuel cut has occurred, detect the trouble by calculating the time when the rear oxygen
+sensor output passes through the predetermined range of voltages.
+Judge as NG when the response time is larger than the threshold value.
+
+2. COMPONENT DESCRIPTION
+
+(E)
+(3)
+V
+
+(1)
+
+(F)
+
+(A)
+
+(2)
+
+(2)
+
+(C)
+
+(B)
+
+(D)
+
+EN-01696
+
+(A)
+(D)
+
+Electromotive force
+Lean
+
+(B)
+(E)
+
+Air fuel ratio
+Theoretical air fuel ratio
+
+(C)
+(F)
+
+Rich
+Comparative voltage
+
+(1)
+
+Atmosphere
+
+(2)
+
+Exhaust gas
+
+(3)
+
+Electromotive force
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Rear oxygen sensor closed loop control
+Current calculation time of the rear oxygen sensor heater after starting
+Engine speed when fuel cut starts
+Rear oxygen sensor voltage when fuel
+cut starts
+Fuel cut time
+Engine coolant temperature when fuel
+cut starts
+Estimated temperature of rear oxygen
+sensor element when fuel cut starts
+
+Enable Conditions
+> 10.9 V
+Operation
+≥ 180000 ms
+≥ 1400 rpm
+≥ 0.55 V
+≥ 5000 ms
+≥ 70 °C (158 °F)
+≥ 450 °C (842 °F)
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis once during deceleration fuel cut from a constant and high speed driving, when rear oxygen sensor is warmed up sufficiently.
+
+GD(H4DOTC)-70
+
+12FO_US.book
+
+71 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+Detect the trouble by calculating the response time of the rear oxygen sensor during fuel cut.
+Rear oxygen sensor (V)
+(F)
+(A)
+(B)
+
+(C)
+(D)
+(G)
+
+(H)
+
+(E)
+
+Fuel cut on deceleration
+EN-09344
+
+(A)
+(D)
+(G)
+
+0.55 V
+0.15 V
+Normal
+
+(B)
+(E)
+(H)
+
+0.50 V
+0V
+Malfunction
+
+(C)
+(F)
+
+0.20 V
+Diagnostic parameter
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Time when rear oxygen sensor voltage
+changed from 0.5 V to 0.2 V.
+
+Threshold Value
+> 837 ms
+
+Time Needed for Diagnosis: 10 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+
+Judgment Value
+Malfunction Criteria
+Time when rear oxygen sensor voltage
+changed from 0.5 V to 0.2 V.
+
+Threshold Value
+≤ 837 ms
+
+Time Needed for Diagnosis: 10 seconds
+
+GD(H4DOTC)-71
+

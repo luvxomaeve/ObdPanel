@@ -1,0 +1,720 @@
+12FO_US.book
+
+164 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Duty ratio of “ON”
+Terminal output voltage
+
+Threshold Value
+< 0.75
+Low
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Terminal output voltage
+
+Threshold Value
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-164
+
+12FO_US.book
+
+165 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CF:DTC P0459 EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE
+CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the purge control solenoid valve.
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(B)
+
+(A)
+
+EN-02197
+
+(A)
+
+To canister
+
+(B)
+
+To intake manifold
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+
+Enable Conditions
+≥ 10.9 V
+≥ 1 second
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis after starting the engine.
+
+GD(H4DOTC)-165
+
+12FO_US.book
+
+166 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Duty ratio of “ON”
+Terminal output voltage
+
+Threshold Value
+≥ 0.25
+High
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Terminal output voltage
+
+Threshold Value
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-166
+
+12FO_US.book
+
+167 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CG:DTC P0461 FUEL LEVEL SENSOR “A” CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect malfunctions of the fuel level sensor output property.
+If the fuel level does not vary in a particular driving condition / engine condition where it should, judge as NG.
+
+2. COMPONENT DESCRIPTION
+
+(A)
+
+0
+
+(B)
+
+EN-08989
+
+(A)
+
+Fuel level
+
+(B)
+
+Resistance
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-167
+
+12FO_US.book
+
+168 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Accumulated amount of intake air
+Max. – min. values of fuel level output
+Battery voltage
+Engine speed
+Elapsed time after starting the engine
+
+Threshold Value
+≥ 165375 g (5832.78 oz)
+< 2.6 2 (0.69 US gal, 0.57 Imp gal)
+≥ 10.9 V
+< 6500 rpm
+≥ 5000 ms
+
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Accumulated amount of intake air
+Max. – min. values of fuel level output
+Battery voltage
+Engine speed
+Elapsed time after starting the engine
+
+Threshold Value
+≥ 165375 g (5832.78 oz)
+≥ 2.6 2 (0.69 US gal, 0.57 Imp gal)
+≥ 10.9 V
+< 6500 rpm
+≥ 5000 ms
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-168
+
+12FO_US.book
+
+169 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CH:DTC P0462 FUEL LEVEL SENSOR “A” CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of fuel level sensor. Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(5)
+
+(1)
+
+(4)
+
+(2)
+
+(3)
+
+EN-05371
+
+(1)
+(2)
+
+Engine control module (ECM)
+Fuel level sensor
+
+(3)
+(4)
+
+Fuel sub level sensor
+Detecting circuit
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-169
+
+(5)
+
+Body integrated unit
+
+12FO_US.book
+
+170 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Output voltage
+
+Threshold Value
+≥ 10.9 V
+≥ 3000 ms
+< 0.173 V
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Output voltage
+
+Threshold Value
+≥ 10.9 V
+≥ 3000 ms
+≥ 0.173 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-170
+
+12FO_US.book
+
+171 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CI: DTC P0463 FUEL LEVEL SENSOR “A” CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of fuel level sensor. Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(5)
+
+(1)
+
+(4)
+
+(2)
+
+(3)
+
+EN-05371
+
+(1)
+(2)
+
+Engine control module (ECM)
+Fuel level sensor
+
+(3)
+(4)
+
+Fuel sub level sensor
+Detecting circuit
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-171
+
+(5)
+
+Body integrated unit
+
+12FO_US.book
+
+172 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Output voltage
+
+Threshold Value
+≥ 10.9 V
+≥ 3000 ms
+≥ 7.212 V
+
+Time Needed for Diagnosis: 1000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Output voltage
+
+Threshold Value
+≥ 10.9 V
+≥ 3000 ms
+< 7.212 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-172
+
+12FO_US.book
+
+173 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CJ:DTC P0464 FUEL LEVEL SENSOR CIRCUIT INTERMITTENT
+1. OUTLINE OF DIAGNOSIS
+Detect the unstable output faults from the fuel level sensor caused by noise. Judge as NG when the max. value and cumulative value of output voltage variation of the fuel level sensor is larger than the threshold value.
+
+2. ENABLE CONDITION
+Malfunction Criteria
+Engine speed
+Elapsed time after starting the engine
+Battery voltage
+Idle switch
+Fuel level
+
+Vehicle speed = 0 km/h (0 MPH)
+
+Threshold Value
+≥ 500 rpm
+≥ 1 second
+≥ 10.9 V
+ON
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+and
+< 54.4 2 (14.37 US gal, 11.97 Imp gal)
+≥ 10000 ms
+
+3. GENERAL DRIVING CYCLE
+• Always perform the diagnosis continuously at idle speed.
+• Pay attention to the fuel level.
+
+GD(H4DOTC)-173
+
+12FO_US.book
+
+174 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+4. DIAGNOSTIC METHOD
+Calculate the Max. value (DELFLMAX) and cumulative value (SUMFL) of output voltage variation of fuel level
+sensor during 12.2 seconds. Judge it normal when both max. and cumulative values are not over the threshold value. Otherwise, when either of them is over the threshold value, the diagnosis counter counts up. Judge
+as NG if the counter indicated 4 time(s).
+
+Diagnosis condition
+
+(A)
+
+Diagnosis timer
+
+Fuel level sensor
+A/D value
+
+(C)
+(D)
+
+Amount of Fuel level
+output voltage variation
+
+Calculate the Max. value (DELFLMAX)
+and the cumulative value (SUMFL).
+6
+5
+4
+3
+2
+1
+Diagnosis counter
+
+0
+
+(B)
+EN-05569
+
+(A)
+(D)
+
+12288 ms
+Normal
+
+(B)
+
+NG at 4 time(s) counts
+
+GD(H4DOTC)-174
+
+(C)
+
+Malfunction
+
+12FO_US.book
+
+175 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Integrated times of the condition reaching
+follows,
+DELFLMAX
+or
+SUMFL
+At this time,
+DELFLMAX: Maximum difference of sensor output for 12288 ms
+SUMFL: Integrated value of the sensor
+output deviation for12288 ms
+
+Threshold Value
+≥ 4 time(s)
+≥ Value from Map
+≥ 25.92 V
+
+Map
+Fuel level (2, US gal, Imp gal)
+
+0, 0, 0
+
+Measured voltage (V)
+
+0.27
+
+10, 2.64,
+2.2
+0.27
+
+20, 5.28,
+4.4
+0.426
+
+30, 7.93,
+6.6
+0.582
+
+40, 10.57,
+8.8
+0.738
+
+50, 13.21,
+11
+0.894
+
+60, 15.85,
+13.2
+0.894
+
+The diagnosis counter does not count up when the following conditions are completed within 12288 ms.
+Maximum value – minimum value of change of tank
+pressure during 12288 ms
+Maximum value – minimum value of battery voltage
+during 12288 ms
+
+≥ 0 kPa (0.375 mmHg, 0 inHg)
+≥ 0.969 V
+
+Time Needed for Diagnosis: 12288 ms × 4 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+DELFLMAX
+SUMFL
+At this time,
+DELFLMAX: Maximum difference of sensor output
+for 12288 ms
+SUMFL: Integrated value of the sensor output deviation for12288 ms
+
+Threshold Value
+< Value from Map
+< 25.92 V
+
+Time Needed for Diagnosis: 12288 ms
+
+GD(H4DOTC)-175
+
+12FO_US.book
+
+176 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CK:DTC P0500 VEHICLE SPEED SENSOR “A”
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when outside of the judgment value.
+Judge NG when the received data from ABSCM&H/U is abnormal vehicle speed, and the vehicle speed data
+is impossible.
+
+2. COMPONENT DESCRIPTION
+Vehicle speed signals are taken in to the ABS control module and hydraulic control unit, and normal/erroneous data of the ABS wheel speed sensor is received by CAN communication from the ABS control module
+and hydraulic control unit.
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+
+Enable Conditions
+≥ 10.9 V
+≥ 2000 ms
+
+4. GENERAL DRIVING CYCLE
+Always perform diagnosis more than 2000 ms after starting the engine.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Front ABS wheel speed sensor status
+Either of the following is established
+Front left wheel speed
+Front right wheel speed
+
+Threshold Value
+Malfunction
+≥ 300 km/h (186.4 MPH)
+≥ 300 km/h (186.4 MPH)
+
+Time Needed for Diagnosis: 512 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Front left wheel speed
+
+Front right wheel speed
+
+Threshold Value
+> 0 km/h (0 MPH)
+and
+< 300 km/h (186.4 MPH)
+> 0 km/h (0 MPH)
+and
+< 300 km/h (186.4 MPH)
+
+Time Needed for Diagnosis: 512 ms
+
+GD(H4DOTC)-176
+

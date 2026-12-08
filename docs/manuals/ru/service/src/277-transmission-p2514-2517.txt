@@ -1,0 +1,291 @@
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Mounting System
+AUTOMATIC TRANSMISSION
+
+10.Transmission Mounting System
+
+7) Remove the transmission rear crossmember.
+
+A: REMOVAL
+1. PITCHING STOPPER
+1) Disconnect the ground cable from battery.
+2) Remove the air intake boot assembly. (non-turbo model) <Ref. to IN(H4DO)-13, REMOVAL, Air
+Intake Boot.>
+3) Remove the intercooler. (turbo model) <Ref. to
+IN(H4DOTC)-13, REMOVAL, Intercooler.>
+4) Remove the pitching stopper.
+
+AT-03697
+
+8) Remove the rear cushion rubber.
+
+B: INSTALLATION
+1. PITCHING STOPPER
+1) Install the pitching stopper.
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 58 N·m (5.9 kgf-m, 42.8 ft-lb)
+
+AT-00023
+
+2. TRANSMISSION REAR CROSSMEMBER
+AND REAR CUSHION RUBBER
+1) Disconnect the ground cable from battery.
+2) Lift up the vehicle.
+3) Remove the center exhaust pipe. (non-turbo
+model) <Ref. to EX(H4DO)-12, REMOVAL, Center
+Exhaust Pipe.>
+4) Remove the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-7, REMOVAL, Center Exhaust Pipe.>
+5) Remove the heat shield cover.
+
+T2
+
+T1
+
+AT-00025
+
+2) Install the air intake boot assembly. (non-turbo
+model) <Ref. to IN(H4DO)-13, INSTALLATION, Air
+Intake Boot.>
+3) Install the intercooler. (turbo model) <Ref. to
+IN(H4DOTC)-14, INSTALLATION, Intercooler.>
+
+AT-04522
+
+6) Set the transmission jack under transmission.
+NOTE:
+Make sure that the support plate of transmission
+jack does not touch the oil pan.
+
+4AT-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Mounting System
+AUTOMATIC TRANSMISSION
+
+2. TRANSMISSION REAR CROSSMEMBER
+AND REAR CUSHION RUBBER
+1) Install the rear cushion rubber.
+Tightening torque:
+40 N·m (4.1 kgf-m, 29.5 ft-lb)
+2) Install the transmission rear crossmember.
+Tightening torque:
+T1: 35 N·m (3.6 kgf-m, 25.8 ft-lb)
+T2: 70 N·m (7.1 kgf-m, 51.6 ft-lb)
+T1
+T2
+
+T2
+
+AT-03698
+
+3) Remove the transmission jack.
+4) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+5) Install the center exhaust pipe. (non-turbo model) <Ref. to EX(H4DO)-12, INSTALLATION, Center
+Exhaust Pipe.>
+6) Install the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-8, INSTALLATION,
+Center Exhaust Pipe.>
+7) Lower the vehicle.
+8) Connect the battery ground terminal.
+
+C: INSPECTION
+If problems are found in the following inspection,
+repair or replace the part.
+
+1. PITCHING STOPPER
+Check that there is no bend or damage on the
+pitching stopper. Check that there are no cracks,
+hardening or damage on rubber parts.
+
+2. TRANSMISSION REAR CROSSMEMBER
+AND REAR CUSHION RUBBER
+Check that there is no bend or damage on the
+crossmember. Check that there are no cracks,
+hardening, or damage on cushion rubbers.
+
+4AT-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Extension Case Oil Seal
+AUTOMATIC TRANSMISSION
+
+11.Extension Case Oil Seal
+A: INSPECTION
+Inspect there is no ATF leakage from the joint of
+transmission and propeller shaft. If a leak is found,
+replace the oil seal and inspect the propeller shaft.
+<Ref. to 4AT-50, REPLACEMENT, Extension
+Case Oil Seal.>
+
+B: REPLACEMENT
+1) Lift up the vehicle.
+2) Clean the transmission exterior.
+3) Remove the drain plug (ATF) to drain ATF.
+CAUTION:
+Directly after the vehicle has been running or
+the engine has been long idle running, the ATF
+is hot. Be careful not to burn yourself.
+4) Tighten the drain plug (ATF).
+NOTE:
+Use a new gasket.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+(A)
+
+8) Remove the propeller shaft. <Ref. to DS-10, REMOVAL, Propeller Shaft.>
+9) Using the ST, remove the oil seal.
+ST 398527700
+PULLER ASSY
+10) Using the ST, install the oil seal.
+NOTE:
+Use a new oil seal.
+ST 498057300
+INSTALLER
+11) Install the propeller shaft. <Ref. to DS-11, INSTALLATION, Propeller Shaft.>
+12) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+13) Install the rear exhaust pipe. (non-turbo model)
+<Ref. to EX(H4DO)-14, INSTALLATION, Rear Exhaust Pipe.>
+14) Install the center exhaust pipe (rear). <Ref. to
+EX(H4DOTC)-12, INSTALLATION, Rear Exhaust
+Pipe.>
+15) Lower the vehicle.
+16) Fill with ATF. <Ref. to 4AT-27, Automatic
+Transmission Fluid.>
+17) Bleed the air of control valve. <Ref. to 4AT-65,
+PROCEDURE, Air Bleeding of Control Valve.>
+18) Check the level and leaks of the ATF. <Ref. to
+4AT-27, INSPECTION, Automatic Transmission
+Fluid.>
+
+(B)
+
+AT-04829
+
+(A) Oil pan
+(B) Drain plug (ATF)
+
+5) Remove the rear exhaust pipe. (non-turbo model) <Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust Pipe.>
+6) Remove the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-12, REMOVAL,
+Rear Exhaust Pipe.>
+7) Remove the heat shield cover.
+
+AT-04522
+
+4AT-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Differential Side Retainer Oil Seal
+AUTOMATIC TRANSMISSION
+
+12.Differential Side Retainer Oil
+Seal
+A: INSPECTION
+Check for leakage of gear oil from differential side
+retainer oil seal part. If there is an oil leak, replace
+the oil seal and inspect the drive shaft.
+
+B: REPLACEMENT
+1) Lift up the vehicle.
+2) Remove the center exhaust pipe.
+• Non-turbo model
+<Ref. to EX(H4DO)-12, REMOVAL, Center Exhaust Pipe.>
+• Turbo model
+<Ref. to EX(H4DOTC)-7, REMOVAL, Center Exhaust Pipe.>
+3) Remove the differential gear oil drain plug using
+TORX® bit T70, and then drain differential gear oil.
+CAUTION:
+• The differential gear oil will be extremely hot
+after driving. Be careful not to receive burns.
+• Be careful not to spill the differential gear oil
+on exhaust pipe to prevent it from emitting
+smoke or causing fires. If differential gear oil is
+spilled on the exhaust pipe, wipe it off completely.
+
+6) Remove the differential side retainer oil seal using a screwdriver wrapped with vinyl tape etc.
+7) Using the ST, install the differential side retainer
+oil seal by lightly tapping with a plastic hammer.
+CAUTION:
+Apply differential gear oil to the oil seal lips,
+and install the oil seal while being careful not to
+deform the lip.
+NOTE:
+Use a new oil seal.
+ST 18675AA000 DIFFERENTIAL SIDE OIL
+SEAL INSTALLER
+ST
+
+AT-00029
+
+8) Using the ST, install the front drive shaft. <Ref.
+to DS-26, INSTALLATION, Front Drive Shaft.>
+ST 28399SA010 OIL SEAL PROTECTOR
+9) Install the center exhaust pipe.
+• Non-turbo model
+<Ref. to EX(H4DO)-12, INSTALLATION, Center
+Exhaust Pipe.>
+• Turbo model
+<Ref. to EX(H4DOTC)-8, INSTALLATION, Center
+Exhaust Pipe.>
+10) Lower the vehicle.
+11) Fill with differential gear oil through the oil level
+gauge hole. <Ref. to 4AT-29, Differential Gear Oil.>
+
+(A)
+AT-06748
+
+(A) Drain plug
+
+4) Tighten the differential gear oil drain plug.
+NOTE:
+Use a new gasket.
+Tightening torque:
+Aluminum gasket (silver)
+44 N·m (4.5 kgf-m, 32.5 ft-lb)
+Copper gasket (brown)
+70 N·m (7.1 kgf-m, 51.6 ft-lb)
+Metal gasket (black)
+70 N·m (7.1 kgf-m, 51.6 ft-lb)
+5) Separate the front drive shaft from the transmission. <Ref. to DS-26, REMOVAL, Front Drive
+Shaft.>
+
+4AT-51
+

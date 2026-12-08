@@ -1,0 +1,410 @@
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+DRIVE SHAFT SYSTEM
+
+9. General Diagnostic Table
+A: INSPECTION
+NOTE:
+Vibration while cruising may be caused by an unbalanced tire, improper tire inflation pressure, improper
+wheel alignment, etc.
+Symptoms
+Noise or vibration from propeller shaft
+
+Possible cause
+Center bearing
+
+Runout of propeller shaft
+
+Loose or gap at connections
+
+Abnormal wheel vibration
+
+Wheel is out of balance.
+
+Front wheel alignment
+Rear wheel alignment
+Front strut
+Rear shock absorber
+Front drive shaft
+Rear drive shaft
+Front hub unit bearing
+Rear hub unit bearing
+Noise from the underbody
+
+Wheel is out of balance.
+
+Front wheel alignment
+Rear wheel alignment
+Front strut
+Rear shock absorber
+
+DS-36
+
+Corrective action
+Check the center bearing. <Ref. to DS-12, CENTER BEARING FREE PLAY, INSPECTION, Propeller Shaft.>
+Check for deflection of the propeller shaft. <Ref.
+to DS-11, RUNOUT OF PROPELLER SHAFT,
+INSPECTION, Propeller Shaft.>
+Check the joints and connectors. <Ref. to DS-11,
+JOINTS AND CONNECTORS, INSPECTION,
+Propeller Shaft.>
+Check the spline and bearing. <Ref. to DS-11,
+SPLINES AND BEARING, INSPECTION, Propeller Shaft.>
+Check the wheel balance. <Ref. to WT-6,
+WHEEL BALANCING, INSPECTION, Tire and
+Wheel.>
+Check the front wheel alignment. <Ref. to FS-7,
+INSPECTION, Wheel Alignment.>
+Check the rear wheel alignment. <Ref. to RS-8,
+INSPECTION, Wheel Alignment.>
+Check the front strut. <Ref. to FS-23, INSPECTION, Front Strut.>
+Check the rear shock absorber. <Ref. to RS-14,
+INSPECTION, Rear Shock Absorber.>
+Check the front drive shaft. <Ref. to DS-30,
+INSPECTION, Front Drive Shaft.>
+Check the rear drive shaft. <Ref. to DS-35,
+INSPECTION, Rear Drive Shaft.>
+Check the front hub unit bearing. <Ref. to DS-18,
+INSPECTION, Front Hub Unit Bearing.>
+Check the rear hub unit bearing. <Ref. to DS-25,
+INSPECTION, Rear Hub Unit Bearing.>
+Check the wheel balance. <Ref. to WT-6,
+WHEEL BALANCING, INSPECTION, Tire and
+Wheel.>
+Check the front wheel alignment. <Ref. to FS-7,
+INSPECTION, Wheel Alignment.>
+Check the rear wheel alignment. <Ref. to RS-8,
+INSPECTION, Wheel Alignment.>
+Check the front strut. <Ref. to FS-23, INSPECTION, Front Strut.>
+Check the rear shock absorber. <Ref. to RS-14,
+INSPECTION, Rear Shock Absorber.>
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+VEHICLE DYNAMICS CONTROL (VDC)
+
+VDC
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+
+Page
+General Description ...................................................................................2
+VDC Control Module and Hydraulic Control Unit (VDCCM&H/U) ..............7
+ABS Sequence Control ............................................................................13
+VDC Sequence Control ............................................................................16
+Yaw Rate and G Sensor ..........................................................................19
+Steering Angle Sensor .............................................................................21
+Front ABS Wheel Speed Sensor ..............................................................23
+Rear ABS Wheel Speed Sensor ..............................................................25
+Front Magnetic Encoder ...........................................................................26
+Rear Magnetic Encoder ...........................................................................27
+VDC OFF Switch ......................................................................................28
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+VEHICLE DYNAMICS CONTROL (VDC)
+
+1. General Description
+A: SPECIFICATION
+Item
+ABS wheel speed sensor
+gap (for reference)
+ABS wheel speed sensor
+Identifications of harness
+(marks, color)
+
+VDCCM&H/U Identification
+
+Front
+Rear
+Front
+Rear
+
+RH
+LH
+RH
+LH
+
+AT
+MT
+
+VDC-2
+
+Specification or identification
+0.77 — 1.43 mm (0.030 — 0.056 in)
+0.64 — 1.56 mm (0.025 — 0.061 in)
+K1 (White)
+K2 (Yellow)
+P3 (Aqua)
+P4 (Brown)
+Z6
+Z7
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+VEHICLE DYNAMICS CONTROL (VDC)
+
+B: COMPONENT
+1. ABS WHEEL SPEED SENSOR
+
+(3)
+
+T1
+T1
+
+(5)
+
+(4)
+T1
+(2)
+
+(1)
+
+T2
+
+VDC00520
+
+(1)
+(2)
+
+Front ABS wheel speed sensor
+Front housing
+
+(3)
+
+Rear ABS wheel speed sensor
+
+(4)
+(5)
+
+Hub unit bearing
+Magnetic encoder
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.76, 5.5)
+T2: 33 (3.36, 24.3)
+
+VDC-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+VEHICLE DYNAMICS CONTROL (VDC)
+
+2. YAW RATE & G SENSOR
+T
+
+(1)
+
+T
+
+(2)
+
+VDC00447
+
+(1)
+
+Yaw rate & G sensor
+
+(2)
+
+Bracket
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 7.5 (0.76, 5.5)
+
+3. STEERING ANGLE SENSOR
+
+(1)
+
+VDC00196
+
+(1) Steering angle sensor
+
+VDC-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+VEHICLE DYNAMICS CONTROL (VDC)
+
+4. VDC CONTROL MODULE & HYDRAULIC CONTROL UNIT (VDCCM&H/U)
+(3)
+
+(4)
+
+(5)
+
+(2)
+
+(7)
+
+(6)
+(1)
+
+(9)
+
+(8)
+T2
+(10)
+T1
+T2
+
+T2
+
+(11)
+
+VDC00480
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+VDC control module and hydraulic
+control unit (VDCCM&H/U)
+Front RH outlet
+Rear LH outlet
+Rear RH outlet
+Front LH outlet
+
+(6)
+
+Primary inlet
+
+(11)
+
+Bracket
+
+(7)
+(8)
+(9)
+(10)
+
+Secondary inlet
+Damper
+Spacer
+Damper
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.76, 5.5)
+T2: 33 (3.36, 24.3)
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+
+VDC-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+VEHICLE DYNAMICS CONTROL (VDC)
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Pressure gauge
+Oscilloscope
+TORX® bit E5
+
+REMARKS
+Used for measuring resistance and voltage.
+Used for measuring oil pressure.
+Used for measuring the sensor.
+Used for replacing VDC control module.
+
+VDC-6
+

@@ -1,0 +1,379 @@
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Throttle Position Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+8. Throttle Position Sensor
+A: SPECIFICATION
+Throttle body is a non-disassembled part, so do not
+remove the throttle position sensor from throttle
+body.
+Refer to “Throttle Body” for removal and installation
+procedure. <Ref. to FU(H4DOTC)-15, REMOVAL,
+Throttle Body.> <Ref. to FU(H4DOTC)-16, INSTALLATION, Throttle Body.>
+
+FU(H4DOTC)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Mass Air Flow and Intake Air Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+9. Mass Air Flow and Intake Air
+Temperature Sensor
+
+2) Check that the voltage changes when air is
+blown to the mass air flow sensor unit from arrow
+direction.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+FU-04063
+
+IN-00203
+
+2) Disconnect the connector (A) from the mass air
+flow and intake air temperature sensor, and remove the mass air flow and intake air temperature
+sensor.
+
+2. CHECK INTAKE AIR TEMPERATURE
+SENSOR UNIT
+Measure the resistance between intake air temperature sensor terminals.
+
+5 4 3 2 1
+(A)
+
+FU-04064
+FU-05798
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+1 N·m (0.1 kgf-m, 0.7 ft-lb)
+
+Temperature
+–20°C (–4°F)
+20°C (68°F)
+60°C (140°F)
+
+Terminal No.
+1 and 2
+
+Standard
+16.0±2.4 kΩ
+2.45±0.24 kΩ
+0.580±0.087 kΩ
+
+3. OTHER INSPECTIONS
+
+C: INSPECTION
+1. CHECK MASS AIR FLOW SENSOR UNIT
+1) Connect battery positive terminal to terminal No.
+3 and battery ground terminal to terminal No. 4, and
+circuit tester positive terminal to terminal No. 5 and
+circuit tester negative terminal to terminal No. 4.
+
+1) Check that the mass air flow and intake air temperature sensor has no deformation, cracks or other damages.
+2) Check that the mass air flow and intake air temperature sensor has no dirt.
+
+5 4 3 2 1
+
+V
+FU-04062
+
+FU(H4DOTC)-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manifold Absolute Pressure Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+10.Manifold Absolute Pressure
+Sensor
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+C: INSPECTION
+1) Check that the manifold absolute pressure sensor has no deformation, cracks or other damages.
+2) Connect dry-cell battery positive terminal to terminal No. 3 and dry-cell battery ground terminal to
+terminal No. 1, circuit tester positive terminal to terminal No. 2 and the circuit tester negative terminal
+to terminal No. 1.
+NOTE:
+• Use new dry-cell batteries.
+• Using circuit tester, check the voltage of a single
+dry-cell battery is 1.6 V or more. And also check the
+voltage of three batteries in series is between 4.8 V
+and 5.2 V.
+
+IN-00203
+
+3 2 1
+
+3) Disconnect the connector (A) from manifold absolute pressure sensor, and remove the filter assembly (B) from intake manifold.
+4) Remove the manifold absolute pressure sensor
+from the solenoid valve bracket.
+(A)
+
+V
+(B)
+
+1.5V
+
+FU-05757
+
+B: INSTALLATION
+
+1.5V
+
+4.8 5.2V
+
+Install in the reverse order of removal.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+1.5V
+
+FU-04486
+
+3) Check the voltage at a normal atmospheric pressure.
+NOTE:
+The atmospheric pressure at higher altitude is lower than normal. Therefore, the voltage is lower than
+the standard value.
+Terminal No.
+2 (+) and 1 (–)
+
+FU(H4DOTC)-43
+
+Standard
+Approx. 2.2 V (when 25°C (77°F))
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manifold Absolute Pressure Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) Connect the Mighty Vac to the pressure port (A)
+of manifold absolute pressure sensor.
+
+(A)
+FU-04487
+
+5) Check the voltage when generating vacuum and
+positive pressure using Mighty Vac.
+CAUTION:
+Do not apply vacuum of less than –88 — 200
+kPa (–0.9 — 2.04 kgf/cm2, –12.8 — 29.0 psi). Doing so may damage the manifold absolute pressure sensor.
+NOTE:
+When vacuum occurs at the pressure port of manifold absolute pressure sensor, the voltage will drop
+from the value as in step 3). When positive pressure occurs, on the other hand, the voltage will rise.
+Pressure
+
+Terminal No.
+
+Standard
+
+2 (+) and 1 (–)
+
+Approx. 1.0 V
+(when 25°C
+(77°F))
+Approx. 4.5 V
+(when 25°C
+(77°F))
+
+–88 kPa (–0.9 kgf/cm2,
+–12.8 psi)
+152 kPa (1.55 kgf/cm2,
+22.0 psi)
+
+FU(H4DOTC)-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+11.Fuel Injector
+
+8) Remove the bolt which holds fuel injector pipe
+RH onto intake manifold.
+
+A: REMOVAL
+1. RH SIDE
+1) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+2) Remove the collector cover.
+3) Disconnect the ground cable from battery.
+
+FU-03089
+
+9) Remove the fuel injector.
+
+IN-00203
+
+4) Open the fuel filler lid and remove the fuel filler
+cap.
+5) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+6) Remove the fuel pipe protector RH from the intake manifold.
+
+FU-03094
+
+2. LH SIDE
+1) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+2) Remove the collector cover.
+3) Disconnect the ground cable from battery.
+
+FU-06561
+
+7) Disconnect the connector from fuel injector.
+
+IN-00203
+
+4) Open the fuel filler lid and remove the fuel filler
+cap.
+5) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+
+FU-06548
+
+FU(H4DOTC)-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Remove the engine ground terminal from the
+fuel pipe protector LH and remove the fuel pipe protector LH from the intake manifold.
+
+9) Remove the fuel injector.
+
+FU-03091
+FU-06540
+
+7) Disconnect the connector from fuel injector.
+
+B: INSTALLATION
+1. RH SIDE
+Install in the reverse order of removal.
+NOTE:
+Use new O-rings, rubbers and seal rings.
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+FU-06549
+
+8) Remove the bolt which holds fuel injector pipe
+LH onto intake manifold.
+
+FU-03089
+
+FU-05752
+
+FU-06550
+
+FU-04299
+
+FU(H4DOTC)-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+2. LH SIDE
+
+C: INSPECTION
+
+Install in the reverse order of removal.
+
+1) Check that the fuel injector has no deformation,
+cracks or other damages.
+2) Measure the resistance between fuel injector
+terminals.
+
+NOTE:
+Use new O-rings, rubbers and seal rings.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+2 1
+
+EC-02428
+FU-05752
+
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+Terminal No.
+1 and 2
+
+FU-04299
+
+FU-06551
+
+FU(H4DOTC)-47
+
+Standard
+Approx. 12.0 Ω (when 20°C (68°F))
+

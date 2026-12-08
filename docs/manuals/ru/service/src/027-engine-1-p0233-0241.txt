@@ -1,0 +1,478 @@
+12FO_US.book
+
+103 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+21.Main Relay
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the glove box lower cover. <Ref. to EI-48, REMOVAL, Glove Box.>
+3) Remove the main relay from the relay block on the back side of the glove box.
+
+FU-05960
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+FU(H4DO)-103
+
+12FO_US.book
+
+104 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1) Check that the main relay has no deformation, cracks or other damages.
+2) Measure the resistance between main relay terminals.
+
+(1)
+
+1
+2
+
+(2)
+
+(3)
+
+(4)
+
+3 4
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+FU-05961
+
+Terminal No.
+1 and 2
+3 and 4
+
+Standard
+1 MΩ or more
+130.4 — 230.8 Ω (when 20°C (68°F))
+
+3) Connect battery positive terminal to terminal No. 3 and battery ground terminal to terminal No. 4, and measure the resistance between the main relay terminals.
+
+(1)
+
+1
+2
+
+(2)
+
+(3)
+
+(4)
+
+3 4
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+FU-05963
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+
+FU(H4DO)-104
+
+12FO_US.book
+
+105 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pump Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+22.Fuel Pump Relay
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the glove box lower cover. <Ref. to EI-48, REMOVAL, Glove Box.>
+3) Remove the fuel pump relay from the relay block on the back side of the glove box.
+
+FU-05964
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+FU(H4DO)-105
+
+12FO_US.book
+
+106 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pump Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1) Check that the fuel pump relay has no deformation, cracks or other damages.
+2) Measure the resistance between fuel pump relay terminals.
+
+(1)
+
+1
+2
+
+(2)
+
+(3)
+
+(4)
+
+3 4
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+FU-05961
+
+Terminal No.
+1 and 2
+3 and 4
+
+Standard
+1 MΩ or more
+93.8 — 136.4 Ω (when 20°C (68°F))
+
+3) Connect battery positive terminal to terminal No. 3 and battery ground terminal to terminal No. 4, and measure the resistance between the fuel pump relay terminals.
+
+(1)
+
+1
+2
+
+(2)
+
+(3)
+
+(4)
+
+3 4
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+FU-05963
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+
+FU(H4DO)-106
+
+12FO_US.book
+
+107 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electronic Throttle Control Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+23.Electronic Throttle Control Relay
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the glove box lower cover. <Ref. to EI-48, REMOVAL, Glove Box.>
+3) Remove the electronic throttle control relay from the relay block on the back side of the glove box.
+
+FU-05965
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+FU(H4DO)-107
+
+12FO_US.book
+
+108 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electronic Throttle Control Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1) Check that the electronic throttle control relay has no deformation, cracks or other damages.
+2) Measure the resistance between electronic throttle control relay terminals.
+
+(1)
+
+1
+2
+
+(2)
+
+(3)
+
+(4)
+
+3 4
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+FU-05961
+
+Terminal No.
+1 and 2
+3 and 4
+
+Standard
+1 MΩ or more
+93.8 — 136.4 Ω (when 20°C (68°F))
+
+3) Connect battery positive terminal to terminal No. 3 and battery ground terminal to terminal No. 4, and measure the resistance between the electronic throttle control relay terminals.
+
+(1)
+
+1
+2
+
+(2)
+
+(3)
+
+(4)
+
+3 4
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+FU-05963
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+
+FU(H4DO)-108
+
+12FO_US.book
+
+109 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel
+FUEL INJECTION (FUEL SYSTEMS)
+
+24.Fuel
+A: PROCEDURE
+1. RELEASING OF FUEL PRESSURE
+WARNING:
+Place “NO OPEN FLAMES” signs near the working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Remove the fuse of fuel pump from main fuse box.
+
+ME-05064
+
+2) Start the engine and run it until it stalls.
+3) After the engine stalls, crank it for five more seconds.
+4) Turn the ignition switch to OFF.
+5) Install the fuse of fuel pump to the main fuse box.
+
+2. DRAINING FUEL (WITH SUBARU SELECT MONITOR)
+WARNING:
+Place “NO OPEN FLAMES” signs near the working area.
+CAUTION:
+Be careful not to spill fuel.
+NOTE:
+• If the fuel pump cannot be driven, refer to the procedures for draining from the fuel filler hose. <Ref. to
+FU(H4DO)-110, DRAINING FUEL (THROUGH THE FUEL FILLER HOSE), PROCEDURE, Fuel.>
+• Be careful not to let the battery run-out.
+1) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+
+FU(H4DO)-109
+
+12FO_US.book
+
+110 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel
+FUEL INJECTION (FUEL SYSTEMS)
+
+2) Attach ST to the fuel delivery pipe and push ST in the direction of arrow mark to disconnect the fuel delivery hose.
+ST 42099AE000 QUICK CONNECTOR RELEASE
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+
+ST
+
+FU-06008
+
+3) Connect ST to the fuel delivery hose.
+ST 18471AA000 FUEL PIPE ADAPTER
+4) Connect the gasoline proof hose to ST and put the end of the hose in the container.
+5) Drive the fuel pump and drain the fuel using Subaru Select Monitor. <Ref. to EN(H4DO)(diag)-57, FUEL
+PUMP CONTROL (ON/OFF DRIVE), OPERATION, System Operation Check Mode.>
+CAUTION:
+Be careful not to spill fuel.
+6) Install the related parts in the reverse order after draining the fuel.
+
+3. DRAINING FUEL (THROUGH THE FUEL FILLER HOSE)
+WARNING:
+Place “NO OPEN FLAMES” signs near the working area.
+CAUTION:
+• Be careful not to spill fuel.
+• Fuel may remain in the fuel filler pipe. Draining the fuel from the fuel filler pipe through the fill opening using the gasoline proof pump and the gasoline proof hose (ø10 or less) before the operation.
+1) Lift up the vehicle.
+2) Remove the rear exhaust pipe and muffler. <Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust Pipe.>
+<Ref. to EX(H4DO)-16, REMOVAL, Muffler.>
+3) Open the fuel filler lid and remove the fuel filler cap.
+4) Drain the fuel from the fuel filler pipe through the filler opening using the gasoline proof pump and the gasoline proof hose (ø10 or less).
+
+FU(H4DO)-110
+
+12FO_US.book
+
+111 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Disconnect the fuel filler hose from the fuel filler pipe assembly.
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+
+FU-05959
+
+6) Set the container under the vehicle and insert the gasoline proof hose (ø10 or less) into the fuel filler hose
+to drain the fuel.
+CAUTION:
+Be careful not to spill fuel.
+7) Install the related parts in the reverse order after draining the fuel.
+NOTE:
+Correctly insert the fuel filler hose to the spool, and then install the clamp as shown.
+Tightening torque:
+2.5 N·m (0.3 kgf-m, 1.8 ft-lb)
+
+(3)
+
+(2)
+
+(1)
+
+(4)
+
+L/2
+
+L
+FU-06055
+
+(1)
+(2)
+
+Fuel filler hose
+Clamp
+
+(3)
+
+Spool
+
+FU(H4DO)-111
+
+(4)
+
+Fuel filler pipe
+

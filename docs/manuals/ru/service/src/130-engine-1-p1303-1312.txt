@@ -1,0 +1,707 @@
+12FO_US.book
+
+121 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment 1
+Judge as NG when the status where the number of camshaft position sensor signal in two crankshaft revolutions is less than 3 time(s).
+Judgment Value
+Malfunction Criteria
+Amount of camshaft sensor signal during
+2 revs of crankshaft.
+
+Threshold Value
+< 3 time(s)
+
+Time Needed for Diagnosis: Engine two revolutions × 4 time(s)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment 1
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+Camshaft position sensor signal
+
+Threshold Value
+≥ 3 time(s)
+
+Time Needed for Diagnosis: 2 engine revs.
+• Abnormality Judgment 2
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Starter
+Camshaft position sensor signal
+
+Threshold Value
+ON
+No input
+
+Time Needed for Diagnosis: 3000 ms
+• Normality Judgment 2
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Camshaft position sensor signal
+
+Threshold Value
+Input exists
+
+Time Needed for Diagnosis: Less than 1 second
+
+BJ:DTC P0345 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0340. <Ref. to GD(H4DO)-120, DTC P0340 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 1 OR SINGLE SENSOR), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+
+GD(H4DO)-121
+
+12FO_US.book
+
+122 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BK:DTC P0351 IGNITION COIL A PRIMARY/SECONDARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+Based on the self-diagnostic result of the ignition coil driving IC, judge the ignition coil driving circuit as normal
+or abnormal.
+The ignition coil driving IC detects “no ignition” status as a malfunction.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+Engine speed
+Ignition energization time
+Ignition status
+
+Enable Conditions
+≥ 10.9 V
+>1s
+> 500 rpm
+> 2000 µs
+Not during ignition cut
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Ignition driving IC information
+
+Threshold Value
+Malfunction
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Ignition driving IC information
+
+Threshold Value
+Normal
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-122
+
+12FO_US.book
+
+123 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BL:DTC P0352 IGNITION COIL B PRIMARY/SECONDARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0351. <Ref. to GD(H4DO)-122, DTC P0351 IGNITION COIL A
+PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+BM:DTC P0353 IGNITION COIL C PRIMARY/SECONDARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0351. <Ref. to GD(H4DO)-122, DTC P0351 IGNITION COIL A
+PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+BN:DTC P0354 IGNITION COIL D PRIMARY/SECONDARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0351. <Ref. to GD(H4DO)-122, DTC P0351 IGNITION COIL A
+PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-123
+
+12FO_US.book
+
+124 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BO:DTC P0400 EXHAUST GAS RECIRCULATION FLOW
+1. OUTLINE OF DIAGNOSIS
+Detect EGR system malfunction.
+Intake manifold pressure (negative pressure) is constant because the throttle valve is fully closed during deceleration fuel cut. At this time, when the EGR valve is opened/closed, the intake manifold pressure will
+change. EGR System OK/NG is judged by the range of this change.
+
+2. COMPONENT DESCRIPTION
+(7)
+
+(1)
+(6)
+
+(5)
+
+(2)
+(4)
+(3)
+
+EN-02192
+
+(1)
+(2)
+(3)
+
+ECM
+Detecting circuit
+Switching circuit
+
+(4)
+(5)
+
+CPU
+EGR valve
+
+GD(H4DO)-124
+
+(6)
+(7)
+
+Main relay
+Battery power supply
+
+12FO_US.book
+
+125 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Elapsed time after starting the engine
+Engine coolant temperature
+Engine speed
+Intake manifold pressure (absolute pressure)
+Ambient air temperature
+Throttle position
+Battery voltage
+Atmospheric pressure
+Vehicle speed
+Fuel shut-off function
+Neutral switch
+Elapsed time after neutral switch ON/OFF change
+No load change (A/C, power steering, lighting, rear defogger,
+heater fan and radiator fan)
+
+Enable Conditions
+≥ 40 s
+≥ 70 °C(158 °F)
+1200 rpm — 2950 rpm
+< 44 kPa (330 mmHg, 13 inHg)
+≥ 5 °C(41 °F)
+< 0.25 °
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+≥58 km/h (36 MPH)
+In operation
+OFF
+≥ Value from Map
+≥ 5000 ms
+
+Map
+Engine coolant temperature
+°C (°F)
+Elapsed time after neutral switch change
+msec
+
+–40
+(–40)
+
+–30
+(–22)
+
+–20
+(–4)
+
+–10
+(14)
+
+0
+(32)
+
+10
+(50)
+
+20
+(68)
+
+30
+(86)
+
+580
+
+530
+
+480
+
+440
+
+400
+
+360
+
+330
+
+310
+
+Engine coolant temperature
+°C (°F)
+Elapsed time after neutral switch change
+msec
+
+40
+(104)
+
+50
+(122)
+
+60
+(140)
+
+70
+(158)
+
+80
+(176)
+
+90
+(194)
+
+100
+(212)
+
+110
+(230)
+
+300
+
+290
+
+280
+
+280
+
+280
+
+280
+
+280
+
+280
+
+4. GENERAL DRIVING CYCLE
+During deceleration fuel cut from 53 km/h (approx. 33 MPH) or more, perform diagnosis once.
+Be careful of vehicle speed and engine speed. (Diagnosis will not be completed if the vehicle speed and engine speed conditions become out of specification due to deceleration.)
+
+5. DIAGNOSTIC METHOD
+Measure the pressure values when the enable conditions are established, and perform diagnosis by calculating those results.
+1. Label the intake manifold pressure value as PMOF1, which is observed when enable conditions are established, and set the EGR target step to 50 steps (nearly full open).
+2. Label the intake manifold pressure value as PMON, which is observed after one second has passed since
+EGR target step was set to 50 steps (when the enable conditions were established), and set the EGR target
+step to 0.
+3. Label the intake manifold pressure as PMOF2, which is observed after one second has passed since EGR
+target step was set to 0 (after two seconds have passed since the enable conditions were established).
+
+GD(H4DO)-125
+
+12FO_US.book
+
+126 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+PMON – (PMOF1 + PMOF2)/2
+
+Threshold Value
+< 2.5 kPa (18.63 mmHg, 0.7 inHg)
+
+Time Needed for Diagnosis: 1 time
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+Start dignosis
+
+(A)
+
+Deceleration fuel cut
+
+(B)
+
+(C)
+
+ON
+OFF
+
+Diagnosis enable condition
+
+(Open)
+
+(D)
+
+EGR target step
+(Close)
+
+(Open)
+EGR actual step
+(Close)
+
+PMON
+Intake manifold pressure
+(During normal condition)
+
+PMOF2
+PMOF1
+
+DIagnostic mode timer
+
+EN-05568
+
+(A)
+(D)
+
+3000 ms
+45 step(s)
+
+(B)
+
+1000 ms
+
+(C)
+
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+PMON – (PMOF1 + PMOF2)/2
+
+Threshold Value
+≥ 2.5 kPa (18.63 mmHg, 0.7 inHg)
+
+Time Needed for Diagnosis: 1 time
+
+GD(H4DO)-126
+
+1000 ms
+
+12FO_US.book
+
+127 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BP:DTC P0420 CATALYST SYSTEM EFFICIENCY BELOW THRESHOLD (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the deterioration of the catalyst function.
+Though the front oxygen sensor output would change slowly with a new catalyst, the sensor output with a deteriorated catalyst becomes high and the inversion time is shortened.
+For this reason, the catalyst diagnosis is carried out by monitoring the front oxygen sensor output and comparing it with the front oxygen (A/F) sensor output.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(A)
+
+(3)
+
+(B)
+
+(3)
+
+(C)
+
+(D)
+
+EN-01713
+
+(A)
+
+Normal
+
+(D)
+
+Output waveform from the front
+oxygen sensor
+
+(1)
+
+Front oxygen (A/F) sensor
+
+(B)
+
+Deterioration
+
+(C)
+
+Output waveform from the front
+oxygen (A/F) sensor
+
+(2)
+
+Front oxygen sensor
+
+(3)
+
+Catalytic converter
+
+GD(H4DO)-127
+
+12FO_US.book
+
+128 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+Battery voltage
+Atmospheric pressure
+Engine coolant temperature
+Estimated catalyst temperature (PZEV model)
+Estimated catalyst temperature (except for PZEV
+model)
+Misfire detection every 200 rotations
+Learning value of evaporation gas density
+Sub feedback
+Evaporative system diagnosis
+Time of difference (< 0.10) between actual lambda and
+target lambda
+Vehicle speed
+Amount of intake air (PZEV model)
+
+Amount of intake air (except for PZEV model)
+
+Engine load change every 0.5 engine revs.
+Rear oxygen output change from 660 mV or less to 660
+mV or more
+Elapsed time after starting the engine
+Purge execution calculated time
+
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+≥ 70 °C (158 °F) (PZEV model)
+≥ 68 °C (154.4 °F) (except for PZEV model)
+≥ 580 °C (1076 °F) (AT model)
+≥ 580 °C (1076 °F) (MT model)
+≥ 600 °C (1112 °F) (AT model)
+≥ 600 °C (1112 °F) (MT model)
+< 65535 time(s)
+< 0.2
+In operation
+Not in operation
+≥ 1000 ms
+> 60 km/h (37.3 MPH) (PZEV model)
+> 70 km/h (43.5 MPH) (except for PZEV model)
+≥ 10 g/s (0.35 oz/s)
+and
+< 35 g/s (1.23 oz/s)
+≥ 7 g/s (0.25 oz/s)
+and
+< 45 g/s (1.59 oz/s)
+< 0.02 g/rev (0 oz/rev)
+Experienced after fuel cut
+≥ 230 s
+≥0s
+
+4. GENERAL DRIVING CYCLE
+• PZEV model: Perform the diagnosis only once at a constant speed of 60 km/h (37.3 MPH) or higher.
+• Except for PZEV model: Perform the diagnosis only once at a constant speed of 70 km/h (43.5 MPH) or
+higher.
+
+GD(H4DO)-128
+
+12FO_US.book
+
+129 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+After the enable conditions have been established, calculate the front oxygen (A/F) sensor lambda value deviation sum value (Σ |(sglmdn – sglmdn–1)|), and rear oxygen sensor output voltage deviation sum value (Σ
+|(ro2sadn – ro2sadn–1)|) in every 32 ms × 4 times. If the front oxygen (A/F) sensor lambda value deviation
+sum value (Σ |(sglmdn – sglmdn–1 )|) is the predetermined value or more, calculate the diagnostic value.
+• Abnormality Judgment
+If the duration of time while the following conditions are met is within the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Σ |(ro2sadn – ro2sadn–1)| / Σ |(sglmdn – sglmdn–1)|
+
+Threshold Value
+> 8.02
+
+Time Needed for Diagnosis: 30 — 55 seconds
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is within
+the predetermined time.
+Judgment Value
+Malfunction Criteria
+Σ |(ro2sadn – ro2sadn–1)| / Σ |(sglmdn – sglmdn–1)|
+
+Threshold Value
+≤ 8.02
+
+Time Needed for Diagnosis: 30 — 55 seconds
+
+GD(H4DO)-129
+
+12FO_US.book
+
+130 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BQ:DTC P0441 EVAPORATIVE EMISSION CONT. SYS. INCORRECT PURGE
+FLOW
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of purge flow by the change of ELCM pressure sensor output value before/after purge
+introduction.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+<Common conditions>
+Battery voltage
+Atmospheric pressure
+<First diagnosis>
+Learning value of EVAP conc. during purge
+Total time of canister purge operation
+<Second diagnosis>
+Time after cancel of second diagnosis
+Total time of canister purge operation
+Intake manifold pressure (absolute pressure)
+Engine speed
+Intake manifold pressure (relative pressure)
+Vehicle speed
+Closed air/fuel ratio control
+Air fuel ratio
+
+Main feedback compensation coefficient
+Learning value of EVAP conc. during purge
+
+Enable Conditions
+≥ 10.9 V
+> 75 kPa (563 mmHg, 22.2 inHg)
+< 0.2
+≥ 120 s
+≥ 60000 ms
+≥ 120 s
+> 13.3 kPa (100 mmHg, 3.9 inHg)
+≥ 1050 rpm
+< 13.3 kPa (100 mmHg, 3.9 inHg)
+≥ 30 km/h (18.6 MPH)
+In operation
+> 0.76
+and
+< 1.25
+> 0.9
+< 0.2
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis only once after engine start.
+
+GD(H4DO)-130
+

@@ -1,0 +1,525 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Intake Duct
+INTAKE (INDUCTION)
+
+4. Air Intake Duct
+A: REMOVAL
+1) Remove the clip which secures air intake duct
+(rear), and remove the air intake duct (rear).
+
+IN-02446
+
+2) Remove the clip (A) and four claws, and remove
+the air intake duct (front).
+(A)
+
+IN-02925
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+C: INSPECTION
+1) Check that the air intake duct has no deformation, cracks or other damages.
+2) Inspect that no foreign objects are mixed in the
+air intake duct.
+
+IN(H4DOTC)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Duct
+INTAKE (INDUCTION)
+
+5. Intake Duct
+
+6) Remove the PCV hose assembly from the intake
+duct.
+
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+NOTE:
+Pinch the clamp of the PCV hose assembly by fitting the cut out in the ST with the protrusion on the
+clamp as shown in the figure, and unlock the
+clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ST
+
+IN-00203
+
+3) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+4) Remove the sensor, engine harness and fuel
+pipe from the intake manifold. <Ref. to
+FU(H4DOTC)-26, DISASSEMBLY, Intake Manifold.>
+5) Remove the intake duct from intake manifold.
+
+ME-04374
+
+IN-02926
+
+IN-02505
+
+IN(H4DOTC)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Duct
+INTAKE (INDUCTION)
+
+B: INSTALLATION
+
+5) Connect the battery ground terminal.
+
+1) Install the PCV hose assembly onto the intake
+duct.
+NOTE:
+Use a new clamp for the PCV hose assembly, fit
+the cut out in the ST with the protrusion on the
+clamp as shown in the figure, and lock the clamp.
+ST 18353AA000 CLAMP PLIERS
+IN-00203
+
+ST
+
+6) Install the collector cover.
+
+C: INSPECTION
+Check that the intake duct has no deformation,
+cracks or other damages.
+ME-04374
+
+IN-02926
+
+2) Install the intake duct to the intake manifold.
+Tightening torque:
+17 N·m (1.7 kgf-m, 12.5 ft-lb)
+
+IN-02505
+
+3) Install the sensor, engine harness and fuel pipe
+to the intake manifold. <Ref. to FU(H4DOTC)-29,
+ASSEMBLY, Intake Manifold.>
+4) Install the intake manifold. <Ref. to
+FU(H4DOTC)-22, INSTALLATION, Intake Manifold.>
+
+IN(H4DOTC)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intercooler
+INTAKE (INDUCTION)
+
+6. Intercooler
+
+6) Remove the brake booster vacuum hose from
+the clip (A), and remove the intercooler stay.
+
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the air by-pass pipe (A) and vacuum
+hose (B) from the air by-pass valve.
+3) Loosen the clamp (C) which holds the intake
+duct to intercooler.
+
+(B)
+
+(A)
+
+(A)
+
+IN-02478
+
+(C)
+
+IN-03069
+
+4) Remove the bolts which secure the intercooler to
+the turbocharger.
+
+IN-02467
+
+5) Remove the bolts which secure the intercooler to
+the intercooler stay, and remove the intercooler.
+
+IN-03071
+
+IN(H4DOTC)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intercooler
+INTAKE (INDUCTION)
+
+B: INSTALLATION
+
+C: DISASSEMBLY
+
+Install in the reverse order of removal.
+
+1) Remove the air by-pass valve from intercooler.
+
+NOTE:
+• Use new O-rings.
+• Be careful not to pinch the O-ring.
+Tightening torque:
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+
+IN-02094
+
+D: ASSEMBLY
+Assemble in the reverse order of disassembly.
+
+IN-02303
+
+NOTE:
+• Use new O-rings.
+• Be careful not to pinch the O-ring.
+Tightening torque:
+6.5 N·m (0.7 kgf-m, 4.8 ft-lb)
+
+E: INSPECTION
+1) Check that the intercooler has no deformation,
+cracks or other damages.
+2) Check that the vacuum hose, air by-pass pipe
+and intake duct have no cracks, damage or loose
+part.
+IN-03074
+
+IN-02467
+
+Tightening torque:
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+IN-03075
+
+IN(H4DOTC)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Turbocharger
+INTAKE (INDUCTION)
+
+7. Turbocharger
+
+11) Disconnect the air control hose (A), and loosen
+the clamp holding the intake duct to the turbocharger.
+
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+(A)
+IN-02454
+
+IN-00203
+
+3) Lift up the vehicle.
+4) Drain approximately 3.0 2 (3.2 US qt, 2.6 Imp
+qt) of coolant. <Ref. to CO(H4DOTC)-14, DRAINING OF ENGINE COOLANT, REPLACEMENT,
+Engine Coolant.>
+5) Lower the vehicle.
+6) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+7) Remove the center exhaust pipe. <Ref. to
+EX(H4DOTC)-7, REMOVAL, Center Exhaust
+Pipe.>
+8) Lower the vehicle.
+9) Separate the joint pipe from turbocharger.
+
+12) Remove the oil inlet pipe from the turbocharger.
+CAUTION:
+In order to prevent damaging the oil pipe on the
+cylinder head side, fix the section (a) shown in
+the figure when loosing the oil inlet pipe flare
+nut, and avoid the part from rotating together
+while loosening the nut.
+
+(a)
+
+IN-02878
+
+IN-02305
+
+10) Disconnect the engine coolant hoses from
+coolant filler tank.
+IN-02455
+
+13) Disconnect the engine coolant hose from the
+water pipe.
+
+IN-02507
+
+IN-02938
+
+IN(H4DOTC)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Turbocharger
+INTAKE (INDUCTION)
+
+14) Disconnect the oil outlet hose from the oil outlet
+pipe, and remove the turbocharger.
+
+2) Connect the oil outlet hose to the oil outlet pipe.
+
+IN-02310
+IN-02310
+
+15) Remove the turbocharger stay.
+
+(A)
+(A)
+
+3) Connect the engine coolant hoses to the water
+pipe.
+
+(B)
+
+IN-02859
+
+IN-02938
+
+4) Temporarily tighten the bolts and flare nuts
+which secure the oil inlet pipe to the turbocharger.
+
+(A) To cylinder head RH
+(B) To cylinder block RH
+
+NOTE:
+Use a new gasket.
+
+B: INSTALLATION
+1) Install the turbocharger stay.
+Tightening torque:
+T1: 33 N·m (3.4 kgf-m, 24.3 ft-lb)
+T2: 42.5 N·m (4.3 kgf-m, 31.3 ft-lb)
+T2
+
+T1
+IN-02455
+(A)
+(A)
+
+(B)
+
+IN-02860
+
+(A) To cylinder head RH
+(B) To cylinder block RH
+
+IN(H4DOTC)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Turbocharger
+INTAKE (INDUCTION)
+
+5) Tighten the union bolts and flare nuts which secure the oil inlet pipe to the turbocharger.
+
+7) Connect the air control hose (A), and install the
+intake duct to the turbocharger.
+
+CAUTION:
+In order to prevent damaging the oil pipe on the
+cylinder head side, fix the section (a) shown in
+the figure when tightening the oil inlet pipe flare
+nut, and avoid the part from rotating together
+while tightening the nut.
+
+Tightening torque:
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+(A)
+IN-02454
+
+(a)
+
+8) Connect the engine coolant hoses to the coolant
+filler tank.
+IN-02878
+
+Tightening torque:
+T1: 16 N·m (1.6 kgf-m, 11.8 ft-lb)
+T2: 20 N·m (2.0 kgf-m, 14.8 ft-lb)
+T1
+
+IN-02507
+
+9) Install the joint pipe to turbocharger.
+NOTE:
+Replace the gasket with a new part.
+
+T2
+IN-02628
+
+6) Tighten the bolts which hold the oil inlet pipe stay
+to the turbocharger.
+
+Tightening torque:
+42.5 N·m (4.3 kgf-m, 31.3 ft-lb)
+
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+IN-02305
+
+IN-02629
+
+10) Lift up the vehicle.
+11) Install the center exhaust pipe. <Ref. to
+EX(H4DOTC)-8, INSTALLATION, Center Exhaust
+Pipe.>
+12) Lower the vehicle.
+13) Install the intercooler. <Ref. to IN(H4DOTC)14, INSTALLATION, Intercooler.>
+
+IN(H4DOTC)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Turbocharger
+INTAKE (INDUCTION)
+
+5) Pressurize slowly with the Mighty Vac, and
+check the pressure when the control rod stroke (D)
+becomes 1 mm (0.04 in). If it is not within the standard, replace the turbocharger assembly.
+
+14) Connect the battery ground terminal.
+
+CAUTION:
+Do not pressurize over 56.0 kPa (0.57 kgf/cm2,
+8.12 psi) to prevent damaging the waste gate
+actuator.
+
+IN-00203
+
+15) Fill engine coolant. <Ref. to CO(H4DOTC)-14,
+FILLING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+16) Install the collector cover.
+
+C: INSPECTION
+
+Operating pressure (control rod stroke 1 mm
+(0.04 in)):
+Standard
+44.0 — 46.6 kPa (0.45 — 0.48 kgf/cm2, 6.38
+— 6.76 psi)
+6) After inspection, install the related parts in the
+reverse order of removal.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+1. WASTE GATE ACTUATOR
+1) Remove the collector cover.
+2) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+3) Remove the turbocharger upper cover.
+
+2. OTHER INSPECTIONS
+1) Check that the turbocharger and pipe have no
+deformation, cracks or other damages.
+2) Check that the hose and intake duct have no
+cracks, damage or loose part.
+3) Check that there are no oil leaks or water leaks
+from the pipe attachment section.
+
+EX-02662
+
+4) Remove the boost hose (B) from the waste gate
+actuator (A) of the turbocharger, and connect the
+Mighty Vac to the waste gate actuator (A).
+(B)
+
+(D)
+(C)
+
+(A)
+
+IN-02944
+
+(A)
+(B)
+(C)
+(D)
+
+Waste gate actuator
+Boost hose
+Control rod
+Control rod stroke
+
+IN(H4DOTC)-18
+

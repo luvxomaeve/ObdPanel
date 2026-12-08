@@ -1,0 +1,352 @@
+12FO_US.book
+
+218 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiring Harness and Rear Gate Cord
+WIRING SYSTEM
+
+63.Rear Wiring Harness and Rear Gate Cord
+A: LOCATION
+Connector
+No.
+Pole
+Color
+R22
+3
+R26
+6
+Black
+R28
+6
+Light gray
+R29
+3
+Black
+R32
+2
+R38
+8
+R39
+14
+Gray
+R79
+8
+R80
+8
+R86
+2
+Black
+R97
+1
+R122
+10
+R172
+5
+R173
+5
+R221
+12
+R285
+6
+R400
+8
+Gray
+: White or natural color
+Connector
+No.
+Pole
+Color
+D34
+8
+D35
+14
+D36
+6
+D37
+3
+D39
+2
+D43
+4
+D44
+2
+D46
+4
+D48
+1
+D80
+12
+D81
+12
+D85
+7
+D89
+1
+D99
+6
+D103
+4
+D104
+4
+: White or natural color
+
+No.
+AB31
+AB32
+AB33
+
+Connector
+Pole
+Color
+2
+Black
+4
+Yellow
+2
+Black
+
+Area
+C-1
+C-5
+C-2
+C-3
+C-2
+C-4
+B-4
+C-2
+C-1
+C-3
+C-2
+C-4
+C-4
+C-2
+C-1
+C-2
+C-3
+
+Connecting to
+Description
+Rear door switch LH
+Rear combination light RH
+Rear combination light LH
+Rear vehicle height sensor
+Rear accessory power supply socket (luggage room)
+
+No.
+
+D34
+D35
+
+D36
+
+Area
+B-4
+B-4
+C-2
+C-4
+B-3
+B-4
+B-4
+A-4
+B-3
+B-4
+B-5
+B-4
+B-4
+B-4
+A-3
+A-3
+
+No.
+R38
+R39
+R285
+
+Area
+C-2
+C-1
+C-4
+
+No.
+
+D81
+D80
+
+D104
+D103
+
+Rear gate cord
+Trailer connector
+Keyless entry CM
+Drain valve
+Antenna feeder cord
+Fuel pump CM
+Remote control back rest switch RH
+Remote control back rest switch LH
+TPMS & keyless entry CM
+Rear gate cord (rearview camera)
+ELCM
+
+Connecting to
+Description
+Rear wiring harness
+Rear wiring harness
+Luggage room light
+High-mounted stop light
+Rear wiper motor
+License plate light
+Rear gate lock actuator & latch switch
+Rear defogger (–)
+Rear gate cord
+Rearview camera
+Rear defogger (+)
+Rear gate opener button
+License plate light cord
+Rear gate cord (rearview camera)
+
+Connecting to
+Description
+Curtain airbag module LH
+Curtain airbag sensor LH
+Curtain airbag module RH
+
+WI-218
+
+12FO_US.book
+
+219 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiring Harness and Rear Gate Cord
+WIRING SYSTEM
+
+1
+
+2
+
+3
+
+4
+
+D104
+
+D103
+
+A
+
+5
+
+A
+D46
+D99
+
+D85
+D48
+
+D44
+D43
+D89
+
+D39
+
+B
+
+B
+D81
+D80
+R97
+
+R173
+
+D35
+
+D36
+
+R80
+
+R39
+
+D34
+
+R285
+
+R221
+
+AB31
+
+GB-9
+
+GB-7
+
+R172
+
+R38
+R122
+
+R22
+
+AB33
+
+R400
+
+R32
+
+C
+
+D37
+
+C
+
+AB32
+R86
+
+R79
+R26
+R29
+
+R28
+
+D
+
+D
+
+1
+
+2
+
+3
+
+WI-219
+
+4
+
+5
+
+WI-31165
+
+12FO_US.book
+
+220 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiring Harness and Rear Gate Cord
+WIRING SYSTEM
+
+WI-220
+

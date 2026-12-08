@@ -1,0 +1,708 @@
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Cooling System Trouble in General
+COOLING
+
+12.Engine Cooling System Trouble in General
+A: INSPECTION
+Trouble
+
+Possible cause
+a. Insufficient engine coolant
+b. Loose timing belt
+c. Oil on timing belt
+d. Malfunction of thermostat
+e. Malfunction of water pump
+f. Clogged engine coolant passage
+g. Improper ignition timing
+
+Over-heating
+
+h. Clogged or leaking radiator
+i. Defective radiator fan
+j. Improper engine oil in engine coolant
+k. Air/fuel mixture ratio too lean
+l. Excessive back pressure in exhaust system
+m. Insufficient clearance between piston and cylinder
+n. Dragging brake
+o. Defective radiator fan
+
+Over-cooling
+
+Engine coolant
+leaks
+
+Noise
+
+a. Ambient temperature extremely low
+b. Defective thermostat
+a. Loosened or damaged connecting units on
+hoses
+b. Leakage from water pump
+c. Leakage from water pipe
+d. Leakage around cylinder head gasket
+e. Damaged or cracked cylinder head and cylinder
+block
+f. Damaged or cracked thermostat cover
+g. Leakage from radiator
+a. Timing belt problem
+b. Defective radiator fan
+c. Defective water pump bearing
+d. Defective water pump mechanical seal
+
+Corrective action
+Replenish engine coolant, inspect for leakage, and
+repair it if necessary.
+Repair or replace timing belt tensioner.
+Replace.
+Replace.
+Replace.
+Clean.
+Inspect and repair ignition control system. <Ref. to
+EN(H4DOTC)(diag)-2, PROCEDURE, Basic Diagnostic Procedure.>
+Clean, repair or replace.
+Replace.
+Replace the engine coolant. If ineffective, check, repair
+or replace engine components.
+Inspect and repair the fuel injection system. <Ref. to
+EN(H4DOTC)(diag)-2, PROCEDURE, Basic Diagnostic Procedure.>
+Clean or replace.
+Adjust or replace.
+Adjust.
+Inspect the radiator fan relay, engine coolant temperature sensor or fan motor and replace them.
+Partly cover radiator front area.
+Replace.
+Repair or replace.
+Replace.
+Repair or replace.
+Retighten cylinder head bolts or replace cylinder head
+gasket.
+Repair or replace.
+Repair or replace.
+Repair or replace.
+Replace.
+Replace.
+Replace water pump.
+Replace water pump.
+
+CO(H4DOTC)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Cooling System Trouble in General
+COOLING
+
+CO(H4DOTC)-32
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+LUBRICATION
+
+LU(H4DOTC)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+Page
+General Description ...................................................................................2
+Oil Pressure System ..................................................................................8
+Engine Oil .................................................................................................10
+Oil Pump ..................................................................................................12
+Oil Pan and Strainer .................................................................................16
+Oil Pressure Switch ..................................................................................20
+Oil Pipe .....................................................................................................22
+Engine Oil Filter ........................................................................................28
+Engine Lubrication System Trouble in General ........................................29
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+1. General Description
+A: SPECIFICATION
+Lubrication method
+Pump type
+Inner rotor
+Outer rotor
+Outer rotor diameter × thickness
+mm (in)
+Tip clearance between inner and outer
+mm (in) Standard
+rotors
+Case clearance between outer rotor
+mm (in) Standard
+and pump case
+Side clearance between inner rotor and
+mm (in) Standard
+pump case
+Free length
+mm (in)
+Relief valve spring
+Installed length
+mm (in)
+Load when installed
+N (kgf, lbf)
+Discharge
+kPa (kgf/cm2, psi)
+pressure
+600 rpm
+Discharge
+2 (US qt, Imp qt)/min.
+Performance
+rate
+(Oil temperature 80°C
+Discharge
+(176°F))
+kPa (kgf/cm2, psi)
+pressure
+5,000 rpm
+Discharge
+2 (US qt, Imp qt)/min.
+rate
+Relief valve working pressure
+kPa (kgf/cm2, psi)
+Filter type
+Number of teeth
+
+Oil pump
+
+Oil filter
+
+Oil pressure
+switch
+
+Engine oil
+
+Outer diameter: 68 mm (2.68 in)
+(Black)
+Filtration area
+cm2 (sq in)
+Outer diameter: 67.4 mm (2.65 in)
+(Blue)
+By-pass valve opening pressure
+kPa (kgf/cm2, psi)
+Outer diameter: 68 mm (2.68 in)
+(Black)
+Outer diameter × width
+mm (in)
+Outer diameter: 67.4 mm (2.65 in)
+(Blue)
+Installation screw specifications
+Type
+Operating voltage — power consumption
+Warning light operating pressure
+kPa (kgf/cm2, psi)
+Proof pressure
+kPa (kgf/cm2, psi)
+Total capacity (at overhaul)
+2 (US qt, Imp qt)
+When replacing engine oil and oil filter
+2 (US qt, Imp qt)
+When replacing engine oil only
+2 (US qt, Imp qt)
+
+LU(H4DOTC)-2
+
+Forced lubrication
+Trochoid type
+9
+10
+76 × 10 (2.99 × 0.39)
+0.04 — 0.14 (0.0016 — 0.0055)
+0.10 — 0.175 (0.0039 — 0.0069)
+0.02 — 0.07 (0.0008 — 0.0028)
+73.7 (2.902)
+54.7 (2.154)
+93.1 (9.49, 20.93)
+98 (1.0, 14)
+4.6 (4.9, 4.0) or more
+294 (3.0, 43)
+47.0 (49.7, 41.4) or more
+588 (6.0, 85)
+Full-flow filter type
+800 (124)
+555 (86)
+160 (1.63, 23.2)
+68 × 65 (2.68 × 2.56)
+67.4 × 65.3 (2.65 × 2.57)
+M 20 × 1.5
+Immersed contact point type
+12 V — 3.4 W or less
+14.7 (0.15, 2.1)
+981 (10, 142) or more
+5.0 (5.3, 4.4)
+4.2 (4.4, 3.7)
+4.0 (4.2, 3.5)
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+Recommended oil:
+CAUTION:
+• Use 5W-30 (synthetic oil).
+• It is acceptable to fill an engine with oil of another brand when replacing the oil, but make sure to
+use the following engine oil specified by Subaru.
+Engine oil standard
+
+SAE viscosity No.
+5W-30 (synthetic oil)
+TR OLEUM
+
+AM ER I CA
+
+C
+RM-00076
+
+Those with the API standard SM
+“Energy Conserving” or SN
+“Resource Conserving” logo.
+
+ER
+
+T I F IE
+
+TUTE
+
+FOR
+GASOLINE
+ENGINES
+
+ST I
+
+or
+
+IN
+
+N
+
+PE
+
+D
+RM-00002
+
+Those with the ILSAC standard GF-4
+or GF-5 “starburst mark” displayed on
+top of the container.
+
+NOTE:
+The proper viscosity oil helps the engine maintain its ideal temperature, and cranking speed increased by reducing viscosity friction in hot condition.
+
+LU(H4DOTC)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+B: COMPONENT
+1. OIL PUMP AND OIL PAN
+(13)
+
+T5
+
+(26)
+
+(14)
+
+(29)
+T3
+
+(15)
+
+(12)
+
+(27)
+
+(11)
+
+(16)
+
+T3
+(17)
+
+T3
+
+T3
+T2
+
+T8
+
+(9)
+(8)
+(6)
+
+T7
+
+(31)
+
+(32)
+(23)
+
+(18)
+T3
+
+(19)
+
+(7)
+
+(20)
+
+T3
+
+T4
+(10)
+
+(30)
+(5)
+(4)
+
+(2)
+
+(21)
+(22)
+
+(3)
+
+(1)
+
+T6
+
+(28)
+
+T1
+(24)
+
+(25)
+T6
+
+LU(H4DOTC)-4
+
+LU-02846
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Plug
+Gasket
+Relief valve spring
+Relief valve
+Front oil seal
+Oil pump case
+Inner rotor
+Outer rotor
+Oil pump cover
+Oil filter
+O-ring
+Oil pump ASSY
+Oil pressure switch
+Oil filler duct
+
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+(25)
+(26)
+(27)
+(28)
+
+O-ring
+Rocker cover
+Baffle plate
+O-ring
+Oil strainer
+Gasket
+Oil level gauge guide
+Oil pan
+Oil level gauge
+Drain plug gasket
+Drain plug
+Oil filler cap
+Seal
+O-ring
+
+LU(H4DOTC)-5
+
+(29)
+(30)
+(31)
+(32)
+
+Gasket
+O-ring
+Oil filter connector
+Plug
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 5 (0.5, 3.7)
+T2: 5.4 (0.6, 4.0)
+T3: 6.4 (0.7, 4.7)
+T4: 10 (1.0, 7.0)
+T5: 25 (2.5, 18.4)
+T6: 44 (4.5, 32.5)
+T7: 45 (4.6, 33.2)
+T8: 70 (7.1, 51.6)
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+2. OIL PIPE
+T3
+
+T1
+
+(4)
+(1)
+(10)
+
+T4
+
+(12 )
+
+T2
+(10)
+
+T5
+(2)
+
+(5 )
+
+(7)
+
+(10)
+
+T5
+
+(10)
+
+(5)
+
+T5
+
+T5
+
+(4)
+(5)
+T2
+
+(3)
+
+(10)
+
+(10)
+
+(10)
+
+(11)
+
+(6)
+(4)
+
+(10)
+T5
+
+(8)
+(9)
+LU-02865
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Oil inlet pipe
+Turbocharger oil pipe
+Oil pipe RH
+Union bolt with filter
+(with protrusion)
+Union bolt without filter
+(without protrusion)
+
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+
+Cylinder head RH
+Cylinder head LH
+Front camshaft cap RH
+Front camshaft cap LH
+Gasket
+Oil pipe LH
+Turbocharger
+
+LU(H4DOTC)-6
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 5 (0.5, 3.7)
+T2: 6.4 (0.7, 4.7)
+T3: 16 (1.6, 11.8)
+T4: 20 (2.0, 14.8)
+T5: 29 (3.0, 21.4)
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+• If the engine oil is spilt over exhaust pipe or the under cover, wipe it off with cloth to avoid emitting smoke
+or causing a fire.
+• Prepare a container and cloth when performing work which oil possibly spills. If oil spills, wipe it off immediately to prevent from penetrating into floor or flowing out for environmental protection.
+• Follow all government and local regulations concerning disposal of refuse when disposing of oil.
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+18332AA000
+
+DESCRIPTION
+OIL FILTER
+WRENCH
+
+REMARKS
+Used for removing and installing oil filter (Black).
+(outer diameter: 68 mm (2.68 in))
+
+OIL SEAL
+INSTALLER
+
+Used for installing oil seal into oil pump.
+
+ST18332AA000
+
+499587100
+
+ST-499587100
+
+2. GENERAL TOOL
+TOOL NAME
+Oil filter wrench (65/67 mm 14 Flutes)
+Circuit tester
+
+REMARKS
+Used for removing and installing oil filter (Blue). (outer diameter: 67.4 mm (2.65 in))
+Used for measuring resistance and voltage.
+
+LU(H4DOTC)-7
+

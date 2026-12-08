@@ -1,0 +1,316 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+4AT(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+Check List for Interview ..............................................................................4
+General Description ...................................................................................5
+Electrical Component Location ..................................................................7
+Transmission Control Module (TCM) I/O Signal ......................................12
+Subaru Select Monitor ..............................................................................15
+Read Current Data ...................................................................................16
+Read Diagnostic Trouble Code (DTC) .....................................................17
+Clear Memory Mode .................................................................................18
+Inspection Mode .......................................................................................19
+Learning Control .......................................................................................20
+AT OIL TEMP Warning Light Display .......................................................22
+AWD Warning Light Display .....................................................................25
+Diagnostic Procedure for Subaru Select Monitor Communication ...........28
+List of Diagnostic Trouble Code (DTC) ....................................................32
+Diagnostic Procedure with Diagnostic Trouble Code (DTC) ....................34
+Diagnostic Procedure without Diagnostic Trouble Code (DTC) ...............78
+Diagnostics with Phenomenon .................................................................87
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+1
+
+2
+
+3
+4
+
+5
+
+6
+
+Step
+Check
+CHECK PRE-INSPECTION.
+Is the item that might influence
+1) Ask the customer when and how the trouble the AT problem normal?
+occurred using the interview check list. <Ref. to
+4AT(diag)-4, Check List for Interview.>
+2) Check the following items which may be
+affecting the AT trouble.
+• General inspection <Ref. to 4AT(diag)-5,
+INSPECTION, General Description.>
+• Disconnection of harness connector
+• Visual check for harness damage
+• Oil leakage
+• Stall speed test <Ref. to 4AT-31, Stall Test.>
+• Line pressure test <Ref. to 4AT-33, Line Pressure Test.>
+• Transfer clutch pressure test <Ref. to 4AT-34,
+Transfer Clutch Pressure Test.>
+• Time lag test <Ref. to 4AT-32, Time Lag
+Test.>
+• Road test <Ref. to 4AT-30, Road Test.>
+• Inhibitor switch <Ref. to 4AT-52, Inhibitor
+Switch.>
+CHECK AT OIL TEMP LIGHT.
+Does the AT OIL TEMP light
+Turn the ignition switch to ON and wait for at
+illuminate?
+least 2 seconds.
+Does the AT OIL TEMP light
+CHECK AT OIL TEMP LIGHT.
+Start the engine and wait for 2 seconds or more. blink?
+CHECK DTC.
+Is DTC displayed on Subaru
+Read the DTC.
+Select Monitor?
+NOTE:
+If the communication function of Subaru Select
+Monitor cannot be executed normally, check
+the communication circuit. <Ref. to 4AT(diag)28, COMMUNICATION FOR INITIALIZING IMPOSSIBLE, Diagnostic Procedure for Subaru
+Select Monitor Communication.>
+CHECK FREEZE FRAME DATA.
+Are freeze frame data
+Using the Subaru Select Monitor, check the
+recorded?
+Freeze Frame Data.
+PERFORM GENERAL DIAGNOSTICS.
+Is DTC displayed on Subaru
+1) Inspect using “Diagnostic Procedure with- Select Monitor?
+out Diagnostic Trouble Code (DTC)”. <Ref. to
+4AT(diag)-78, Diagnostic Procedure without
+Diagnostic Trouble Code (DTC).>
+2) Inspect by referring to “Diagnostics with
+Phenomenon”. <Ref. to 4AT(diag)-87, Diagnostics with Phenomenon.>
+3) Perform the Inspection Mode. <Ref. to
+4AT(diag)-19, Inspection Mode.>
+4) Read the DTC.
+
+4AT(diag)-2
+
+Yes
+Go to step 2.
+
+No
+Repair or replace
+items which might
+affect the AT problem.
+
+Go to step 3.
+
+Check the AT OIL
+TEMP light.
+
+Go to step 4.
+
+Go to step 6.
+
+Record all DTC.
+Go to step 5.
+
+Go to step 6.
+
+Record the freeze Go to step 7.
+frame data.
+Go to step 7.
+Go to step 7.
+Finish the diagnosis.
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+7
+
+Step
+Check
+PERFORM DIAGNOSIS.
+Is DTC displayed on Subaru
+1) Inspect by referring to “Diagnostic ProceSelect Monitor?
+dure with Diagnostic Trouble Code (DTC)”.
+<Ref. to 4AT(diag)-34, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+NOTE:
+For the DTC table, refer to “List of Diagnostic
+Trouble Code (DTC)”. <Ref. to 4AT(diag)-32,
+List of Diagnostic Trouble Code (DTC).>
+2) Repair the trouble cause.
+3) Perform the Clear Memory Mode.
+4) Perform the Inspection Mode. <Ref. to
+4AT(diag)-19, Inspection Mode.>
+5) Read the DTC.
+
+4AT(diag)-3
+
+Yes
+No
+Inspect again
+Finish the diagnousing Diagnostic
+sis.
+Procedure with
+Diagnostic Trouble
+Code (DTC). <Ref.
+to 4AT(diag)-34,
+Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+2. Check List for Interview
+A: CHECK
+Check the following items when the problem occurs.
+NOTE:
+Use copies of this page for interviewing customers.
+Customer’s name
+Date of purchase
+Date of repair
+Transmission model
+Odometer reading
+Frequency
+Weather
+
+Transmission
+
+V.I.N.
+km (miles)
+
+(
+Place
+(
+Ambient air temperature
+Vehicle speed
+AT OIL TEMP light
+Select lever position
+Driving condition
+
+Continuous
+Intermittent (
+times a day)
+Fine
+Cloudy
+Rainy
+Snowy
+Other
+)
+Highland
+Suburbs
+Inner city
+Uphill
+Other
+)
+Hot
+Warm
+Cool
+Cold
+
+Rough road
+
+km/h (MPH)
+
+SPORT mode
+Symptoms
+
+(
+
+Blinks continuously
+Does not blink
+P
+R
+N
+D
+SPORT mode
+Not affected
+At starting
+At racing
+While accelerating
+While decelerating
+While turning (
+RH/
+LH)
+ON
+OFF
+No up-shift
+No down-shift
+No kick down
+Vehicle does not move (
+Any position
+Particular position)
+Lock-up malfunction
+Noise or vibration
+Shift shock or slip
+Select lever does not move
+Other
+)
+
+4AT(diag)-4
+
+While idling
+When cruising
+

@@ -1,0 +1,427 @@
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Base Switch Assembly
+LIGHTING SYSTEM
+
+11.Combination Base Switch
+Assembly
+
+7) Remove the screws, and then remove the roll
+connector.
+
+A: REMOVAL
+1) Remove the driver’s airbag module. <Ref. to AB18, REMOVAL, Driver’s Airbag Module.>
+2) Remove the steering wheel. <Ref. to PS-13, REMOVAL, Steering Wheel.>
+3) Remove the screws and remove the steering
+column cover lower.
+AB-02604
+
+8) Remove the screws, disconnect the harness
+connector and remove the combination base
+switch assembly.
+
+WW-00547
+
+4) Remove the harness cover lock.
+5) Remove the screws and detach the knee protector.
+LI-01175
+
+9) Remove the combination switch from the combination base switch assembly.
+• Combination switch (light): <Ref. to LI-10, REMOVAL, Combination Switch (Light).>
+• Combination switch (wiper): <Ref. to WW-9, REMOVAL, Combination Switch (Wiper).>
+
+B: INSTALLATION
+LI-01143
+
+6) Remove the screws and remove the steering
+column upper cover.
+
+1) Before installing steering wheel, be sure to adjust the direction of roll connector with steering.
+<Ref. to AB-31, ADJUSTMENT, Roll Connector.>
+2) Install each part in the reverse order of removal.
+
+C: INSPECTION
+1. COMBINATION BASE SWITCH ASSEMBLY
+Inspect the combination base switch assembly and
+roll connector for cracks or deformation. If any
+damage is found, replace with a new part.
+LI-01144
+
+LI-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Headlight Assembly
+LIGHTING SYSTEM
+
+12.Headlight Assembly
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install each part in the reverse order of removal.
+
+WARNING:
+Because the headlight system uses high voltage, be careful not to perform work with wet
+hands. There is a possibility of electrical shock.
+CAUTION:
+The HID headlight uses very high voltages for
+the lighting circuit. Make sure that the power is
+turned OFF before working.
+1) Disconnect the ground cable from battery.
+2) Remove the clips and remove the air intake duct
+(rear). (When removing the headlight RH)
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+2) Adjust the headlight beam and fog light beam.
+• Adjust the headlight beam. <Ref. to LI-19,
+HEADLIGHT BEAM ADJUSTMENT, ADJUSTMENT, Headlight Assembly.>
+• Adjust the fog light beam. (Model with fog light)
+<Ref. to LI-26, FOG LIGHT AIMING, ADJUSTMENT, Front Fog Light Assembly.>
+
+C: DISASSEMBLY
+1. HID HEADLIGHT BALLAST
+WARNING:
+Because the headlight system uses high voltage, be careful not to perform work with wet
+hands. There is a possibility of electrical shock.
+
+IN-02446
+
+3) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+4) Disconnect harness connectors.
+5) Remove the bolts and clips, and remove the
+headlight assembly.
+
+CAUTION:
+• The HID headlight uses very high voltages for
+the lighting circuit. Make sure that the power is
+turned OFF before working.
+• Do not leave the headlight without a ballast
+and back cover for a long time. Dust, moisture,
+etc. entering the headlight may affect its performance.
+1) Disconnect the ground cable from battery.
+2) Remove the headlight assembly. <Ref. to LI-18,
+REMOVAL, Headlight Assembly.>
+3) Remove the back cover.
+
+LI-00864
+
+LI-00891
+
+4) Disconnect the bulb connector.
+
+LI-00892
+
+LI-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Headlight Assembly
+LIGHTING SYSTEM
+
+5) Remove the harness connector and screws to
+pull out the ballast.
+
+LI-00804
+
+6) Remove the harness connector and screws on
+the back to remove the headlight ballast.
+
+LI-00805
+
+D: ASSEMBLY
+1. HID HEADLIGHT BALLAST
+CAUTION:
+• When installing the ballast cover, be sure to
+install the gasket.
+• After installing the ballast to the vehicle, be
+sure to perform beam adjustment.
+Assemble each part in the reverse order of removal.
+
+E: ADJUSTMENT
+1. HEADLIGHT BEAM ADJUSTMENT
+CAUTION:
+• Turn off the light before adjusting the headlight beam level. If it is necessary to inspect the
+beam level, do not keep the light on for two minutes or more.
+• When blocking the light emitted from the
+headlight, use a light shield or equivalent.
+Do not apply the tape on the lens or place the
+cloth over it. It may raise the temperature in the
+light and cause deformation/bubble formations
+of the plastic lens.
+1) Before checking the headlight beam level, be
+sure of the following:
+• The area around the headlight has not sustained
+any scratches, damage or other type of deformation.
+• Vehicle is parked on a level surface.
+• The inflation pressure of tires is correct.
+• Vehicle’s fuel tank is fully filled.
+2) Bounce the vehicle several times to normalize
+the suspension.
+3) Make certain that someone is seated in the driver’s seat.
+4) Measure the distance between the low beam
+bulb centers and the height of the bulb center.
+CAUTION:
+Check the bulb center mark on the inner side of
+the lens since the low beam bulb center will differ according to bulb shape.
+
+Tightening torque:
+1.3 N·m (0.13 kgf-m, 0.96 ft-lb)
+
+(A)
+
+NOTE:
+Adjust the projector lens to near the center of the
+extension opening before installing the ballast. This
+makes the beam adjustment work easier.
+
+(B)
+LI-00890
+
+(A) HID type
+(B) Halogen type
+
+LI-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Headlight Assembly
+LIGHTING SYSTEM
+
+5) Turn the headlights on and then adjust the low
+beam pattern.
+
+(B)
+
+(A)
+
+LI-00865
+
+(1) Adjust the vertical beam level (A).
+(2) Adjust the horizontal beam level (B).
+(A)
+W1
+
+W2
+
+W
+
+(D)
+
+h
+
+W2
+W
+W1
+h
+
+(A)
+
+(B)
+
+(D)
+(C)
+LI-00941
+
+(A)
+(B)
+(C)
+(D)
+
+Vehicle center
+Bulb center marking
+3 m (10 ft)
+Height of headlight center
+
+W mm (in)
+1,210 (47.64)
+
+h mm (in) at 3 m (10 ft)
+30 (1.18)
+
+LI-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Headlight Bulb
+LIGHTING SYSTEM
+
+13.Headlight Bulb
+
+5) Disconnect the bulb connector, and remove the
+bulb.
+
+A: REMOVAL
+1. HIGH BEAM & HALOGEN TYPE LOW
+BEAM
+WARNING:
+Because the headlight system uses high voltage, be careful not to perform work with wet
+hands. There is a possibility of electrical shock.
+CAUTION:
+• Because the halogen bulb operates at a high
+temperature, dirt and oil on the bulb surface reduces the bulb’s service life. Hold the flange
+portion when replacing the bulb. Never touch
+the glass portion.
+• Do not leave the headlight without a bulb and
+back cover for a long time. Dust, moisture, etc.
+entering the headlight may affect its performance.
+1) Disconnect the ground cable from battery.
+2) Remove the clips and remove the air intake duct
+(rear). (When removing the headlight bulb RH)
+
+LI-00898
+
+2. HID TYPE LOW BEAM
+WARNING:
+Because the headlight system uses high voltage, be careful not to perform work with wet
+hands. There is a possibility of electrical shock.
+CAUTION:
+• Because the HID lighting circuit uses high
+voltage, be sure to confirm that the power supply is turned off before operation.
+• When replacing bulb, hold the flange area. Be
+careful not to touch the glass area.
+• Do not leave the headlight without a bulb and
+back cover for a long time. Dust, moisture, etc.
+entering the headlight may affect its performance.
+1) Disconnect the ground cable from battery.
+2) Remove the headlight assembly. <Ref. to LI-18,
+REMOVAL, Headlight Assembly.>
+3) Remove the back cover.
+
+IN-02446
+
+3) Disconnect the harness connector.
+4) Remove the bulb assembly (A) then remove the
+high beam. To remove the low beam, remove the
+back cover (B), and then go to step 5.
+
+(B)
+(A)
+LI-00891
+
+4) Disconnect the bulb connector.
+
+LI-00895
+
+LI-00892
+
+LI-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Headlight Bulb
+LIGHTING SYSTEM
+
+5) Remove the retaining spring of bulb, and remove
+the bulb.
+
+LI-00893
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1. HALOGEN TYPE
+WARNING:
+Because the headlight system uses high voltage, be careful not to perform work with wet
+hands. There is a possibility of electrical shock.
+CAUTION:
+• Because the halogen bulb operates at a high
+temperature, dirt and oil on the bulb surface reduces the bulb’s service life. Hold the flange
+portion when replacing the bulb. Never touch
+the glass portion.
+• Do not leave the headlight without a bulb for
+a long time. Dust, moisture, etc. entering the
+headlight may affect its performance.
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+2. HID TYPE
+WARNING:
+Because the headlight system uses high voltage, be careful not to perform work with wet
+hands. There is a possibility of electrical shock.
+CAUTION:
+• When lit (lighting switch is ON), do not touch
+the harness, light internals, or metal parts of
+the light.
+• When performing a lighting test, make sure
+that the headlight is mounted on the vehicle,
+and the power supply is connected to the connector on the vehicle’s side.
+1) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+2) Install the factory HID bulb to check whether it
+lights properly.
+3) If it fails to illuminate normally, replace the bulb
+with a new part.
+4) Inspect the HID ballast.
+Inspect the ballast in the following manner, and determine whether or not to reuse.
+(1) Perform cold starts (light the headlight after
+turning off for 10 minutes or more), and hot
+starts (light the headlight for 15 minutes or
+more, then turn off for 1 minute and relight) several times, to make sure that the headlight lights
+properly.
+(2) Monitor the lighting condition right after a
+cold start up to a stable state (approx. 5 min.), to
+see if there are any unstable conditions such as
+flickering.
+(3) Install bulbs with the same number of operating hours on both headlights, and light for approximately 30 minutes. Check for whether
+there is a difference in brightness on the right
+and left sides.
+5) Replace the ballast if it is found defective.
+
+LI-22
+

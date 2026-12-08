@@ -1,0 +1,375 @@
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+5. PARAMETER SELECTION
+
+6. PARAMETER CHECK
+
+CAUTION:
+• Subaru Select Monitor is required for parameter selection.
+• This function can be used for the replacement part of VDCCM&H/U and VDCCM.
+
+NOTE:
+The parameter data registered in the VDCCM is
+shown on the display.
+1) Connect the Subaru Select Monitor.
+2) On the «Main Menu» display, select {Each System Check}.
+3) On the «System Selection Menu», select {Brake
+Control System}.
+4) Click the [OK] button after the {VDC} is displayed.
+5) On the «Brake Control Diagnosis», select {Confirm on parameter}.
+6) On the {Confirm on parameter} display screen,
+check that the applied model and grade of the target vehicle are included, and click the [OK] button.
+7) If the applied model and grade of the target vehicle are not included on the {Confirm on parameter} display screen, perform parameter selection
+and registration. <Ref. to VDC(diag)-19, PARAMETER SELECTION, OPERATION, Subaru Select
+Monitor.>
+
+NOTE:
+• When the VDCCM is replaced with a replacement part, be sure to perform the parameter selection/registration to the VDCCM using this function.
+• To confirm the applied model, refer to the “model
+number plate” attached on the vehicle. <Ref. to ID2, IDENTIFICATION, Identification.>
+• When the applied model is entered wrong, re-entry is possible.
+• When the registration has not been performed,
+the DTC code “Parameter selection error” is detected together with the ABS/EBD/VDC warning light illumination.
+1) Connect the Subaru Select Monitor.
+2) On «Main Menu» display, select {Each System
+Check}.
+3) On «System Selection Menu» display, select
+{Brake Control System}.
+4) When {VDC} is displayed, select the [OK] button.
+5) On «Brake Control Diagnosis» display, select
+{Select Parameter}.
+6) Check the applied model and option code indicated in the “Model number plate”. <Ref. to ID-2,
+IDENTIFICATION, Identification.>
+7) Enter the applied model of 7-digit alphanumeric
+characters and press the [Enter] key.
+8) When the option code input screen appears after
+entering the applied model, enter the option code
+consisting of 4-digit alphanumeric characters, and
+press the [Enter] key When the option code is 3 digits, add “0” in front and enter the code as 4 digits.
+9) When the confirmation screen indicating the vehicle information appears, check that the correct
+applied model and grade are displayed and click
+the [OK] button.
+NOTE:
+When the displayed applied model and grade are
+different from those of the vehicle, perform registration operations again after clicking the [OK] button.
+10) Execute Clear Memory after parameter selection and registration operations because the DTC
+for “Parameter selection error” is memorized.
+
+VDC(diag)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+B: INSPECTION
+1. COMMUNICATION FOR INITIALIZING IMPOSSIBLE
+DETECTING CONDITION:
+Defective harness connector
+TROUBLE SYMPTOM:
+Communication is impossible between VDC and Subaru Select Monitor.
+WIRING DIAGRAM:
+
+MAIN SBF
+
+BATTERY
+
+SBF-6
+
+M/B
+No.13
+
+E
+
+DATA LINK
+CONNECTOR
+16
+
+IGNITION
+SWITCH
+
+7
+
+B440
+
+2
+
+2
+
+F/B
+No.33
+
+B40
+
+B441
+
+25
+
+7
+
+28
+
+E
+
+B310
+
+VDCCM & H/U
+
+B40
+1 2 3 4 5 6 7 8
+
+B310
+22
+
+9 10 11 12 13 14 15 16
+
+23
+
+24
+
+25
+
+B440
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+B441
+1 2 3 4 5
+
+VDC00547
+
+1
+
+2
+
+Step
+CHECK IGNITION SWITCH.
+
+Check
+Is the ignition switch ON?
+
+Yes
+Go to step 2.
+
+CHECK BATTERY.
+1) Turn the ignition switch to OFF.
+2) Measure the battery voltage.
+
+Is the voltage 11 V or more?
+
+Go to step 3.
+
+VDC(diag)-20
+
+No
+Turn the ignition
+switch to ON, and
+select VDC mode
+using Subaru
+Select Monitor.
+Charge or replace
+the battery.
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+Step
+CHECK BATTERY TERMINAL.
+
+Check
+Yes
+Is there poor contact at battery Repair or tighten
+terminal?
+the battery terminal.
+CHECK SUBARU SELECT MONITOR COM- Is the system name displayed Go to step 8.
+MUNICATION.
+on Subaru Select Monitor?
+1) Turn the ignition switch to ON.
+2) Using the Subaru Select Monitor, check
+whether communication to other systems can
+be executed normally.
+CHECK SUBARU SELECT MONITOR COM- Is the system name displayed Replace the
+MUNICATION.
+on Subaru Select Monitor?
+VDCCM only.
+1) Turn the ignition switch to OFF.
+<Ref. to VDC-11,
+2) Disconnect the VDCCM&H/U connector.
+REPLACEMENT,
+3) Turn the ignition switch to ON.
+VDC Control Mod4) Check whether communication to other sysule and Hydraulic
+tems can be executed normally.
+Control Unit
+(VDCCM&H/U).>
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 7.
+EACH CONTROL MODULE AND DATA LINK more?
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from the ECM,
+TCM, airbag CM, TPMS & keyless entry CM,
+and impact sensor.
+CAUTION:
+When disconnecting the connector from airbag CM, always follow the precautions on
+AB section. <Ref. to AB-5, CAUTION, General Description.>
+3) Measure the resistance between data link
+connector and chassis ground.
+Connector & terminal
+(B40) No. 7 — Chassis ground:
+CHECK HARNESS CONNECTOR BETWEEN Is the voltage less than 1 V?
+Go to step 8.
+VDCCM&H/U AND DATA LINK CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between data link connector and chassis ground.
+Connector & terminal
+(B40) No. 7 (+) — Chassis ground (–):
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 9.
+VDCCM&H/U AND DATA LINK CONNECTOR.
+Measure the resistance between VDCCM&H/U
+connector and data link connector.
+Connector & terminal
+(B310) No. 7 — (B40) No. 7:
+CHECK INSTALLATION OF VDCCM&H/U
+Is the VDCCM&H/U connector Go to step 10.
+inserted into VDCCM&H/U until
+CONNECTOR.
+the clamp locks onto it?
+Turn the ignition switch to OFF.
+CHECK POWER SUPPLY CIRCUIT.
+Is the voltage 10 — 15 V?
+Go to step 11.
+1) Turn the ignition switch to ON. (engine OFF)
+2) Measure the ignition power supply voltage
+between VDCCM&H/U connector and chassis
+ground.
+Connector & terminal
+(B310) No. 28 (+) — Chassis ground (–):
+
+VDC(diag)-21
+
+No
+Go to step 4.
+
+Go to step 5.
+
+Go to step 6.
+
+Repair the harness
+and connector
+between each control module and
+data link connector.
+
+Repair the harness
+and connector
+between each control module and
+data link connector.
+
+Repair harness
+and connector
+between
+VDCCM&H/U and
+data link connector.
+Insert VDCCM&H/
+U connector into
+VDCCM&H/U.
+Repair open circuit
+in harness
+between
+VDCCM&H/U and
+battery.
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+11
+
+12
+
+Step
+Check
+Yes
+No
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 10 Go to step 12.
+Repair the open
+VDCCM&H/U AND CHASSIS GROUND.
+Ω?
+circuit of
+1) Turn the ignition switch to OFF.
+VDCCM&H/U
+2) Disconnect the connector from the
+ground harness
+VDCCM&H/U.
+and poor contact of
+3) Measure the resistance of harness between
+connector.
+VDCCM&H/U connector and chassis ground.
+Connector & terminal
+(B310) No. 25 — Chassis ground:
+CHECK POOR CONTACT OF CONNECTOR. Is there poor contact of control Repair the connec- Replace the
+module power supply, ground tor.
+VDCCM only.
+circuit and data link connector?
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+
+VDC(diag)-22
+

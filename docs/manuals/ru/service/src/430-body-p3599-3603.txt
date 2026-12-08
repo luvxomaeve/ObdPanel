@@ -1,0 +1,299 @@
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Display of Status Information
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+11.Display of Status Information
+A: OPERATION
+Check the operating condition of each sensor in the event of malfunction in the seat belt buckle switch and
+seat position sensor, or when the seat belt buckle switch and seat position sensor has been replaced.
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Airbag System}.
+3) On «Airbag System» display, select {Status Data}.
+The following table is for support data.
+Contents
+Seat position sensor LH
+Seat position sensor RH
+Seat belt buckle switch LH
+Seat belt buckle switch RH
+Passenger’s airbag control status
+
+Display Contents
+––*2
+––*2
+––*6
+Equipped*3/Unequipped*4 /Other*5/Initial setting*1 /––*6
+ON*7/OFF*8 /Initial setting*1
+
+*1: Displayed when it is initial.
+*2: Seat position sensor not supported
+*3: Seat belt fastened
+*4: Seat belt not fastened
+*5: Displayed when data other than belt fastened or not fastened, such as breakdowns is input.
+*6: Seat belt buckle switch not supported
+*7: Passenger’s airbag operating state
+*8: Passenger’s airbag non-operating state
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+OD(diag)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+System Calibration (Rezeroing)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+12.System Calibration (Rezeroing)
+A: OPERATION
+
+6) When the «Re-zeroing Adjust the passenger
+seat to the condition shown in service manual» is
+displayed, slide the passenger seat all the way to
+the back, check that the backrest is adjusted to all
+the way up, and select the [OK].
+
+NOTE:
+When replacing the occupant detection system, or
+removing and disassembling the passenger’s seat,
+always perform the system calibration after installing a seat in the vehicle.
+CAUTION:
+When the trouble occurs in the system during
+calibration process, “Occupant detection calibration failure” is detected in the DTC 2A of the
+airbag system and the airbag warning light
+lights. In this case, after turning the ignition
+switch to OFF once, redo the system calibration
+(Rezeroing), or after clearing the cause of the
+failure, perform the system calibration again.
+1) Park empty vehicle on a level surface.
+2) On «Main Menu» display, select {Each System
+Check}.
+3) On «System Selection Menu» display, select
+{Occupant Detection System}.
+4) On «Occupant Detection System» display, select {Re-zeroing}.
+5) «See service manual. And check vehicle condition for successfully completing the rezeroing.» is
+displayed. Check the following to adjust the condition of the vehicle.
+• Adjust the seat backrest to be fully upright. (For
+models with power seats, press the power seat button until the backrest comes to a stop.)
+• Adjust the seat slide position all the way back.
+(For models with power seats, press the power
+seat button until the seat slide does not move any
+further.)
+• Do not place anything on the top of the seat
+cushion.
+• Sit on the seat cushion to smooth the seat surface.
+• Check that the passenger’s seat belt is not inserted into the buckle, not tense or not stuck.
+• Check that ambient temperature is in a range
+from 0 to 40°C.
+
+OD-00025
+
+7) When the «Re-zeroing Unbelt the Passenger
+seatbelt Continue: OK, Quit: NO» is displayed,
+make sure the passenger’s seatbelt is disconnected from the buckle and select the [OK].
+8) When the «Re-zeroing Empty the passenger
+seat Continue: OK, Quit: NO» is displayed, make
+sure that the passenger’s seat is empty, airbag
+OFF indicator illuminates and airbag ON indicator
+does not illuminate, and select the [OK].
+NOTE:
+• After selecting the [OK], «In process...Please
+wait for a while without touching vehicle» is displayed. Do not touch or rock the vehicle while the
+message is displayed.
+• During the system calibration process, if the
+«Re-zeroing is unsuccessful See service manual
+Press OK to END» is displayed, go to step 10).
+9) When the re-zeroing is ended normally, the
+«Rezeroing is successfully completed
+Press
+“OK” to END» is displayed. Then turn the ignition
+switch to OFF to finish the diagnosis.
+10) During the system calibration process, if «Rezeroing is unsuccessful
+See service manual
+Press “OK” to END» is displayed, turn the ignition switch to OFF once and turn it to ON again,
+then read the DTC of the airbag system. <Ref. to
+OD(diag)-14, Read Diagnostic Trouble Code
+(DTC).>
+When DTC is input, fix the fault and then perform
+the system calibration. When DTC is not input,
+check the seat and vehicle status and then perform
+the system calibration again. <Ref. to OD(diag)-18,
+System Calibration (Rezeroing).>
+
+OD(diag)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+System Calibration (Rezeroing)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+NOTE:
+When the re-zeroing is unsuccessful, there could
+be occupant detection system failure or improper
+seat and vehicle status. When the airbag warning
+light illuminates, read the DTC of the airbag system, and perform the diagnosis while referring to
+List of Diagnostic Trouble Code. <Ref. to OD(diag)14, Read Diagnostic Trouble Code (DTC).> <Ref.
+to AB(diag)-38, LIST, List of Diagnostic Trouble
+Code (DTC).>
+
+OD(diag)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Warning Light Illumination Pattern
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+13.Airbag Warning Light Illumination Pattern
+A: INSPECTION
+Turn the ignition switch to ON, and confirm that the
+airbag warning light remains on for approx. 6 seconds and then goes off afterwards.
+
+(2)
+(1)
+
+ON
+OFF
+
+(3)
+
+AB-00135
+
+(1) Airbag warning light
+(2) Approx. 6 sec.
+(3) Ignition switch ON
+
+OD(diag)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Passenger’s Airbag ON/OFF Indicator Light Illumination Pattern
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+14.Passenger’s Airbag ON/OFF Indicator Light Illumination Pattern
+A: INSPECTION
+
+(6)
+
+(6)
+(5)
+
+(5)
+(1)
+
+(5)
+
+(12)
+
+(6)
+
+(6)
+
+(6)
+(5)
+
+(5)
+
+(5)
+(2)
+(13)
+
+(9)
+(8)
+
+(7)
+
+(7)
+(3)
+
+(11)
+(4)
+
+(10)
+
+(10)
+OD-00010
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Passenger’s airbag ON indicator
+light
+Passenger’s airbag OFF indicator
+light
+Occupant seating
+Ignition switch
+Light OFF
+
+(6)
+
+Light ON
+
+(10)
+
+OFF
+
+(7)
+
+Empty
+
+(11)
+
+ON
+
+(8)
+(9)
+
+Child
+Adult
+
+(12)
+(13)
+
+Approx. 6 sec.
+Approx. 2 sec.
+
+OD(diag)-21
+

@@ -1,0 +1,966 @@
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LAN SYSTEM (DIAGNOSTICS)
+
+3. General Description
+
+B: INSPECTION
+
+A: CAUTION
+
+Before performing diagnostics, check the following
+item which might affect body integrated unit malfunctions.
+1) Measure the battery voltage and check electrolyte.
+
+1. SUPPLEMENTAL RESTRAINT SYSTEM
+“AIRBAG”
+Airbag system wiring harness is routed near the
+body integrated unit and twisted pair line.
+CAUTION:
+• Do not use electric test equipment on any
+wiring harnesses and connectors in the airbag
+system.
+• Be careful not to damage the airbag system
+wiring harness when servicing the body integrated unit and LAN system.
+
+2. LAN SYSTEM
+• Bus line of LAN system is twisted pair line. Be
+careful not to bypass or partly unbind the twisted
+pair line.
+• Do not make clearance between bus lines (CAN
+High, CAN Low).
+• Difference of bus line length should be within 10
+cm (3.94 in).
+• Fray near the connector should be within 8 cm
+(3.14 in).
+
+Standard voltage: 12 V or more
+Specific gravity: 1.260 or more
+2) Check the fuse condition.
+Make sure that ampere of the fuse is setting value,
+and it is not blown out.
+(Be sure to check the back-up fuse also.)
+3) Check the connecting condition of harness and
+harness connector.
+4) Confirm settings of body integrated unit are corresponded to vehicle equipment. <Ref. to LAN(diag)-27, Registration Body Integrated Unit.>
+5) Make sure that a setting that does not match the
+vehicle equipment, is not set in the User Customizing of the body integrated unit. <Ref. to LAN(diag)25, User Customizing.>
+6) Confirm “Factory or Market setting” of body integrated unit registrations is “Market”.
+7) Confirm key illumination does not blink with ignition switch turned to ON.
+
+(A)
+
+LAN00225
+
+(A) Bypass wire connection
+
+• If the characteristics of the twisted pair line are
+changed, it may extremely weaken against noise.
+• When repairing the harness, connect the wires
+using soldering and protect it with insulating tape
+etc.
+
+(A)
+
+LAN00224
+
+(A) Soldering and protection with insulating tape
+
+LAN(diag)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LAN SYSTEM (DIAGNOSTICS)
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance, voltage and current.
+
+LAN(diag)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+LAN SYSTEM (DIAGNOSTICS)
+
+4. Electrical Component Location
+A: LOCATION
+(9)
+
+(10)
+
+(7) (4)
+
+(11)
+
+(5)
+(6) (3)
+(1)
+
+(8)
+
+(2)
+LAN00302
+
+(1)
+
+Body integrated unit
+
+(5)
+
+(2)
+(3)
+
+Engine control module (ECM)
+Auto A/C control module
+
+(6)
+(7)
+
+(4)
+
+Navigation unit
+
+(8)
+
+Keyless entry control module
+(inside rear quarter trim)
+A/C control panel
+Center display
+Transmission control module
+(TCM)
+
+LAN(diag)-8
+
+(9)
+
+Combination meter
+
+(10)
+(11)
+
+Steering angle sensor
+VDCCM&H/U (in engine compartment)
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+LAN SYSTEM (DIAGNOSTICS)
+
+(2)
+
+(1)
+
+LAN00425
+
+LAN00303
+
+(7)
+
+LAN00299
+
+(11)
+
+LAN00008
+
+LAN(diag)-9
+
+(8)
+
+LAN00297
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+LAN SYSTEM (DIAGNOSTICS)
+
+5. Control Module I/O Signal
+A: ELECTRICAL SPECIFICATION
+
+A:
+
+i84
+
+B: B280 SIDE
+
+SIDE
+
+8 7
+6 5
+4 3
+2 1
+23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
+35 34
+33 32 31 30
+29 28 27 26
+25 24
+
+3 2 1
+6 5 4
+17 16 15 14 13 12 11 10 9 8 7
+20 19 18
+26 25
+24 23 22 21
+
+C: B281 SIDE
+7 6 5 4
+3 2 1
+19 18 17 16 15 14 13 12 11 10 9 8
+26 25 24
+23 22
+21 20
+28 27
+
+D: B279 SIDE
+3 2 1
+7 6
+5 4
+20 19 18 17 16 15 14 13 12 11 10 9 8
+22 21
+27 26
+25 24 23
+30 29 28
+
+LAN00314
+
+Contents
+BAT (control)
+BAT (backup)
+BAT (door lock)
+BAT (shift lock/key lock)
+ACC (rear wiper)
+Ground
+Ground
+Ground
+Ground
+Key warning switch
+ACC
+IGN
+P range switch
+Stop light switch
+Door switch, driver’s seat
+Door switch, passenger’s seat
+
+Terminal No.
+B6 ←→ chassis
+ground
+C2 ←→ chassis
+ground
+A34 ←→ chassis
+ground
+D22 ←→ chassis
+ground
+D21 ←→ chassis
+ground
+A28 ←→ chassis
+ground
+B17 ←→ chassis
+ground
+C20 ←→ chassis
+ground
+D27 ←→ chassis
+ground
+D2 ←→ chassis
+ground
+B7 ←→ chassis
+ground
+B1 ←→ chassis
+ground
+C4 ←→ chassis
+ground
+B2 ←→ chassis
+ground
+A19 ←→ chassis
+ground
+A32 ←→ chassis
+ground
+
+Standard
+
+Measuring condition
+
+9 — 16 V
+
+Always
+
+9 — 16 V
+
+Always
+
+9 — 16 V
+
+Always
+
+9 — 16 V
+
+Always
+
+Less than 1.5 V → 9 — 16 V
+
+ACC OFF → ACC ON
+
+Less than 1.5 V
+
+Always
+
+Less than 1.5 V
+
+Always
+
+Less than 1.5 V
+
+Always
+
+Less than 1.5 V
+
+Always
+
+Less than 1.5 V → 9 — 16 V
+
+With key removed → inserted
+
+Less than 1.5 V → 9 — 16 V
+
+ACC OFF → ACC ON
+
+Less than 1.5 V → 9 — 16 V
+
+IGN OFF → IGN ON
+
+Less than 1.5 V → 8 V or more
+
+P range → other than P range
+
+Less than 1.5 V → 8 V or more
+
+With brake pedal released →
+depressed
+
+8 V or more → less than 1.5 V
+
+With driver’s door closed → opened
+
+8 V or more → less than 1.5 V
+
+With passenger’s door closed →
+opened
+
+LAN(diag)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+LAN SYSTEM (DIAGNOSTICS)
+Contents
+Door switch, rear RH seat
+Door switch, rear LH seat
+Door switch, trunk/rear gate
+Rear gate opener button
+Manual switch (LOCK)
+Manual switch (UNLOCK)
+Delivery (test) mode connector
+Front wiper input RTN
+Rear wiper switch ON
+Rear wiper switch (INT)
+Rear wiper switch, washer
+Lighting I switch
+
+Lighting II switch
+
+Dimmer switch, Hi beam
+Dimmer switch, passing
+Front fog light switch
+MT reverse switch
+Parking brake switch
+Bright switch
+Illumination (Vi1)
+Illumination (Vi2)
+Illumination (Vi3)
+Fuel level sensor
+Wiper deicer & rear defogger
+switch
+Seat belt switch (driver’s seat)
+Seat belt switch (Passenger’s
+seat)
+
+Terminal No.
+A6 ←→ chassis
+ground
+A20 ←→ chassis
+ground
+A33 ←→ chassis
+ground
+C24 ←→ chassis
+ground
+A15 ←→ chassis
+ground
+A29 ←→ chassis
+ground
+A17 ←→ chassis
+ground
+C5 ←→ chassis
+ground
+C18 ←→ chassis
+ground
+C27 ←→ chassis
+ground
+C28 ←→ chassis
+ground
+B11 ←→ chassis
+ground
+C8 ←→ chassis
+ground
+D6 ←→ chassis
+ground
+B12 ←→ chassis
+ground
+B22 ←→ chassis
+ground
+B24 ←→ chassis
+ground
+B18 ←→ chassis
+ground
+C15 ←→ chassis
+ground
+A14 ←→ chassis
+ground
+A12 ←→ chassis
+ground
+A3 ←→ chassis
+ground
+A26 ←→ chassis
+ground
+C7 ←→ chassis
+ground
+A16 ←→ chassis
+ground
+C16 ←→ chassis
+ground
+C26 ←→ chassis
+ground
+
+Standard
+8 V or more → less than 1.5 V
+8 V or more → less than 1.5 V
+
+Measuring condition
+With rear RH seat door closed →
+opened
+With rear LH seat door closed →
+opened
+
+8 V or more → less than 1.5 V
+
+With rear gate closed → opened
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+When delivery (test) mode connector
+is connected
+
+8 V or more → less than 1.5 V
+
+When front wiper is reversed
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Key warning switch ON and lighting
+switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+Less than 1.5 V → 8 V or more
+
+Other than reverse → reverse
+
+8 V or more → less than 1.5 V
+
+With parking brake not operated →
+operated
+
+Less than 1.5 V → 8 V or more
+
+Switch OFF → ON
+
+Approx. 5 V
+
+Always
+
+0.5 V — approx. 5 V
+
+Always
+
+Less than 1.5 V
+
+Always
+
+Approx. 2 — 96 Ω
+
+Ignition ON
+
+8 V or more → less than 1.5 V
+
+Switch OFF → ON
+
+Less than 1.5 V → 8 V or more
+
+With seat belt unbuckled → buckled
+
+Less than 1.5 V → 8 V or more
+
+With seat belt unbuckled → buckled
+
+LAN(diag)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+LAN SYSTEM (DIAGNOSTICS)
+Contents
+Impact sensor
+Key lock solenoid output
+Shift lock solenoid output
+Rear wiper output ON
+Rear wiper output RTN
+Door lock output
+Door unlock output
+Driver’s side door unlock output
+Trunk/rear gate UNLOCK output
+
+Lighting power supply
+
+Clearance light relay output
+
+Lo beam relay output
+
+Terminal No.
+B8 ←→ chassis
+ground
+
+Standard
+
+Measuring condition
+
+Less than 1.5 V → 8 V or more
+
+When a shock is applied
+
+Less than 1.5 V → 6 V or more
+
+While key is inserted in other than P
+range
+
+Less than 1 V → 9 V or more
+
+When vehicle stopped, IGN ON, other
+than P range, brake pedal depressed
+
+Less than 1 V → 9 V or more
+
+When rear wiper operates
+
+Less than 1 V → 9 V or more
+
+When rear wiper reversed
+
+Less than 1 V → 9 V or more
+Less than 1 V → 9 V or more
+
+During lock output
+While unlock output
+
+A23 ←→ A7
+
+Less than 1 V → 9 V or more
+
+While unlock output
+
+A22 ←→ chassis
+ground
+
+Less than 1 V → 9 V or more
+
+While rear gate UNLOCK output
+
+Less than 1 V → 9 V or more
+
+“With back-up fuse inserted, ACC ON
+or IGN ON” or “When key warning
+switch is ON”
+
+9 V or more → less than 1 V
+
+Small light ON
+
+9 V or more → less than 1 V
+
+Headlight switch ON
+
+9 V or more → less than 1 V
+
+Headlight switch ON
+
+D11 ←→ chassis
+ground
+D12 ←→ chassis
+ground
+D9 ←→ chassis
+ground
+D8 ←→ chassis
+ground
+A7 ←→ A8
+A8 ←→ A7
+
+C1 ←→ chassis
+ground
+D1 ←→ chassis
+ground
+D19 ←→ chassis
+ground
+C3 ←→ chassis
+ground
+D7 ←→ chassis
+ground
+
+Hi beam relay output
+
+D20 ←→ chassis
+ground
+
+9 V or more → less than 1 V
+
+Headlight switch ON and Hi beam ON
+or
+Passing switch ON
+
+Front fog light relay output
+
+D17 ←→ chassis
+ground
+
+9 V or more → less than 1 V
+
+Headlight switch ON, and front fog
+light switch ON
+
+DRL cancel output
+
+D18 ←→ chassis
+ground
+
+9 V or more → less than 1 V
+
+When Hi beam 100% illuminates
+
+Room light output
+
+D5
+
+Pulse control
+
+Key ring illumination output
+
+C23
+
+Pulse control
+
+Illumination output
+
+A2
+
+Pulse control
+
+Map light output (model with
+sunroof)
+
+D4
+
+Pulse control
+
+Illumination is adjusted through PWM
+control
+
+Rear defogger relay output
+
+D16 ←→ chassis
+ground
+
+9 V or more → less than 1 V
+
+While rear defogger output
+
+9 V or more → less than 1 V
+
+While wiper deicer output
+
+9 V or more → less than 1 V
+
+Indicator go off → illuminate
+
+Wiper deicer relay output
+Seat belt warning light passenger’s seat
+Buzzer sound output
+Turn & hazard output
+Horn relay output
+Security indicator output
+
+D15 ←→ chassis
+ground
+A25 ←→ chassis
+ground
+D24 ←→ chassis
+ground
+C22 ←→ chassis
+ground
+D29 ←→ chassis
+ground
+A10 ←→ chassis
+ground
+
+Less than 1 V → 9 V or more
+9 V or more → less than 1 V
+
+Illumination is adjusted through PWM
+control
+Illumination is adjusted through PWM
+control
+Illumination is adjusted through PWM
+control
+
+Door lock → unlock with keyless entry
+system
+Door lock or unlock with keyless entry
+system
+
+9 V or more → less than 1 V
+
+During security alarm operation
+
+9 V or more → less than 1 V
+
+While indicator in combination meter
+blinks
+
+LAN(diag)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+LAN SYSTEM (DIAGNOSTICS)
+Contents
+Immobilizer antenna 1
+Immobilizer antenna 2
+
+Terminal No.
+B26 ←→ B25
+B25 ←→ B26
+
+Standard
+
+Measuring condition
+
+-30 — +30 V
+
+While key secret code is verified
+
+Immobilizer communication_1
+
+B4
+
+Can not be measured because of
+digital communication
+
+Serial communication line
+
+Immobilizer communication_2
+
+B15
+
+Can not be measured because of
+digital communication
+
+Serial communication line
+
+Keyless entry module communication
+
+A24
+
+Can not be measured because of
+digital communication
+
+Serial communication line
+
+SSM communication (K line)
+
+B20
+
+Can not be measured because of
+digital communication
+
+Serial communication line
+
+A1 ←→ chassis
+ground
+
+Can not be measured because of
+digital communication
+
+Serial communication line
+
+A9 ←→ chassis
+ground
+B3 ←→ chassis
+ground
+
+Can not be measured because of
+digital communication
+Can not be measured because of
+digital communication
+
+B9 ←→ chassis
+ground
+
+Can not be measured because of
+digital communication
+
+Body system CAN_Hi
+Body system CAN_Lo
+Driving system CAN_Hi
+Driving system CAN_Lo
+
+B: WIRING DIAGRAM
+<Ref. to WI-193, WIRING DIAGRAM, CAN Communication System.>
+
+LAN(diag)-13
+
+Serial communication line
+Serial communication line
+Serial communication line
+

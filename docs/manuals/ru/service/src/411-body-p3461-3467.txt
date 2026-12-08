@@ -1,0 +1,652 @@
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+M: DTC 29 ODS FAILURE
+NOTE:
+Refer to “Occupant Detection System” for details on DTC 29. <Ref. to OD(diag)-26, DTC 29 ODS FAILURE,
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+N: DTC 2A ODS CALIBRATION ERROR
+NOTE:
+Refer to “Occupant Detection System” for details on DTC 2A. <Ref. to OD(diag)-23, DTC 2A ODS CALIBRATION ERROR, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+O: DTC 2B ODS SYSTEM WRONG PARTS
+NOTE:
+Refer to “Occupant Detection System” for details on DTC 2B. <Ref. to OD(diag)-23, DTC 2B ODS SYSTEM
+WRONG PARTS, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+P: DTC 2C BELT TENSION SENSOR FAILURE
+NOTE:
+Refer to “Occupant Detection System” for details on DTC 2C. <Ref. to OD(diag)-24, DTC 2C BELT TENSION
+SENSOR FAILURE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+Q: DTC 2D AIRBAG WARNING INDICATOR FAILURE
+DTC DETECTING CONDITION:
+• Airbag warning light is faulty.
+• Harness between airbag control module and airbag warning light is shorted or open.
+• Connection of airbag main harness and instrument panel harness is improper.
+• Grounding circuit is faulty.
+• Airbag control module is faulty.
+NOTE:
+For the diagnostic procedure, refer to “Airbag Warning Light Failure”. <Ref. to AB(diag)-34, Airbag Warning
+Light Failure.>
+
+R: DTC 33 FRONT SUB SENSOR RH FAILURE
+DTC DETECTING CONDITION:
+Front sub sensor (RH) is faulty.
+When DTC 33 is displayed, the circuit within the front sub sensor (RH) is faulty.
+Replace the front sub sensor (RH). <Ref. to AB-26, Front Sub Sensor.>
+
+S: DTC 34 FRONT SUB SENSOR LH FAILURE
+DTC DETECTING CONDITION:
+Front sub sensor (LH) is faulty.
+If DTC 34 is displayed, the circuit within the front sub sensor (LH) is faulty.
+Replace the front sub sensor (LH). <Ref. to AB-26, Front Sub Sensor.>
+
+T: DTC 37 BUCKLE SWITCH RH FAILURE
+NOTE:
+Refer to “Occupant Detection System” for details on DTC 37. <Ref. to OD(diag)-27, DTC 37 BUCKLE
+SWITCH RH FAILURE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+AB(diag)-79
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+U: DTC 39 SEAT BELT WARNING FAILURE
+DTC DETECTING CONDITION:
+• Airbag control module is faulty.
+• Body integrated unit is faulty.
+• Harness circuits between body integrated unit and airbag control module are open, shorted or shorted to
+ground.
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+WIRING DIAGRAM:
+B281
+B281
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+26
+
+BODY INTEGRATED UNIT
+
+B31
+B31
+2
+
+1
+2
+3 4 5 6
+
+AB1
+
+15
+
+AB6
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+
+AB6
+
+21 22 23 24 25 26 27 28 29 30
+
+AIRBAG CM
+
+AB-02491
+
+AB(diag)-80
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+No
+CHECK AIRBAG HARNESS.
+Does the passenger’s seat belt Go to step 3.
+Go to step 2.
+1) Turn the ignition switch to OFF, disconnect warning light blink for 6 secthe battery ground cable, and wait for 60 sec- onds and go off?
+onds or more.
+2) Disconnect the connectors (AB6, AB17,
+AB18) from airbag control module.
+3) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK AIRBAG HARNESS.
+Is the resistance 1 MΩ or
+Replace the body Repair the bulk1) Turn the ignition switch to OFF.
+more?
+integrated unit.
+head harness. Or
+2) Connect the connector (1AG) in the test harreplace the airbag
+ness AG to the connectors (AB6, AB17, AB18).
+main harness
+3) Measure the resistance between connector
+along with body
+(2AG) in the test harness AG and chassis
+harness.
+ground.
+Connector & terminal
+(2AG) No. 10 — Chassis ground:
+CHECK AIRBAG HARNESS.
+Does the passenger’s seat belt Replace the airbag Go to step 4.
+1) Turn the ignition switch to OFF.
+warning light blink for 6 seccontrol module.
+2) Disconnect the connectors (AB6, AB17,
+onds, then repeatedly light and <Ref. to AB-25,
+AB18) from the airbag control module, and con- go off?
+Airbag Control
+nect the connector (1AG) in the test harness
+Module.>
+AG.
+3) Connect the connectors (7AG) and (8AG) in
+the test harness AG.
+4) Turn the ignition switch to ON.
+CHECK AIRBAG HARNESS.
+Is the resistance less than 10 Replace the body Repair the bulk1) Turn the ignition switch to OFF.
+Ω?
+integrated unit.
+head harness. Or
+2) Disconnect the connectors (7AG) and
+replace the airbag
+(8AG) in the test harness AG.
+main harness
+3) Disconnect the connector (B281) from body
+along with body
+integrated unit.
+harness.
+4) Measure the resistance between connector
+(2AG) in the test harness AG and connector
+(B281).
+Connector & terminal
+(2AG) No. 10 — (B281) No. 26:
+
+AB(diag)-81
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+V: DTC 3A FRONT SUB SENSOR RH FALSE INSTALLATION
+DTC DETECTING CONDITION:
+Front sub sensor (RH) is misinstalled.
+1
+
+Step
+REPLACE FRONT SUB SENSOR.
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Replace the front sub sensor (RH) with a
+genuine sensor. <Ref. to AB-26, REMOVAL,
+Front Sub Sensor.>
+
+Check
+Does the warning light go off?
+
+Yes
+No
+Finish the diagno- Replace the airbag
+sis.
+control module.
+<Ref. to AB-25,
+REMOVAL, Airbag
+Control Module.>
+
+W: DTC 3B FRONT SUB SENSOR LH FALSE INSTALLATION
+DTC DETECTING CONDITION:
+Front sub sensor (LH) is misinstalled.
+1
+
+Step
+REPLACE FRONT SUB SENSOR.
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Replace the front sub sensor (LH) with a
+genuine sensor. <Ref. to AB-26, REMOVAL,
+Front Sub Sensor.>
+
+Check
+Does the warning light go off?
+
+Yes
+No
+Finish the diagno- Replace the airbag
+sis.
+control module.
+<Ref. to AB-25,
+REMOVAL, Airbag
+Control Module.>
+
+X: DTC 3C SATELLITE SENSOR BUS FAILURE
+DTC DETECTING CONDITION:
+Satellite safing sensor is faulty.
+1
+
+Step
+REPLACE SATELLITE SAFING SENSOR.
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Replace the satellite safing sensor with a
+genuine sensor. <Ref. to AB-29, REMOVAL,
+Satellite Safing Sensor.>
+
+Check
+Does the warning light go off?
+
+Yes
+No
+Finish the diagno- Replace the airbag
+sis.
+control module.
+<Ref. to AB-25,
+REMOVAL, Airbag
+Control Module.>
+
+Y: DTC 3D SATELLITE SENSOR FALSE INSTALLATION
+DTC DETECTING CONDITION:
+Satellite safing sensor is misinstalled.
+1
+
+Step
+REPLACE SATELLITE SAFING SENSOR.
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Replace the satellite safing sensor with a
+genuine sensor. <Ref. to AB-29, REMOVAL,
+Satellite Safing Sensor.>
+
+Check
+Does the warning light go off?
+
+AB(diag)-82
+
+Yes
+No
+Finish the diagno- Replace the airbag
+sis.
+control module.
+<Ref. to AB-25,
+REMOVAL, Airbag
+Control Module.>
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+Z: DTC 41 SIDE AIRBAG RH FAILURE
+NOTE:
+Be sure to properly identify the airbag system type prior to performing any diagnostics.
+
+1. TYPE A
+DTC DETECTING CONDITION:
+• Side airbag harness (RH) is open, shorted or shorted to ground.
+• Side airbag module (RH) is faulty.
+• Airbag control module is faulty.
+
+AB18
+
+AB18
+
+AIRBAG CM
+
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+8
+
+7
+
+17
+
+18
+
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+WIRING DIAGRAM:
+
+17 18 19 20 21 22 23 24
+
+AB24
+
+AB28
+
+AB34
+
+2
+
+3
+
+4
+
+3
+
+2
+
+1
+
+4
+
+3
+
+1 2 3 4
+
+AB24
+
+AB28
+
+AB34
+
+1 2 3 4
+CURTAIN AIRBAG
+SENSOR RH
+
+1
+
+2
+
+SIDE AIRBAG
+SENSOR RH
+
+SIDE AIRBAG
+MODULE RH
+
+Step
+Check
+Is there poor contact?
+CHECK POOR CONTACT OF CONNECTORS.
+Check for poor contact of the connectors
+between the airbag control module, side airbag
+module RH and the side airbag sensor RH.
+CHECK SIDE AIRBAG MODULE.
+Does the airbag warning light
+1) Turn the ignition switch to OFF, disconnect illuminate for six seconds and
+the battery ground cable, and wait for 60 sec- go off?
+onds or more.
+2) Disconnect the connectors (AB25) and
+(AB24), and connect the test harness AJ connector (1AJ) to connector (AB24).
+3) Connect the airbag resistor to the test harness AJ connector (3AJ).
+4) Connect the battery ground terminal and
+turn the ignition switch to ON.
+
+AB(diag)-83
+
+AB-02613
+
+Yes
+No
+Replace the airbag Go to step 2.
+rear harness along
+with body harness.
+
+Replace the side Go to step 3.
+airbag module
+(RH). <Ref. to AB20, REMOVAL,
+Side Airbag Module.>
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+CHECK AIRBAG REAR HARNESS (SIDE
+Is the resistance less than 10
+AIRBAG MODULE HARNESS RH).
+Ω?
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the connector (AB26) from seat
+belt pretensioner (RH).
+3) Disconnect the connector (AB33) from curtain airbag module (RH).
+4) Disconnect the airbag resistor from test harness AJ.
+5) Disconnect the connectors (AB6, AB17,
+AB18) from airbag control module.
+6) Connect the connector (1AG) in the test harness AG to the connectors (AB6, AB17, AB18).
+7) Measure the resistance between the test
+harness AG connector (5AG) and the test harness AJ connector (3AJ).
+Connector & terminal
+(5AG) No. 5 — (3AJ) No. 1:
+(5AG) No. 7 — (3AJ) No. 2:
+CHECK AIRBAG REAR HARNESS (SIDE
+Is the resistance 1 MΩ or
+AIRBAG MODULE HARNESS RH).
+more?
+Measure the resistance between connector
+(5AG) terminals in the test harness AG.
+Connector & terminal
+(5AG) No. 5 — (5AG) No. 7:
+CHECK AIRBAG REAR HARNESS (SIDE
+Is the resistance 1 MΩ or
+AIRBAG MODULE HARNESS RH).
+more?
+Measure the resistance between connector
+(5AG) in the test harness AG and chassis
+ground.
+Connector & terminal
+(5AG) No. 5 — Chassis ground:
+(5AG) No. 7 — Chassis ground:
+CHECK AIRBAG CONTROL MODULE.
+Is the same DTC displayed?
+1) Connect all connectors.
+2) Clear the memory.
+3) Perform the Inspection Mode.
+4) Read the DTC.
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+AB(diag)-84
+
+Yes
+Go to step 4.
+
+No
+Replace the airbag
+rear harness along
+with body harness.
+
+Go to step 5.
+
+Replace the airbag
+rear harness along
+with body harness.
+
+Go to step 6.
+
+Replace the airbag
+rear harness along
+with body harness.
+
+Replace the airbag Go to step 7.
+control module.
+<Ref. to AB-25,
+Airbag Control
+Module.>
+Check DTC using Finish the diagno“List of Diagnostic sis.
+Trouble Code
+(DTC)”. <Ref. to
+AB(diag)-38, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+2. TYPE B
+DTC DETECTING CONDITION:
+• Side airbag harness (RH) circuit is shorted to ground.
+• Side airbag module (RH) is faulty.
+• Airbag control module is faulty.
+
+AB18
+
+AB18
+
+AIRBAG CM
+
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+8
+
+7
+
+17
+
+18
+
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+WIRING DIAGRAM:
+
+17 18 19 20 21 22 23 24
+
+AB24
+
+AB28
+
+AB34
+
+2
+
+3
+
+4
+
+3
+
+2
+
+1
+
+4
+
+3
+
+1 2 3 4
+
+AB24
+
+AB28
+
+AB34
+
+1 2 3 4
+CURTAIN AIRBAG
+SENSOR RH
+
+SIDE AIRBAG
+SENSOR RH
+
+SIDE AIRBAG
+MODULE RH
+
+AB(diag)-85
+
+AB-02613
+

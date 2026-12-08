@@ -1,0 +1,345 @@
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+6. Subaru Select Monitor
+A: OPERATION
+1) Prepare the Subaru Select Monitor kit.
+
+EN-05692
+
+2) Prepare PC with Subaru Select Monitor installed.
+3) Connect the USB cable to SDI (Subaru Diagnosis Interface) and USB port on the personal computer (dedicated port for the Subaru Select
+Monitor).
+NOTE:
+The dedicated port for the Subaru Select Monitor
+means the USB port which was used to install the
+Subaru Select Monitor.
+4) Connect the diagnosis cable to SDI.
+5) Connect SDI to data link connector located in the
+lower portion of the instrument panel (on the driver’s side).
+
+AT-06212
+
+CAUTION:
+Do not connect scan tools other than the Subaru Select Monitor.
+6) Start the PC.
+7) Turn the ignition switch to ON.
+8) Run the “PC application for Subaru Select Monitor”.
+
+4AT(diag)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Current Data
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+7. Read Current Data
+A: OPERATION
+1) Using the Subaru Select Monitor, on the «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Transmission Control System}.
+3) After transmission type information pops up, select [OK].
+4) On «Transmission Diagnosis» display, select {Current Data Display & Save}.
+5) On «Current Data Display & Save» display, select {Normal sampling}.
+6) Using the scroll key, scroll the display screen up or down until the desired data is shown.
+• The support data list is as follows.
+Item
+Battery voltage
+Front vehicle speed sensor signal
+Engine speed signal
+Automatic transmission fluid temperature signal
+Gear position
+Line pressure control duty ratio
+Lock up clutch control duty ratio
+Transfer clutch control duty ratio
+Torque converter turbine speed signal
+2-4 brake timing pressure control duty ratio
+Low clutch duty ratio
+High clutch duty ratio
+Low & reverse brake duty ratio
+Accelerator position
+FWD switch signal
+Stop light switch signal
+Anti lock brake system signal
+Parking range signal
+Neutral range signal
+Reverse range signal
+Drive range signal
+AT diagnosis light output signal
+ATF temperature light
+Up shift signal
+Down shift signal
+Manual mode signal
+Cruise control signal
+
+Display
+Battery Voltage
+Front Wheel Speed
+Engine Speed
+ATF Temp.
+Gear Position
+Line Pressure Duty Ratio
+Lock Up Duty Ratio
+Transfer Duty Ratio
+Turbine Revolution Speed
+Brake Clutch Duty Ratio
+Low Clutch Duty
+High Clutch Duty
+L&R/B Duty
+Accel. Opening Angle
+FWD Switch
+Stop Light Switch
+ABS Signal
+P Range
+N Range
+R Range Signal
+D Range Signal
+Diagnosis Lamp
+ATF Temperature Lamp
+Up Switch
+Down Switch
+Tiptronic Mode Switch
+Cruise Control Signal
+
+Unit of measure
+V
+km/h or MPH
+rpm
+°C or °F
+—
+%
+%
+%
+rpm
+%
+%
+%
+%
+%
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+4AT(diag)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+8. Read Diagnostic Trouble
+Code (DTC)
+A: OPERATION
+1) Using the Subaru Select Monitor, on the «Main
+Menu» display, select {Each System Check}.
+2) On «Each System Check Menu» display, select
+{Transmission Control System}.
+3) After transmission type information is displayed,
+select [OK].
+4) On «Transmission Diagnosis» display, select
+{Diagnostic Code(s) Display}.
+5) On «Diagnostic Code(s) Display» display, select
+{Temporary Diagnostic Code(s)} or {Memorized Diagnostic Code(s)}.
+NOTE:
+• For details concerning the work procedure, refer
+to the “PC application help for Subaru Select Monitor”.
+• For details concerning DTC, refer to List of Diagnostic Trouble Code (DTC). <Ref. to 4AT(diag)-32,
+List of Diagnostic Trouble Code (DTC).>
+
+4AT(diag)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+9. Clear Memory Mode
+A: OPERATION
+1) Shift the select lever to “P” range.
+2) Using the Subaru Select Monitor, on the «Main
+Menu» display, select {Each System Check}.
+3) On «Each System Check Menu» display, select
+{Transmission Control System}.
+4) After transmission type information is displayed,
+select [OK].
+5) On «Transmission Diagnosis» display, select
+{Clear Memory}.
+6) When «Done Turn Ignition Switch OFF» is displayed, select [OK].
+7) Turn the ignition switch to OFF. To turn the ignition switch to ON again, wait for 10 seconds or
+more.
+8) Turn the Subaru Select Monitor to OFF.
+NOTE:
+• If {Clear Memories 2} is executed, DTCs and
+learned control memory are cleared.
+• If {Clear Memories 2} is executed, perform learning. <Ref. to 4AT(diag)-20, Learning Control.>
+
+4AT(diag)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+10.Inspection Mode
+A: PROCEDURE
+WARNING:
+Observe the traffic law when driving on public
+roads.
+1) Shift the select lever to the “D” range, and then
+drive the vehicle at 60 km/h (37 MPH) for at least 10
+seconds.
+2) Drive the vehicle with manual mode.
+
+4AT(diag)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Learning Control
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+11.Learning Control
+A: GENERAL DESCRIPTION
+• Follow the messages displayed on the Subaru Select Monitor when working.
+• When the following work is performed, perform learning for the transmission.
+TCM replacement/transmission assembly replacement or disassembly/control valve body replacement/if
+“Clear Memories 2” is executed.
+
+B: PROCEDURE
+1. PREPARATION FOR LEARNING
+1) Warm up or cool down until the ATF temperature displayed on the Subaru Select Monitor is 60 — 80°C
+(140 — 176°F).
+2) Shift the select lever to “P” range.
+3) Fully apply the parking brake.
+4) Lift up the vehicle.
+CAUTION:
+While working, be sure to keep the lower edge of the tires 30 cm or more above the ground as vehicle
+will vibrate.
+5) Connect the Subaru Select Monitor to data link connector.
+6) Turn the ignition switch to ON.
+7) Turn off all switches causing an electrical load, such as headlights, A/C, seat heater and rear defogger.
+8) On vehicles equipped with an ECO switch, turn the ECO switch to ON. On vehicles equipped with an
+SPORT mode, turn the SPORT mode to OFF. On vehicles equipped with an POWER/HOLD switch, turn the
+POWER/HOLD switch to OFF.
+NOTE:
+Error message is not displayed even when an incorrect mode is set. While the operation is continued, «AT
+learning promoting» is displayed, but it cannot end normally. If the message does not change after 2 minutes
+have passed, retry “AT learning mode” from the beginning.
+
+2. SIMPLE LEARNING
+NOTE:
+Simple learning is performed with the vehicle lifted, without actually running the vehicle.
+CAUTION:
+Do not turn the power of the Subaru Select Monitor OFF during work, and do not disconnect the data
+link connector.
+1) Select {AT related learning & inspecting mode} in the «Transmission Diagnosis» display screen of the
+Subaru Select Monitor.
+2) Select {AT learning mode} in the «AT related learning & inspecting mode» screen of the Subaru Select
+Monitor.
+3) Follow the messages displayed on the Subaru Select Monitor screen when working.
+NOTE:
+During AT learning in progress, sport indicator light in the combination meter starts flashing at 2 Hz and the
+learning operation starts. The following message is displayed on the screen when the sport indicator light
+blinking at 2 Hz turns off.
+
+4AT(diag)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Learning Control
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+4) When «AT learning normally ended.» is displayed, simple AT learning is completed.
+NOTE:
+• If communication error occurs during learning, retry the “AT learning mode” from the beginning.
+• If the message «Execute AT learning again after fixing troubles of the vehicle» appears during learning,
+select [OK] and display the DTC list. After repairing the locations indicated by the DTC, start the “AT learning
+mode” over from the beginning.
+• When communication error occurs during learning, select lever does not shift occasionally. If select lever
+does not shift, turn the ignition switch to OFF before operating the select lever.
+• If the message «AT learning ended abnormally.» is displayed, start the “AT learning mode” over from the
+beginning.
+Message
+«AT learning ended abnormally.»
+
+Main causes for abnormal termination
+• Fault is detected during AT learning.
+• The accelerator pedal is depressed during AT learning.
+• Operation which is not directed is performed during AT learning.
+• Brake pedal is not fully depressed.
+• Parking brake not applied strongly enough.
+• Abnormal idle speed increase, etc.
+
+• For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+4AT(diag)-21
+

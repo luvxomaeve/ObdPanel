@@ -1,0 +1,482 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+P2097
+P2101
+
+Item
+Post Catalyst Fuel Trim System Too
+Rich (Bank 1)
+Throttle Actuator Control Motor Circuit
+Range/Performance
+
+P2102
+
+Throttle Actuator Control Motor Circuit
+Low
+
+P2103
+
+Throttle Actuator Control Motor Circuit
+High
+Throttle/Pedal Position Sensor “A”
+Minimum Stop Performance
+
+P2109
+
+P2122
+
+P2123
+
+P2127
+
+P2128
+
+P2135
+
+P2138
+
+P2401
+
+P2402
+
+P2404
+
+P2419
+
+P2420
+
+P2610
+U0073
+U0101
+U0122
+U0140
+
+Index
+<Ref. to GD(H4DO)-203, DTC P2097 POST CATALYST FUEL TRIM SYSTEM
+TOO RICH (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-205, DTC P2101 THROTTLE ACTUATOR CONTROL
+MOTOR CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-207, DTC P2102 THROTTLE ACTUATOR CONTROL
+MOTOR CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+<Ref. to GD(H4DO)-209, DTC P2103 THROTTLE ACTUATOR CONTROL
+MOTOR CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-211, DTC P2109 THROTTLE/PEDAL POSITION SENSOR “A” MINIMUM STOP PERFORMANCE, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Throttle/Pedal Position Sensor/Switch <Ref. to GD(H4DO)-213, DTC P2122 THROTTLE/PEDAL POSITION SEN“D” Circuit Low Input
+SOR/SWITCH “D” CIRCUIT LOW INPUT, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Throttle/Pedal Position Sensor/Switch <Ref. to GD(H4DO)-215, DTC P2123 THROTTLE/PEDAL POSITION SEN“D” Circuit High Input
+SOR/SWITCH “D” CIRCUIT HIGH INPUT, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Throttle/Pedal Position Sensor/Switch <Ref. to GD(H4DO)-217, DTC P2127 THROTTLE/PEDAL POSITION SEN“E” Circuit Low Input
+SOR/SWITCH “E” CIRCUIT LOW INPUT, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Throttle/Pedal Position Sensor/Switch <Ref. to GD(H4DO)-219, DTC P2128 THROTTLE/PEDAL POSITION SEN“E” Circuit High Input
+SOR/SWITCH “E” CIRCUIT HIGH INPUT, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Throttle/Pedal Position Sensor/Switch <Ref. to GD(H4DO)-221, DTC P2135 THROTTLE/PEDAL POSITION SEN“A”/“B” Voltage Correlation
+SOR/SWITCH “A”/“B” VOLTAGE CORRELATION, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Throttle/Pedal Position Sensor/Switch <Ref. to GD(H4DO)-223, DTC P2138 THROTTLE/PEDAL POSITION SEN“D”/“E” Voltage Correlation
+SOR/SWITCH “D”/“E” VOLTAGE CORRELATION, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Evaporative Emission System Leak
+<Ref. to GD(H4DO)-225, DTC P2401 EVAPORATIVE EMISSION SYSTEM
+Detection Pump Control Circuit Low
+LEAK DETECTION PUMP CONTROL CIRCUIT LOW, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+Evaporative Emission System Leak
+<Ref. to GD(H4DO)-227, DTC P2402 EVAPORATIVE EMISSION SYSTEM
+Detection Pump Control Circuit High
+LEAK DETECTION PUMP CONTROL CIRCUIT HIGH, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+Evaporative Emission System Leak
+<Ref. to GD(H4DO)-228, DTC P2404 EVAPORATIVE EMISSION SYSTEM
+Detection Pump Sense Circuit Range/ LEAK DETECTION PUMP SENSE CIRCUIT RANGE/PERFORMANCE,
+Performance
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Evaporative Emission System Switch- <Ref. to GD(H4DO)-229, DTC P2419 EVAPORATIVE EMISSION SYSTEM
+ing Valve Control Circuit Low
+SWITCHING VALVE CONTROL CIRCUIT LOW, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Evaporative Emission System Switch- <Ref. to GD(H4DO)-231, DTC P2420 EVAPORATIVE EMISSION SYSTEM
+ing Valve Control Circuit High
+SWITCHING VALVE CONTROL CIRCUIT HIGH, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+ECM/PCM Internal Engine Off Timer <Ref. to GD(H4DO)-233, DTC P2610 ECM/PCM INTERNAL ENGINE OFF
+Performance
+TIMER PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAN Failure, Bus ‘Off’ Detection
+<Ref. to GD(H4DO)-241, DTC U0073 CAN FAILURE, BUS ‘OFF’ DETECTION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAN (TCU) Data Not Loaded
+<Ref. to GD(H4DO)-242, DTC U0101 CAN (TCU) DATA NOT LOADED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAN (VDC) Data Not Loaded
+<Ref. to GD(H4DO)-243, DTC U0122 CAN (VDC) DATA NOT LOADED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAN (BCU) Data Not Loaded
+<Ref. to GD(H4DO)-243, DTC U0140 CAN (BCU) DATA NOT LOADED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+U0402
+
+Item
+CAN (TCU) Data Abnormal
+
+U0416
+
+CAN (VDC) Data Abnormal
+
+U0422
+
+CAN (BCU) Data Abnormal
+
+Index
+<Ref. to GD(H4DO)-244, DTC U0402 CAN (TCU) DATA ABNORMAL, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-245, DTC U0416 CAN (VDC) DATA ABNORMAL, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-245, DTC U0422 CAN (BCU) DATA ABNORMAL, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+2. Diagnostic Trouble Code (DTC) Detecting Criteria
+A: DTC P0011 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR
+SYSTEM PERFORMANCE (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the AVCS system malfunction.
+Judge NG when the amount of AVCS actual timing advance does not approach to the amount of AVCS target
+timing advance.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Time of establishing all secondary parameter conditions
+Battery voltage
+Engine speed
+Engine coolant temperature
+AVCS control
+Target timing advance change amount (per 64 ms)
+
+Enable Conditions
+≥ 1000 ms (AT model)
+≥ 500 ms (MT model)
+≥ 10.9 V
+≥ 1500 rpm
+≥ 40 °C (104 °F)
+Operation
+< 3.84 °CA
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after warming up when the engine speed increases and AVCS operates.
+
+4. DIAGNOSTIC METHOD
+1) When the conditions during which the differences of AVCS target timing advance amount and AVCS actual timing advance amount is large continues for certain amount of time.
+2) When the differences of target timing advance amount and actual timing advance amount is calculated
+during AVCS control, and the difference per predetermined time is the specified value or larger.
+• Abnormality Judgment
+Judge as NG when the following conditions are established within the predetermined time.
+Judgment Value
+Malfunction Criteria
+Σ(Target position – Actual position)
+
+or
+Σ(Target position – Actual position)
+
+Threshold Value
+> 6000 °CA (AT model) (Bank 1)
+> 6000 °CA (AT model) (Bank 2)
+> 3500 °CA (MT model) (Bank 1)
+> 3500 °CA (MT model) (Bank 2)
+< –6000 °CA (AT model) (Bank 1)
+< –6000 °CA (AT model) (Bank 2)
+< –3500 °CA (MT model) (Bank 1)
+< –3500 °CA (MT model) (Bank 2)
+
+Time Needed for Diagnosis:
+• AT model: 40000 ms
+• MT model: 35000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+
+GD(H4DO)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established within the predetermined time.
+Judgment Value
+Malfunction Criteria
+Σ(Target position – Actual position)
+
+Threshold Value
+≤ 6000 °CA (AT model) (Bank 1)
+≤ 6000 °CA (AT model) (Bank 2)
+≤ 3500 °CA (MT model) (Bank 1)
+≤ 3500 °CA (MT model) (Bank 2)
+and
+≥ –6000 °CA (AT model) (Bank 1)
+≥ –6000 °CA (AT model) (Bank 2)
+≥ –3500 °CA (MT model) (Bank 1)
+≥ –3500 °CA (MT model) (Bank 2)
+
+Time Needed for Diagnosis:
+• AT model: 40000 ms
+• MT model: 35000 ms
+
+GD(H4DO)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+B: DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1)
+1. OUTLINE OF DIAGNOSIS
+Detect the AVCS system malfunction.
+Judge as NG when standard timing advance amount is far from learning angle.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Engine speed (AT model)
+
+Engine speed (MT model)
+
+Engine coolant temperature
+AVCS control
+Target timing advance
+
+Enable Conditions
+≥ 10.9 V
+≥ 500 rpm
+and
+< 900 rpm
+≥ 550 rpm
+and
+< 900 rpm
+≥ 70 °C (158 °F)
+Not in operation
+0°CA
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after starting engine and while AVCS is not operating.
+
+4. DIAGNOSTIC METHOD
+Judge as NG when the absolute value of the difference between cam signal input position and learning value
+is out of specification.
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+|Crankshaft position when camshaft position
+sensor signal is input – Learning value|
+
+Threshold Value
+> 10 °CA
+
+Time Needed for Diagnosis: 5000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+NOTE:
+Initial standard learning value is the value of crank angle initially input at the production plant. And then it will
+be updated every time normal judgment has been completed. Learning value will not be updated if NG judgment occurs because timing belt or chain derails suddenly in process or because wrong assembly occurs
+during servicing.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+|Crankshaft position when camshaft position
+sensor signal is input – Learning value|
+
+Threshold Value
+≤ 10 °CA
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+C: DTC P0018 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0016. <Ref. to GD(H4DO)-12, DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+D: DTC P0021 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR
+SYSTEM PERFORMANCE (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0011. <Ref. to GD(H4DO)-10, DTC P0011 INTAKE CAMSHAFT
+POSITION - TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 1), Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+E: DTC P0030 HO2S HEATER CONTROL CIRCUIT (BANK 1 SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+Detect functional errors of the front oxygen (A/F) sensor heater.
+Judge as NG when it is determined that the front oxygen (A/F) sensor impedance is large when looking at engine status such as deceleration fuel cut.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+EN-08982
+
+(1)
+(2)
+
+Element cover (outer)
+Element cover (inner)
+
+(3)
+
+Sensor element
+
+GD(H4DO)-14
+
+(4)
+
+Sensor housing
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Condition established time
+Battery voltage
+Heater current
+A/F sensor heater final control
+After fuel cut
+
+Enable Conditions
+≥ 42000 ms
+≥ 10.9 V
+Permitted
+Main energization status
+≥ 20000 ms
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after 42000 ms seconds or more have passed since the engine started.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Front oxygen (A/F) sensor impedance
+
+Threshold Value
+> 50 Ω
+
+Time Needed for Diagnosis: 10000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Front oxygen (A/F) sensor impedance
+
+Threshold Value
+≤ 50 Ω
+
+Time Needed for Diagnosis: 10000 ms
+
+GD(H4DO)-15
+

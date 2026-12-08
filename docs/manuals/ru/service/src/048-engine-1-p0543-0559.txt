@@ -1,0 +1,907 @@
+12FO_US.book
+
+175 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+3) Apply engine oil to the O-ring and the roller rocker arm, and install the O-ring and the roller rocker arm to
+the cylinder head LH.
+NOTE:
+Use new O-rings.
+
+ME-05217
+
+ME(H4DO)-175
+
+12FO_US.book
+
+176 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+4) Apply liquid gasket to the mating surface of cam carrier LH as shown in the figure.
+NOTE:
+• Before applying liquid gasket, degrease the old liquid gasket seal surface of the cylinder head LH and cam
+carrier LH.
+• Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. 0877Y0100) or equivalent
+Liquid gasket applying diameter:
+2.5±0.5 mm (0.0984±0.0197 in)
+
+A-A(C)
+(F)
+(E)
+
+(H)
+(B)
+
+(A)
+
+B-B(D)
+(G)
+
+(A)
+
+(E)
+
+B
+A
+(B)
+
+(H)
+
+A
+B
+
+ME-05222
+
+(A)
+
+Range A
+
+(D)
+
+(B)
+(C)
+
+φ18 mm (0.7087 in)
+Liquid gasket applying position of
+mating surfaces of range A
+
+(E)
+(F)
+
+Liquid gasket applying position of
+mating surfaces other than range
+A
+φ2.5±0.5 mm (0.0984±0.0197 in)
+1 mm (0.0394 in) or less
+
+ME(H4DO)-176
+
+(G)
+
+0±0.5 mm (0±0.0197 in)
+
+(H)
+
+Chamfer edge
+
+12FO_US.book
+
+177 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+5) Install the cam carrier LH to the cylinder head LH.
+(1) Mount the cam carrier LH, then tighten all bolts with a torque of 18 N·m (1.8 kgf-m, 13.3 ft-lb) in numerical order as shown in the figure.
+NOTE:
+Set the intake camshaft LH and the exhaust camshaft LH to the zero-lift position.
+
+ME-05218
+
+(6)
+(9)
+(2)
+
+(4)
+
+(8)
+
+(1)
+
+(3)
+
+(5)
+
+(7)
+ME-05223
+
+ME(H4DO)-177
+
+12FO_US.book
+
+178 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(2) Loosen the bolts (3 places) by 180° in numerical order as shown in the figure.
+
+(2)
+
+(3)
+
+(1)
+ME-05458
+
+(3) Tighten the bolts (3 places) with a torque of 18 N·m (1.8 kgf-m, 13.3 ft-lb) in numerical order as shown
+in the figure.
+
+(2)
+
+(1)
+
+(3)
+ME-05459
+
+ME(H4DO)-178
+
+12FO_US.book
+
+179 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(4) Loosen the bolts (3 places) by 180° in numerical order as shown in the figure.
+(2)
+
+(3)
+
+(1)
+ME-05460
+
+(5) Tighten the bolts (3 places) with a torque of 18 N·m (1.8 kgf-m, 13.3 ft-lb) in numerical order as shown
+in the figure.
+(2)
+
+(1)
+
+(3)
+ME-05461
+
+ME(H4DO)-179
+
+12FO_US.book
+
+180 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(6) Loosen the bolts (3 places) by 180° in numerical order as shown in the figure.
+
+(2)
+
+(3)
+
+(1)
+ME-05462
+
+(7) Tighten the bolts (3 places) with a torque of 18 N·m (1.8 kgf-m, 13.3 ft-lb) in numerical order as shown
+in the figure.
+NOTE:
+After tightening, if the liquid gasket is squeezed out onto the seal surface of the chain cover, completely remove any squeezed-out liquid gasket.
+
+(2)
+
+(1)
+
+(3)
+ME-05463
+
+ME(H4DO)-180
+
+12FO_US.book
+
+181 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+6) Set the part so that the intake manifold is on the upper side.
+7) Install the cam sprocket LH. <Ref. to ME(H4DO)-135, CAM SPROCKET LH, INSTALLATION, Cam
+Sprocket.>
+NOTE:
+This procedure is required only when the cam carrier LH is removed for disassembly.
+8) Check the cam clearance. <Ref. to ME(H4DO)-39, WHEN TIMING CHAIN ASSEMBLY IS REMOVED, INSPECTION, Cam Clearance.>
+9) Install timing chain LH. <Ref. to ME(H4DO)-121, TIMING CHAIN LH, INSTALLATION, Timing Chain Assembly.>
+10) Install the fuel pipe LH and the fuel injector LH.
+(1) Install the fuel pipe LH and the fuel injector LH, and install the bolts which secure the fuel pipe LH.
+NOTE:
+Use new O-rings, rubbers and seal rings.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05213
+
+ME(H4DO)-181
+
+12FO_US.book
+
+182 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(2) Connect the quick connector to the fuel pipe LH.
+CAUTION:
+• Check that there is no damage or dust on the quick connector. If necessary, clean the seal surface
+of the pipe.
+• When connecting the quick connector, make sure to insert the pipe all the way in before locking the
+slider.
+• When it is difficult to lock the slider, check that the pipe is fully inserted.
+• Make sure that the quick connector is securely connected.
+NOTE:
+Connect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+ME-05211
+
+(a)
+
+Slider
+
+ME-05212
+
+ME(H4DO)-182
+
+12FO_US.book
+
+183 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(3) Connect the connectors to the fuel injector LH.
+
+ME-05210
+
+11) Connect the water pipe hose to oil pan upper, and install the water pipe assembly.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05214
+
+ME(H4DO)-183
+
+12FO_US.book
+
+184 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+12) Connect the preheater hose to throttle body and install the preheater hose to intake manifold clip (A).
+
+(A)
+
+ME-05242
+
+13) Secure the engine harness to the cam carrier LH with a clip.
+
+ME-05209
+
+14) Install the rocker cover LH. <Ref. to ME(H4DO)-149, ROCKER COVER LH, INSTALLATION, Rocker
+Cover.>
+15) Install the chain cover. <Ref. to ME(H4DO)-95, INSTALLATION, Chain Cover.>
+16) Install the engine to the vehicle. <Ref. to ME(H4DO)-57, INSTALLATION, Engine Assembly.>
+
+ME(H4DO)-184
+
+12FO_US.book
+
+185 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+C: DISASSEMBLY
+1. CAM CARRIER RH
+1) Loosen the bolts (front camshaft cap RH, intake center camshaft cap RH, intake rear camshaft cap RH,
+exhaust center camshaft cap RH, and exhaust rear camshaft cap RH) equally, a little at a time in numerical
+sequence as shown in the figure, and remove each camshaft cap.
+NOTE:
+Arrange camshaft caps in order so that they can be installed in their original positions.
+
+(3)
+
+(4)
+
+(11)
+
+(12)
+
+(2)
+
+(10)
+
+(1)
+
+(9)
+
+(6)
+
+(8)
+(7)
+
+(5)
+
+ME-05224
+
+2) Remove the intake camshaft RH and the exhaust camshaft RH from cam carrier RH.
+
+ME-05225
+
+ME(H4DO)-185
+
+12FO_US.book
+
+186 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+3) Remove the filter from cam carrier RH.
+
+ME-05226
+
+4) Remove the liquid gasket from cam carrier RH and front camshaft cap RH, intake rear camshaft cap RH
+and exhaust rear camshaft cap RH.
+
+2. CAM CARRIER LH
+1) Loosen the bolts (front camshaft cap LH, intake center camshaft cap LH, intake rear camshaft cap LH, exhaust center camshaft cap LH and exhaust rear camshaft cap LH) equally, a little at a time in numerical sequence as shown in the figure, and remove each camshaft cap.
+NOTE:
+Arrange camshaft caps in order so that they can be installed in their original positions.
+
+(6)
+
+(8)
+(7)
+
+(5)
+
+(11)
+
+(3)
+
+(12)
+
+(4)
+
+(10)
+
+(2)
+
+(9)
+
+(1)
+
+ME-05227
+
+ME(H4DO)-186
+
+12FO_US.book
+
+187 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+2) Remove the intake camshaft LH and the exhaust camshaft LH from cam carrier LH.
+
+ME-05228
+
+3) Remove the filter from cam carrier LH.
+
+ME-05229
+
+4) Remove the liquid gasket from cam carrier LH and front camshaft cap LH, intake rear camshaft cap LH
+and exhaust rear camshaft cap LH.
+
+ME(H4DO)-187
+
+12FO_US.book
+
+188 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+D: ASSEMBLY
+1. CAM CARRIER RH
+1) Install the filter to the cam carrier RH.
+NOTE:
+Use a new filter.
+Filter insert position:
+Cam carrier RH end face 0+0 –0.5 mm (+0 –0.0197 in) position
+
+A-A
+A
+
+A
+
+(A)
+
+ME-05243
+
+(A)
+
+0 — 0.5 mm (0 — 0.0197 in)
+
+ME(H4DO)-188
+
+12FO_US.book
+
+189 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+2) Set the intake camshaft RH and the exhaust camshaft RH to the cam carrier RH.
+NOTE:
+Apply engine oil to the journals of cam carrier RH before setting the intake camshaft RH and exhaust camshaft RH.
+3) Install the front camshaft cap RH, intake center camshaft cap RH, intake rear camshaft cap RH, exhaust
+center camshaft cap RH and exhaust rear camshaft cap RH.
+(1) Apply liquid gasket to the mating surface of front camshaft cap RH, intake rear camshaft cap RH and
+exhaust rear camshaft cap RH as shown in the figure.
+CAUTION:
+• Do not apply liquid gasket excessively. Applying excessively may cause excess gasket to flow toward cam journal, resulting in engine seizure.
+• Do not apply liquid gasket excessively to the intake center camshaft cap RH and exhaust center
+camshaft cap RH.
+NOTE:
+• Before applying liquid gasket, degrease the old liquid gasket seal surface of the front camshaft cap RH, intake rear camshaft cap RH, exhaust rear camshaft cap RH, and cam carrier RH.
+• Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. 0877Y0100) or equivalent
+Liquid gasket applying diameter:
+Mating surfaces other than ranges A and B
+1±0.5 mm (0.0394±0.0197 in)
+Mating surfaces of range A
+3.5±0.5 mm (0.1378±0.0197 in)
+Mating surfaces of range B
+2±0.5 mm (0.0787±0.0197 in)
+(A)
+
+:(B)
+:(C)
+
+C
+A
+
+A
+
+A-A (D)
+
+C-C (F)
+
+(G)
+
+(G)
+
+(H)
+
+C
+
+B
+
+(K)
+
+B
+(I)
+
+(I)
+
+(A)
+
+B-B(E)
+
+C
+
+(G)
+(J)
+C
+
+B
+
+B
+
+(I)
+A
+
+A
+
+ME-05972
+
+(A)
+
+28.5 mm (1.122 in)
+
+(E)
+
+(B)
+
+Range A
+
+(F)
+
+(C)
+(D)
+
+Range B
+Liquid gasket applying position of
+mating surfaces of range A
+
+(G)
+(H)
+
+Liquid gasket applying position of
+mating surfaces of range B
+Liquid gasket applying position of
+mating surfaces other than range
+A and range B
+1 mm (0.0394 in) or less
+φ3.5±0.5 mm (0.1378±0.0197 in)
+
+ME(H4DO)-189
+
+(I)
+
+Chamfer edge
+
+(J)
+
+φ2±0.5 mm (0.0787±0.0197 in)
+
+(K)
+
+φ1±0.5 mm (0.0394±0.0197 in)
+
+12FO_US.book
+
+190 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(2) Apply engine oil to the journals of each camshaft cap before setting the camshaft cap.
+(3) Tighten the bolts which secure front camshaft cap RH, intake center camshaft cap RH, intake rear
+camshaft cap RH, exhaust center camshaft cap RH and exhaust rear camshaft cap RH in numerical order
+as shown in the figure.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+(10)
+
+(7)
+
+(2)
+
+(1)
+
+(9)
+(11)
+
+(3)
+
+(12)
+
+(4)
+
+(5)
+(6)
+
+(8)
+
+ME-05231
+
+2. CAM CARRIER LH
+1) Install the filter to the cam carrier LH.
+NOTE:
+Use a new filter.
+Filter insert position:
+Cam carrier LH end face 0+0 –0.5 mm (+0 –0.0197 in) position
+
+A-A
+
+A
+
+A
+
+(A)
+
+ME-05244
+
+(A)
+
+0 — 0.5 mm (0 — 0.0197 in)
+
+2) Set the intake camshaft LH and the exhaust camshaft LH to the cam carrier LH.
+
+ME(H4DO)-190
+
+12FO_US.book
+
+191 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+NOTE:
+Apply engine oil to the journals of cam carrier LH before setting the intake camshaft LH and exhaust camshaft LH.
+3) Install the front camshaft cap LH, intake center camshaft cap LH, intake rear camshaft cap LH, exhaust
+center camshaft cap LH and exhaust rear camshaft cap LH.
+(1) Apply liquid gasket to the mating surface of front camshaft cap LH, intake rear camshaft cap LH and
+exhaust rear camshaft cap LH as shown in the figure.
+CAUTION:
+• Do not apply liquid gasket excessively. Applying excessively may cause excess gasket to flow toward cam journal, resulting in engine seizure.
+• Do not apply liquid gasket excessively to the intake center camshaft cap LH and exhaust center
+camshaft cap LH.
+NOTE:
+• Before applying liquid gasket, degrease the old liquid gasket seal surface of the front camshaft cap LH, intake rear camshaft cap LH, exhaust rear camshaft cap LH, and cam carrier LH.
+• Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. 0877Y0100) or equivalent
+Liquid gasket applying diameter:
+Mating surfaces other than ranges A, B and C
+1±0.5 mm (0.0394±0.0197 in)
+Mating surfaces of range A
+3.5±0.5 mm (0.1378±0.0197 in)
+Mating surfaces of range B
+3±0.5 mm (0.1181±0.0197 in)
+Mating surfaces of range C
+2±0.5 mm (0.0787±0.0197 in)
+(B)
+
+(A)
+
+A
+
+D
+
+A
+
+D
+
+(C)
+
+:(D)
+:(E)
+:(F)
+
+A-A (G)
+
+C-C (I)
+
+(K)
+
+(O)
+
+(L)
+
+(P)
+
+B
+C
+
+C
+
+D
+
+B
+D
+
+(M)
+
+(M)
+
+D D
+(A)
+D
+
+D
+
+B-B (H)
+
+D-D (J)
+
+(K)
+
+(O)
+
+(N)
+
+(Q)
+
+B
+C
+
+C
+
+D
+
+B
+
+D
+
+A (C)
+(B)
+
+A
+
+(M)
+
+(M)
+ME-06053
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+
+28.5 mm (1.122 in)
+11.6 mm (0.4567 in)
+5.1 mm (0.2008 in)
+Range A
+Range B
+Range C
+Liquid gasket applying position of
+mating surfaces of range A
+
+(H)
+
+Liquid gasket applying position of
+mating surfaces of range B
+
+(I)
+
+Liquid gasket applying position of
+mating surfaces of range C
+
+(J)
+
+Liquid gasket applying position of
+mating surfaces other than range
+A, range B and range C
+
+ME(H4DO)-191
+
+(K)
+(L)
+(M)
+(N)
+(O)
+(P)
+(Q)
+
+0.5 mm (0.0197 in)
+φ3.5±0.5 mm (0.1378±0.0197 in)
+Chamfer edge
+φ3±0.5 mm (0.1181±0.0197 in)
+1 mm (0.0394 in) or less
+φ2±0.5 mm (0.0787±0.0197 in)
+φ1±0.5 mm (0.0394±0.0197 in)
+

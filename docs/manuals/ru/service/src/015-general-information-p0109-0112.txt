@@ -1,0 +1,316 @@
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch System
+PERIODIC MAINTENANCE SERVICES
+
+13.Clutch System
+A: INSPECTION AND ADJUSTMENT
+1) Push the release lever to retract the push rod of
+the operating cylinder and check if the fluid level in
+the clutch reservoir tank rises.
+(A)
+(B)
+
+CAUTION:
+• Prevent the clutch fluid from being splashed
+over vehicle body. If clutch fluid is splashed
+over vehicle body, flush it, and then wipe it up.
+• If the fluid is spilt on exhaust pipe, wipe it off
+with a clean cloth to avoid emitting smoke or
+causing a fire.
+• Avoid mixing brake fluid of different brands
+to prevent fluid performance from degrading.
+• Be careful not to allow dirt or dust to get into
+the reservoir tank.
+
+(A)
+(C)
+
+(C)
+
+PM-00075
+
+(B)
+
+(A) Release lever
+(B) Push rod
+(C) Operating cylinder
+
+PM-00076
+
+2) If the fluid level rises, pedal free play is correct.
+3) If the fluid level does not rise, or the push rod
+cannot be retracted, adjust the clutch pedal. <Ref.
+to CL-22, Clutch Pedal.>
+4) Check the fluid level using the scale on the outside of the clutch reservoir tank (A). If the level is
+below “MIN” (B), inspect the clutch master cylinder,
+operating cylinder and hydraulic line for fluid leaks.
+If fluid leaks are found, repair or replace. If fluid
+leaks are not found, add clutch fluid to bring it up to
+“MAX” (C) of clutch reservoir tank. <Ref. to RM-4,
+FLUID, RECOMMENDED MATERIALS, Recommended Materials.>
+
+PM-31
+
+(A) Reservoir tank
+(B) MIN. level
+(C) MAX. level
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Gear Oil
+PERIODIC MAINTENANCE SERVICES
+
+14.Transmission Gear Oil
+
+2) Replace the gasket with new part, and then tighten the drain plug to specified torque.
+
+A: INSPECTION
+CAUTION:
+If transmission gear oil is spilt over the exhaust
+pipe, wipe it off with a cloth to avoid emitting
+smoke or causing a fire.
+Check the transmission gear oil amount. If the
+amount of gear oil is inappropriate, check that no
+leaks are found. Then, add the necessary amount
+of the specified gear oil.
+
+Tightening torque:
+44 N·m (4.5 kgf-m, 32.5 ft-lb) (Aluminum gasket silver)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Copper gasket
+brown)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Metal gasket
+black)
+3) Fill the transmission gear oil through the oil level
+gauge hole up to the upper point of level gauge.
+Recommended gear oil:
+Refer to “RM” section. <Ref. to RM-2, LUBRICANTS, RECOMMENDED MATERIALS, Recommended Materials.>
+
+(A)
+
+NOTE:
+Each oil manufacturer has its base oil and additives. Thus, do not mix two or more brands.
+
+(B)
+(C)
+
+Gear oil capacity:
+<Ref. to SPC-4, CAPACITY, Forester.>
+
+PM-00030
+
+(A) Oil level gauge
+(B) Upper level
+(C) Lower level
+
+(A)
+
+B: REPLACEMENT
+
+(B)
+(C)
+
+1. MANUAL TRANSMISSION
+CAUTION:
+If transmission gear oil is spilt over the exhaust
+pipe, wipe it off with a cloth to avoid emitting
+smoke or causing a fire.
+1) Remove the drain plug using TORX® bit T70,
+and then drain gear oil.
+NOTE:
+Before starting work, cool off the transmission gear
+oil well.
+
+MT-01548
+
+PM-32
+
+PM-00030
+
+(A) Oil level gauge
+(B) Upper level
+(C) Lower level
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Fluid
+PERIODIC MAINTENANCE SERVICES
+
+15.Automatic Transmission Fluid
+A: INSPECTION
+CAUTION:
+• The level of ATF varies with fluid temperature. Pay attention to the ATF temperature
+when checking ATF level.
+• If the ATF is spilt over exhaust pipe, wipe it
+off with cloth to avoid emitting smoke or causing a fire.
+1) Raise the ATF temperature by driving a distance
+of 5 to 10 km (3 to 6 miles). Otherwise, idle the engine to raise ATF temperature to 70 — 80°C (158
+— 176°F) on Subaru Select Monitor. <Ref. to
+4AT(diag)-16, OPERATION, Read Current Data.>
+2) Make sure the vehicle is level.
+3) After selecting all positions (P, R, N, D), set the
+select lever in “P” range. Idle the engine for 1 or 2
+minutes, and measure the ATF level.
+
+(C)
+
+L
+F
+HOT
+
+(A)
+
+(B)
+
+(D)
+
+CAUTION:
+• Be careful not to exceed the upper level limit.
+• Adding ATF to the upper limit mark on “HOT”
+side when the ATF temperature is less than
+70°C (158°F) will overfill of ATF and cause a
+transmission failure.
+6) Check ATF level after raising ATF temperature
+to 70 — 80°C (158 — 176°F) by driving the vehicle
+for 5 — 10 km (3 — 6 miles) or by idling the engine.
+7) Check the ATF for leaks.
+If there are leaks, it is necessary to repair or replace
+gaskets, oil seals, plugs or other parts.
+
+B: REPLACEMENT
+CAUTION:
+If the ATF is spilt over exhaust pipe, wipe it off
+with cloth to avoid emitting smoke or causing a
+fire.
+1) Lift up the vehicle.
+2) Drain the ATF (Automatic Transmission Fluid)
+by removing drain plug.
+NOTE:
+Before starting work, cool off the ATF well.
+3) Check the condition of ATF drained. <Ref. to
+4AT-28, CONDITION CHECK, Automatic Transmission Fluid.>
+
+F
+COLD
+L
+
+(E)
+
+5) If the ATF level is below the center between upper and lower level, add the recommended ATF until the fluid level is found above the center between
+upper and lower level.
+
+(C)
+(D)
+PM-00491
+
+(A) Level gauge
+(B) Inspection position when HOT [70 — 80°C (158
+— 176°F)]
+(C) Upper level
+(D) Lower level
+(E) Inspection position when COLD [20 — 30°C (68
+— 86°F)]
+
+(B)
+
+(A)
+
+4) Make sure that ATF level is the center of upper
+and lower level at “HOT” side.
+NOTE:
+The level is above the middle point between upper
+and lower when the transmission is hot, or below
+the middle point when the transmission is cool.
+
+PM-00502
+
+(A) Oil pan
+(B) Drain plug (ATF)
+
+4) Replace the gasket with new part, and then tighten the drain plug to specified torque.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+5) Lower the vehicle.
+
+PM-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Fluid
+PERIODIC MAINTENANCE SERVICES
+
+6) Pour ATF from the oil charge pipe.
+Recommended fluid:
+<Ref. to RM-4, FLUID, RECOMMENDED MATERIALS, Recommended Materials.>
+Fluid capacity:
+Fill the same amount of ATF drained from
+ATF drain plug hole.
+7) Check the level and leaks of the ATF. <Ref. to
+PM-33, INSPECTION, Automatic Transmission
+Fluid.>
+
+(C)
+
+L
+F
+HOT
+
+(A)
+
+(B)
+
+(E)
+
+COLD
+L
+
+F
+
+(D)
+
+(C)
+(D)
+PM-00491
+
+(A) Level gauge
+(B) Inspection position when HOT [70 — 80°C (158
+— 176°F)]
+(C) Upper level
+(D) Lower level
+(E) Inspection position when COLD [20 — 30°C (68
+— 86°F)]
+
+PM-34
+

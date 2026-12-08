@@ -1,0 +1,328 @@
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Wheel
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+2. Steering Wheel
+
+B: INSTALLATION
+
+A: REMOVAL
+
+WARNING:
+Always refer to “CAUTION” of “General Description” in “AIRBAG SYSTEM” before performing service on the airbag module. <Ref. to
+AB-5, CAUTION, General Description.>
+1) Align the center position of the roll connector.
+<Ref. to AB-31, ADJUSTMENT, Roll Connector.>
+2) Install each part in the reverse order of removal.
+
+1) Disconnect the ground cable from battery.
+2) Set the tire to the straight-ahead position.
+3) Remove the airbag module. <Ref. to AB-18, REMOVAL, Driver’s Airbag Module.>
+WARNING:
+Always refer to “CAUTION” of “General Description” in “AIRBAG SYSTEM” before performing service on the airbag module. <Ref. to
+AB-5, CAUTION, General Description.>
+4) Place alignment marks on the steering wheel
+and steering shaft.
+
+CAUTION:
+Insert the roll connector guide pin into the
+guide hole on the lower end of the steering
+wheel surface. Avoid damaging the pin.
+NOTE:
+Align the alignment marks on the steering wheel
+and steering shaft.
+Tightening torque:
+39 N·m (3.98 kgf-m, 28.8 ft-lb)
+Column cover-to-steering wheel clearance:
+2 — 4 mm (0.08 — 0.16 in)
+
+C: INSPECTION
+
+(1)
+PS-00552
+
+(1) Alignment mark
+
+5) Remove the steering wheel nut, and then draw
+out the steering wheel from shaft using steering
+puller.
+
+1) Check the steering wheel for deformation. If the
+deformation is excessive, replace the steering
+wheel.
+2) Check the splines on the steering wheel for damage. If the damage is excessive, replace the steering wheel.
+
+CAUTION:
+When removing, always use the steering wheel
+puller to avoid deforming the steering wheel.
+
+PS-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Universal Joint
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+3. Universal Joint
+A: REMOVAL
+1) Remove the steering wheel. <Ref. to PS-13, REMOVAL, Steering Wheel.>
+2) Place alignment marks on universal joint.
+3) Remove the universal joint bolt and remove the
+universal joint.
+
+2) Install the universal joint to the serrations of
+gearbox assembly by matching alignment marks.
+3) Tighten the bolts on the gearbox side first, and
+then the column shaft side.
+CAUTION:
+Be sure to follow the tightening order and tightening torque of universal joint to avoid the
+steering effort from becoming heavy.
+Tightening torque:
+24 N·m (2.45 kgf-m, 17.7 ft-lb)
+Clearance between coupling of universal joint
+and turbo cover:
+15 mm (0.59 in) or more
+4) Align the center position of the roll connector.
+<Ref. to AB-31, ADJUSTMENT, Roll Connector.>
+5) Install the steering wheel. <Ref. to PS-13, INSTALLATION, Steering Wheel.>
+
+PS-00443
+
+C: INSPECTION
+
+B: INSTALLATION
+1) Align the cutout portion (a) at serrated section of
+the column shaft (c) and yoke (b), then install the
+universal joint into column shaft.
+CAUTION:
+Be sure to align the protrusion section (a) of the
+column shaft side with the cutout (a) of the serration. If the protrusion is aligned with the other
+cutout (d), the universal joint bolt cannot be assembled.
+(a)
+
+(d) (b)
+
+(d)
+
+1) Check for wear, damage or any other faults. Replace as necessary
+Service limit:
+Universal joint play: 0 mm (0 in)
+
+(c)
+
+(1)
+(a)
+
+PS-01207
+
+(1) Play
+(A)
+
+2) Measure the swing torque of universal joint.
+Service limit:
+Maximum load: 3.8 N (0.39 kgf, 0.86 lbf) or
+less
+
+(B)
+
+PS-01361
+PS-00034
+
+(A) Column shaft side
+(B) Gearbox side
+
+(1) Yoke (Gearbox side)
+
+PS-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Universal Joint
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+Service limit:
+Maximum load: 3.8 N (0.39 kgf, 0.86 lbf) or
+less
+
+PS-00035
+
+(1) Yoke (Gearbox side)
+
+Service limit:
+Maximum load: 7.3 N (0.74 kgf, 1.64 lbf) or
+less
+
+PS-00036
+
+(1) Yoke (Steering column side)
+
+Service limit:
+Maximum load: 7.3 N (0.74 kgf, 1.64 lbf) or
+less
+
+PS-00037
+
+(1) Yoke (Steering column side)
+
+PS-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Column
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+4. Steering Column
+A: REMOVAL
+
+(1)
+
+(2)
+
+PS-00845
+
+(1)
+
+Tilt steering column
+
+(2)
+
+Universal joint
+
+1) Adjust the tilt position of the steering column to
+the highest position and lock the tilt lever.
+2) Remove the steering wheel. <Ref. to PS-13, REMOVAL, Steering Wheel.>
+3) Remove the universal joint. <Ref. to PS-14, REMOVAL, Universal Joint.>
+4) Remove the instrument panel lower cover under.
+5) Remove the knee guard panel.
+6) Remove the instrument panel lower cover upper.
+7) Remove the screws which secure the column
+cover lower, then remove the column cover lower.
+8) Remove all connectors from the steering column.
+9) Remove the bolts under instrument panel securing the steering column.
+
+10) Pull out the steering shaft assembly from the
+hole on toe board.
+CAUTION:
+• Always remove the universal joint before removing the steering column installation bolt to
+avoid damage to the universal joint.
+• Be sure to remove the universal joint before
+removing the parts, if the relative position between steering shaft and gearbox changes
+when removing steering shaft assembly or
+when lowering it and gearbox for servicing other parts.
+• Do not loosen the tilt lever when the steering
+column is not secured to the vehicle.
+
+PS-00798
+
+PS-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Column
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+B: INSTALLATION
+
+D: ASSEMBLY
+
+1) Install the grommet to the toe board.
+
+Insert the combination switch to the upper column
+shaft, and install the upper column cover. Then
+route the ignition key harness and combination
+switch harness between the column cover mounting bosses.
+CAUTION:
+Do not overtorque the screw.
+Tightening torque:
+1.2 N·m (0.12 kgf-m, 0.9 ft-lb)
+
+E: INSPECTION
+
+PS-00041
+
+2) Insert the end of the steering shaft into the toe
+board grommet.
+3) With the tilt lever secured, tighten the steering
+shaft mounting bolts under instrument panel.
+Tightening torque:
+20 N·m (2.04 kgf-m, 14.8 ft-lb)
+4) Connect all the connectors under the instrument
+panel.
+5) Connect the airbag system connector at the harness spool.
+NOTE:
+Make sure to apply double lock.
+6) Install the knee guard panel.
+Tightening torque:
+25 N·m (2.55 kgf-m, 18.4 ft-lb)
+7) Install the instrument panel lower cover with tilt
+lever held in the lowered position.
+8) Install the universal joint. <Ref. to PS-14, INSTALLATION, Universal Joint.>
+9) Align the center position of the roll connector.
+<Ref. to AB-31, ADJUSTMENT, Roll Connector.>
+10) Install the steering wheel. <Ref. to PS-13, INSTALLATION, Steering Wheel.>
+CAUTION:
+Insert the roll connector guide pin into the
+guide hole on lower end of steering wheel surface to prevent damage.
+
+1. BASIC INSPECTION
+Measure the overall length of steering column. If
+not within specification, replace it.
+Standard: Overall length L
+Tilt column
+833.6+1.3 -0.3 mm (32.82+0.051 -0.012 in)
+Tilt & telescopic column (measure while minimized)
+823.6+1.5 –1.5 mm (32.43+0.059 –0.059 in)
+
+L
+
+PS-00491
+
+2. INSPECTION OF AIRBAG SYSTEM
+Refer to “Airbag System” for airbag inspection procedure. <Ref. to AB-18, INSPECTION, Driver’s Airbag Module.>
+
+C: DISASSEMBLY
+Remove the screw securing the upper steering column cover, and the screw securing the combination switch, and then remove related parts.
+
+PS-17
+

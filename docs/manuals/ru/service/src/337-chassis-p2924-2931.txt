@@ -1,0 +1,726 @@
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+18) Remove the pilot bearing together with the front
+bearing cone and spacer using the ST.
+ST 398467700
+DRIFT
+ST
+
+DI-00697
+(D)
+
+(C)
+
+1) Adjusting preload for front and rear bearings
+
+(B)
+
+(A)
+DI-00076
+
+(A)
+(B)
+(C)
+(D)
+
+Pilot bearing
+Spacer
+Front bearing
+Rear bearing cup
+
+19) When replacing the bearings, use a brass bar
+to tap out the front bearing cup and rear bearing
+cup (in this order).
+
+NOTE:
+Adjust the bearing preload between front and rear
+bearings with preload adjusting spacer and washer. Pinion height adjusting washer is not affected by
+this adjustment. The adjustment must not be carried out with oil seal inserted.
+(1) Install the rear bearing race into the differential carrier using ST1 and ST2.
+ST1 398477701 HANDLE
+ST2 398477703 DRIFT 2
+
+(A)
+
+ST2
+ST1
+(B)
+
+DI-00079
+
+DI-00077
+
+(A) 2 cutout portions along diagonal lines
+(B) Tap alternately with brass bar.
+
+D: ASSEMBLY
+NOTE:
+• Assemble in the reverse order of disassembly.
+• Check and adjust each part during assembly.
+• Keep the shims and washers in order, so that
+they are not improperly installed.
+• Thoroughly clean the surfaces on which the
+shims, washers and bearings are to be installed.
+• Apply differential gear oil when installing the
+bearings and thrust washers.
+• Be careful not to mix up the RH and LH bearing
+races.
+• Use a new O-ring and gasket.
+• Replace the oil seal with a new part at every disassembly.
+• Apply differential gear oil to the lips when installing the oil seal.
+
+(2) Install the front bearing race to the differential carrier using ST1 and ST2.
+ST1 398477701 HANDLE
+ST2 398477702 DRIFT
+(3) Insert the ST1 (DUMMY SHAFT) into carrier
+with the pinion height adjusting washer and rear
+bearing cone fitted onto it.
+NOTE:
+• If tooth contact (drive pinion, hypoid driven gear)
+is normal in the inspection before disassembling,
+verify that the washer is not deformed, and then reuse the used washer.
+• Use new rear bearing cone.
+
+DI-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+(4) Install the preload adjusting spacer and
+washer, front bearing cone, ST2, companion
+flange and self-locking nut.
+ST1 398507702 DUMMY SHAFT
+ST2 398507703 DUMMY COLLAR
+(A)
+
+(B)
+
+Initial load:
+18.1 — 38.8 N (1.8 — 4.0 kgf, 4.1 — 8.7 lbf)
+
+(C)
+
+DI-00117
+
+ST2
+
+ST1
+
+Initial torque:
+0.69 — 1.47 N·m (0.07 — 0.15 kgf-m, 0.51 —
+1.08 ft-lb)
+
+DI-00080
+
+(A) Pinion height adjusting washer
+(B) Preload adjusting spacer
+(C) Preload adjusting washer
+
+(5) Turn the ST1 by hand to smooth the bearing, and tighten the self-locking nut while measuring the initial load or initial torque with a
+spring scale or torque wrench. Select the preload adjusting washer and spacer so that the
+specified preload is obtained when nut is tightened to the specified torque.
+NOTE:
+• Use a new self-locking nut.
+• Measure the preload in direction of tangent to the
+flange.
+• Be careful not to give excessive preload.
+• When tightening the self-locking nut, lock ST1
+with ST2 as shown in the figure.
+ST1 398507702 DUMMY SHAFT
+ST2 398507704 BLOCK
+Tightening torque:
+181.5 N·m (18.5 kgf-m, 133.9 ft-lb)
+
+ST1
+
+DI-00481
+
+Preload adjusting washer
+Part No.
+Thickness mm (in)
+383705200
+2.59 (0.1020)
+383715200
+383725200
+383735200
+383745200
+383755200
+383765200
+383775200
+383785200
+383795200
+383805200
+383815200
+383825200
+383835200
+383845200
+
+2.57 (0.1012)
+2.55 (0.1004)
+2.53 (0.0996)
+2.51 (0.0988)
+2.49 (0.0980)
+2.47 (0.0972)
+2.45 (0.0965)
+2.43 (0.0957)
+2.41 (0.0949)
+2.39 (0.0941)
+2.37 (0.0933)
+2.35 (0.0925)
+2.33 (0.0917)
+2.31 (0.0909)
+
+ST2
+
+Preload adjusting spacer
+Part No.
+Length mm (in)
+383695201
+56.2 (2.213)
+383695202
+56.4 (2.220)
+383695203
+56.6 (2.228)
+383695204
+56.8 (2.236)
+383695205
+57.0 (2.244)
+383695206
+57.2 (2.252)
+
+DI-00081
+
+DI-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+2) Adjusting drive pinion height:
+Adjust the drive pinion height with pinion height adjusting washer installed between the rear bearing
+cone and the back of pinion gear.
+(1) Attach the ST2.
+
+(3) Obtain the thickness of pinion height adjusting washer to be inserted from the following formula, and replace the temporarily installed
+washer with this one.
+T = To + N – (H × 0.01) – 0.20 mm (0.0079 in)
+
+NOTE:
+At this time, install a provisionally selected or previously used pinion height adjusting washer. Measure and record the thickness.
+ST1 398507702 DUMMY SHAFT
+ST2 398507701 DIFFERENTIAL CARRIER
+GAUGE
+ST3 398507703 DUMMY COLLAR
+
+T
+Thickness of pinion height adjusting washer mm (in)
+To
+Thickness of washer temporarily inserted mm (in)
+N
+Clearance of thickness gauge mm (in)
+H
+Figure marked on drive pinion head
+Memo:
+
+ST3
+
+ST1
+
+(A)
+
+RH
+
+N
+
+ST2
+
+(Example of calculation)
+To = 3.39 mm (0.1335 in)
+N = 0.24 mm (0.0094 in)
+H=+1
+T = 3.39 mm (0.1335 in) + 0.24 mm (0.0094 in)
+– 0.01 mm (0.0004 in) – 0.20 mm (0.0079 in) =
+3.42 mm (0.1346 in)
+Result: Thickness = 3.42 mm (0.1346 in)
+Therefore use washer 383605200.
+
+LH
+DI-00083
+
+(A) Pinion height adjusting washer
+
+(2) Measure the clearance “N” between the end
+of ST2 and the end surface of ST1 by using a
+thickness gauge.
+NOTE:
+Make sure there is no clearance between the differential carrier and ST2.
+ST1 398507702 DUMMY SHAFT
+ST2 398507701 DIFFERENTIAL CARRIER
+GAUGE
+ST2
+
+ST1
+
+DI-00084
+
+DI-26
+
+Pinion height adjusting washer
+Part No.
+Thickness mm (in)
+383495200
+3.09 (0.1217)
+383505200
+3.12 (0.1228)
+383515200
+3.15 (0.1240)
+383525200
+3.18 (0.1252)
+383535200
+3.21 (0.1264)
+383545200
+3.24 (0.1276)
+383555200
+3.27 (0.1287)
+383565200
+383575200
+383585200
+383595200
+383605200
+383615200
+383625200
+383635200
+383645200
+383655200
+383665200
+383675200
+383685200
+
+3.30 (0.1299)
+3.33 (0.1311)
+3.36 (0.1323)
+3.39 (0.1335)
+3.42 (0.1346)
+3.45 (0.1358)
+3.48 (0.1370)
+3.51 (0.1382)
+3.54 (0.1394)
+3.57 (0.1406)
+3.60 (0.1417)
+3.63 (0.1429)
+3.66 (0.1441)
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+3) Install the selected pinion height adjusting washer on drive pinion, and press the rear bearing cone
+into position with ST.
+ST 398177700
+INSTALLER
+
+6) Insert the spacer, then press-fit the pilot bearing
+with ST1 and ST2.
+ST1 399780104 WEIGHT
+ST2 899580100 INSTALLER
+ST2
+
+ST
+ST1
+DI-00085
+
+DI-00088
+
+4) Insert the drive pinion into the differential carrier,
+and install the preselected preload adjusting spacer and washer.
+(A)
+(B)
+(C)
+
+7) Using the ST, install the oil seal.
+NOTE:
+• Use a new oil seal.
+• Press-fit until the oil seal end comes 1 mm (0.04
+in) inward from end of carrier.
+• Apply differential gear oil to the oil seal lips.
+ST 498447120
+INSTALLER
+
+ST
+
+(D)
+
+(A)
+(B)
+(C)
+(D)
+
+DI-00704
+
+Drive pinion
+Preload adjusting spacer
+Preload adjusting washer
+Differential carrier
+
+DI-00089
+
+5) Press-fit the front bearing cone with ST1, ST2
+and ST3.
+ST1 398507703 DUMMY COLLAR
+ST2 399780104 WEIGHT
+ST3 899580100 INSTALLER
+
+8) Press-fit the companion flange with ST1 and
+ST2.
+NOTE:
+Be careful not to damage the bearing.
+ST1 899874100 INSTALLER
+ST2 399780104 WEIGHT
+
+ST3
+
+ST1
+
+ST1
+
+ST2
+
+ST2
+DI-00087
+
+DI-00090
+
+9) Apply seal material on the drive pinion shaft
+thread and new self-locking nut seat.
+Seal material:
+THREE BOND 1324 (Part No. 004403042) or
+equivalent
+
+DI-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+10) Attach the new self-locking nut and use the ST
+to fix the companion flange in place, then tighten
+the self-locking nut.
+Tightening torque:
+181.5 N·m (18.5 kgf-m, 133.9 ft-lb)
+ST 498427200
+FLANGE WRENCH
+
+Install the side gears and pinion mate gears, with
+their side gear thrust washers, pinion mate gear
+washer, and pinion mate shaft, into the differential
+case.
+NOTE:
+• Apply gear oil on both sides of the washer and on
+the side gear shaft before installing.
+• Insert the pinion mate shaft into the differential
+case by aligning the lock pin holes.
+
+ST
+DI-00091
+
+11) Check the initial torque or initial load.
+Initial load:
+18.1 — 38.8 N (1.8 — 4.0 kgf, 4.1 — 8.7 lbf)
+
+DI-00686
+
+DI-00117
+
+Initial torque:
+0.67 — 1.47 N·m (0.07 — 0.15 kgf-m, 0.51 —
+1.08 ft-lb)
+
+(1) Measure the side gear backlash.
+Side gear backlash:
+0.10 — 0.20 mm (0.004 — 0.008 in)
+
+DI-00481
+
+DI-00240
+
+12) Assembling differential case
+
+(2) Adjust the backlash as specified by selecting side gear thrust washer.
+Part No.
+383445201
+383445202
+383445203
+
+DI-28
+
+Side gear thrust washer
+Thickness mm (in)
+0.75 — 0.80 (0.0295 — 0.0315)
+0.80 — 0.85 (0.0315 — 0.0335)
+0.85 — 0.90 (0.0335 — 0.0354)
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+(3) Check the condition of rotation after applying differential gear oil to the gear tooth surfaces and thrust washer surfaces.
+(4) Drive the pinion shaft lock pin into the differential case.
+13) Install the driven gear to the differential case.
+
+15) Using the ST, press-fit the side bearing outer
+race to the side retainer.
+CAUTION:
+Make sure that the bearing outer races and
+cones are properly assembled.
+ST 398417700
+DRIFT
+
+NOTE:
+• Before installing bolts, apply seal material to bolt
+threads.
+Seal material:
+THREE BOND 1324 (Part No. 004403042) or
+equivalent
+• Make sure there is no clearance between the differential case and driven gear.
+• Tighten opposing bolts in order.
+
+ST
+
+DI-00324
+
+Tightening torque:
+103 N·m (10.5 kgf-m, 76.0 ft-lb)
+
+16) Side retainer shim adjustment
+(1) The hypoid driven gear backlash and side
+bearing preload can be adjusted by the side retainer shim thickness.
+(2) Install the differential case assembly into differential carrier in the reverse order of disassembly.
+NOTE:
+Be careful not to hit the teeth of hypoid driven gear
+against the differential carrier.
+DI-00068
+
+14) Using the ST, press-fit the side bearing cone to
+the differential case.
+ST 398487700
+DRIFT
+
+ST
+DI-00065
+
+(3) Install the side retainer shim.
+
+DI-00095
+
+NOTE:
+• Be careful not to mix up the side retainer shim
+RH and LH.
+• Replace broken or corroded side retainer shims
+with a new part of the same thickness.
+Part No.
+383475201
+383475202
+383475203
+383475204
+383475205
+
+DI-29
+
+Side retainer shim
+Thickness mm (in)
+0.20 (0.0079)
+0.25 (0.0098)
+0.30 (0.0118)
+0.40 (0.0157)
+0.50 (0.0197)
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+(4) Align the arrow mark on the differential carrier with the arrow mark on the side retainer
+when installing the side retainer.
+
+(6) Measure the hypoid driven gear to drive pinion backlash. Set the magnet base on differential carrier. Align the contact point of dial gauge
+with tooth face of hypoid driven gear, and move
+hypoid driven gear while holding drive pinion
+still. Read the value indicated on dial gauge. If
+the backlash is outside the standard range, adjust the side retainer shim by the following
+method.
+•When backlash is less than 0.1 mm
+(0.004 in):
+Reduce the thickness of shim on the back side
+of the hypoid driven gear and increase the
+thickness of shims on the teeth side of the hypoid driven gear.
+•When backlash exceeds 0.2 mm (0.008 in):
+Increase the thickness of shim on the back side
+of the hypoid driven gear and reduce the thickness of shims on the teeth side of the hypoid
+driven gear.
+
+NOTE:
+Be careful that the side bearing outer race is not
+damaged by the bearing roller.
+
+(A)
+
+(B)
+
+DI-00543
+
+(A) Arrow mark (on the side retainer)
+(B) Arrow mark (on the differential carrier)
+
+Backlash:
+0.10 — 0.20 mm (0.004 — 0.008 in)
+
+(5) Tighten the side retainer bolts.
+Tightening torque:
+10.5 N·m (1.1 kgf-m, 7.7 ft-lb)
+
+DI-00099
+
+(7) Measure the total preload of the drive pinion. If the total preload is not within specification, adjust the thickness of side retainer shims,
+increasing/reducing both shims by an even
+amount at a time.
+
+DI-00487
+
+Total preload:
+20.7 — 54.4 N (2.1 — 5.5 kgf, 4.7 — 12.2 lbf)
+17) Recheck the hypoid driven gear to drive pinion
+backlash.
+Backlash:
+0.10 — 0.20 mm (0.004 — 0.008 in)
+
+DI-00099
+
+DI-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+18) Check the runout on the back side of the hypoid
+driven gear, and make sure that the pinion and hypoid driven gears rotate smoothly. If the runout on
+the back side of the hypoid driven gear exceeds the
+specification, check for any foreign material between the hypoid driven gear and differential case,
+and for any deformation of the case or gear.
+
+• Face contact
+Check item: Backlash is too large.
+Contact pattern
+
+Hypoid driven gear back surface runout:
+0.05 mm (0.002 in)
+
+AT-00208
+
+Corrective action: Increase thickness of pinion
+height adjusting washer according to the procedure for bringing drive pinion close to hypoid
+driven gear side.
+DI-00101
+
+19) Check and adjustment of the tooth contact of
+hypoid driven gear and drive pinion
+(1) Apply lead-free red dye evenly on the both
+sides of three to four teeth of the hypoid driven
+gear. Check the contact pattern after rotating
+the hypoid driven gear several revolutions back
+and forth until a definite contact pattern appears
+on the hypoid driven gear.
+(2) When the contact pattern is not correct, adjust.
+NOTE:
+Be sure to wipe off the lead-free red dye completely
+after the adjustment is completed.
+• Correct tooth contact
+Check item: Tooth contact pattern is slightly
+shifted toward toe side under no-load rotation. (When driving, it moves towards the
+heel side.)
+(A)
+
+(B)
+
+MT-01401
+
+(A) Toe side
+(B) Heel side
+
+DI-31
+
+AT-00212
+

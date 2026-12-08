@@ -1,0 +1,730 @@
+12FO_US.book
+
+88 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(7) Set the parts so that the #3 and #4 cylinders
+are on the upper side. Following the same procedures as used for #1 and #2 cylinders, install
+the pistons and piston pins.
+(8) Install the service hole cover.
+
+26) Apply liquid gasket to the mating surfaces of oil
+pan, and install the oil pan.
+NOTE:
+Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100)
+or equivalent
+
+NOTE:
+Use new O-rings.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+22) Install the water tank pipe assembly onto the
+cylinder block RH.
+
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+NOTE:
+Use a new clamp for the water tank pipe assembly
+clamp, fit the cut out in the ST with the protrusion on
+the clamp as shown in the figure, and lock the
+clamp.
+ST 18353AA000 CLAMP PLIERS
+(A)
+LU-02353
+
+ST
+
+(A) Gasket
+
+27) Apply liquid gasket to the mating surface of oil
+separator cover and the threaded portion of bolt (A)
+shown in the figure (when reusing the bolt), and
+then install the oil separator cover.
+ME-04374
+
+23) Install the baffle plate.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+24) Install the oil strainer.
+NOTE:
+Use new O-rings.
+Tightening torque:
+10 N·m (1.0 kgf-m, 7.4 ft-lb)
+25) Tighten the oil strainer stay together with the
+baffle plate.
+
+NOTE:
+• Install within 5 min. after applying liquid gasket.
+• Use new oil separator cover.
+Liquid gasket:
+Mating surface
+THREE BOND 1217G (Part No.
+K0877Y0100) or equivalent
+Bolt thread (A) (when reusing the bolt)
+THREE BOND 1324 (Part No. 004403042) or
+equivalent
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(A)
+
+ME-03333
+
+28) Install the drive plate. <Ref. to 4AT-73, INSTALLATION, Drive Plate.>
+29) Install the oil pump.
+
+ME(H4DOTC)-88
+
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+ST
+
+(1) Using the ST, install the front oil seal.
+499587100
+OIL SEAL INSTALLER
+
+NOTE:
+Use a new front oil seal.
+
+(4) Install the oil pump to cylinder block.
+CAUTION:
+• Be careful not to damage the front oil seal
+during installation.
+• Make sure the front oil seal lip is not folded.
+NOTE:
+• Align the flat surface of oil pump’s inner rotor with
+that of crankshaft before installation.
+• Use new O-rings.
+• Do not forget to assemble O-rings.
+(5) Apply liquid gasket to the three bolts thread
+shown in figure. (when reusing bolts)
+
+ST
+
+LU-00021
+
+(2) Apply liquid gasket to the mating surfaces of
+oil pump.
+NOTE:
+Install within 5 min. after applying liquid gasket.
+
+Liquid gasket:
+THREE BOND 1324 (Part No. 004403042) or
+equivalent
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100)
+or equivalent
+
+ME-04946
+
+30) Install the water pump and gasket.
+
+(A)
+
+ME-00165
+
+(A) O-ring
+
+(3) Apply a thin coat of engine oil to the inside of
+front oil seal.
+
+NOTE:
+• When installing the water pump, tighten bolts in
+two stages in alphabetical order as shown in the
+figure.
+• Use a new gasket.
+Tightening torque:
+First:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+Second:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+(B)
+(C)
+(A)
+(D)
+(F)
+
+ME-00312
+(E)
+
+ME-04743
+
+31) Install the water by-pass pipe for heater.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME(H4DOTC)-89
+
+12FO_US.book
+
+90 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+32) Install the oil filter. <Ref. to LU(H4DOTC)-28,
+INSTALLATION, Engine Oil Filter.>
+33) Install the cylinder head. <Ref. to
+ME(H4DOTC)-70,
+INSTALLATION,
+Cylinder
+Head.>
+34) Install the camshaft. <Ref. to ME(H4DOTC)63, INSTALLATION, Camshaft.>
+35) Install the generator and A/C compressor with
+their brackets.
+Tightening torque:
+36 N·m (3.7 kgf-m, 26.6 ft-lb)
+36) Install the crank sprocket. <Ref. to
+ME(H4DOTC)-59, INSTALLATION, Crank Sprocket.>
+37) Install the cam sprocket. <Ref. to
+ME(H4DOTC)-58, INSTALLATION, Cam Sprocket.>
+38) Install the timing belt. <Ref. to ME(H4DOTC)51, INSTALLATION, Timing Belt.>
+39) Adjust the valve clearance. <Ref. to
+ME(H4DOTC)-29, ADJUSTMENT, Valve Clearance.>
+40) Install the rocker cover.
+(1) Install the rocker cover gasket to the rocker
+cover. (outer section and ignition coil section)
+NOTE:
+Use a new rocker cover gasket.
+(2) Apply liquid gasket to the specified point of
+the cylinder head.
+NOTE:
+Install within 5 min. after applying liquid gasket.
+
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100)
+or equivalent
+
+ME-05981
+
+(3) Install the rocker cover onto cylinder heads.
+Ensure the gasket is properly positioned during
+installation.
+(4) Temporarily tighten the rocker cover bolts in
+alphabetical order shown in the figure, and then
+tighten to specified torque in alphabetical order.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+(C),(K)
+
+(E)
+
+(H)
+
+(B),(J)
+
+(A),(I)
+
+(F)
+
+(G)
+
+(D),(L)
+(C),(K)
+
+(H)
+
+(E)
+
+(B),(J)
+(A),(I)
+
+(G)
+
+ME(H4DOTC)-90
+
+(D),(L)
+
+(F)
+
+ME-05982
+
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+41) Connect the PCV hose (A) and PCV hose assembly (B) to the rocker cover.
+NOTE:
+Use a new clamp for the PCV hose (A), fit the cut
+out in the ST with the protrusion on the clamp as
+shown in the figure, and lock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ST
+
+ME-04374
+(B)
+(A)
+
+(B)
+(A)
+
+ME-05768
+
+42) Install the timing belt cover. <Ref. to
+ME(H4DOTC)-49, INSTALLATION, Timing Belt
+Cover.>
+43) Install the crank pulley. <Ref. to ME(H4DOTC)47, INSTALLATION, Crank Pulley.>
+44) Install the intake manifold. <Ref. to
+FU(H4DOTC)-22, INSTALLATION, Intake Manifold.>
+45) Install the rear side belt. <Ref. to
+ME(H4DOTC)-40, REAR SIDE BELT, INSTALLATION, V-belt.>
+46) Install the engine to the vehicle. <Ref. to
+ME(H4DOTC)-34, INSTALLATION, Engine Assembly.>
+
+ME(H4DOTC)-91
+
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+C: DISASSEMBLY
+(7)
+(6)
+
+(6)
+
+(5)
+
+(3)
+(2)
+
+(1)
+
+(4)
+ME-04831
+
+(1)
+(2)
+(3)
+
+Top ring
+Second ring
+Oil ring
+
+(4)
+(5)
+
+Snap ring
+Connecting rod
+
+1) Remove the connecting rod cap.
+2) Remove the connecting rod bearing.
+NOTE:
+Keep the removed connecting rods, connecting rod
+caps and bearings in order so that they are kept in
+their original combinations/groups, and not mixed
+together.
+3) Remove the piston rings using piston ring expander.
+4) Remove the oil ring by hand.
+NOTE:
+Arrange the removed piston rings in proper order,
+to prevent confusion.
+5) Remove the snap ring.
+
+ME(H4DOTC)-92
+
+(6)
+(7)
+
+Connecting rod bearing
+Connecting rod cap
+
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+D: ASSEMBLY
+(8)
+T
+
+(7)
+
+(7)
+
+(6)
+
+(3)
+(2)
+
+(1)
+(5)
+(4)
+ME-04832
+
+(1)
+(2)
+(3)
+(4)
+
+Top ring
+Second ring
+Oil ring
+Snap ring
+
+(5)
+(6)
+(7)
+(8)
+
+Side mark
+Connecting rod
+Connecting rod bearing
+Connecting rod cap
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 52 (5.3, 38.4)
+
+1) Apply engine oil to the surface of the connecting rod bearings, and install the connecting rod bearings on
+connecting rods and connecting rod caps.
+2) Position each connecting rod with the side with a side mark facing forward, and install it.
+3) Attach the connecting rod cap and tighten it with connecting rod bolt. Make sure the arrow on connecting
+rod cap faces the front during installation.
+NOTE:
+• Each connecting rod has its own mating cap. Make sure that they are assembled correctly by checking
+their matching number.
+• When tightening the connecting rod bolts, apply oil on the threads.
+Tightening torque:
+52 N·m (5.3 kgf-m, 38.4 ft-lb)
+4) Install the oil ring upper rail, expander and lower rail by hand.
+5) Install the second ring and top ring using piston ring expander.
+NOTE:
+Assemble so that the piston ring mark “R” faces the top side of the piston.
+
+ME(H4DOTC)-93
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+E: INSPECTION
+
+2. CYLINDER AND PISTON
+
+1. CYLINDER BLOCK
+
+1) The cylinder bore size is stamped on the front
+upper face of the cylinder block.
+
+1) Check for cracks or damage. Use liquid penetrant tester on the important sections to check for
+fissures. Check that there are no marks of gas leaking or water leaking on gasket installing surface.
+2) Check the oil passages for clogging.
+3) Inspect the cylinder block surface that mates
+with cylinder head for warping by using a straight
+edge, and correct by grinding if necessary.
+Warping limit:
+0.025 mm (0.00098 in)
+
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Standard sized pistons are classified into two
+grades, “A” and “B”. These grades should be used
+as guide lines in selecting a standard piston.
+Standard diameter:
+A: 99.505 — 99.515 mm (3.9175 — 3.9179 in)
+B: 99.495 — 99.505 mm (3.9171 — 3.9175 in)
+
+Grinding limit:
+0.1 mm (0.004 in)
+Standard height of cylinder block:
+201.0 mm (7.91 in)
+
+(B)
+
+#5
+
+4
+
+5
+
+#4
+
+5
+
+4
+
+(A)
+
+A
+
+A
+
+#1
+
+B
+
+#2
+
+(F)
+
+B
+
+#3
+(D)
+
+(E) (C)
+ME-00170
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+ME(H4DOTC)-94
+
+Main journal size mark
+Cylinder block (RH) – (LH) combination mark
+#1 cylinder bore size mark
+#2 cylinder bore size mark
+#3 cylinder bore size mark
+#4 cylinder bore size mark
+
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+2) Measure inner diameter of each cylinder.
+Measure the inner diameter of each cylinder in both
+the thrust and piston pin directions at the heights as
+shown in the figure, using a cylinder bore gauge.
+NOTE:
+Measurement should be performed at a temperature of 20°C (68°F).
+Cylindricality:
+Limit
+0.015 mm (0.0006 in)
+
+NOTE:
+Measurement should be performed at a temperature of 20°C (68°F).
+Piston grade point H:
+38.2 mm (1.50 in)
+Piston outer diameter:
+Standard
+A: 99.505 — 99.515 mm (3.9175 — 3.9179 in)
+B: 99.495 — 99.505 mm (3.9171 — 3.9175 in)
+0.25 mm (0.0098 in) oversize
+99.745 — 99.765 mm (3.9270 — 3.9278 in)
+0.50 mm (0.0197 in) oversize
+99.995 — 100.015 mm (3.9368 — 3.9376 in)
+
+Out-of-roundness:
+Limit
+0.010 mm (0.0004 in)
+(A)
+
+4) Measure outer diameter of each piston.
+Measure the outer diameter of each piston at the
+height as shown in the figure. (Thrust direction)
+
+(B)
+
+H
+H1
+
+ME-00172
+
+H2
+H3
+H4
+
+5) Calculate the clearance between cylinder and
+piston.
+NOTE:
+Measurement should be performed at a temperature of 20°C (68°F).
+
+ME-04734
+
+(A)
+(B)
+H1:
+H2:
+H3:
+H4:
+
+Piston pin direction
+Thrust direction
+10 mm (0.39 in)
+45 mm (1.77 in)
+80 mm (3.15 in)
+115 mm (4.53 in)
+
+3) When the piston is to be replaced due to general
+or cylinder wear, select a suitable sized piston by
+measuring the piston clearance.
+
+Clearance between cylinder and piston at 20°C
+(68°F):
+Standard
+–0.010 — 0.010 mm (–0.00039 — 0.00039 in)
+6) Boring and honing
+(1) If any of the measured value of cylindricality,
+out-of-roundness or cylinder-to-piston clearance is out of standard or if there is any damage
+on the cylinder wall, rebore it to replace with an
+oversize piston.
+CAUTION:
+When any of the cylinders needs reboring, all
+other cylinders must be bored at the same time,
+and replaced with oversize pistons.
+
+ME(H4DOTC)-95
+
+12FO_US.book
+
+96 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(2) If the cylinder inner diameter exceeds the
+limit after boring and honing, replace the cylinder block.
+
+4) Check the snap ring installation groove (A) on
+the piston for burr. If necessary, remove burr from
+the groove so that the piston pin can lightly move.
+
+NOTE:
+Immediately after reboring, the cylinder diameter
+may differ from its real diameter due to temperature
+rise. Thus, when measuring the cylinder diameter,
+wait until it has cooled to room temperature.
+
+(A)
+
+Cylinder inner diameter boring limit (diameter):
+To 100.005 mm (3.9372 in)
+
+3. PISTON AND PISTON PIN
+1) Check the piston and piston pin for damage,
+cracks or wear. Replace if faulty.
+2) Check the piston ring groove for wear or damage. Replace if faulty.
+3) Make sure that the piston pin can be inserted
+into the piston pin hole with a thumb at 20°C (68°F).
+Replace if faulty.
+Clearance between piston pin hole and piston
+pin:
+Standard
+0.004 — 0.008 mm (0.0002 — 0.0003 in)
+
+ME-00175
+
+5) Check the snap ring for distortion, cracks and
+wear.
+
+4. PISTON RING
+1) If the piston ring is broken, damaged or worn, or
+if its tension is insufficient, or when the piston is replaced, replace the piston ring with a new part of
+the same size as piston.
+NOTE:
+• The top ring and second ring have the mark to
+determine the direction for installing. When installing the ring to piston, face marks to the top side.
+• Oil ring consists of the upper rail, expander and
+lower rail. When installing oil ring on piston, be
+careful of the direction of each rail.
+
+(A)
+ME-00173
+
+(B)
+(C)
+
+(A)
+
+(B)
+
+ME-00174
+(C)
+
+ME-02480
+
+(A) Upper rail
+(B) Expander
+(C) Lower rail
+
+ME(H4DOTC)-96
+

@@ -1,0 +1,805 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+NOTE
+
+NT
+1.
+
+Page
+Note ............................................................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+1. Note
+A: NOTE
+This information will improve the efficiency of maintenance and assure the sound work.
+
+1. FASTENERS NOTICE
+Replace the nonreusable parts with new parts.
+Check the tightening torque and tighten to the
+specified torque.
+Do not apply paint, lubricant, rust retardant or other
+substance to the surface around bolts, nuts, etc.
+Doing so will make it difficult to obtain the correct
+torque and result in looseness and other problem.
+
+2. STATIC ELECTRICITY DAMAGE
+Do not touch the control modules, connectors, logic
+boards and other such parts when there is a risk of
+static electricity. Always use a static electricity prevention cord or touch grounded metal for the elimination of static electricity before conducting work.
+
+3. BATTERY
+When removing the battery cables, always be sure
+to turn the ignition switch to OFF to prevent electrical damage to the control module from overcurrent.
+
+4. SERVICE PARTS
+Use genuine parts for maximum performance and
+maintenance when conducting repairs. Subaru/FHI
+will not be responsible for poor performance resulting from the use of parts except for genuine parts.
+
+5. PROTECTING VEHICLE UNDER MAINTENANCE
+Make sure to attach the fender cover, seat covers,
+etc. before work.
+
+6. ENSURING SECURITY DURING WORK
+When working in a group of two or more, perform
+the work with calling each other to ensure mutual
+safety.
+
+NT-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+7. LIFT AND JACK
+When using a lift or shop jack to raise a vehicle or using rigid rack to support a vehicle, always follow instructions concerning jack-up points and weight limits to prevent the vehicle from falling, which could result in injury. Be especially careful that the vehicle is balanced before raising it. Be sure to set the wheel stoppers
+when jacking-up only the front or rear side of the vehicle.
+CAUTION:
+Make sure to use the spacer or attachment and jack up at the jack-up point so that the lift does not
+contact the side sill spoiler.
+NOTE:
+• When using a lift, follow its operation manual.
+• When using, insert the body flange to the attachment groove.
+• When the side sill spoiler contacts the lift arm, use a lift attachment.
+• Do not work or leave unattended while the vehicle is supported with jack, support it with rigid racks.
+• Be sure to use the rigid racks with rubber attached to cradle to support the vehicle.
+• When using a plate lift, use a rubber attachment.
+
+(A)
+(C)
+(B)
+NT-00070
+
+(A) 80 mm (3.1 in) or more
+(B) 80 — 100 mm (3.15 — 3.94 in)
+(C) 120 — 170 mm (4.72 — 6.69 in)
+
+• When using an attachment, align the center of attachment (A) with the center of vehicle cutout portion (the
+center of spoiler cutout portion).
+
+(A)
+
+NT-00390
+
+NT-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+• Do not use the plate lift whose attachment does not reach the supporting locations.
+SUPPORT LOCATIONS
+
+(1)
+
+(1)
+
+NT-00421
+
+(1)
+
+Jack-up point
+
+PANTOGRAPH JACK
+
+(1)
+
+(1)
+
+NT-00354
+
+(1)
+
+Jack-up point
+
+NT-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+LIFT
+
+NT-00271
+
+RIGID RACK
+
+NT-00273
+
+NT-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+PLATE LIFT
+
+(A)
+
+(A)
+(A)
+
+NT-00422
+
+(A)
+
+Attachment
+
+JACK-UP POINT
+CAUTION:
+If jacking up the front side of the vehicle, make sure that the jack is attached at the center of the jackup plate not at the sides.
+(A)
+
+(B)
+
+NT-00272
+
+(A)
+
+Front
+
+(B)
+
+Rear
+
+NT-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+8. TIE-DOWNS
+Tie-downs are used when transporting vehicles and when using the chassis dynamo. Attach tie-down only
+to the specified place on the vehicle.
+
+(A)
+(C)
+
+(C)
+
+(C)
+
+(C)
+
+(B)
+
+NT-00274
+
+(A)
+
+Front
+
+(B)
+
+Rear
+
+(C)
+
+NT-7
+
+Hook for tie-down
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+• TIE-DOWN HOOK & EYE BOLT
+
+(A)
+(C)
+
+(B)
+
+NT-00356
+
+(A)
+
+Front tie-down hook
+
+(B)
+
+Rear tie-down hook
+
+NT-8
+
+(C)
+
+Eye bolt
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+• TIE-DOWN DIRECTION
+CAUTION:
+• Pull the front and rear of the vehicle in the opposite direction, and pull the left and right of the vehicle in the same direction.
+• Directions except the followings (recommended) are not allowed.
+Recommended
+
+Tie-down direction
+
+NT-00214
+
+NT-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+• TIE-DOWN RANGE
+For ground transportation
+CAUTION:
+When the vehicle is tied down from vehicle inside, hook the hooks of tie-down chain on the rear tiedown hooks from vehicle inside. When the vehicle is tied down from vehicle outside, hook the hooks
+of tie-down chain on the rear tie-down hooks from vehicle outside.
+
+20
+
+20
+
+q
+
+20q
+
+20
+q
+
+20q
+
+q
+20
+
+q
+
+20
+
+20
+
+20
+
+q
+20
+
+20q
+
+q
+
+20
+
+q
+
+q
+
+20
+
+20
+
+q
+
+20
+
+20
+
+(B)
+(A)
+
+:(C)
+
+45q
+
+45q 45q
+
+45q
+
+NT-00350
+
+(A)
+
+Front tie-down hook
+
+(B)
+
+Rear tie-down hook
+
+NT-10
+
+(C)
+
+Chain pulling range at tie-down
+condition
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+For sea transportation
+CAUTION:
+The eye bolts are exclusively used for towing and sea transportation tie-down, and do not use them
+for ground and freight transportation.
+(E)
+
+(D)
+
+70
+
+45
+
+70
+
+80
+
+(B)
+
+(A)
+
+45
+
+155
+
+:(C)
+NT-00357
+
+(A)
+
+Front tie-down hook
+
+(C)
+
+(B)
+
+Eye bolt
+
+(D)
+
+Chain pulling range at tie-down
+condition
+Vehicle width
+
+NT-11
+
+(E)
+
+400 mm (15.7 in)
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+• VEHICLE SINKING VOLUME AT TIE-DOWN CONDITION
+CAUTION:
+The vehicle sinking volume at tie-down condition should be less than 50 mm (1.97 in) and make sure
+to fix the vehicle securely.
+Check to see if the tensions of chains or belts at tie-down condition are appropriate in the following
+procedures.
+1) Before tie-down, measure the distance between the highest tire point and highest arch point at the center
+of wheel.
+2) After tie-down, measure the distance between the highest tire point and highest arch point at the center of
+wheel.
+3) If the distance (A) between the measured value of 1) and 2) above, is less than 50 mm (1.97 in), it is judged
+as OK. If the distance is 50 mm (1.97 in) or more, it is judged as NG because the tension is too high.
+
+(B)
+(B)
+
+(A)
+
+(C)
+
+(A)
+
+(C)
+
+NT-00411
+
+(B)
+
+Arch position before tie-down
+
+(C)
+
+Arch position after tie-down
+
+NT-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+• NOTES FOR THE USE OF TIE-DOWN HOOK
+When the vehicle is tied down from the rear side, use the holes at the rear side, and when the vehicle is tied
+down from the front side, use the holes at the front side.
+When the vehicle is tied down from vehicle inside, hook the hooks of tie-down chain from vehicle inside, and
+when the vehicle is tied down from vehicle outside, hook the hooks of tie-down chain from vehicle outside.
+
+(C)
+
+(A)
+
+(B)
+
+NT-00237
+
+(A)
+
+When the vehicle is tied down
+towards the rear side
+
+(B)
+
+When the vehicle is tied down
+towards the front side
+
+NT-13
+
+(C)
+
+Vehicle front
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+9. TOWING
+Avoid towing vehicles except when the vehicle cannot be driven. For models with AWD or AT, use a loader
+instead of towing. When towing other vehicles, pay attention to the following to prevent hook or vehicle damage resulting from excessive weight.
+• Do not tow other vehicles with a front tie-down hook.
+• Make sure the vehicle towing is heavier than the vehicle being towed.
+• When towing the vehicle, install the towing hook (eye bolt).
+CAUTION:
+When tightening the eye bolt using a wheel wrench, be careful not to scratch the bumper.
+(A)
+
+(D)
+
+(C)
+
+(B)
+
+(C)
+(D)
+
+NT-00425
+
+(A)
+(D)
+
+Front
+Wheel wrench
+
+(B)
+
+Rear
+
+(C)
+
+NT-14
+
+Towing hook (eyebolt)
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+• Precautions
+Towing
+Lifting up four wheels (On a trailer)
+
+Precautions
+Towing the vehicle after lifting up all four wheels is a
+basic rule for AWD model.
+
+NT-00023
+
+Rope
+
+• Check if both front and rear wheels are rotated normally.
+• AT model driving conditions: Driving speed of 30 km/h
+(19 MPH) or less
+Allow driving distance 50 km (31 miles) or less
+
+NT-00024
+
+Raising the front wheels
+
+Prohibited for full-time AWD model.
+
+NT-00025
+
+Lifting up the front wheels
+
+• Prohibited, due to damage on bumper, front grille, etc.
+• Do not raise the vehicle with bumper.
+
+NT-00026
+
+Marked
+
+: OK, Marked
+
+: Prohibited, Marked
+
+: Conditionally OK.
+
+NT-15
+
+MT
+
+AT
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+• Place the shift lever in “N” position during towing.
+• Do not lift up the rear wheels to avoid unsteady rotation.
+• Turn the ignition key to “ACC”, then check the steering wheel moves freely.
+• Release the parking brake to avoid tire dragging.
+• Since the power steering does not work, be careful for the heavy steering effort. (When engine is stopped)
+• Since the servo brake does not work, be careful that the brake is not applied effectively. (When engine is
+stopped)
+• In case of the malfunction of internal transmission or drive system, lift up four wheels (on a trailer) for towing.
+• Do not use towing hook (eye bolt) except when towing.
+• Make sure to detach the towing hook (eye bolt) after towing. If it remains attached, airbag may not operate
+properly when receiving a shock. And it may also affect the crash performance of the vehicle.
+
+10.CARRIER CAR
+Before lowering the vehicle from the carrier car, perform the following operations.
+CAUTION:
+Always perform the following operations before lowering the vehicle from the carrier car. Otherwise,
+the power unit will rotate reversely, which may cause the damage to the engine, vacuum pump, and
+transmission.
+1) Start the engine.
+2) Set the transmission shift position into driving direction of the vehicle. (When the vehicle drives forward, do
+not set the transmission into R range. When the vehicle drives rearward, do not set the transmission into 1
+— 6 speed, or D range.)
+CAUTION:
+Be sure to perform 2) mentioned above even if the engine cannot be started in some reasons.
+
+11.FRONT HOOD DAMPER STAY INSTALLATION
+1) Always perform works such as inspections and maintenance with both damper stays attached.
+CAUTION:
+• At the inspection and general maintenance, do not detach the damper stays.
+
+(1)
+
+(1)
+
+NT-00326
+
+(1)
+
+Normal attached position
+
+NT-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+2) When wider hood opening is necessary, set the damper stay below as shown in the figure.
+Tightening torque:
+<Ref. to EB-6, FRONT HOOD, COMPONENT, General Description.>
+CAUTION:
+• Do not leave one side of damper stay removed.
+• Always perform works such as inspections and maintenance with both damper stays attached.
+• The hood cannot be closed with the damper stay on the full open side. When it is necessary to
+close, tie the hood striker and the radiator panel with a string etc. to fix them.
+• After work, set the damper stays back to the normal position and tighten the bolts to the specified
+torque.
+
+(1)
+
+(1)
+
+(2)
+(2)
+
+NT-00359
+
+(1)
+
+Normal attached position
+
+(2)
+
+Installation position at full open
+
+12.TRAINING
+For an information about training, contact a dealer or agent.
+
+13.GENERAL SCAN TOOL
+Using general scan tools will greatly improve the efficiency of repairing engine electronic controls. Subaru
+Select Monitor can be used to diagnose the engine, VDC, air conditioner and other electrically controlled
+parts.
+
+NT-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Note
+NOTE
+
+NT-18
+

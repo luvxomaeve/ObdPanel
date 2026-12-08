@@ -1,0 +1,700 @@
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Clutch Pressure Test
+AUTOMATIC TRANSMISSION
+
+8. Transfer Clutch Pressure Test
+A: INSPECTION
+Check the transfer clutch pressure in accordance with the following chart in the same manner as for line pressure. <Ref. to 4AT-33, Line Pressure Test.>
+ST 498897700
+OIL PRESSURE ADAPTER SET
+ST 498575400
+OIL PRESSURE GAUGE ASSY
+NOTE:
+• Before setting to FWD mode, install the spare fuse on the FWD mode switch.
+
+(A)
+
+AT-04598
+
+(A) Test plug
+
+• If no oil pressure is produced or if it does not change in AWD mode, there may be a problem in the transfer
+duty solenoid or control valve body.
+• If oil pressure is produced in FWD mode, there is the same problem as the AWD mode.
+Range position
+
+Manual mode (2nd)
+
+N or P
+
+ON duty ratio (%)
+
+Acceleration opening
+angle (%)
+
+95
+
+Fully opened (100)
+
+60
+5
+5
+
+Adjust ON Duty ratio to
+60%
+Fully closed (0)
+Fully closed (0)
+
+4AT-34
+
+Standard transfer clutch pressure
+kPa (kg/cm2, psi)
+AWD mode
+FWD mode
+1,000 — 1,200
+—
+(10.2 — 12.2, 145 — 174)
+500 — 700
+—
+(5.1 — 7.1, 72 — 101)
+—
+0 (0, 0)
+0
+—
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+9. Automatic Transmission Assembly
+
+7) Remove the engine ground terminal.
+
+A: REMOVAL
+1. NON-TURBO MODEL
+1) Open the front hood.
+2) Disconnect the ground cable from battery.
+3) Remove the air intake boot assembly. <Ref. to
+IN(H4DO)-13, REMOVAL, Air Intake Boot.>
+4) Disconnect the transmission harness connector
+and terminal.
+
+AT-06233
+
+AT-06235
+
+8) Remove the starter. <Ref. to SC(H4DO)-9, REMOVAL, Starter.>
+9) Separate the torque converter clutch from the
+drive plate.
+CAUTION:
+• Be careful not to damage the mounting bolts.
+• Be careful not to drop bolts into the converter
+case.
+(1) Remove the service hole plug.
+(2) Remove the bolts which hold the torque
+converter clutch assembly to the drive plate.
+
+5) Remove the pitching stopper.
+
+AT-06236
+AT-00023
+
+6) Remove the pitching stopper bracket.
+
+(3) Place the wrench on the crank pulley bolt,
+and remove all the bolts while rotating the crank
+pulley a little bit at a time.
+(4) Make sure the torque converter moves freely by rotating with finger through the starter installation hole.
+10) Attach the ST to the converter case.
+ST 498277200
+STOPPER SET
+
+AT-06234
+
+ST
+AT-04864
+
+4AT-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+11) Remove the ATF level gauge and oil charge
+pipe.
+NOTE:
+Plug the opening to prevent entry of foreign particles into the transmission fluid.
+
+16) Lift up the vehicle.
+17) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+18) Remove the center exhaust pipe. <Ref. to
+EX(H4DO)-12, REMOVAL, Center Exhaust Pipe.>
+19) Remove the heat shield cover.
+
+AT-06237
+AT-04522
+
+12) Separate the engine harness.
+13) Remove the engine hanger rear.
+
+20) Remove the drain plug (ATF) to drain ATF.
+(A)
+
+(B)
+
+AT-04829
+
+AT-06238
+
+14) Set the ST.
+ST1 41099AA020
+ST2 41099AA010
+
+(A) Oil pan
+(B) Drain plug (ATF)
+
+ENGINE SUPPORT
+ENGINE SUPPORT
+BRACKET
+
+21) Remove the ATF AT inlet and outlet hoses.
+
+ST1
+ST2
+
+AT-06240
+
+AT-06239
+
+15) Remove the bolts which hold upper side of
+transmission to engine.
+
+22) Remove the propeller shaft. <Ref. to DS-10,
+REMOVAL, Propeller Shaft.>
+23) Remove the shift select cable from the inhibitor
+switch and the transmission. <Ref. to CS-25, REMOVAL, Select Cable.>
+
+AT-06261
+
+4AT-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+24) Disconnect the stabilizer link from the front
+arm.
+
+28) Remove the bolts and nuts which hold lower
+side of transmission to engine.
+
+MT-01655
+
+AT-06262
+
+25) Remove the bolts which secure the front arm
+ball joint to the front housing, and separate the front
+arm and housing.
+
+29) Place a transmission jack below the transmission.
+NOTE:
+Make sure that the support plates of transmission
+jack do not touch the oil pan.
+30) Remove the transmission rear crossmember
+from the vehicle.
+
+(B)
+
+(A)
+
+MT-01652
+
+(A) Front arm
+(B) Ball joint
+
+26) Pull out the front drive shaft from the transmission.
+(1) Using a tire lever or a crow bar, etc., pull out
+until the front drive shaft transmission side joint
+slides move smoothly.
+NOTE:
+Place cloth between the tire lever or bar and the
+transmission in order to avoid damaging the transmission side retainer.
+(2) Hold the transmission side joint of the front
+drive shaft by hand and extract the housing
+from the transmission while pressing the housing outward, so as not to stretch the boot.
+27) Remove the bolts which hold the clutch housing cover.
+
+AT-03697
+
+31) While lowering the transmission jack gradually,
+fully retract the engine support, and then tilt the engine rearward.
+32) Remove the transmission.
+NOTE:
+Remove the transmission and torque converter as
+a single unit from engine.
+
+AT-04857
+
+33) Remove the rear cushion rubber from the
+transmission assembly.
+
+4AT-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+2. TURBO MODEL
+
+(2) Remove the bolts which hold the torque
+converter clutch assembly to the drive plate.
+
+1) Set the vehicle on a lift.
+2) Open the front hood.
+3) Disconnect the ground cable from battery.
+4) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+5) Disconnect the following connectors and terminals.
+
+AT-00102
+
+(3) Place the wrench on the crank pulley bolt,
+and remove all the bolts while rotating the crank
+pulley a little bit at a time.
+(4) Make sure the torque converter moves freely by rotating with finger through the starter installation hole.
+9) Attach the ST to the converter case.
+ST 498277200
+STOPPER SET
+
+(3)
+
+(1)
+
+(2)
+AT-04580
+
+(1) Rear oxygen sensor connector
+(2) Transmission harness connectors
+(3) Transmission radio ground terminal
+
+6) Remove the starter. <Ref. to SC(H4DO)-9, REMOVAL, Starter.>
+7) Remove the pitching stopper.
+ST
+AT-04864
+
+10) Remove the ATF level gauge.
+11) Remove the oil charge pipe.
+NOTE:
+Plug the opening to prevent entry of foreign particles into the transmission fluid.
+
+AT-00023
+
+8) Separate the torque converter clutch from the
+drive plate.
+CAUTION:
+• Be careful not to damage the mounting bolts.
+• Be careful not to drop bolts into the converter
+case.
+(1) Remove the service hole plug.
+AT-04521
+
+12) Remove the pitching stopper bracket.
+
+4AT-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+13) Remove the engine hanger rear.
+
+20) Remove the drain plug (ATF) to drain ATF.
+(A)
+
+(B)
+
+AT-04582
+
+AT-04829
+
+14) Set the ST.
+ST 41099AC000 ENGINE SUPPORT ASSY
+
+(A) Oil pan
+(B) Drain plug (ATF)
+
+21) Remove the ATF AT inlet and outlet hoses.
+
+ST
+
+AT-02167
+
+15) Lift up the vehicle.
+16) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+17) Remove the center exhaust pipe. <Ref. to
+EX(H4DOTC)-7, REMOVAL, Center Exhaust
+Pipe.>
+18) Remove the bolts which hold upper side of
+transmission to engine.
+
+AT-04831
+
+22) Remove the propeller shaft. <Ref. to DS-10,
+REMOVAL, Propeller Shaft.>
+23) Remove the shift select cable from the inhibitor
+switch and the transmission. <Ref. to CS-25, REMOVAL, Select Cable.>
+24) Disconnect the stabilizer link from the front
+arm.
+
+AT-06261
+
+19) Remove the heat shield cover.
+
+MT-01655
+
+AT-04522
+
+4AT-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+25) Remove the bolts which secure the front arm
+ball joint to the front housing, and separate the front
+arm and housing.
+
+30) Remove the transmission rear crossmember
+from the vehicle.
+
+(B)
+
+AT-03697
+(A)
+
+MT-01652
+
+31) While lowering the transmission jack gradually,
+fully retract the engine support, and then tilt the engine rearward.
+32) Remove the transmission.
+
+(A) Front arm
+(B) Ball joint
+
+26) Pull out the front drive shaft from the transmission.
+(1) Using a tire lever or a crow bar, etc., pull out
+until the front drive shaft transmission side joint
+slides move smoothly.
+NOTE:
+Place cloth between the tire lever or bar and the
+transmission in order to avoid damaging the transmission side retainer.
+(2) Hold the transmission side joint of the front
+drive shaft by hand and extract the housing
+from the transmission while pressing the housing outward, so as not to stretch the boot.
+27) Remove the bolts which hold the clutch housing cover.
+28) Remove the bolts and nuts which hold lower
+side of transmission to engine.
+
+NOTE:
+Remove the transmission and torque converter as
+a single unit from engine.
+
+AT-04857
+
+33) Remove the rear cushion rubber from the
+transmission assembly.
+
+AT-06262
+
+29) Place a transmission jack below the transmission.
+NOTE:
+Make sure that the support plates of transmission
+jack do not touch the oil pan.
+
+4AT-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+B: INSTALLATION
+
+5) Install the transmission onto the engine.
+(1) Lift up the transmission gradually using
+transmission jack.
+
+1. NON-TURBO MODEL
+1) Replace the differential side oil seal with a new
+part. <Ref. to 4AT-51, Differential Side Retainer Oil
+Seal.>
+NOTE:
+When a new oil seal has been installed, replacement is not required.
+2) Install the rear cushion rubber to the transmission assembly.
+Tightening torque:
+40 N·m (4.1 kgf-m, 29.5 ft-lb)
+3) Attach the ST to the converter case.
+ST 498277200
+STOPPER SET
+
+AT-04857
+
+(2) Insert the engine side stud bolt into the
+transmission bolt hole.
+(3) While raising the transmission jack gradually, turn the screw of engine support, then tilt the
+engine forward and connect.
+6) Install the transmission rear crossmember.
+Tightening torque:
+T1: 35 N·m (3.6 kgf-m, 25.8 ft-lb)
+T2: 70 N·m (7.1 kgf-m, 51.6 ft-lb)
+
+ST
+T1
+AT-04864
+
+T2
+
+T2
+
+4) Strike and bend the transmission hanger of
+transmission rear with a rubber hammer etc. so that
+it gets in contact with the transmission case.
+CAUTION:
+Do not apply excessive load or impact to the
+transmission case.
+AT-03698
+
+7) Remove the transmission jack.
+8) Tighten the bolts and nuts which hold the lower
+side of transmission to the engine.
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+AT-06241
+
+AT-06262
+
+9) Lower the vehicle.
+
+4AT-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+10) Tighten the bolts which hold the upper side of
+the transmission to the engine.
+
+(3) Fit the plug to service hole.
+14) Install the oil charge pipe.
+
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+NOTE:
+Use new O-rings and bolts.
+Tightening torque:
+38 N·m (3.9 kgf-m, 28.0 ft-lb)
+
+AT-06261
+
+11) Remove the ST from converter case.
+NOTE:
+When removing the ST, be careful not to drop it into
+converter case.
+12) Remove the ST.
+
+AT-06237
+
+15) Install the starter. <Ref. to SC(H4DO)-11, INSTALLATION, Starter.>
+16) Install the engine ground terminals.
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+ST1
+ST2
+
+AT-06239
+
+13) Install the torque converter clutch assembly to
+the drive plate.
+CAUTION:
+• Be careful not to damage the mounting bolts.
+• Be careful not to drop bolts into the converter
+case.
+(1) Tighten the bolts which hold the torque converter clutch to the drive plate.
+(2) Place the wrench on the crank pulley bolt,
+and tighten all the bolts while rotating the crank
+pulley a little bit at a time.
+
+AT-06235
+
+17) Install the engine hanger rear.
+Tightening torque:
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+AT-06238
+
+18) Connect the engine harness connector.
+
+AT-06236
+
+4AT-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Automatic Transmission Assembly
+AUTOMATIC TRANSMISSION
+
+19) Install the pitching stopper bracket and transmission radio ground cord.
+Tightening torque:
+41 N·m (4.2 kgf-m, 30.2 ft-lb)
+
+26) Insert the front drive shaft into the transmission
+securely by pressing the front housing from the outside.
+
+(A)
+
+AT-00111
+
+27) Install the ball joint into the front housing.
+28) Tighten the attachment bolts.
+
+AT-06091
+
+(A) Pitching stopper bracket
+
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+20) Install the pitching stopper.
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 58 N·m (5.9 kgf-m, 42.8 ft-lb)
+
+(B)
+
+T2
+(A)
+T1
+
+MT-01652
+
+(A) Front arm
+(B) Ball joint
+
+AT-00025
+
+21) Lift up the vehicle.
+22) Replace the circlip of the front drive shaft with a
+new part.
+23) Apply grease to the oil seal lip.
+24) Attach the ST to side retainer.
+ST 28399SA010 OIL SEAL PROTECTOR
+
+29) Attach the stabilizer link to the front arm.
+Tightening torque:
+45 N·m (4.6 kgf-m, 33.2 ft-lb)
+
+MT-01655
+
+30) Install the shift select cable onto the select lever. <Ref. to CS-26, INSTALLATION, Select Cable.>
+
+ST
+AT-00110
+
+25) Align and insert the spline of the front drive
+shaft to the splines of the differential bevel gear,
+and remove the ST.
+
+4AT-43
+

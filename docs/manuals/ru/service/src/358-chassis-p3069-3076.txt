@@ -1,0 +1,655 @@
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+Step
+Check
+Yes
+No
+CHECK POOR CONTACT OF CONNECTOR. Is there poor contact of connec- Repair the connec- Go to step 3.
+Turn the ignition switch to OFF.
+tors between VDCCM&H/U and tor.
+ABS wheel speed sensor?
+CHECK CAUSE OF SIGNAL NOISE.
+Are the radio wave devices and Go to step 4.
+Install the radio
+Make sure the radio wave devices and elecelectronic components
+wave devices and
+tronic components are installed correctly.
+installed correctly?
+electronic components properly.
+CHECK CAUSE OF SIGNAL NOISE.
+Are noise sources installed?
+Install the noise
+Go to step 5.
+Check if the noise sources (such as an
+sources apart from
+antenna) are installed near the sensor harness.
+sensor harness.
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+Replace the
+Go to step 6.
+1) Connect all connectors.
+VDCCM only.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+<Ref. to VDC-11,
+Clear Memory Mode.>
+REPLACEMENT,
+3) Perform the Inspection Mode. <Ref. to
+VDC Control ModVDC(diag)-24, Inspection Mode.>
+ule and Hydraulic
+4) Read the DTC.
+Control Unit
+(VDCCM&H/U).>
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+CHECK INSTALLATION OF ABS WHEEL
+Is the ABS wheel speed sensor Go to step 8.
+Tighten the ABS
+SPEED SENSOR.
+installation bolt tightened 7.5
+wheel speed senN·m (0.76 kgf-m, 5.5 ft-lb)?
+sor installation
+bolts.
+CHECK ABS WHEEL SPEED SENSOR SIG- Does the oscilloscope indicate Go to step 10.
+Go to step 9.
+NAL.
+the waveform pattern like
+1) Install the ABS wheel speed sensor.
+shown in the figure when the
+2) Prepare an oscilloscope.
+tire is slowly turned? Does the
+3) Check the ABS wheel speed sensor. <Ref. oscilloscope indication repeat
+to VDC-24, ABS WHEEL SPEED SENSOR,
+the waveform pattern like
+INSPECTION, Front ABS Wheel Speed Sen- shown in the figure when the
+sor.>
+tire is slowly turned in equal
+speed for one rotation or more?
+CHECK ABS WHEEL SPEED SENSOR OR Are there foreign matter, break- Remove dirt thor- Go to step 10.
+MAGNETIC ENCODER.
+age or damage at the tip of ABS oughly. Also
+replace the ABS
+wheel speed sensor or magwheel speed sennetic encoder?
+sor or magnetic
+encoder as a unit
+with hub unit bearing if it is broken or
+damaged.
+Install the radio
+Are the radio wave devices and Go to step 11.
+CHECK CAUSE OF SIGNAL NOISE.
+electronic components
+wave devices and
+Make sure the radio wave devices and elecinstalled correctly?
+electronic compotronic components are installed correctly.
+nents properly.
+CHECK CAUSE OF SIGNAL NOISE.
+Is the noise sources installed? Go to step 12.
+Install the noise
+Check if the noise sources (such as an
+sources apart from
+antenna) are installed near the sensor harness.
+sensor harness.
+
+VDC(diag)-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+12
+
+13
+
+Step
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+Check
+Is the same DTC displayed?
+
+CHECK OTHER DTC DETECTION.
+
+Is any other DTC displayed?
+
+VDC(diag)-46
+
+Yes
+No
+Replace the
+Go to step 13.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List NOTE:
+of Diagnostic Trou- Though the ABS
+ble Code (DTC).> warning light remains on at this
+time, this is normal.
+Drive the vehicle at
+12 km/h (7 MPH)
+or more in order to
+turn ABS warning
+light off. Be sure to
+drive the vehicle
+and check that the
+warning light goes
+off.
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+I:
+
+DTC C0029 ANY OF WHEEL SENSORS SIGNAL
+
+DTC DETECTING CONDITION:
+• Defective ABS wheel speed sensor signal (noise, irregular signal, etc.)
+• Defective magnetic encoder
+• When a wheel is turned freely for a long time
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+• EBD may not operate.
+NOTE:
+Brake warning light comes on as well as ABS warning light when EBD does not operate.
+WIRING DIAGRAM:
+
+TWISTED PAIR LINE
+
+19
+20
+
+B99
+3
+4
+
+TWISTED PAIR LINE
+
+B6
+
+R1
+
+R72
+2
+1
+
+2
+1
+
+R73
+
+2
+1
+
+2
+1
+
+B97
+
+TWISTED PAIR LINE
+
+TWISTED PAIR LINE
+
+R3
+
+B15
+
+25
+
+TWISTED PAIR LINE
+
+3
+4
+
+2
+27
+
+VDCCM & H/U
+
+TWISTED PAIR LINE
+
+5
+6
+
+26
+1
+
+B310
+
+E
+FRONT ABS
+WHEEL SPEED
+SENSOR LH
+
+REAR ABS
+WHEEL SPEED
+SENSOR LH
+
+FRONT ABS
+WHEEL SPEED
+SENSOR RH
+
+B6
+
+R72
+
+B97
+
+B15
+
+R73
+
+B99
+
+B310
+22
+
+2 1
+
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+REAR ABS
+WHEEL SPEED
+SENSOR RH
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00629
+
+VDC(diag)-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1
+
+2
+3
+4
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+WHETHER A WHEEL TURNED FREELY OR Did the wheels turn freely?
+NOT.
+Check if the wheels have been turned freely for
+one minute or more, such as when the vehicle is
+jacked-up, under full-lock cornering or when the
+wheels are not in contact with road surface.
+
+CHECK TIRE SPECIFICATIONS.
+Turn the ignition switch to OFF.
+CHECK WEAR OF TIRE.
+CHECK TIRE INFLATION PRESSURE.
+
+Are the tire specifications correct?
+Is the tire worn excessively?
+Is the tire pressure correct?
+
+CHECK INSTALLATION OF ABS WHEEL
+SPEED SENSOR.
+
+Yes
+No
+VDC is normal.
+Go to step 2.
+Clear the memory.
+NOTE:
+This
+diagnostic
+trouble code may
+sometimes occur if
+the wheels turn
+freely for a long
+time, for example
+when the vehicle is
+towed or jackedup, or when steering wheel is continuously turned all
+the way.
+Go to step 3.
+Replace the tire.
+Replace the tire.
+Go to step 5.
+
+Go to step 4.
+Adjust the tire
+pressure.
+Tighten the ABS
+wheel speed sensor installation
+bolts.
+Go to step 7.
+
+Are the ABS wheel speed sen- Go to step 6.
+sor installation bolts tightened
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)?
+(For four wheels)
+CHECK ABS WHEEL SPEED SENSOR SIG- Does the oscilloscope indicate Go to step 8.
+NAL.
+the waveform pattern like
+1) Install the ABS wheel speed sensor.
+shown in the figure when the
+2) Prepare an oscilloscope.
+tire is slowly turned? Does the
+3) Check the ABS wheel speed sensor. <Ref. oscilloscope indication repeat
+to VDC-24, ABS WHEEL SPEED SENSOR,
+the waveform pattern like
+INSPECTION, Front ABS Wheel Speed Sen- shown in the figure when the
+sor.>
+tire is slowly turned in equal
+speed for one rotation or more?
+CHECK ABS WHEEL SPEED SENSOR OR Are there foreign matter, break- Remove dirt thor- Go to step 8.
+MAGNETIC ENCODER.
+age or damage at the tip of ABS oughly. Also
+replace the ABS
+wheel speed sensor or magwheel speed sennetic encoder?
+sor or magnetic
+encoder as a unit
+with hub unit bearing if it is broken or
+damaged.
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+Replace the
+Go to step 9.
+1) Connect all connectors.
+VDCCM only.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+<Ref. to VDC-11,
+Clear Memory Mode.>
+REPLACEMENT,
+3) Perform the Inspection Mode. <Ref. to
+VDC Control ModVDC(diag)-24, Inspection Mode.>
+ule and Hydraulic
+4) Read the DTC.
+Control Unit
+(VDCCM&H/U).>
+
+VDC(diag)-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+9
+
+Step
+CHECK OTHER DTC DETECTION.
+
+Check
+Is any other DTC displayed?
+
+VDC(diag)-49
+
+Yes
+No
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List NOTE:
+of Diagnostic Trou- Though the ABS
+ble Code (DTC).> warning light remains on at this
+time, this is normal.
+Drive the vehicle at
+12 km/h (7 MPH)
+or more in order to
+turn ABS warning
+light off. Be sure to
+drive the vehicle
+and check that the
+warning light goes
+off.
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+J: DTC C0031 FR HOLD VALVE MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to DTC C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+K: DTC C0032 FR PRESSURE REDUCING VALVE MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to DTC C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+L: DTC C0033 FL HOLD VALVE MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+M: DTC C0034 FL PRESSURE REDUCING VALVE MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+N: DTC C0035 RR HOLD VALVE MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+O: DTC C0036 RR PRESSURE REDUCING VALVE MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+P: DTC C0037 RL HOLD VALVE MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+Q: DTC C0038 RL PRESSURE REDUCING VALVE MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+R: DTC C0039 ANY ONE OF FOUR SOLENOID VALVES
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+S: DTC C0061 NORMAL OPENING VALVE 1 MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+T: DTC C0062 NORMAL OPENING VALVE 2 MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+U: DTC C0063 NORMAL CLOSING VALVE 1 MALFUNCTION
+NOTE:
+For the diagnostic procedure, refer to C0064 “NORMAL CLOSING VALVE 2 MALFUNCTION”. <Ref. to
+VDC(diag)-52, DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+V: DTC C0064 NORMAL CLOSING VALVE 2 MALFUNCTION
+DTC DETECTING CONDITION:
+• Defective harness connector
+• Defective VDCH/U solenoid valve
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• EBD does not operate.
+• VDC does not operate.
+WIRING DIAGRAM:
+
+MAIN SBF
+
+BATTERY
+
+E
+
+SBF-6
+
+GENERATOR
+
+No.33
+
+IGNITION
+SWITCH
+
+25
+
+28
+
+E
+
+B310
+
+VDCCM & H/U
+
+B310
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00463
+
+VDC(diag)-52
+

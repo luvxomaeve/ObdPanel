@@ -1,0 +1,839 @@
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS V
+ILLUSTRATION
+
+1V
+
+TOOL NUMBER
+98299AG010
+
+DESCRIPTION
+TEST HARNESS V
+
+REMARKS
+Used when measuring voltage and resistance of
+side airbag sensor and curtain airbag sensor.
+
+3V
+
+2V
+
+ST98299AG010
+
+3V
+
+2V
+
+2
+
+4
+
+1
+
+3
+
+5
+
+2
+
+4
+
+1
+
+8
+
+1
+
+3
+
+2
+
+7
+
+3
+
+6
+
+4
+1V
+3V
+
+2V
+
+1V
+
+1 2
+3
+4 5 6 7 8
+
+4 3 2 1
+
+1 2 3 4
+
+AB-00677
+
+AB(diag)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS AB
+ILLUSTRATION
+
+TOOL NUMBER
+98299XA000
+
+DESCRIPTION
+TEST HARNESS
+AB
+
+REMARKS
+Used when measuring voltage and resistance of
+occupant detection system.
+
+ST98299XA000
+
+1AB
+
+2AB
+
+6
+
+6
+
+5
+
+5
+
+4
+
+4
+
+3
+
+3
+
+2
+
+2
+
+1
+
+1
+
+3
+
+2
+
+1
+
+1
+
+2
+
+3
+
+6
+
+5
+
+4
+
+4
+
+5
+
+6
+
+OD-00029
+
+AB(diag)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• AIRBAG RESISTOR
+ILLUSTRATION
+
+TOOL NUMBER
+98299PA040
+
+DESCRIPTION
+REMARKS
+AIRBAG RESISTOR Used in replacement of airbag module for which
+resistance value is same as airbag module.
+Two STs are required for diagnosis of two-stage
+inflator type airbag module.
+
+ST98299PA040
+
+3
+3
+
+2
+
+4
+
+1
+
+2
+1
+6 5 4 3
+
+1
+2
+
+AB-00433
+
+AB(diag)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS AI
+ILLUSTRATION
+
+TOOL NUMBER
+98299AG090
+
+DESCRIPTION
+TEST HARNESS AI
+
+REMARKS
+• Used for diagnoses of side airbag sensor and
+curtain airbag sensor.
+• Used together with test harness V.
+
+ST98299AG090
+
+1AI
+
+2AI
+
+1
+
+4
+
+2
+
+3
+
+3
+4
+
+2
+
+1AI
+
+2AI
+
+4 3 2 1
+
+4 3 2 1
+
+1
+
+AB-01803
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Oscilloscope
+
+REMARKS
+Used for measuring resistance, voltage and current.
+Used for measuring the sensor.
+
+AB(diag)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+5. Electrical Component Location
+A: LOCATION
+(14)
+
+(10) (12)
+AB26
+
+AB28
+
+AB34
+
+AB24
+AB53 AB59
+AB56
+
+(6)
+
+(1)
+
+AB9
+
+(18)
+
+(16)
+
+AB16
+
+(4)
+
+AB60
+
+(20) AB61
+
+(3)
+AB6
+AB13
+
+AB33
+
+(22)
+
+AB18
+
+AB7
+
+(5)
+
+AB58
+
+AB41
+
+(21)
+
+AB17
+
+(19)
+
+AB38
+
+(17)
+AB19
+
+AB2
+
+(2)
+
+AB31
+
+(15)
+
+AB37
+B31
+
+AB1
+
+AB23
+
+(7)
+
+(8)
+
+AB32
+
+AB21
+
+(13)
+
+(9) (11)
+
+AB-02753
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Front sub sensor (RH)
+Front sub sensor (LH)
+Airbag control module
+Airbag main harness
+(bulkhead harness)
+Roll connector
+
+(6)
+(7)
+(8)
+
+Passenger’s airbag inflator
+Driver’s airbag inflator
+Airbag rear harness
+
+(9)
+(10)
+(11)
+(12)
+
+Side airbag sensor (LH)
+Side airbag sensor (RH)
+Seat belt pretensioner (LH)
+Seat belt pretensioner (RH)
+
+(16)
+(17)
+(18)
+(19)
+
+Side airbag inflator (RH)
+Curtain airbag inflator (LH)
+Curtain airbag inflator (RH)
+Satellite safing sensor
+
+(13)
+
+Curtain airbag sensor (LH)
+
+(20)
+
+(14)
+(15)
+
+Curtain airbag sensor (RH)
+Side airbag inflator (LH)
+
+(21)
+(22)
+
+Occupant detection control module
+Buckle switch (RH)
+Belt tension sensor
+
+AB(diag)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+AIRBAG SYSTEM (DIAGNOSTICS)
+Connector
+No.
+Pin
+Color
+Male/
+Female
+Connector
+No.
+Pin
+Color
+Male/
+Female
+Connector
+No.
+
+(AB1)
+
+(AB2)
+
+(AB6)
+
+(AB7)
+
+(AB9)
+
+(AB13)
+
+(AB16)
+
+(AB17)
+
+(AB18)
+
+(AB19)
+
+(AB21)
+
+(AB23)
+
+6
+
+4
+Yellow
+
+30
+Yellow
+
+4
+Yellow
+
+4
+Yellow
+
+2
+Yellow
+
+2
+Yellow
+
+24
+Yellow
+
+24
+Yellow
+
+4
+Yellow
+
+2
+Black
+
+4
+Yellow
+
+Male
+
+Female Female
+
+Male
+
+Female Female Female Female Female Female Female Female
+
+(AB24)
+
+(AB26)
+
+(AB28)
+
+(AB31)
+
+(AB32)
+
+(AB33)
+
+(AB34)
+
+(AB37)
+
+(AB38)
+
+(AB41)
+
+(AB53)
+
+(AB56)
+
+4
+Yellow
+
+2
+Black
+
+4
+Yellow
+
+2
+Black
+
+4
+Yellow
+
+2
+Black
+
+4
+Yellow
+
+2
+Orange
+
+2
+Black
+
+2
+Yellow
+
+6
+Gray
+
+3
+Brown
+
+Female Female Female Female Female Female Female Female Female Female Female Female
+
+(AB58)
+
+(AB59)
+
+(AB60)
+
+(AB61)
+
+Pin
+3
+6
+2
+18
+Color
+Gray
+Gray
+Yellow
+Black
+Male/
+Female Female Female Female
+Female
+: White or natural color
+
+AB(diag)-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Connector
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+6. Airbag Connector
+A: PROCEDURE
+For detailed operation procedures, refer to “Airbag
+Connector” in the airbag system section. <Ref. to
+AB-10, PROCEDURE, Airbag Connector.>
+
+AB(diag)-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Control Module I/O Signal
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+7. Airbag Control Module I/O Signal
+A: ELECTRICAL SPECIFICATION
+
+(2)
+
+(1)
+
+4 3 2 1
+
+1
+
+(3)
+
+4 3 2 1
+
+4 3 2 1
+
+16 15 14 13 12 11 1
+
+20 19 18 17 16 15 14 13 12 11
+
+16 15 14 13 12 11 1
+
+24 23 22 21 20 19 18 17
+
+30 29 28 27 26 25 24 23 22 21
+
+24 23 22 21 20 19 18 17
+
+AB-02006
+
+• Terminal numbers in airbag control module connector are shown in the figure.
+• The airbag warning light illuminates when the connector is removed from the airbag control module.
+Item
+Data link connector
+Combination meter
+Battery power supply
+Passenger’s airbag module level one
+Passenger’s airbag module level two
+Driver’s airbag module level one
+Driver’s airbag module level two
+Front sub sensor LH
+Front sub sensor RH
+
+Dedicated fuse
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
+
+Ground line (GND)
+Passenger’s airbag OFF indicator
+Passenger’s airbag ON indicator
+Passenger’s seat belt warning light (integrated module)
+Seat belt pretensioner LH
++
+–
+Side airbag sensor LH
++
+Curtain airbag sensor LH
+–
+Side airbag module LH
++
+–
+Curtain airbag module LH
++
+–
+
+AB(diag)-23
+
+Control module terminal No.
+(1) — 16
+(1) — 11
+(1) — 21
+(1) — 4
+(1) — 3
+(1) — 1
+(1) — 2
+(1) — 5
+(1) — 6
+(1) — 8
+(1) — 7
+(1) — 30
+(1) — 28
+(1) — 29
+(1) — 27
+(1) — 25
+(1) — 26
+(1) — 17
+(1) — 23
+(1) — 15
+(2) — 5
+(2) — 6
+(2) — 24
+(2) — 23
+(2) — 1
+(2) — 2
+(2) — 4
+(2) — 3
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Control Module I/O Signal
+AIRBAG SYSTEM (DIAGNOSTICS)
+Item
+Satellite safing sensor
+(Type A)
+Satellite safing sensor
+(Type B)
+Seat belt pretensioner RH
+Side airbag sensor RH
+Curtain airbag sensor RH
+Side airbag module RH
+Curtain airbag module RH
+Occupant detection control module
+
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
+
+Control module terminal No.
+(2) — 20
+(2) — 21
+(2) — 20
+(2) — 19
+(3) — 4
+(3) — 3
+(3) — 17
+(3) — 18
+(3) — 8
+(3) — 7
+(3) — 5
+(3) — 6
+(3) — 16
+(3) — 24
+
+B: WIRING DIAGRAM
+Refer to the WI section wiring diagram. <Ref. to WI-92, WIRING DIAGRAM, Airbag System.>
+
+AB(diag)-24
+

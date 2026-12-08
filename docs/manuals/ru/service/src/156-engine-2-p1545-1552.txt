@@ -1,0 +1,399 @@
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drain Filter
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+11.Drain Filter
+A: SPECIFICATION
+The drain valve is a non-disassembled part, so do
+not remove the drain filter from drain valve. Refer to
+“Canister” for removal and installation procedures.
+<Ref. to EC(H4DOTC)-7, REMOVAL, Canister.>
+<Ref. to EC(H4DOTC)-9, INSTALLATION, Canister.>
+
+EC(H4DOTC)-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Shut Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+12.Shut Valve
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Remove the fuel filler pipe. <Ref. to
+FU(H4DOTC)-74, REMOVAL, Fuel Filler Pipe.>
+2) Disconnect the evaporation hose from the shut
+valve.
+
+EC-02531
+
+3) Remove the shut valve from the fuel filler pipe.
+
+EC-02532
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+4.5 N·m (0.5 kgf-m, 3.3 ft-lb)
+
+C: INSPECTION
+1) Check that the shut valve has no deformation,
+cracks or other damages.
+2) Check that the evaporation hose has no cracks,
+damage or loose part.
+
+EC(H4DOTC)-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drain Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+13.Drain Valve
+A: REMOVAL
+Refer to “Canister” for removal procedures. <Ref.
+to EC(H4DOTC)-7, REMOVAL, Canister.>
+
+B: INSTALLATION
+Refer to “Canister” for installation procedures.
+<Ref. to EC(H4DOTC)-9, INSTALLATION, Canister.>
+
+C: INSPECTION
+Check the resistance between drain valve terminals.
+
+2 1
+
+EC-02455
+
+Terminal No.
+1 and 2
+
+Standard
+20 — 30 Ω
+
+EC(H4DOTC)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drain Separator
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+14.Drain Separator
+
+C: DISASSEMBLY
+
+A: REMOVAL
+
+1) Remove the drain hose from the drain separator.
+
+1) Lift up the vehicle.
+2) Disconnect the drain hose from the connector.
+
+EC-02740
+
+EC-02715
+
+2) Lift up the claw (A) of the drain separator and
+slide the drain separator in the direction of the arrow to remove the drain separator.
+
+3) Remove the drain separator from the vehicle.
+
+(A)
+EC-03004
+EC-03003
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+D: ASSEMBLY
+Assemble in the reverse order of disassembly.
+
+E: INSPECTION
+1) Check that the drain separator and drain separator bracket have no deformation, crack, or other
+damage.
+2) Check that the drain hose has no crack, damage, or looseness.
+3) Check that no foreign substances are clogged in
+the drain separator.
+
+EC(H4DOTC)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Hose Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+15.PCV Hose Assembly
+
+7) Remove the PCV hose assembly C from the intake duct and the cylinder block RH.
+
+A: REMOVAL
+CAUTION:
+Do not remove unless the hose and the diagnostics connector are broken.
+1) Remove the collector cover.
+2) Disconnect the connector (A) from the PCV hose
+assembly A, and remove the PCV hose assembly
+A from the rocker cover RH.
+
+NOTE:
+Pinch the clamp of the PCV hose assembly C by fitting the cut out in the ST with the protrusion on the
+clamp as shown in the figure, and unlock the
+clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ST
+
+(A)
+ME-04374
+EC-02996
+
+3) Disconnect the connector (A) from the PCV hose
+assembly B, and remove the PCV hose assembly
+B from the rocker cover LH.
+
+(A)
+EC-02997
+
+4) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+5) Remove
+the
+turbocharger.
+<Ref.
+to
+IN(H4DOTC)-15, REMOVAL, Turbocharger.>
+6) Remove the intake duct. <Ref. to IN(H4DOTC)11, REMOVAL, Intake Duct.>
+
+EC(H4DOTC)-25
+
+EC-02735
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Hose Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+B: INSTALLATION
+1) Install the PCV hose assembly C to the intake
+duct and the cylinder block RH.
+
+5) Install the PCV hose assembly B to the rocker
+cover LH, and connect the connector (A) to the
+PCV hose assembly B.
+
+NOTE:
+Use a new clamp for the PCV hose assembly C, fit
+the cut out in the ST with the protrusion on the
+clamp as shown in the figure, and lock the clamp.
+ST 18353AA000 CLAMP PLIERS
+(A)
+
+ST
+
+EC-02997
+
+6) Install the PCV hose assembly A to the rocker
+cover RH, and connect the connector (A) to the
+PCV hose assembly A.
+ME-04374
+
+(A)
+
+EC-02996
+
+7) Install the collector cover.
+
+C: INSPECTION
+1. DIAGNOSIS CONNECTOR
+1) Check that the diagnosis connector has no deformation, cracks and any other damage.
+2) Check the resistance between the diagnosis
+connector terminals.
+
+2 1
+EC-02735
+
+2) Install the intake duct. <Ref. to IN(H4DOTC)-12,
+INSTALLATION, Intake Duct.>
+3) Install the turbocharger. <Ref. to IN(H4DOTC)16, INSTALLATION, Turbocharger.>
+4) Install the intake manifold. <Ref. to
+FU(H4DOTC)-22, INSTALLATION, Intake Manifold.>
+
+EC-02428
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+
+2. OTHER INSPECTIONS
+1) Check that the PCV connector has no deformation, cracks or other damages.
+2) Check that the hose has no cracks, damage or
+loose part.
+
+EC(H4DOTC)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+16.PCV Valve
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install the PCV valve to the PCV connector and
+connect the vacuum hose (A) to the PCV valve.
+
+CAUTION:
+Do not remove unless the PCV valve is broken.
+1) Remove the collector cover.
+2) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+3) Remove the secondary air combination valve
+RH. <Ref. to EC(H4DOTC)-30, REMOVAL, Secondary Air Combination Valve.>
+4) Disconnect the vacuum hose (A) from the PCV
+valve and remove the PCV valve from the PCV
+connector.
+
+NOTE:
+Use a new clamp for the PCV connector clamp, fit
+the cut out in the ST with the protrusion on the
+clamp as shown in the figure, and lock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ST
+
+NOTE:
+Pinch the clamp of the PCV connector by fitting the
+cut out in the ST with the protrusion on the clamp as
+shown in the figure, and unlock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ME-04374
+
+ST
+
+(A)
+
+EC-02736
+
+ME-04374
+
+2) Install the secondary air combination valve RH.
+<Ref. to EC(H4DOTC)-31, INSTALLATION, Secondary Air Combination Valve.>
+3) Install the intake manifold. <Ref. to
+FU(H4DOTC)-22, INSTALLATION, Intake Manifold.>
+4) Install the collector cover.
+
+(A)
+
+EC-02736
+
+EC(H4DOTC)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+C: INSPECTION
+1. PCV VALVE
+1) Check that the PCV valve has no deformation,
+cracks or other damages.
+2) Check that air is discharged from (B) when air is
+blown into (A).
+
+(B)
+
+(A)
+
+EC-02507
+
+3) Check that air does not come out from (B) when
+air is blown into (A).
+
+(A)
+
+(B)
+
+EC-02508
+
+2. OTHER INSPECTIONS
+Check the vacuum hose for cracks, damage or
+looseness.
+
+EC(H4DOTC)-28
+

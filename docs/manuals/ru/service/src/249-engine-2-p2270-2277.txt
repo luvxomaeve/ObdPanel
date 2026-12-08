@@ -1,0 +1,683 @@
+12FO_US.book
+
+116 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BH:DTC P0336 CRANKSHAFT POSITION SENSOR “A” CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect for faults in crankshaft position sensor output properties.
+Judge as NG when there is a problem in the number of crankshaft signals for every revolution of crankshaft.
+
+2. COMPONENT DESCRIPTION
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+#4BTDC10 CA
+
+#1BTDC10 CA
+
+(A)
+
+50 CA
+(B)
+#3BTDC10 CA
+
+#1BTDC10 CA
+
+#2BTDC10 CA
+
+(C)
+
+30
+
+10
+
+30
+
+(D)
+
+EN-06384
+
+(A)
+(D)
+
+Camshaft signal (RH)
+Number of crankshaft signals = 30
+is normal
+
+(B)
+
+Camshaft signal (LH)
+
+(C)
+
+Crankshaft signal
+
+(1)
+
+(3)
+
+(2)
+
+(1)
+
+Crankshaft position sensor
+
+EN-05539
+
+(2)
+
+Crank sprocket
+
+GD(H4DOTC)-116
+
+(3)
+
+Crankshaft half-turn
+
+12FO_US.book
+
+117 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Engine speed
+
+Enable Conditions
+≥8V
+< 3000 rpm
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously under 3000 rpm engine revs.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Cylinder number identification
+Amount of crank sensor signal during 1
+rev of crankshaft.
+
+Threshold Value
+Completed
+Not = 30
+
+Time Needed for Diagnosis: 10 engine revs.
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Cylinder number identification
+Amount of crank sensor signal during 1
+rev of crankshaft.
+
+Threshold Value
+Completed
+= 30
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-117
+
+12FO_US.book
+
+118 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BI: DTC P0340 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 1 OR SINGLE SENSOR)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the camshaft position sensor.
+Judge as NG when the number of camshaft signals remains abnormal.
+
+2. COMPONENT DESCRIPTION
+
+(D)
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+#4BTDC10 CA
+
+#1BTDC10 CA
+
+(A)
+
+50 CA
+(B)
+#3BTDC10 CA
+
+#1BTDC10 CA
+
+#2BTDC10 CA
+
+(C)
+
+10
+
+30
+
+30
+EN-06382
+
+(A)
+(D)
+
+Camshaft signal (RH)
+Number of camshaft position signals = When normal, there will be
+3 cam signals for every 2 crankshaft revolutions.
+
+(B)
+
+Camshaft signal (LH)
+
+(C)
+
+Crankshaft signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥8V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment 1
+Judge as NG when the condition where the number of camshaft position sensor signals are less than 3
+time(s) during 2 revs of crankshaft.
+Judgment Value
+Malfunction Criteria
+Amount of camshaft sensor signal during
+2 revs of crankshaft.
+
+Threshold Value
+< 3 time(s)
+
+Time Needed for Diagnosis: Engine two revolutions × 4 time(s)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+
+GD(H4DOTC)-118
+
+12FO_US.book
+
+119 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Normality Judgment 1
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+Camshaft position sensor signal
+
+Threshold Value
+≥ 3 time(s)
+
+Time Needed for Diagnosis: 2 engine revs.
+• Abnormality Judgment 2
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Starter
+Camshaft position sensor signal
+
+Threshold Value
+ON
+No input
+
+Time Needed for Diagnosis: 3000 ms
+• Normality Judgment 2
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Camshaft position sensor signal
+
+Threshold Value
+Input exists
+
+Time Needed for Diagnosis: Less than 1 second
+
+BJ:DTC P0345 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0340. <Ref. to GD(H4DOTC)-118, DTC P0340 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 1 OR SINGLE SENSOR), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+
+GD(H4DOTC)-119
+
+12FO_US.book
+
+120 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BK:DTC P0351 IGNITION COIL A PRIMARY/SECONDARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+Based on the self-diagnostic result of the ignition coil driving IC, judge the ignition coil driving circuit as normal
+or abnormal.
+The ignition coil driving IC detects “no ignition” status as a malfunction.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+Engine speed
+Ignition energization time
+Ignition status
+
+Enable Conditions
+≥ 10.9 V
+>1s
+> 500 rpm
+> 2000 µs
+Not during ignition cut
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Ignition driving IC information
+
+Threshold Value
+Malfunction
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Ignition driving IC information
+
+Threshold Value
+Normal
+
+Time Needed for Diagnosis: Less than 1 second
+
+BL:DTC P0352 IGNITION COIL B PRIMARY/SECONDARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0351. <Ref. to GD(H4DOTC)-120, DTC P0351 IGNITION COIL A
+PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+BM:DTC P0353 IGNITION COIL C PRIMARY/SECONDARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0351. <Ref. to GD(H4DOTC)-120, DTC P0351 IGNITION COIL A
+PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+BN:DTC P0354 IGNITION COIL D PRIMARY/SECONDARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0351. <Ref. to GD(H4DOTC)-120, DTC P0351 IGNITION COIL A
+PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-120
+
+12FO_US.book
+
+121 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BO:DTC P0410 SECONDARY AIR INJECTION SYSTEM
+1. OUTLINE OF DIAGNOSIS
+Detect NG judging from secondary air delivery pipe pressure, pulse of secondary air delivery pipe pressure
+and secondary air pipe airflow amount.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Pump supply pressure check
+Estimate ambient temperature
+Battery voltage
+Barometric pressure
+Engine
+Amount of intake air
+Secondary air pump
+Combination valve
+Combination valve one side closed
+pulse diagnosis
+Estimate ambient temperature
+Battery voltage
+Barometric pressure
+Engine
+Feasible area for diagnosis
+After fuel cut
+Combination valve both closed pulse
+diagnosis
+Estimate ambient temperature
+Battery voltage
+Barometric pressure
+Engine
+Engine load
+After fuel cut
+Combination valve changeover pressure diagnosis
+Estimate ambient temperature
+Battery voltage
+Barometric pressure
+Engine
+Amount of intake air
+
+Engine speed
+After fuel cut
+Overflow diagnosis
+Estimate ambient temperature
+Battery voltage
+Barometric pressure
+Engine
+
+Enable Conditions
+≥ 4.4 °C
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+In operation
+≥ 2 g/s (0.07 oz/s)
+Operating
+Bank open (Except with both banks
+closed)
+
+≥ 4.4 °C
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+In operation
+Value of Map 10 ≥ 1
+≥ 0 ms
+
+≥ 4.4 °C
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+In operation
+≥ 0.2 g/rev (0.01 oz/rev)
+≥ 1000 ms
+
+≥ 4.4 °C
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+In operation
+> 2 g/s (0.07 oz/s)
+and
+< 25 g/s (0.88 oz/s)
+< 4000 rpm
+≥ 1000 ms
+≥ 4.4 °C
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+In operation
+
+3. GENERAL DRIVING CYCLE
+Perform diagnosis during secondary air pump operation
+
+GD(H4DOTC)-121
+
+12FO_US.book
+
+122 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+4. DIAGNOSTIC METHOD
+Measure secondary air delivery pipe pressure, pulse of secondary air delivery pipe pressure and secondary
+air pipe airflow amount.
+ON
+(1)
+OFF
+
+(2)
+
+ON
+(3)
+OFF
+
+OPEN
+(4)
+CLOSE
+
+OPEN
+(5)
+CLOSE
+(12)
+(11)
+
+(13)
+
+(6)
+
+(10)
+
+(7)
+
+(8)
+
+(9)
+EN-05591
+
+(1)
+
+IG
+
+(6)
+
+Secondary air delivery pipe pressure (psi)
+
+(10)
+
+(2)
+
+Ne
+
+(7)
+
+Diagnosis enable condition
+
+(11)
+
+(3)
+
+(8)
+
+Pump supply pressure check
+(judgment)
+Flow amount check (judgment)
+
+(12)
+
+(4)
+
+Secondary air pump operating
+status
+E-COMB valve (right hand) status
+
+(5)
+
+E-COMB valve (left hand) status
+
+(9)
+
+(13)
+
+Barometric pressure (Pas) measurement before secondary air
+control
+Right bank all closed pressure
+(P0R) measurement
+Both banks all closed pressure
+(P0RL) measurement
+Left bank all closed pressure
+(P0L) measurement
+
+Pump supply pressure check
+Perform the system function diagnosis with how much the pressure rises when the secondary air pump is
+turned from OFF to ON.
+
+GD(H4DOTC)-122
+
+12FO_US.book
+
+123 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Judge as NG if delivery pipe pressure does not rise though it should when the secondary air pump turns OFF
+→ ON.
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Secondary air supply pipe pressure
+(after barometric pressure compensation)
+
+Threshold Value
+< 0.9 kPa (7 mmHg,
+0.3 inHg)
+
+DTC
+P0410
+
+Time Needed for Diagnosis: 2000 ms + 2800 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Secondary air supply pipe pressure
+(after barometric pressure compensation)
+
+Threshold Value
+≥ 0.9 kPa (7 mmHg,
+0.3 inHg)
+
+DTC
+P0410
+
+Time Needed for Diagnosis: 2000 ms + 2800 ms
+Combination valve one side closed pulse diagnosis
+Perform close stuck diagnosis of the LH combination valve using delivery pipe pressure pulse when the RH
+combination valve is closed.
+Calculate the voltage pulse of the pump delivery pipe pressure when the RH combination valve is closed and
+the LH combination valve is open. The calculation of delivery pipe pressure should be large when the LH
+combination valve is open. Judge that the LH combination valve is close stuck if the calculation is small.
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Pulse calculated value when the RH
+combination valve is closed
+
+Threshold Value
+< Value of Map 1
+
+DTC
+P2443
+
+Time Needed for Diagnosis: 4000 ms + 992 ms + 992 ms + 992 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Pulse calculated value when the RH
+combination valve is closed
+
+Threshold Value
+≥ Value of Map 1
+
+DTC
+P2443
+
+Time Needed for Diagnosis: 4000 ms + 992 ms + 992 ms + 992 ms
+Perform close stuck diagnosis of the RH combination valve using delivery pipe pressure pulse when the LH
+combination valve is closed.
+Calculate the voltage pulse of the pump delivery pipe pressure when the LH combination valve is closed and
+the RH combination valve is open. The calculation of delivery pipe pressure should be large when the RH
+combination valve is open. Judge that the RH combination valve is close stuck if the calculation is small.
+
+GD(H4DOTC)-123
+

@@ -1,0 +1,774 @@
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+5. Steering Gearbox
+A: REMOVAL
+1) Set the vehicle on a lift.
+2) Disconnect the ground cable from battery.
+3) Loosen the front wheel nuts.
+4) Lift up the vehicle, and then remove the front
+wheels.
+5) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+6) Remove the front exhaust pipe assembly.
+• Non-turbo model: <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+• Turbo model: <Ref. to EX(H4DOTC)-5, REMOVAL, Front Exhaust Pipe.>
+WARNING:
+Be careful not to burn yourself because the exhaust pipe is hot.
+7) Remove the cotter pin and castle nut securing
+the tie-rod end.
+
+9) Remove the front crossmember support plate,
+jack-up plate and front stabilizer. <Ref. to FS-15,
+REMOVAL, Front Stabilizer.>
+• Large type
+
+(1)
+PS-00445
+
+(1) Front crossmember support plate
+
+• Small type
+
+(A)
+
+(B)
+
+(2)
+(1)
+
+FS-00105
+
+(C)
+
+(1) Crossmember support plate
+(2) Jack-up plate
+
+DS-00042
+
+(A) Cotter pin
+(B) Castle nut
+(C) Tie-rod end
+
+(1)
+
+10) Remove the one pipe joint at the center of the
+gearbox, and connect the vinyl hose to the pipe and
+the joint. Discharge the fluid by turning the steering
+wheel fully clockwise and counterclockwise. Discharge the fluid similarly from other pipes.
+
+8) Using a puller, remove the tie-rod.
+
+(1)
+
+(2)
+DS-00043
+
+PS-00553
+
+(1) Pipe A
+(2) Pipe B
+
+11) Remove the universal joint. <Ref. to PS-14,
+REMOVAL, Universal Joint.>
+
+PS-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+12) Disconnect the feed pipe from the pressure
+hose first, then disconnect the return pipe from the
+return hose.
+
+14) Remove the bolts which secure the gearbox
+bracket, and remove the stiffener and gearbox.
+
+(1)
+
+(4)
+PS-00555
+
+(3)
+
+(1) Stiffener
+
+(2)
+
+B: INSTALLATION
+1) Insert the gearbox into crossmember, being
+careful not to damage gearbox boot.
+2) Install the gearbox and stiffener. Temporarily
+tighten the bolts.
+
+(1)
+
+(1)
+PS-00538
+
+(1)
+(2)
+(3)
+(4)
+
+Feed pipe
+Return pipe
+Pressure hose
+Return hose
+PS-00555
+
+13) Remove the clamp bolts securing the gearbox
+to the crossmember, and remove the clamp.
+
+(1) Stiffener
+
+3) Insert bolts through the clamp to temporarily
+tighten the gearbox to the crossmember bracket.
+
+(1)
+PS-00554
+(1)
+
+(1) Clamp
+
+PS-00554
+
+(1) Clamp
+
+4) Tighten the bolts temporarily holding the gearbox clamp and bracket together to the specified
+torque.
+Tightening torque:
+60 N·m (6.12 kgf-m, 44.3 ft-lb)
+
+PS-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+5) Connect the return pipe to the return hose and
+then connect the feed pipe to the pressure hose.
+Tightening torque:
+15 N·m (1.53 kgf-m, 11.1 ft-lb)
+
+8) After tightening the castle nut to the specified
+tightening torque, tighten it further within 60° until
+the cotter pin hole is aligned with slot in the nut. Fit
+the cotter pin into the nut, and then bend the pin to
+lock.
+(A)
+
+(B)
+
+(C)
+
+(4)
+(3)
+
+DS-00042
+
+(2)
+
+(A) Cotter pin
+(B) Castle nut
+(C) Tie-rod end
+
+(1)
+
+PS-00538
+
+(1)
+(2)
+(3)
+(4)
+
+Feed pipe
+Return pipe
+Pressure hose
+Return hose
+
+6) Install the universal joint. <Ref. to PS-14, INSTALLATION, Universal Joint.>
+7) Connect the tie-rod end and knuckle arm, and
+tighten with castle nut.
+CAUTION:
+When connecting, do not hit the cap at the bottom of tie-rod end with hammer.
+Castle nut tightening torque:
+27 N·m (2.75 kgf-m, 19.9 ft-lb)
+
+9) Install the front stabilizer. <Ref. to FS-15, INSTALLATION, Front Stabilizer.>
+10) Install the front crossmember support plate and
+jack-up plate.
+11) Install the front exhaust pipe assembly.
+• Non-turbo model: <Ref. to EX(H4DO)-8, INSTALLATION, Front Exhaust Pipe.>
+• Turbo model: <Ref. to EX(H4DOTC)-5, INSTALLATION, Front Exhaust Pipe.>
+12) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+13) Install the front wheels.
+14) Tighten the wheel nuts to the specified torque.
+Tightening torque:
+100 N·m (10.2 kgf-m, 73.8 ft-lb)
+15) Lower the vehicle.
+16) Remove the steering wheel. <Ref. to PS-13,
+REMOVAL, Steering Wheel.>
+17) Align the center position of the roll connector.
+<Ref. to AB-31, ADJUSTMENT, Roll Connector.>
+18) Install the steering wheel. <Ref. to PS-13, INSTALLATION, Steering Wheel.>
+19) Connect the battery ground terminal.
+20) Pour fluid into the oil tank, and bleed air. <Ref.
+to PS-51, Power Steering Fluid.>
+21) Check for fluid leaks.
+22) Check the fluid level in oil tank.
+
+PS-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+23) After adjusting toe-in and steering angle, tighten the lock nut on tie-rod end.
+
+4) Remove the small clip from the boot using pliers,
+and then move the boot to tie-rod end side.
+
+Tightening torque:
+85 N·m (8.67 kgf-m, 62.7 ft-lb)
+NOTE:
+When adjusting toe-in, hold the boot as shown to
+prevent it from being rotated or twisted. If it becomes twisted, straighten it.
+
+PS-00053
+
+(1) Clip
+
+5) Using a flat tip screwdriver, remove the band
+from boot.
+NOTE:
+Replace the boot if there is damage, cracks or deterioration.
+
+PS-00051
+
+C: DISASSEMBLY
+1) Disconnect the four pipes from gearbox.
+
+(1)
+
+NOTE:
+Remove the pipes C and D, which are fixed to
+clamp plate, as a unit.
+2) Secure the gearbox removed from vehicle in a
+vise using ST.
+CAUTION:
+Secure the gearbox assembly in a vise using ST
+as shown. Do not secure the gearbox to the
+vise without this ST.
+ST1 926200000 STAND
+ST2 34199AG000 BOSS D
+(1)
+
+PS-00493
+
+(1) Band
+
+6) Using the ST, loosen the lock nut.
+ST 926230000
+SPANNER
+ST
+
+ST1
+ST2
+(1)
+
+PS-00492
+
+PS-00494
+
+(1) Clamp
+
+3) Remove the tie-rod end and lock nut from gearbox.
+
+PS-21
+
+(1) Lock nut
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+7) Tighten the adjusting screw until it can no longer
+be tightened.
+
+11) Align the ST pin with plug hole to install. Rotate
+the ST counterclockwise to remove plug.
+ST 34199AE090 PLUG WRENCH
+
+(1)
+
+PS-00495
+
+(1) Adjusting screw
+
+8) Remove the tie-rod.
+9) Loosen the adjusting screw, and remove the
+spring and sleeve.
+10) Clean any dirt adhered to the input shaft. Remove the dust cover, paying attention not to
+scratch the housing or input shaft and not to allow
+foreign matter to enter gearbox interior.
+CAUTION:
+Roll a vinyl tape around the input shaft spline to
+avoid scratching the dust cover.
+
+PS-00061
+
+(1) Plug
+
+12) Remove the valve assembly paying attention
+not to scratch the seal ring or valve housing inner
+surfaces.
+
+(1)
+
+PS-00497
+
+(1) Dust cover
+
+PS-00062
+
+(1) Valve ASSY
+(2) Seal ring
+
+PS-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+13) Remove the holder.
+14) Attach the ST to the pinion housing side of the
+rack, and push out the rack together with the outer
+side oil seal.
+ST 34199FE000 INSTALLER & REMOVER
+
+15) Insert the ST from the valve side and press the
+back-up ring and oil seal out.
+ST 34199FE010 REMOVER
+
+NOTE:
+Block the pipe connection of steering body to prevent fluid from flowing out.
+
+PS-00065
+
+16) Using ST1 and ST2, repair the crimped portion
+of cylinder.
+ST1 34099FA080 PUNCH
+ST2 34199FE020 BASE
+PS-00064
+
+(1) Rack piston
+(2) Outer side oil seal
+
+PS-00865
+
+(1) Cylinder
+
+PS-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+17) If the cylinder edge is deformed in a convex
+shape, repair using an oil stone.
+
+20) Set the stopper to gearbox, then insert the tip of
+the ST to the gearbox.
+
+PS-00067
+
+18) Remove the oil seal using ST and push out
+from the plug.
+ST 34199AE100 OIL SEAL PLUG REMOVER
+NOTE:
+Do not apply force on the plug edge surface.
+
+PS-00070
+
+(1) Stopper
+(2) Oil seal
+PS-00068
+
+21) By fixing the 2-surface widths, press-in the rod
+while rotating it and catch the oil seal.
+
+(1) Oil seal
+(2) O-ring
+
+19) Set the ST at a size shown in the figure.
+ST 34199AE120 GEARBOX OIL SEAL REMOVER
+
+PS-00069
+
+(1) 70 mm (2.76 in)
+
+PS-00071
+
+(1) Rod
+(2) 2-surface widths
+
+PS-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+22) While fixing the 2-surface widths, pull out the oil
+seal by rotating nut.
+CAUTION:
+Take care not to scratch the gearbox inner surface.
+
+D: ASSEMBLY
+1) Apply a coat of grease to the inside and outside
+of the new oil seal.
+Steering grease:
+VALIANT GREASE M2 (Part No. 003608001)
+2) Verify the direction of the oil seal and installation
+position. Using the ST and a press, press-fit the oil
+seal into the gearbox.
+CAUTION:
+• Make sure to press fit the oil seal in all the
+way.
+• The gap between the gearbox end face and
+the ST is to be approximately 4 mm (0.157 in) after press fitting.
+ST 34199AE130 GEARBOX OIL SEAL INSTALLER
+(1)
+
+ST
+
+(2)
+
+PS-00072
+
+PS-00964
+
+(1) 2-surface widths
+(2) Nut
+
+(1) Oil seal
+(2) 4 mm (0.157 in)
+
+3) Attach the steering body to ST as shown in the
+figure. Apply a coat of grease to needle bearing.
+CAUTION:
+Make sure the needle bearing is free from defects. If it is faulty, replace the steering body
+with a new part.
+ST1 926200000 STAND
+ST2 34199AG000 BOSS D
+(1)
+
+ST1
+ST2
+PS-00492
+
+(1) Clamp
+
+PS-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+4) Using the ST A and ST B, attach the oil seal to
+ST C.
+ST 34199FE040 INSTALLER A, B, C
+• INSTALLER A: 34199FE070
+• INSTALLER B: 34199FE080
+• INSTALLER C: 34199FE090
+
+6) Install the back-up washer from the gear side of
+rack.
+
+NOTE:
+Face the oil seal in the direction as shown in the figure.
+ST C
+
+ST B
+ST A
+
+PS-00077
+
+(1) Oil seal
+(2) Back-up washer
+(3) Rack
+(A)
+PS-01000
+
+(A) Oil seal
+
+5) Insert the ST C with oil seal assembled from the
+gear side of rack. Remove the oil seal from ST C
+near piston, and then remove the ST C from rack.
+
+7) Apply a coat of grease to the grooves in rack,
+sliding surface of sleeve and sealing surface of piston. Then insert the rack into steering body from
+cylinder side.
+8) Temporarily tighten the holder to gearbox cylinder.
+9) Put a mark on a location of 9 mm (0.35 in) from
+the ST end surface as shown in the figure.
+ST 34199FE000 INSTALLER & REMOVER
+
+(C)
+(2)
+(1)
+
+(B)
+ST C
+(A)
+PS-01001
+PS-00851
+
+(A) Oil seal
+(B) Rack
+(C) Piston
+
+(1) 9 mm (0.35 in)
+(2) Place a mark
+
+10) Set the ST to the end of rack.
+ST 34199FE000 INSTALLER & REMOVER
+
+PS-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+11) Using a press, press-fit until the mark on the ST
+is aligned with the end surface of the holder.
+
+16) Using the ST, crimp one location less than 3
+mm (0.12 in) from the holder.
+CAUTION:
+Be careful not to deform the holder.
+ST1 34099FA060 PUNCH HOLDER
+ST2 34199FE020 BASE
+
+ST
+
+ST1
+
+(1)
+(2)
+
+(A)
+PS-00522
+
+(1) Mark
+(2) Holder
+
+12) Remove the ST and holder.
+13) Insert the outer side oil seal into the rack using
+the same procedure as steps 4) and 5).
+ST 34199FE040 INSTALLER A, B, C
+• INSTALLER A: 34199FE070
+• INSTALLER B: 34199FE080
+• INSTALLER C: 34199FE090
+14) Make the ST2 pass through the rack, and then
+press in the rack and ST2 using a press.
+Press in the outer side oil seal until the ST1 and
+ST2 comes into contact with each other and the
+rack end surface is aligned to the end surface of the
+ST2.
+ST1 34199FE050 GUIDE
+ST2 34199FE060 INSTALLER
+
+(B)
+
+ST1
+
+ST2
+PS-00859
+
+(A) Holder
+(B) 3 mm (0.12 in)
+
+17) Roll a vinyl tape on the serration portion of
+valve assembly, and then apply grease on the tape
+surface.
+
+ST2
+(1)
+ST1
+(2)
+(3)
+PS-00431
+
+(1) Outer side oil seal
+(2) Rack piston
+(3) Inner side oil seal
+
+PS-00085
+
+15) Install a new holder to the cylinder side of steering body.
+Tightening torque:
+75 N·m (7.65 kgf-m, 55.3 ft-lb)
+
+PS-27
+
+(1) Vinyl tape
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering Gearbox
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+18) Apply a coat of grease on the gear teeth of the
+valve assembly, and then attach the valve assembly taking care not to scratch oil seal and seal ring.
+
+21) Attach the plug using ST.
+ST 34199AE090 PLUG WRENCH
+Tightening torque:
+64 N·m (6.53 kgf-m, 47.2 ft-lb)
+
+PS-00086
+PS-00088
+
+(1) Seal ring
+(2) Oil seal
+
+(1) Plug
+
+19) Replace the O-rings of plug circumference with
+new O-rings.
+20) Apply grease on the oil seal circumference, and
+then press it into the plug using ST and a press.
+
+22) Install the dust cover, and remove the vinyl
+tape.
+
+CAUTION:
+• Install the oil seal paying attention to correct
+direction.
+• Make sure to press fit the oil seal in all the
+way.
+• The gap between the plug and the ST is to be
+approximately 1 mm (0.039 in) after press fitting.
+ST 34199AE110 OIL SEAL PLUG INSTALLER
+
+(1)
+
+PS-00497
+
+(1) Dust cover
+
+23) Temporarily tighten the tie-rod to the rack end,
+and then operate the rack from lock to lock for two
+or three times to make it fit in.
+CAUTION:
+If operating the rack from lock to lock without
+installing tie-rods, it may damage the oil seal.
+Always install the tie-rods LH and RH.
+PS-00858
+
+(1) Plug
+(2) 1 mm (0.039 in)
+(3) Oil seal
+
+PS-28
+

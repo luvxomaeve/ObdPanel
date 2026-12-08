@@ -1,0 +1,661 @@
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reverse Check Sleeve
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+13.Reverse Check Sleeve
+
+2) Install the ball, reverse accent spring, gasket
+and plug to the transfer case.
+
+A: REMOVAL
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+3) Remove the shifter arm.
+4) Remove the plug, gasket, reverse accent spring,
+and ball.
+
+NOTE:
+Use a new gasket.
+Tightening torque:
+9.75 N·m (1.0 kgf-m, 7.2 ft-lb)
+
+MT-00149
+
+MT-00149
+
+5) Remove the reverse check sleeve assembly.
+
+3) Attach the shifter arm to the transfer case assembly.
+4) Install the transfer case together with the extension case assembly. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+5) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+C: DISASSEMBLY
+1) Cover the reverse check sleeve with cloth, and
+remove the snap ring by using screwdriver.
+NOTE:
+If the snap ring is deformed or the spring repulsive
+force is not enough, replace with a new snap ring.
+(A)
+
+MT-00150
+
+B: INSTALLATION
+1) Install the reverse check sleeve assembly.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+MT-00153
+
+(A) Snap ring
+
+MT-00150
+
+5MT-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reverse Check Sleeve
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+2) Remove the reverse check plate, reverse check
+spring, reverse check cam, return spring (5th-Reverse), reverse accent shaft, return spring cap, and
+return spring (1st-2nd).
+(A)
+
+(E)
+(D)
+
+1) Install the return spring (1st-2nd), return spring
+cap, reverse accent shaft, reverse check cam, return spring (5th-Rev) and reverse check spring to
+the reverse check sleeve.
+NOTE:
+Be sure to position the bent section of reverse
+check spring to fit in the groove of the check cam.
+
+(C)
+(B)
+
+D: ASSEMBLY
+
+(G)
+(A)
+(F)
+
+(C)
+(B)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+
+(E)
+(D)
+
+MT-00154
+
+(G)
+(F)
+
+Reverse check plate
+Reverse check spring
+Return spring (5th-Reverse)
+Reverse check cam
+Reverse accent shaft
+Return spring cap
+Return spring (1st-2nd)
+
+MT-00154
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+
+3) Remove the O-ring.
+NOTE:
+• Do not reuse the O-ring.
+• Be careful not to damage the adjusting select
+shim between reverse check sleeve assembly and
+case.
+
+Reverse check plate
+Reverse check spring
+Return spring (5th-Rev)
+Reverse check cam
+Reverse accent shaft
+Return spring cap
+Return spring (1st-2nd)
+
+2) Hook the curved section of the reverse check
+spring over the reverse check plate.
+3) Rotate the cam so that the protrusion of the reverse check cam comes to the opening of the plate.
+4) With cam held in that position, install the reverse
+check plate onto the reverse check sleeve and hold
+in place with the snap ring.
+5) Insert the O-ring into the sleeve groove.
+NOTE:
+Use new O-rings.
+
+5MT-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reverse Check Sleeve
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+E: INSPECTION
+• Make sure the cutout of the reverse accent shaft
+is aligned with the opening in the reverse check
+sleeve.
+• Turn the cam by hand to check for smooth rotation.
+• Move the cam and shaft all the way toward the
+plate, and make sure it releases. If the cam does
+not return properly, replace the reverse check
+spring. If the shaft does not return, check for
+scratches on the inner surface of sleeve. If the
+sleeve is in good order, replace the spring.
+
+NOTE:
+• When the shim is removed, the neutral position
+will move closer to reverse; when the shim is added, the neutral position will move closer to 1st gear.
+• If it is not possible to adjust the clearance with
+only shims, replace the reverse accent shaft and
+re-adjust.
+Adjusting select shim
+Part No.
+Thickness mm (in)
+32190AA000
+0.15 (0.0059)
+32190AA010
+0.30 (0.0118)
+
+(D)
+
+Part No.
+
+(C)
+
+32188AA130
+32188AA140
+32188AA150
+
+Reverse accent shaft
+Mark
+Remarks
+Neutral position is closer to
+S
+1st gear.
+T
+Standard
+Neutral position is closer to
+U
+reverse gear.
+
+(A)
+
+2. REVERSE CHECK PLATE ADJUSTMENT
+
+(B)
+MT-00156
+
+(A)
+(B)
+(C)
+(D)
+
+Snap ring
+Reverse check plate
+Reverse check spring
+Reverse check cam
+
+• Select a suitable reverse accent shaft and reverse check plate. <Ref. to 5MT-50, ADJUSTMENT, Reverse Check Sleeve.>
+
+1) Shift the shifter arm to “5th” and then to reverse
+to see if the reverse check mechanism operates
+properly.
+2) Also check to see if the arm returns to neutral
+when released from the reverse position. If the arm
+does not return properly, replace the reverse check
+plate.
+
+F: ADJUSTMENT
+
+Part No.
+
+1. NEUTRAL POSITION ADJUSTMENT
+1) Shift the gear into 3rd gear position.
+2) Because of the return spring, until the arm contacts the stopper the shifter arm will feel lighter
+moving towards 1st/2nd gear and heavier towards
+the reverse gear.
+3) Make adjustment so that the heavy stroke (reverse side) is a little heavier than the lighter stroke
+(1st/2nd side).
+4) To adjust, remove the bolts holding the reverse
+check sleeve assembly to the case, and move the
+sleeve assembly outward, then place an adjusting
+select shim between the sleeve assembly and the
+case to adjust the clearance.
+
+Reverse check plate
+(A):
+Angleθ
+No.
+
+32189AA001
+
+0
+
+28°
+
+32189AA011
+
+1
+
+31°
+
+32189AA021
+
+2
+
+34°
+
+32189AA031
+
+3
+
+37°
+
+32189AA041
+
+4
+
+40°
+
+Remarks
+
+Arm stops closer to
+5th gear.
+Arm stops closer to
+5th gear.
+Arm stops in the center.
+Arm stops closer to
+reverse gear.
+Arm stops closer to
+reverse gear.
+
+CAUTION:
+Be careful not to damage the O-ring when placing shims.
+
+(A)
+
+5MT-50
+
+MT-00157
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Case
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+14.Transmission Case
+
+7) Remove the drive pinion shaft assembly from
+the left side of the transmission case.
+
+A: REMOVAL
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the clutch release lever. <Ref. to CL13, REMOVAL, Release Bearing and Lever.>
+3) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+4) Remove the bearing mounting bolt.
+
+NOTE:
+Use a hammer handle, etc. to remove if too tight.
+(A)
+(B)
+
+MT-00161
+
+(A) Main shaft ASSY for single-range
+(B) Drive pinion shaft ASSY
+
+8) Remove the main shaft assembly for singlerange.
+9) Remove the front differential assembly.
+MT-01514
+
+5) Remove the main shaft rear plate.
+(A)
+
+MT-00162
+
+10) Remove the differential side retainers and
+bearing outer races on the left and right side. <Ref.
+to 5MT-70, REMOVAL, Front Differential Assembly.>
+
+MT-01515
+
+(A) Main shaft rear plate
+
+6) Remove the coupling bolts and nuts, and separate the transmission case into the right and left
+cases.
+
+NOTE:
+Do not confuse the right and left roller bearing outer
+races.
+11) Remove the reverse idler gear. <Ref. to 5MT80, REMOVAL, Shifter Fork and Rod.>
+12) Remove the shifter fork and rod. <Ref. to 5MT80, REMOVAL, Shifter Fork and Rod.>
+
+B: INSTALLATION
+
+MT-00160
+
+1) Wipe off grease, oil and dust on the mating surfaces of transmission cases with cleaning solvent.
+2) Install the shifter fork and rod. <Ref. to 5MT-81,
+INSTALLATION, Shifter Fork and Rod.>
+3) Select the drive pinion shim. <Ref. to 5MT-60,
+INSTALLATION, Drive Pinion Shaft Assembly.>
+4) Install the differential side retainer, from which
+the bearing outer race and O-ring have already
+been removed, to the transmission case LH side.
+5) Install the front differential assembly.
+
+5MT-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Case
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+6) Install the main shaft assembly for single-range.
+NOTE:
+Align to install the knock pin hole of needle bearing
+to the transmission case knock pin.
+7) Install the selected drive pinion shims and drive
+pinion shaft assembly.
+
+10) Perform backlash adjustment of the hypoid
+gear and preload adjustment of the roller bearing.
+(1) Attach the ST on drive pinion assembly.
+ST 498427100
+STOPPER
+
+NOTE:
+Align to install the roller bearing knock pin hole to
+the transmission case knock pin.
+8) Tighten the left and right side of the transmission
+case with the17 mounting bolts.
+NOTE:
+• Insert bolts (11) and (16) from the LH side of the
+transmission case.
+• Match the cases together so that the drive pinion
+shims are not caught between the cases.
+Tightening torque:
+8 mm bolt
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+10 mm bolt
+39 N·m (4.0 kgf-m, 28.8 ft-lb)
+(16)
+(9)
+
+(5)
+
+(17)
+
+(7)
+
+(11)
+(13)
+(1)
+
+(3)
+
+(2)
+(15)
+(4)
+
+(14)
+(10) (6)
+
+(8)
+
+(12)
+
+ST
+MT-01516
+
+(2) Place the transmission case with the LH
+side facing downward, and put ST1 on the bearing outer race.
+(3) Screw the side retainer from the bottom into
+left case using ST2. Fit the ST3 on transmission
+main shaft. Shift the gear into 4th or 5th, and
+turn the shaft several times. Screw in the retainer while rotating the ST3 until a slight resistance
+is felt on ST2.
+This is the contact point of the hypoid gear and
+the drive pinion shaft. Repeat the above sequence several times to ensure the contact
+point.
+ST1 399780104 WEIGHT
+ST2 18630AA010 WRENCH COMPL RETAINER
+ST3 499927100 HANDLE
+
+MT-00172
+
+ST1
+
+9) Tighten the roller bearing mounting bolts.
+
+ST2
+
+ST3
+
+Tightening torque:
+30 N·m (3.1 kgf-m, 22.1 ft-lb)
+
+MT-02407
+
+MT-01514
+
+5MT-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Case
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+(4) Remove the WEIGHT, and screw in the side
+retainer without the O-ring into the RH side of
+the transmission case, and stop at the point
+where a slight resistance is felt.
+NOTE:
+In this condition, the backlash between hypoid gear
+and drive pinion shaft is zero.
+ST 18630AA010 WRENCH COMPL RETAINER
+
+14) Apply liquid gasket, then join the right side and
+left side of the case together.
+Liquid gasket:
+THREE BOND 1215 (Part No. 004403007) or
+equivalent
+
+ST
+
+MT-02616
+
+15) With brackets and clips as shown in the figure,
+tighten the seventeen bolts.
+MT-00176
+
+(5) Loosen the side retainer on the LH side of
+the transmission case by 3 notches, and turn
+the side retainer on the RH side of the transmission case by the same notches in order to apply
+backlash.
+(6) Screw in the side retainer of the RH side of
+the transmission case additionally by 1 notch in
+order to apply preload on taper roller bearing.
+(7) Tighten temporarily both the upper and lower lock plates, and put marks on both the side
+retainer and lock plate for later readjustment.
+NOTE:
+If it is hard to install the lock plates, reverse the
+sides and install them.
+(8) Turn the transmission main shaft several
+times while tapping around the retainer lightly
+with plastic hammer.
+11) Inspect and adjust backlash and tooth contact
+of the hypoid gear. <Ref. to 5MT-74, INSPECTION,
+Front Differential Assembly.>
+12) Separate the transmission case into left and
+right parts. <Ref. to 5MT-51, REMOVAL, Transmission Case.>
+13) Check each shifter fork. <Ref. to 5MT-82, INSPECTION, Shifter Fork and Rod.>
+
+NOTE:
+• Insert bolts (11) and (16) from the LH side of the
+transmission case.
+• Match the cases together so that the drive pinion
+shims are not caught between the cases.
+Tightening torque:
+8 mm bolt
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+10 mm bolt
+39 N·m (4.0 kgf-m, 28.8 ft-lb)
+(16)
+(9)
+
+(5)
+
+(17)
+
+(7)
+
+(11)
+(13)
+(1)
+
+(3)
+
+(2)
+(15)
+(4)
+
+(14)
+(10) (6)
+
+(8)
+
+(12)
+
+MT-00172
+
+16) Tighten the bearing mounting bolts.
+Tightening torque:
+30 N·m (3.1 kgf-m, 22.1 ft-lb)
+
+MT-01514
+
+5MT-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Case
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+17) Remove the lock plate. Then loosen the retainer until the O-ring groove appears. Fit the O-ring
+into the groove and tighten the retainer into the position where it was not loosened.
+NOTE:
+• When loosening the retainer, record the number
+of the turns made.
+• Perform this for both left and right side retainers.
+• Use new O-rings.
+18) Install the lock plate.
+Tightening torque:
+T: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+T
+MT-00177
+
+19) Select a main shaft rear plate. <Ref. to 5MT-59,
+ADJUSTMENT, Main Shaft Assembly for SingleRange.>
+20) Install the clutch release lever and bearing.
+<Ref. to CL-13, INSTALLATION, Release Bearing
+and Lever.>
+21) Install the transfer case together with the extension case assembly. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+22) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+C: INSPECTION
+Check the transmission case for cracks, damage,
+or oil leaks.
+
+5MT-54
+

@@ -1,0 +1,285 @@
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant
+COOLING
+
+3. Engine Coolant
+A: REPLACEMENT
+1. DRAINING OF ENGINE COOLANT
+1) Lift up the vehicle.
+2) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+3) Remove the drain plug to drain engine coolant
+into container.
+
+NOTE:
+• When pouring the engine coolant, the radiator
+side cap must not be removed.
+• The SUBARU Super Coolant contains antifreeze and anti-rust agents, and is especially made
+for Subaru engines with an aluminum cylinder
+block. Be sure to use SUBARU Super Coolant,
+since other coolant may cause corrosion.
+3) Fill engine coolant into the reservoir tank up to
+“FULL” level.
+
+NOTE:
+Remove the coolant filler tank cap so that engine
+coolant will drain faster.
+FULL
+LOW
+
+CO-02488
+
+CO-02365
+
+4) Install the drain plug.
+5) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+
+2. FILLING OF ENGINE COOLANT
+1) Pour cooling system conditioner through the filler neck of coolant filler tank.
+Cooling system protective agent:
+Refer to “SPECIFICATION” for cooling system protective agent. <Ref. to CO(H4DOTC)2, SPECIFICATION, General Description.>
+2) Fill the engine coolant into coolant filler tank up
+to the filler neck position.
+Recommended engine coolant:
+Refer to “SPECIFICATION” for recommended
+engine coolant. <Ref. to CO(H4DOTC)-2,
+SPECIFICATION, General Description.>
+Engine coolant level:
+Refer to “SPECIFICATION” for engine coolant level. <Ref. to CO(H4DOTC)-2, SPECIFICATION, General Description.>
+Engine coolant concentration:
+Refer to “ADJUSTMENT” for the recommended engine coolant concentration. <Ref. to
+CO(H4DOTC)-15, ADJUSTMENT, Engine
+Coolant.>
+CAUTION:
+Do not confuse the cap of coolant filler tank and
+cap of radiator.
+
+4) Close the coolant filler tank cap, and start the engine. Race 5 to 6 times at 3,000 rpm or less, then
+stop the engine. (Complete this operation within 40
+seconds.)
+5) Wait for one minute after the engine stops, then
+open the coolant filler tank cap. If the engine coolant level drops, add engine coolant into coolant filler tank up to the filler neck position.
+6) Perform the procedures 4) and 5) again.
+7) Install the coolant filler tank cap and reservoir
+tank cap properly.
+8) Start the engine and operate the heater at maximum hot position and the blower speed setting to
+“LO”.
+9) Run the engine at 2,000 rpm or less until radiator
+fan starts and stops.
+NOTE:
+Be careful with the engine coolant temperature to
+prevent overheating.
+10) Stop the engine and wait until the engine coolant temperature lowers to 30°C (86°F) or less.
+11) Open the coolant filler tank cap. If the engine
+coolant level drops, add engine coolant into the
+coolant filler tank up to the filler neck position and
+the reservoir tank to “FULL” level.
+12) Install the coolant filler tank cap and reservoir
+tank cap properly.
+13) Set the heater setting to maximum hot position
+and the blower speed setting to “LO” and start the
+engine. Perform racing at 3,000 rpm or less. If the
+flowing sound is heard from the heater core, repeat
+the procedures from step 9).
+
+CO(H4DOTC)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant
+COOLING
+
+B: ADJUSTMENT
+1. PROCEDURE TO ADJUST THE CONCENTRATION OF THE SUBARU SUPER COOLANT
+CAUTION:
+SUBARU Super Coolant concentration must be used from 50 to 60% to assure the best performance
+of the anti-freeze and anti-rust agents.
+To adjust the concentration of SUBARU Super Coolant according to temperature, find the proper SUBARU
+Super Coolant concentration from the table and adjust SUBARU Super Coolant (concentrated type) to the
+concentration with water for dilution.
+Relationship of SUBARU Super Coolant concentration and freezing temperature
+Concentration of SUBARU Super Coolant
+50%
+55%
+Freezing temperature
+–36°C (–33°F)
+–41°C (–42°F)
+
+60%
+–50°C (–58°F)
+
+Recommended Engine Coolant and Water for Dilution:
+Refer to “SPECIFICATION” for the recommended engine coolant and water for dilution. <Ref. to
+CO(H4DOTC)-2, SPECIFICATION, General Description.>
+
+CO(H4DOTC)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Water Pump
+COOLING
+
+4. Water Pump
+
+14) Remove the water pump.
+
+A: REMOVAL
+1) Remove the collector cover.
+2) Remove the radiator. <Ref. to CO(H4DOTC)-20,
+REMOVAL, Radiator.>
+3) Remove the V-belts. <Ref. to ME(H4DOTC)-39,
+REMOVAL, V-belt.>
+4) Remove the crank pulley. <Ref. to
+ME(H4DOTC)-47, REMOVAL, Crank Pulley.>
+5) Remove the timing belt cover. <Ref. to
+ME(H4DOTC)-49, REMOVAL, Timing Belt Cover.>
+6) Remove the timing belt. <Ref. to ME(H4DOTC)50, REMOVAL, Timing Belt.>
+7) Remove the automatic belt tension adjuster (A).
+8) Remove the belt idler (B).
+9) Remove the belt idler No. 2 (C).
+
+(A)
+
+CO-00021
+
+B: INSTALLATION
+1) Install the water pump onto cylinder block LH.
+NOTE:
+• Use a new gasket.
+• When installing the water pump, tighten the bolts
+in two stages in alphabetical sequence as shown in
+figure.
+Tightening torque:
+First:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+Second:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+(B)
+
+(C)
+(B)
+CO-02726
+
+(C)
+(A)
+
+10) Remove the cam sprocket LH. <Ref. to
+ME(H4DOTC)-58, REMOVAL, Cam Sprocket.>
+11) Remove the belt cover No. 2 LH.
+
+(D)
+(F)
+(E)
+
+ME-04743
+
+2) Install the hose to water pump.
+3) Install the tensioner bracket.
+Tightening torque:
+24.5 N·m (2.5 kgf-m, 18.1 ft-lb)
+CO-02908
+
+12) Remove the tensioner bracket.
+
+ME-04984
+
+ME-04984
+
+13) Disconnect the hose from water pump.
+
+CO(H4DOTC)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Water Pump
+COOLING
+
+4) Install the belt cover No. 2 LH.
+
+C: INSPECTION
+
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+1) Check the water pump bearing for smooth rotation.
+2) Check the water pump pulley for abnormalities.
+3) Make sure the impeller is not abnormally deformed or damaged.
+4) Inspect the clearance between impeller and
+pump case.
+Clearance between impeller and pump case:
+Standard
+0.5 — 1.5 mm (0.020 — 0.059 in)
+CO-02908
+
+5) Install the cam sprocket LH. <Ref. to
+ME(H4DOTC)-58, INSTALLATION, Cam Sprocket.>
+6) Install the belt idler No. 2 (C).
+Tightening torque:
+39 N·m (4.0 kgf-m, 28.8 ft-lb)
+7) Install the belt idler (B).
+CO-00293
+
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+8) Install the automatic belt tension adjuster (A)
+with the tension rod held by a pin. <Ref. to
+ME(H4DOTC)-51, AUTOMATIC BELT TENSION
+ADJUSTER ASSEMBLY AND BELT IDLER, INSTALLATION, Timing Belt.>
+
+5) After water pump installation, check pulley shaft
+for engine coolant leaks or noise. If leaks or noise
+are noted, replace the water pump assembly.
+
+(A)
+(B)
+
+(C)
+CO-02726
+
+9) Install the timing belt. <Ref. to ME(H4DOTC)-53,
+TIMING BELT, INSTALLATION, Timing Belt.>
+10) Install the timing belt cover. <Ref. to
+ME(H4DOTC)-49, INSTALLATION, Timing Belt
+Cover.>
+11) Install the crank pulley. <Ref. to ME(H4DOTC)47, INSTALLATION, Crank Pulley.>
+12) Install the V-belts. <Ref. to ME(H4DOTC)-39,
+INSTALLATION, V-belt.>
+13) Install the radiator. <Ref. to CO(H4DOTC)-21,
+INSTALLATION, Radiator.>
+14) Install the collector cover.
+
+CO(H4DOTC)-17
+

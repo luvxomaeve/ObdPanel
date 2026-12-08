@@ -1,0 +1,441 @@
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Control Solenoid
+FUEL INJECTION (FUEL SYSTEMS)
+
+9. Oil Control Solenoid
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the air intake duct (rear). (RH side only) <Ref. to IN(H4DO)-14, REMOVAL, Air Intake Duct.>
+3) Remove the reservoir tank. (LH side only) <Ref. to CO(H4DO)-40, REMOVAL, Reservoir Tank.>
+4) Disconnect the connector (A) from the intake oil control solenoid, and remove the intake oil control solenoid from the chain cover.
+• RH side
+
+(A)
+
+FU-05996
+
+FU(H4DO)-63
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Control Solenoid
+FUEL INJECTION (FUEL SYSTEMS)
+
+• LH side
+
+(A)
+
+FU-05997
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use new O-rings.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+C: INSPECTION
+1) Check that the intake oil control solenoid has no deformation, cracks or other damages.
+2) Measure the resistance between the intake oil control solenoid terminals.
+
+2 1
+
+FU-05950
+
+Terminal No.
+1 and 2
+
+Standard
+7.25±0.4 Ω (when 20°C (68°F))
+
+FU(H4DO)-64
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Knock Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+10.Knock Sensor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the clip (A) from the air intake boot.
+3) Loosen the clamp (B) connecting the air intake boot and air cleaner case (rear).
+4) Loosen the clamp (C) which connects the air intake boot and throttle body.
+
+(C)
+(A)
+
+(B)
+
+IN-02979
+
+FU(H4DO)-65
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Knock Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Remove the air intake boot from the throttle body, and move it to the left side wheel apron.
+
+FU-06482
+
+6) Disconnect the connector (A) from the knock sensor, and remove the knock sensor from the cylinder
+block.
+
+(A)
+FU-06108
+
+FU(H4DO)-66
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Knock Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+1) Install the knock sensor to the cylinder block.
+NOTE:
+The knock sensor should be installed so that the center of the connector is positioned at a 76.5 — 91.5° angle
+relative to the front of engine.
+Tightening torque:
+24 N·m (2.4 kgf-m, 17.7 ft-lb)
+
+(A)
+
+15
+
+1 .5
+
+FU-06109
+
+(A)
+
+Front of engine
+
+2) Connect the connector to the knock sensor.
+
+FU-06179
+
+3) Install the air intake boot. <Ref. to IN(H4DO)-13, INSTALLATION, Air Intake Boot.>
+
+FU(H4DO)-67
+
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Knock Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) Connect the battery ground terminal.
+
+SC-02510
+
+C: INSPECTION
+1) Check that the knock sensor has no deformation, cracks or other damages.
+2) Measure the resistance between knock sensor terminals.
+
+2 1
+
+EC-02799
+
+Terminal No.
+1 and 2
+
+Standard
+560±28 kΩ
+
+FU(H4DO)-68
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Throttle Position Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+11.Throttle Position Sensor
+A: SPECIFICATION
+Throttle body is a non-disassembled part, so do not remove the throttle position sensor from throttle body.
+Refer to “Throttle Body” for removal and installation procedure. <Ref. to FU(H4DO)-17, REMOVAL, Throttle
+Body.> <Ref. to FU(H4DO)-19, INSTALLATION, Throttle Body.>
+
+FU(H4DO)-69
+
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Mass Air Flow and Intake Air Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+12.Mass Air Flow and Intake Air Temperature Sensor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Disconnect the connector (A) from the mass air flow and intake air temperature sensor, and remove the
+mass air flow and intake air temperature sensor.
+
+(A)
+
+FU-06001
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+1 N·m (0.1 kgf-m, 0.7 ft-lb)
+
+FU(H4DO)-70
+
+12FO_US.book
+
+71 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Mass Air Flow and Intake Air Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1. CHECK THE MASS AIR FLOW SENSOR UNIT
+1) Connect the battery positive terminal to terminal No. 3 and the battery ground terminal to terminal No. 4,
+the circuit tester positive terminal to terminal No. 5 and the circuit tester ground terminal to terminal No. 4.
+
+5 4 3 2 1
+
+V
+FU-05955
+
+2) Check the voltage changes when air is blown to the mass air flow sensor unit in arrow direction.
+
+FU-05956
+
+FU(H4DO)-71
+
+12FO_US.book
+
+72 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Mass Air Flow and Intake Air Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+2. CHECK THE INTAKE AIR TEMPERATURE SENSOR UNIT
+Measure the resistance between intake air temperature sensor terminals.
+
+5 4 3 2 1
+
+FU-05957
+
+Temperature
+–20°C (–4°F)
+20°C (68°F)
+60°C (140°F)
+
+Terminal No.
+1 and 2
+
+Standard
+16.0±2.4 kΩ
+2.45±0.24 kΩ
+0.58±0.087 kΩ
+
+3. OTHER INSPECTIONS
+1) Check that the mass air flow and intake air temperature sensor has no deformation, cracks or other damages.
+2) Check that the mass air flow and intake air temperature sensor has no dirt.
+
+FU(H4DO)-72
+
+12FO_US.book
+
+73 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manifold Absolute Pressure Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+13.Manifold Absolute Pressure Sensor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Disconnect the connector (A) from the manifold absolute pressure sensor, and remove the manifold absolute pressure sensor from intake manifold.
+
+(A)
+
+FU-06002
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use new O-rings.
+Tightening torque:
+3.4 N·m (0.3 kgf-m, 2.5 ft-lb)
+
+FU(H4DO)-73
+
+12FO_US.book
+
+74 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manifold Absolute Pressure Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1) Check that the manifold absolute pressure sensor has no deformation, cracks or other damages.
+2) Connect dry-cell battery positive terminal to terminal No. 3 and dry-cell battery ground terminal to terminal
+No. 1, circuit tester positive terminal to terminal No. 2 and the circuit tester negative terminal to terminal No. 1.
+NOTE:
+• Use new dry-cell batteries.
+• Using circuit tester, check the voltage of a single dry-cell battery is 1.6 V or more. And also check the voltage of three batteries in series is between 4.8 V and 5.2 V.
+
+3 2 1
+
+1.5V
+
+1.5V
+
+1.5V
+
+V
+
+4.8 5.2V
+
+FU-05958
+
+3) Check the voltage at a normal atmospheric pressure.
+NOTE:
+The atmospheric pressure at higher altitude is lower than normal. Therefore, the voltage is lower than the
+standard value.
+Terminal No.
+2 (+) and 1 (–)
+
+Standard
+Approx. 4.2 V (when 25°C (77°F))
+
+4) Connect the Mighty Vac to the pressure port (A) of manifold absolute pressure sensor.
+
+(A)
+FU-05947
+
+FU(H4DO)-74
+
+12FO_US.book
+
+75 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Manifold Absolute Pressure Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Check the voltage when generating vacuum and positive pressure using Mighty Vac.
+CAUTION:
+Do not apply vacuum of less than –88 kPa (–0.9 kgf/cm2, –12.8 psi). Doing so may damage the manifold absolute pressure sensor.
+NOTE:
+When vacuum occurs at the pressure port of manifold absolute pressure sensor, the voltage will drop from
+the value as in step 3). When positive pressure occurs, on the other hand, the voltage will rise.
+Pressure
+–88 kPa (–0.9 kgf/cm2, –12.8 psi)
+
+Terminal No.
+2 (+) and 1 (–)
+
+FU(H4DO)-75
+
+Standard
+Approx. 1 V (when 25°C (77°F))
+

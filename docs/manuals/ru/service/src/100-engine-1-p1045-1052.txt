@@ -1,0 +1,978 @@
+12FO_US.book
+
+173 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BF:DTC P0328 KNOCK SENSOR 1 CIRCUIT HIGH (BANK 1 OR SINGLE SENSOR)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-114, DTC P0328 KNOCK SENSOR 1 CIRCUIT HIGH
+(BANK 1 OR SINGLE SENSOR), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Poor driving performance
+• Knocking occurs.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+2
+
+1
+
+KNOCK SENSOR
+
+E14
+
+4
+
+6
+
+E2
+
+D8
+
+D2
+
+A29
+
+B21
+
+A: B134
+ECM
+
+E
+
+D: B137
+
+B21
+A: B134
+E14
+1 2
+
+D: B137
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08828
+
+EN(H4DO)(diag)-173
+
+12FO_US.book
+
+174 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 500
+KNOCK SENSOR CONNECTOR.
+kΩ?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM connectors.
+Connector & terminal
+(B137) No. 2 — (B134) No. 29:
+CHECK KNOCK SENSOR.
+Is the resistance less than 500
+1) Disconnect the connector from the knock
+kΩ?
+sensor.
+2) Measure the resistance between knock
+sensor terminals.
+Terminals
+No. 1 — No. 2:
+
+CHECK INPUT SIGNAL OF ECM.
+1) Connect the connector to ECM.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 2 (+) — Chassis ground (–):
+
+Is the voltage 2 V or more?
+
+EN(H4DO)(diag)-174
+
+Yes
+Go to step 2.
+
+No
+Go to step 3.
+
+Replace the knock Repair the short
+sensor. <Ref. to
+circuit to ground in
+FU(H4DO)-65,
+harness between
+Knock Sensor.>
+ECM and knock
+sensor connector.
+NOTE:
+The harness between both connectors
+are
+shielded. Remove
+the shield and repair the short circuit of harness.
+Even if DTC is
+Repair the poor
+detected, the cir- contact of ECM
+cuit has returned to connector.
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+
+12FO_US.book
+
+175 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BG:DTC P0335 CRANKSHAFT POSITION SENSOR “A” CIRCUIT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-116, DTC P0335 CRANKSHAFT POSITION SENSOR
+“A” CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Failure of engine to start
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+1
+2
+
+CRANKSHAFT
+POSITION
+SENSOR
+
+E10
+
+3
+14
+
+E2
+
+17
+25
+31
+
+B21
+
+B137
+
+ECM
+
+E
+
+B21
+B137
+E10
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08829
+
+EN(H4DO)(diag)-175
+
+12FO_US.book
+
+176 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+CHECK INSTALLATION CONDITION OF
+CRANKSHAFT POSITION SENSOR.
+
+Check
+Is the crankshaft position sensor installation bolt tightened
+securely?
+
+Yes
+Go to step 2.
+
+CHECK CRANKSHAFT POSITION SENSOR. Is the resistance between 1 and Go to step 3.
+1) Turn the ignition switch to OFF.
+4 kΩ?
+2) Remove the crankshaft position sensor.
+3) Measure the resistance between terminals
+of crankshaft position sensor.
+Terminals
+No. 1 — No. 2:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Repair the poor
+CRANKSHAFT POSITION SENSOR CONcontact of ECM
+NECTOR.
+and crankshaft
+1) Disconnect the connector from ECM.
+position sensor
+2) Measure the resistance of harness between
+connector.
+ECM and crankshaft position sensor connector.
+Connector & terminal
+(B137) No. 17 — (E10) No. 1:
+(B137) No. 25 — (E10) No. 2:
+
+EN(H4DO)(diag)-176
+
+No
+Tighten the crankshaft position sensor installation bolt
+securely. <Ref. to
+FU(H4DO)-54,
+INSTALLATION,
+Crankshaft Position Sensor.>
+Replace the crankshaft position sensor. <Ref. to
+FU(H4DO)-52,
+Crankshaft Position Sensor.>
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and crankshaft position sensor connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+177 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BH:DTC P0336 CRANKSHAFT POSITION SENSOR “A” CIRCUIT RANGE/PERFORMANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-118, DTC P0336 CRANKSHAFT POSITION SENSOR
+“A” CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Failure of engine to start
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+3
+
+Step
+Check
+CHECK CONDITION OF CRANKSHAFT PO- Is the crankshaft position senSITION SENSOR.
+sor installation bolt tightened
+Turn the ignition switch to OFF.
+securely?
+
+No
+Tighten the crankshaft position sensor installation bolt
+securely. <Ref. to
+FU(H4DO)-54,
+INSTALLATION,
+Crankshaft Position Sensor.>
+CHECK CRANKSHAFT POSITION SENSOR Is there crack or damage in the Replace the crank- Go to step 3.
+PLATE.
+crankshaft position sensor
+shaft position senplate teeth?
+sor plate. <Ref. to
+ME(H4DO)-231,
+Cylinder Block.>
+CHECK INSTALLATION CONDITION OF
+Is the timing chain dislocated Correct the instal- Replace the crankTIMING CHAIN.
+from its proper position?
+lation condition of shaft position senTurn the crankshaft, and align alignment mark
+timing chain. <Ref. sor. <Ref. to
+on crank sprocket with alignment mark on cylinto ME(H4DO)-107, FU(H4DO)-52,
+der block.
+Timing Chain
+Crankshaft PosiST 18252AA000
+CRANKSHAFT
+Assembly.>
+tion Sensor.>
+SOCKET
+
+EN(H4DO)(diag)-177
+
+Yes
+Go to step 2.
+
+12FO_US.book
+
+178 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BI: DTC P0340 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 1 OR SINGLE SENSOR)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-120, DTC P0340 CAMSHAFT POSITION SENSOR “A”
+CIRCUIT (BANK 1 OR SINGLE SENSOR), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Failure of engine to start
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+FUSE
+B220 (RELAY BLOCK)
+
+MAIN RELAY
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+
+3
+
+E35
+
+2
+
+1
+
+INTAKE
+CAMSHAFT
+POSITION
+SENSOR RH
+3
+
+1
+
+2
+
+INTAKE
+CAMSHAFT
+POSITION
+SENSOR LH
+
+B220
+
+E36
+
+2
+
+13
+
+5
+
+48
+
+E2
+
+24
+
+16
+
+30
+
+B21
+
+B137
+
+ECM
+
+E
+
+B220
+E35
+E36
+1 2 3
+
+B21
+
+B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08830
+
+EN(H4DO)(diag)-178
+
+12FO_US.book
+
+179 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+CHECK POWER SUPPLY OF CAMSHAFT
+Is the voltage 10 V or more?
+POSITION SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from camshaft
+position sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between camshaft
+position sensor connector and engine ground.
+Connector & terminal
+(E36) No. 1 (+) — Engine ground (–):
+
+Yes
+Go to step 2.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit or
+short circuit to
+ground in harness
+between main relay connector and
+camshaft position
+sensor connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and camshaft
+position
+sensor
+connector
+• Poor contact of
+coupling connector
+Repair short circuit to ground in
+harness between
+ECM and camshaft
+position sensor
+connector.
+
+2
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 3.
+CAMSHAFT POSITION SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM and
+camshaft position sensor connector.
+Connector & terminal
+(B137) No. 24 — (E36) No. 2:
+(B137) No. 30 — (E36) No. 3:
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+CAMSHAFT POSITION SENSOR CONNECTOR.
+Measure the resistance between camshaft
+position sensor connector and engine ground.
+Connector & terminal
+(E36) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+CAMSHAFT POSITION SENSOR CONNECTOR.
+Measure the voltage between camshaft position sensor connector and engine ground.
+Connector & terminal
+(E36) No. 2 (+) — Engine ground (–):
+CHECK CONDITION OF CAMSHAFT POSITION SENSOR.
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 4.
+
+Is the voltage 5 V or more?
+
+Repair the short
+Go to step 5.
+circuit to power in
+the harness
+between ECM and
+camshaft position
+sensor connector.
+
+CHECK CAMSHAFT POSITION SENSOR.
+Check the waveform of the camshaft position
+sensor. <Ref. to EN(H4DO)(diag)-18, Engine
+Control Module (ECM) I/O Signal.>
+
+Is there any abnormality in
+waveform?
+
+4
+
+5
+
+6
+
+Is the camshaft position sensor Go to step 6.
+installation bolt tightened
+securely?
+
+EN(H4DO)(diag)-179
+
+Tighten the camshaft position sensor installation bolt
+securely.
+Replace the cam- Repair the followshaft position sen- ing item.
+sor. <Ref. to
+• Poor contact of
+FU(H4DO)-59,
+ECM connector
+Camshaft Position • Poor contact of
+Sensor.>
+camshaft position
+sensor connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+180 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BJ:DTC P0345 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-121, DTC P0345 CAMSHAFT POSITION SENSOR “A”
+CIRCUIT (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Failure of engine to start
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+FUSE
+B220 (RELAY BLOCK)
+
+MAIN RELAY
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+
+3
+
+E35
+
+2
+
+1
+
+INTAKE
+CAMSHAFT
+POSITION
+SENSOR RH
+3
+
+1
+
+2
+
+INTAKE
+CAMSHAFT
+POSITION
+SENSOR LH
+
+B220
+
+E36
+
+2
+
+13
+
+5
+
+48
+
+E2
+
+24
+
+16
+
+30
+
+B21
+
+B137
+
+ECM
+
+E
+
+B220
+E35
+E36
+1 2 3
+
+B21
+
+B137
+1
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08830
+
+EN(H4DO)(diag)-180
+

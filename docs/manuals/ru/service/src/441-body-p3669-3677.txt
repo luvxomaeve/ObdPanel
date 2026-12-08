@@ -1,0 +1,350 @@
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Step Light
+LIGHTING SYSTEM
+
+29.Door Step Light
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the door step light.
+CAUTION:
+Be careful not to damage light and door trim.
+
+LI-00940
+
+(1) Insert a flat tip screwdriver into the slit of the
+door step light body to remove the door step
+light.
+(2) Disconnect the harness connector.
+3) Remove the bulb.
+
+LI-00957
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Visually check the bulb for blow out.
+2) Check the bulb specification. <Ref. to LI-2,
+SPECIFICATION, General Description.>
+3) Replace the bulb if it is found defective.
+
+LI-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Switch Illumination
+LIGHTING SYSTEM
+
+30.Ignition Switch Illumination
+
+8) Turn the ignition switch illumination connector to
+the left and remove it.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the screws and steering cover lower.
+
+(B)
+
+(A)
+
+(C)
+
+(A) Ignition switch illumination connector
+(B) Ignition switch illumination
+(C) Immobilizer antenna connector
+
+WW-00547
+
+3) Remove the harness cover lock.
+4) Remove the screws and detach the knee protector.
+
+LI-00343
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+LI-01143
+
+5) Remove the screws and remove the steering
+column cover upper.
+
+LI-01144
+
+6) Remove the instrument panel lower cover. <Ref.
+to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+7) Disconnect the ignition switch illumination connector (A).
+
+LI-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Switch Illumination
+LIGHTING SYSTEM
+
+C: INSPECTION
+1
+
+2
+
+Step
+Check
+CHECK THE IGNITION SWITCH ILLUMINA- Does the ignition switch illumiTION.
+nation illuminate?
+Make sure the ignition switch illumination illuminates when driver’s side door is open.
+CHECK THE IGNITION SWITCH ILLUMINA- Does the ignition switch illumiTION.
+nation blink?
+Make sure the ignition switch illumination blinks
+when the ignition switch is turned to ON.
+
+LI-41
+
+Yes
+No
+Ignition switch illu- Go to step 2.
+mination is normal.
+
+Check the function Check the ignition
+setting of body
+switch illumination
+integrated unit.
+circuit. <Ref. to SL<Ref. to
+23, CHECK IGNILAN(diag)-28,
+TION SWITCH
+REGISTRATION ILLUMINATION,
+BODY INTEINSPECTION,
+GRATED UNIT
+Keyless Entry Sys(FUNCTION SET- tem.>
+TING), OPERATION, Registration
+Body Integrated
+Unit.>
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Auto Headlight Beam Leveler Control Module
+LIGHTING SYSTEM
+
+31.Auto Headlight Beam Leveler
+Control Module
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Disconnect the harness connector.
+3) Remove the bolts and the auto headlight beam
+leveler control module.
+
+LI-00825
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+NOTE:
+When the auto headlight beam leveler control module is removed, perform initialization or reinitialization. <Ref. to LI-16, PROCEDURE, Auto Headlight
+Beam Leveler System.>
+
+LI-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Height Sensor
+LIGHTING SYSTEM
+
+32.Rear Height Sensor
+A: REMOVAL
+CAUTION:
+Always remove the vehicle height sensor before removing any parts related to the suspension.
+1) Disconnect the ground cable from battery.
+2) Lift up the vehicle body, and remove the left rear
+wheel.
+3) Disconnect the rear vehicle height sensor connector.
+4) Remove the nut and remove the rear vehicle
+height sensor.
+CAUTION:
+Remove the bracket as a unit, and do not disassemble the sensor and lever.
+
+RS-00259
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+NOTE:
+If the rear vehicle height sensor is removed, perform reinitialization. <Ref. to LI-16, PROCEDURE,
+Auto Headlight Beam Leveler System.>
+
+LI-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Day Time Running Resistor
+LIGHTING SYSTEM
+
+33.Day Time Running Resistor
+A: REMOVAL
+1) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+2) Disconnect the harness connector.
+3) Remove the bolt, and remove the daytime running resistor.
+
+LI-00889
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+2) Adjust the fog light beam. (Model with fog light)
+<Ref. to LI-26, FOG LIGHT AIMING, ADJUSTMENT, Front Fog Light Assembly.>
+
+LI-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reflex Reflector
+LIGHTING SYSTEM
+
+34.Reflex Reflector
+A: REMOVAL
+1) Remove the nut (A) of the reflex reflector from
+the backside of the bumper.
+2) Press the tabs (B) to remove the reflex reflector.
+
+(A)
+
+(B)
+
+LI-00885
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+LI-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Switch
+LIGHTING SYSTEM
+
+35.Door Switch
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the screw, and pull out the door switch.
+
+LI-00827
+
+3) Disconnect the harness connector and remove
+the door switch.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+Refer to “Inspection” of “Room Light System”.
+<Ref. to LI-9, DOOR SWITCH, INSPECTION,
+Room Light System.>
+
+LI-46
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+WIPER AND WASHER SYSTEMS
+
+WW
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+
+Page
+General Description ...................................................................................2
+Wiper and Washer System ........................................................................8
+Combination Switch (Wiper) .......................................................................9
+Wiper Blade ..............................................................................................13
+Washer Tank and Motor ...........................................................................15
+Front Wiper Arm .......................................................................................17
+Front Wiper Motor and Link ......................................................................18
+Front Washer Nozzle ...............................................................................20
+Rear Wiper Arm .......................................................................................22
+Rear Wiper Motor .....................................................................................23
+Rear Washer ............................................................................................24
+

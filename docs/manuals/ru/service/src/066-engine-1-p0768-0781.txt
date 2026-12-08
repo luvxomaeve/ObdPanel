@@ -1,0 +1,750 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pressure System
+LUBRICATION
+
+2. Oil Pressure System
+A: WIRING DIAGRAM
+TO POWER SUPPLY CIRCUIT
+
+OIL PRESSURE
+WARNING
+LIGHT
+
+2
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+COMBINATION
+METER
+
+19
+
+i10
+
+12
+
+i1
+B36
+
+45
+
+B21
+E2
+
+E11
+
+OIL
+PRESSURE
+SWITCH
+
+i10
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+i1
+
+B21
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+LU-02742
+
+LU(H4DO)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pressure System
+LUBRICATION
+
+B: INSPECTION
+1
+
+2
+
+3
+
+Step
+Check
+CHECK COMBINATION METER.
+Does the warning light illumi1) Turn the ignition switch to ON. (engine OFF) nate?
+2) Check the warning light in the combination
+meter.
+
+Yes
+Go to step 2.
+
+CHECK HARNESS CONNECTOR BETWEEN Is the voltage 10 V or more?
+COMBINATION METER AND OIL PRESSURE SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from oil pressure
+switch.
+3) Turn the ignition switch to ON.
+4) Measure the voltage of harness between oil
+pressure switch connector and chassis ground.
+Connector & terminal
+(E11) No. 1 (+) — Chassis ground (–):
+CHECK COMBINATION METER.
+Is the resistance less than 10
+1) Turn the ignition switch to OFF.
+Ω?
+2) Remove the combination meter.
+3) Measure the resistance of combination
+meter.
+Terminals
+No. 2 — No. 19:
+
+Replace the oil
+pressure switch.
+<Ref. to
+LU(H4DO)-22, Oil
+Pressure Switch.>
+
+LU(H4DO)-9
+
+No
+Repair or replace
+the combination
+meter. <Ref. to IDI5, INSPECTION,
+Combination Meter
+System.>
+Go to step 3.
+
+Repair the harness Repair or replace
+and connector.
+the combination
+meter. <Ref. to IDINOTE:
+In this case, repair 5, INSPECTION,
+the following item: Combination Meter
+• Open circuit of System.>
+harness between
+combination meter
+and oil pressure
+switch
+• Poor contact of
+combination meter
+connector
+• Poor contact of
+oil pressure switch
+connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+LUBRICATION
+
+3. Engine Oil
+A: INSPECTION
+CAUTION:
+If the engine oil is spilt over exhaust pipe or the under cover, wipe it off with cloth to avoid emitting
+smoke or causing a fire.
+1) Park the vehicle on a level surface.
+2) Remove the oil level gauge and wipe away the oil.
+3) Reinsert the oil level gauge all the way. Be sure that the oil level gauge is correctly inserted and properly
+orientated.
+4) Pull out the oil level gauge again, and check the oil level. If the engine oil level is below “L” line, check for
+oil leakage from engine and add oil to bring the level up to “F” line.
+5) Start the engine to circulate the oil in engine room.
+6) After turning off the engine, wait a few minutes for the oil to return to the oil pan before checking the level.
+NOTE:
+• To prevent overfilling of engine oil, do not add oil above “F” line when the engine is cold.
+• As the oil level gauge is used for daily maintenance, “F” line and “L” line is set assuming that the engine
+is cold.
+
+(A)
+(C)
+(B)
+
+(E)
+(D)
+
+LU-02848
+
+(A)
+(D)
+
+Oil level gauge
+“L” line
+
+(B)
+(E)
+
+Oil filler cap
+Approx. 1.0 2 (1.1 US qt, 0.9 Imp
+qt)
+
+LU(H4DO)-10
+
+(C)
+
+“F” line
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+LUBRICATION
+
+B: REPLACEMENT
+CAUTION:
+If the engine oil is spilt over exhaust pipe or the under cover, wipe it off with cloth to avoid emitting
+smoke or causing a fire.
+1) Open the oil filler cap for quick draining of engine oil.
+2) Lift up the vehicle.
+3) Drain engine oil by loosening the drain plug.
+NOTE:
+Prepare the container for draining of engine oil.
+
+LU-02729
+
+4) After draining the engine oil, tighten the engine oil drain plug.
+NOTE:
+Use a new drain plug gasket.
+Tightening torque:
+41.7 N·m (4.3 kgf-m, 30.8. ft-lb)
+
+LU-02729
+
+5) Lower the vehicle.
+
+LU(H4DO)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+LUBRICATION
+
+6) Select engine oil of adequate quality and viscosity and fill it through the oil filler duct to the “F” line on the
+oil level gauge. Make sure that the vehicle is parked on a level surface when checking oil level.
+Recommended oil:
+Refer to “SPECIFICATION” for recommended oil. <Ref. to LU(H4DO)-2, SPECIFICATION, General
+Description.>
+Engine oil capacity:
+Refer to “SPECIFICATION” for engine oil capacity. <Ref. to LU(H4DO)-2, SPECIFICATION, General
+Description.>
+7) Close the oil filler cap.
+8) Start the engine to circulate the oil in engine room.
+9) After stopping the engine, recheck the oil level. If necessary, add engine oil up to the “F” line on oil level
+gauge.
+
+(A)
+(C)
+(B)
+
+(E)
+(D)
+
+LU-02848
+
+(A)
+(D)
+
+Oil level gauge
+“L” line
+
+(B)
+(E)
+
+Oil filler cap
+Approx. 1.0 2 (1.1 US qt, 0.9 Imp
+qt)
+
+LU(H4DO)-12
+
+(C)
+
+“F” line
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+LUBRICATION
+
+4. Oil Pump
+A: SPECIFICATION
+The oil pump cannot be disassembled. Refer to “Chain Cover” for removal and installation procedures. <Ref.
+to ME(H4DO)-90, REMOVAL, Chain Cover.> <Ref. to ME(H4DO)-95, INSTALLATION, Chain Cover.>
+
+LU(H4DO)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+5. Oil Pan and Strainer
+A: REMOVAL
+1. OIL PAN
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Drain the engine oil. <Ref. to LU(H4DO)-11, REPLACEMENT, Engine Oil.>
+3) Lift up the vehicle.
+4) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+5) Remove the front exhaust pipe. <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+6) Remove the bolts which secure oil pan to oil pan upper.
+
+LU-02730
+
+7) Insert an oil pan cutter blade into the gap between oil pan upper and oil pan, and remove the oil pan.
+CAUTION:
+Do not use a screwdriver or similar tool in place of oil pan cutter.
+
+LU(H4DO)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+2. OIL PAN UPPER
+1) Remove the engine from the vehicle. <Ref. to ME(H4DO)-44, REMOVAL, Engine Assembly.>
+2) Remove the water pump. <Ref. to CO(H4DO)-15, REMOVAL, Water Pump.>
+3) Remove the thermostat cover. <Ref. to CO(H4DO)-19, REMOVAL, Thermostat.>
+4) Remove the water pipe assembly. <Ref. to CO(H4DO)-3, WATER PUMP, COMPONENT, General Description.>
+5) Remove the oil pan. <Ref. to LU(H4DO)-14, OIL PAN, REMOVAL, Oil Pan and Strainer.>
+6) Remove the bolts which secure oil pan upper to cylinder block, and remove the oil pan upper.
+
+LU-02747
+
+7) Remove the baffle plate from the oil pan upper.
+8) Remove the oil strainer from the oil pan upper.
+
+LU(H4DO)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+9) Remove stud bolts from the oil pan upper.
+
+(J)
+
+(C)
+(B)
+
+(D)
+
+(A)
+
+(E)
+(G)
+
+(H)
+
+(F)
+
+(I)
+
+LU-02749
+
+(A)
+(D)
+(G)
+(J)
+
+Oil pan upper
+O-ring
+Oil pan seal ring
+Stud bolt
+
+(B)
+(E)
+(H)
+
+O-ring
+Oil strainer
+Drain plug gasket
+
+LU(H4DO)-16
+
+(C)
+(F)
+(I)
+
+Baffle plate
+Oil pan
+Drain plug
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+B: INSTALLATION
+1. OIL PAN
+NOTE:
+• Before installing the oil pan, wipe and clean the mating surface of oil pan and oil pan upper.
+• Use a new oil pan seal ring.
+1) Apply liquid gasket to the mating surface of the oil pan upper, and install the oil pan.
+NOTE:
+Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100) or equivalent
+Liquid gasket applying diameter:
+5±1 mm (0.1969±0.0394 in)
+
+(A)
+
+LU-02734
+
+(A)
+
+9.5 mm (0.374 in)
+
+LU(H4DO)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+2) Tighten the bolts to install the oil pan to the oil pan upper in the numerical order.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+(9)
+
+(7)
+
+(5)
+
+(2)
+
+(3)
+(11)
+
+(10)
+
+(4)
+
+(6)
+(1)
+
+(8)
+LU-02735
+
+3) Install the front exhaust pipe. <Ref. to EX(H4DO)-8, INSTALLATION, Front Exhaust Pipe.>
+4) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+5) Lower the vehicle.
+6) Connect the battery ground terminal.
+
+SC-02510
+
+7) Refill the engine oil. <Ref. to LU(H4DO)-11, REPLACEMENT, Engine Oil.>
+
+LU(H4DO)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+2. OIL PAN UPPER
+NOTE:
+Before installing the oil pan upper, clean the mating surface of oil pan upper and cylinder block.
+1) Attach the stud bolts to the oil pan upper.
+2) Attach the oil strainer to the oil pan upper.
+NOTE:
+Use new O-rings.
+3) Attach the baffle plate to the oil pan upper.
+Tightening torque:
+T1: 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+T2: 18 N·m (1.8 kgf-m, 13.3 ft-lb)
+T3: 41.7 N·m (4.3 kgf-m, 30.8 ft-lb)
+T2
+T1
+
+(J)
+
+(C)
+(B)
+
+(J)
+
+(D)
+
+(A)
+
+(E)
+(G)
+
+T1
+(H)
+
+(F)
+
+(I)
+T2
+
+T1
+
+(A)
+(D)
+(G)
+(J)
+
+Oil pan upper
+O-ring
+Oil pan seal ring
+Stud bolt
+
+T3
+
+T2
+
+(B)
+(E)
+(H)
+
+O-ring
+Oil strainer
+Drain plug gasket
+
+LU(H4DO)-19
+
+LU-02750
+
+(C)
+(F)
+(I)
+
+Baffle plate
+Oil pan
+Drain plug
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+4) Apply liquid gasket to the mating surface of the oil pan upper as shown in the figure, and install the oil pan
+upper to the cylinder block.
+CAUTION:
+Be careful not to apply any liquid gasket to the O-ring.
+NOTE:
+• Use new O-rings.
+• Install within 5 min. after applying liquid gasket.
+• Apply liquid gasket 1.5 mm (0.0591 in) outside from the chamfer surface. However, application of liquid
+gasket on the chamfer surface around the bolt hole is allowed.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100) or equivalent
+Liquid gasket applying diameter:
+5±1 mm (0.1969±0.0394 in)
+:(A)
+
+(B)
+
+(B)
+ME-05347
+
+(A)
+
+Chamfer surface
+
+(B)
+
+1.5 mm (0.0591 in)
+
+LU(H4DO)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pan and Strainer
+LUBRICATION
+
+5) Tighten the bolts to install the oil pan upper to the cylinder block in the numerical order.
+NOTE:
+After tightening, if the liquid gasket is squeezed out onto the seal surface of the chain cover, completely remove any squeezed-out liquid gasket.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+(13)
+
+(2)
+
+(4)
+
+(12)
+(11)
+(10)
+(9)
+(8)
+
+(7)
+
+(6)
+(5)
+(1)
+
+(3)
+
+LU-02736
+
+6) Install the oil pan. <Ref. to LU(H4DO)-17, OIL PAN, INSTALLATION, Oil Pan and Strainer.>
+7) Install the water pipe assembly. <Ref. to CO(H4DO)-3, WATER PUMP, COMPONENT, General Description.>
+8) Install the thermostat cover. <Ref. to CO(H4DO)-20, INSTALLATION, Thermostat.>
+9) Install the water pump. <Ref. to CO(H4DO)-16, INSTALLATION, Water Pump.>
+10) Lower the vehicle.
+11) Install the engine to the vehicle. <Ref. to ME(H4DO)-57, INSTALLATION, Engine Assembly.>
+12) Refill the engine oil. <Ref. to LU(H4DO)-11, REPLACEMENT, Engine Oil.>
+
+C: INSPECTION
+Check that the oil pan, oil pan upper, oil strainer and baffle plate do not have deformation, cracks or damage.
+
+LU(H4DO)-21
+

@@ -1,0 +1,687 @@
+12FO_US.book
+
+150 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AL:DTC P014C O2 SENSOR SLOW RESPONSE - RICH TO LEAN (BANK 1 SENSOR 1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-82, DTC P014C O2 SENSOR SLOW RESPONSE - RICH
+TO LEAN (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK EXHAUST SYSTEM.
+Is there any fault in exhaust
+system?
+NOTE:
+Check the following items.
+• Loose installation of front portion of exhaust
+pipe onto cylinder heads
+• Loose connection between front exhaust pipe
+and front catalytic converter
+• Damage of exhaust pipe resulting in a hole
+
+Yes
+No
+Repair the exhaust Replace the front
+system.
+oxygen (A/F) sensor. <Ref. to
+FU(H4DO)-93,
+Front Oxygen (A/F)
+Sensor.>
+
+AM:DTC P014D O2 SENSOR SLOW RESPONSE - LEAN TO RICH (BANK 1 SENSOR 1)
+NOTE:
+For the diagnostic procedure, refer to DTC P014C. <Ref. to EN(H4DO)(diag)-150, DTC P014C O2 SENSOR
+SLOW RESPONSE - RICH TO LEAN (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+AN:DTC P015A O2 SENSOR DELAYED RESPONSE - RICH TO LEAN (BANK 1
+SENSOR 1)
+NOTE:
+For the diagnostic procedure, refer to DTC P014C. <Ref. to EN(H4DO)(diag)-150, DTC P014C O2 SENSOR
+SLOW RESPONSE - RICH TO LEAN (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+AO:DTC P015B O2 SENSOR DELAYED RESPONSE - LEAN TO RICH (BANK 1
+SENSOR 1)
+NOTE:
+For the diagnostic procedure, refer to DTC P014C. <Ref. to EN(H4DO)(diag)-150, DTC P014C O2 SENSOR
+SLOW RESPONSE - RICH TO LEAN (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+AP:DTC P0171 SYSTEM TOO LEAN (BANK 1)
+Refer to DTC P0172 for diagnostic procedure. <Ref. to EN(H4DO)(diag)-151, DTC P0172 SYSTEM TOO
+RICH (BANK 1), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-150
+
+12FO_US.book
+
+151 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AQ:DTC P0172 SYSTEM TOO RICH (BANK 1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-89, DTC P0172 SYSTEM TOO RICH (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Engine stalls.
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+2
+
+3
+
+4
+
+Step
+CHECK EXHAUST SYSTEM.
+
+Check
+Yes
+No
+Are there holes or loose bolts Repair the exhaust Go to step 2.
+on exhaust system?
+system.
+CHECK AIR INTAKE SYSTEM.
+Are there holes, loose bolts or Repair the air
+Go to step 3.
+disconnection of hose on air
+intake system.
+intake system?
+Repair the followCHECK FUEL PRESSURE.
+Is the measured value 340 — Go to step 4.
+ing item.
+400 kPa (3.5 — 4.1 kg/cm2, 49
+WARNING:
+Fuel pressure is
+Place “NO OPEN FLAMES” signs near the — 58 psi)?
+too high:
+working area.
+• Clogged fuel line
+CAUTION:
+or bent hose
+Be careful not to spill fuel.
+Fuel pressure is
+Measure the fuel pressure. <Ref. to
+too low:
+ME(H4DO)-30, INSPECTION, Fuel Pressure.>
+• Improper fuel
+CAUTION:
+pump discharge
+Release fuel pressure before removing the
+• Clogged fuel line
+fuel pressure gauge.
+CHECK ENGINE COOLANT TEMPERATURE Is the value of «Coolant Temp.» Go to step 5.
+Replace the
+SENSOR.
+75°C (167°F) or more?
+engine coolant
+1) Start the engine and warm up completely.
+temperature sen2) Read the value of «Coolant Temp.» using
+sor. <Ref. to
+the Subaru Select Monitor or a general scan
+FU(H4DO)-46,
+tool.
+Engine Coolant
+Temperature SenNOTE:
+sor.>
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+EN(H4DO)(diag)-151
+
+12FO_US.book
+
+152 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+5
+
+6
+
+Step
+Check
+Yes
+CHECK MASS AIR FLOW AND INTAKE AIR Is the value of «Mass Air Flow» Go to step 6.
+TEMPERATURE SENSOR.
+2.0 — 5.0 g/s (0.26 — 0.66 lb/m)?
+1) Start the engine and warm up engine until
+coolant temperature is higher than 75°C
+(167°F).
+2) For AT models, set the select lever to “P”
+range or “N” range, and for MT models, place
+the shift lever in the neutral position.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Read the value of «Mass Air Flow» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK MASS AIR FLOW AND INTAKE AIR Subtract ambient temperature Repair the poor
+TEMPERATURE SENSOR.
+from «Intake Air Temp.». Is the contact of ECM
+1) Start the engine and warm up engine until obtained value –10 — 50°C
+connector.
+coolant temperature is higher than 75°C
+(–18 — 90°F)?
+(167°F).
+2) For AT models, set the select lever to “P”
+range or “N” range, and for MT models, place
+the shift lever in the neutral position.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Open the front hood.
+6) Measure the ambient temperature.
+7) Read the value of «Intake Air Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+EN(H4DO)(diag)-152
+
+No
+Replace the mass
+air flow and intake
+air temperature
+sensor. <Ref. to
+FU(H4DO)-70,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+Check the mass air
+flow and intake air
+temperature sensor. <Ref. to
+FU(H4DO)-70,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+12FO_US.book
+
+153 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AR:DTC P0196 ENGINE OIL TEMPERATURE SENSOR CIRCUIT RANGE/PERFORMANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-90, DTC P0196 ENGINE OIL TEMPERATURE SENSOR
+CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Hard to start
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+EN(H4DO)(diag)-153
+
+Yes
+No
+Check the appro- Replace the
+priate DTC using engine oil temperathe “List of Diagture sensor. <Ref.
+nostic Trouble
+to FU(H4DO)-50,
+Code (DTC)”.
+Engine Oil Temper<Ref. to
+ature Sensor.>
+EN(H4DO)(diag)86, List of Diagnostic Trouble Code
+(DTC).>
+
+12FO_US.book
+
+154 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AS:DTC P0197 ENGINE OIL TEMPERATURE SENSOR LOW
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-92, DTC P0197 ENGINE OIL TEMPERATURE SENSOR
+LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Hard to start
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+1
+2
+
+ENGINE OIL
+TEMPERATURE
+SENSOR
+
+E75
+
+6
+41
+
+E2
+
+A29
+D9
+
+B21
+
+A: B134
+ECM
+D: B137
+
+B21
+A: B134
+
+D: B137
+
+E75
+
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08827
+
+EN(H4DO)(diag)-154
+
+12FO_US.book
+
+155 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+CHECK CURRENT DATA.
+Is the value of «Oil Tempera1) Start the engine.
+ture» 150°C (302°F) or more?
+2) Read the value of «Oil Temperature» using
+Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+CHECK HARNESS BETWEEN ECM AND EN- Is the resistance 1 MΩ or
+GINE OIL TEMPERATURE SENSOR CONmore?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from the ECM
+and engine oil temperature sensor.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 9 — Chassis ground:
+
+EN(H4DO)(diag)-155
+
+Yes
+Go to step 2.
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Repair the short
+Replace the
+engine oil tempera- circuit to ground in
+ture sensor. <Ref. the harness
+to FU(H4DO)-50, between the ECM
+Engine Oil Temper- and engine oil temature Sensor.>
+perature sensor
+connector.
+
+12FO_US.book
+
+156 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AT:DTC P0198 ENGINE OIL TEMPERATURE SENSOR HIGH
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-94, DTC P0198 ENGINE OIL TEMPERATURE SENSOR
+HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Hard to start
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+1
+2
+
+ENGINE OIL
+TEMPERATURE
+SENSOR
+
+E75
+
+6
+41
+
+E2
+
+A29
+D9
+
+B21
+
+A: B134
+ECM
+D: B137
+
+B21
+A: B134
+
+D: B137
+
+E75
+
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08827
+
+EN(H4DO)(diag)-156
+
+12FO_US.book
+
+157 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK CURRENT DATA.
+Is the value of «Oil Tempera1) Start the engine.
+ture» –40°C (–40°F) or less?
+2) Read the value of «Oil Temperature» using
+Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+Yes
+Go to step 2.
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Go to step 3.
+
+Is there poor contact of the
+Repair the poor
+ECM or engine oil temperature contact of ECM or
+engine oil temperasensor connectors?
+ture sensor connector.
+CHECK HARNESS BETWEEN ECM AND EN- Is the resistance less than 1 Ω? Go to step 4.
+Repair the harness
+GINE OIL TEMPERATURE SENSOR CONand connector.
+NECTOR.
+NOTE:
+1) Turn the ignition switch to OFF.
+In this case, repair
+2) Disconnect the connectors from the ECM
+the following item:
+and engine oil temperature sensor.
+• Open circuit in
+3) Measure the resistance of the harness
+harness between
+between the ECM and engine oil temperature
+ECM and engine
+sensor connector.
+oil
+temperature
+Connector & terminal
+sensor connector
+(B137) No. 9 — (E75) No. 2:
+• Poor contact of
+(B134) No. 29 — (E75) No. 1:
+coupling connector
+CHECK HARNESS BETWEEN ECM AND EN- Is the voltage 5 V or more?
+Repair the short
+Replace the
+GINE OIL TEMPERATURE SENSOR CONcircuit to power in engine oil temperaNECTOR.
+harness between ture sensor. <Ref.
+1) Connect all connectors.
+ECM and engine to FU(H4DO)-50,
+2) Turn the ignition switch to ON.
+oil temperature
+Engine Oil Temper3) Measure the voltage between ECM and
+sensor connector. ature Sensor.>
+chassis ground.
+Connector & terminal
+(B137) No. 9 (+) — Chassis ground (–):
+
+CHECK FOR POOR CONTACT.
+Check for poor contact between the ECM and
+engine oil temperature sensor connectors.
+
+EN(H4DO)(diag)-157
+

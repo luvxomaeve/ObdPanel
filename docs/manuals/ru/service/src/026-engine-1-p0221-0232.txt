@@ -1,0 +1,461 @@
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Actuator
+FUEL INJECTION (FUEL SYSTEMS)
+
+17.Tumble Generator Valve Actuator
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Disconnect the connector (A) from tumble generator valve actuator, and remove the tumble generator
+valve actuator.
+• LH side
+
+(A)
+
+FU-06095
+
+FU(H4DO)-91
+
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Actuator
+FUEL INJECTION (FUEL SYSTEMS)
+
+• RH side
+
+(A)
+
+FU-06096
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+Tightening torque:
+6 N·m (0.6 kgf-m, 4.4 ft-lb)
+
+C: INSPECTION
+1) Check that the tumble generator valve actuator has no deformation, cracks or other damages.
+2) Check tumble generator valve actuator for contamination or clogging.
+
+FU(H4DO)-92
+
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Oxygen (A/F) Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+18.Front Oxygen (A/F) Sensor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the radiator sub fan. <Ref. to CO(H4DO)-37, REMOVAL, Radiator Sub Fan and Fan Motor.>
+3) Lift up the vehicle.
+4) Remove the under cover RH. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+5) Disconnect the front oxygen (A/F) sensor connector, and remove the clip holding the front oxygen (A/F)
+sensor harness.
+
+(B)
+
+(A)
+
+(A)
+
+Front oxygen (A/F) sensor connector
+
+(B)
+
+(C)
+
+Rear oxygen sensor connector
+
+EX-02749
+
+(C)
+
+Clip
+
+6) Lower the vehicle.
+7) Apply spray-type lubricant to the threaded portion of front oxygen (A/F) sensor, and leave it for one minute
+or more.
+
+FU(H4DO)-93
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Oxygen (A/F) Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+8) Remove the front oxygen (A/F) sensor.
+CAUTION:
+When removing the front oxygen (A/F) sensor, wait until exhaust pipe cools, otherwise it will damage
+the exhaust pipe.
+
+FU-06006
+
+B: INSTALLATION
+CAUTION:
+If lubricant is spilt over the exhaust pipe, wipe it off with cloth to avoid emission of smoke or causing
+a fire.
+1) Before installing front oxygen (A/F) sensor, apply anti-seize compound only to the threaded portion of front
+oxygen (A/F) sensor to make the next removal easier.
+CAUTION:
+Never apply anti-seize compound to the protector of front oxygen (A/F) sensor.
+Anti-seize compound:
+NEVER-SEEZ NSN, JET LUBE SS-30 or equivalent
+
+FU(H4DO)-94
+
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Oxygen (A/F) Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+2) Install the front oxygen (A/F) sensor.
+Tightening torque:
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+
+FU-06006
+
+3) Lift up the vehicle.
+4) Connect the front oxygen (A/F) sensor connector, and secure the front oxygen (A/F) sensor harness by
+using the clip.
+
+(B)
+
+(A)
+
+(A)
+
+Front oxygen (A/F) sensor connector
+
+(B)
+
+(C)
+
+Rear oxygen sensor connector
+
+EX-02749
+
+(C)
+
+Clip
+
+5) Install the under cover RH. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+6) Lower the vehicle.
+7) Install the radiator sub fan. <Ref. to CO(H4DO)-38, INSTALLATION, Radiator Sub Fan and Fan Motor.>
+
+FU(H4DO)-95
+
+12FO_US.book
+
+96 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Oxygen (A/F) Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+8) Connect the battery ground terminal.
+
+SC-02510
+
+C: INSPECTION
+1) Check that the front oxygen (A/F) sensor has no deformation, cracks or other damages.
+2) Measure the resistance between front oxygen (A/F) sensor terminals.
+
+2 1
+4 3
+
+FU-05962
+
+Terminal No.
+1 and 2
+
++0.45
+
+2.2
+
+FU(H4DO)-96
+
+Standard
+–0.22 Ω (when 20°C (68°F))
+
+12FO_US.book
+
+97 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Oxygen Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+19.Rear Oxygen Sensor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Lift up the vehicle.
+3) Remove the under cover RH. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+4) Disconnect the rear oxygen sensor connector.
+
+(B)
+
+(A)
+
+(A)
+
+Front oxygen (A/F) sensor connector
+
+(B)
+
+(C)
+
+Rear oxygen sensor connector
+
+EX-02749
+
+(C)
+
+Clip
+
+5) Apply spray-type lubricant to the threaded portion of rear oxygen sensor, and leave it for one minute or
+more.
+
+FU(H4DO)-97
+
+12FO_US.book
+
+98 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Oxygen Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Remove the rear oxygen sensor.
+CAUTION:
+When removing the rear oxygen sensor, wait until exhaust pipe cools, otherwise it will damage the
+exhaust pipe.
+
+FU-06007
+
+B: INSTALLATION
+CAUTION:
+If lubricant is spilt over the exhaust pipe, wipe it off with cloth to avoid emission of smoke or causing
+a fire.
+1) Before installing rear oxygen sensor, apply the anti-seize compound only to the threaded portion of rear
+oxygen sensor to make the next removal easier.
+CAUTION:
+Never apply anti-seize compound to the protector of rear oxygen sensor.
+Anti-seize compound:
+NEVER-SEEZ NSN, JET LUBE SS-30 or equivalent
+
+FU(H4DO)-98
+
+12FO_US.book
+
+99 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Oxygen Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+2) Install the rear oxygen sensor.
+Tightening torque:
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+
+FU-06007
+
+3) Connect the rear oxygen sensor connector.
+NOTE:
+Be careful not to allow the rear oxygen sensor harness to interfere with the sensor unit and the front oxygen
+(A/F) sensor harness.
+
+(B)
+
+(A)
+
+(A)
+
+Front oxygen (A/F) sensor connector
+
+(B)
+
+(C)
+
+Rear oxygen sensor connector
+
+EX-02749
+
+(C)
+
+Clip
+
+4) Install the under cover RH. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+5) Lower the vehicle.
+
+FU(H4DO)-99
+
+12FO_US.book
+
+100 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Oxygen Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Connect the battery ground terminal.
+
+SC-02510
+
+C: INSPECTION
+1) Check that the rear oxygen sensor has no deformation, cracks or other damages.
+2) Measure the resistance between rear oxygen sensor terminals.
+
+2 1
+4 3
+
+FU-05962
+
+Terminal No.
+1 and 2
+
+Standard
+Approx. 5.6 Ω (when 20°C (68°F))
+
+FU(H4DO)-100
+
+12FO_US.book
+
+101 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM)
+FUEL INJECTION (FUEL SYSTEMS)
+
+20.Engine Control Module (ECM)
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the glove box lower cover. <Ref. to EI-48, REMOVAL, Glove Box.>
+3) Remove the lower inner trim of passenger’s side. <Ref. to EI-56, REMOVAL, Lower Inner Trim.>
+4) Turn over the floor mat of passenger’s seat.
+5) Remove the protect cover.
+
+SP-02097
+
+FU(H4DO)-101
+
+12FO_US.book
+
+102 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM)
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Remove the nuts and bolts which hold the ECM to the bracket.
+
+SP-02098
+
+7) Disconnect the ECM connectors, and take out the ECM.
+
+B: INSTALLATION
+Install in the reverse order of removal.
+CAUTION:
+• When the ECM of model with immobilizer has been replaced, be sure to perform the registration of
+immobilizer system. (Refer to “PC application help for Subaru Select Monitor”.)
+• If replacing ECM or the bracket, replace both parts with new parts at a time.
+• After installing the bracket to ECM, do not separate the bracket.
+• If the bracket has been installed to ECM in the wrong direction, replace both parts to new parts.
+NOTE:
+When replacing the ECM, be careful not to use the wrong spec. ECM to avoid any damage on the fuel injection system.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+C: INSPECTION
+Check that the ECM has no deformation, cracks or other damages.
+
+FU(H4DO)-102
+

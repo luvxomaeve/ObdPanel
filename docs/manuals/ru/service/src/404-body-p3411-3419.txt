@@ -1,0 +1,600 @@
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Diagnostic Trouble Code (DTC)
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+9. Read Diagnostic Trouble
+Code (DTC)
+A: OPERATION
+When malfunction of airbag system occurs, the
+DTC stored in airbag control module will be read
+out.
+1) On the «Main Menu», select {Each System
+Check}.
+2) On the «System Selection Menu», select {Airbag
+System}.
+3) After {Airbag System} is displayed, select [OK].
+4) Select the {Diagnostic Code(s) Display} in «Airbag System».
+5) Record the DTC displayed.
+NOTE:
+• For details concerning the operation procedure,
+refer to the “PC application help for Subaru Select
+Monitor”.
+• For details concerning DTCs, refer to “List of Diagnostic Trouble Code (DTC)”. <Ref. to AB(diag)38, List of Diagnostic Trouble Code (DTC).>
+• If “No diagnostic Code Present” is displayed, the
+combination meter fault or the open circuit of harness is possible. For the diagnostic procedure, refer to <Ref. to AB(diag)-34, Airbag Warning Light
+Failure.>.
+• When the airbag warning light is OFF and “No diagnostic Code Present” is displayed on Subaru Select Monitor, the airbag system is operating
+properly.
+
+AB(diag)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+10.Inspection Mode
+A: PROCEDURE
+Recreate the circumstance by referring to the conditions described in the checklist.
+
+AB(diag)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+11.Clear Memory Mode
+A: OPERATION
+Clear the DTC stored in the airbag control module
+after repairing the airbag system. (After the breakdown is recovered, the breakdown code for completed recoveries are read out when the next
+breakdown occurs if the memory clear work is not
+performed.)
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Airbag System}.
+3) Select the {Clear Memory} in «Airbag System».
+4) When the “Clear Memory?” is shown on the
+screen, select the [OK] button.
+5) When “Done” is displayed, end the Subaru Select Monitor.
+6) When “Done” and “Turn Ignition Switch OFF.”
+are shown on the display, turn the ignition switch to
+OFF.
+NOTE:
+• For detailed operation procedures, refer to “PC
+application help for Subaru Select Monitor”.
+• Initial diagnosis of electronic throttle control is
+performed after memory clearance. Wait for 10
+seconds or more after turning the ignition switch to
+ON, and then start the engine.
+
+AB(diag)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Display of Status Information
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+12.Display of Status Information
+A: OPERATION
+Check the operating condition of each sensor in the event of malfunction in the seat belt buckle switch, or
+when the seat belt buckle switch has been replaced.
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Airbag System}.
+3) On «Airbag System» display, select {Status Data}.
+The following table is for support data.
+Item
+Seat position sensor LH
+Seat position sensor RH
+Seat belt buckle switch LH
+Seat belt buckle switch RH
+Passenger’s airbag control status
+
+Display
+––*2
+––*2
+––*6
+Latched*3 / Not Latched*4 / Others*5 / Initial setting*1 / ––*6
+ON*7 / OFF*8 / Initial setting*1
+
+*1: Displayed when it is initial.
+*2: Seat position sensor not supported
+*3: Seat belt fastened
+*4: Seat belt not fastened
+*5: Displayed when data other than belt fastened or not fastened, such as breakdowns is input.
+*6: Seat belt buckle switch not supported
+*7: Passenger’s airbag operating state
+*8: Passenger’s airbag non-operating state
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+AB(diag)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Warning Light Illumination Pattern
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+13.Airbag Warning Light Illumination Pattern
+A: INSPECTION
+Turn the ignition switch to ON, and confirm that the
+airbag warning light remains on for approx. 6 seconds and then goes off afterwards.
+
+(2)
+(1)
+
+ON
+OFF
+
+(3)
+
+AB-00135
+
+(1) Airbag warning light
+(2) Approx. 6 sec.
+(3) Ignition switch ON
+
+AB(diag)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Warning Light Failure
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+14.Airbag Warning Light Failure
+A: AIRBAG WARNING LIGHT REMAINS ON
+DETECTING CONDITION:
+• Airbag warning light is faulty.
+• Airbag control module to airbag warning light circuit is shorted or open.
+• Grounding circuit is faulty.
+• Airbag control module is faulty.
+• Connector connection is improper.
+• Connections of (AB6, AB17, AB18) to airbag control module are improper.
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+WIRING DIAGRAM:
+IGNITION
+SWITCH
+
+B31
+
+No.5
+
+1
+2
+3 4 5 6
+
+i3
+
+i3
+36
+
+18
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+i10
+
+BATTERY
+
+B38
+
+REVERSE
+CIRCUIT
+
+AIRBAG WARNING
+LIGHT
+
+2
+
+COMBINATION METER
+
+AB6
+
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+
+AB1
+
+21 22 23 24 25 26 27 28 29 30
+
+5
+
+B31
+
+25
+26
+
+11
+
+i10
+AB6
+
+AIRBAG CONTROL MODULE
+
+E
+
+E
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AB-02240
+
+1
+
+Step
+Check
+READ DTC.
+Is DTC displayed?
+Read the DTC. <Ref. to AB(diag)-29, OPERATION, Read Diagnostic Trouble Code (DTC).>
+
+AB(diag)-34
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC.
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Warning Light Failure
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+CHECK FOR POOR CONTACT.
+Are there poor contact of con1) Turn the ignition switch to OFF, disconnect nectors (AB6, AB17, AB18)?
+the battery ground cable, and wait for 60 seconds or more.
+2) Check that the airbag control module and
+the connectors (AB6, AB17, AB18) are securely
+connected.
+
+Yes
+No
+If the faulty conGo to step 3.
+nector contact
+remains, replace
+the airbag main
+harness along with
+body harness or
+replace the airbag
+control module.
+<Ref. to AB-25,
+Airbag Control
+Module.>
+Go to step 4.
+Go to step 5.
+
+CHECK AIRBAG MAIN HARNESS.
+Does the airbag warning light
+1) Remove the instrument panel lower cover go off?
+and disconnect the connectors (AB7) and
+(AB2).
+2) Remove the console front panel and disconnect the connector (AB9).
+3) Disconnect the connectors (AB6, AB17,
+AB18) from the airbag control module, and connect the connector (1AG) in the test harness
+AG.
+4) Connect the battery ground terminal and
+turn the ignition switch to ON.
+5) Connect the connectors (7AG) and (8AG) in
+the test harness AG.
+NOTE:
+After the fault has been cleared, disconnect the
+connectors (7AG) and (8AG).
+CHECK GROUND CIRCUIT.
+Is the resistance less than 10 Replace the airbag Repair the chassis
+Measure the resistance between connector
+ground circuit.
+Ω?
+control module.
+(2AG) in the test harness AG and chassis
+<Ref. to AB-25,
+ground.
+Airbag Control
+Connector & terminal
+Module.>
+(2AG) No. 4 — Chassis ground:
+(2AG) No. 3 — Chassis ground:
+CHECK AIRBAG MAIN HARNESS AND
+Is the resistance less than 10 Check the combi- Go to step 6.
+BULKHEAD HARNESS.
+Ω?
+nation meter.
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the connectors (7AG) and
+(8AG).
+3) Remove the combination meter.
+4) Measure the resistance between the combination meter connector and test harness AG
+connector (2AG).
+Connector & terminal
+(2AG) No. 5 — (i10) No. 36:
+CHECK POOR CONTACT OF CONNECTOR. Is there poor contact of connec- Repair the bulkGo to step 7.
+1) Turn the ignition switch to OFF, disconnect tor?
+head harness or
+the battery ground terminal, and wait 60 secreplace the airbag
+onds or more.
+main harness
+2) Confirm that the connectors between the
+along with body
+airbag control module and the combination
+harness.
+meter are securely connected.
+CHECK AIRBAG MAIN HARNESS.
+Is there any defect in the airbag Replace the airbag Repair the bulkCheck the airbag main harness for defect.
+main harness?
+main harness
+head harness.
+along with bulkhead harness.
+
+AB(diag)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Warning Light Failure
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+B: AIRBAG WARNING LIGHT REMAINS OFF
+DETECTING CONDITION:
+• Fuse No. 5 (in fuse & relay box) is blown out.
+• Body harness circuit is open.
+• Airbag warning light is faulty.
+• Airbag main harness is faulty.
+• Airbag control module is faulty.
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+WIRING DIAGRAM:
+IGNITION
+SWITCH
+
+B31
+
+No.5
+
+1
+2
+3 4 5 6
+
+i3
+
+i3
+36
+
+18
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+i10
+
+BATTERY
+
+B38
+
+REVERSE
+CIRCUIT
+
+AIRBAG WARNING
+LIGHT
+
+2
+
+COMBINATION METER
+
+AB6
+
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+
+AB1
+
+21 22 23 24 25 26 27 28 29 30
+
+5
+
+B31
+
+25
+26
+
+11
+
+i10
+AB6
+
+AIRBAG CONTROL MODULE
+
+E
+
+E
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AB-02240
+
+AB(diag)-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Warning Light Failure
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+CHECK COMBINATION METER.
+Do warning lights except for air- Go to step 2.
+Turn the ignition switch to ON, and confirm that bag illuminate?
+warning lights of combination meter illuminate.
+CHECK DTC.
+Is DTC displayed?
+Perform the diagRead the DTC. <Ref. to AB(diag)-29, OPERAnosis according to
+TION, Read Diagnostic Trouble Code (DTC).>
+DTC.
+CHECK FUSE.
+Is the fuse OK?
+Go to step 4.
+Remove fuse No. 5 from the fuse & relay box,
+and perform visual inspection.
+CHECK AIRBAG WARNING LIGHT CIRCUIT Does airbag warning light illu(IN COMBINATION METER).
+minate?
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the connectors (AB1) and
+(B31).
+3) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK AIRBAG MAIN HARNESS.
+Does airbag warning light illu1) Turn the ignition switch to OFF, disconnect minate?
+the battery ground cable, and wait for 60 seconds or more.
+2) Connect the connector (AB1) and (B31).
+3) Disconnect the connectors (AB6, AB17,
+AB18) from airbag control module.
+4) Connect the battery ground terminal and
+turn the ignition switch to ON.
+
+AB(diag)-37
+
+Go to step 5.
+
+No
+Check the combination meter.
+Go to step 3.
+
+Replace the fuse. If
+the fuse is blown
+out again, go to
+step 4.
+Check the combination meter.
+
+Replace the airbag Replace the airbag
+control module.
+main harness
+along with bulk<Ref. to AB-25,
+Airbag Control
+head harness.
+Module.>
+

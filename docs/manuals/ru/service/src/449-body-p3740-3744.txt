@@ -1,0 +1,434 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Window Control Switch
+GLASS/WINDOWS/MIRRORS
+
+3. Power Window Control
+Switch
+
+2. SUB-SWITCH
+1) Remove the power window switch panel.
+
+A: REMOVAL
+1. MAIN SWITCH
+1) Disconnect the ground cable from battery.
+2) Remove the power window switch panel.
+
+GW-00972
+
+(1) Open the cover and remove the screws.
+(2) Lift up the tip of switch panel by using a plastic remover.
+EI-03082
+
+(1) Open the cover and remove the screws.
+(2) Lift up the tip of switch panel by using a plastic remover.
+
+GW-00637
+
+(3) Disengage the end face tabs by using a
+plastic remover.
+
+GW-00668
+
+(3) Disengage the end face tabs by using a
+plastic remover.
+
+GW-00938
+
+(4) Remove the power window switch panel.
+2) Disconnect the power window sub-switch connector.
+3) Remove the screws to remove the power window sub-switch assembly.
+GW-00936
+
+(4) Remove the power window switch panel.
+3) Disconnect the main switch connector.
+4) Remove the screws to remove the power window main switch assembly.
+
+GW-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Window Control Switch
+GLASS/WINDOWS/MIRRORS
+
+B: INSTALLATION
+CAUTION:
+After installation of main switch, always perform the reset operation A (initial setting).
+(model with driver’s side AUTO UP function)
+Failure to do so may cause the improper activation of auto-reverse operation for pinching hazard prevention. <Ref. to GW-7, RESET
+OPERATION A, INSPECTION, Power Window
+System.>
+Install each part in the reverse order of removal.
+
+NOTE:
+• When the battery is connected to the power window main switch, the letters “AUTO” on the driver’s
+side knob illuminates.
+• For detailed procedures, refer to “Subaru Select
+Monitor Operation Manual”.
+
+7 6 5 4
+3 2 1
+16 15 14 13 12 11 10 9 8
+
+19 18 17
+
+(1)
+
+(2)
+
+C: INSPECTION
+(3)
+
+1. MAIN SWITCH
+• Driver’s seat
+
+GW-00966
+
+Check output from the power window main switch
+to driver’s side motor using the oscilloscope function in the Subaru Select Monitor.
+CAUTION:
+Since the driver’s side power window switch is
+controlled by CPU, do not check continuity for
+switch alone with the circuit tester. Performing
+continuity check with circuit tester may damage the driver’s side power window switch circuit.
+1) Disconnect the ground cable from battery.
+2) Remove the power window main switch. <Ref. to
+GW-8, REMOVAL, Power Window Control
+Switch.>
+3) Connect the battery and the Subaru Select Monitor to the power window main switch connector.
+
+(1) Power window main switch connector (16
+poles)
+(2) Power window main switch connector (3 poles)
+(3) Subaru Select Monitor
+
+4) Operate the driver’s side power window switch
+knob and check the output.
+NOTE:
+Since output time during window UP operation is
+extremely short, it cannot be checked without using
+a measuring instrument such as oscilloscope. Output is constantly produced while the knob is operated for window DOWN operation.
+• Model without auto-reverse function
+Switch knob position
+AUTO UP
+
+CAUTION:
+Never mix up the terminals when connecting
+the power window main switch connector and
+battery. If connected to a wrong terminal, the
+power window main switch may be damaged.
+
+UP
+OFF
+DOWN
+AUTO DOWN
+
+Output time
+Approx. 600 ms
+During switch
+knob operation
+—
+During switch
+knob operation
+Approx. 600 ms
+
+Standard
+
+Battery voltage
+0V
+Battery voltage
+
+• Model with auto-reverse function
+Switch knob position
+AUTO UP
+UP
+OFF
+DOWN
+AUTO DOWN
+
+Output time
+
+Standard
+
+Approx. 200 ms
+
+Battery voltage
+
+—
+During switch
+knob operation
+Approx. 300 ms
+
+0V
+Battery voltage
+
+5) Replace the power window main switch if the inspection result is not within the standard value.
+
+GW-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Window Control Switch
+GLASS/WINDOWS/MIRRORS
+
+• Except for driver’s seat
+
+2. SUB-SWITCH
+
+1) Check the resistance between switch terminals.
+
+1) Remove the sub-switch. <Ref. to GW-8, SUBSWITCH, REMOVAL, Power Window Control
+Switch.>
+2) Check the resistance between sub-switch terminals.
+
+3 2 1
+7 6 5 4
+16 15 14 13 12 11 10 9 8
+
+3
+2 1
+8 7 6 5 4
+
+19 18 17
+
+GW-00638
+
+Switch position
+UP
+
+Passenger’s
+seat
+
+OFF
+
+DOWN
+UP
+
+Rear LH
+
+OFF
+
+DOWN
+UP
+
+Rear
+RH
+
+OFF
+
+DOWN
+
+Terminal No.
+
+Standard
+
+14 and 8
+12 and 19
+14 and 12
+14 and 8
+8 and 12
+8 and 19
+12 and 19
+
+Less than
+1Ω
+1 MΩ or
+more
+
+14 and 12
+8 and 19
+
+Less than
+1Ω
+
+14 and 7
+5 and 19
+14 and 7
+14 and 5
+19 and 7
+19 and 5
+7 and 5
+
+Less than
+1Ω
+1 MΩ or
+more
+
+14 and 5
+7 and 19
+14 and 1
+3 and 19
+
+Less than
+1Ω
+Less than
+1Ω
+
+14 and 1
+14 and 3
+19 and 3
+19 and 1
+3 and 1
+14 and 3
+1 and 19
+
+1 MΩ or
+more
+
+Less than
+1Ω
+
+Less than
+1Ω
+
+GW-00478
+
+Switch position
+UP
+Passenger
+seat,
+rear
+
+OFF
+
+DOWN
+
+Terminal No.
+4 and 5
+6 and 7
+7 and 4
+8 and 4
+5 and 8
+6 and 7
+4 and 6
+5 and 8
+
+Standard
+Less than
+1Ω
+1 MΩ or
+more
+Less than
+1Ω
+Less than
+1Ω
+
+3) Replace the power window sub-switch if the inspection result is not within the standard value.
+
+Less than
+1Ω
+Less than
+1Ω
+
+2) Replace the power window main switch if the inspection result is not within the standard value.
+
+GW-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Door Glass
+GLASS/WINDOWS/MIRRORS
+
+4. Front Door Glass
+A: REMOVAL
+1) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+2) Remove the sealing cover. <Ref. to EB-18, REMOVAL, Front Sealing Cover.>
+3) Remove the pads.
+4) Operate the power window switch to move the
+glass, and remove the bolts.
+
+GW-00653
+
+5) Tilt the door glass forward and remove the door
+glass from the glass run rubber.
+6) Remove the door glass while tilting.
+CAUTION:
+Avoid impact and damage to the glass.
+
+GW-00639
+
+B: INSTALLATION
+CAUTION:
+Make sure that the glass run rubber is placed
+securely in door frame and sash.
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to GW-3, FRONT DOOR GLASS,
+COMPONENT, General Description.>
+
+GW-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Regulator and Motor Assembly
+GLASS/WINDOWS/MIRRORS
+
+5. Front Regulator and Motor
+Assembly
+A: REMOVAL
+1) Remove the front door glass. <Ref. to GW-11,
+REMOVAL, Front Door Glass.>
+2) Disconnect the motor connector.
+3) Remove the bolts, and then remove the front
+regulator and motor assembly.
+
+GW-00640
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to GW-3, FRONT DOOR GLASS,
+COMPONENT, General Description.>
+
+C: INSPECTION
+1) Disconnect the motor connector.
+2) Apply battery voltage between the motor connector terminals and check the motor operation.
+Check to ensure that the motor rotates in reverse
+direction when the terminal to which battery voltage
+is applied is changed.
+3) If the inspection results in improper operation,
+replace the front regulator and motor assembly.
+
+GW-12
+

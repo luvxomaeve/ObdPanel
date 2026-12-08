@@ -1,0 +1,772 @@
+12FO_US.book
+
+278 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(13) Using ST, tighten the #3 connecting rod cap bolts to 10 N·m (1.0 kgf-m, 7.4 ft-lb) in numerical order
+as shown in the figure, then retighten the bolts to 22 N·m (2.2 kgf-m, 16.2 ft-lb) in numerical order as
+shown in the figure.
+ST 18270AA010 SOCKET (when using TORX® E12)
+ST 18270AA020 SOCKET (when using TORX® E14)
+
+ST
+
+(1)
+
+(2)
+
+ME-05656
+
+ST
+
+(14) Turn the crankshaft clockwise so that the #4 crank pin (A) is positioned at TDC using ST.
+18252AA000 CRANKSHAFT SOCKET
+ST
+
+(A)
+
+ME(H4DO)-278
+
+ME-05339
+
+12FO_US.book
+
+279 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(15) Compress the piston ring using piston ring compressor, and insert the #4 connecting rod with #4 piston into cylinder block.
+CAUTION:
+• Be careful not to damage the cylinder liner and #4 crank pin by the #4 connecting rod large end.
+• Be careful not to apply strong impact when inserting to prevent connecting rod bearing from falling off.
+NOTE:
+• Face the piston front mark (arrow) towards the front of the engine.
+
+(a)
+
+ME-05824
+
+(a)
+
+Front mark
+
+• Insert while lightly tapping the crown of the piston with the handle of a plastic hammer.
+
+ME-05340
+
+ME(H4DO)-279
+
+12FO_US.book
+
+280 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(16) Turn the crankshaft clockwise so that the #4 crank pin and the large end of #4 connecting rod (A) are
+positioned as shown in the figure using ST, while pressing the #4 piston crown, and then set the #4 connecting rod cap and #4 connecting rod cap bolt.
+NOTE:
+• Each connecting rod has its own mating cap. Make sure that they are assembled correctly by checking
+their matching symbol.
+• Use a new connecting rod cap bolt.
+• Apply a coat of engine oil to the #4 connecting rod cap seat and the connecting rod cap bolt threads.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+(A)
+
+ME-05341
+
+ME(H4DO)-280
+
+12FO_US.book
+
+281 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(17) Using ST, tighten the #4 connecting rod cap bolts to 10 N·m (1.0 kgf-m, 7.4 ft-lb) in numerical order
+as shown in the figure, then retighten the bolts to 22 N·m (2.2 kgf-m, 16.2 ft-lb) in numerical order as
+shown in the figure.
+ST 18270AA010 SOCKET (when using TORX® E12)
+ST 18270AA020 SOCKET (when using TORX® E14)
+
+ST
+
+(2)
+
+(1)
+
+ME-05657
+
+ME(H4DO)-281
+
+12FO_US.book
+
+282 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(18) Install the cam carrier mounting bolts at the locations shown in the figure.
+NOTE:
+This procedure is required to tighten the connecting rod cap bolts with specified angle using ST.
+
+ME-05343
+
+ME(H4DO)-282
+
+12FO_US.book
+
+283 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(19) Turn the crankshaft so that the #1 connecting rod cap (A) and #4 connecting rod cap (B) is located
+at the position shown in the figure using ST.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+(A)
+
+(B)
+ME-05344
+
+ME(H4DO)-283
+
+12FO_US.book
+
+284 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(20) Using ST1 and ST2, tighten the #2 connecting rod cap bolts and #4 connecting rod cap bolts with
+specified angle in numerical order as shown in the figure.
+NOTE:
+Attach the magnet used for securing the ST1 (ANGLE GAUGE) to the cam carrier mounting bolt attached in
+step (18).
+ST1 18854AA000 ANGLE GAUGE
+ST2 18270AA010 SOCKET (when using TORX® E12)
+ST2 18270AA020 SOCKET (when using TORX® E14)
+Tightening angle:
+137°±2°
+
+(2)
+(1)
+
+ST2
+ST1
+(2)
+(1)
+
+ST1
+
+ST2
+
+ME-05659
+
+ME(H4DO)-284
+
+12FO_US.book
+
+285 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(21) Turn the crankshaft so that the #2 connecting rod cap (A) and #3 connecting rod cap (B) is located
+at the position shown in the figure using ST.
+ST 18252AA000 CRANKSHAFT SOCKET
+
+ST
+
+(A)
+
+(B)
+
+ME-05346
+
+ME(H4DO)-285
+
+12FO_US.book
+
+286 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(22) Using ST1 and ST2, tighten the #2 connecting rod cap bolts and #3 connecting rod cap bolts with
+specified angle in numerical order as shown in the figure.
+NOTE:
+Attach the magnet used for securing the ST1 (ANGLE GAUGE) to the cam carrier mounting bolt attached in
+step (18).
+ST1 18854AA000 ANGLE GAUGE
+ST2 18270AA010 SOCKET (when using TORX® E12)
+ST2 18270AA020 SOCKET (when using TORX® E14)
+Tightening angle:
+137°±2°
+
+ST1
+(2)
+(1)
+
+ST2
+
+(2)
+(1)
+
+ST2
+ST1
+
+ME-05660
+
+(23) Remove the cam carrier mounting bolts attached at the locations shown in the figure.
+
+ME-05343
+
+ME(H4DO)-286
+
+12FO_US.book
+
+287 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+13) Set the cylinder block so that the oil pan side is on the upper side, and remove the A/C compressor bracket bolts and the power steering pump bracket bolts attached at the locations shown in the figure.
+
+ME-05292
+
+ME(H4DO)-287
+
+12FO_US.book
+
+288 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+14) Install the oil pan upper with oil pan to the cylinder block.
+(1) Apply liquid gasket to the mating surface of oil pan upper as shown in the figure.
+NOTE:
+• Before applying liquid gasket, degrease the old liquid gasket seal surface of the cylinder block and the oil
+pan upper.
+• Install within 5 min. after applying liquid gasket.
+• Apply liquid gasket 1.5 mm (0.0591 in) outside from the chamfer surface. However, application of liquid
+gasket on the chamfer surface around the bolt hole is allowed.
+Liquid gasket:
+THREE BOND 1217G (Part No. 0877Y0100) or equivalent
+Liquid gasket applying diameter:
+5±1 mm (0.1969±0.0394 in)
+:(A)
+
+(B)
+
+(B)
+ME-05347
+
+(A)
+
+Chamfer surface
+
+(B)
+
+1.5 mm (0.0591 in)
+
+ME(H4DO)-288
+
+12FO_US.book
+
+289 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(2) Install the O-ring to the cylinder block.
+NOTE:
+Use new O-rings.
+
+ME-05291
+
+ME(H4DO)-289
+
+12FO_US.book
+
+290 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(3) Set the oil pan with oil pan upper to the cylinder block, and tighten the bolts in numerical order as
+shown in the figure.
+NOTE:
+After tightening, if the liquid gasket is squeezed out onto the seal surface of the chain cover, completely remove any squeezed-out liquid gasket.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+(3)
+
+(1)
+(5)
+
+(6)
+
+(8)
+
+(A)
+
+(7)
+(B)
+(9)
+
+(10)
+
+(11)
+
+(12)
+
+(2)
+
+(4) (13)
+
+ME-05349
+
+(A)
+
+M8 × 25
+
+(B)
+
+M8 × 75
+
+ME(H4DO)-290
+
+12FO_US.book
+
+291 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+15) Set the thermostat to the oil pan upper, and install the thermostat cover.
+NOTE:
+Use a new gasket.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05289
+
+ME(H4DO)-291
+
+12FO_US.book
+
+292 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+16) Install the ST1, ST2, ST3 and ST4 to the cylinder block and oil pan upper.
+ST1 498457000 ENGINE STAND ADAPTER RH
+ST2 498457100 ENGINE STAND ADAPTER LH
+ST3 18362AA020 ADAPTER
+ST4 499817100 ENGINE STAND
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+ST4
+
+ST2
+
+ST1
+
+ST3
+
+ME-05288
+
+17) Install the crankshaft position sensor with crankshaft position sensor holder to the cylinder block LH.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05287
+
+18) Install the crankshaft position sensor plate with drive plate. (AT model) <Ref. to 4AT-73, INSTALLATION,
+Drive Plate.>
+19) Install the crankshaft position sensor plate with flywheel. (MT model) <Ref. to CL-12, INSTALLATION,
+Flywheel.>
+20) Install the clutch disc and cover. (MT model) <Ref. to CL-10, INSTALLATION, Clutch Disc and Cover.>
+
+ME(H4DO)-292
+
+12FO_US.book
+
+293 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+21) Install the PCV valve onto the cylinder block RH.
+NOTE:
+Apply liquid gasket to the bolt threads of PCV valve.
+Liquid gasket:
+THREE BOND 1141G or equivalent
+Tightening torque:
+23 N·m (2.3 kgf-m, 17.0 ft-lb)
+
+ME-05286
+
+22) Install the PCV hose assembly (A) and the vacuum hose (B) to cylinder block and PCV valve.
+NOTE:
+Use a new clamp for the PCV hose assembly (A), fit the cut out in the ST with the protrusion on the clamp
+as shown in the figure, and lock the clamp.
+ST 18353AA000 CLAMP PLIERS
+ST
+
+ST
+(B)
+
+(A)
+
+ME-05971
+
+ME(H4DO)-293
+
+12FO_US.book
+
+294 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+23) Install the knock sensor to the cylinder block LH.
+NOTE:
+Knock sensor must be positioned toward engine front so that the connector center position is within the range
+of 76.5 — 91.5° (shaded area).
+Tightening torque:
+24 N·m (2.4 kgf-m, 17.7 ft-lb)
+
+1.5
+15
+
+(A)
+
+ME-05351
+
+(A)
+
+Front of engine
+
+ME(H4DO)-294
+
+12FO_US.book
+
+295 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+24) Install the O-ring to the cylinder block and PCV connector.
+NOTE:
+Use new O-rings.
+
+ME-05970
+
+25) Install the water pipe assembly and PCV connector to the cylinder block.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05969
+
+ME(H4DO)-295
+
+12FO_US.book
+
+296 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+26) Install the engine rear hanger to the cylinder block RH.
+Tightening torque:
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+
+ME-05968
+
+27) Install the crank sprocket. <Ref. to ME(H4DO)-138, INSTALLATION, Crank Sprocket.>
+28) Install the cylinder head. <Ref. to ME(H4DO)-200, INSTALLATION, Cylinder Head.>
+29) Install the cam carrier. <Ref. to ME(H4DO)-164, INSTALLATION, Cam Carrier.>
+30) Install the rocker cover. <Ref. to ME(H4DO)-146, INSTALLATION, Rocker Cover.>
+31) Install the chain cover. <Ref. to ME(H4DO)-95, INSTALLATION, Chain Cover.>
+32) Install the tumble generator valve assembly. <Ref. to FU(H4DO)-86, INSTALLATION, Tumble Generator
+Valve Assembly.>
+33) Install the intake manifold. <Ref. to FU(H4DO)-32, INSTALLATION, Intake Manifold.>
+34) Install the engine to the vehicle. <Ref. to ME(H4DO)-57, INSTALLATION, Engine Assembly.>
+
+C: DISASSEMBLY
+1. CYLINDER BLOCK
+1) Remove the oil separator cover from cylinder block RH.
+
+ME-05356
+
+2) Remove the liquid gasket from cylinder block RH.
+
+ME(H4DO)-296
+
+12FO_US.book
+
+297 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+3) Remove the main gallery plug from cylinder block RH.
+
+ME-05348
+
+4) Remove the liquid gasket from the bolt holes in the cylinder block RH and the threaded portion of the main
+gallery plug.
+5) Remove the cylinder block plate from cylinder block LH.
+
+ME-05350
+
+ME(H4DO)-297
+
+12FO_US.book
+
+298 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+6) Remove the main gallery plug from cylinder block LH.
+
+ME-05357
+
+7) Remove the liquid gasket from the bolt holes in the cylinder block LH and the threaded portion of the main
+gallery plug.
+
+2. PISTON AND CONNECTING ROD
+
+(6)
+(5)
+(9)
+(8)
+
+(1)
+(7)
+(6)
+
+(2)
+
+(4)
+
+(2)
+(3)
+
+ME-05721
+
+(1)
+(2)
+(3)
+
+Connecting rod
+Connecting rod bearing
+Connecting rod cap
+
+(4)
+(5)
+(6)
+
+Piston
+Piston pin
+Circlip
+
+(7)
+(8)
+(9)
+
+Oil ring
+Second ring
+Top ring
+
+NOTE:
+To prevent confusion of various parts, mark each part.
+1) Remove the connecting rod bearing from connecting rod and connecting rod cap.
+2) Remove the piston rings using piston ring expander, and remove the oil ring by hand.
+NOTE:
+• Arrange the piston rings and oil rings in order so that they can be installed in their original positions.
+• Be careful not to confuse the piston rings and oil rings.
+
+ME(H4DO)-298
+
+12FO_US.book
+
+299 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+3) Remove the circlip on one end from the piston using a flat tip screwdriver.
+NOTE:
+Be careful not damage the piston and piston pin, by wrapping the tip of flat tip screwdriver with tape.
+4) Remove the piston pin from piston, and remove the connecting rod from piston.
+5) Remove the circlip on other end from the piston using a flat tip screwdriver.
+NOTE:
+Be careful not damage the piston and piston pin, by wrapping the tip of flat tip screwdriver with tape.
+
+D: ASSEMBLY
+1. CYLINDER BLOCK
+1) Install the oil separator cover to the cylinder block RH.
+(1) Apply liquid gasket to the mating surfaces of oil separator cover.
+NOTE:
+• Use new oil separator cover.
+• Before applying liquid gasket, degrease the old liquid gasket seal surface of cylinder block RH.
+• Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+Mating surface
+THREE BOND 1217G (Part No. K0877Y0100) or equivalent
+Liquid gasket applying diameter:
+4±1 mm (0.1772±0.0197 in)
+
+ME-05364
+
+ME(H4DO)-299
+

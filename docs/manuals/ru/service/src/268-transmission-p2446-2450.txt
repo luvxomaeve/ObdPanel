@@ -1,0 +1,372 @@
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Select Lever
+CONTROL SYSTEMS
+
+3. Select Lever
+A: REMOVAL
+1) Shift the select lever to “N” range.
+2) Disconnect the ground cable from battery.
+3) Lift up the vehicle.
+4) Remove the rear exhaust pipe. (non-turbo model) <Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust Pipe.>
+5) Remove the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-7, REMOVAL, Center Exhaust Pipe.>
+6) Remove the heat shield cover.
+
+11) Remove the parking brake lever boot.
+12) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+13) Remove the console side panel and console
+front panel. <Ref. to EI-50, CONSOLE FRONT
+PANEL, REMOVAL, Center Console.>
+14) Remove the indicator assembly.
+
+CS-01182
+
+15) Remove the harness clips from the bracket.
+16) Remove the blind.
+
+AT-04522
+
+7) Disconnect the cable from the arm COMPL.
+
+(B)
+CS-00897
+
+17) Disconnect the connectors, remove the four
+bolts and take out the select lever COMPL from vehicle body.
+(A)
+
+CS-00278
+
+(A) Adjusting nut
+(B) Arm COMPL
+
+8) Raise the claw of clamp to remove the select cable.
+CS-01183
+
+(A)
+CS-00279
+
+(A) Claw
+
+9) Lower the vehicle.
+10) Remove the grip.
+
+CS-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Select Lever
+CONTROL SYSTEMS
+
+B: INSTALLATION
+1) Set the select lever to vehicle body.
+2) Tighten the four bolts to install the select lever to
+vehicle body, and then connect the connector.
+(1) Temporarily tighten the bolt A.
+(2) Tighten the bolt B.
+(3) Tighten the bolt A.
+(4) Tighten the bolts C and D.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+C
+B
+
+D
+
+A
+
+CS-01184
+
+3) Install the harness clips to the bracket.
+4) Shift the select lever to “N” range.
+5) Install the blind.
+CAUTION:
+The blind should be installed so that it is securely caught by tabs of the plate guide COMPL.
+
+15) After the completion of adjustment, confirm that
+the select lever operates properly at all range positions.
+16) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+17) Install the rear exhaust pipe. (non-turbo model)
+<Ref. to EX(H4DO)-14, INSTALLATION, Rear Exhaust Pipe.>
+18) Remove the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-8, INSTALLATION,
+Center Exhaust Pipe.>
+19) Lower the vehicle.
+20) Connect the battery ground terminal.
+21) Inspect the following items. When a malfunction is found in the inspection, adjust the select cable and inhibitor switch. <Ref. to CS-27,
+ADJUSTMENT, Select Cable.> <Ref. to 4AT-52,
+ADJUSTMENT, Inhibitor Switch.>
+(1) Engine starts when the select lever is in “P”
+and “N” range, but not in other ranges.
+(2) Back-up light illuminates when the select lever is in the “R” range, but not in other ranges.
+(3) Select lever and indicator positions are
+matched.
+
+C: DISASSEMBLY
+1) Remove the gasket and plate COMPL.
+
+CS-00281
+
+CS-00897
+
+6) Install the indicator assembly.
+7) Install the console side panel and console front
+panel. <Ref. to EI-52, INSTALLATION, Center
+Console.>
+8) Install the console box. <Ref. to EI-49, INSTALLATION, Console Box.>
+9) Install the parking brake lever boot.
+10) Install the grip.
+11) Lift up the vehicle.
+12) Shift the range select lever to “N” range.
+13) Secure the select cable to the bracket. <Ref. to
+CS-26, INSTALLATION, Select Cable.>
+14) Adjust the select cable position. <Ref. to CS27, ADJUSTMENT, Select Cable.>
+
+2) Insert a flat tip screwdriver with a thin tip under
+the connector and disconnect each connector from
+the plate COMPL.
+
+CS-21
+
+CS-00797
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Select Lever
+CONTROL SYSTEMS
+
+3) Remove the spacer bolt and remove the plate
+guide COMPL.
+
+7) Raise the claw of connector.
+
+CS-00292
+CS-01072
+
+4) Remove the shift lock clamp, spring A, select lever rod, lock plate cushion, and bushing.
+
+8) Disconnect the terminals of the SPORT mode
+switch, “P” range switch, and solenoid unit from the
+connector, using a flat tip screwdriver with a thin tip.
+(B)
+
+(A)
+
+4 3
+2 1
+10 9 8 7 6 5
+
+(E)
+(D)
+(C)
+
+(C)
+
+(B)
+(A)
+CS-00378
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Shift lock clamp
+Spring A
+Select lever rod
+Lock plate cushion
+Bushing
+
+CS-00293
+
+(A) “P” range switch terminal
+(B) Solenoid unit terminals
+(C) SPORT mode switch terminal
+
+9) Remove the grommet.
+
+5) Remove the detent spring.
+
+CS-00296
+
+10) Pull out the spring pin.
+CS-00379
+
+6) Remove the solenoid unit.
+
+CS-00297
+
+CS-00381
+
+CS-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Select Lever
+CONTROL SYSTEMS
+
+11) Pull out the arm COMPL, remove the select lever COMPL, and remove the bracket arm detent
+and bushing.
+(D)
+(C)
+
+(B)
+
+3) Assemble in the reverse order of disassembly.
+NOTE:
+• When installing the plate guide COMPL, set the
+select lever to the “D” range (normal mode position), and be careful for the following points.
+• Insert protrusion (B) of the plate guide COMPL
+into the hole on the solenoid unit (A).
+• Insert link (D) of the shift lock release into link
+(C) of the solenoid unit.
+
+(A)
+a
+
+CS-00992
+
+(A)
+(B)
+(C)
+(D)
+
+Arm COMPL
+Selector lever COMPL
+Bracket arm detent
+Bushing
+
+b
+
+12) Remove the rod detent and spring detent from
+the bracket arm detent.
+
+a
+
+(B)
+
+(A)
+(A)
+(C)
+b
+
+(D)
+
+(B)
+(C)
+
+CS-01073
+CS-00383
+
+• Connect the switch and solenoid terminals to the
+connector.
+
+(A) Rod detent
+(B) Spring detent
+(C) Bracket arm detent
+
+(D) (C)
+
+(B) (A)
+
+D: ASSEMBLY
+1
+5
+
+1) Clean all the parts before assembly.
+2) Apply grease to each part. <Ref. to CS-3, AT
+SELECT LEVER, COMPONENT, General Description.>
+Grease:
+Except for shift lock part:
+NIGTIGHT LYW No. 2 grease or equivalent
+Shift lock part:
+SANKOL or equivalent
+
+2
+6
+
+7
+(E)
+
+3 4
+8 9 10
+(F)
+
+CS-00386
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+CS-23
+
+“P” range switch (color code: red)
+“P” range switch (color code: red)
+Solenoid unit (color code: black)
+Solenoid unit (color code: blue/red)
+SPORT mode switch (color code: white)
+SPORT mode switch (color code: black)
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Select Lever
+CONTROL SYSTEMS
+
+4) After completing installation, shift the select lever from “P” range to “D” range, then check whether the indicator and select lever matches, whether
+the pointer and position mark matches and whether
+the operating force occurs.
+
+E: INSPECTION
+1) Inspect the removed parts by comparing with
+new parts for deformation, damage and wear. Repair or replace if defective.
+2) Confirm the select lever assembly operating
+condition before assembly. Normal if it operates
+smoothly.
+
+CS-24
+

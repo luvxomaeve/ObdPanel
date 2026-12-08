@@ -1,0 +1,330 @@
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+PERIODIC MAINTENANCE SERVICES
+
+3. Engine Oil
+A: REPLACEMENT
+CAUTION:
+If the engine oil is spilt over exhaust pipe or the under cover, wipe it off with cloth to avoid emitting
+smoke or causing a fire.
+
+1. NON-TURBO MODEL
+1) Open the oil filler cap for quick draining of engine oil.
+2) Lift up the vehicle.
+3) Drain engine oil by loosening the engine oil drain plug.
+NOTE:
+Prepare the container for draining of engine oil.
+
+LU-02729
+
+4) After draining the engine oil, tighten the engine oil drain plug.
+NOTE:
+Use a new drain plug gasket.
+Tightening torque:
+41.7 N·m (4.3 kgf-m, 30.8 ft-lb)
+5) Lower the vehicle.
+6) Select engine oil of adequate quality and viscosity and fill it through the oil filler duct to the “F” line on the
+oil level gauge. Make sure that the vehicle is parked on a level surface when checking oil level.
+Recommended oil:
+Refer to the “RM” section for the recommended oil. <Ref. to RM-2, LUBRICANTS, RECOMMENDED
+MATERIALS, Recommended Materials.>
+Engine oil capacity:
+Refer to “SPC” section for engine oil capacity. <Ref. to SPC-4, CAPACITY, Forester.>
+CAUTION:
+It is acceptable to fill an engine with oil of another brand when replacing the oil, but make sure to use
+an oil with an API standard and SAE viscosity number specified by Subaru.
+NOTE:
+The proper viscosity oil helps the engine maintain its ideal temperature, and cranking speed increased by reducing viscosity friction in hot condition.
+7) Close the oil filler cap.
+8) Start the engine to circulate the oil in engine room.
+
+PM-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+PERIODIC MAINTENANCE SERVICES
+
+9) After stopping the engine, recheck the oil level.
+
+9) After stopping the engine, recheck the oil level. If
+necessary, add engine oil up to the “F” line on oil
+level gauge.
+
+2. TURBO MODEL
+1) Open the engine oil filler cap for quick draining of
+engine oil.
+2) Lift up the vehicle.
+3) Drain engine oil by loosening the engine oil drain
+plug.
+NOTE:
+Prepare the container for draining of engine oil.
+
+LU-02424
+
+4) Tighten the engine oil drain plug after draining
+engine oil.
+NOTE:
+Use a new drain plug gasket.
+Tightening torque:
+44 N·m (4.5 kgf-m, 32.5 ft-lb)
+
+LU-02424
+
+5) Lower the vehicle.
+6) Using engine oil of proper quality and viscosity,
+fill engine oil through the filler duct to the “F” line on
+the oil level gauge. Make sure that the vehicle is
+parked on a level surface when checking oil level.
+Recommended oil:
+Refer to the “RM” section for the recommended oil. <Ref. to RM-2, LUBRICANTS,
+RECOMMENDED MATERIALS, Recommended Materials.>
+Engine oil capacity:
+Refer to “SPC” section for engine oil capacity. <Ref. to SPC-4, CAPACITY, Forester.>
+7) Close the engine oil filler cap.
+8) Start the engine to circulate the oil in engine
+room.
+
+PM-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+PERIODIC MAINTENANCE SERVICES
+
+B: INSPECTION
+CAUTION:
+If the engine oil is spilt over exhaust pipe or the under cover, wipe it off with cloth to avoid emitting
+smoke or causing a fire.
+
+1. NON-TURBO MODEL
+1) Park the vehicle on a level surface.
+2) Remove the oil level gauge and wipe away the oil.
+3) Reinsert the oil level gauge all the way. Be sure that the oil level gauge is correctly inserted and properly
+orientated.
+4) Pull out the oil level gauge again, and check the oil level. If the engine oil level is below “L” line, check for
+oil leakage from engine and add oil to bring the level up to “F” line.
+5) Start the engine to circulate the oil in engine room.
+6) After turning off the engine, wait a few minutes for the oil to return to the oil pan before checking the level.
+NOTE:
+• To prevent overfilling of engine oil, do not add oil above “F” line when the engine is cold.
+• As the oil level gauge is used for daily maintenance, “F” line and “L” line is set assuming that the engine
+is cold.
+
+(A)
+(C)
+(B)
+
+(E)
+(D)
+
+LU-02848
+
+(A)
+(D)
+
+Oil level gauge
+“L” line
+
+(B)
+(E)
+
+Oil filler cap
+Approx. 1.0 2 (1.1 US qt, 0.9 Imp
+qt)
+
+PM-8
+
+(C)
+
+“F” line
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+PERIODIC MAINTENANCE SERVICES
+
+2. TURBO MODEL
+1) Park the vehicle on a level surface.
+2) Remove the oil level gauge and wipe away the
+oil.
+3) Reinsert the oil level gauge all the way. Be sure
+that the oil level gauge is correctly inserted and
+properly orientated.
+4) Pull out the oil level gauge again, and check the
+oil level. If the engine oil level is below “L” line,
+check for oil leakage from engine and add oil to
+bring the level up to “F” line.
+5) Start the engine to circulate the oil in engine
+room.
+6) After turning off the engine, wait a few minutes
+for the oil to return to the oil pan before checking
+the level.
+NOTE:
+• Just after driving or while the engine is warm, engine oil level shows in the range between the “F”
+line and the notch mark. This is caused by thermal
+expansion of engine oil.
+• To prevent overfilling of engine oil, do not add oil
+above “F” line when the engine is cold.
+• As the oil level gauge is used for daily maintenance, “F” line and “L” line is set assuming that the
+engine is cold.
+
+(F)
+(A)
+(C)
+(B)
+
+(E)
+(D)
+
+LU-02460
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+Oil level gauge
+Engine oil filler cap
+“F” line
+“L” line
+Approx. 1.0 2 (1.1 US qt, 0.9 Imp qt)
+Notch mark
+
+PM-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil Filter
+PERIODIC MAINTENANCE SERVICES
+
+4. Engine Oil Filter
+A: REPLACEMENT
+CAUTION:
+If the engine oil is spilt over exhaust pipe or the under cover, wipe it off with cloth to avoid emitting
+smoke or causing a fire.
+
+1. NON-TURBO MODEL
+1) When there is water or dirt on the oil filter installation portion, clean the relevant area by applying air.
+2) Remove the oil filter using ST.
+ST 18332AA000 OIL FILTER WRENCH
+
+LU-02849
+
+3) Clean the oil filter installing surface on the chain cover.
+4) Obtain a new oil filter and apply a thin coat of engine oil to the seal rubber.
+5) Install the oil filter turning it by hand, being careful not to damage the seal rubber of the oil filter.
+6) Tighten more (approx. 3/4 turn) after the seal rubber contacts the chain cover. When using a torque
+wrench, tighten to 14 N·m (1.4 kgf-m, 10.3 ft-lb).
+7) After installation, check the engine oil level, and check there is no leakage. <Ref. to PM-8, INSPECTION,
+Engine Oil.>
+
+PM-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil Filter
+PERIODIC MAINTENANCE SERVICES
+
+2. TURBO MODEL
+1) Set the vehicle on a lift.
+2) Lift up the vehicle.
+3) Remove the service hole cover clip located on
+the under cover.
+
+LU-02456
+
+4) Rotate the service hole cover in the arrow direction.
+
+8) Install the oil filter turning it by hand, being careful not to damage the seal rubber of the oil filter.
+CAUTION:
+Do not tighten excessively, or oil may leak.
+• Tighten the oil filter (Black) with an outer diameter of 68 mm (2.68 in) (approx. 1 rotation) after the
+seal rubber of the oil filter comes in contact with cylinder block. When using a torque wrench, tighten to
+14 N·m (1.4 kgf-m, 10.3 ft-lb).
+• Tighten the oil filter (Blue) with an outer diameter
+of 67.4 mm (2.65 in) (approx. 7/8 rotation) after the
+seal rubber of the oil filter comes in contact with cylinder block. When using a torque wrench, tighten to
+12 N·m (1.2 kgf-m, 8.9 ft-lb).
+9) Return the service hole cover to its original position.
+10) Check the engine oil level. <Ref. to PM-8, INSPECTION, Engine Oil.>
+11) Lower the vehicle.
+
+B: INSPECTION
+1) Start the engine, and make sure that no oil is
+leaking around seal rubber.
+
+LU-02457
+
+5) Remove the oil filter.
+• Oil filter (Black)
+Remove using the ST.
+ST 18332AA000 OIL FILTER WRENCH (OUTER DIAMETER: 68 MM (2.68
+IN) FOR OIL FILTER)
+• Oil filter (Blue)
+Remove using a general tool (65/67 mm 14 Flutes).
+
+NOTE:
+The filter element and filter case are permanently
+jointed; therefore, interior cleaning is not necessary.
+2) Check the engine oil level. <Ref. to PM-8, INSPECTION, Engine Oil.>
+
+LU-02459
+
+6) Clean the oil filter installing surface of cylinder
+block.
+7) Obtain a new oil filter and apply a thin coat of engine oil to the seal rubber.
+
+PM-11
+

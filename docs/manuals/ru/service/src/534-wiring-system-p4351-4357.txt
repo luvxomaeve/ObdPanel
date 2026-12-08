@@ -1,0 +1,1081 @@
+12FO_US.book
+
+211 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Instrument Panel Wiring Harness
+WIRING SYSTEM
+
+60.Instrument Panel Wiring Harness
+A: LOCATION
+
+i51
+i53
+i54
+i55
+i59
+i76
+i79
+i82
+i83
+i84
+
+Connector
+Pole
+Color
+28
+28
+20
+10
+40
+6
+12
+4
+4
+1
+24
+28
+2
+16
+12
+2
+10
+25
+6
+Gray
+4
+4
+35
+Dark gray
+
+Area
+B-5
+C-1
+C-2
+C-2
+B-2
+C-4
+C-4
+B-3
+C-4
+C-4
+C-3
+C-3
+B-4
+C-5
+C-5
+C-3
+C-3
+C-5
+C-2
+B-1
+B-1
+B-1
+
+i85
+
+20
+
+C-4
+
+8
+16
+14
+6
+40
+4
+4
+28
+20
+4
+4
+4
+
+C-4
+C-4
+C-4
+C-4
+B-4
+B-1
+B-4
+C-1
+C-1
+B-1
+B-1
+B-2
+
+8
+
+C-4
+
+No.
+i1
+i3
+i5
+i6
+i10
+i15
+i16
+i22
+i24
+i29
+i50
+
+i86
+i87
+i88
+i97
+i98
+i101
+i102
+i106
+i107
+i120
+i146
+
+16
+5
+i147
+10
+White or natural color
+
+C-4
+C-4
+C-4
+
+No.
+B36
+B38
+
+AD1
+
+R98
+R99
+
+D83
+
+Connecting to
+Description
+Bulkhead wiring harness
+Fuse & relay box (F/B)
+Remote control mirror switch
+Combination meter
+Blower fan switch (manual A/C)
+A/C control panel (manual A/C)
+Hazard switch
+Front accessory power supply socket & pocket light
+Audio bracket ground
+Navigation unit (DVD)
+Navigation unit (SD card)
+Sunload sensor
+Rear wiring harness RH
+Rear wiring harness RH
+In-vehicle sensor
+Clock
+Front door cord RH
+Illumination control switch
+Joint connector
+Body integrated unit
+Audio connector
+Audio
+Audio (without handsfree microphone)
+Audio (with handsfree microphone)
+Navigation unit (DVD)
+Navigation unit (SD card)
+A/C control panel (auto A/C)
+Joint ground connector
+
+D84
+R167
+
+Front door cord LH
+Rear wiring harness LH
+CAN joint connector
+Joint connector (with navigation system)
+Audio
+Navigation unit (DVD)
+Navigation unit (SD card)
+Navigation unit (DVD)
+Navigation unit (SD card)
+
+WI-211
+
+12FO_US.book
+
+212 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Instrument Panel Wiring Harness
+WIRING SYSTEM
+
+1
+
+2
+
+3
+
+4
+
+5
+
+A
+
+A
+
+i82
+i106
+
+i51
+
+i88
+
+i83
+i120
+
+i1
+
+i10
+
+i107
+
+i59
+
+i22
+
+B
+
+B
+
+i98
+i97
+
+i84
+i85
+i16
+i15
+
+*4
+
+i147
+
+i3
+
+i76
+
+*3
+
+C
+
+*3
+
+i55
+
+i101
+
+i147
+
+i87
+
+i54
+
+*4
+
+GB-11
+
+*5
+
+i79
+
+C
+
+i53
+
+i146
+
+i5
+i6
+
+i102
+
+i87
+*4
+
+i50
+
+i146
+i29
+
+i86 *2
+
+GB-10
+i24
+
+i86
+
+*1
+
+D
+
+D
+*1 : WITHOUT HANDSFREE MICROPHONE
+*2 : WITH HANDSFREE MICROPHONE
+*3 : DVD NAVIGATION
+*4 : SD CARD NAVIGATION
+*5 : AUDIO, DVD NAVIGATION
+
+1
+
+2
+
+3
+
+WI-212
+
+4
+
+5
+
+WI-34124
+
+12FO_US.book
+
+213 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiring Harness
+WIRING SYSTEM
+
+61.Rear Wiring Harness
+A: LOCATION
+Connector
+No.
+Pole
+Color
+R1
+24
+R3
+24
+R4
+1
+R9
+3
+R10
+8
+R12
+3
+R13
+8
+R15
+12
+R16
+3
+R41
+4
+R43
+8
+R44
+4
+R47
+3
+Black
+R50
+16
+R52
+3
+R55
+2
+R57
+12
+R58
+6
+Gray
+R59
+2
+R68
+2
+Dark gray
+R72
+2
+Gray
+R73
+2
+Gray
+R74
+2
+R75
+6
+R98
+16
+R99
+12
+R108
+4
+R110
+2
+Black
+R128
+5
+R139
+3
+R142
+2
+Black
+R167
+20
+R168
+20
+R170
+2
+R171
+2
+R284
+6
+R305
+2
+R310
+8
+R311
+2
+R312
+6
+: White or natural color
+
+Area
+B-1
+C-3
+C-3
+C-4
+C-4
+B-2
+B-2
+B-4
+A-3
+C-3
+B-3
+B-3
+B-4
+B-1
+A-3
+A-3
+B-4
+B-4
+B-5
+B-4
+B-4
+B-4
+A-3
+A-4
+B-1
+B-1
+C-3
+C-3
+A-3
+B-3
+B-3
+C-3
+C-3
+B-3
+B-5
+B-3
+C-4
+B-2
+B-3
+C-3
+
+No.
+B97
+B99
+
+D22
+D28
+R57
+
+B90
+R74
+R15
+
+R55
+i53
+i54
+
+Connecting to
+Description
+Bulkhead wiring harness
+Parking brake switch
+Front door switch LH
+Rear door cord LH
+Front door switch RH
+Rear door cord RH
+Fuel cord
+Rear door switch RH
+Seat heater LH
+Seat heater switch
+Seat heater RH
+Fuel tank pressure sensor
+Bulkhead wiring harness
+Room light
+Sunroof cord
+Rear wiring harness
+Fuel pump ASSY
+Fuel sub level sensor
+Pressure control solenoid valve
+Rear ABS wheel speed sensor RH
+Rear ABS wheel speed sensor LH
+Roof cord
+Sunroof motor assembly
+Instrument panel wiring harness
+
+i102
+
+Seat belt switch LH
+Power seat LH
+Sunroof switch
+Rear view mirror
+Fuel pump condenser
+Instrument panel wiring harness
+Fuse & relay box (F/B)
+Remote control back rest actuator RH
+Remote control back rest actuator LH
+AUX input terminal
+Cup holder
+Spot map light (handsfree microphone)
+Rear accessory power supply socket (console)
+Sub woofer
+
+WI-213
+
+12FO_US.book
+
+214 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiring Harness
+WIRING SYSTEM
+
+No.
+AB17
+AB18
+AB19
+AB21
+AB23
+AB24
+AB26
+AB28
+AB34
+AB35
+AB41
+AB53
+AB56
+
+Connector
+Pole
+Color
+24
+Yellow
+24
+Yellow
+4
+Yellow
+2
+Black
+4
+Yellow
+4
+Yellow
+2
+Black
+4
+Yellow
+4
+Yellow
+2
+Black
+2
+Yellow
+6
+Gray
+3
+Brown
+
+Area
+C-2
+C-2
+C-3
+C-4
+C-4
+B-2
+B-2
+B-2
+A-3
+C-3
+B-4
+B-2
+B-3
+
+Connecting to
+Description
+
+No.
+Airbag CM
+
+Side airbag module LH
+Pretensioner LH
+Side airbag sensor LH
+Side airbag module RH
+Pretensioner RH
+Side airbag sensor RH
+Curtain airbag sensor RH
+Fuse & relay box (F/B)
+Satellite safing sensor
+Occupant detection control module
+Belt tension sensor
+
+WI-214
+
+12FO_US.book
+
+215 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiring Harness
+WIRING SYSTEM
+
+1
+
+2
+
+3
+
+4
+
+5
+
+R52
+
+A
+
+A
+R75
+
+R16
+
+R128
+R74
+
+AB34
+
+R55
+R170
+R139
+
+R310
+
+R15
+R57
+
+AB56
+R98
+R1
+
+R13
+
+R58
+
+AB26
+
+R50
+
+R47
+
+R59
+
+AB28
+R12
+
+B
+
+R44
+
+R142
+
+AB53
+
+GB-8
+R99
+
+R311
+
+B
+
+R68
+
+R72
+
+R43
+
+R171
+
+R73
+AB41
+
+AB24
+
+R284
+
+R4
+
+R312
+R10
+R41
+
+R110
+R9
+
+AB18
+
+AB19
+
+C
+
+R108
+
+AB21
+
+R305
+
+C
+
+AB23
+
+AB17
+
+R167
+
+AB35
+R3
+R168
+
+D
+
+D
+
+1
+
+2
+
+3
+
+WI-215
+
+4
+
+5
+
+WI-31163
+
+12FO_US.book
+
+216 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Cord
+WIRING SYSTEM
+
+62.Door Cord
+A: LOCATION
+Connector
+No.
+Pole
+Color
+D2
+2
+D3
+6
+D4
+2
+Black
+8
+D5
+10
+D7
+16
+D10
+2
+D11
+8
+Black
+D12
+2
+D13
+6
+Dark gray
+D14
+2
+Black
+8
+D15
+10
+D17
+8
+D18
+2
+D20
+2
+D22
+8
+D23
+2
+D24
+6
+D25
+8
+D26
+2
+D28
+8
+D29
+2
+D30
+6
+D31
+8
+D32
+2
+D72
+2
+D83
+25
+D84
+28
+D102
+3
+D125
+5
+: White or natural color
+
+Area
+C-4
+B-2
+C-3
+C-3
+C-3
+B-4
+C-4
+C-3
+B-2
+C-4
+B-2
+B-2
+B-2
+B-2
+C-4
+B-3
+C-4
+C-4
+B-4
+B-4
+B-5
+B-3
+B-3
+B-3
+B-3
+B-3
+B-3
+B-2
+C-3
+C-4
+B-2
+
+No.
+
+B101
+
+R10
+
+R13
+
+i76
+i101
+
+Connecting to
+Description
+Front door speaker LH
+Front power window motor RH
+Front door tweeter LH
+Outer mirror assembly LH (without mirror heater)
+Outer mirror assembly LH (with mirror heater)
+Power window main switch
+Door step light LH
+Bulkhead wiring harness
+Front door speaker RH
+Front power window motor LH
+Front door tweeter RH
+Outer mirror assembly RH (without mirror heater)
+Outer mirror assembly RH (with mirror heater)
+Front power window sub-switch
+Front door lock actuator LH
+Door step light RH
+Rear wiring harness
+Rear door speaker LH
+Rear power window motor LH
+Rear power window sub-switch LH
+Rear door lock actuator LH
+Rear wiring harness
+Rear door speaker RH
+Rear power window motor RH
+Rear power window sub-switch RH
+Rear door lock actuator RH
+Front door lock actuator RH
+Instrument panel wiring harness
+Power window main switch
+Passenger’s seat door lock switch
+
+WI-216
+
+12FO_US.book
+
+217 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Cord
+WIRING SYSTEM
+
+1
+
+2
+
+3
+
+4
+
+5
+
+A
+
+A
+
+D125
+
+*1
+*2
+
+D30
+
+D15
+
+D31
+D32
+
+D17
+
+D15
+D14
+
+B
+
+B
+
+D25
+D26
+
+D29
+
+D83
+
+*1
+
+D5
+
+D28
+
+D102
+
+D24
+
+D7
+*2
+
+D18
+
+D5
+
+D72
+
+D4
+
+D20
+D3
+D23
+
+D12
+D84
+
+C
+
+D22
+D13
+
+C
+
+D10
+
+D2
+
+D11
+
+D
+
+D
+
+*1 : WITHOUT MIRROR HEATER
+*2 : WITH MIRROR HEATER
+
+1
+
+2
+
+3
+
+WI-217
+
+4
+
+5
+
+WI-31164
+

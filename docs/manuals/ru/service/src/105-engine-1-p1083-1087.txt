@@ -1,0 +1,618 @@
+12FO_US.book
+
+211 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+11
+
+12
+
+13
+
+14
+
+15
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 12.
+FUEL INJECTOR CONNECTOR.
+Measure the resistance of harness between
+ECM and fuel injector connector on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 — (E5) No. 1:
+#2 (B134) No. 11 — (E16) No. 1:
+#3 (B134) No. 12 — (E6) No. 1:
+#4 (B134) No. 13 — (E17) No. 1:
+Is the resistance 5 — 20 Ω?
+
+Go to step 13.
+
+Is the voltage 10 V or more?
+
+Repair the poor
+contact of all connectors in fuel
+injector circuit.
+
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+FUEL INJECTOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from fuel injector
+on faulty cylinders.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ECM and
+chassis ground on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 (+) — Chassis ground (–
+):
+#2 (B134) No. 11 (+) — Chassis ground (–
+):
+#3 (B134) No. 12 (+) — Chassis ground (–
+):
+#4 (B134) No. 13 (+) — Chassis ground (–
+):
+CHECK FUEL INJECTOR.
+Is the resistance 5 — 20 Ω?
+1) Turn the ignition switch to OFF.
+2) Measure the resistance between fuel injector terminals on faulty cylinder.
+Terminals
+No. 1 — No. 2:
+
+Repair the short
+circuit to power in
+the harness
+between the ECM
+and fuel injector.
+
+CHECK FUEL INJECTOR.
+Measure the resistance between fuel injector
+terminals on faulty cylinder.
+Terminals
+No. 1 — No. 2:
+CHECK POWER SUPPLY LINE.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between fuel injector
+and engine ground on faulty cylinders.
+Connector & terminal
+#1 (E5) No. 2 (+) — Engine ground (–):
+#2 (E16) No. 2 (+) — Engine ground (–):
+#3 (E6) No. 2 (+) — Engine ground (–):
+#4 (E17) No. 2 (+) — Engine ground (–):
+
+EN(H4DO)(diag)-211
+
+Go to step 16.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and fuel injector connector
+• Poor contact of
+coupling connector
+Replace the faulty
+fuel injector. <Ref.
+to FU(H4DO)-77,
+Fuel Injector.>
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+the main relay connector and fuel injector connector on
+faulty cylinders
+• Poor contact of
+coupling connector
+• Poor contact of
+main relay connector
+Go to step 15.
+
+Replace the faulty
+fuel injector. <Ref.
+to FU(H4DO)-77,
+Fuel Injector.>
+
+12FO_US.book
+
+212 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+Step
+CHECK INSTALLATION CONDITION OF
+CAMSHAFT POSITION SENSOR/CRANKSHAFT POSITION SENSOR.
+
+Check
+Yes
+No
+Is the camshaft position sensor Tighten the cam- Go to step 17.
+or crankshaft position sensor
+shaft position senloosely installed?
+sor or crankshaft
+position sensor.
+<Ref. to
+FU(H4DO)-60,
+INSTALLATION,
+Camshaft Position
+Sensor.> <Ref. to
+FU(H4DO)-54,
+INSTALLATION,
+Crankshaft Position Sensor.>
+CHECK CRANKSHAFT POSITION SENSOR Is the crankshaft position sen- Replace the crank- Go to step 18.
+PLATE.
+sor plate rusted or does it have shaft position senbroken teeth?
+sor plate. <Ref. to
+ME(H4DO)-231,
+Cylinder Block.>
+CHECK INSTALLATION CONDITION OF
+Is the timing chain dislocated Correct the instal- Go to step 19.
+TIMING CHAIN.
+from its proper position?
+lation condition of
+Turn the crankshaft using ST, and align the
+timing chain. <Ref.
+alignment mark on crank sprocket with alignto ME(H4DO)-107,
+ment mark on cylinder block.
+Timing Chain
+ST 18252AA000
+CRANKSHAFT
+Assembly.>
+SOCKET
+CHECK ELECTRONIC THROTTLE CONIs the resistance less than 1 Ω? Go to step 20.
+Replace the elecTROL RELAY.
+tronic throttle con1) Turn the ignition switch to OFF.
+trol relay. <Ref. to
+2) Remove the electronic throttle control relay.
+FU(H4DO)-107,
+3) Connect the battery to terminals No. 31 and
+Electronic Throttle
+No. 32 of electronic throttle control relay.
+Control Relay.>
+4) Measure the resistance between electronic
+throttle control relay terminals.
+Terminals
+No. 29 — No. 30:
+CHECK POWER SUPPLY OF ELECTRONIC Is the voltage 10 V or more?
+Go to step 21.
+Repair the open or
+THROTTLE CONTROL RELAY.
+ground short circuit
+Measure the voltage between electronic throttle
+of power supply
+control relay connector and chassis ground.
+circuit.
+Connector & terminal
+(B220) No. 29 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+Repair the short
+Go to step 22.
+ELECTRONIC THROTTLE CONTROL REcircuit to power in
+LAY CONNECTOR.
+the harness
+1) Disconnect the connector from ECM.
+between ECM and
+2) Turn the ignition switch to ON.
+electronic throttle
+3) Measure the voltage between electronic
+control relay conthrottle control relay connector and chassis
+nector.
+ground.
+Connector & terminal
+(B220) No. 32 (+) — Chassis ground (–):
+
+EN(H4DO)(diag)-212
+
+12FO_US.book
+
+213 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+22
+
+23
+
+24
+
+25
+
+26
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 23.
+ELECTRONIC THROTTLE CONTROL REmore?
+LAY CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Measure the resistance between electronic
+throttle control relay connector and chassis
+ground.
+Connector & terminal
+(B220) No. 32 — Chassis ground:
+(B220) No. 30 — Chassis ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 24.
+ELECTRONIC THROTTLE CONTROL RELAY CONNECTOR.
+Measure the resistance of harness between
+ECM and electronic throttle control relay connector.
+Connector & terminal
+(B135) No. 17 — (B220) No. 32:
+(B135) No. 7 — (B220) No. 30:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 25.
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+electronic throttle control.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 19 — Chassis ground:
+(B134) No. 18 — Chassis ground:
+(B134) No. 18 — (B136) No. 4:
+(B134) No. 28 — Chassis ground:
+CHECK SHORT CIRCUIT INSIDE THE ECM. Is the resistance 1 MΩ or
+Go to step 26.
+1) Connect the connector to ECM.
+more?
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 6 — Engine ground:
+(E57) No. 4 — Engine ground:
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 27.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Disconnect the connector from ECM.
+2) Measure the resistance of harness between
+ECM and electronic throttle control connector.
+Connector & terminal
+(B134) No. 18 — (E57) No. 6:
+(B134) No. 28 — (E57) No. 4:
+(B134) No. 29 — (E57) No. 3:
+
+EN(H4DO)(diag)-213
+
+No
+Repair the short
+circuit in harness
+to ground between
+ECM and electronic throttle control relay
+connector.
+
+Repair the open
+circuit in harness
+between ECM and
+electronic throttle
+control relay connector.
+
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+Replace the ECM if
+defective. <Ref. to
+FU(H4DO)-101,
+Engine Control
+Module (ECM).>
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and electronic throttle control
+connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+214 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+27
+
+28
+
+29
+
+30
+
+31
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 5 Ω? Go to step 28.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Connect the connector to ECM.
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 3 — Engine ground:
+
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 5 V or more?
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 6 (+) — Engine ground (–):
+(E57) No. 4 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM connectors.
+Connector & terminal
+(B134) No. 19 — (B134) No. 18:
+(B134) No. 19 — (B134) No. 28:
+CHECK SENSOR OUTPUT.
+Is the value of «Main-Throttle
+1) Connect all connectors.
+Sensor» 0.81 — 0.87 V?
+2) Turn the ignition switch to ON.
+3) Read the value of «Main-Throttle Sensor»
+using Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+Is the value of «Sub-Throttle
+CHECK SENSOR OUTPUT.
+Read the value of «Sub-Throttle Sensor» using Sensor» 1.64 — 1.70 V?
+Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+EN(H4DO)(diag)-214
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 29.
+
+Go to step 30.
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+
+Go to step 31.
+
+Repair the poor
+contact of electronic throttle control connector.
+Replace the electronic throttle control if defective.
+<Ref. to
+FU(H4DO)-17,
+Throttle Body.>
+
+Go to step 32.
+
+Repair the poor
+contact of electronic throttle control connector.
+Replace the electronic throttle control if defective.
+<Ref. to
+FU(H4DO)-17,
+Throttle Body.>
+
+12FO_US.book
+
+215 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+32
+
+33
+
+34
+
+35
+
+36
+
+37
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 33.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+electronic throttle control.
+3) Measure the resistance between ECM and
+electronic throttle control connector.
+Connector & terminal
+(B134) No. 2 — (E57) No. 2:
+(B134) No. 1 — (E57) No. 1:
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 5 V or more?
+Repair the short
+ELECTRONIC THROTTLE CONTROL CONcircuit to power in
+NECTOR.
+harness between
+1) Connect the connector to ECM.
+ECM and elec2) Turn the ignition switch to ON.
+tronic throttle con3) Measure the voltage between electronic
+trol connector.
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 2 (+) — Engine ground (–):
+(E57) No. 1 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 35.
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 2 — Engine ground:
+(E57) No. 1 — Engine ground:
+CHECK HARNESS BETWEEN ELECTRONIC Is the resistance 1 MΩ or
+Go to step 36.
+THROTTLE CONTROL CONNECTOR.
+more?
+Measure the resistance between electronic
+throttle control connectors.
+Connector & terminal
+(E57) No. 2 — (E57) No. 1:
+CHECK ELECTRONIC THROTTLE CONIs the resistance less than 5 Ω? Go to step 37.
+TROL GROUND CIRCUIT.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 3 — Chassis ground:
+(B134) No. 4 — Chassis ground:
+(B134) No. 6 — Chassis ground:
+(B137) No. 1 — Chassis ground:
+(B137) No. 3 — Chassis ground:
+CHECK ELECTRONIC THROTTLE CONTROL.
+Measure the resistance between electronic
+throttle control terminals.
+Terminals
+No. 2 — No. 1:
+
+Is the resistance 50 Ω or less? Go to step 38.
+
+EN(H4DO)(diag)-215
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and electronic throttle control
+connector
+• Poor contact of
+coupling connector
+Go to step 34.
+
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+
+Repair the short
+circuit of harness
+between ECM and
+electronic throttle
+control connector.
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+coupling connector
+Replace the electronic throttle control. <Ref. to
+FU(H4DO)-17,
+Throttle Body.>
+

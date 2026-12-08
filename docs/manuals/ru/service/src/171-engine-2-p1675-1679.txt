@@ -1,0 +1,361 @@
+12FO_US.book
+
+97 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+2) Using the piston, insert the piston ring and oil
+ring into the cylinder block so that they are perpendicular to the cylinder wall, and measure the piston
+ring gap using a thickness gauge.
+
+Top ring
+Piston ring gap
+
+Second ring
+Oil ring rail
+
+Standard
+mm (in)
+0.20 — 0.25
+(0.0079 — 0.0098)
+0.37 — 0.52
+(0.015 — 0.020)
+0.20 — 0.50
+(0.0079 — 0.0197)
+
+5. CONNECTING ROD
+1) Replace the connecting rod, if the large or small
+end thrust surface is damaged.
+2) Check for bend or twist using a connecting rod
+aligner. Replace the connecting rod if the bend or
+twist exceeds the limit.
+Limit of bend or twist per 100 mm (3.94 in) in
+length:
+0.10 mm (0.0039 in)
+(A)
+
+(B)
+
+ME-00177
+
+3) Fit the piston ring straight into the piston ring
+groove, then measure the clearance between piston ring and piston ring groove with a thickness
+gauge.
+
+(A)
+
+(B)
+
+NOTE:
+Before measuring the clearance, clean the piston
+ring groove and piston ring.
+
+Clearance between
+piston ring and piston
+ring groove
+
+Top ring
+Second ring
+
+Standard
+mm (in)
+0.040 — 0.080
+(0.0016 — 0.0031)
+0.030 — 0.070
+(0.0012 — 0.0028)
+
+ME-05475
+
+(A) Thickness gauge
+(B) Connecting rod
+
+3) Install the connecting rod with bearings attached
+to the crankshaft, and measure the thrust clearance using a thickness gauge. If the thrust clearance exceeds the standard or uneven wear is
+found, replace the connecting rod.
+Connecting rod thrust clearance:
+Standard
+0.070 — 0.330 mm (0.0028 — 0.0130 in)
+
+ME-00178
+
+ME-00180
+
+4) Inspect the connecting rod bearing for scar,
+peeling, seizure, melting, wear, etc.
+
+ME(H4DOTC)-97
+
+12FO_US.book
+
+98 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+5) Measure the oil clearance on each connecting
+rod bearing using plastigauge. If any oil clearance
+is not within the standard, replace the defective
+bearing with a new part of standard size or undersize as necessary.
+Connecting rod oil clearance:
+Standard
+0.017 — 0.045 mm (0.0007 — 0.0018 in)
+Unit: mm (in)
+Bearing
+Standard
+0.03 (0.0012)
+Undersize
+0.05 (0.0020)
+Undersize
+0.25 (0.0098)
+Undersize
+
+Bearing size
+(Thickness at center)
+1.490 — 1.506
+(0.0587 — 0.0593)
+1.504 — 1.512
+(0.0592 — 0.0595)
+1.514 — 1.522
+(0.0596 — 0.0599)
+1.614 — 1.622
+(0.0635 — 0.0639)
+
+Outer diameter of
+crank pin
+51.976 — 52.000
+(2.0463 — 2.0472)
+51.954 — 51.970
+(2.0454 — 2.0461)
+51.934 — 51.950
+(2.0447 — 2.0453)
+51.734 — 51.750
+(2.0368 — 2.0374)
+
+6. CRANKSHAFT AND CRANKSHAFT
+BEARING
+1) Clean the crankshaft completely, and check it for
+cracks using liquid penetrant tester. If defective, replace the crankshaft.
+2) Measure warping of the crankshaft. If it exceeds
+the limit, correct or replace it.
+NOTE:
+If a suitable V-block is not available, using just the
+#1 and #5 crankshaft bearings on cylinder block,
+position the crankshaft on cylinder block. Then,
+measure the crankshaft bend using a dial gauge.
+Crankshaft bend limit:
+0.035 mm (0.0014 in)
+
+6) Inspect the bushing at connecting rod small end,
+and replace the connecting rod if it is worn or damaged.
+7) Measure the piston pin clearance at connecting
+rod small end. If the measured value is not within
+the standard, replace the connecting rod and piston
+pin as a set.
+Clearance between piston pin and bushing:
+Standard
+0 — 0.022 mm (0 — 0.0009 in)
+
+ME-00181
+
+ME-00174
+
+ME(H4DOTC)-98
+
+ME-00183
+
+12FO_US.book
+
+99 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+3) Inspect the crank journal and crank pin for wear. If they are not within the standard, replace the bearing
+with a suitable (undersize) one, and replace or grind to correct the crankshaft as necessary. When grinding
+the crank journal or crank pin, finish them to the specified dimensions according to the undersize bearing to
+be used.
+Crank pin:
+Cylindricality
+Limit
+0.004 mm (0.0002 in)
+Out-of-roundness
+Limit
+0.003 mm (0.0001 in)
+Grinding limit (dia.)
+To 51.750 mm (2.0374 in)
+Crank journal:
+Cylindricality
+Limit
+0.006 mm (0.0002 in)
+Out-of-roundness
+Limit
+0.005 mm (0.0002 in)
+Grinding limit (dia.)
+To 59.758 mm (2.3527 in)
+
+ME-00184
+
+Unit: mm (in)
+
+Journal O.D.
+Standard
+
+0.03 (0.0012)
+Undersize
+
+0.05 (0.0020)
+Undersize
+
+0.25 (0.0098)
+Undersize
+
+Bearing size
+(Thickness at center)
+Journal O.D.
+Bearing size
+(Thickness at center)
+Journal O.D.
+Bearing size
+(Thickness at center)
+Journal O.D.
+Bearing size
+(Thickness at center)
+
+Crank journal diameter
+#1, #3
+#2, #4, #5
+59.984 — 60.008
+59.984 — 60.008
+(2.3616 — 2.3625)
+(2.3616 — 2.3625)
+1.998 — 2.015
+2.000 — 2.017
+(0.0787 — 0.0793)
+(0.0787 — 0.0794)
+
+Crank pin outer diameter
+51.976 — 52.000
+(2.0463 — 2.0472)
+1.490 — 1.506
+(0.0587 — 0.0593)
+
+59.962 — 59.978
+(2.3607 — 2.3613)
+2.017 — 2.020
+(0.0794 — 0.0795)
+
+59.962 — 59.978
+(2.3607 — 2.3613)
+2.019 — 2.022
+(0.0795 — 0.0796)
+
+51.954 — 51.970
+(2.0454 — 2.0461)
+1.504 — 1.512
+(0.0592 — 0.0595)
+
+59.942 — 59.958
+(2.3599 — 2.3605)
+2.027 — 2.030
+(0.0798 — 0.0799)
+59.742 — 59.758
+(2.3520 — 2.3527)
+2.127 — 2.130
+(0.0837 — 0.0839)
+
+59.942 — 59.958
+(2.3599 — 2.3605)
+2.029 — 2.032
+(0.0799 — 0.0800)
+59.742 — 59.758
+(2.3520 — 2.3527)
+2.129 — 2.132
+(0.0838 — 0.0839)
+
+51.934 — 51.950
+(2.0447 — 2.0453)
+1.514 — 1.522
+(0.0596 — 0.0599)
+51.734 — 51.750
+(2.0368 — 2.0374)
+1.614 — 1.622
+(0.0635 — 0.0639)
+
+ME(H4DOTC)-99
+
+12FO_US.book
+
+100 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+4) Use a thickness gauge to measure the thrust
+clearance of crankshaft at #5 crank journal bearing.
+If clearance exceeds the standard, replace the
+bearing.
+Crankshaft thrust clearance:
+Standard
+0.030 — 0.115 mm (0.0012 — 0.0045 in)
+
+ME-00322
+
+5) Inspect individual crankshaft bearings for signs
+of flaking, seizure, melting and wear.
+6) Measure the oil clearance on each crankshaft
+bearing using plastigauge. If the measured value is
+out of standard, replace the defective bearing with
+an undersize one, and replace or grind to correct
+the crankshaft as necessary.
+Crankshaft oil clearance:
+Standard
+0.010 — 0.030 mm (0.0004 — 0.0012 in)
+
+ME(H4DOTC)-100
+
+12FO_US.book
+
+101 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake and Exhaust Valve
+MECHANICAL
+
+21.Intake and Exhaust Valve
+A: SPECIFICATION
+Refer to “Cylinder Head” for removal and installation procedures of the intake and exhaust valves.
+<Ref. to ME(H4DOTC)-69, REMOVAL, Cylinder
+Head.> <Ref. to ME(H4DOTC)-70, INSTALLATION, Cylinder Head.>
+
+ME(H4DOTC)-101
+

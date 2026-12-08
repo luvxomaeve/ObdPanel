@@ -1,0 +1,808 @@
+12FO_US.book
+
+202 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sub feedback learning value
+
+Threshold Value
+< –0.04 (PZEV model)
+< –0.032 (except for PZEV model)
+
+Time Needed for Diagnosis: 1 s × 1 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sub feedback learning value
+
+Threshold Value
+≥ –0.04 + 0 (PZEV model)
+≥ –0.032 + 0 (except for PZEV model)
+
+Time Needed for Diagnosis: 1 s
+
+GD(H4DO)-202
+
+12FO_US.book
+
+203 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DY:DTC P2097 POST CATALYST FUEL TRIM SYSTEM TOO RICH (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of fuel system from the size of the sub feedback learning value.
+Sub feedback learning is being performed. When the learning value goes to the rich side, judge as NG.
+
+2. COMPONENT DESCRIPTION
+
+(E)
+(3)
+V
+
+(1)
+
+(F)
+
+(A)
+
+(2)
+
+(2)
+
+(C)
+
+(B)
+
+(D)
+
+EN-01696
+
+(A)
+(D)
+
+Electromotive force
+Lean
+
+(B)
+(E)
+
+Air fuel ratio
+Theoretical air fuel ratio
+
+(C)
+(F)
+
+Rich
+Comparative voltage
+
+(1)
+
+Atmosphere
+
+(2)
+
+Exhaust gas
+
+(3)
+
+Electromotive force
+
+3. ENABLE CONDITION
+Secondary Parameters
+Conditions for carrying out the sub feedback learning
+Continuous time when all conditions are
+established.
+
+Enable Conditions
+Complete
+≥1s
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously when the vehicle is idling or running at a constant speed of 80 km/h (50
+MPH) or more.
+
+GD(H4DO)-203
+
+12FO_US.book
+
+204 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sub feedback learning value
+
+Threshold Value
+≥ 0.025 (PZEV model)
+≥ 0.014 (except for PZEV model)
+
+Time Needed for Diagnosis: 1 s × 1 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sub feedback learning value
+
+Threshold Value
+< 0.025 + 0 (PZEV model)
+< 0.014 + 0 (except for PZEV model)
+
+Time Needed for Diagnosis: 1 s
+
+GD(H4DO)-204
+
+12FO_US.book
+
+205 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DZ:DTC P2101 THROTTLE ACTUATOR CONTROL MOTOR CIRCUIT RANGE/
+PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the motor current becomes large or drive circuit is heated.
+
+2. COMPONENT DESCRIPTION
+12V
+
+12V
+
+(1)
+
+(6)
+
+(2)
+
+(3)
+
+(7)
+
+(4)
+
+(2)
+
+(5)
+EN-01867
+
+(1)
+(2)
+(3)
+
+Engine control module (ECM)
+Detecting circuit
+Overcurrent detection circuit
+
+(4)
+(5)
+
+Drive circuit
+Temperature detection circuit
+
+3. ENABLE CONDITION
+Secondary Parameters
+Under control of electronic throttle control
+CPU communication line sub → main normal judgment
+
+Enable Conditions
+ON
+Normal
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-205
+
+(6)
+(7)
+
+Electronic throttle control relay
+Motor
+
+12FO_US.book
+
+206 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Motor current
+or
+Drive circuit inner temperature
+
+Threshold Value
+>8A
+> 175°C (347°F)
+
+Time Needed for Diagnosis: 512 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Motor current
+Drive circuit inner temperature
+
+Threshold Value
+≤8A
+≤ 175°C (347°F)
+
+Time Needed for Diagnosis: 2000 ms
+
+GD(H4DO)-206
+
+12FO_US.book
+
+207 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EA:DTC P2102 THROTTLE ACTUATOR CONTROL MOTOR CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the electronic throttle control power is not supplied even when ECM sets the electronic
+throttle control relay to ON.
+
+2. COMPONENT DESCRIPTION
+12V
+
+12V
+
+(1)
+
+(4)
+
+(2)
+
+(5)
+
+(3)
+
+EN-01868
+
+(1)
+(2)
+
+Engine control module (ECM)
+Voltage detection circuit
+
+(3)
+(4)
+
+Drive circuit
+Electronic throttle control relay
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Electronic throttle control relay output
+
+Enable Conditions
+≥ 11 V
+ON
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-207
+
+(5)
+
+Motor
+
+12FO_US.book
+
+208 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Motor power voltage
+
+Threshold Value
+≤5V
+
+Time Needed for Diagnosis: 352 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Motor power voltage
+
+Threshold Value
+>5V
+
+Time Needed for Diagnosis: 2000 ms
+
+GD(H4DO)-208
+
+12FO_US.book
+
+209 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EB:DTC P2103 THROTTLE ACTUATOR CONTROL MOTOR CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the electronic throttle control power is supplied even when ECM sets the electronic throttle control relay to OFF.
+
+2. COMPONENT DESCRIPTION
+12V
+
+12V
+
+(1)
+
+(4)
+
+(2)
+
+(5)
+
+(3)
+
+EN-01868
+
+(1)
+(2)
+
+Engine control module (ECM)
+Voltage detection circuit
+
+(3)
+(4)
+
+Drive circuit
+Electronic throttle control relay
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Electronic throttle control relay output
+
+Enable Conditions
+≥6V
+OFF
+
+4. GENERAL DRIVING CYCLE
+• When ignition switch ON → OFF
+• Ignition switch OFF → ON (Only after clearing memory)
+
+GD(H4DO)-209
+
+(5)
+
+Motor
+
+12FO_US.book
+
+210 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Motor power voltage
+
+Threshold Value
+≥5V
+
+Time Needed for Diagnosis: 600 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Motor power voltage
+
+Threshold Value
+<5V
+
+Time Needed for Diagnosis: 400 ms
+
+GD(H4DO)-210
+
+12FO_US.book
+
+211 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EC:DTC P2109 THROTTLE/PEDAL POSITION SENSOR “A” MINIMUM STOP
+PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when full close point learning cannot conducted or abnormal value is detected.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+
+(4)
+
+EN-01869
+
+(1)
+(2)
+
+Engine control module (ECM)
+Drive circuit
+
+(3)
+
+Motor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Ignition switch (only after clear memory)
+
+Enable Conditions
+ON → OFF
+OFF → ON
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis at full closed point learning.
+
+GD(H4DO)-211
+
+(4)
+
+Throttle position sensor
+
+12FO_US.book
+
+212 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Throttle sensor opening angle at full
+close point learning
+or
+Throttle opening angle when the ignition
+switch is ON – Throttle minimum stop
+position
+
+Threshold Value
+< 9.884 °
+or
+> 20.116 °
+< 0.887 °
+
+Time Needed for Diagnosis: 8 ms — 80 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Throttle sensor opening angle at full
+close point learning
+Throttle opening angle when the ignition
+switch is ON – Throttle minimum stop
+position
+
+Threshold Value
+≥ 9.884 °
+and
+≤ 20.116 °
+≥ 0.887 °
+
+Time Needed for Diagnosis: 8 ms
+
+GD(H4DO)-212
+
+12FO_US.book
+
+213 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+ED:DTC P2122 THROTTLE/PEDAL POSITION SENSOR/SWITCH “D” CIRCUIT
+LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of accelerator pedal position sensor 1.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-213
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+214 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+< 0.295 V
+
+Time Needed for Diagnosis: 100 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+≥ 0.295 V
+
+Time Needed for Diagnosis: 100 ms
+
+GD(H4DO)-214
+
+12FO_US.book
+
+215 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EE:DTC P2123 THROTTLE/PEDAL POSITION SENSOR/SWITCH “D” CIRCUIT
+HIGH INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of accelerator pedal position sensor 1.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-215
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+216 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+≥ 4.783 V
+
+Time Needed for Diagnosis: 32 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+< 4.783 V
+
+Time Needed for Diagnosis: 32 ms
+
+GD(H4DO)-216
+

@@ -1,0 +1,539 @@
+12FO_US.book
+
+76 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EGR Control Valve
+FUEL INJECTION (FUEL SYSTEMS)
+
+14.EGR Control Valve
+A: REMOVAL
+For removal procedures of EGR control valve, refer to the “EC (H4DO)” section. <Ref. to EC(H4DO)-26, REMOVAL, EGR Control Valve.>
+
+B: INSTALLATION
+For installation procedures of EGR control valve, refer to the “EC (H4DO)” section. <Ref. to EC(H4DO)-28,
+INSTALLATION, EGR Control Valve.>
+
+C: INSPECTION
+For inspection procedures of EGR control valve, refer to the “EC (H4DO)” section. <Ref. to EC(H4DO)-29,
+INSPECTION, EGR Control Valve.>
+
+FU(H4DO)-76
+
+12FO_US.book
+
+77 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+15.Fuel Injector
+A: REMOVAL
+1) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+2) Disconnect the ground cable from battery.
+
+SC-02510
+
+3) Open the fuel filler lid and remove the fuel filler cap.
+4) Remove the clip (A) from the air intake boot.
+5) Loosen the clamp (B) connecting the air intake boot and air cleaner case (rear).
+6) Loosen the clamp (C) which connects the air intake boot and throttle body.
+
+(C)
+(A)
+
+(B)
+
+IN-02979
+
+FU(H4DO)-77
+
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+7) Remove the air intake boot from the throttle body, and move it to the left side wheel apron. (RH side only)
+
+FU-06482
+
+8) Disconnect the connector (A) from the mass air flow and intake air temperature sensor, and remove the
+clip (B) which holds the mass air flow and intake air temperature sensor harness. (RH side only)
+9) Remove the suction hose (C) from the air cleaner case (rear). (RH side only)
+
+(A)
+
+(B)
+
+(C)
+ME-05084
+
+FU(H4DO)-78
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+10) Remove the air cleaner case (rear). (RH side only)
+
+ME-05088
+
+11) Remove the intake manifold protector.
+• LH side
+
+FU-06474
+
+FU(H4DO)-79
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+• RH side
+
+FU-05984
+
+12) Disconnect the connectors (A) from fuel injector.
+13) Remove the bolts which hold fuel pipe onto the cam carrier.
+
+(A)
+
+(A)
+
+FU-06065
+
+FU(H4DO)-80
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+14) Remove the fuel injector.
+
+FU-06003
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use new O-rings, rubbers and seal rings.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-06066
+
+FU(H4DO)-81
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+• LH side
+
+FU-06474
+
+• RH side
+
+FU-05984
+
+FU(H4DO)-82
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Injector
+FUEL INJECTION (FUEL SYSTEMS)
+
+Tightening torque:
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+IN-03134
+
+C: INSPECTION
+1) Check that the fuel injector has no deformation, cracks or other damages.
+2) Measure the resistance between fuel injector terminals.
+
+2 1
+
+FU-05950
+
+Terminal No.
+1 and 2
+
+Standard
+Approx. 12.0 Ω (when 20°C (68°F))
+
+FU(H4DO)-83
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Assembly
+FUEL INJECTION (FUEL SYSTEMS)
+
+16.Tumble Generator Valve Assembly
+A: REMOVAL
+1) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+2) Disconnect the ground cable from battery.
+
+SC-02510
+
+3) Open the fuel filler lid and remove the fuel filler cap.
+4) Remove the intake manifold. <Ref. to FU(H4DO)-23, REMOVAL, Intake Manifold.>
+5) Disconnect the connectors (A) from fuel injector.
+6) Disconnect the connector (B) from the tumble generator valve assembly.
+
+FU(H4DO)-84
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Assembly
+FUEL INJECTION (FUEL SYSTEMS)
+
+7) Remove the tumble generator valve assembly from the cylinder head.
+• LH side
+
+(B)
+
+(A)
+
+FU-06180
+
+• RH side
+
+(A)
+
+(B)
+
+FU-06004
+
+FU(H4DO)-85
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Assembly
+FUEL INJECTION (FUEL SYSTEMS)
+
+8) Remove the cylinder head plate from cylinder head.
+LH
+
+RH
+
+FU-06067
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+C: DISASSEMBLY
+1) Remove the tumble generator valve actuator from the tumble generator valve assembly.
+• LH side
+
+FU-06071
+
+FU(H4DO)-86
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Assembly
+FUEL INJECTION (FUEL SYSTEMS)
+
+• RH side
+
+FU-06070
+
+D: ASSEMBLY
+Assemble in the reverse order of disassembly.
+NOTE:
+Use a new gasket.
+Tightening torque:
+6 N·m (0.6 kgf-m, 4.4 ft-lb)
+
+E: INSPECTION
+1. CHECK MOTOR
+1) Connect the battery positive terminal to terminal No. 5 and the battery ground terminal to terminal No. 4,
+and check that the valve is fully opened on LH side and the valve is fully closed on RH side.
+CAUTION:
+Do not power the motor for more than 10 seconds.
+
+(A)
+
+3 2 1
+5 4
+(B)
+
+FU-06073
+
+(A)
+
+Full open
+
+(B)
+
+Full closed
+
+FU(H4DO)-87
+
+12FO_US.book
+
+88 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Assembly
+FUEL INJECTION (FUEL SYSTEMS)
+
+2) Connect the battery positive terminal to terminal No. 4 and the battery ground terminal to terminal No. 5,
+and check that the valve is fully closed on LH side and the valve is fully opened on RH side.
+CAUTION:
+Do not power the motor for more than 10 seconds.
+(A)
+
+3 2 1
+5 4
+(B)
+
+FU-06074
+
+(A)
+
+Full open
+
+(B)
+
+Full closed
+
+2. CHECK SENSORS
+1) Connect dry-cell battery positive terminal to terminal No. 3 and dry-cell battery ground terminal to terminal
+No. 2, and connect the resistance (0.5 — 2 kΩ) between dry-cell battery positive terminal and terminal No. 1.
+NOTE:
+• Use new dry-cell batteries.
+• Using circuit tester, check the voltage of a single dry-cell battery is 1.6 V or more. And also check the voltage of three batteries in series is between 4.8 V and 5.2 V.
+2) Connect the circuit tester positive terminal to terminal No. 1, and the circuit tester negative terminal to terminal No. 2.
+
+FU(H4DO)-88
+
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Assembly
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Connect the battery positive terminal to terminal No. 5 and the battery ground terminal to terminal No. 4,
+and measure the voltages with the valve fully opened on LH side and with the valve fully closed on RH side.
+CAUTION:
+Do not power the motor for more than 10 seconds.
+
+1.5V
+
+1.5V
+
+1.5V
+
+4.8 5.2V
+(A)
+
+0.5
+
+2k
+
+V
+
+3 2 1
+5 4
+
+(B)
+
+FU-06075
+
+(A)
+
+Full open
+
+(B)
+Terminal No.
+1 (+) and 2 (–)
+
+Full closed
+Standard
+LH side: Approx. 5 V (when 25°C (77°F))
+RH side: Approx. 0 — 0.5 V (when 25°C (77°F))
+
+4) Connect dry-cell battery positive terminal to terminal No. 3 and dry-cell battery ground terminal to terminal
+No. 2, and connect the resistance (0.5 — 2 kΩ) between dry-cell battery positive terminal and terminal No. 1.
+NOTE:
+• Use new dry-cell batteries.
+• Using circuit tester, check the voltage of a single dry-cell battery is 1.6 V or more. And also check the voltage of three batteries in series is between 4.8 V and 5.2 V.
+5) Connect the circuit tester positive terminal to terminal No. 1, and the circuit tester negative terminal to terminal No. 2.
+
+FU(H4DO)-89
+
+12FO_US.book
+
+90 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tumble Generator Valve Assembly
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Connect the battery positive terminal to terminal No. 4 and the battery ground terminal to terminal No. 5,
+and measure the voltages with the valve fully closed on LH side and with the valve fully opened on RH side.
+CAUTION:
+Do not power the motor for more than 10 seconds.
+
+1.5V
+
+1.5V
+
+1.5V
+4.8 5.2V
+
+(A)
+
+0.5
+
+2k
+
+V
+
+3 2 1
+5 4
+
+(B)
+
+FU-06076
+
+(A)
+
+Full open
+
+(B)
+Terminal No.
+1 (+) and 2 (–)
+
+Full closed
+Standard
+LH side: Approx. 0 — 0.5 V (when 25°C (77°F))
+RH side: Approx. 5 V (when 25°C (77°F))
+
+3. OTHER INSPECTIONS
+1) Check that the tumble generator valve assembly has no deformation, cracks or other damages.
+2) Check tumble generator valve assembly for contamination or clogging.
+
+FU(H4DO)-90
+

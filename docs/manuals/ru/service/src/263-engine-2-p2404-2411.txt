@@ -1,0 +1,669 @@
+12FO_US.book
+
+250 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EU:DTC P219A BANK 1 AIR-FUEL RATIO IMBALANCE
+1. OUTLINE OF DIAGNOSIS
+Detect malfunction of air fuel ratio deviation between cylinders from main feedback learning value, sub feedback learning value and engine speed variation.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Atmospheric pressure
+A/F main learning system
+Engine speed
+Engine coolant temperature
+Intake air temperature
+Engine load
+Engine load change
+Evaporative system leak check
+Cumulative time of canister purge after
+engine start
+Learning value of EVAP conc.
+Vehicle dynamic control or AT torque
+control
+Intake manifold pressure change at
+180°CA
+Throttle position change during 16 milliseconds
+Fuel shut-off function
+
+Enable Conditions
+> 10.9 V
+> 75 kPa (563 mmHg,
+22.2 inHg)
+In operation
+> 450 rpm
+> 70 °C (158 °F)
+< 70 °C (158 °F)
+> Value of Map 1
+< 0.02 g/rev (0 oz/rev)
+Not in operation
+≥ 20 s
+< 0.2
+Not in operation
+< Value of Map 2
+< 14 °
+Not in operation
+
+Map 1
+Engine speed (rpm)
+
+Idling
+
+800
+
+1200
+
+1600
+
+2000
+
+2400
+
+2800
+
+3200
+
+3600
+
+4000
+
+4400
+
+Measured value (g (oz)/rev)
+
+na
+
+0.228
+(0.01)
+
+0.22
+(0.01)
+
+0.22
+(0.01)
+
+0.22
+(0.01)
+
+0.228
+(0.01)
+
+0.23
+(0.01)
+
+0.234
+(0.01)
+
+0.242
+(0.01)
+
+0.25
+(0.01)
+
+0.25
+(0.01)
+
+3000
+
+3500
+
+4000
+
+4500
+
+5000
+
+5500
+
+6000
+
+6500
+
+6700
+
+26.7
+(200,
+7.9)
+
+26.7
+(200,
+7.9)
+
+26.7
+(200,
+7.9)
+
+26.7
+(200,
+7.9)
+
+26.7
+(200,
+7.9)
+
+26.7
+(200,
+7.9)
+
+26.7
+(200,
+7.9)
+
+26.7
+(200,
+7.9)
+
+26.7
+(200,
+7.9)
+
+Map 2
+rpm
+kPa
+(mmHg,
+inHg)
+
+700
+26.7
+(200,
+7.9)
+
+1000
+26.7
+(200,
+7.9)
+
+1500
+26.7
+(200,
+7.9)
+
+2000
+26.7
+(200,
+7.9)
+
+2500
+26.7
+(200,
+7.9)
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-250
+
+12FO_US.book
+
+251 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Rich
+Main feedback learning value
+Sub feedback learning value
+When any one of the followings is established.
+• Any one of the rich side misfire counters for each cylinder when in idling
+• Total of the rich side misfire counters for each cylinder when in idling
+• Any one of the rich side misfire counters for each cylinder when not in idling
+• Total of the rich side misfire counters for each cylinder when not in idling
+Lean
+Main feedback learning value
+Sub feedback learning value
+When any one of the followings is established.
+• Any one of the lean side misfire counters for each cylinder when in idling
+• Total of the lean side misfire counters for each cylinder when in idling
+• Any one of the lean side misfire counters for each cylinder when not in idling
+• Total of the lean side misfire counters for each cylinder when not in idling
+
+Threshold Value
+< –0.124
+< –0.043
+> 9 time(s)
+> 9 time(s)
+> 20 time(s)
+> 20 time(s)
+> 0.021
+< –0.013
+> 115 time(s)
+> 65535 time(s)
+> 45 time(s)
+> 65535 time(s)
+
+Time Needed for Diagnosis: 1000 engine revs.
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Rich
+Main feedback learning value
+or
+Sub feedback learning value
+or
+All of the following conditions are established.
+• Any one of the rich side misfire counters for each cylinder when in idling
+• Total of the rich side misfire counters for each cylinder when in idling
+• Any one of the rich side misfire counters for each cylinder when not in idling
+• Total of the rich side misfire counters for each cylinder when not in idling
+Lean
+Main feedback learning value
+or
+Sub feedback learning value
+or
+All of the following conditions are established.
+• Any one of the lean side misfire counters for each cylinder when in idling
+• Total of the lean side misfire counters for each cylinder when in idling
+• Any one of the lean side misfire counters for each cylinder when not in idling
+• Total of the lean side misfire counters for each cylinder when not in idling
+
+Time Needed for Diagnosis: 1000 engine revs.
+
+GD(H4DOTC)-251
+
+Threshold Value
+≥ –0.124
+≥ –0.043
+
+≤ 9 time(s)
+≤ 9 time(s)
+≤ 20 time(s)
+≤ 20 time(s)
+≤ 0.021
+≥ –0.013
+
+≤ 115 time(s)
+≤ 65535 time(s)
+≤ 45 time(s)
+≤ 65535 time(s)
+
+12FO_US.book
+
+252 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EV:DTC P2431 SECONDARY AIR INJECTION SYSTEM AIR FLOW /PRESSURE
+SENSOR CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of secondary air pressure sensor output property.
+Judge as NG when the secondary air pressure sensor output is largely different from the intake manifold
+pressure at engine start.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Engine speed
+Vehicle speed
+After secondary air system stops
+
+Enable Conditions
+< 300 rpm
+< 1 km/h (0.6 MPH)
+≥ 2976 ms
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis with ignition switch ON.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+|Secondary air pipe pressure – Intake
+manifold pressure|
+|Intake manifold pressure at engine start
+– Intake manifold pressure|
+
+Threshold Value
+≥ 26.7 kPa (200
+mmHg, 7.9 inHg)
+< 1.3 kPa (9.99
+mmHg, 0.4 inHg)
+
+Time Needed for Diagnosis: 328 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+|Secondary air pipe pressure – Intake
+manifold pressure|
+
+Threshold Value
+< 26.7 kPa (200
+mmHg, 7.9 inHg)
+
+Time Needed for Diagnosis: 262 ms
+
+GD(H4DOTC)-252
+
+12FO_US.book
+
+253 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EW:DTC P2432 SECONDARY AIR INJECTION SYSTEM AIR FLOW /PRESSURE
+SENSOR CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Judge as NG if out of specification.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Ignition switch
+Output voltage
+
+Threshold Value
+ON
+< 0.573 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Ignition switch
+Output voltage
+
+Threshold Value
+ON
+≥ 0.573 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-253
+
+12FO_US.book
+
+254 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EX:DTC P2433 SECONDARY AIR INJECTION SYSTEM AIR FLOW /PRESSURE
+SENSOR CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Judge as NG if out of specification.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Ignition switch
+Output voltage
+
+Threshold Value
+ON
+> 4.916 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Ignition switch
+Output voltage
+
+Threshold Value
+ON
+≤ 4.916 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-254
+
+12FO_US.book
+
+255 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EY:DTC P2440 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE
+STUCK OPEN (BANK1)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0410. <Ref. to GD(H4DOTC)-121, DTC P0410 SECONDARY AIR
+INJECTION SYSTEM, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+EZ:DTC P2441 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE
+STUCK CLOSED (BANK1)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0410. <Ref. to GD(H4DOTC)-121, DTC P0410 SECONDARY AIR
+INJECTION SYSTEM, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+FA:DTC P2442 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE
+STUCK OPEN (BANK2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0410. <Ref. to GD(H4DOTC)-121, DTC P0410 SECONDARY AIR
+INJECTION SYSTEM, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+FB:DTC P2443 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE
+STUCK CLOSED (BANK2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0410. <Ref. to GD(H4DOTC)-121, DTC P0410 SECONDARY AIR
+INJECTION SYSTEM, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-255
+
+12FO_US.book
+
+256 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+FC:DTC P2444 SECONDARY AIR INJECTION SYSTEM PUMP STUCK ON
+1. OUTLINE OF DIAGNOSIS
+Detect the secondary air pump malfunction (always ON).
+After the secondary air pump turns to OFF, judge as NG if the secondary air pipe pressure is higher than that
+before the secondary air pump operation.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Engine
+
+Enable Conditions
+≥7V
+In operation
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Time since secondary air control completion
+Secondary air pipe pressure — Secondary air pressure before operation
+
+Threshold Value
+≥ 3000 ms
+and
+≤ 8000 ms
+> 6.7 kPa (50 mmHg, 2 inHg)
+
+Time Needed for Diagnosis: 8000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Time since secondary air control completion
+Secondary air pipe pressure — Secondary air pressure before operation
+
+Threshold Value
+≥ 3000 ms
+and
+≤ 8000 ms
+≤ 6.7 kPa (50 mmHg, 2 inHg)
+
+Time Needed for Diagnosis: 8000 ms
+
+GD(H4DOTC)-256
+
+12FO_US.book
+
+257 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+FD:DTC P2610 ECM/PCM INTERNAL ENGINE OFF TIMER PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect malfunction of soaking timer IC by the five diagnoses below.
+Monitor Number
+Monitor #1
+<Timer diagnosis>
+Monitor #2
+<Full count diagnosis>
+Monitor #3
+<Soaking timer IC setting diagnosis>
+Monitor #4
+<Timer diagnosis (during soaking)>
+Monitor #5
+<Wake-up diagnosis>
+
+Explanation
+
+Time required for diagnosis
+
+Perform diagnosis of the soaking timer IC accuracy
+
+196 ms
+
+Perform diagnosis of the soaking timer IC counter
+function
+Perform diagnosis of communication between ECM
+and soaking timer IC
+Perform diagnosis of the soaking timer IC accuracy
+during soaking
+Perform diagnosis of wake-up function
+
+more than 10 min
+
+4000 ms
+196 ms
+3000 ms
+64 ms
+
+soak:more than 3 h
+
+ignition swich
+main relay
+driving cycle
+
+ECM counter
+1h
+
+Soak Timer IC counter
+Monitoring #4
+
+Monitoring #1
+
+Monitoring #5
+Monitoring #2
+
+Monitoring #3
+EN-09090
+
+2. COMPONENT DESCRIPTION
+The soaking timer IC is built into the ECM.
+
+GD(H4DOTC)-257
+

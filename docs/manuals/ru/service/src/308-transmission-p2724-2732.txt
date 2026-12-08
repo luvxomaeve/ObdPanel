@@ -1,0 +1,614 @@
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Switches and Harness
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+7. Switches and Harness
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1. BACK-UP LIGHT SWITCH & NEUTRAL
+POSITION SWITCH
+
+1. BACK-UP LIGHT AND NEUTRAL POSITION SWITCH
+1) Disconnect the ground cable from battery.
+2) Remove the air intake boot. <Ref. to IN(H4DO)13, REMOVAL, Air Intake Boot.>
+3) Disconnect the connector back-up light switch &
+neutral position switch.
+
+1) Install the back-up light switch & neutral position
+switch with the harness.
+Tightening torque:
+32.3 N·m (3.3 kgf-m, 23.8 ft-lb)
+(A)
+
+(A)
+
+(B)
+(B)
+MT-02615
+
+(A) Neutral position switch
+(B) Back-up light switch
+
+MT-02351
+
+(A) Neutral position switch connector (Brown)
+(B) Back-up light switch connector (Gray)
+
+4) Lift up the vehicle.
+5) Remove the back-up light switch & neutral position switch with the harness.
+
+2) Lower the vehicle.
+3) Connect the connectors of back-up light switch &
+neutral position switch.
+
+(A)
+(A)
+(B)
+
+MT-02351
+
+(A) Neutral position switch connector (Brown)
+(B) Back-up light switch connector (Gray)
+
+(B)
+MT-02615
+
+(A) Neutral position switch
+(B) Back-up light switch
+
+4) Install the air intake boot. <Ref. to IN(H4DO)-13,
+INSTALLATION, Air Intake Boot.>
+5) Connect the battery ground terminal.
+
+5MT-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Switches and Harness
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+C: INSPECTION
+1. BACK-UP LIGHT SWITCH
+Check the back-up light switch. <Ref. to LI-7, INSPECTION, Back-up Light System.>
+
+2. NEUTRAL POSITION SWITCH
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector of neutral position
+switch.
+3) Measure the resistance between neutral position switch terminals.
+
+2 1
+
+MT-00110
+
+Gear shift position
+Neutral position
+Other positions
+
+Terminal No.
+1 and 2
+
+Specified resistance
+Less than 1 Ω
+1 MΩ or more
+
+4) Replace faulty parts.
+
+5MT-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Preparation for Overhaul
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+8. Preparation for Overhaul
+A: PROCEDURE
+1) Clean oil, grease, dirt and dust from the transmission.
+2) Using the TORX® bit T70, remove the transmission gear oil drain plug, and drain the transmission
+gear oil completely.
+3) Using the TORX® bit T70, tighten the transmission gear oil drain plug.
+NOTE:
+Use a new gasket.
+Tightening torque:
+44 N·m (4.5 kgf-m, 32.5 ft-lb) (Aluminum
+gasket silver)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Copper
+gasket brown)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Metal
+gasket black)
+
+MT-01548
+
+4) Attach the transmission to the ST.
+ST 499937100
+TRANSMISSION STAND
+
+ST
+
+MT-00115
+
+5) Apply transmission gear oil to rotating parts before assembly.
+6) All disassembled parts, if to be reused, should
+be reinstalled in the original positions and directions.
+7) Gaskets, lock washers and lock nuts must be replaced with new parts.
+8) Apply liquid gasket to the specified areas to prevent leakage.
+
+5MT-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Case and Extension Case Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+9. Transfer Case and Extension
+Case Assembly
+
+2) Remove the bearing outer race and thrust washer from the extension case.
+
+A: REMOVAL
+
+(A)
+
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the back-up light switch and the neutral
+position switch. <Ref. to 5MT-34, REMOVAL,
+Switches and Harness.>
+3) Remove the transfer case together with the extension case assembly.
+
+MT-02301
+
+(A) Bearing outer race
+
+3) Install the bearing outer race to transfer driven
+gear.
+4) While pressing the bearing outer race horizontally, rotate the driven shaft for ten turns.
+5) Measure the height “W” between transfer case
+and taper roller bearing on the transfer driven gear.
+MT-02614
+
+4) Remove the shifter arm.
+5) Remove the extension case assembly.
+
+W
+
+MT-00120
+
+6) Measure depth “X” of bearing insertion part of
+the extension case.
+NOTE:
+Measure with bearing outer race and thrust washer
+removed.
+
+MT-00117
+
+B: INSTALLATION
+1) Install the center differential and transfer driven
+gear into the transfer case.
+
+X
+
+MT-00121
+
+MT-00118
+
+7) Calculate the thrust washer thickness “t” mm (in)
+using the following calculation.
+t = X – W + (0.15 — 0.20 mm (0.006 — 0.008 in))
+
+5MT-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Case and Extension Case Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+8) Select the washer with the nearest value in the
+following table.
+Preload of the taper roller bearing (amount of
+standard protrusion):
+0.15 — 0.20 mm (0.006 — 0.008 in)
+
+10) Measure the depth “S” between transfer case
+and center differential.
+ST 398643600
+GAUGE
+ST
+
+NOTE:
+Be sure that it is always within the preload.
+S
+
+Thrust washer (50 × 61 × t)
+Part No.
+Thickness mm (in)
+803050060
+0.50 (0.0197)
+803050061
+0.55 (0.0217)
+803050062
+0.60 (0.0236)
+803050063
+0.65 (0.0256)
+803050064
+0.70 (0.0276)
+803050065
+0.75 (0.0295)
+803050066
+0.80 (0.0315)
+803050067
+0.85 (0.0335)
+803050068
+0.90 (0.0354)
+803050069
+0.95 (0.0374)
+803050070
+1.00 (0.0394)
+803050071
+1.05 (0.0413)
+803050072
+1.10 (0.0433)
+803050073
+1.15 (0.0453)
+803050074
+1.20 (0.0472)
+803050075
+1.25 (0.0492)
+803050076
+1.30 (0.0512)
+803050077
+1.35 (0.0531)
+803050078
+1.40 (0.0551)
+803050079
+1.45 (0.0571)
+
+MT-00122
+
+11) Measure the height “T” between the extension
+case and transfer drive gear.
+ST 398643600
+GAUGE
+ST
+
+T
+
+MT-00123
+
+12) Calculate the thrust washer thickness “U” mm
+(in) using the following calculation.
+U = S + T – 30 mm (1.18 in) [Thickness of ST]
+
+9) Install the selected thrust washer and bearing
+outer race into the extension case.
+
+NOTE:
+Thickness of ST: 15 mm (0.59 in)
+13) Select a suitable washer in the following table.
+Standard clearance:
+0.15 — 0.35 mm (0.0059 — 0.0138 in)
+
+(A)
+
+Part No.
+803036050
+803036054
+803036051
+803036055
+803036052
+803036056
+803036053
+803036057
+803036058
+
+MT-02301
+
+(A) Bearing outer race
+
+Thrust washer
+Thickness mm (in)
+0.9 (0.035)
+1.0 (0.039)
+1.1 (0.043)
+1.2 (0.047)
+1.3 (0.051)
+1.4 (0.055)
+1.5 (0.059)
+1.6 (0.063)
+1.7 (0.067)
+
+14) Fit the thrust washer onto the center differential.
+
+5MT-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Case and Extension Case Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+15) Apply a proper amount of liquid gasket to the
+transfer case mating surface.
+
+19) Hang the shifter arm on 3rd-4th fork rod.
+(A)
+
+Liquid gasket:
+THREE BOND 1215 (Part No. 004403007) or
+equivalent
+
+(B)
+
+MT-00127
+
+(A) Shifter arm
+(B) 3rd-4th fork rod
+MT-00124
+
+16) Attach the extension assembly to the transfer
+case.
+Tightening torque:
+40 N·m (4.1 kgf-m, 29.5 ft-lb)
+
+20) Install the transfer case along with the extension case assembly to the transmission case.
+Tightening torque:
+24.5 N·m (2.5 kgf-m, 18.1 ft-lb)
+
+MT-02614
+MT-00117
+
+17) Attach the shifter arm to transfer case.
+
+C: DISASSEMBLY
+1. TRANSFER CASE
+1) Remove the reverse check sleeve assembly.
+<Ref. to 5MT-48, REMOVAL, Reverse Check
+Sleeve.>
+2) Remove the oil guide.
+
+MT-00126
+
+18) Attach the gasket.
+NOTE:
+Use a new gasket.
+MT-01563
+
+3) Remove the oil seal.
+
+5MT-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Case and Extension Case Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+4) Set ST1, ST2 and transfer case to a press.
+
+2. EXTENSION CASE
+
+NOTE:
+• Set the ST2 under ST1.
+• Set the transfer case so that the hole for shifter
+arm is positioned vertically.
+ST1 498267300 CYLINDER HEAD TABLE
+ST2 498267200 CYLINDER HEAD TABLE
+
+1) Remove the transfer drive gear assembly. <Ref.
+to 5MT-43, REMOVAL, Transfer Drive Gear.>
+2) Remove the shift bracket.
+
+ST1
+MT-00130
+
+3) Remove the oil seal from the extension case.
+<Ref. to 5MT-32, Oil Seal.>
+
+D: ASSEMBLY
+ST2
+
+1. EXTENSION CASE
+1) Using the ST, install the oil seal to the extension
+case. <Ref. to 5MT-32, Oil Seal.>
+
+ST1
+
+NOTE:
+Use a new oil seal.
+2) Install the shift bracket to extension case.
+ST2
+
+Tightening torque:
+24.5 N·m (2.5 kgf-m, 18.1 ft-lb)
+
+MT-02138
+
+5) Using the round bar with diameter of 22 mm
+(0.87 in) or 23 mm (0.91 in), remove the roller bearing.
+
+MT-00130
+
+3) Install the transfer drive gear to the extension
+case. <Ref. to 5MT-43, INSTALLATION, Transfer
+Drive Gear.>
+MT-02139
+
+5MT-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Case and Extension Case Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+2. TRANSFER CASE
+
+2) Press-fit the roller bearing using the ST.
+
+1) Set the ST1, ST2, iron plate and the transfer
+case to the press.
+
+Press-fit depth of needle bearing:
+A: 0±0.2 mm (0±0.01 in) from the end of transfer
+case
+ST 899864100
+REMOVER
+
+NOTE:
+• Set the ST2 under ST1.
+• Set the transfer case so that the hole for shifter
+arm is positioned vertically.
+• Insert the iron plate which is thicker than the exposed length of the transfer case knock pin between the ST and transfer case.
+• Set the iron plate so that the transfer case knock
+pin does not ride on the iron plate.
+ST1 498267300 CYLINDER HEAD TABLE
+ST2 498267200 CYLINDER HEAD TABLE
+
+ST
+
+ST1
+
+A
+
+ST2
+MT-02142
+
+3) Remove the iron plate, and turn over the transfer
+case.
+
+(A)
+
+NOTE:
+Set the transfer case so that the hole for shifter arm
+is positioned vertically.
+
+ST1
+
+ST2
+
+MT-02141
+
+(A) Iron plate
+
+5MT-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Case and Extension Case Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+4) Press-fit the roller bearing using the ST.
+
+8) Install the oil seal.
+
+Press-fit depth of needle bearing:
+A: 0±0.2 mm (0±0.01 in) from the end of transfer
+case
+ST 899864100
+REMOVER
+
+NOTE:
+Use a new oil seal.
+Press-fit depth of oil seal:
+A: 1±0.2 mm (0.04±0.01 in) from the end of
+transfer case
+
+ST
+A
+
+MT-02299
+
+A
+
+MT-02140
+
+5) Install the shifter arm to the transfer case, and
+make sure that the shift arm moves smoothly.
+6) Install the oil guide to the transfer case.
+NOTE:
+Use a new installing bolt.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+MT-01563
+
+7) Install the reverse check sleeve assembly to the
+transfer case. <Ref. to 5MT-48, INSTALLATION,
+Reverse Check Sleeve.>
+
+5MT-42
+

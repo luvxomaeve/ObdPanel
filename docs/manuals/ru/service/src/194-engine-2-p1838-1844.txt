@@ -1,0 +1,629 @@
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+16.Malfunction Indicator Light
+A: PROCEDURE
+1. Activation of malfunction indicator light. <Ref. to EN(H4DOTC)(diag)-60, ACTIVATION OF MALFUNCTION INDICATOR LIGHT,
+Malfunction Indicator Light.>
+↓
+2. Malfunction indicator light does not come on. <Ref. to EN(H4DOTC)(diag)-62, MALFUNCTION INDICATOR LIGHT DOES NOT
+COME ON, Malfunction Indicator Light.>
+↓
+3. Malfunction indicator light does not go off. <Ref. to EN(H4DOTC)(diag)-62, MALFUNCTION INDICATOR LIGHT DOES NOT
+GO OFF, Malfunction Indicator Light.>
+↓
+4. Malfunction indicator light does not blink. <Ref. to EN(H4DOTC)(diag)-63, MALFUNCTION INDICATOR LIGHT DOES NOT
+BLINK, Malfunction Indicator Light.>
+↓
+5. Malfunction indicator light remains blinking. <Ref. to EN(H4DOTC)(diag)-65, MALFUNCTION INDICATOR LIGHT REMAINS
+BLINKING, Malfunction Indicator Light.>
+
+B: ACTIVATION OF MALFUNCTION INDICATOR LIGHT
+1) When the ignition switch is turned to ON (engine OFF), the malfunction indicator light (A) in the combination meter illuminates.
+NOTE:
+If the malfunction indicator light does not illuminate, perform diagnostics of the malfunction indicator light circuit or the combination meter circuit. <Ref. to EN(H4DOTC)(diag)-62, MALFUNCTION INDICATOR LIGHT
+DOES NOT COME ON, Malfunction Indicator Light.>
+• Normal meter
+
+CHECK
+ENGINE
+
+(A)
+
+EN-08911
+
+• Luminescent meter
+
+CHECK
+ENGINE
+
+(A)
+EN-08912
+
+EN(H4DOTC)(diag)-60
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+2) After starting the engine, the malfunction indicator light goes out. If it does not go off, any of the engine and emission control system has malfunction.
+(1)
+(3)
+(4)
+(2)
+(3)
+
+(1) When the ignition switch is turned to ON
+(engine OFF), the malfunction indicator light illuminates.
+(2) After the engine starts, malfunction indicator
+light blinks in a cycle of 0.5 Hz. (During diagnosis)
+(3) Malfunction indicator light blinks at a cycle of
+3 Hz after diagnosis if there is no trouble. Malfunction indicator light illuminates if faulty.
+
+(4)
+(5)
+
+(1)
+(6)
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+(2)
+
+EN-01679
+
+(4)
+
+No DTC
+Trouble occurs
+ON
+OFF
+Ignition switch ON
+Engine start
+
+(3)
+
+EN-01681
+
+3) If the diagnostic system detects a misfire which
+could damage the catalyst, the malfunction indicator light will blink at a cycle of 1 Hz.
+
+(1)
+(2)
+(3)
+(4)
+
+ON
+OFF
+Ignition switch ON
+1 second
+
+(1)
+(2)
+(3)
+(4)
+(6)
+(5)
+EN-01680
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+ON
+OFF
+Ignition switch ON
+Engine start
+Misfire start
+1 second
+
+4) Turn the ignition switch to OFF and connect the
+delivery (test) mode connector (A).
+
+(A)
+
+EN-06146
+
+EN(H4DOTC)(diag)-61
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+C: MALFUNCTION INDICATOR LIGHT DOES NOT COME ON
+TROUBLE SYMPTOM:
+When the ignition switch is turned to ON (engine OFF), malfunction indicator light does not illuminate.
+Step
+1
+
+Check
+Yes
+No
+Is DTC of LAN system disCheck the appro- Replace the meter
+played? <Ref. to LAN(diag)-18, priate DTC using case assembly of
+OPERATION, Read Diagnostic the “List of Diagcombination meter.
+Trouble Code (DTC).>
+nostic Trouble
+<Ref. to IDI-22,
+Code (DTC)”.
+Combination
+<Ref. to
+Meter.>
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+
+CHECK DTC.
+
+D: MALFUNCTION INDICATOR LIGHT DOES NOT GO OFF
+TROUBLE SYMPTOM:
+Although malfunction indicator light comes on when the engine runs, DTC is not shown on the Subaru Select
+Monitor or general scan tool display.
+Step
+1
+
+CHECK DTC.
+
+2
+
+CHECK COMBINATION METER.
+Perform the self-diagnosis for combination
+meter system. <Ref. to IDI-5, SELF-DIAGNOSIS, INSPECTION, Combination Meter System.>
+
+Check
+Yes
+No
+Is DTC of engine or LAN sys- Check the appro- Go to step 2.
+tem displayed? <Ref. to
+priate DTC using
+EN(H4DOTC)(diag)-42,
+the “List of DiagOPERATION, Read Diagnostic nostic Trouble
+Code (DTC)”.
+Trouble Code (DTC).>
+<Ref. to
+EN(H4DOTC)(diag
+)-80, List of Diagnostic Trouble
+Code (DTC).>
+<Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+Does the malfunction indicator Replace the ECM. Replace the meter
+case assembly of
+light illuminate and go off nor- <Ref. to
+FU(H4DOTC)-57, combination meter.
+mally?
+Engine Control
+<Ref. to IDI-22,
+Combination
+Module (ECM).>
+Meter.>
+
+EN(H4DOTC)(diag)-62
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+E: MALFUNCTION INDICATOR LIGHT DOES NOT BLINK
+DIAGNOSIS:
+• The malfunction indicator light circuit is open or shorted.
+• The delivery (test) mode connector circuit is open.
+TROUBLE SYMPTOM:
+Malfunction indicator light does not blink during Inspection Mode.
+WIRING DIAGRAM:
+
+B72
+
+IGNITION
+SWITCH
+
+BATTERY
+
+No. 5
+
+MAIN SBF
+
+SBF-6
+3
+
+2
+
+1
+
+E
+COMBINATION
+METER
+i10
+DRIVE CIRCUIT
+
+21
+22
+
+TEST MODE
+SUB CONNECTOR
+
+DELIVERY (TEST)
+MODE CONNECTOR
+
+1
+B364
+
+1
+
+B75
+
+B76
+
+E
+
+*
+*
+4
+
+34
+
+B363
+
+1
+
+B122
+
+B136
+
+ECM
+
+*
+
+B75
+
+B136
+
+B76
+
+B72
+
+B122
+
+i10
+
+1
+2
+
+1 2 3
+4 5 6
+
+1 2 3 4
+5 6 7 8
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+B363
+1
+2
+
+: TERMINAL No. OPTIONAL
+ARRANGEMENT
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+EN-09262
+
+EN(H4DOTC)(diag)-63
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK STATUS OF MALFUNCTION INDIDoes the malfunction indicator Go to step 2.
+CATOR LIGHT.
+light illuminate?
+1) Turn the ignition switch to OFF.
+2) Check the delivery (test) mode connector is
+disconnected.
+3) Turn the ignition switch to ON. (engine OFF)
+
+2
+
+CHECK HARNESS BETWEEN ECM AND DE- Is the resistance less than 1 Ω? Go to step 3.
+LIVERY (TEST) MODE CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Connect the delivery (test) mode connector.
+4) Measure the resistance of harness between
+ECM connectors.
+Connector & terminal
+(B136) No. 34 — (B136) No. 4:
+
+3
+
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM connector.
+
+Is there poor contact of ECM
+connector?
+
+EN(H4DOTC)(diag)-64
+
+Repair the poor
+contact of ECM
+connector.
+
+No
+Repair the malfunction indicator
+light circuit. <Ref.
+to
+EN(H4DOTC)(diag
+)-62, MALFUNCTION INDICATOR
+LIGHT DOES NOT
+COME ON, Malfunction Indicator
+Light.>
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM connector
+• Poor contact of
+each
+connector
+between ECM connector
+Replace the ECM.
+<Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+F: MALFUNCTION INDICATOR LIGHT REMAINS BLINKING
+DIAGNOSIS:
+The delivery (test) mode connector circuit is short-circuited to ground.
+TROUBLE SYMPTOM:
+Malfunction indicator light blinks when delivery (test) mode connector is not connected.
+WIRING DIAGRAM:
+
+B72
+
+IGNITION
+SWITCH
+
+BATTERY
+SBF-6
+
+No. 5
+3
+
+2
+
+1
+
+MAIN SBF
+
+E
+COMBINATION
+METER
+i10
+DRIVE CIRCUIT
+
+21
+22
+
+TEST MODE
+SUB CONNECTOR
+
+DELIVERY (TEST)
+MODE CONNECTOR
+
+1
+B364
+
+1
+
+B75
+
+B76
+
+E
+
+*
+*
+4
+
+34
+
+B363
+
+1
+
+B122
+
+B136
+
+ECM
+
+*
+
+: TERMINAL No. OPTIONAL
+ARRANGEMENT
+
+B75
+
+B136
+
+B76
+
+B72
+
+B122
+
+i10
+
+1
+2
+
+1 2 3
+4 5 6
+
+1 2 3 4
+5 6 7 8
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+B363
+1
+2
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+EN-09262
+
+1
+
+Step
+Check
+Yes
+CHECK DELIVERY (TEST) MODE CONNEC- Does the malfunction indicator Go to step 2.
+TOR.
+light blink?
+1) Check the delivery (test) mode connector is
+disconnected.
+2) Turn the ignition switch to ON.
+
+EN(H4DOTC)(diag)-65
+
+No
+System is normal.
+NOTE:
+Malfunction indicator light blinks at a
+cycle of 3 Hz when
+delivery
+(test)
+mode connector is
+connected.
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+2
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND DE- Is the resistance 1 MΩ or
+LIVERY (TEST) MODE CONNECTOR.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 34 — Chassis ground:
+
+EN(H4DOTC)(diag)-66
+
+Yes
+Replace the ECM.
+<Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+
+No
+Repair the short
+circuit to ground in
+harness between
+ECM and delivery
+(test) mode connector.
+

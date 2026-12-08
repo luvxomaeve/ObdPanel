@@ -1,0 +1,311 @@
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Magnetic Encoder
+VEHICLE DYNAMICS CONTROL (VDC)
+
+9. Front Magnetic Encoder
+A: REMOVAL
+Refer to “Front Hub Bearing” for removal, because
+the front magnetic encoder is integrated with front
+hub bearing. <Ref. to DS-17, REMOVAL, Front
+Hub Unit Bearing.>
+
+B: INSTALLATION
+Refer to “Front Hub Bearing” for installation, because the front magnetic encoder is integrated with
+front hub bearing. <Ref. to DS-18, INSTALLATION,
+Front Hub Unit Bearing.>
+
+C: INSPECTION
+Visually check the magnetic encoder for any damage. If necessary, replace with a new hub unit bearing.
+NOTE:
+Because the magnetic encoder is integrated with
+hub unit bearing assembly, replace the hub unit
+bearing with a new part if there is any defect found
+on the magnetic encoder.
+
+VDC-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Magnetic Encoder
+VEHICLE DYNAMICS CONTROL (VDC)
+
+10.Rear Magnetic Encoder
+A: REMOVAL
+Refer to “Rear Hub Unit Bearing” for removal, because the rear magnetic encoder is integrated with
+rear hub unit bearing. <Ref. to DS-23, REMOVAL,
+Rear Hub Unit Bearing.>
+
+B: INSTALLATION
+Refer to “Rear Hub Unit Bearing” for installation,
+because the rear magnetic encoder is integrated
+with rear hub unit bearing. <Ref. to DS-24, INSTALLATION, Rear Hub Unit Bearing.>
+
+C: INSPECTION
+Visually check the magnetic encoder parts for any
+damage. If necessary, replace with a new hub unit
+bearing.
+NOTE:
+Because the magnetic encoder is integrated with
+hub unit bearing assembly, replace the hub unit
+bearing with a new part if there is any defect found
+on the magnetic encoder.
+
+VDC-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+VDC OFF Switch
+VEHICLE DYNAMICS CONTROL (VDC)
+
+11.VDC OFF Switch
+A: REMOVAL
+1) Remove the instrument panel lower cover. <Ref.
+to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+2) Remove the screws, and then remove the VDC
+OFF switch.
+
+4 3 2 1
+VDC00541
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1) Check the resistance between the VDC OFF
+switch terminals.
+Switch position
+OFF
+ON
+
+Terminal No.
+2—3
+2—3
+
+Standard
+1 MΩ or more
+Less than 1 Ω
+
+2) Replace the VDC OFF switch if the inspection
+result is not within the standard value.
+
+VDC-28
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+VEHICLE DYNAMICS CONTROL (VDC)
+(DIAGNOSTICS)
+
+VDC(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+Check List for Interview ..............................................................................4
+General Description ...................................................................................8
+Electrical Component Location ................................................................10
+Control Module I/O Signal ........................................................................12
+Subaru Select Monitor ..............................................................................16
+Read Diagnostic Trouble Code (DTC) .....................................................23
+Inspection Mode .......................................................................................24
+Clear Memory Mode .................................................................................25
+Warning Light Illumination Pattern ...........................................................26
+List of Diagnostic Trouble Code (DTC) ....................................................34
+Diagnostic Procedure with Diagnostic Trouble Code (DTC) ....................40
+General Diagnostic Table .......................................................................107
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+CAUTION:
+Remove foreign matter (dust, water, oil etc.) from the VDCCM&H/U connector during removal and installation.
+NOTE:
+• To check the harness for open or short circuits, shake problem spot or connector.
+• Refer to “Check List for Interview”. <Ref. to VDC(diag)-4, Check List for Interview.>
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK PRE-INSPECTION.
+Is the component that might
+Go to step 2.
+1) Ask the customer when and how the trouble influence the VDC problem noroccurred using the interview check list. <Ref. to mal?
+VDC(diag)-4, Check List for Interview.>
+2) Before performing diagnostics, check the
+component which might affect VDC problems.
+<Ref. to VDC(diag)-8, INSPECTION, General
+Description.>
+CHECK INDICATION OF DTC.
+Is DTC displayed on Subaru
+Record the DTC.
+1) Turn the ignition switch to OFF.
+Select Monitor?
+Go to step 4.
+2) Connect the Subaru Select Monitor to data
+link connector.
+3) Turn the ignition switch to ON and run the
+Subaru Select Monitor.
+4) Read the DTC using the Subaru Select
+Monitor. <Ref. to VDC(diag)-23, OPERATION,
+Read Diagnostic Trouble Code (DTC).>
+NOTE:
+If the communication function of the Subaru Select Monitor cannot be executed properly,
+check the communication circuit. <Ref. to
+VDC(diag)-20, COMMUNICATION FOR INITIALIZING IMPOSSIBLE, INSPECTION, Subaru Select Monitor.>
+PERFORM GENERAL DIAGNOSTICS.
+Do the VDC warning light, VDC Finish the diagno1) Perform the inspection by referring to “Gen- indicator light, and ABS warn- sis.
+eral Diagnostic Table”. <Ref. to VDC(diag)-107, ing light go off after starting the
+INSPECTION, General Diagnostic Table.>
+engine?
+2) Perform the Clear Memory Mode. <Ref. to
+VDC(diag)-25, OPERATION, Clear Memory
+Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, PROCEDURE, Inspection
+Mode.>
+4) Read the DTC. <Ref. to VDC(diag)-23,
+OPERATION, Read Diagnostic Trouble Code
+(DTC).>
+5) Check the DTC is not displayed.
+
+VDC(diag)-2
+
+No
+Repair or replace
+each component.
+
+Go to step 3.
+
+Check the combination meter circuit. <Ref. to
+VDC(diag)-29,
+ABS WARNING
+LIGHT DOES NOT
+GO OFF, Warning
+Light Illumination
+Pattern.> <Ref. to
+VDC(diag)-30,
+VDC WARNING
+LIGHT AND VDC
+INDICATOR
+LIGHT DO NOT
+GO OFF, Warning
+Light Illumination
+Pattern.> <Ref. to
+VDC(diag)-31,
+VDC OFF INDICATOR LIGHT DOES
+NOT GO OFF,
+Warning Light Illumination Pattern.>
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+4
+
+5
+
+Step
+Check
+CHECK FREEZE FRAME DATA.
+Are freeze frame data
+Using the Subaru Select Monitor, check the
+recorded?
+freeze frame data of the VDC control module.
+PERFORM DIAGNOSIS.
+Is DTC displayed?
+1) Refer to “List of Diagnostic Trouble Code
+(DTC)”.
+NOTE:
+For the DTC list, refer to “List of Diagnostic
+Trouble Code (DTC)”. <Ref. to VDC(diag)-34,
+LIST, List of Diagnostic Trouble Code (DTC).>
+2) Correct the cause of trouble.
+3) Perform the Clear Memory Mode. <Ref. to
+VDC(diag)-25, OPERATION, Clear Memory
+Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, PROCEDURE, Inspection
+Mode.>
+5) Read the DTC. <Ref. to VDC(diag)-23,
+OPERATION, Read Diagnostic Trouble Code
+(DTC).>
+
+VDC(diag)-3
+
+Yes
+No
+Record the freeze Go to step 5.
+frame data. Go to
+step 5.
+Repeat step 5 until Finish the diagnoDTC is not shown. sis.
+

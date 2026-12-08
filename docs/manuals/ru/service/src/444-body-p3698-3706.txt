@@ -1,0 +1,519 @@
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiper Arm
+WIPER AND WASHER SYSTEMS
+
+9. Rear Wiper Arm
+
+C: ADJUSTMENT
+
+A: REMOVAL
+
+1) Operate the rear wiper once.
+2) Align the blade with the marking (A) of the glass.
+
+1) Detach the wiper arm cover (A).
+
+(A)
+(A)
+
+WW-00558
+WW-00506
+
+2) Remove the nut and remove the wiper arm.
+
+WW-00507
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+2) Operate the rear wiper once.
+3) Align the blade with the marking (A) of the glass.
+
+(A)
+
+WW-00558
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to WW-4, REAR WIPER, COMPONENT, General Description.>
+
+WW-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiper Motor
+WIPER AND WASHER SYSTEMS
+
+10.Rear Wiper Motor
+
+C: INSPECTION
+
+A: REMOVAL
+
+1) Connect the battery to the wiper motor connector and confirm that wiper motor operates.
+
+1) Disconnect the ground cable from the battery.
+2) Remove the rear wiper arm. <Ref. to WW-22,
+REMOVAL, Rear Wiper Arm.>
+3) Remove the rear gate lower trim. <Ref. to EI-67,
+REMOVAL, Rear Gate Trim.>
+4) Disconnect the harness connector of wiper motor assembly.
+5) Remove the bolt, and then remove the wiper assembly.
+
+2 1
+4 3
+
+WW-00508
+
+2) Connect the battery to the connector terminal,
+run the motor and disconnect the terminal connection, and stop the wiper motor in mid motion.
+
+2 1
+4 3
+
+WW-00559
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+2) As shown in the figure, make sure that the diamond mark of the pivot cap is facing upward.
+
+WW-00509
+
+3) Connect the battery and confirm that the motor
+stops at the automatic stop position after the motor
+operates at low speed.
+
+2 1
+4 3
+WW-00575
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to WW-4, REAR WIPER, COMPONENT, General Description.>
+
+WW-23
+
+WW-00510
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Washer
+WIPER AND WASHER SYSTEMS
+
+11.Rear Washer
+
+C: INSPECTION
+
+A: REMOVAL
+
+1. VISUAL INSPECTION
+
+1) Remove the roof spoiler. (Model with roof spoiler) <Ref. to EI-39, REMOVAL, Roof Spoiler.>
+2) Remove the high-mounted stop light. <Ref. to LI35, REMOVAL, High-mounted Stop Light.>
+3) Remove the washer nozzle.
+
+Check for the following items, and if any malfunction is found, replace the corresponding part.
+• Make sure the nozzle and hose are not clogged.
+• Make sure the hose is not bent.
+
+CAUTION:
+Be careful not to scratch the rear gate panel
+during removal.
+(1) Using a driver with a narrow tip, etc., push
+out the nozzle craw from the rear side of rear
+gate panel.
+
+1) Turn the wiper switch to OFF position.
+2) While the vehicle is stopped, check that the
+washer spray position is as shown in the figure.
+3) After inspection, if the spray position is really out
+of the specified range, replace with the new washer
+nozzle.
+
+2. INSPECTING THE SPRAY POSITION
+
+Spray position:
+A: 72°
+B: 45 mm (1.8 in)
+C: 36 mm (1.4 in)
+
+B
+
+C
+A
+
+WW-00023
+
+(2) Hold the washer nozzle from the outer side
+of the rear gate, and pull the washer nozzle.
+WW-00564
+
+WW-00599
+
+(3) Remove the washer hose (B) from washer
+nozzle (A).
+
+(B)
+
+(A)
+
+WW-00600
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+WW-24
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+ENTERTAINMENT
+
+ET
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+
+Page
+General Description ...................................................................................2
+Audio System .............................................................................................3
+Navigation System .....................................................................................7
+Audio ..........................................................................................................9
+Front Speaker ..........................................................................................10
+Tweeter ....................................................................................................11
+Rear Speaker ...........................................................................................12
+Antenna ....................................................................................................13
+Steering Satellite Switch ..........................................................................14
+Steering Switch ........................................................................................16
+Navigation Body .......................................................................................17
+GPS Antenna ...........................................................................................18
+Rearview Camera System .......................................................................19
+Front Accessory Power Supply Socket ....................................................23
+Rear Accessory Power Supply Socket .....................................................24
+AUX Input Terminal ..................................................................................25
+Microphone ..............................................................................................26
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+ENTERTAINMENT
+
+1. General Description
+A: CAUTION
+• Before disassembling or reassembling parts, always disconnect the battery ground cable from battery. When replacing the audio, control module and
+other parts provided with memory functions, record
+the memory contents before disconnecting the battery ground cable. Otherwise, the memory is
+cleared.
+• Reassemble the parts in the reverse order of disassembly procedure unless otherwise indicated.
+• Adjust parts to the given specifications.
+• Connect the connectors securely during reassembly.
+• After reassembly, make sure that the functional
+parts operate normally.
+
+B: PREPARATION TOOL
+1. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance and voltage.
+
+ET-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+ENTERTAINMENT
+
+2. Audio System
+A: WIRING DIAGRAM
+1. AUDIO
+Refer to “Audio System” in the wiring diagram. <Ref. to WI-129, WIRING DIAGRAM, Audio System.>
+
+B: INSPECTION
+Symptoms
+No power coming in. (No display and no sound from speakers)
+
+A specific speaker does not operate.
+Audio generates noise with engine running.
+
+Volume is low in AM and FM modes or interference noise
+occurs.
+
+Repair order
+1. Check the fuse and power supply for audio.
+2. Check the audio ground.
+3. Remove the audio for repair.
+1. Check the speaker.
+2. Check the output circuit between audio and speaker.
+1. Check the audio ground.
+2. Check the generator.
+3. Check the ignition coil.
+4. Remove the audio for repair.
+1. Check the antenna.
+2. Check the audio ground.
+3. Remove the audio for repair.
+
+NOTE:
+For HD radio, the following symptoms may occur in the nature of radio waves.
+• Hybrid mode providing both digital broadcasting and analog broadcasting
+• When the vehicle moves outside the digital broadcasting area (smaller than analog broadcasting area regulated by FCC output specification), the digital voice is automatically switched to the analog voice.
+• Main channel and sub channel are available in the same frequency. (FM broadcasting only)
+• Digital voice failure (delay echo skip) may occur due to reasons of broadcasting station. This is not a malfunction of audio unit.
+• Depending on the broadcasting area, digital spectrum cannot be received even in the area where analog
+broadcasting can be normally received. Or switching between digital broadcasting and analog broadcasting
+may frequently occur. These are not malfunction of audio unit.
+
+ET-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+ENTERTAINMENT
+
+1. CHECK EACH CONNECTION (DISPLAY AUDIO)
+1) Turn the ignition switch to ON, and then while pressing the buttons (a) and (b), press and hold the button
+(c) for 3 seconds or more.
+
+(a)
+(b)
+(c)
+
+ET-00605
+
+2) The display will switch to the Line Diag screen.
+Line Diag
+
+Connectivity Check
+
+MIC
+Rr_CAM
+AUX
+USB
+
+: OK
+: OK
+: OK
+: OK
+
+Vehicle Signal
+
+ILL+
+SPD
+PKB
+REV
+
+: ON
+: ON
+: ON
+: ON
+
+Camera Setting(6)
+
+ET-00682
+
+• CHECK MICROPHONE
+Check that “OK” is displayed in MIC.
+OK: Normal.
+NG: Abnormal. Check the signal line connector. If there are no problems, the unit could be faulty.
+• CHECK REARVIEW CAMERA
+Check that “OK” is displayed in Rr_CAM.
+OK: Normal.
+NG: Abnormal. Check the signal line connector. If there are no problems, the unit could be faulty.
+• CHECK AUX
+Check that “OK” is displayed in AUX.
+OK: Normal.
+NG: Abnormal. Check the signal line connector. If there are no problems, the unit could be faulty.
+• CHECK USB
+Check that “OK” is displayed in USB when USB memory is connected.
+NOTE:
+When USB memory is connected, it takes approximately 2 seconds for audio unit to recognize the USB
+memory.
+OK: Normal.
+NG: Abnormal. Check the signal line connector. If there are no problems, the unit could be faulty.
+
+ET-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+ENTERTAINMENT
+
+2. CHECK EACH VEHICLE SIGNAL (DISPLAY AUDIO)
+1) Turn the ignition switch to ON, and then while pressing the buttons (a) and (b), press and hold the button
+(c) for 3 seconds or more.
+
+(a)
+(b)
+(c)
+
+ET-00605
+
+2) The display will switch to the Line Diag screen.
+Line Diag
+
+Vehicle Signal
+
+Connectivity Check
+
+MIC
+Rr_CAM
+AUX
+USB
+
+ILL+
+SPD
+PKB
+REV
+
+: OK
+: OK
+: OK
+: OK
+
+: ON
+: ON
+: ON
+: ON
+
+Camera Setting(6)
+
+ET-00682
+
+• CHECK ILLUMINATION
+NOTE:
+Before starting inspections, turn the ignition switch to ON.
+1) Turn the lighting switch to level 1.
+Make sure that the bright switch is not turned ON at this time.
+2) Make sure that “ON” lights in ILL+ and then the screen becomes dim.
+ON: Normal.
+OFF: Abnormal. Check the signal line connector. If there are no problems, the unit could be faulty.
+• CHECK SPEED SENSOR
+NOTE:
+• Before starting inspections, check the safety around the vehicle.
+• Lift up the vehicle as necessary.
+• When the diagnostic trouble code is input in the VDCCM, perform the Clear Memory operation.
+1) Move the vehicle slowly 2 to 3 meters (6.6 to 9.8 ft).
+2) Check that “ON” is displayed in SPD.
+ON: Normal.
+OFF: Abnormal. Check the signal line connector. If there are no problems, the unit could be faulty.
+• CHECK PARKING BRAKE SIGNAL
+1) Pull parking brake lever.
+2) Check that “ON” is displayed in PKB.
+ON: Normal.
+OFF: Abnormal. Check the signal line connector. If there are no problems, the unit could be faulty.
+
+ET-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+ENTERTAINMENT
+
+• CHECK BACK SENSOR
+NOTE:
+Before starting inspections, check the safety around the rear end of the vehicle and then turn the ignition
+switch to ON.
+1) Pull the parking brake and depress the brake, then put the gear in reverse.
+2) Make sure that “ON” is displayed in REV.
+ON: Normal.
+OFF: Abnormal. Check the signal line connector. If there are no problems, the unit could be faulty.
+
+C: NOTE
+For procedure of each component in the audio system, refer to the respective sections.
+• Audio unit: <Ref. to ET-9, Audio.>
+• Front speaker: <Ref. to ET-10, Front Speaker.>
+• Tweeter: <Ref. to ET-11, Tweeter.>
+• Rear speaker: <Ref. to ET-12, Rear Speaker.>
+• Antenna: <Ref. to ET-13, Antenna.>
+• Steering satellite switch: <Ref. to ET-14, Steering Satellite Switch.>
+• Steering switch: <Ref. to ET-16, Steering Switch.>
+• AUX input terminal: <Ref. to ET-25, AUX Input Terminal.>
+• Microphone: <Ref. to ET-26, Microphone.>
+• Rearview camera: <Ref. to ET-19, Rearview Camera System.>
+
+ET-6
+

@@ -1,0 +1,461 @@
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+P0353
+P0354
+P0400
+
+Item
+Ignition Coil C Primary/Secondary
+Circuit
+Ignition Coil D Primary/Secondary
+Circuit
+Exhaust Gas Recirculation Flow
+
+P0420
+
+Catalyst System Efficiency Below
+Threshold (Bank 1)
+
+P0441
+
+Evaporative Emission Cont. Sys.
+Incorrect Purge Flow
+
+P0451
+
+Evaporative Emission System Pressure Sensor/Switch Range/Performance
+Evaporative Emission System Pressure Sensor/Switch Low
+
+P0452
+
+P0453
+
+Evaporative Emission System Pressure Sensor/Switch High
+
+P0455
+
+Evaporative Emission System Leak
+Detected (Large Leak)
+
+P0456
+
+Evaporative Emission Control System Leak Detected (Very Small Leak)
+
+P0458
+
+Evaporative Emission System Purge
+Control Valve Circuit Low
+
+P0459
+
+Evaporative Emission System Purge
+Control Valve Circuit High
+
+P0461
+
+Fuel Level Sensor “A” Circuit Range/
+Performance
+
+P0462
+
+Fuel Level Sensor “A” Circuit Low
+
+P0463
+
+Fuel Level Sensor “A” Circuit High
+
+P0500
+
+Vehicle Speed Sensor “A”
+
+P0506
+
+Idle Air Control System Rpm Lower
+Than Expected
+
+P0507
+
+Idle Air Control System Rpm Higher
+Than Expected
+
+P050A
+
+Cold Start Idle Air Control System
+Performance
+
+P050B
+
+Cold Start Ignition Timing Performance
+Starter Request Circuit
+
+P0512
+
+Index
+<Ref. to GD(H4DO)-123, DTC P0353 IGNITION COIL C PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-123, DTC P0354 IGNITION COIL D PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-124, DTC P0400 EXHAUST GAS RECIRCULATION
+FLOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-127, DTC P0420 CATALYST SYSTEM EFFICIENCY
+BELOW THRESHOLD (BANK 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-130, DTC P0441 EVAPORATIVE EMISSION CONT. SYS.
+INCORRECT PURGE FLOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-133, DTC P0451 EVAPORATIVE EMISSION SYSTEM
+PRESSURE SENSOR/SWITCH RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-135, DTC P0452 EVAPORATIVE EMISSION SYSTEM
+PRESSURE SENSOR/SWITCH LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-137, DTC P0453 EVAPORATIVE EMISSION SYSTEM
+PRESSURE SENSOR/SWITCH HIGH, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-139, DTC P0455 EVAPORATIVE EMISSION SYSTEM
+LEAK DETECTED (LARGE LEAK), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-145, DTC P0456 EVAPORATIVE EMISSION CONTROL
+SYSTEM LEAK DETECTED (VERY SMALL LEAK), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-146, DTC P0458 EVAPORATIVE EMISSION SYSTEM
+PURGE CONTROL VALVE CIRCUIT LOW, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-148, DTC P0459 EVAPORATIVE EMISSION SYSTEM
+PURGE CONTROL VALVE CIRCUIT HIGH, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-150, DTC P0461 FUEL LEVEL SENSOR “A” CIRCUIT
+RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-152, DTC P0462 FUEL LEVEL SENSOR “A” CIRCUIT
+LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-154, DTC P0463 FUEL LEVEL SENSOR “A” CIRCUIT
+HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-156, DTC P0500 VEHICLE SPEED SENSOR “A”, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-157, DTC P0506 IDLE AIR CONTROL SYSTEM RPM
+LOWER THAN EXPECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-158, DTC P0507 IDLE AIR CONTROL SYSTEM RPM
+HIGHER THAN EXPECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-159, DTC P050A COLD START IDLE AIR CONTROL
+SYSTEM PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-162, DTC P050B COLD START IGNITION TIMING PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-163, DTC P0512 STARTER REQUEST CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+P0513
+
+Item
+Incorrect Immobilizer Key
+
+P0604
+
+Internal Control Module Random
+Access Memory (RAM) Error
+
+P0605
+
+Internal Control Module Read Only
+Memory (ROM) Error
+
+P0607
+
+Throttle Control System Circuit
+Range/Performance
+
+P0638
+
+Throttle Actuator Control Range/Performance (Bank 1)
+
+P0700
+
+Transmission Control System (MIL
+Request)
+Park/Neutral Switch Input Circuit Low
+(AT Model)
+Neutral Switch Input Circuit Low (MT
+Model)
+Park/Neutral Switch Input Circuit High
+(AT Model)
+Neutral Switch Input Circuit High (MT
+Model)
+O2 Sensor Circuit Range/Performance (Low) (Bank1 Sensor1)
+
+P0851
+P0851
+P0852
+P0852
+P1152
+
+P1153
+
+O2 Sensor Circuit Range/Performance (High) (Bank1 Sensor1)
+
+P1160
+
+Return Spring Failure
+
+P1449
+
+Evaporative Emission Cont. Sys. Air
+Filter Clog
+Evaporative Emission Cont. Sys.
+
+P1451
+P1492
+
+EGR Solenoid Valve Signal #1 Circuit
+Malfunction (Low Input)
+
+P1493
+
+EGR Solenoid Valve Signal #1 Circuit
+Malfunction (High Input)
+
+P1494
+
+EGR Solenoid Valve Signal #2 Circuit
+Malfunction (Low Input)
+
+P1495
+
+EGR Solenoid Valve Signal #2 Circuit
+Malfunction (High Input)
+
+P1496
+
+EGR Solenoid Valve Signal #3 Circuit
+Malfunction (Low Input)
+
+P1497
+
+EGR Solenoid Valve Signal #3 Circuit
+Malfunction (High Input)
+
+Index
+<Ref. to GD(H4DO)-164, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-165, DTC P0604 INTERNAL CONTROL MODULE RANDOM ACCESS MEMORY (RAM) ERROR, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-166, DTC P0605 INTERNAL CONTROL MODULE READ
+ONLY MEMORY (ROM) ERROR, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-167, DTC P0607 THROTTLE CONTROL SYSTEM CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-169, DTC P0638 THROTTLE ACTUATOR CONTROL
+RANGE/PERFORMANCE (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-171, DTC P0700 TRANSMISSION CONTROL SYSTEM
+(MIL REQUEST), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-172, DTC P0851 PARK/NEUTRAL SWITCH INPUT CIRCUIT LOW (AT MODEL), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-173, DTC P0851 NEUTRAL SWITCH INPUT CIRCUIT
+LOW (MT MODEL), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-174, DTC P0852 PARK/NEUTRAL SWITCH INPUT CIRCUIT HIGH (AT MODEL), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-175, DTC P0852 NEUTRAL SWITCH INPUT CIRCUIT
+HIGH (MT MODEL), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-176, DTC P1152 O2 SENSOR CIRCUIT RANGE/PERFORMANCE (LOW) (BANK1 SENSOR1), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-178, DTC P1153 O2 SENSOR CIRCUIT RANGE/PERFORMANCE (HIGH) (BANK1 SENSOR1), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-180, DTC P1160 RETURN SPRING FAILURE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-182, DTC P1449 EVAPORATIVE EMISSION CONT. SYS.
+AIR FILTER CLOG, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-184, DTC P1451 EVAPORATIVE EMISSION CONT.
+SYS., Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-185, DTC P1492 EGR SOLENOID VALVE SIGNAL #1
+CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-187, DTC P1493 EGR SOLENOID VALVE SIGNAL #1
+CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-189, DTC P1494 EGR SOLENOID VALVE SIGNAL #2
+CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-189, DTC P1495 EGR SOLENOID VALVE SIGNAL #2
+CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-189, DTC P1496 EGR SOLENOID VALVE SIGNAL #3
+CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-189, DTC P1497 EGR SOLENOID VALVE SIGNAL #3
+CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+
+GD(H4DO)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+P1498
+
+Item
+EGR Solenoid Valve Signal #4 Circuit
+Malfunction (Low Input)
+
+P1499
+
+EGR Solenoid Valve Signal #4 Circuit
+Malfunction (High Input)
+
+P1518
+
+Starter Switch Circuit Low Input
+
+P1560
+
+Back-Up Voltage Circuit Malfunction
+
+P1570
+
+Antenna
+
+P1571
+
+Reference Code Incompatibility
+
+P1572
+P1574
+
+IMM Circuit Failure (Except Antenna
+Circuit)
+Key Communication Failure
+
+P1576
+
+EGI Control Module EEPROM
+
+P1577
+
+IMM Control Module EEPROM
+
+P1578
+
+Meter Failure
+
+P2004
+
+Intake Manifold Runner Control Stuck
+Open (Bank 1)
+
+P2005
+
+Intake Manifold Runner Control Stuck
+Open (Bank 2)
+
+P2006
+
+Intake Manifold Runner Control Stuck
+Closed (Bank 1)
+
+P2007
+
+Intake Manifold Runner Control Stuck
+Closed (Bank 2)
+
+P2009
+
+Intake Manifold Runner Control Circuit Low (Bank 1)
+
+P2012
+
+Intake Manifold Runner Control Circuit Low (Bank 2)
+
+P2088
+
+Intake Camshaft Position Actuator
+Control Circuit Low (Bank 1)
+
+P2089
+
+Intake Camshaft Position Actuator
+Control Circuit High (Bank 1)
+
+P2092
+
+Intake Camshaft Position Actuator
+Control Circuit Low (Bank 2)
+
+P2093
+
+Intake Camshaft Position Actuator
+Control Circuit High (Bank 2)
+
+P2096
+
+Post Catalyst Fuel Trim System Too
+Lean (Bank 1)
+
+Index
+<Ref. to GD(H4DO)-189, DTC P1498 EGR SOLENOID VALVE SIGNAL #4
+CIRCUIT MALFUNCTION (LOW INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-189, DTC P1499 EGR SOLENOID VALVE SIGNAL #4
+CIRCUIT MALFUNCTION (HIGH INPUT), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-190, DTC P1518 STARTER SWITCH CIRCUIT LOW
+INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-191, DTC P1560 BACK-UP VOLTAGE CIRCUIT MALFUNCTION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-192, DTC P1570 ANTENNA, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-192, DTC P1571 REFERENCE CODE INCOMPATIBILITY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-192, DTC P1572 IMM CIRCUIT FAILURE (EXCEPT
+ANTENNA CIRCUIT), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-192, DTC P1574 KEY COMMUNICATION FAILURE,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-192, DTC P1576 EGI CONTROL MODULE EEPROM,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-192, DTC P1577 IMM CONTROL MODULE EEPROM,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-192, DTC P1578 METER FAILURE, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DO)-193, DTC P2004 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-194, DTC P2005 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK 2), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-195, DTC P2006 INTAKE MANIFOLD RUNNER CONTROL STUCK CLOSED (BANK 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-196, DTC P2007 INTAKE MANIFOLD RUNNER CONTROL STUCK CLOSED (BANK 2), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-197, DTC P2009 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-198, DTC P2012 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK 2), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DO)-199, DTC P2088 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-200, DTC P2089 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 1), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-200, DTC P2092 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 2), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-200, DTC P2093 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 2), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DO)-201, DTC P2096 POST CATALYST FUEL TRIM SYSTEM
+TOO LEAN (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-7
+

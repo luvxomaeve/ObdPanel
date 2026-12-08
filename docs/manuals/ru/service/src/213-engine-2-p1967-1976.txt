@@ -1,0 +1,1330 @@
+12FO_US.book
+
+189 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+6
+
+7
+
+8
+
+9
+
+10
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN SECONDARY Is the resistance less than 1 Ω? Go to step 7.
+AIR PUMP RELAY AND SECONDARY AIR
+PUMP CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Remove the secondary air pump relay.
+3) Measure the resistance of harness between
+secondary air pump relay connector and secondary air pump connector.
+Connector & terminal
+(F9) No. 11 — (F11) No. 2:
+CHECK HARNESS BETWEEN SECONDARY Is the resistance less than 5 Ω? Go to step 8.
+AIR PUMP CONNECTOR AND CHASSIS
+GROUND.
+Measure the resistance of the harness between
+secondary air pump connector and chassis
+ground.
+Connector & terminal
+(F11) No. 1 — Chassis ground:
+CHECK SECONDARY AIR PUMP RELAY.
+Is the resistance less than 1 Ω? Go to step 9.
+1) Connect the battery to terminals No. 12 and
+No. 13 of the secondary air pump relay.
+2) Measure the resistance between secondary
+air pump relay terminals.
+Terminals
+No. 14 — No. 11:
+CHECK SECONDARY AIR PUMP RELAY
+Is the voltage 10 V or more?
+Go to step 10.
+POWER SUPPLY.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between the secondary air pump relay connector and chassis
+ground.
+Connector & terminal
+(F9) No. 14 (+) — Chassis ground (–):
+(F9) No. 12 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Repair the poor
+SECONDARY AIR PUMP RELAY CONNECcontact of ECM
+TOR.
+connector.
+1) Turn the ignition switch to OFF.
+2) Disconnect the ECM connector.
+3) Measure the resistance of harness between
+ECM and secondary air pump relay connector.
+Connector & terminal
+(B135) No. 27 — (F9) No. 13:
+
+EN(H4DOTC)(diag)-189
+
+No
+Repair the open
+circuit in harness
+between secondary air pump relay
+connector and secondary air pump
+connector.
+
+Repair the open
+circuit of the harness between secondary air pump
+connector and
+chassis ground.
+
+Replace the secondary air pump
+relay. <Ref. to
+EN(H4DOTC)(diag
+)-9, Electrical
+Component Location.>
+Repair the open or
+ground short circuit
+of power supply
+circuit.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Repair the open
+circuit in harness
+between ECM connector and secondary air pump
+relay connector.
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+190 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BP:DTC P0411 SECONDARY AIR INJECTION SYSTEM INCORRECT FLOW DETECTED
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-130, DTC P0411 SECONDARY AIR INJECTION SYSTEM INCORRECT FLOW DETECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+CHECK SECONDARY AIR COMBINATION
+Is there damage or disconnecVALVE.
+tion of the pipe?
+Check the pipe between the secondary air combination valve and cylinder head.
+CHECK SECONDARY AIR COMBINATION
+Is there any exhaust leak?
+VALVE.
+Race the engine at 2,000 rpm to check whether
+or not the exhaust leak is heard.
+
+EN(H4DOTC)(diag)-190
+
+Yes
+No
+Replace the pipe Go to step 2.
+between secondary air combination
+valve and cylinder
+head.
+Replace the pipe Repair the poor
+between second- contact of ECM
+ary air combination connector.
+valve and cylinder
+head.
+
+12FO_US.book
+
+191 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BQ:DTC P0413 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “A”
+CIRCUIT OPEN
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-131, DTC P0413 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “A” CIRCUIT OPEN, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+
+EN(H4DOTC)(diag)-191
+
+12FO_US.book
+
+192 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+WIRING DIAGRAM:
+MAIN RELAY
+
+B220
+B220
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+
+15A
+
+SBF-7
+
+4
+
+21
+22
+
+3
+
+MAIN SBF
+
+23
+24
+
+E
+
+F9
+
+RELAY HOLDER
+
+6
+10A
+
+5
+15
+16
+MAIN FUSE BOX
+(M/B)
+B143
+F37
+
+A: B134
+B: B135
+D: B137
+
+9
+2
+14
+12
+10
+4
+
+B8
+B20
+B27
+A19
+D9
+A29
+
+60A
+
+4
+3
+
+11
+5
+16
+18
+20
+8
+
+SECONDARY
+AIR COMBINATION
+VALVE RELAY 1
+
+1
+2
+7
+8
+
+SECONDARY
+AIR COMBINATION
+VALVE RELAY 2
+
+10
+9
+
+6
+1
+28
+47
+46
+
+ECM
+
+B21
+
+4
+
+14
+
+B144
+
+F37
+
+14
+11
+
+SECONDARY
+AIR PUMP
+RELAY
+
+12
+13
+
+E2
+
+E41
+
+1
+2
+
+3
+2
+1
+6
+4
+
+F11
+
+SECONDARY
+AIR COMBINATION
+VALVE RH
+(WITH BUILT-IN
+PRESSURE SENSOR)
+
+E
+
+SECONDARY
+AIR COMBINATION
+VALVE LH
+B220
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+SECONDARY
+AIR PUMP
+
+E
+
+B: B135
+
+A: B134
+
+D:
+
+2
+1
+
+E40
+
+B137
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+B21
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+F9
+
+6
+
+F37
+
+11
+
+5
+1
+3 4
+2
+
+7 8
+
+9
+10
+
+12
+
+13
+14
+
+15
+
+16
+
+1 2 3 4
+10 11 12 13 14
+
+B143
+
+5 6 7 8 9
+15 16 17 18 19 20
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+F11
+1 2
+
+E40
+1 2
+
+E41
+1 2 3
+4 5 6
+
+B144
+1
+5
+
+2
+6
+
+7
+
+3
+8
+
+4
+9
+
+EN-08734
+
+EN(H4DOTC)(diag)-192
+
+12FO_US.book
+
+193 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 2.
+SECONDARY AIR COMBINATION VALVE
+RELAY 1 CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Remove the secondary air combination
+valve relay 1.
+4) Measure the resistance of harness between
+ECM and secondary air combination valve relay
+1 connector.
+Connector & terminal
+(B135) No. 8 — (F9) No. 2:
+CHECK HARNESS BETWEEN ECM AND
+SECONDARY AIR COMBINATION VALVE
+RELAY 1 CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B135) No. 8 — Chassis ground:
+
+Is the resistance 1 MΩ or
+more?
+
+EN(H4DOTC)(diag)-193
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and secondary air combination
+valve relay 1 connector
+• Poor contact of
+coupling connector
+Even if DTC is
+Repair the short
+detected, the cir- circuit to ground in
+cuit has returned to harness between
+a normal condition ECM and secondat this time. Repro- ary air combination
+duce the failure,
+valve relay 1 conand then perform nector.
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+
+12FO_US.book
+
+194 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BR:DTC P0414 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “A”
+CIRCUIT SHORTED
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-132, DTC P0414 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “A” CIRCUIT SHORTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+
+EN(H4DOTC)(diag)-194
+
+12FO_US.book
+
+195 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+WIRING DIAGRAM:
+MAIN RELAY
+
+B220
+B220
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+
+15A
+
+SBF-7
+
+4
+
+21
+22
+
+3
+
+MAIN SBF
+
+23
+24
+
+E
+
+F9
+
+RELAY HOLDER
+
+6
+10A
+
+5
+15
+16
+MAIN FUSE BOX
+(M/B)
+B143
+F37
+
+A: B134
+B: B135
+D: B137
+
+9
+2
+14
+12
+10
+4
+
+B8
+B20
+B27
+A19
+D9
+A29
+
+60A
+
+4
+3
+
+11
+5
+16
+18
+20
+8
+
+SECONDARY
+AIR COMBINATION
+VALVE RELAY 1
+
+1
+2
+7
+8
+
+SECONDARY
+AIR COMBINATION
+VALVE RELAY 2
+
+10
+9
+
+6
+1
+28
+47
+46
+
+ECM
+
+B21
+
+4
+
+14
+
+B144
+
+F37
+
+14
+11
+
+SECONDARY
+AIR PUMP
+RELAY
+
+12
+13
+
+E2
+
+E41
+
+1
+2
+
+3
+2
+1
+6
+4
+
+F11
+
+SECONDARY
+AIR COMBINATION
+VALVE RH
+(WITH BUILT-IN
+PRESSURE SENSOR)
+
+E
+
+SECONDARY
+AIR COMBINATION
+VALVE LH
+B220
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+SECONDARY
+AIR PUMP
+
+E
+
+B: B135
+
+A: B134
+
+D:
+
+2
+1
+
+E40
+
+B137
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+B21
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+F9
+
+6
+
+F37
+
+11
+
+5
+1
+3 4
+2
+
+7 8
+
+9
+10
+
+12
+
+13
+14
+
+15
+
+16
+
+1 2 3 4
+10 11 12 13 14
+
+B143
+
+5 6 7 8 9
+15 16 17 18 19 20
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+F11
+1 2
+
+E40
+1 2
+
+E41
+1 2 3
+4 5 6
+
+B144
+1
+5
+
+2
+6
+
+7
+
+3
+8
+
+4
+9
+
+EN-08734
+
+EN(H4DOTC)(diag)-195
+
+12FO_US.book
+
+196 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+CHECK HARNESS BETWEEN ECM AND
+SECONDARY AIR COMBINATION VALVE
+RELAY 1 CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Remove the secondary air combination
+valve relay 1.
+4) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B135) No. 8 (+) — Chassis ground (–):
+
+Check
+Is the voltage 10 V or more?
+
+EN(H4DOTC)(diag)-196
+
+Yes
+No
+Repair the short
+Repair the poor
+circuit to power in contact of ECM
+harness between connector.
+ECM and secondary air combination
+valve relay 1 connector.
+
+12FO_US.book
+
+197 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BS:DTC P0416 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “B”
+CIRCUIT OPEN
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-132, DTC P0416 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE “B” CIRCUIT OPEN, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+
+EN(H4DOTC)(diag)-197
+
+12FO_US.book
+
+198 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+WIRING DIAGRAM:
+MAIN RELAY
+
+B220
+B220
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+
+15A
+
+SBF-7
+
+4
+
+21
+22
+
+3
+
+MAIN SBF
+
+23
+24
+
+E
+
+F9
+
+RELAY HOLDER
+
+6
+10A
+
+5
+15
+16
+MAIN FUSE BOX
+(M/B)
+B143
+F37
+
+A: B134
+B: B135
+D: B137
+
+9
+2
+14
+12
+10
+4
+
+B8
+B20
+B27
+A19
+D9
+A29
+
+60A
+
+4
+3
+
+11
+5
+16
+18
+20
+8
+
+SECONDARY
+AIR COMBINATION
+VALVE RELAY 1
+
+1
+2
+7
+8
+
+SECONDARY
+AIR COMBINATION
+VALVE RELAY 2
+
+10
+9
+
+6
+1
+28
+47
+46
+
+ECM
+
+B21
+
+4
+
+14
+
+B144
+
+F37
+
+14
+11
+
+SECONDARY
+AIR PUMP
+RELAY
+
+12
+13
+
+E2
+
+E41
+
+1
+2
+
+3
+2
+1
+6
+4
+
+F11
+
+SECONDARY
+AIR COMBINATION
+VALVE RH
+(WITH BUILT-IN
+PRESSURE SENSOR)
+
+E
+
+SECONDARY
+AIR COMBINATION
+VALVE LH
+B220
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+SECONDARY
+AIR PUMP
+
+E
+
+B: B135
+
+A: B134
+
+D:
+
+2
+1
+
+E40
+
+B137
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+B21
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+F9
+
+6
+
+F37
+
+11
+
+5
+1
+3 4
+2
+
+7 8
+
+9
+10
+
+12
+
+13
+14
+
+15
+
+16
+
+1 2 3 4
+10 11 12 13 14
+
+B143
+
+5 6 7 8 9
+15 16 17 18 19 20
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+F11
+1 2
+
+E40
+1 2
+
+E41
+1 2 3
+4 5 6
+
+B144
+1
+5
+
+2
+6
+
+7
+
+3
+8
+
+4
+9
+
+EN-08734
+
+EN(H4DOTC)(diag)-198
+

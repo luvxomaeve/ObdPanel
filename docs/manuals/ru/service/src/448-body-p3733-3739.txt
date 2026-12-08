@@ -1,0 +1,470 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+GLASS/WINDOWS/MIRRORS
+
+GW
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+
+Page
+General Description ...................................................................................2
+Power Window System ..............................................................................7
+Power Window Control Switch ...................................................................8
+Front Door Glass ......................................................................................11
+Front Regulator and Motor Assembly ......................................................12
+Remote Control Mirror System .................................................................13
+Scalp Cap .................................................................................................14
+Outer Mirror Assembly .............................................................................15
+Outer Mirror ..............................................................................................16
+Remote Control Mirror Switch ..................................................................17
+Rear Door Glass ......................................................................................18
+Rear Regulator and Motor Assembly .......................................................19
+Windshield Glass .....................................................................................20
+Rear Gate Glass ......................................................................................25
+Rear Window Defogger System ...............................................................28
+Rear Quarter Glass ..................................................................................30
+Rearview Mirror ........................................................................................35
+Wiper Deicer System ...............................................................................36
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+GLASS/WINDOWS/MIRRORS
+
+1. General Description
+A: COMPONENT
+1. FIXED GLASS
+(7)
+
+(2)
+
+(4)
+
+(5)
+
+(7)
+(3)
+(2)
+(6)
+(8)
+(3)
+(1)
+(6)
+
+(2)
+
+(2)
+(6)
+(2)
+
+(9)
+
+(11)
+(12)
+
+(2)
+(10)
+
+(3)
+
+(9)
+
+(2)
+GW-01061
+
+(1)
+(2)
+(3)
+(4)
+
+Windshield glass
+Dam rubber
+Molding
+Rearview mirror mount
+
+(5)
+(6)
+(7)
+(8)
+
+Spring
+Locating pin
+Seal
+Rear gate glass
+
+GW-2
+
+(9)
+(10)
+(11)
+(12)
+
+Fastener
+Rubber spacer
+Pivot
+Rear quarter glass
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+GLASS/WINDOWS/MIRRORS
+
+2. FRONT DOOR GLASS
+
+(1)
+
+(3)
+(2)
+
+(4)
+
+T
+
+T
+
+(5)
+
+T
+
+T
+
+GW-00745
+
+(1)
+(2)
+(3)
+
+Glass run rubber
+Glass
+Weather strip outer
+
+(4)
+(5)
+
+Door sash
+Regulator and motor ASSY
+
+GW-3
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 7.5 (0.76, 5.5)
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+GLASS/WINDOWS/MIRRORS
+
+3. REAR DOOR GLASS
+
+(1)
+(4)
+(2)
+
+(3)
+T
+
+T
+
+T
+(5)
+
+(6)
+
+T
+
+T
+
+T
+
+GW-00751
+
+(1)
+(2)
+(3)
+
+Glass run rubber
+Glass
+Weather strip outer
+
+(4)
+(5)
+(6)
+
+Rear outer gusset cover
+Regulator and motor ASSY
+Door sash
+
+GW-4
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 7.5 (0.76, 5.5)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+GLASS/WINDOWS/MIRRORS
+
+4. MIRROR
+
+(A)
+T
+
+(1)
+
+(4)
+
+(5)
+
+(2)
+
+(3)
+
+(B)
+
+(7)
+T
+
+(1)
+
+(4)
+
+(9)
+
+(8)
+(5)
+
+(3)
+
+(2)
+
+(6)
+GW-00968
+
+(A)
+
+Model without turn signal light
+
+(B)
+
+Model with turn signal light
+
+(1)
+(2)
+(3)
+(4)
+
+Outer mirror case ASSY
+Outer mirror lower cover
+Scalp cap
+Outer mirror
+
+(5)
+(6)
+(7)
+(8)
+
+Mirror motor ASSY
+Side turn signal light ASSY
+Mount
+Spring
+
+(9)
+
+Rearview mirror ASSY
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 4.5 (0.46, 3.3)
+
+B: CAUTION
+• Before disassembling or reassembling parts, always disconnect the battery ground cable from battery.
+When replacing the audio, control module and other parts provided with memory functions, record the memory contents before disconnecting the battery ground cable. Otherwise, the memory is cleared.
+• Avoid impact and damage to the glass.
+• Reassemble the parts in the reverse order of disassembly procedure unless otherwise indicated.
+• Connect the connectors securely during reassembly.
+• After reassembly, make sure that the functional parts operate normally.
+
+GW-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+GLASS/WINDOWS/MIRRORS
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for setting of each function and troubleshooting for electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Piano wire
+Cutter knife
+Windshield glass knife
+
+REMARKS
+Used for measuring resistance and voltage.
+Used for removing the window glass.
+Used for removing the window glass.
+Used for removing the window glass.
+
+GW-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Window System
+GLASS/WINDOWS/MIRRORS
+
+2. Power Window System
+A: WIRING DIAGRAM
+Refer to “Power Window System” in the wiring diagram. <Ref. to WI-148, WIRING DIAGRAM, Power Window System.>
+
+B: INSPECTION
+Symptoms
+All power windows do not operate.
+
+Particular window does not operate.
+“Window Lock” does not operate.
+Driver’s side window moves slightly (approx. 20 mm (0.79 in)).
+(model with driver’s side AUTO UP function)
+
+Repair order
+1. Check the fuse (SBF-4).
+2. Check the power window circuit breaker.
+3. Check the power window relay.
+4. Check the wiring harness.
+1. Check the power window main switch.
+2. Check the power window sub-switch.
+3. Check the power window motor.
+4. Check the wiring harness.
+Check the power window main switch.
+1. Check the power window motor.
+2. Check the power window main switch.
+3. Check the wiring harness.
+
+Driver’s side window moves slightly (approx. 50 mm (1.97 in)).
+(model with driver’s side AUTO UP function) (This status is not
+a failure.)
+
+Perform reset operation A. <Ref. to GW-7, RESET OPERATION A, INSPECTION, Power Window System.>
+
+Driver’s side window does not close completely. (model with
+driver’s side AUTO UP function) (Using AUTO UP allows the
+window to fully close first and then move in reverse resulting in
+slightly opening.)
+
+Perform reset operation B. <Ref. to GW-7, RESET OPERATION B, INSPECTION, Power Window System.>
+
+1. RESET OPERATION A
+1) Sit in the driver’s seat and close the door.
+2) Turn the ignition switch to ON.
+3) Operate the power window main switch to open the window glass halfway.
+4) Operate the power window main switch to “UP” direction to fully close the driver’s side window glass.
+5) While the window glass is fully closed, hold down the power window switch to “UP” direction for one second.
+6) Operate the power window main switch to “AUTO DOWN” direction to check whether the window fully
+opens properly. If the window does not fully open properly, repeat steps 1) to 6).
+
+2. RESET OPERATION B
+1) Sit in the driver’s seat and close the door.
+2) Turn the ignition switch to ON.
+3) Perform “AUTO UP” operation for the driver’s side window glass, by fully pulling up the power window
+main switch to cause the reverse operation (in reverse operation, the window is repeatedly fully closed and
+then reversed to open it slightly.) 10 times in row.
+4) Check that the “AUTO UP” does not operate.
+5) Perform reset operation A.
+6) Check that the window operates properly by operating the “AUTO UP” and “AUTO DOWN” switch. If the
+window does not fully open/close properly, repeat steps 1) to 6).
+
+C: NOTE
+For procedure of each component in the power window system, refer to the respective section.
+• Power window control switch: <Ref. to GW-8, Power Window Control Switch.>
+• Front door glass: <Ref. to GW-11, Front Door Glass.>
+• Front regulator and motor assembly: <Ref. to GW-12, Front Regulator and Motor Assembly.>
+• Rear door glass: <Ref. to GW-18, Rear Door Glass.>
+• Rear regulator and motor assembly: <Ref. to GW-19, Rear Regulator and Motor Assembly.>
+
+GW-7
+

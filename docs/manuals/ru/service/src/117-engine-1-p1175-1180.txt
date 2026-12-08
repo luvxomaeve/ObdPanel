@@ -1,0 +1,818 @@
+12FO_US.book
+
+303 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+6
+
+7
+
+Step
+Check
+Yes
+CHECK ELCM SWITCHING VALVE.
+Does the ELCM switching valve Go to step 10.
+Operate the ELCM switching valve using the
+operate?
+Subaru Select Monitor.
+NOTE:
+Refer to “Compulsory Valve Operation Check
+Mode” for more operation procedures. <Ref. to
+EN(H4DO)(diag)-56, Compulsory Valve Operation Check Mode.>
+CHECK POWER SUPPLY OF LEAK CHECK Is the voltage 10 V or more?
+Go to step 8.
+VALVE ASSEMBLY.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the leak
+check valve assembly.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between the leak
+check valve assembly connector and chassis
+ground.
+Connector & terminal
+(R400) No. 5 (+) — Chassis ground (–):
+
+8
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 9.
+LEAK CHECK VALVE ASSEMBLY CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance of harness between
+ECM and the leak check valve assembly connector.
+Connector & terminal
+(B135) No. 4 — (R400) No. 1:
+
+9
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Replace the leak
+LEAK CHECK VALVE ASSEMBLY CONNEC- more?
+check valve
+TOR.
+assembly. <Ref. to
+1) Measure the resistance of harness between
+EC(H4DO)-40,
+ECM and chassis ground.
+Leak Check Valve
+Connector & terminal
+Assembly.>
+(B135) No. 4 — Chassis ground:
+Is DTC P2404 displayed on the Replace the leak
+CHECK EVAPORATIVE EMISSION CONdisplay?
+check valve
+TROL SYSTEM.
+Perform drive cycle I. <Ref. to EN(H4DO)(diag)assembly. <Ref. to
+EC(H4DO)-40,
+52, DRIVE CYCLE I, PROCEDURE, Drive
+Leak Check Valve
+Cycle.>
+Assembly.>
+
+10
+
+EN(H4DO)(diag)-303
+
+No
+Go to step 7.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+the main relay and
+the leak check
+valve
+assembly
+connector
+• Poor contact of
+main relay connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and the leak
+check valve assembly connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and leak
+check valve
+assembly connector.
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+
+12FO_US.book
+
+304 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EE:DTC P2419 EVAPORATIVE EMISSION SYSTEM SWITCHING VALVE CONTROL CIRCUIT LOW
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-229, DTC P2419 EVAPORATIVE EMISSION SYSTEM
+SWITCHING VALVE CONTROL CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+
+D: B137
+
+B22
+
+C21
+
+C: B136
+
+B4
+
+D27
+
+B: B135
+
+B30
+
+ECM
+
+B220
+
+B83
+
+*
+*
+20
+
+23
+
+19
+
+22
+
+21
+
+18
+
+B99
+R3
+
+VACUUM
+PUMP
+
+SWITCHING
+VALVE
+
+8
+
+7
+
+6
+
+5
+
+1
+
+4
+
+R400
+
+3
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+PRESSURE
+SENSOR
+
+LEAK CHECK VALVE ASSY
+
+B: B135
+B83
+1 2 3
+4 5 6
+
+B220
+
+B99
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+C: B136
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+D: B137
+
+R400
+1 2 3 4
+5 6 7 8
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08831
+
+EN(H4DO)(diag)-304
+
+12FO_US.book
+
+305 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+LEAK CHECK VALVE ASSEMBLY CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B135) No. 4 (+) — Chassis ground (–):
+CHECK FOR POOR CONTACT.
+Is there poor contact of ECM
+Check for poor contact of ECM connector.
+connector?
+
+Yes
+Go to step 2.
+
+No
+Go to step 3.
+
+Repair the poor
+contact of ECM
+connector.
+
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary open or
+short circuit of harness or temporary
+poor contact of
+connector may be
+the cause.
+Repair the power
+supply circuit.
+
+Go to step 4.
+CHECK POWER SUPPLY TO LEAK CHECK Is the voltage 10 V or more?
+VALVE ASSEMBLY.
+Measure the voltage between the leak check
+valve assembly connector and engine ground.
+Connector & terminal
+(R400) No. 5 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 5.
+LEAK CHECK VALVE ASSEMBLY CONNEC- more?
+TOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM and
+the leak check valve assembly.
+3) Measure the resistance between leak check
+valve assembly and chassis ground.
+Connector & terminal
+(R400) No. 1 — Chassis ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 6.
+LEAK CHECK VALVE ASSEMBLY CONNECTOR.
+Measure the resistance of harness between
+ECM and the leak check valve assembly connector.
+Connector & terminal
+(B135) No. 4 — (R400) No. 1:
+
+CHECK LEAK CHECK VALVE ASSEMBLY.
+Check the switching valve of the leak check
+valve assembly. <Ref. to EC(H4DO)-42,
+CHECK SWITCHING VALVE, INSPECTION,
+Leak Check Valve Assembly.>
+
+Repair the short
+circuit to ground in
+harness between
+ECM and leak
+check valve
+assembly connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and the leak
+check valve assembly connector
+• Poor contact of
+coupling connector
+Is the switching valve of the
+Repair the poor
+Replace the leak
+leak check valve assembly OK? contact in the leak check valve
+check valve
+assembly. <Ref. to
+assembly connec- EC(H4DO)-40,
+tor.
+Leak Check Valve
+Assembly.>
+
+EN(H4DO)(diag)-305
+
+12FO_US.book
+
+306 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EF:DTC P2420 EVAPORATIVE EMISSION SYSTEM SWITCHING VALVE CONTROL CIRCUIT HIGH
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-231, DTC P2420 EVAPORATIVE EMISSION SYSTEM
+SWITCHING VALVE CONTROL CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+
+D: B137
+
+B22
+
+C21
+
+C: B136
+
+B4
+
+D27
+
+B: B135
+
+B30
+
+ECM
+
+B220
+
+B83
+
+*
+*
+20
+
+23
+
+19
+
+22
+
+21
+
+18
+
+B99
+R3
+
+VACUUM
+PUMP
+
+SWITCHING
+VALVE
+
+8
+
+7
+
+6
+
+5
+
+1
+
+4
+
+R400
+
+3
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+PRESSURE
+SENSOR
+
+LEAK CHECK VALVE ASSY
+
+B: B135
+B83
+1 2 3
+4 5 6
+
+B220
+
+B99
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+C: B136
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+D: B137
+
+R400
+1 2 3 4
+5 6 7 8
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08831
+
+EN(H4DO)(diag)-306
+
+12FO_US.book
+
+307 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+Repair the short
+LEAK CHECK VALVE ASSEMBLY CONNECcircuit to power in
+TOR.
+harness between
+1) Turn the ignition switch to OFF.
+ECM and leak
+2) Disconnect the connector from the leak
+check valve
+check valve assembly.
+assembly connec3) Turn the ignition switch to ON.
+tor.
+4) Measure the voltage between leak check
+valve assembly and chassis ground.
+Connector & terminal
+(R400) No. 1 (+) — Chassis ground (–):
+CHECK LEAK CHECK VALVE ASSEMBLY. Is the switching valve of the
+Repair the poor
+1) Turn the ignition switch to OFF.
+leak check valve assembly OK? contact in the leak
+2) Check the switching valve of the leak check
+check valve
+valve assembly. <Ref. to EC(H4DO)-42,
+assembly connecCHECK SWITCHING VALVE, INSPECTION,
+tor.
+Leak Check Valve Assembly.>
+
+EN(H4DO)(diag)-307
+
+No
+Go to step 2.
+
+Replace the leak
+check valve
+assembly. <Ref. to
+EC(H4DO)-40,
+Leak Check Valve
+Assembly.>
+
+12FO_US.book
+
+308 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EG:DTC P2610 ECM/PCM INTERNAL ENGINE OFF TIMER PERFORMANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-233, DTC P2610 ECM/PCM INTERNAL ENGINE OFF
+TIMER PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check DTC using Replace the ECM.
+“List of Diagnostic <Ref. to
+Trouble Code
+FU(H4DO)-101,
+(DTC)”. <Ref. to
+Engine Control
+EN(H4DO)(diag)- Module (ECM).>
+86, List of Diagnos- NOTE:
+tic Trouble Code
+The soak timer IC
+(DTC).>
+is built into the
+ECM.
+
+EH:DTC U0073 CAN FAILURE, BUS ‘OFF’ DETECTION
+NOTE:
+For the diagnostic procedure, refer to LAN section. <Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+EI: DTC U0101 CAN (TCU) DATA NOT LOADED
+NOTE:
+For the diagnostic procedure, refer to LAN section. <Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+EJ:DTC U0122 CAN (VDC) DATA NOT LOADED
+NOTE:
+For the diagnostic procedure, refer to LAN section. <Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+EK:DTC U0140 CAN (BCU) DATA NOT LOADED
+NOTE:
+For the diagnostic procedure, refer to LAN section. <Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+EL:DTC U0402 CAN (TCU) DATA ABNORMAL
+NOTE:
+For the diagnostic procedure, refer to LAN section. <Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+EM:DTC U0416 CAN (VDC) DATA ABNORMAL
+NOTE:
+For the diagnostic procedure, refer to LAN section. <Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+EN:DTC U0422 CAN (BCU) DATA ABNORMAL
+NOTE:
+For the diagnostic procedure, refer to LAN section. <Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+EN(H4DO)(diag)-308
+

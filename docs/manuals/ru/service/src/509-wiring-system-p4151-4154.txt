@@ -1,0 +1,363 @@
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+1. RELAY
+
+10.SYMBOLS OF WIRE CONNECTION AND
+CROSSING
+
+A symbol used to indicate a relay.
+
+2. CONNECTOR 1
+The sketch of the connector indicates the one-pole
+types.
+
+Symbol
+
+Refers to wires which are
+connected and branched
+at the dot point.
+
+Symbol
+
+Refers to wires which are
+crossed but not connected.
+
+3. WIRING CONNECTION
+Some wiring diagrams are indicated in foldouts for
+convenience. Wiring destinations are indicated
+where necessary by corresponding symbols.
+(When two pages are needed for clear indication)
+
+WI-02755
+
+4. FUSE NO. & RATING
+The “FUSE No. & RATING” corresponds with that
+used in the fuse box (main fuse box, fuse and joint
+box).
+
+11.POWER SUPPLY CIRCUIT
+
+• Each connector is indicated by a symbol.
+• Each terminal number is indicated in the corresponding wiring diagram in an abbreviated form.
+• For example, terminal number “G4” refers to No.
+4 terminal of connector (G: F41) shown in the connector sketch.
+
+A symbol is used to indicate the power supply in
+each wiring diagram.
+“MB – 5”, “MB – 6”, etc., which are used as powersupply symbols throughout the text, correspond
+with those shown in the “DC POWER SUPPLY
+CIRCUIT” in the wiring diagram.
+Accordingly, using the “DC POWER SUPPLY CIRCUIT” and wiring diagrams permits service personnel to understand the entire electrical arrangement
+of a system.
+
+6. CONNECTOR SKETCH
+
+12.CLASSIFICATION BY SPECIFICATION
+
+• Each connector sketch clearly identifies the
+shape and color of a connector as well as terminal
+locations. Non-colored connectors are indicated in
+natural color.
+• When more than two types of connector number
+are indicated in a connector sketch, it means that
+the same type connectors are used.
+
+When the wiring diagram differ according to vehicle
+specifications, the specification difference is described by using abbreviations.
+
+5. CONNECTOR 2
+
+13.TWISTED PAIR LINE
+The twisted pair line is indicated by a symbol in the
+wiring diagrams.
+
+7. GROUND
+Each grounding point can be located easily by referring to the corresponding wiring harness.
+
+TWISTED PAIR LINE
+
+8. DIODE
+A symbol is used to indicate a diode.
+
+9. WIRE TRACING ON EXTENDED WIRING
+DIAGRAMS
+For a wiring diagram extending over at least two
+pages, a symbol (consisting of the same characters
+with arrows), facilitates wire tracing from one page
+to the next.
+A ←→ A, B ←→ B
+
+WI-11
+
+10
+
+P
+
+P
+
+B26
+
+9
+
+V
+
+V
+
+B25
+
+WI-16199
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+E: CONNECTOR SYMBOL IN WIRING HARNESS
+A number of connector symbols are used in each wiring diagram to easily identify the wiring harness connectors.
+
+Standard type: Female
+Pole: From 1 to 8
+
+Pole: From 9 to 20
+
+Pole: More than 21
+
+Standard type: Male
+
+Water proof type: Female
+Pole: From 1 to 8
+
+Pole: From 9 to 20
+
+Pole: More than 21
+
+Water proof type: Male
+
+WI-02756
+
+WI-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+WIRING SYSTEM
+
+F: ABBREVIATION IN WIRING DIAGRAMS
+Abbr.
+ABS
+ACC
+A/C
+ASSY
+AT
+A/F
+ATF
+AUX
+AWD
+B
+CAN
+CM
+D
+DN
+E
+ECM
+
+EGR
+ELCM
+F/B
+FL
+FR
+FWD
+G
+H/L
+HI
+
+Full name
+Anti-lock Brake System
+Accessory
+Air Conditioner
+Assembly
+Automatic Transmission
+Air/Fuel (Air fuel ratio sensor)
+Automatic Transmission Fluid
+Auxiliary Audio Input Terminal
+All Wheel Drive
+Battery
+Controller Area Network
+Control Module
+Drive Range
+Down
+Ground
+Engine Control Module
+Electrically Erasable Programmable ReadOnly Memory
+Exhaust Gas Recirculation
+Evaporative Leak Check Module
+Fuse & Relay Box
+Front Left
+Front Right
+Front Wheel Drive
+Gravity (G sensor)
+Headlight
+High
+
+I/F
+IG
+INT
+LCD
+LH
+LO
+M
+M/B
+MT
+N
+NA
+
+Interface
+Ignition
+Intermittent
+Liquid Crystal Display
+Left Hand
+Low
+Motor
+Main Fuse Box
+Manual Transmission
+Neutral Range
+Natural Aspiration
+
+OP
+P
+PASS
+PCV
+R
+RH
+RL
+RR
+SBF
+ST
+
+Open
+Parking Range
+Passing
+Positive Crankcase Ventilation Valve
+Reverse Range or Rear
+Right Hand
+Rear Left
+Rear Right
+Slow Blow Fuse
+Starter
+
+EEPROM
+
+Abbr.
+SW
+TCM
+TPMS
+U
+VDC
+VFD
+WASH
+
+WI-13
+
+Full name
+Switch
+Transmission Control Module
+Tire Pressure Monitor System
+Up
+Vehicle Dynamics Control
+Vacuum Fluorescent Display
+Washer
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Working Precautions
+WIRING SYSTEM
+
+2. Working Precautions
+A: PRECAUTIONS WHEN WORKING
+WITH THE PARTS MOUNTED ON
+THE VEHICLE
+1) When working under a vehicle which is jackedup, always be sure to use rigid rack.
+2) The parking brake must always be applied during working. Also, in automatic transmission vehicles, keep the select lever set to the P (Parking)
+range.
+3) Be sure the workshop is properly ventilated
+when running the engine. Further, be careful not to
+touch the belt or fan while the engine is operating.
+4) Be careful not to touch hot metal parts, especially the radiator and exhaust system immediately after the engine has been turned off.
+
+5) Some connectors are provided with a lock. One
+type of such a connector is disconnected by pushing the lock, and the other, by moving the lock up.
+In either type the lock shape must be identified before attempting to disconnect the connector.
+To connect, insert the connector until it snaps and
+confirm that it is connected securely.
+EXAMPLE
+
+B: PRECAUTIONS IN TROUBLE DIAGNOSIS AND REPAIR OF ELECTRIC PARTS
+1) The battery cable must be disconnected from
+the battery’s (–) terminal, and the ignition switch
+must be set to the OFF position, unless otherwise
+required by the diagnostics.
+2) Securely fasten the wiring harness with clamps
+and clips so that the harness does not interfere with
+the body end parts, edges, bolts or screws.
+3) When installing parts, be careful not to catch
+them on the wiring harness.
+4) When disconnecting a connector, do not pull the
+wires, but pull while holding the connector body.
+
+WI-02758
+
+6) When checking continuity between connector
+terminals, or measuring voltage across the terminal
+and ground, always touch tester probe(s) to terminals from the wiring connection side. If the probe is
+too thick to gain access to the terminal, use “mini”
+test leads.
+To check water-proof connectors (which are not
+measurable from the wiring side), touch test probes
+on the terminal side and be careful not to bend or
+damage the terminals.
+
+WI-02757
+
+WI-09366
+
+7) Sensors, relays, electrical unit, etc., are sensitive to strong impacts.
+Handle them with care so that they are not dropped
+or mishandled.
+
+WI-14
+

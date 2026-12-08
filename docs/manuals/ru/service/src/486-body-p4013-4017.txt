@@ -1,0 +1,526 @@
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+7. Diagnostics with Phenomenon
+A: DIAGNOSTIC PROCEDURE WITH PHENOMENON
+Phenomenon
+
+1
+
+2
+
+Cruise control main switch is
+not turned to ON. (Cruise
+indicator light does not illuminate.) Or, the cruise control
+was released without operating the cruise control main
+switch.
+
+Cruise control cannot be set.
+Or, the cruise control was
+released without a releasing
+operation.
+
+Check item
+(1) Perform cruise cancel conditions diagnosis.
+(2) Perform the real-time diagnosis.
+(3) Check the cruise control command switch.
+(4) Check the cruise indicator light.
+
+Reference
+Perform the diagnosis according to displayed cancel
+code.
+Check the input signal of cruise control system.
+<Ref. to CC(diag)-14, 11, Diagnostic Procedure
+with Cancel Code.>
+<Ref. to CC(diag)-10, CHECK CRUISE INDICATOR
+LIGHT AND CRUISE SET INDICATOR LIGHT,
+Diagnostics with Phenomenon.>
+
+(1) Perform cruise cancel conditions diagnosis.
+(2) Perform the real-time diagnosis.
+(3) Check the cruise control command switch.
+(4) Check stop light switch and
+brake switch.
+(5) Check clutch switch.
+
+Perform the diagnosis according to displayed cancel
+code.
+Check the input signal of cruise control system.
+<Ref. to CC(diag)-14, 11, Diagnostic Procedure
+with Cancel Code.>
+<Ref. to BR-38, Brake Pedal.> <Ref. to CC(diag)16, 12, Diagnostic Procedure with Cancel Code.>
+<Ref. to CL-26, Clutch Switch.> <Ref. to CC(diag)18, 13, Diagnostic Procedure with Cancel Code.>
+<Ref. to CC(diag)-20, 14, Diagnostic Procedure
+with Cancel Code.> <Ref. to CC(diag)-24, 62, Diagnostic Procedure with Cancel Code.>
+<Ref. to CC(diag)-23, 22, Diagnostic Procedure
+with Cancel Code.>
+
+(6) Check the neutral position
+switch.
+(7) Check vehicle speed sensor.
+
+3
+
+4
+
+5
+
+Cruise set indicator light does
+not illuminate.
+Vehicle speed is not held
+within set speed ±3 km/h (±2
+MPH).
+Vehicle speed does not
+increase or does not return to
+set speed after RESUME/
+ACCEL switch has been
+pressed.
+
+6
+
+Vehicle speed does not
+decrease after SET/COAST
+switch has been pressed.
+
+7
+
+Cruise control is not released
+after CANCEL switch has
+been pressed.
+
+8
+
+Cruise control is not released
+after brake pedal has been
+depressed.
+
+9
+
+Cruise control is not released
+after shifting to the neutral
+position.
+
+10
+
+Cruise control is not released
+after clutch pedal has been
+depressed.
+
+Check the cruise set indicator light. <Ref. to CC(diag)-10, CHECK CRUISE INDICATOR
+LIGHT AND CRUISE SET INDICATOR LIGHT,
+Diagnostics with Phenomenon.>
+Check the vehicle speed sensor.
+<Ref. to CC(diag)-23, 22, Diagnostic Procedure
+with Cancel Code.>
+(1) Perform the real-time diagnosis. Check the input signal of cruise control system.
+(2) Check the RESUME/ACCEL
+<Ref. to CC(diag)-14, 11, Diagnostic Procedure
+switch.
+with Cancel Code.>
+
+(1) Perform the real-time diagnosis. Check the input signal of cruise control system.
+(2) Check the SET/COAST switch. <Ref. to CC(diag)-14, 11, Diagnostic Procedure
+with Cancel Code.>
+(1) Perform the real-time diagnosis. Check the input signal of cruise control system.
+(2) Check the CANCEL switch.
+<Ref. to CC(diag)-14, 11, Diagnostic Procedure
+with Cancel Code.>
+(1) Perform the real-time diagnosis. Check the input signal of cruise control system.
+(2) Check stop light switch and
+<Ref. to CC(diag)-16, 12, Diagnostic Procedure
+brake switch.
+with Cancel Code.> <Ref. to BR-40, INSTALLATION, Stop Light Switch.>
+(1) Perform the real-time diagnosis. Check the input signal of cruise control system.
+(2) Check the neutral position
+<Ref. to CC(diag)-20, 14, Diagnostic Procedure
+switch.
+with Cancel Code.> <Ref. to 4AT-52, INSPECTION,
+Inhibitor Switch.>
+(1) Perform the real-time diagnosis. Check the input signal of cruise control system.
+(2) Check clutch switch.
+<Ref. to CC(diag)-18, 13, Diagnostic Procedure
+with Cancel Code.> <Ref. to CL-26, CLUTCH
+SWITCH, INSTALLATION, Clutch Switch.>
+
+CC(diag)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+B: CHECK CRUISE INDICATOR LIGHT AND CRUISE SET INDICATOR LIGHT
+TROUBLE SYMPTOM:
+Cruise control can be set, but the cruise indicator light and cruise set indicator light do not illuminate.
+1
+
+2
+
+Step
+Check
+Yes
+No
+CHECK CRUISE INDICATOR LIGHT AND
+Do the cruise indicator light and Go to step 2.
+Replace the meter
+CRUISE SET INDICATOR LIGHT.
+cruise set indicator light illumicase assembly.
+1) Perform the self-diagnosis of combination nate?
+<Ref. to IDI-22,
+meter. <Ref. to IDI-5, SELF-DIAGNOSIS,
+Combination
+INSPECTION, Combination Meter System.>
+Meter.>
+2) Check the cruise indicator light and cruise
+set indicator light if they illuminate.
+CHECK DTC OF LAN COMMUNICATION
+Is DTC of low-speed CAN dis- Check the LAN
+Replace the ECM.
+CIRCUIT.
+played?
+communication cir- <Ref. to
+1) Complete self-diagnosis, and turn the ignicuit. <Ref. to
+FU(H4DOTC)-57,
+tion switch to ON again.
+LAN(diag)-2, Basic Engine Control
+2) Read the DTC of body integrated unit using
+Diagnostic Proce- Module (ECM).>
+Subaru Select Monitor.
+dure.>
+
+CC(diag)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+8. List of Cancel Code
+A: LIST
+NOTE:
+• The cancel code is registered even when cancel is performed intentionally by the driver.
+• Cancel codes are cleared if the ignition switch is turned to OFF.
+• If a different cancel code is input after a cancel code (latest code) has been input, the latest code is overwritten.
+• If the cruise indicator light is flashing, a malfunction is occurring in the system or cruise control related
+switch. The cancel code at this time is saved even after ignition switch is OFF as a memory code of a past
+malfunction.
+• To display a cancel code, use the Subaru Select Monitor to read the code after the cruise control is deactivated during a driving test.
+Cancel
+code
+11
+
+Item
+Main Switch
+
+12
+
+Stop Light & Brake Switch
+
+13
+
+Clutch Switch
+
+14
+
+Neutral Position Switch
+
+15
+
+Cancel Switch
+
+16
+
+Ignition switch
+
+21
+
+Cruise control switch malfunction when ignition
+switch is turned to ON
+
+Contents of diagnosis
+Main switch of cruise control command switch is turned
+to OFF, and then the cruise control is released.
+
+Note
+
+This code is displayed
+without operating the main
+switch. <Ref. to CC(diag)14, 11, Diagnostic Procedure with Cancel Code.>
+Stop light switch or brake switch is turned to ON, and
+This code is displayed
+then the cruise control is released.
+without depressing the
+brake pedal. <Ref. to
+CC(diag)-16, 12, Diagnostic Procedure with Cancel
+Code.>
+Clutch switch is turned to ON, and then the cruise control This code is displayed
+is released.
+without depressing the
+clutch pedal. <Ref. to
+CC(diag)-18, 13, Diagnostic Procedure with Cancel
+Code.>
+Neutral position switch is turned to ON, and then the
+This code is displayed
+cruise control is released.
+without shifting to neutral
+position. <Ref. to
+CC(diag)-20, 14, Diagnostic Procedure with Cancel
+Code.>
+Cancel switch is turned to ON, and then the cruise con- This code is displayed
+trol is released.
+without operating the cancel switch. <Ref. to
+CC(diag)-21, 15, Diagnostic Procedure with Cancel
+Code.>
+Ignition switch is turned to OFF, and then the cruise con- This code is displayed
+trol is released.
+without operating the ignition switch. <Ref. to
+CC(diag)-22, 16, Diagnostic Procedure with Cancel
+Code.>
+When the ignition switch is turned to ON, each switch of This code is displayed
+cruise control command switch is already turned to ON. when the ignition switch is
+turned to ON without operating the cruise control
+command switch. <Ref. to
+CC(diag)-22, 21, Diagnostic Procedure with Cancel
+Code.>
+
+CC(diag)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+Cancel
+code
+22
+
+Item
+Abnormality of change in
+vehicle speed
+
+24
+
+Abnormality of switches
+related to cruise control
+
+25
+
+Abnormality of input circuit
+for Brake switch
+
+31
+
+Abnormal engine speed
+Signal
+
+32
+
+Cruse Control out of
+Range
+
+34
+
+Prohibition of cruise control at continuing big
+Accel. angle
+
+35
+
+Prohibition of cruise control at vehicle speed F/B
+malfunction
+
+41
+
+VDC/TCS Operating
+
+43
+
+ABS/VDC Failure
+
+Contents of diagnosis
+
+Note
+
+Malfunction of vehicle speed signal variation is detected. <Ref. to CC(diag)-23, 22,
+Diagnostic Procedure with
+Cancel Code.>
+Open circuit of the cruise control switch is detected dur- This code is displayed
+ing cruise driving. (The system is judged as model with- with normal operation.
+out cruise control.)
+<Ref. to CC(diag)-23, 24,
+Diagnostic Procedure with
+Cancel Code.>
+Malfunction of brake switch input circuit in ECM is
+<Ref. to CC(diag)-23, 25,
+detected.
+Diagnostic Procedure with
+Cancel Code.>
+• Abnormal increase of engine speed is detected.
+Cruise in 2nd shift position
+• Gear is placed in Neutral, 1st or Reverse position.
+or more. <Ref. to
+CC(diag)-23, 31, Diagnostic Procedure with Cancel
+Code.>
+• Controlled vehicle speed decreased under the limit
+This code is displayed,
+during cruising.
+though the vehicle speed
+• Set operation was performed at vehicle speed unavail- is increased to the speed
+able for setting.
+available for cruise set and
+• RESUME operation was performed without memoset operation was perrized vehicle speed.
+formed again. <Ref. to
+CC(diag)-23, 32, Diagnostic Procedure with Cancel
+Code.>
+The vehicle has been driven at higher speed than set
+This code is displayed
+vehicle speed for an abnormally long time (approxiwhen driving for a long
+mately 10 minutes) during cruise driving.
+period of time at higher
+speed than appropriate
+cruise set vehicle speed
+by operating accelerator
+pedal. In this case, the
+cruise setting is deactivated. <Ref. to CC(diag)24, 34, Diagnostic Procedure with Cancel Code.>
+Set vehicle speed cannot be kept because of some rea- This code is displayed
+sons (steep uphill, parking brake, abnormal decrease of when driving condition is
+engine output, etc.) during cruise driving.
+not suitable for cruise control. Perform cruise set
+operation again after
+clearing the possible
+cause. <Ref. to CC(diag)24, 35, Diagnostic Procedure with Cancel Code.>
+Vehicle dynamics control (VDC) or TCS is operated dur- This code is displayed
+ing cruise driving or cruise setting.
+when driving condition is
+not suitable for cruise control. Perform cruise set
+operation again after
+clearing the possible
+cause. <Ref. to CC(diag)24, 41, Diagnostic Procedure with Cancel Code.>
+ABS or Vehicle dynamics control (VDC) system malfunc- <Ref. to CC(diag)-24, 43,
+tion is detected during cruise driving or cruise setting.
+Diagnostic Procedure with
+Cancel Code.>
+
+CC(diag)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+Cancel
+code
+44
+
+Item
+Body Integrated unit Failure
+
+45
+
+Meter Failure
+
+61
+
+Brake switch abnormal
+
+62
+
+Neutral Switch Failure
+
+63
+
+Abnormality of change in
+vehicle speed
+
+64
+
+Engine Sensor Failure 1
+
+65
+
+Abnormality 1 of switches
+related to cruise control
+
+66
+
+Cruise Control Calculation
+Error
+
+Contents of diagnosis
+
+Note
+
+Body integrated unit system malfunction is detected dur- <Ref. to CC(diag)-24, 44,
+ing cruise driving or cruise setting.
+Diagnostic Procedure with
+Cancel Code.>
+Combination meter malfunction is detected during cruise <Ref. to CC(diag)-24, 45,
+driving or cruise setting.
+Diagnostic Procedure with
+Cancel Code.>
+Malfunction in the stop light & brake switch is detected.
+<Ref. to CC(diag)-24, 61,
+Diagnostic Procedure with
+Cancel Code.>
+Neutral position switch malfunction is detected.
+<Ref. to CC(diag)-24, 62,
+Diagnostic Procedure with
+Cancel Code.>
+Malfunction of vehicle speed signal variation is detected. <Ref. to CC(diag)-24, 63,
+Diagnostic Procedure with
+Cancel Code.>
+Malfunction related to engine is detected.
+<Ref. to CC(diag)-25, 64,
+Diagnostic Procedure with
+Cancel Code.>
+Cruise control command switch malfunction is detected. <Ref. to CC(diag)-25, 65,
+(When the switch is pressed ON for a long time (approxi- Diagnostic Procedure with
+mately two minutes), stuck ON condition is detected.)
+Cancel Code.>
+Cruise control calculation (microcomputer) malfunction
+<Ref. to CC(diag)-25, 66,
+is detected.
+Diagnostic Procedure with
+Cancel Code.>
+
+CC(diag)-13
+

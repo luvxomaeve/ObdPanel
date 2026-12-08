@@ -1,0 +1,1181 @@
+12FO_US.book
+
+138 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Map 1 (Threshold value for 0.040 inch leak)
+
+Fuel Level
+2 (US gal,
+Imp gal)
+
+0 (0, 0)
+10 (2.64, 2.2)
+20 (5.28, 4.4)
+30 (7.93, 6.6)
+40 (10.57, 8.8)
+50 (13.21, 11)
+60 (15.85, 13.2)
+
+25 (77)
+0.3 (2.1, 0.1)
+0.3 (2.1, 0.1)
+0.3 (2.3, 0.1)
+0.4 (2.9, 0.1)
+0.4 (2.9, 0.1)
+0.4 (3.2, 0.1)
+0.4 (3.2, 0.1)
+
+Fuel temperature (°C (°F))
+30 (86)
+35 (95)
+40 (104)
+0.3 (2.2, 0.1)
+0.3 (2.3, 0.1)
+0.3 (2.35, 0.1)
+0.3 (2.2, 0.1)
+0.3 (2.3, 0.1)
+0.3 (2.35, 0.1)
+0.3 (2.4, 0.1)
+0.3 (2.5, 0.1)
+0.3 (2.6, 0.1)
+0.4 (3.05, 0.1)
+0.4 (3.15, 0.1)
+0.4 (3.25, 0.1)
+0.4 (3.15, 0.1)
+0.4 (3.3, 0.1)
+0.5 (3.4, 0.1)
+0.4 (3.3, 0.1)
+0.5 (3.5, 0.1)
+0.5 (3.6, 0.1)
+0.4 (3.3, 0.1)
+0.5 (3.5, 0.1)
+0.5 (3.6, 0.1)
+
+GD(H4DOTC)-138
+
+45 (113)
+0.3 (2.4, 0.1)
+0.3 (2.4, 0.1)
+0.4 (2.7, 0.1)
+0.4 (3.35, 0.1)
+0.5 (3.5, 0.1)
+0.5 (3.7, 0.1)
+0.5 (3.7, 0.1)
+kPa (mmHg, inHg)
+
+12FO_US.book
+
+139 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Monitor 2
+P0456 0.020 inch leak check
+This monitor detects a very small leak (0.020 inch) in the evaporative emissions system by monitoring the
+fuel tank and system pressure during an intrusive pull-down pressure test. Pull down is accomplished via the
+purge valve while the engine is running. The monitor runs during the first idle after engine start and also while
+the vehicle is running.
+
+START
+
+Engine Sta rt
+
+No
+
+Monitor du r ing the first idle
+Ena b le conditions are met
+
+Yes
+Monitor whilst r unning
+Ena ble conditions are met
+
+No
+
+Perfor m the monitor
+dur ing the first idle
+Yes
+
+Perfor m the monitor
+while r unning
+
+Monitor
+Complete
+
+No
+
+Yes
+
+END
+
+EN-09348
+
+GD(H4DOTC)-139
+
+12FO_US.book
+
+140 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Monitor 2 (first idle condition)
+Mode
+
+Required time for each
+mode
+
+Description of each mode
+CPC valve: Closed
+CCV: Closed
+
+Mode A
+(Estimation of Evap. Generation)
+
+Low vapor flag
+At the beginning of the monitor test when;
+→ Fuel temperature is lower than Map 2 listed value
+→ Intake air temperature is lower than Map 3 listed value
+The system sets “Low vapor flag = ON”. Low vapor flag is used in
+Mode A, Mode C, and Mode D.
+
+Low vapor flag OFF
+10000 ms
+Low vapor flag ON
+128 ms
+
+The system measures the generated vapor pressure increase
+( P1) in the specific time period (*1), and then moves to Mode B.
+(*1) Low vapor flag OFF: 10000 ms, Low vapor flag ON: 128 ms
+CPC valve: Open
+Mode B
+(Negative Pressure Introduction)
+
+Mode C
+(Keeping Negative Pressure / Pass
+in Mode C)
+
+Mode D
+(Pressure Measurement / Fail or
+Pass in Mode D)
+
+Final Judgment
+(Pass / Fail)
+
+Negative pressure is introduced to the fuel tank via engine manifold vacuum. When the fuel tank pressure reaches the target pressure (–1.3 kPa (–10 mmHg, –0.4 inHg)), the monitor moves to
+Mode C.
+CPC valve: Closed
+After a calibrated time period (*2) has elapsed since the tank pressure comes up to the target pressure (–1.3 kPa (–10 mmHg, –0.4
+inHg)), move to Mode D.
+If the fuel tank pressure does not exceed the target pressure (–1.3
+kPa (–10 mmHg, –0.4 inHg)) after Map 4 (ms), the system is
+judged as “Pass in Mode C” and moves to “Final Judgment”.
+(*2) Low vapor flag OFF: 10000 ms, Low vapor flag ON: 2000 ms
+The monitor requires 10000 ms to measure the pressure change
+( P2) and calculates the monitor value ( P2- P1), where
+Mode A ( P1) is the generated vapor pressure. The calculated
+value ( P2- P1) is then compared to a calibrated threshold
+table as a function of fuel temperature and fuel level. The system
+judges as a “Pass/Fail in Mode D” and then moves to “Final Judgment”.
+(1)
+P2 –
+P1 > Fail Threshold (*3) → “Fail in Mode D”
+(2)
+P2 –
+P1 ≤ Pass Threshold (*4) → “Pass in Mode D”
+(*3) Low vapor flag OFF: Map 5, Low vapor flag ON: Map 7
+(*4) Low vapor flag OFF: Map 6, Low vapor flag ON: Map 8
+The monitor is completed in the following order
+(1) Judged as “Fail in Mode D” → “Fail of 0.020 inch leak” [P0456]
+(2) Judged as “Pass in Mode C / Mode D” → “Pass of 0.020 inch
+leak”
+
+Map 2 (Fuel temperature threshold for “Low vapor flag”)
+Fuel Level
+2 (US gal, Imp gal)
+Fuel temperature threshold
+°C (°F)
+
+9.6
+(2.54, 2.11)
+5
+(41)
+
+32
+(8.45, 7.04)
+10
+(50)
+
+54.4
+(14.37, 11.97)
+15
+(59)
+
+Map 3 (intake air temperature threshold for “Low Vapor Flag”)
+Fuel Level
+2 (US gal, Imp gal)
+Intake air temperature threshold
+°C (°F)
+
+9.6
+(2.54, 2.11)
+5
+(41)
+
+32
+(8.45, 7.04)
+10
+(50)
+
+GD(H4DOTC)-140
+
+54.4
+(14.37, 11.97)
+15
+(59)
+
+Average: 13 s
+(Depends on the tank
+condition)
+
+Low vapor flag OFF
+Average: 21 s
+Low vapor flag ON
+Average: 10 s
+(Depends on the tank
+condition)
+
+10000 ms
+
+0.128 s
+
+12FO_US.book
+
+141 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Map 4 (Period for judgment of Pass in Mode C)
+Fuel Level
+2 (US gal, Imp gal)
+Period for Pass in Mode C
+(ms)
+
+9.6
+(2.54, 2.11)
+
+32
+(8.45, 7.04)
+
+36000
+
+17000
+
+46
+54.4
+(12.15, 10.12) (14.37, 11.97)
+12000
+
+9500
+
+Map 5 (Threshold value for 0.020 inch leak in Mode D under normal condition)
+Fuel temperature (°C (°F))
+
+9.6 (2.54, 2.11)
+Fuel Level
+2 (US gal,
+Imp gal)
+
+32 (8.45, 7.04)
+54.4
+(14.37, 11.97)
+
+0 (32)
+
+10 (50)
+
+15 (59)
+
+20 (68)
+
+25 (77)
+
+30 (86)
+
+35 (95)
+
+0.1
+(0.700,
+0)
+0.1
+(0.800,
+0)
+
+0.1
+(0.700,
+0)
+0.1
+(0.800,
+0)
+
+0.1
+(0.700,
+0)
+0.1
+(0.800,
+0)
+
+0.1
+(0.700,
+0)
+0.1
+(0.800,
+0)
+
+0.1
+(0.700,
+0)
+0.1
+(0.800,
+0)
+
+0.1
+(0.900,
+0)
+0.1
+(1.000,
+0)
+
+0.1
+(1.100,
+0)
+
+40
+(104)
+0.1
+(1.100,
+0)
+
+0.2
+(1.200,
+0)
+
+0.2
+(1.200,
+0)
+
+0.1
+(1.100,
+0)
+
+0.1
+(1.100,
+0)
+
+0.1
+(1.100,
+0)
+
+0.1
+(1.100,
+0)
+
+0.1
+(1.100,
+0)
+
+0.2
+(1.250,
+0)
+
+0.2
+(1.400,
+0.1)
+
+45
+(113)
+0.1
+(1.100,
+0)
+
+50
+(122)
+0.1
+(1.100,
+0)
+
+0.2
+0.2
+(1.200, (1.200,
+0)
+0)
+0.2
+0.2
+0.2
+(1.400, (1.400, (1.400,
+0.1)
+0.1)
+0.1)
+kPa (mmHg, inHg)
+
+Map 6 (Threshold value for Pass in Mode D under normal conditions)
+Fuel temperature (°C (°F))
+
+9.6 (2.54, 2.11)
+Fuel Level
+2 (US gal,
+Imp gal)
+
+32 (8.45, 7.04)
+54.4
+(14.37, 11.97)
+
+0.1
+(0.600,
+0)
+0.1
+(0.700,
+0)
+
+40
+(104)
+0.1
+(0.600,
+0)
+
+45
+(113)
+0.1
+(0.600,
+0)
+
+50
+(122)
+0.1
+(0.600,
+0)
+
+0.1
+(0.700,
+0)
+
+0.1
+(0.700,
+0)
+
+0.1
+(1.000,
+0)
+
+0.1
+(1.000,
+0)
+
+0.1
+(0.700,
+0)
+0.1
+(1.000,
+0)
+
+0.1
+(1.000,
+0)
+kPa (mmHg, inHg)
+
+0 (32)
+
+10 (50)
+
+15 (59)
+
+20 (68)
+
+25 (77)
+
+30 (86)
+
+35 (95)
+
+0.1
+(0.600,
+0)
+0.1
+(0.700,
+0)
+
+0.1
+(0.600,
+0)
+0.1
+(0.700,
+0)
+
+0.1
+(0.600,
+0)
+0.1
+(0.700,
+0)
+
+0.1
+(0.600,
+0)
+0.1
+(0.700,
+0)
+
+0.1
+(0.600,
+0)
+0.1
+(0.700,
+0)
+
+0.1
+(0.600,
+0)
+0.1
+(0.700,
+0)
+
+0.1
+(1.000,
+0)
+
+0.1
+(1.000,
+0)
+
+0.1
+(1.000,
+0)
+
+0.1
+(1.000,
+0)
+
+0.1
+(1.000,
+0)
+
+0.1
+(1.000,
+0)
+
+Map 7 (Threshold value for 0.020 inch leak in Mode D with under low vapor conditions)
+
+Fuel Level
+2 (US gal,
+Imp gal)
+
+9.6 (2.54, 2.11)
+32 (8.45, 7.04)
+54.4 (14.37, 11.97)
+
+0 (32)
+0.1 (0.80, 0)
+0.1 (0.90, 0)
+0.2 (1.2, 0)
+
+Fuel temperature (°C (°F))
+10 (50)
+15 (59)
+0.1 (0.80, 0)
+0.1 (0.80, 0)
+0.1 (0.90, 0)
+0.1 (0.90, 0)
+0.2 (1.2, 0)
+0.2 (1.2, 0)
+
+20 (68)
+0.1 (0.80, 0)
+0.1 (0.90, 0)
+0.2 (1.2, 0)
+kPa (mmHg, inHg)
+
+Map 8 (Threshold value for Pass in Mode D with under low vapor conditions)
+
+Fuel Level
+2 (US gal,
+Imp gal)
+
+9.6 (2.54, 2.11)
+32 (8.45, 7.04)
+54.4 (14.37, 11.97)
+
+0 (32)
+0.1 (0.70, 0)
+0.1 (0.8, 0)
+0.1 (1.1, 0)
+
+Fuel temperature (°C (°F))
+10 (50)
+15 (59)
+0.1 (0.70, 0)
+0.1 (0.70, 0)
+0.1 (0.8, 0)
+0.1 (0.8, 0)
+0.1 (1.1, 0)
+0.1 (1.1, 0)
+
+GD(H4DOTC)-141
+
+20 (68)
+0.1 (0.70, 0)
+0.1 (0.8, 0)
+0.1 (1.1, 0)
+kPa (mmHg, inHg)
+
+12FO_US.book
+
+142 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Monitor 2 (vehicle running condition)
+Mode
+
+Description of each mode
+
+Required time for each
+mode
+
+Mode A-1
+(Zero adjust)
+
+CPC valve: Closed
+Fuel tank pressure is adjusted to zero. If the fuel tank pressure is
+close to the ambient pressure, the system waits 5000 ms for stabilization of the tank pressure prior to moving to Mode A-2.
+
+Average: 7 s
+(Depends on the tank
+condition)
+
+Mode A-2
+(Estimation of Evap. Generation)
+
+Mode B
+(Negative Pressure Introduction)
+
+Mode C
+(Keeping Negative Pressure)
+
+CCV: Closed
+The system requires 30000 ms to measure the pressure increase
+(P1), and then move to Mode B.
+CPC valve: Open
+Negative pressure is introduced to the fuel tank via engine manifold vacuum. When the fuel tank pressure reaches the target pressure (–2 kPa (–15 mmHg, –0.6 inHg)), the monitor moves to Mode
+C.
+CPC valve: Closed
+When the tank pressure comes up to target pressure (–2 kPa (–15
+mmHg, –0.6 inHg)) or the calibrated period (Map 9) has passed,
+move to Mode D.
+
+30000 ms
+
+Average: 22 s
+(Depends on the tank
+condition)
+Average: 5 s
+(Depends on the tank
+condition)
+
+Mode D
+(Pressure Measurement / Pass Fail
+in Mode D)
+
+The system calculates the integrated pressure change
+(ptepap1sum) which is compensated by “P1” (the generated vapor
+pressure),
+ptepap1sum (n) = ptepap1sum (n–1) + ptepap1 – (–2 kPa (–15
+mmHg, –0.6 inHg))
+ptepap1 = (Fuel tank pressure) – (“P1”) / (Mode A-2 time) ×
+(Elapsed time in Mode D)
+When the calibrated period (Map 10) has passed or the tank pressure reaches the Ambient pressure (0 kPa (0 mmHg, 0 inHg)), the
+system compares the monitor value (ptepap1sum) to a calibrated
+threshold table as a function of elapsed time in Mode D and fuel
+level. The system judges as “Pass/Fail in Mode D” and then
+moves to “Final Judgment”.
+(1) ptepap1sum > Fail Threshold (Map 11) → “Fail in Mode D”
+(2) ptepap1sum ≤ Pass Threshold (Map 12) → “Pass in Mode D”
+
+Average: 134 s
+(Depends on the tank
+condition)
+
+Final Judgment
+(Pass / Fail)
+
+The monitor is completed in the following order
+(1) Judged as “Fail in Mode D” → Fail of 0.020 inch leak [P0456]
+(2) Judged as “Pass in Mode D” → Pass of 0.020 inch leak
+
+0.128 s
+
+Map 9 (Maximum time of Mode C)
+Fuel Level
+2 (US gal, Imp gal)
+Maximum time of Mode C
+(ms)
+
+9.6 (2.54,
+2.11)
+
+24.6 (6.5,
+5.41)
+
+39.3 (10.38,
+8.65)
+
+54.4 (14.37,
+11.97)
+
+16000
+
+12500
+
+10500
+
+10000
+
+9.6 (2.54,
+2.11)
+
+32 (8.45,
+7.04)
+
+54.4 (14.37,
+11.97)
+
+210000
+
+153000
+
+92000
+
+Map 10 (Maximum time of Mode D)
+Fuel Level
+2 (US gal, Imp gal)
+Maximum time of Mode D
+(ms)
+
+GD(H4DOTC)-142
+
+12FO_US.book
+
+143 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Map 11 (Threshold value for 0.020 inch leak in Mode D)
+
+Fuel Level
+2 (US gal,
+Imp gal)
+
+30080
+
+45056
+
+9.6 (2.54, 2.11)
+
+12.4 (93,
+3.7)
+
+45.5 (342,
+13.5)
+
+96.2 (722,
+28.4)
+
+162.4
+(1218, 48)
+
+32 (8.45, 7.04)
+
+17.7 (133,
+5.2)
+
+61.8 (464,
+18.3)
+
+127.2
+(955,
+37.6)
+
+54.4
+(14.37, 11.97)
+
+22.2 (166,
+6.5)
+
+82 (615,
+24.2)
+
+172.5
+(1294,
+50.9)
+
+135040
+9.6
+(2.54,
+2.11)
+Fuel Level
+2 (US gal,
+Imp gal)
+
+Elapsed time in Mode D (ms)
+60032
+75008
+89984
+
+14976
+
+32 (8.45,
+7.04)
+54.4
+(14.37,
+11.97)
+
+150016
+
+104960
+
+119936
+557.4
+(4181,
+164.6)
+702.1
+(5267,
+207.4)
+
+212.1
+(1591,
+62.7)
+
+242.6
+(1820,
+71.7)
+313.6
+(2352,
+92.6)
+
+335.7
+(2518,
+99.1)
+429.9
+(3225,
+127)
+
+440.8
+(3307,
+130.2)
+560
+(4201,
+165.4)
+
+288.5
+(2165,
+85.2)
+
+426.3
+(3198,
+125.9)
+
+583.2
+(4375,
+172.3)
+
+755.5
+939.2
+(5668,
+(7046,
+223.1)
+277.4)
+kPa (mmHg, inHg)
+
+Elapsed time in Mode D (ms)
+164992
+179968
+194944
+
+209920
+
+225024
+
+1278.6
+1444.6
+1617.8
+821.6
+966.2
+1118.8
+685.4
+(6163.496658, (7248.515762, (8393.063599, (9591.540573, (10836.90514, (12136.59421,
+(5141, 202.4)
+426.6)
+477.8)
+330.4)
+377.6)
+242.7)
+285.4)
+1187.4
+1363.4
+1544.8
+1730.2
+1921.3
+1018.3
+856.3
+(7639.051506, (8907.988609, (10228.2662, (11588.96489, (12979.44168, (14413.43518,
+(6424, 252.9)
+300.7)
+350.7)
+402.7)
+456.3)
+511)
+567.5)
+1333.4
+1535.4
+1739
+1942.7
+2146.4
+2090.6
+1133.9
+(10002.91106, (11518.22344, (13046.12032, (14574.2043, (16102.29515, (15683.08191,
+(8506, 334.9)
+393.8)
+453.5)
+513.6)
+573.8)
+633.9)
+617.4)
+kPa (mmHg, inHg)
+
+Map 12 (Threshold value for Pass in Mode D)
+
+Fuel Level
+2 (US gal,
+Imp gal)
+
+14976
+
+30080
+
+Elapsed time in Mode D (ms)
+45056
+60032
+75008
+89984
+
+9.6 (2.54, 2.11)
+
+9.6 (72,
+2.8)
+
+35.4
+(266,
+10.5)
+
+74.9
+(562,
+22.1)
+
+32 (8.45, 7.04)
+
+13.8
+(103, 4.1)
+
+48.1
+(361,
+14.2)
+
+99 (742,
+29.2)
+
+54.4
+(14.37, 11.97)
+
+17.2
+(129, 5.1)
+
+63.8
+(479,
+18.8)
+
+134.2
+(1006,
+39.6)
+
+135040
+
+9.6 (2.54,
+2.11)
+Fuel Level
+2 (US gal,
+Imp gal)
+
+32 (8.45,
+7.04)
+54.4
+(14.37,
+11.97)
+
+150016
+
+104960
+
+119936
+
+126.3
+(947,
+37.3)
+
+188.7
+(1416,
+55.7)
+
+261.1
+(1959,
+77.1)
+
+342.9
+(2572,
+101.3)
+
+433.5
+(3252,
+128)
+
+165
+(1238,
+48.7)
+224.4
+(1684,
+66.3)
+
+243.9
+(1830,
+72)
+331.5
+(2487,
+97.9)
+
+334.4
+(2509,
+98.8)
+453.6
+(3403,
+134)
+
+435.6
+546.1
+(3268,
+(4097,
+128.6)
+161.3)
+587.6
+730.5
+(4408,
+(5480,
+173.5)
+215.7)
+kPa (mmHg, inHg)
+
+Elapsed time in Mode D (ms)
+164992
+179968
+194944
+
+209920
+225024
+1258.3
+639
+751.5
+870.2
+994.4
+1123.5
+533.1
+(4793.830734, (5637.734482, (6527.938354, (7460.087112, (8428.703995, (9439.573273,
+(3999, 157.4)
+331.8)
+371.6)
+188.7)
+222)
+257)
+293.7)
+792
+923.6
+1060.4
+1201.5
+1345.7
+1494.4
+666
+(5941.484505, (6928.435585, (7955.318153, (9013.639359, (10095.12131, (11210.44958,
+(4996, 196.7)
+233.9)
+272.8)
+313.2)
+354.9)
+397.4)
+441.4)
+1037.1
+1194.2
+1352.6
+1511
+1669.5
+1829.2
+881.9
+(7780.041939, (8958.618233, (10146.98247, (11335.49223, (12524.00734, (13722.69667,
+(6616, 260.5)
+306.3)
+352.7)
+399.5)
+446.3)
+493.1)
+540.3)
+kPa (mmHg, inHg)
+
+GD(H4DOTC)-143
+

@@ -1,0 +1,868 @@
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+No
+CHECK KEY LOCK SOLENOID.
+Is the resistance 12 — 14.5 Ω? Go to step 4.
+Replace the key
+1) Turn the ignition switch to OFF.
+lock solenoid.
+2) Disconnect the key lock solenoid connector
+(B350).
+3) Measure the resistance between the key
+lock solenoid connector.
+Connector & terminal
+(B350) No. 1 — No. 2:
+CHECK KEY LOCK SOLENOID.
+Is the solenoid activated and
+Go to step 5.
+Replace the key
+Connect the battery terminal to key lock sole- then key locked?
+lock solenoid.
+noid.
+Terminals
+(B350) No. 2 — positive terminal:
+(B350) No. 1 — ground terminal:
+CHECK HARNESS.
+Is the resistance less than 10 Go to step 6.
+Repair or replace
+1) Disconnect the body integrated unit connec- Ω?
+the open circuit of
+tor (B279).
+harness.
+2) Measure the resistance between body integrated unit and key lock solenoid using tester.
+Connector & terminal
+(B350) No. 2 — (B279) No. 11:
+Is the resistance 1 MΩ or
+Go to step 7.
+Repair or replace
+CHECK HARNESS.
+Measure the resistance between body intemore?
+the short circuit of
+grated unit and chassis ground using tester.
+the harness.
+Connector & terminal
+(B279) No. 11 — Chassis ground:
+CHECK HARNESS.
+Is the voltage 6 V or more?
+Repair or replace Replace the body
+1) Connect the body integrated unit.
+the short circuit of integrated unit.
+2) Turn the ignition switch to ON.
+<Ref. to SL-44,
+the harness.
+3) Measure the voltage between body inteREMOVAL, Body
+grated unit and chassis ground using tester.
+Integrated Unit.>
+Connector & terminal
+(B279) No. 11 — Chassis ground:
+CHECK CONNECTOR.
+Is there poor contact at discon- Repair the terminal It is possible that
+nected connector terminal?
+where poor contact temporary poor
+1) Turn the ignition switch to OFF.
+2) Disconnect the body integrated unit connecexists, or replace contact occurs.
+tor (B279) and key lock solenoid connector
+harness.
+(B350).
+
+LAN(diag)-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+G: DTC B1106 SHIFT LOCK CIRCUIT FAILURE
+DTC DETECTING CONDITION:
+Shift lock circuit is open or shorted.
+TROUBLE SYMPTOM:
+Shift lock does not be released or remain locked.
+NOTE:
+P0801 may input simultaneously.
+WIRING DIAGRAM:
+B434
+
+B65
+TO POWER SUPPLY CIRCUIT
+FB-38
+F/B FUSE NO. 12
+(IG)
+
+1
+3
+
+FB-3
+F/B FUSE NO. 8
+(B)
+
+MB-28
+M/B FUSE NO. 14
+(B)
+
+B436
+
+2
+4
+
+1 2 3 4 5
+
+B117
+
+F: B159
+1
+5
+
+MULTI
+JOINT
+CONNECTOR
+2
+
+STOP LIGHT &
+BRAKE SWITCH
+B65
+
+7
+
+D: B279
+
+2
+
+B: B280
+
+D: B279
+
+D12
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+B225
+
+F: B159
+
+4
+
+3
+
+B225
+
+FUSE
+& RELAY
+BOX (F/B)
+F5
+
+1
+
+B117
+
+F9
+
+FUSE
+(RELAY
+BLOCK)
+
+BODY INTEGRATED UNIT
+
+1 2
+3 4
+5 6 7 8 9 10
+
+4
+9
+
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+7.5A
+
+B: B280
+
+3
+8
+
+3
+
+B2
+
+D22
+
+B434
+B1
+
+2
+6
+
+2
+
+2
+
+B436
+
+SHIFT
+LOCK
+SOLENOID
+
+AT SELECT
+LEVER
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+RELAY BLOCK
+
+Step
+1
+
+2
+
+Check
+Yes
+Is B1106 current malfunction? Go to step 2.
+
+CHECK DTC.
+1) Turn the ignition switch to ON.
+2) Keep the Parking range for approx. 5 seconds.
+3) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK DTC.
+Is B1106 current malfunction? Go to step 3.
+1) Turn the ignition switch to OFF.
+2) Disconnect the body integrated unit connector (B279) and shift lock solenoid connector
+(B117).
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON, then keep the
+Parking range for approx. 5 seconds.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+LAN(diag)-43
+
+LAN00645
+
+No
+Go to step 8.
+
+Go to step 8.
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+Step
+Check
+Yes
+CHECK HARNESS.
+Is the resistance less than 10 Go to step 4.
+1) Turn the ignition switch to OFF.
+Ω?
+2) Disconnect the shift lock solenoid connector
+(B117).
+3) Measure the resistance between shift lock
+solenoid and chassis ground using tester.
+Connector & terminal
+(B117) No. 4 — Chassis ground:
+CHECK SHIFT LOCK SOLENOID.
+Is the resistance 19 — 25 Ω? Go to step 5.
+Measure the resistance between the shift lock
+solenoid connector.
+Connector & terminal
+(B117) No. 4 — No. 3:
+CHECK SHIFT LOCK SOLENOID.
+Is the solenoid activated, and Go to step 6.
+Connect the battery terminal to shift lock sole- then the shift lock released?
+noid.
+Terminals
+(B117) No. 3 — positive terminal:
+(B117) No. 4 — ground terminal:
+CHECK HARNESS.
+Is the resistance 1 MΩ or
+Go to step 7.
+1) Disconnect the body integrated unit connec- more?
+tor (B279).
+2) Measure the resistance between body integrated unit connector (B279) and chassis
+ground.
+Connector & terminal
+(B279) No. 12 — Chassis ground:
+CHECK HARNESS.
+Is the resistance less than 10 Replace the body
+Measure the resistance between body inteΩ?
+integrated unit.
+grated unit connector (B279) and shift lock sole<Ref. to SL-44,
+noid (B117).
+REMOVAL, Body
+Connector & terminal
+Integrated Unit.>
+(B117) No. 3 — (B279) No. 12:
+Is B1106 current malfunction? Go to step 9.
+CHECK DTC.
+1) With Parking range, depress the brake
+pedal and keep it at depressed condition.
+2) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK DTC.
+Is B1106 current malfunction? Go to step 4.
+1) Turn the ignition switch to OFF.
+2) Disconnect the body integrated unit connector (B279) and shift lock solenoid connector
+(B117).
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Shift into Parking range, then depress the
+brake pedal.
+6) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair the poor
+1) Turn the ignition switch to OFF.
+tor terminal?
+contact of the terminal or replace
+2) Disconnect the body integrated unit connecthe harness.
+tor (B279) and shift lock solenoid connector
+(B117).
+
+LAN(diag)-44
+
+No
+Repair the open
+circuit of harness
+or replace harness.
+
+Replace the shift
+lock solenoid.
+
+Replace the shift
+lock solenoid.
+
+Repair the short
+circuit of harness
+or replace harness.
+
+Repair the open
+circuit of harness
+or replace harness.
+
+Go to step 10.
+
+Go to step 10.
+
+It is possible that
+temporary poor
+contact occurs.
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+H: DTC U1201 CAN-HS COUNTER ABNORMAL
+DTC DETECTING CONDITION:
+Communication is unstable because of high speed CAN communication error.
+TROUBLE SYMPTOM:
+Malfunction indicator light illuminates.
+WIRING DIAGRAM:
+
+B230
+
+B231
+
+DATA LINK
+CONNECTOR
+
+B40
+
+1
+
+2
+
+3
+
+2
+
+6
+
+STEERING
+ANGLE SENSOR
+
+14
+
+YAW RATE &
+G SENSOR
+
+B310
+
+ECM
+
+VDC CM
+
+B3
+
+B: B55
+
+B9
+
+35
+10
+
+B17
+
+C17
+C28
+
+B18
+
+C: B136
+
+B: B280
+
+TCM
+BODY INTEGRATED UNIT
+
+B231
+1 2 3 4
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+1 2 3 4 5 6 7 8
+
+1
+
+9 10 11 12 13 14 15 16
+
+2
+B: B55
+
+B: B280
+
+B40
+
+B230
+
+3
+4
+
+C: B136
+
+B310
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+LAN00757
+
+1
+
+2
+
+Step
+Check
+Yes
+No
+Are there U1202 or DTCs other Perform the diag- Go to step 2.
+CHECK DTC.
+Read all DTCs using the Subaru Select Monitor. than for the body integrated
+nosis according to
+<Ref. to LAN(diag)-14, OPERATION, Subaru unit?
+DTC.
+Select Monitor.>
+CHECK DTC.
+Is U1201 a current malfuncGo to step 3.
+Go to step 14.
+Check DTC indicated by body integrated unit. tion?
+
+LAN(diag)-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Step
+Check
+CHECK DTC.
+Is U1201 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect all control module connectors
+(B280, B310, B55, B136, B230, B231) that are
+connected to high speed CAN communication
+line.
+3) Connect all the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK TCM.
+Is U1201 a current malfunction?
+NOTE:
+If the vehicle is MT model, go to the next step.
+1) Turn the ignition switch to OFF.
+2) Disconnect the TCM connector (B55).
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK STEERING ANGLE SENSOR.
+Is U1201 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Connect the TCM connector.
+3) Disconnect the steering angle sensor connector (B231).
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK YAW RATE SENSOR.
+Is U1201 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Connect the steering angle sensor connector.
+3) Disconnect the yaw rate sensor connector
+(B230).
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK VDC/ABS CM.
+Is the resistance 60 Ω?
+1) Turn the ignition switch to OFF.
+2) Connect the yaw rate sensor connector.
+3) Disconnect the VDC/ABS CM connector
+(B310).
+4) Install the 120 Ω resistance to VDC/ABS
+CM connector terminals.
+Terminals
+(B310) No. 10 — No. 35:
+5) Using the tester, measure the resistance
+between terminals of data link connector.
+Terminals
+(B40) No. 6 — No. 14:
+CHECK DTC.
+Is U1201 a current malfuncRead the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+CHECK DTC.
+Is U1202 a current malfuncRead the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+
+LAN(diag)-46
+
+Yes
+Go to step 4.
+
+No
+Go to step 14.
+
+Go to step 5.
+
+Go to step 16.
+
+Go to step 6.
+
+Go to step 17.
+
+Go to step 7.
+
+Go to step 18.
+
+Go to step 8.
+
+Go to step 10.
+
+Go to step 9.
+
+Go to step 10.
+
+Replace the VDC/ Go to step 10.
+ABS CM. <Ref. to
+VDC-7,
+REMOVAL, VDC
+Control Module
+and Hydraulic Control Unit
+(VDCCM&H/U).>
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+Step
+Check
+CHECK ECM.
+Is the resistance 60 Ω?
+1) Turn the ignition switch to OFF.
+2) Connect the VDC/ABS CM.
+3) Disconnect the ECM connector (B136).
+4) Install the 120 Ω resistance to ECM connector.
+Terminals
+(B136) No. 17 — No. 28:
+5) Using the tester, measure the resistance
+between terminals of data link connector.
+Connector & terminal
+(B40) No. 6 — No. 14:
+CHECK DTC.
+Is U1201 a current malfuncRead the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+CHECK DTC.
+Is U1202 a current malfuncRead the DTC of body integrated unit using
+tion?
+Subaru Select Monitor.
+
+Yes
+Go to step 11.
+
+No
+Repair or replace
+the open circuit of
+harness.
+
+Go to step 12.
+
+Go to step 13.
+
+Replace the ECM. Go to step 13.
+<Ref. to
+FU(H4DOTC)-57,
+REMOVAL, Engine
+Control Module
+(ECM).>
+Replace the body Go to step 14.
+integrated unit.
+<Ref. to SL-44,
+REMOVAL, Body
+Integrated Unit.>
+
+CHECK DTC.
+Is U1201 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Reconnect all the disconnected connectors.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is U1201 a current malfuncRepair or replace Go to step 15.
+1) Shake the instrument harness and bulktion?
+the harness.
+head harness, rear harness.
+2) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair the connec- It is possible that
+1) Disconnect the connector used for CAN cir- tor terminal?
+tor terminal where temporary poor
+cuit.
+poor contact
+communication
+2) Check the connector terminal.
+exists, or replace occurs.
+harness.
+CHECK HARNESS.
+Is harness normal?
+Replace the TCM. Repair or replace
+Using the tester, check for open or short (power
+the harness.
+<Ref. to 4AT-66,
+supply-output short, GND-output short) in the
+REMOVAL, Transharness between terminals of data link connecmission Control
+tor and TCM.
+Module (TCM).>
+Connector & terminal
+(B40) No. 14 — (B55) No. 17:
+(B40) No. 6 — (B55) No. 18:
+Is harness normal?
+Replace the steer- Repair or replace
+CHECK HARNESS.
+ing angle sensor. the harness.
+Using the tester, check for open or short (power
+<Ref. to VDC-21,
+supply-output short, GND-output short) in the
+REPLACEMENT,
+harness between terminals of data link connecSteering Angle
+tor and steering angle sensor.
+Sensor.>
+Connector & terminal
+(B40) No. 14 — (B231) No. 1:
+(B40) No. 6 — (B231) No. 2:
+
+LAN(diag)-47
+

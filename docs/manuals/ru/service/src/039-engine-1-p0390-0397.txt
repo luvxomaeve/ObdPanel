@@ -1,0 +1,265 @@
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Compression
+MECHANICAL
+
+2. Compression
+A: INSPECTION
+CAUTION:
+After warming-up, engine becomes very hot. Be careful not to burn yourself during measurement.
+1) After warming-up the engine, turn the ignition switch to OFF.
+2) Make sure that the battery is fully charged.
+3) Check the starter motor for satisfactory performance and operation.
+4) Remove the fuse of fuel pump from main fuse box.
+
+ME-05064
+
+5) Start the engine and run it until it stalls.
+6) After the engine stalls, crank it for five more seconds.
+7) Turn the ignition switch to OFF.
+8) Remove all spark plugs. <Ref. to IG(H4DO)-4, REMOVAL, Spark Plug.>
+9) Connect the battery ground terminal.
+
+SC-02510
+
+ME(H4DO)-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Compression
+MECHANICAL
+
+10) Install the compression gauge to the spark plug hole.
+NOTE:
+When using a screw-in type compression gauge, the screw should be less than 25 mm (0.98 in) long.
+
+ME-05065
+
+11) Turn the ignition switch to ON.
+12) Fully open the throttle valve.
+13) Crank the engine by starter motor and read the value when the needle of the compression gauge becomes stable.
+NOTE:
+• Perform at least two measurements per cylinder, and make sure that the values are correct.
+• If the compression pressure is out of standard, check or adjust the pistons, valves and cylinders.
+Compression (fully open throttle):
+Standard
+1,050 — 1,400 kPa (11 — 14 kgf/cm2, 152 — 203 psi)
+Difference between cylinders
+100 kPa (1 kgf/cm2, 14 psi) or less
+14) After inspection, install the related parts in the reverse order of removal.
+
+ME(H4DO)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Idle Speed
+MECHANICAL
+
+3. Idle Speed
+A: INSPECTION
+1) Before checking the idle speed, check the following item:
+(1) Check the air cleaner element is free from clogging, ignition timing is correct, spark plugs are in good
+condition, and hoses are connected properly.
+(2) Check the malfunction indicator light does not illuminate.
+2) Warm up the engine.
+3) Read the engine idle speed using Subaru Select Monitor. <Ref. to EN(H4DO)(diag)-36, READ CURRENT
+DATA FOR ENGINE (NORMAL MODE), OPERATION, Subaru Select Monitor.>
+NOTE:
+• Idle speed cannot be adjusted manually, because the idle speed is automatically adjusted.
+• If idle speed is out of standard, refer to the General Diagnosis Table under “Engine Control System”. <Ref.
+to EN(H4DO)(diag)-2, Basic Diagnostic Procedure.>
+(1) Check the idle speed when no-loaded. (Headlight, heater fan, rear defroster, radiator fan, A/C and etc.
+are OFF)
+Idling speed (At no load; Select lever is in “P” or “N” range on AT model; Gear shift lever is in neutral
+position on MT model.):
+Standard
+675±100 rpm (AT model)
+650±100 rpm (MT model)
+(2) Check the idle speed when loaded. (Turn the A/C switch to “ON” and operate the compressor for at
+least one minute before measurement.)
+Idling speed (With A/C ON; Select lever is in “P” or “N” range on AT model; Gear shift lever is in neutral position on MT model.):
+Standard
+850±100 rpm
+
+ME(H4DO)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Timing
+MECHANICAL
+
+4. Ignition Timing
+A: INSPECTION
+CAUTION:
+After warming-up, engine becomes very hot. Be careful not to burn yourself at measurement.
+1) Before checking the ignition timing, check the following item:
+(1) Check the air cleaner element is free from clogging, spark plugs are in good condition, and hoses are
+connected properly.
+(2) Check the malfunction indicator light does not illuminate.
+2) Warm up the engine.
+3) Read the ignition timing using Subaru Select Monitor. <Ref. to EN(H4DO)(diag)-36, READ CURRENT
+DATA FOR ENGINE (NORMAL MODE), OPERATION, Subaru Select Monitor.>
+NOTE:
+If ignition timing is out of standard, check the ignition control system. Refer to “Engine Control System”. <Ref.
+to EN(H4DO)(diag)-2, Basic Diagnostic Procedure.>
+Ignition timing [BTDC/rpm]:
+Standard
+16°±10°/675 (AT model)
+16°±10°/650 (MT model)
+
+ME(H4DO)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold Vacuum
+MECHANICAL
+
+5. Intake Manifold Vacuum
+A: INSPECTION
+1) Warm up the engine.
+2) Disconnect the brake booster vacuum hose from the intake manifold.
+
+ME-05067
+
+3) Connect the vacuum gauge to the intake manifold.
+
+ME-05068
+
+ME(H4DO)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold Vacuum
+MECHANICAL
+
+4) Keep the engine at idle speed and read the vacuum gauge indication.
+NOTE:
+Condition of engine inside can be diagnosed by observing the behavior of the vacuum gauge needle as described in table below.
+Intake manifold vacuum (at idling, A/C OFF):
+Standard
+–60.0 kPa (–450 mmHg, –17.72 inHg) or more
+Diagnosis of engine condition by inspection of intake manifold vacuum
+Vacuum gauge needle behavior
+Possible engine condition
+1. Needle is steady but lower than standard value. This tendency
+Leakage around intake manifold gasket, disconnection or
+becomes more evident as engine temperature rises.
+damage of vacuum hose
+2. Needle intermittently drops to position lower than standard value. Leakage around cylinder
+3. Needle drops suddenly and intermittently from standard value.
+Sticky valve
+4. When engine speed is gradually increased, needle begins to
+Weak or broken valve springs
+vibrate rapidly at certain speed, and then vibration increases as
+engine speed increases.
+5. Needle vibrates above and below standard value in narrow range. Defective ignition system
+
+5) After inspection, install the related parts in the reverse order of removal.
+
+ME(H4DO)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil Pressure
+MECHANICAL
+
+6. Engine Oil Pressure
+A: INSPECTION
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the oil pressure switch. <Ref. to LU(H4DO)-22, REMOVAL, Oil Pressure Switch.>
+3) Install the oil pressure gauge to the chain cover.
+
+ME-05069
+
+ME(H4DO)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil Pressure
+MECHANICAL
+
+4) Connect the battery ground terminal.
+
+SC-02510
+
+5) Start the engine, and check the oil pressure.
+NOTE:
+• Standard value is based on an engine oil temperature of 80°C (176°F).
+• If the oil pressure is out of specification, check oil pump, oil filter and lubrication line. <Ref. to LU(H4DO)29, INSPECTION, Engine Lubrication System Trouble in General.>
+• If the oil pressure warning light is ON and oil pressure is within standard, check the oil pressure switch.
+<Ref. to LU(H4DO)-29, INSPECTION, Engine Lubrication System Trouble in General.>
+Engine oil pressure:
+Standard
+50 kPa (0.5 kgf/cm2, 7 psi) or more (at 600 rpm)
+350 kPa (3.6 kgf/cm2, 51 psi) or more (at 6,000 rpm)
+6) After inspection, install the related parts in the reverse order of removal.
+
+ME(H4DO)-29
+

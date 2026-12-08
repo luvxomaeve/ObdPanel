@@ -1,0 +1,279 @@
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Curtain Airbag Module
+AIRBAG SYSTEM
+
+7. Curtain Airbag Module
+
+8) Remove the bolt, and remove the curtain airbag
+module.
+
+A: REMOVAL
+CAUTION:
+Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the upper inner trim. <Ref. to EI-58, REMOVAL, Upper Inner Trim.>
+4) Remove the rear quarter trim. <Ref. to EI-60,
+REMOVAL, Rear Quarter Trim.>
+5) Remove the roof trim. <Ref. to EI-64, REMOVAL, Roof Trim.>
+6) Disconnect the curtain airbag module connector.
+
+CAUTION:
+• Be careful not to damage the curtain airbag
+module during removal.
+• Never open the curtain airbag module before
+activation. Never reuse the deployed curtain
+airbag module.
+
+AB-02049
+
+B: INSTALLATION
+
+AB-02045
+
+7) Remove the inflator pad.
+
+CAUTION:
+• Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+• When installing the curtain airbag module, install a specified part at specified place.
+• Be careful not to damage the curtain airbag
+module during installation.
+• Never open the curtain airbag module before
+activation. Never reuse the deployed curtain
+airbag module.
+• Make sure that there are no foreign matter on
+airbag module.
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+AB-02044
+
+AB-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Curtain Airbag Module
+AIRBAG SYSTEM
+
+C: INSPECTION
+CAUTION:
+Refer to “CAUTION” of “General Description”
+before handling the airbag module. <Ref. to AB5, CAUTION, General Description.>
+Check for the following, and replace the damaged
+parts with new parts. <Ref. to AB-16, CURTAIN
+AIRBAG MODULE, INSPECTION, Inspection Locations after a Collision.>
+1) With side collision (when curtain airbag is activated)
+• Curtain airbag module assembly
+• Satellite safing sensor
+• Curtain airbag sensor
+• Roof trim
+• Front pillar upper trim
+• Center pillar upper trim
+• Rear quarter pillar trim
+• Airbag guide
+2) When damage is found by visual check
+• Assist grip
+• Assist grip bracket
+• Curtain airbag harness and connector on body
+side.
+• Satellite safing sensor cover (model without rear
+seat center table)
+3) With side collision (when curtain airbag is not activated)
+Check the roof trim, pillar trim, airbag module and
+sensor visually, and then replace them with new
+parts if damaged or cracked.
+Specially inspect the damage of airbag module
+body, mounting bracket and harness connector.
+4) Without side collision (dirt and damage of cover)
+Replace the corresponding part with a new part.
+
+AB-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag Control Module
+AIRBAG SYSTEM
+
+8. Airbag Control Module
+
+C: INSPECTION
+
+A: REMOVAL
+
+Check for the following, and replace the damaged
+parts with new parts.
+• Control module, connector, and mounting bracket are damaged.
+• Airbag has been activated.
+• Side airbag has been activated.
+• Curtain airbag has been activated.
+
+CAUTION:
+• Do not disassemble the airbag control module.
+• If the airbag control module is deformed or if
+the damage from water is suspected, replace
+the airbag control module with a new part.
+• Do not drop the airbag control module.
+• After removal, keep the airbag control module on a dry, clean surface away from moisture,
+heat and dust.
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+4) Remove the console front panel. <Ref. to EI-50,
+CONSOLE FRONT PANEL, REMOVAL, Center
+Console.>
+5) Remove the audio.
+6) Disconnect the connector from airbag control
+module.
+7) Remove the three bolts and remove airbag control module.
+
+AB-02031
+
+B: INSTALLATION
+CAUTION:
+• Do not reuse the bolt and nut.
+Always replace with the specified new bolts
+and nuts.
+• Before installing the audio, make sure that
+the heater duct is securely connected.
+Install each part in the reverse order of removal.
+Tightening torque:
+25 N·m (2.55 kgf-m, 18.1 ft-lb)
+
+AB-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Sub Sensor
+AIRBAG SYSTEM
+
+9. Front Sub Sensor
+A: REMOVAL
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the front bumper face. <Ref. to EI-29,
+REMOVAL, Front Bumper.>
+4) Remove the headlight assembly. <Ref. to LI-18,
+REMOVAL, Headlight Assembly.>
+5) Remove the bolt, and then detach the front sub
+sensor.
+
+AB-02046
+
+6) Disconnect the connector from front sub sensor.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+CAUTION:
+• Do not reuse the bolt and nut.
+Always replace with the specified new bolts
+and nuts.
+• When installing the sensor, insert the set pin
+on the backside of the sensor into the hole on
+the body side securely.
+• After the installation of headlight assembly,
+be sure to perform headlight beam adjustment.
+Tightening torque:
+13 N·m (1.32 kgf-m, 9.6 ft-lb)
+
+C: INSPECTION
+Check for the following, and replace the damaged
+parts with new parts.
+• Front sub sensor or connector is damaged.
+• Airbag has been activated.
+
+AB-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Side Airbag Sensor
+AIRBAG SYSTEM
+
+10.Side Airbag Sensor
+A: REMOVAL
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the front outer seat belt. <Ref. to SB-17,
+OUTER SEAT BELT ASSEMBLY, REMOVAL,
+Front Seat Belt.>
+4) Remove the nuts and then remove the side airbag sensor.
+CAUTION:
+• Do not separate the side airbag sensor and
+bracket. It cause the airbag system malfunction.
+• If the sensor is removed from the bracket, be
+sure to replace with a new part.
+
+AB-02047
+
+5) Disconnect the airbag connector.
+
+B: INSTALLATION
+CAUTION:
+Do not reuse the bolt and nut.
+Always replace with the specified new bolts
+and nuts.
+1) Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+2) Adjust the headlight beam and fog light beam.
+• Adjust the headlight beam. <Ref. to LI-19,
+HEADLIGHT BEAM ADJUSTMENT, ADJUSTMENT, Headlight Assembly.>
+• Adjust the fog light beam. (Model with fog light)
+<Ref. to LI-26, FOG LIGHT AIMING, ADJUSTMENT, Front Fog Light Assembly.>
+
+C: INSPECTION
+Check for the following, and replace the damaged
+parts with new parts.
+• The bracket or connector of side airbag sensor is
+damaged.
+• Side airbag has been activated.
+
+AB-27
+

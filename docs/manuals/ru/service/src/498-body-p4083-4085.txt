@@ -1,0 +1,274 @@
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Registration Body Integrated Unit
+LAN SYSTEM (DIAGNOSTICS)
+
+11.Registration Body Integrated
+Unit
+A: OPERATION
+1. CONFIRMATION OF CURRENT SETTING
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Integ. unit mode}.
+3) On «Integ. unit mode failure diag.» display, select {Current Data Display & Save}.
+4) Using the scroll key, scroll the display screen up or down until the desired data is shown.
+5) Display the following item and record the settings.
+Required items for new registration (Except for system not equipped)
+Item
+number of regist.
+Off delay time
+Rr Defogger op. mode
+Security Alarm Setup
+Impact Sensor Setup
+Alarm delay setup
+Lockout prevention
+Impact sensor
+Buzzer beeping setup
+Emergency light setup
+Buzzer setting
+Passive Alarm
+Door open warning
+Dome Light Alarm Setting
+Map Light Setting
+Belt Warning Switch
+
+Item to confirm
+1
+2
+3
+4
+OFF
+Long
+Normal
+Short
+Normal
+Continuous
+ON
+OFF
+ON
+OFF
+ON
+OFF
+ON
+OFF
+support
+no support
+ON
+OFF
+ON
+OFF
+support
+no support
+ON
+OFF
+support
+no support
+ON
+OFF
+ON
+OFF
+ON
+
+OFF
+
+Map lamp 30 sec off record
+
+support
+
+no support
+
+A/C ECM setting
+wiperdeicer
+Sedan/Wagon Setting
+MT/AT Setting
+6MT Setting
+Factory initial setting
+
+support
+support
+Sedan
+AT
+6MT
+Factory
+
+no support
+no support
+Wagon
+MT
+Other than 6MT
+Market
+
+LAN(diag)-27
+
+Remarks
+Registered ID type
+Setting for lighting off time
+
+Option setting
+
+Option setting
+
+Switch the belt warning lighting
+and the buzzer sound.
+Model with auto A/C
+Option setting
+
+Do not change to factory mode.
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Registration Body Integrated Unit
+LAN SYSTEM (DIAGNOSTICS)
+
+2. REGISTRATION BODY INTEGRATED UNIT (FUNCTION SETTING)
+CAUTION:
+Body integrated unit is core of LAN system, and also can select the function of all vehicle system
+control. It is possible to control the original functions of vehicle when registrations of body integrated unit and function setting are corresponded to vehicle equipment.
+If registrations and function setting are different from vehicle equipment, vehicle system does not
+operate normally and diagnosis cannot be performed correctly. Pay attention to following item.
+• Be sure to correspond registrations and function settings to vehicle equipment.
+• Do not change the settings of vehicle improperly.
+• Confirm key illumination does not blink when ignition key is turned ON, or “Factory initial setting”
+of body integrated unit registrations is set to “Market”. If “Factory initial setting” is set to “Factory”,
+key illumination blinks when ignition key is turned ON, to notify that the settings are unconfirmed.
+• Key illumination does not blink with ignition switch turned to ON and go off with door closed.
+• Be sure to register immobilizer if body integrated unit is replaced with a new part. (model with immobilizer)
+• Make a registration of immobilizer when the parts related to immobilizer have been replaced. Refer
+to the “PC application help for Subaru Select Monitor”.
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Integ. unit mode}.
+3) Click the [OK] button after the control module name {Integ. Unit} is displayed.
+4) On «Integ. unit mode failure diag.» display, select {Integ. Unit customizing}.
+5) Change the setting with UP/DOWN key.
+• List of body integrated unit registration item
+NOTE:
+Setting is different depending on the grade of vehicle.
+Data
+
+Initial setting
+
+Map lamp 30 sec off record
+
+OFF
+
+A/C ECM setting
+
+OFF
+
+wiperdeicer (Manufacturer
+option)
+
+OFF
+
+Sedan/Wagon Setting
+
+Wagon
+
+Registration
+ON
+
+MT/AT Setting
+
+AT
+
+6MT Setting
+
+Other than
+6MT
+
+Factory initial setting
+
+Factory
+
+OFF
+ON
+OFF
+ON
+OFF
+Wagon
+Sedan
+MT
+AT
+6MT
+Other than 6MT
+Factory
+Market
+(Confirmed)
+
+Remarks
+Set to “OFF” for models with door interlock switch in
+map light, “ON” for models without door interlock
+switch.
+Set to “ON” in case of model with auto A/C. Set to
+“OFF” in case of model without auto A/C.
+ON signal does not output with operation of wiper
+deicer switch if wiper deicer is set to “OFF” in models
+with a wiper deicer.
+Door lock/unlock control by Wagon
+Door lock/unlock control by Sedan
+No control of shift lock solenoid, key-lock solenoid
+Control of shift lock solenoid, key-lock solenoid
+Set to “6MT” for 6MT model, and set to “Other than
+6MT” for AT/5AT model.
+Be sure to set to “Market”. After setting change, turn
+the ignition switch to OFF and settle the changed settings.
+
+CAUTION:
+• To perform normal operation of vehicle and diagnosis, the above settings must match the actual
+vehicle equipment.
+• When body integrated unit is a new part or “Factory” mode, key illumination blinks to show
+equipment settings have not been completed. Check the detailed procedures of function setting.
+• Be sure not to change Factory initial setting except when installing a new body integrated unit.
+
+LAN(diag)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Registration Body Integrated Unit
+LAN SYSTEM (DIAGNOSTICS)
+
+NOTE:
+“Factory” mode:
+• Body integrated unit has not been set yet. It can be recognized by key illumination blinking with ignition
+switch turned to ON.
+• All replacement body integrated units are set to “Factory” mode. When replacing a body integrated unit,
+be sure to perform the registration operation.
+“Market” mode:
+• Each settings have been set. It can be recognized by key ring illumination coming on in concocting with
+room light and going off with ignition switch turned to ON.
+6) Perform the Factory initial setting. On the «Integ. Unit customizing» display screen of Subaru Select Monitor, select the {Factory initial setting}.
+7) Change the mode from Factory to Market.
+8) Turn the ignition switch to OFF to settle the setting.
+9) Change the Subaru Select Monitor system selection to «Immobilizer» to register the immobilizer key.
+10) Perform the operation according to the “PC application help for Subaru Select Monitor”.
+11) When key registration is completed, “Do you want to register remote engine start?” is displayed. Perform
+registration only for equipped models.
+12) Perform the User Customizing. <Ref. to LAN(diag)-25, OPERATION, User Customizing.>
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+LAN(diag)-29
+

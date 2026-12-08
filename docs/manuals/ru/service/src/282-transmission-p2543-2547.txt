@@ -1,0 +1,388 @@
+12FO_US.book
+
+77 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Clutch
+AUTOMATIC TRANSMISSION
+
+26.Transfer Clutch
+
+C: DISASSEMBLY
+
+A: REMOVAL
+
+1) Remove the sealing from the rear drive shaft.
+
+1) Remove the transmission assembly from vehicle
+body. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Remove the extension case, and then remove
+the transfer clutch. <Ref. to 4AT-75, REMOVAL,
+Extension Case.> <Ref. to 4AT-75, DISASSEMBLY, Extension Case.>
+
+B: INSTALLATION
+1) Select the thrust needle bearing. <Ref. to 4AT80, ADJUSTMENT, Transfer Clutch.>
+2) Install the transfer clutch assembly to the extension case.
+
+AT-00127
+
+(A) Seal ring
+(B) Rear drive shaft
+
+2) Remove the ball bearing using the ST and the
+press.
+ST 498077600
+REMOVER
+
+(A)
+
+(B)
+AT-00125
+
+(A) Transfer clutch ASSY
+(B) Extension case
+AT-00128
+
+3) Tighten bolts to secure the extension case.
+
+3) Using a flat tip screwdriver, etc. remove the snap
+ring, and take out the retaining plate, drive plate
+and driven plate.
+
+NOTE:
+Use a new gasket.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+AT-00129
+
+(A) Snap ring
+(B) Rear drive shaft
+
+AT-04584
+
+4) Install the transmission assembly to the vehicle.
+<Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+4AT-77
+
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Clutch
+AUTOMATIC TRANSMISSION
+
+4) Using the ST1, ST2 and ST3, remove the snap
+ring, then take out the return spring and transfer
+clutch piston seal.
+ST1 399893600 PLIERS
+ST2 398673600 COMPRESSOR
+ST3 398623600 SEAT
+ST1
+
+2) Install the return spring to transfer clutch piston.
+
+(A)
+
+ST2
+
+(A)
+
+ST3
+(B)
+
+AT-00133
+
+(A) Return spring
+(B) Rear drive shaft
+(B)
+
+3) Apply ATF to the lip of transfer clutch piston seal,
+then install.
+
+AT-00130
+
+(A) Snap ring
+(B) Transfer clutch piston seal
+
+5) Apply compressed air to the rear drive shaft, to
+remove the transfer clutch piston.
+
+(B)
+
+(A)
+
+AT-00134
+
+(A) Transfer clutch piston seal
+(B) Rear drive shaft
+
+4) Attach the ST to the rear drive shaft.
+ST 499257300
+SNAP RING OUTER GUIDE
+
+AT-00131
+
+D: ASSEMBLY
+
+ST
+
+1) Attach the transfer clutch piston to the rear drive
+shaft.
+
+(A)
+AT-00135
+(A)
+
+(A) Rear drive shaft
+(B)
+
+AT-00132
+
+(A) Transfer clutch piston
+(B) Rear drive shaft
+
+4AT-78
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Clutch
+AUTOMATIC TRANSMISSION
+
+5) Install the snap ring to the ST.
+ST 499257300
+SNAP RING OUTER GUIDE
+(A)
+
+8) Apply compressed air to see if the assembled
+parts move smoothly.
+
+ST
+
+(B)
+
+AT-00139
+
+AT-00136
+
+(A) Snap ring
+(B) Rear drive shaft
+
+6) Install the snap ring to the rear drive shaft using
+ST1 and ST2.
+ST1 499257300 SNAP RING OUTER GUIDE
+ST2 499247400 INSTALLER
+
+9) Check the clearance between the snap ring and
+retaining plate. <Ref. to 4AT-80, INSPECTION,
+Transfer Clutch.>
+10) Press-fit the ball bearing using the ST.
+NOTE:
+Use a new ball bearing.
+ST 899580100
+INSTALLER
+
+ST2
+
+(A)
+
+ST
+
+ST1
+(A)
+
+(B)
+AT-00137
+
+AT-00140
+
+(A) Ball bearing
+
+(A) Snap ring
+(B) Rear drive shaft
+
+7) Install the driven plate, drive plate, retaining
+plate and snap ring.
+(A)
+
+11) Apply vaseline to the seal ring and attach it to
+the seal ring groove of the rear drive shaft.
+NOTE:
+• Use a new seal ring.
+• While installing the seal ring, not to stretch the
+seal ring excessively.
+(B)
+
+AT-00138
+
+(A) Snap ring
+(A)
+
+(A) Seal ring
+(B) Rear drive shaft
+
+4AT-79
+
+AT-00141
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Clutch
+AUTOMATIC TRANSMISSION
+
+12) Install the transfer clutch assembly while taking
+care not to damage the seal ring.
+
+Retaining plate
+Part No.
+Thickness mm (in)
+31593AA151
+3.3 (0.130)
+31593AA161
+3.7 (0.146)
+31593AA171
+4.1 (0.161)
+31593AA181
+4.5 (0.177)
+
+(A)
+
+(B)
+AT-00125
+
+(A) Transfer clutch ASSY
+(B) Extension case
+
+E: INSPECTION
+• Inspect the drive plate facing for wear and damage.
+• Make sure the snap ring is not worn and the return spring has no permanent distortion, damage,
+or deformation.
+• Inspect the D-ring for damage.
+• Inspect the extension end play, and adjust it to
+within the standard value. <Ref. to 4AT-80, ADJUSTMENT, Transfer Clutch.>
+1) Check the clearance between the snap ring and
+retaining plate.
+2) Before measuring clearance, place same thickness shims on both sides to prevent the retaining
+plate from tilting.
+3) If the clearance exceeds the service limits, replace the plate set (drive plate and driven plate),
+and select and adjust a retaining plate to be within
+the initial standard value.
+Initial standard:
+0.7 — 1.1 mm (0.028 — 0.043 in)
+
+4) Check for tight corner braking phenomenon
+when the vehicle is moved forward with the steering fully turned. If tight corner braking occurs, perform the following procedures.
+(1) With the steering wheel held at fully turned
+position, drive the vehicle in “D” range and with
+vehicle speed at approx. 5 km/h (3 MPH) in
+both clockwise and counterclockwise directions
+for approx. ten times each, while repeating acceleration and braking intermittently.
+(2) If the tight corner braking phenomenon still
+persists, drive the vehicle again in a circle for
+several laps.
+
+F: ADJUSTMENT
+1) Using the ST, measure the distance “A” from the
+end face of ST to the rear drive shaft.
+ST 398643600
+GAUGE
+
+ST
+
+A
+AT-06747
+
+2) Measure distance “B” from the transmission
+case mating surface to the end of ST using ST1
+and ST2.
+ST1 398643600 GAUGE
+ST2 499577000 GAUGE
+
+Limit thickness:
+1.6 mm (0.063 in)
+
+ST2
+
+ST1
+
+B
+
+AT-00142
+AT-02210
+
+4AT-80
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Clutch
+AUTOMATIC TRANSMISSION
+
+3) Calculation formula:
+T = A – B + 35.4 mm
+[T = A – B + 1.3937 in]
+T: Thrust needle bearing thickness
+A: Distance from the end face of ST to the rear
+drive shaft end
+B: Distance from the mating surface of the transmission case to the end of the ST
+Specification:
+0.05 — 0.25 mm (0.002 — 0.0098 in)
+4) Select the thrust bearing from the chart below so
+that the clearance is within the specified range.
+Thrust needle bearing
+Part No.
+Thickness mm (in)
+806536020
+3.8 (0.150)
+806535030
+4.0 (0.157)
+806535040
+4.2 (0.165)
+806535050
+4.4 (0.173)
+806535060
+4.6 (0.181)
+806535070
+4.8 (0.189)
+806535090
+5.0 (0.197)
+
+4AT-81
+

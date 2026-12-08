@@ -1,0 +1,326 @@
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Inner Remote
+SECURITY AND LOCKS
+
+5. Front Inner Remote
+A: REMOVAL
+1) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+2) Remove the cable from the cable holder.
+3) Remove the screws, and remove the inner remote handle.
+
+SL-00734
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+Check if the front remote handle operates normally.
+• If the lever is faulty, replace the front inner remote handle.
+• If the cable is deformed, replace the front door
+latch & door lock actuator assembly.
+
+SL-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Outer Handle
+SECURITY AND LOCKS
+
+6. Front Outer Handle
+A: REMOVAL
+1) Raise the front door glass to the top position.
+2) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+3) Remove the sealing cover. <Ref. to EB-18, REMOVAL, Front Sealing Cover.>
+4) Remove the rod clamp.
+5) Remove the plug at the rear of the door panel,
+and loosen the TORX® bolt (1).
+
+(1)
+(1)
+
+(2)
+SL-00735
+
+6) Remove the door outer handle cover.
+7) Move the front outer handle towards the rear,
+and remove the front outer handle.
+CAUTION:
+Do not apply excessive force to remove the
+handle from the door panel. The door panel
+may become deformed.
+8) Remove the outer side spacer.
+9) Loosen TORX® bolt (2).
+10) Remove the frame assembly from inside the
+door panel.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SL-2, DOOR LOCK ASSEMBLY, COMPONENT, General Description.>
+
+C: INSPECTION
+Check if the front outer handle operates normally.
+• If the lever is faulty, replace the front outer handle.
+• If the rod is deformed, replace the front door latch
+& door lock actuator assembly.
+
+SL-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Door Latch and Door Lock Actuator Assembly
+SECURITY AND LOCKS
+
+7. Front Door Latch and Door
+Lock Actuator Assembly
+
+C: INSPECTION
+
+A: REMOVAL
+
+Check if the front door latch operates normally.
+• If the cable or rod is faulty, replace the front door
+latch & door lock actuator assembly.
+
+1. DOOR LATCH
+
+1) Raise the front door glass to the top position.
+2) Disconnect the ground cable from battery.
+3) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+4) Remove the sealing cover. <Ref. to EB-18, REMOVAL, Front Sealing Cover.>
+5) Remove the glass run rubber (A) partially.
+
+2. LOCK ACTUATOR
+1) Disconnect the door lock actuator harness connector.
+2) Connect the battery to door lock actuator terminals.
+
+)A(
+
+2 1
+SL-00886
+
+SL-00765
+
+6) Remove the bolts, and then remove the door
+sash.
+7) Remove the rod from the outer handle rod
+clamp.
+8) Disconnect the harness connector of front door
+latch and door lock actuator assembly.
+9) Remove the screws, and remove the front door
+latch & door lock actuator assembly.
+
+Actuator operation
+Lock → Unlock
+Unlock → Lock
+
+Terminals
+No. 1
+–
++
+
+No. 2
++
+–
+
+3) Replace the front door latch & door lock actuator
+assembly if it is found defective.
+
+SL-00736
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SL-2, DOOR LOCK ASSEMBLY, COMPONENT, General Description.>
+
+SL-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Inner Remote
+SECURITY AND LOCKS
+
+8. Rear Inner Remote
+A: REMOVAL
+Refer to “Front Inner Remote” for the removal procedure. <Ref. to SL-28, REMOVAL, Front Inner
+Remote.>
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+Check if the rear remote handle operates normally.
+• If the lever is faulty, replace the rear inner remote
+handle.
+• If the cable is deformed, replace the rear door
+latch & door lock actuator assembly.
+
+SL-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Outer Handle
+SECURITY AND LOCKS
+
+9. Rear Outer Handle
+
+11) Remove the frame assembly from inside the
+door panel.
+
+A: REMOVAL
+1) Raise the rear door glass to the top position.
+2) Remove the rear door trim. <Ref. to EI-44,
+REAR DOOR, REMOVAL, Door Trim.>
+3) Remove the sealing cover. <Ref. to EB-21, REMOVAL, Rear Sealing Cover.>
+4) Disconnect the harness connector of rear door
+latch and door lock actuator assembly.
+5) Remove the screws, and move aside the rear
+door latch and door lock actuator assembly.
+
+CAUTION:
+Do not apply excessive force to remove the
+handle from the door panel. The door panel
+may become deformed.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SL-2, DOOR LOCK ASSEMBLY, COMPONENT, General Description.>
+
+C: INSPECTION
+Check if the rear outer handle operates normally.
+• If the lever is faulty, replace the rear outer handle.
+• If the rod is deformed, replace the rear door latch
+& door lock actuator assembly.
+SL-00738
+
+6) Remove the child protector cover, and loosen
+the TORX® bolt.
+
+SL-00739
+
+7) Detach the outer handle cover.
+8) Move the rear outer handle towards the rear,
+and remove the rear outer handle.
+9) Remove the outer side spacer.
+10) Remove the TORX® bolt.
+
+SL-00737
+
+SL-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Door Latch and Door Lock Actuator Assembly
+SECURITY AND LOCKS
+
+10.Rear Door Latch and Door
+Lock Actuator Assembly
+
+C: INSPECTION
+
+A: REMOVAL
+
+Check if the rear door latch operates normally.
+• If the cable or rod is faulty, replace the rear door
+latch & door lock actuator assembly.
+
+1. DOOR LATCH
+
+1) Disconnect the ground cable from battery.
+2) Remove the rear door trim. <Ref. to EI-44,
+REAR DOOR, REMOVAL, Door Trim.>
+3) Remove the wire from the rear inner remote.
+<Ref. to SL-31, REMOVAL, Rear Inner Remote.>
+4) Remove the sealing cover. <Ref. to EB-21, REMOVAL, Rear Sealing Cover.>
+5) Remove the rear door glass. <Ref. to GW-18,
+REMOVAL, Rear Door Glass.>
+6) Disconnect the harness connector of rear door
+latch and door lock actuator assembly.
+7) Remove the screws, and remove the rear door
+latch & door lock actuator assembly.
+
+2. LOCK ACTUATOR
+1) Disconnect the door lock actuator harness connector.
+2) Connect the battery to door lock actuator terminals.
+
+2 1
+SL-00765
+
+Actuator operation
+Lock → Unlock
+Unlock → Lock
+
+Terminals
+No. 1
+–
++
+
+No. 2
++
+–
+
+SL-00738
+
+3) Replace the rear door latch & door lock actuator
+assembly if it is found defective.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SL-2, DOOR LOCK ASSEMBLY, COMPONENT, General Description.>
+
+SL-33
+

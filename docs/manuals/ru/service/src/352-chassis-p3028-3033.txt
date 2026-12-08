@@ -1,0 +1,461 @@
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2. Check List for Interview
+A: CHECK
+Check the following item about the vehicle’s state.
+
+1. STATE OF ABS WARNING LIGHT
+ABS warning light
+illuminates.
+
+Ignition key position
+
+Timing
+
+Always
+Sometimes
+Only once
+Does not come on
+• When/How long does it illuminate?
+LOCK
+ACC
+ON (before starting engine)
+START
+ON (after starting engine, engine is running)
+ON (after starting engine, engine is at a standstill)
+Immediately after turning the ignition switch to ON
+Immediately after turning the ignition switch to START
+While accelerating
+
+—
+—
+km/h
+—
+—
+
+While driving at a constant speed
+While decelerating
+When turning to the right
+
+Steering angle:
+Steering time:
+Steering angle:
+Steering time:
+
+When turning to the left
+When other electrical parts are operating
+• Part name:
+• Operating condition:
+
+VDC(diag)-4
+
+km/h
+MPH
+MPH
+km/h
+MPH
+deg
+Sec.
+deg
+Sec.
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2. STATE OF VDC WARNING LIGHT & VDC INDICATOR LIGHT
+VDC warning light &
+VDC indicator light
+illuminates.
+
+Ignition key position
+
+Timing
+
+Always
+Sometimes
+Only once
+Does not illuminate
+• When/How long does it illuminate?
+LOCK
+ACC
+ON (before starting engine)
+START
+ON (after starting engine, engine is running)
+ON (after starting engine, engine is at a standstill)
+Immediately after turning the ignition switch to ON
+Immediately after turning the ignition switch to START
+While accelerating
+While driving at a constant speed
+While decelerating
+When turning to the right
+
+—
+—
+km/h
+—
+—
+
+km/h
+MPH
+MPH
+km/h
+MPH
+deg
+Sec.
+deg
+Sec.
+
+—
+—
+km/h
+—
+—
+
+km/h
+MPH
+MPH
+km/h
+MPH
+deg
+Sec.
+deg
+Sec.
+
+Steering angle:
+Steering time:
+Steering angle:
+Steering time:
+
+When turning to the left
+When other electrical parts are operating
+• Part name:
+• Operating condition:
+
+3. STATE OF VDC OFF INDICATOR LIGHT
+VDC OFF indicator
+light comes on.
+
+Ignition key position
+
+Timing
+
+Always
+Sometimes
+Only once
+Does not illuminate
+• When/How long does it illuminate?
+LOCK
+ACC
+ON (before starting engine)
+START
+ON (after starting engine, engine is running)
+ON (after starting engine, engine is at a standstill)
+Immediately after turning the ignition switch to ON
+Immediately after turning the ignition switch to START
+While accelerating
+While driving at a constant speed
+While decelerating
+When turning to the right
+
+Steering angle:
+Steering time:
+Steering angle:
+Steering time:
+
+When turning to the left
+When other electrical parts are operating
+• Part name:
+• Operating condition:
+
+VDC(diag)-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+4. CONDITIONS UNDER WHICH TROUBLE OCCURS
+Environment
+
+a) Weather
+
+Fine
+Cloudy
+Rainy
+Snowy
+Others:
+
+b) Ambient temperature
+c) Road
+
+°C (
+Inner city
+Suburbs
+Highway
+Local street
+Uphill
+Downhill
+Paved road
+Gravel road
+Muddy road
+Sandy place
+Straight road
+Sharp curve
+Gentle curve
+S-curve
+Road with a slope on both sides
+Others:
+Dry
+Wet
+Covered with fresh snow
+Covered with hardened snow
+Frozen slope
+Others:
+
+d) Road surface
+
+VDC(diag)-6
+
+°F)
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+Condition
+
+a) Brakes
+
+Deceleration:
+Continuous /
+Acceleration:
+Continuous /
+
+b) Accelerator
+c) Vehicle speed
+
+G
+Intermittent
+km/h
+
+Advancing
+While accelerating
+While decelerating
+At low speed
+When turning
+Others:
+Front RH tire:
+Front LH tire:
+Rear RH tire:
+Rear LH tire:
+Front RH tire:
+Front LH tire:
+Rear RH tire:
+Rear LH tire:
+Sharp turning
+Gentle turning
+Straight forward motion
+Gentle return
+Sharp return
+Specified size
+Except specification (
+Summer tire
+Studless tire (Brand:
+
+d) Tire inflation pressure
+
+e) Degree of wear
+
+f) Steering wheel
+
+g) Tire/Wheel size
+h) Tire variation
+i) Tire chain is attached:
+Yes /
+No
+j) Using T-type tires:
+Yes /
+No
+k) Condition of suspension alignment:
+l) Load condition:
+m) Repaired parts are used:
+• Contents:
+n) Others:
+
+G
+Intermittent
+
+Yes /
+
+No
+
+VDC(diag)-7
+
+MPH
+
+kPa
+kPa
+kPa
+kPa
+mm (in)
+mm (in)
+mm (in)
+mm (in)
+
+)
+)
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+3. General Description
+
+6. BRAKE PAD AND ROTOR
+
+A: CAUTION
+1. SUPPLEMENTAL RESTRAINT SYSTEM
+“AIRBAG”
+Airbag system wiring harness is routed near the
+ABS wheel speed sensor and VDCCM&H/U.
+CAUTION:
+• Do not use electrical test equipment on the
+airbag system wiring harness and connector
+circuit.
+• Be careful not to damage the airbag system
+wiring harness when servicing the ABS wheel
+speed sensor and VDCCM&H/U.
+
+Check the brake pad and rotor.
+• Front <Ref. to BR-13, INSPECTION, Front Brake
+Pad.> <Ref. to BR-14, INSPECTION, Front Disc
+Rotor.>
+• Rear <Ref. to BR-20, INSPECTION, Rear Brake
+Pad.> <Ref. to BR-22, INSPECTION, Rear Disc
+Rotor.>
+
+7. TIRE
+Check the tire specifications, tire wear and air pressure. <Ref. to WT-2, SPECIFICATION, General
+Description.>
+
+B: INSPECTION
+Before performing diagnosis, check the following
+items which might affect VDC problems.
+
+1. BATTERY
+Measure the battery voltage and check electrolyte.
+Standard voltage:
+12 V or more
+Specific gravity:
+1.260 or more
+
+2. GROUND
+Check the tightening torque of ground (GB-6) bolt
+of VDC.
+Tightening torque:
+13 N·m (1.3 kgf-m, 9.6 ft-lb)
+
+3. BRAKE FLUID
+1) Check the brake fluid level.
+2) Check the brake fluid for leaks.
+
+4. HYDRAULIC UNIT
+Check the hydraulic unit.
+• When using the brake tester <Ref. to VDC-9,
+CHECKING THE HYDRAULIC UNIT ABS OPERATION BY BRAKE TESTER, INSPECTION, VDC
+Control Module and Hydraulic Control Unit (VDCCM&H/U).>
+• Without brake tester <Ref. to VDC-8, CHECKING THE HYDRAULIC UNIT ABS OPERATION
+BY PRESSURE GAUGE, INSPECTION, VDC
+Control Module and Hydraulic Control Unit (VDCCM&H/U).>
+
+5. BRAKE DRAG
+Check for brake drag.
+
+VDC(diag)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Oscilloscope
+
+REMARKS
+Used for measuring resistance, voltage and current.
+Used for measuring the sensor.
+
+VDC(diag)-9
+

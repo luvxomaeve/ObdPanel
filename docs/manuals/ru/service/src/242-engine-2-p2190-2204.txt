@@ -1,0 +1,910 @@
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+P: DTC P0111 INTAKE AIR TEMPERATURE SENSOR 1 CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of intake air temperature sensor output property.
+Judge as NG when the intake air temperature is not varied whereas it seemed to be varied from the viewpoint
+of engine condition.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+(A)
+(4)
+
+EN-01767
+
+(A)
+
+Air
+
+(1)
+(2)
+
+Air flow sensor
+Intake air temperature sensor
+
+(3)
+
+Resistance value (Ω)
+
+GD(H4DOTC)-36
+
+(4)
+
+Intake air temperature °C (°F)
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Engine coolant temperature at engine starting
+Battery voltage
+Continuous time when the vehicle speed is less than 140 km/h (87 MPH)
+Engine coolant temperature
+Intake air amount sum value
+
+Enable Conditions
+< 35 °C (95 °F)
+≥ 10.9 V
+≥ 610 s
+≥ 70 °C (158 °F)
+≥ Value of Map 1
+
+Number of experiences under conditions below
+• Continuous time when vehicle speed is less than 4 km/h (2.5 MPH)
+• Continuous time when vehicle speed is 40 km/h (24.9 MPH) or more
+and
+Establishing time of 1, 2
+1. Intake air amount
+2. Vehicle speed
+
+≥ 3 time(s)
+≥ Value from Map 2
+≥ 15 s
+≥ 15 s
+≥ 15 g/s (0.53 oz/s)
+≥ 4 km/h (2.5 MPH)
+
+Map 1
+Engine coolant temperature
+°C (°F)
+Intake air amount sum value
+g (oz)
+
+–20
+(–4)
+76000
+(2680.52)
+
+–10
+(14)
+10192
+(359.47)
+
+0
+(32)
+9028
+(318.42)
+
+10
+(50)
+7864
+(277.36)
+
+–20
+(–4)
+
+–10
+(14)
+
+5
+(41)
+
+20
+(68)
+
+250
+
+40
+
+32
+
+24
+
+20
+(68)
+6700
+(236.31)
+
+Map 2
+Engine coolant temperature
+°C (°F)
+Continuous time (s) when vehicle speed
+is less than 4 km/h (2.5 MPH)
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis when the vehicle speed condition is met after warming up from a cold condition.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Output voltage difference between Max. and Min.
+
+Threshold Value
+< 0.02 V(Equivalent to approximately
+0.5°C (0.9°F) near 25°C)
+
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Output voltage difference between Max. and Min.
+
+Threshold Value
+≥ 0.02 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Q: DTC P0112 INTAKE AIR TEMPERATURE SENSOR 1 CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the intake air temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+(A)
+(4)
+
+EN-01767
+
+(A)
+
+Air
+
+(1)
+(2)
+
+Air flow sensor
+Intake air temperature sensor
+
+(3)
+
+Resistance value (Ω)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-38
+
+(4)
+
+Intake air temperature °C (°F)
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 0.395 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 0.395 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+R: DTC P0113 INTAKE AIR TEMPERATURE SENSOR 1 CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the intake air temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+(A)
+(4)
+
+EN-01767
+
+(A)
+
+Air
+
+(1)
+(2)
+
+Air flow sensor
+Intake air temperature sensor
+
+(3)
+
+Resistance value (Ω)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-40
+
+(4)
+
+Intake air temperature °C (°F)
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.712 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.712 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+S: DTC P0117 ENGINE COOLANT TEMPERATURE CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the engine coolant temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+
+(B)
+
+(2)
+EN-02917
+
+(A)
+
+Resistance value (kΩ)
+
+(B)
+
+Temperature °C (°F)
+
+(1)
+
+Connector
+
+(2)
+
+Thermistor element
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 0.464 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 0.464 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+T: DTC P0118 ENGINE COOLANT TEMPERATURE CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the engine coolant temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+
+(B)
+
+(2)
+EN-02917
+
+(A)
+
+Resistance value (kΩ)
+
+(B)
+
+Temperature °C (°F)
+
+(1)
+
+Connector
+
+(2)
+
+Thermistor element
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.702 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.702 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+U: DTC P0122 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT
+LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of throttle position sensor 1.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-46
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+≤ 0.23 V
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+> 0.23 V
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DOTC)-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+V: DTC P0123 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT
+HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of throttle position sensor 1.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-48
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+≥ 4.858 V
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+< 4.858 V
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DOTC)-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+W: DTC P0125 INSUFFICIENT COOLANT TEMPERATURE FOR CLOSED LOOP
+FUEL CONTROL
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of engine coolant temperature output property.
+Judge as NG when the engine coolant temperature does not rise in driving conditions where it should.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+
+(B)
+
+(2)
+EN-02917
+
+(A)
+
+Resistance value (kΩ)
+
+(B)
+
+Temperature °C (°F)
+
+(1)
+
+Connector
+
+(2)
+
+Thermistor element
+
+3. ENABLE CONDITION
+Secondary Parameters
+Engine speed
+Battery voltage
+
+Enable Conditions
+≥ Value from Map
+≥ 10.9 V
+
+Map
+Engine coolant temperature
+°C (°F)
+Engine speed
+rpm
+
+–40
+(–40)
+
+–30
+(–22)
+
+–20
+(–4)
+
+–10
+(14)
+
+0
+(32)
+
+10
+(50)
+
+20
+(68)
+
+30
+(86)
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+Engine coolant temperature
+°C (°F)
+Engine speed
+rpm
+
+40
+(104)
+
+50
+(122)
+
+60
+(140)
+
+70
+(158)
+
+80
+(176)
+
+90
+(194)
+
+100
+(212)
+
+110
+(230)
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis only once after engine start.
+
+GD(H4DOTC)-50
+

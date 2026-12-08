@@ -1,0 +1,548 @@
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inhibitor Switch
+AUTOMATIC TRANSMISSION
+
+13.Inhibitor Switch
+A: INSPECTION
+When the driving condition or starter motor operation is improper, first check the shift linkage for improper operation. If the shift linkage is functioning
+properly, check the inhibitor switch.
+1) Disconnect the inhibitor switch connector.
+2) Check continuity in inhibitor switch circuits with
+the select lever moved to each position.
+
+3) Check that there is continuity at equal points
+when the select lever is moved 1.5° in both directions from the “N” range.
+If there is continuity in only one direction or in other
+points, adjust the inhibitor switch. <Ref. to 4AT-52,
+ADJUSTMENT, Inhibitor Switch.>
+
+(C)
+(A)
+(B)
+(A)
+
+NOTE:
+• Also check that there is no continuity in the ignition circuit when the select lever is in the “R” and
+“D” ranges.
+• If the inhibitor switch does not operate, check for
+poor contact of the connector on transmission side.
+
+Signal sent to TCM
+
+Ignition circuit
+Back-up light circuit
+
+Range
+P
+R
+N
+D
+P/N
+R
+
+Pin No.
+4—3
+4—2
+4—1
+4—8
+12 — 11
+10 — 9
+
+AT-04578
+
+(A) Continuity does not exist.
+(B) Continuity exists.
+(C) 1.5°
+
+4) Repeat the above inspection in other gear ranges. If NG, adjust the select cable. <Ref. to CS-27,
+ADJUSTMENT, Select Cable.>
+
+B: ADJUSTMENT
+1) Set the select lever to “N” range.
+2) Loosen the two bolts holding the inhibitor switch.
+3) Insert the ST as vertical as possible into the
+holes of the shifter arm and switch body.
+ST 499267300
+STOPPER PIN
+
+(A)
+
+(4 ) (3 ) (2 ) (1 )
+(8 ) (7 ) (6 ) (5 )
+(12) (11) (10) (9 )
+
+AT-00030
+
+(A) Inhibitor switch connector
+
+ST
+AT-04866
+
+4) Tighten the two bolts holding the inhibitor switch.
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+5) Repeat the inspection of the inhibitor switch. If
+the inhibitor switch is determined to be “faulty”, replace it.
+
+4AT-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inhibitor Switch
+AUTOMATIC TRANSMISSION
+
+C: REMOVAL
+1) Set the vehicle on a lift.
+2) Set the select lever to “N” range.
+3) Disconnect the ground cable from battery.
+4) Lift up the vehicle.
+5) Remove the center exhaust pipe. (non-turbo
+model) <Ref. to EX(H4DO)-12, REMOVAL, Center
+Exhaust Pipe.>
+6) Remove the center exhaust pipe (rear). (turbo
+model) <Ref. to EX(H4DOTC)-7, REMOVAL, Center Exhaust Pipe.>
+7) Remove the snap pin and washer from the
+shifter arm.
+
+9) Disconnect the inhibitor switch connector from
+the inhibitor switch.
+
+(A)
+
+AT-05074
+
+(A) Inhibitor switch connector
+
+10) Using the ST, remove the spring pin and remove the shifter arm.
+ST 398791600
+REMOVER
+
+(D)
+(B)
+
+(C)
+
+(A)
+
+(B)
+AT-04867
+
+(A)
+(B)
+(C)
+(D)
+
+(A)
+
+Shifter arm
+Snap pin
+Select cable
+Washer
+
+AT-05075
+
+(A) Spring pin
+(B) Shifter arm
+
+8) Remove the plate assembly from the transmission case.
+
+11) Remove the two inhibitor switch securing bolts.
+
+(A)
+(B)
+
+(A)
+CS-00955
+AT-05076
+
+(A) Select cable
+(B) Plate ASSY
+
+(A) Inhibitor switch
+
+4AT-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inhibitor Switch
+AUTOMATIC TRANSMISSION
+
+12) Remove the inhibitor switch from the transmission case.
+
+4) Using the ST, tighten the two bolts holding the
+inhibitor switch.
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+ST 499267300
+STOPPER PIN
+
+(A)
+
+(B)
+(A)
+AT-05077
+ST
+
+(A) Inhibitor switch
+
+D: INSTALLATION
+
+AT-05078
+
+1) Install the inhibitor switch to the transmission
+case.
+
+(A) Inhibitor switch
+(B) Shifter arm
+
+5) Connect the inhibitor switch connector to the inhibitor switch.
+(A)
+
+(A)
+AT-05077
+
+(A) Inhibitor switch
+AT-05074
+
+2) Install the shifter arm and fix with the spring pin.
+NOTE:
+Use new spring pin.
+ST 398791600
+REMOVER
+
+(A) Inhibitor switch connector
+
+6) Install the select cable to the shifter arm.
+7) Install the plate assembly to the transmission
+case.
+Tightening torque:
+T: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+(B)
+
+T
+(A)
+
+(A)
+
+AT-05075
+
+(A) Spring pin
+(B) Shifter arm
+
+(B)
+CS-00956
+
+3) Move the shifter arm to the neutral position.
+(A) Select cable
+(B) Plate ASSY
+
+4AT-54
+
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inhibitor Switch
+AUTOMATIC TRANSMISSION
+
+8) Install the washer and snap pin to the shifter
+arm.
+
+(D)
+(B)
+
+(C)
+
+(A)
+AT-04867
+
+(A)
+(B)
+(C)
+(D)
+
+Shifter arm
+Snap pin
+Select cable
+Washer
+
+9) Install the center exhaust pipe. (non-turbo model) <Ref. to EX(H4DO)-12, INSTALLATION, Center
+Exhaust Pipe.>
+10) Install the center exhaust pipe. (turbo model)
+<Ref. to EX(H4DOTC)-8, INSTALLATION, Center
+Exhaust Pipe.>
+11) Lower the vehicle.
+12) Connect the battery ground terminal.
+13) Check the inhibitor switch. <Ref. to 4AT-52, INSPECTION, Inhibitor Switch.>
+
+4AT-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Vehicle Speed Sensor
+AUTOMATIC TRANSMISSION
+
+14.Front Vehicle Speed Sensor
+A: REMOVAL
+1) Set the vehicle on a lift.
+2) Disconnect the ground cable from battery.
+3) Remove the air intake boot assembly. (non-turbo model) <Ref. to IN(H4DO)-13, REMOVAL, Air
+Intake Boot.>
+4) Remove the intercooler. (turbo model) <Ref. to
+IN(H4DOTC)-13, REMOVAL, Intercooler.>
+5) Disconnect the transmission harness connector.
+
+12) Remove the center exhaust pipe. (non-turbo
+model) <Ref. to EX(H4DO)-12, REMOVAL, Center
+Exhaust Pipe.>
+13) Remove the center exhaust pipe. (turbo model)
+<Ref. to EX(H4DOTC)-7, REMOVAL, Center Exhaust Pipe.>
+14) Remove the heat shield cover.
+
+(A)
+
+AT-04522
+
+15) Remove the propeller shaft. <Ref. to DS-10,
+REMOVAL, Propeller Shaft.>
+16) Place the transmission jack under the transmission.
+
+AT-04655
+
+(A) Transmission harness connectors
+
+6) Remove the pitching stopper. <Ref. to 4AT-48,
+REMOVAL, Transmission Mounting System.>
+7) Remove the transmission harness connector
+from stay.
+8) Lift up the vehicle.
+9) Clean the transmission exterior.
+10) Remove the drain plug (ATF) to drain ATF.
+
+NOTE:
+Make sure that the support plate of transmission
+jack does not touch the cross.
+17) Remove the transmission rear crossmember
+bolt.
+
+CAUTION:
+Directly after the vehicle has been running or
+the engine has been long idle running, the ATF
+is hot. Be careful not to burn yourself.
+11) Tighten the drain plug (ATF).
+AT-00043
+
+NOTE:
+Use a new gasket.
+
+18) Lower the transmission jack.
+NOTE:
+Do not separate the transmission jack and transmission.
+19) Remove the ATF cooler inlet pipe and outlet
+pipe.
+
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+(A)
+
+CAUTION:
+When removing the ATF cooler outlet pipe, be
+careful not to lose the ball and spring used together with the retaining screw.
+
+(B)
+
+AT-04829
+
+(A) Oil pan
+(B) Drain plug (ATF)
+
+4AT-56
+
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Vehicle Speed Sensor
+AUTOMATIC TRANSMISSION
+
+20) Remove the front vehicle speed sensor and
+torque converter turbine speed sensor.
+
+2) Connect the control valve connector and transmission ground.
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+(A)
+(B)
+
+(A)
+
+(B)
+
+AT-06144
+
+(A) Front vehicle speed sensor
+(B) Torque converter turbine speed sensor
+
+AT-04832
+
+(A) Transmission ground
+(B) Control valve connector
+
+21) Remove the oil pan.
+CAUTION:
+Be careful not to allow foreign matter such as
+dust or dirt to enter the oil pan.
+22) Disconnect the control valve connector and
+transmission ground terminal.
+(A)
+
+3) Apply proper amount of liquid gasket to the entire oil pan mating surface.
+Liquid gasket:
+THREE BOND 1217B (Part No. K0877YA020)
+or equivalent
+
+(B)
+
+AT-04832
+AT-02742
+
+(A) Transmission ground
+(B) Control valve connector
+
+23) Remove the transmission harness assembly.
+
+B: INSTALLATION
+1) Pass the transmission harness assembly
+through the hole of the transmission case.
+
+4) Fill the 3 locations of the transmission case excluding the bolt holes with an ample amount of liquid gasket.
+Liquid gasket:
+THREE BOND 1217B (Part No. K0877YA020)
+or equivalent
+
+NOTE:
+Use new O-rings.
+
+AT-05070
+
+5) Install the oil pan by equally tightening the bolts.
+AT-00048
+
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+4AT-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Vehicle Speed Sensor
+AUTOMATIC TRANSMISSION
+
+6) Install the front vehicle speed sensor and torque
+converter turbine speed sensor.
+NOTE:
+Use new O-rings.
+
+21) Inspect the level of ATF. <Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+22) Perform the diagnosis again. <Ref. to 4AT(diag)-20, PROCEDURE, Learning Control.>
+
+Tightening torque:
+7 N·m (0.7 kgf-m, 5.2 ft-lb)
+7) Install the ATF cooler inlet and outlet pipes.
+NOTE:
+Use a new copper washer.
+Tightening torque:
+T1: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+T2: 40 N·m (4.1 kgf-m, 29.5 ft-lb)
+T3: 45 N·m (4.6 kgf-m, 33.2 ft-lb)
+
+T2
+
+T3
+T1
+
+AT-04676
+
+8) Install the transmission rear crossmember bolt.
+Tightening torque:
+70 N·m (7.1 kgf-m, 51.6 ft-lb)
+9) Install the propeller shaft. <Ref. to DS-11, INSTALLATION, Propeller Shaft.>
+10) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+11) Install the center exhaust pipe. (non-turbo model) <Ref. to EX(H4DO)-12, INSTALLATION, Center
+Exhaust Pipe.>
+12) Install the center exhaust pipe. (turbo model)
+<Ref. to EX(H4DOTC)-8, INSTALLATION, Center
+Exhaust Pipe.>
+13) Lower the vehicle.
+14) Install the transmission harness connector to
+the stay.
+15) Install the pitching stopper. <Ref. to 4AT-48,
+INSTALLATION, Transmission Mounting System.>
+16) Install the air intake boot assembly. (non-turbo
+model) <Ref. to IN(H4DO)-13, INSTALLATION, Air
+Intake Boot.>
+17) Install the intercooler. (turbo model) <Ref. to
+IN(H4DOTC)-14, INSTALLATION, Intercooler.>
+18) Connect the battery ground terminal.
+19) Fill with the same amount of ATF as drained.
+<Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+20) Bleed the air of control valve. <Ref. to 4AT-65,
+PROCEDURE, Air Bleeding of Control Valve.>
+
+4AT-58
+

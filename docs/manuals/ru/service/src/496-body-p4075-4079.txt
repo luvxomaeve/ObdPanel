@@ -1,0 +1,894 @@
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+LAN SYSTEM (DIAGNOSTICS)
+
+8. Clear Memory Mode
+A: OPERATION
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select {Integ. unit mode}.
+3) Press the [OK] key after the information of body
+integrated unit type is displayed.
+4) On «Integ. unit mode failure diag» display, select
+{Clear Memory} and press the [OK] key.
+Display
+Clear Memory ?
+
+Contents to be displayed
+Clear function of DTC and
+freeze frame data
+
+5) When “Done” is shown on the display screen,
+turn the ignition switch to OFF.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+LAN(diag)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Current Data
+LAN SYSTEM (DIAGNOSTICS)
+
+9. Read Current Data
+A: OPERATION
+1) On the «Main Menu» display screen, select {Each System Check}.
+2) On the «System Selection Menu» display screen, select the {Integ. unit mode}.
+3) On the «Integ. unit mode failure diag» display screen, select the {Current Data Display & Save}.
+4) Using the scroll key, scroll the display screen up or down until the desired data is shown.
+
+B: LIST
+Items to be displayed
+BATT voltage (control)
+BATT voltage (BACKUP)
+IG power supply voltage
+ACC voltage
+Illumination VR Voltage
+
+Unit of measure
+9 — 16 V
+9 — 16 V
+9 — 16 V
+9 — 16 V
+0—5V
+
+Remarks
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+
+Illumi. output d-ratio
+
+0 — 100%
+
+Body integrated unit output value
+
+Ambient Temperature
+Fuel level voltage
+Fuel level resistance
+
+–40 — 87.5°C
+0 — 10 V
+0 — 102.3 Ω
+
+CAN data input value
+Body integrated unit input value
+Body integrated unit input value
+
+key-lock solenoid V
+
+6 — 15 V
+
+Body integrated unit output value
+
+number of regist.
+
+0—4
+
+Number of keyless key registered
+
+Front Wheel Speed
+
+km/h
+
+CAN data input value
+
+VDC/ABS latest f-code
+
+DTC display
+(Temporarily)
+
+CAN data input value
+
+Blower fan steps
+
+0 — 2 levels
+
+CAN data input value
+
+Fuel level resistance 2
+
+0 — 102.3 Ω
+
+CAN data output value
+
+cc/s
+
+CAN data input value
+
+Coolant Temp.
+Vehicle longitudinal G
+
+–40 — 130°C
+m/s2
+
+CAN data input value
+CAN data input value
+
+SPORT Shift Stages
+
+0 — 7 levels
+
+CAN data input value
+
+Shift Position
+
+0 — 7 levels
+
+CAN data input value
+
+0—4
+0 — 16
+0 — 64
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+
+CAN data input value
+CAN data input value
+CAN data input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+
+Fuel consumption
+
+VDC/ABS condition
+Destination Code
+Touch SW
+key-lock warning SW
+Stop Light Switch
+Front fog lamp SW input
+Driver’s door SW input
+P-door SW input
+Rear right door SW input
+Rear left door SW input
+
+LAN(diag)-20
+
+Note
+Always
+Always
+Ignition switch ON
+Ignition switch ACC
+Input value from illumination volume
+Small light ON
+Illumination volume is other than bright.
+Ignition switch ON
+Ignition switch ON
+Ignition switch ON
+Key warning switch ON, other than parking range
+Ignition ON
+Number of transmitter registered is displayed
+Reception from VDC module
+It is normal when DTC is not been input
+even if this code is displayed.
+Received from VDC (displayed by hexadecimal number system)
+0: OFF, 1: 1 level, 2: 2 levels or more
+Reception from air conditioner ECM
+Reception from body integrated unit
+Reception from ECM and transmission
+to center monitor
+Reception from ECM
+Reception from VDC module
+(0: Light OFF; 1 — 5: Gear display; 6:
+Fail; 7: ATF temperature High/Low)
+Reception from TCM
+0: 1, 1: 2, 2: 3, 3: 4, 4: D, 5: N, 6: R, 7: P
+shift position (8 indicates no input)
+8 is displayed in manual mode
+Reception from TCM
+Reception from VDC module
+Reception from combination meter
+Reception from navigation module
+ON when ignition key inserted
+ON when brake pedal is depressed
+When front fog light switch is ON
+ON when driver’s door is open
+ON when passenger’s door is open
+ON when rear right door is open
+ON when rear left door is open
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Current Data
+LAN SYSTEM (DIAGNOSTICS)
+Items to be displayed
+R Gate SW input
+Manual lock SW input
+Manual unlock SW input
+Bright SW input
+
+Unit of measure
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+
+Remarks
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+
+P SW
+
+ON/OFF
+
+Body integrated unit input value
+
+MT Reverse Switch
+R wiper ON SW input
+R wiper INT SW input
+R washer SW input
+wiper deicer SW input
+Rear Defogger SW
+Driver’s Seat SW input
+
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit input value
+
+P seatbelt SW input
+
+ON/OFF
+
+Body integrated unit input value
+
+Fr wiper input
+Parking Brake Switch Input
+
+ON/OFF
+ON/OFF
+
+R gate lock status SW input
+
+ON/OFF
+
+R Gate Release SW input
+
+ON/OFF
+
+Body integrated unit input value
+Body integrated unit input value
+Body integrated unit inner memory
+value
+Body integrated unit input value
+
+Rr Defogger output
+
+ON/OFF
+
+Body integrated unit output value
+
+lock actuat. LOCK output
+
+ON/OFF
+
+Body integrated unit output value
+
+All seat UNLOCK output
+D-seat UNLOCK output
+
+ON/OFF
+ON/OFF
+
+Body integrated unit output value
+Body integrated unit output value
+
+R gate/trunk UNLK output
+
+ON/OFF
+
+Body integrated unit output value
+
+R wiper output
+
+ON/OFF
+
+Body integrated unit output value
+
+Shift Lock Solenoid
+
+ON/OFF
+
+Body integrated unit output value
+
+Key locking output
+
+ON/OFF
+
+Body integrated unit output value
+
+wiper deicer output
+
+ON/OFF
+
+Body integrated unit output value
+
+Hazard Output
+
+ON/OFF
+
+Body integrated unit output value
+
+Keyless Buzzer Output
+Horn Output
+
+ON/OFF
+ON/OFF
+
+Body integrated unit output value
+Body integrated unit output value
+
+D-belt warning light O/P
+
+ON/OFF
+
+CAN data output value
+
+P-belt warning light O/P
+
+ON/OFF
+
+Body integrated unit output value
+
+Illumination lamp O/P
+Room lamp output
+
+ON/OFF
+ON/OFF
+
+Body integrated unit output value
+Body integrated unit output value
+
+key illumi. lamp o/p
+
+ON/OFF
+
+Body integrated unit output value
+
+ON/OFF
+Regist./Normal
+Deletion/Normal
+
+Body integrated unit output value
+Body integrated unit input value
+Body integrated unit input value
+
+ON/OFF
+
+CAN data input value
+
+Immobilizer lamp output
+Keyless operation 1
+Keyless operation 2
+CC Main Lamp
+
+LAN(diag)-21
+
+Note
+ON when rear gate/trunk open
+Manual lock switch ON
+Manual unlock switch ON
+ON when bright switch is ON
+ON when shift range is in parking
+Shift lever P switch signal
+Shift lever is at reverse position
+Rear wiper switch ON
+Rear wiper switch (INT ON)
+Rear washer switch ON
+Rear defogger switch ON
+Driver’s seat buckle switch ON
+Passenger’s seat occupied and buckle
+switch ON
+ON when front wiper is operating
+ON when parking brake locked
+Displays door lock/unlock state, ON
+when locked
+When rear gate opener button is ON
+ON when rear defogger relay is operating
+ON when LOCK signal is output
+ON when unlock signal is output
+ON when unlock signal is output
+ON when rear gate/trunk unlock signal is
+output
+ON when rear wiper motor is operating
+ON when shift lock solenoid is operating
+(only AT)
+With ignition switch ON and in other than
+the shift P range, with key in switch ON
+ON when wiper deicer relay is operating
+ON when answer-back signal is received
+or when emergency light (answer-back)
+is operating
+ON when lock/unlock signal is received
+ON when security warning is operating
+ON when ignition switch is turned to ON,
+and buckle switch is turned off
+ON when ignition switch is turned to ON,
+occupant is seated, and buckle switch is
+turned off
+ON when illumination is illuminated
+When one of the doors is open
+ON when key illumination light is illuminated
+ON when immobilizer pilot light blinks
+When keyless is registered
+When keyless registration is deleted
+Cruise control switch ON
+Reception from ECM and transmission
+to combination meter
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Current Data
+LAN SYSTEM (DIAGNOSTICS)
+Items to be displayed
+
+Unit of measure
+
+Remarks
+
+CC Set Lamp
+
+ON/OFF
+
+CAN data input value
+
+SPORT Lamp
+
+ON/OFF
+
+CAN data input value
+
+SPORT Blink
+
+Blink/OFF
+
+CAN data input value
+
+ATF Temperature Lamp
+
+ON/OFF
+
+CAN data input value
+
+ATF Blink
+
+Blink/OFF
+
+CAN data input value
+
+ECO Lamp (AT)
+ECO Lamp (MT)
+
+ON/OFF
+ON/OFF
+
+CAN data input value
+CAN data input value
+
+Tire diameter abnormal 1
+
+ON/OFF
+
+CAN data input value
+
+Tire diameter abnormal 2
+
+Blink/OFF
+
+CAN data input value
+
+Shift Up Indication
+
+UP/OFF
+
+CAN data input value
+
+Shift Down Indication
+
+DOWN/OFF
+
+CAN data input value
+
+SPORT Shift (buzzer 1)
+
+ON/OFF
+
+CAN data input value
+
+SPORT Shift (buzzer 2)
+
+ON/OFF
+
+CAN data input value
+
+ABS/VDC Judging
+
+ABS/VDC
+
+CAN data input value
+
+Small Light SW
+Headlamp
+High Beam
+km/mile display
+
+ON/OFF
+ON/OFF
+ON/OFF
+mile/km
+
+CAN data output value
+CAN data output value
+CAN data output value
+CAN data input value
+
+large Tire/Others
+
+CAN data output value
+
+Large tire when the standard tire is 18 in
+Reception from combination meter
+
+CAN data input value
+
+Display engine equipped
+
+CAN data input value
+
+Display engine equipped
+
+Large diameter tire
+Number of cylinders
+Cam shaft specification
+
+4 Cylinder/6 Cylinder
+SOHC/DOHC
+
+LAN(diag)-22
+
+Note
+ON when cruise control vehicle speed is
+set
+Reception from ECM and transmission
+to combination meter
+SPORT mode switch ON
+Reception from TCM and transmission to
+combination meter
+(only AT)
+Blinks when there is an AT failure
+Reception from TCM and transmission to
+combination meter
+(only AT)
+When ATF temperature rise
+(only AT)
+Blinks when there is an AT failure
+Reception from TCM and transmission to
+combination meter
+(only AT)
+Not applicable
+Not applicable
+Lit when FWD fuse is connected (4AT
+only)
+Blinks when the difference in rotation
+between front and rear wheels is 4% or
+more
+Reception from TCM and transmission to
+combination meter
+(only AT)
+ON when shift lever up-operation is possible
+(only AT)
+ON when shift lever down-operation is
+possible
+(only AT)
+ON while the shift change prohibited
+warning buzzer is operating
+Reception from TCM and transmission to
+combination meter
+(only AT)
+ON when the ATF high temperature
+warning buzzer is operating
+Reception from TCM and transmission to
+combination meter
+(only AT)
+Transmission from vehicle dynamic control (VDC) to high speed control module
+ON when small light is illuminated
+When headlight LO is ON
+When headlight HI is ON
+Unit of distance received from meter
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Current Data
+LAN SYSTEM (DIAGNOSTICS)
+Items to be displayed
+
+CAN data input value
+
+Display engine equipped
+
+E/G displacement (2.5L)
+E/G displacement (3.0L)
+AT Vehicle ID Signal
+
+Unit of measure
+TURBO/Without
+turbo
+2.5 L/ OFF
+3.0 L/ OFF
+ON/OFF
+
+CAN data input value
+CAN data input value
+CAN data input value
+
+Blower fan information
+
+ON/OFF
+
+CAN data input value
+
+Display engine equipped
+Display engine equipped
+Display transmission equipped
+ON when blower fan is operating (always
+OFF for auto A/C equipped models)
+
+Smart System/
+Other than Smart
+System
+
+CAN data output value
+
+Smart when integrated unit judges as a
+model with Smart
+
+CAN data output value
+
+Display diesel/other than diesel
+
+CAN data output value
+
+Display engine equipped
+
+CAN data output value
+
+Display transmission equipped
+
+CAN data output value
+
+Display CVT judging
+
+Turbo
+
+Smart judging flag
+Diesel judging flag
+Turbo judging flag
+AT type judging flag
+CVT judging flag
+
+Diesel/Other than
+Diesel
+Without turbo/
+TURBO
+4AT/5AT
+CVT/Other than
+CVT
+
+Remarks
+
+Center display failure
+
+OK/NG
+
+CAN data input value
+
+NAVI Failure
+
+OK/NG
+
+CAN data input value
+
+IE Bus failure
+
+Can not use
+
+CAN data input value
+
+Auto A/C failure
+
+OK/NG
+
+CAN data input value
+
+EBD Warning Light
+
+ON/OFF
+
+CAN data input value
+
+ABS Warning Light
+
+ON/OFF
+
+CAN data input value
+
+VDC OFF flag
+
+ON/OFF
+
+CAN data input value
+
+VDC/ABS OK B
+
+OK/NG
+
+CAN data input value
+
+Lighting I Switch Input
+
+ON/OFF
+
+Body integrated unit input value
+
+Lighting II Switch Input
+
+ON/OFF
+
+Body integrated unit input value
+
+Dimmer Hi Switch Input
+
+ON/OFF
+
+Body integrated unit input value
+
+Dimmer Pass Switch Input
+
+ON/OFF
+
+Body integrated unit input value
+
+Lighting I Lamp Output
+Lighting II Lamp Output
+Lighting Hi Lamp Output
+Front Fog Lamp Output
+
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+
+Body integrated unit output value
+Body integrated unit output value
+Body integrated unit output value
+Body integrated unit output value
+
+DRL Cancel Output
+
+ON/OFF
+
+Body integrated unit output value
+
+LAN(diag)-23
+
+Note
+
+NG when there is a center display failure
+Reception from center display (NAVI
+monitor)
+NG when there is a navigation system
+failure
+Reception from Center Display
+Reception from Center Display
+NG when there is a failure in auto air
+conditioning system
+Reception from auto A/C module
+OK when EBD warning light is illuminated
+Reception from VDC/ABS and transmission to combination meter
+OK when ABS warning light is illuminated
+Reception from VDC/ABS and transmission to combination meter
+Vehicle dynamics control OFF SW is ON
+Reception from VDC/ABS and transmission to combination meter
+NG when there is an error in VDC/ABS
+system
+Reception from VDC/ABS
+ON when lighting switch illumination is
+ON
+ON when lighting switch headlight is ON
+ON when dimmer switch is Hi beam
+position
+ON when dimmer switch is passing position
+ON when small light is illuminated
+ON when headlight is illuminated
+ON when Hi beam is illuminated
+ON when front fog light is ON.
+ON when lighting switch is “Headlight
+ON” and dimmer switch is “Hi beam” or
+“Passing” position
+

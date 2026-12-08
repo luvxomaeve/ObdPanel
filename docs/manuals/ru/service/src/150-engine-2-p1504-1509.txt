@@ -1,0 +1,454 @@
+12FO_US.book
+
+74 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filler Pipe
+FUEL INJECTION (FUEL SYSTEMS)
+
+25.Fuel Filler Pipe
+
+10) Remove the bolts and nuts which secure fuel
+filler pipe assembly onto the vehicle body.
+
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+2) Drain fuel. <Ref. to FU(H4DOTC)-65, DRAINING FUEL (WITH SUBARU SELECT MONITOR),
+PROCEDURE, Fuel.>
+3) Disconnect the ground cable from battery.
+
+FU-03952
+
+IN-00203
+
+11) Disconnect the fuel filler hose (A) and evaporation hose (B) from the fuel filler pipe assembly.
+
+4) Open the fuel filler lid, and remove the filler cap.
+5) Remove the screws which secure the fuel filler
+ring, and then remove the fuel filler ring.
+
+(B)
+
+(A)
+FU-03835
+
+6) Remove the rear wheel RH.
+7) Lift up the vehicle.
+8) Remove the rear mud guard RH. <Ref. to EI-28,
+REAR MUD GUARD, REMOVAL, Mud Guard.>
+9) Remove the rear sub frame. <Ref. to RS-17, REMOVAL, Rear Sub Frame.>
+
+(B)
+
+FU-05721
+
+12) Remove the fuel filler pipe assembly from the
+underside of the vehicle.
+
+FU(H4DOTC)-74
+
+12FO_US.book
+
+75 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filler Pipe
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+1) Open the fuel filler lid.
+2) Attach the fuel filler pipe gasket to the fuel filler
+pipe assembly, and insert the fuel filler pipe assembly from inside of the rear fender.
+3) Install the fuel filler ring to the fuel filler pipe assembly.
+
+4) Securely insert the fuel filler hose (A) and evaporation hose (B) until the hose end contacts the
+spool, then attach the clamp or clip as shown in the
+figure.
+Tightening torque:
+2.5 N·m (0.3 kgf-m, 1.8 ft-lb)
+(B)
+
+NOTE:
+If the edges of rubber gasket are folded toward inside, straighten it with a flat tip screwdriver.
+
+(B)
+(C)
+(A)
+(D)
+(A)
+
+FU-04514
+
+(A)
+(B)
+(C)
+(D)
+
+Fuel filler pipe gasket
+Fuel saucer
+Fuel filler ring
+Rubber gasket
+
+(B)
+
+Tightening torque:
+4.4 N·m (0.4 kgf-m, 3.2 ft-lb)
+
+FU-05721
+
+(1)
+
+(3)
+
+(2)
+
+(4)
+
+L/2
+L
+
+FU-05646
+FU-03835
+
+(1)
+(2)
+(3)
+(4)
+
+FU(H4DOTC)-75
+
+Hose
+Clamp or clip
+Spool
+Pipe
+
+12FO_US.book
+
+76 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filler Pipe
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Install the fuel filler pipe assembly to vehicle
+body.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+C: DISASSEMBLY
+1) Remove the shut valve from the fuel filler pipe.
+<Ref. to EC(H4DOTC)-22, REMOVAL, Shut
+Valve.>
+2) Remove the evaporation pipe from the fuel filler
+pipe.
+
+FU-03952
+
+6) Install the rear sub frame. <Ref. to RS-18, INSTALLATION, Rear Sub Frame.>
+7) Install the rear mud guard RH. <Ref. to EI-28, INSTALLATION, Mud Guard.>
+8) Lower the vehicle.
+9) Install the rear wheel RH.
+
+D: ASSEMBLY
+
+Tightening torque:
+100 N·m (10.2 kgf-m, 73.8 ft-lb)
+10) Connect the battery ground terminal.
+
+E: INSPECTION
+
+FU-03954
+
+Assemble in the reverse order of disassembly.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+1) Check that the fuel filler pipe and evaporation
+pipe have no deformation, cracks or other damages.
+2) Check that the hose has no cracks, damage or
+loose part.
+
+IN-00203
+
+11) Inspect the wheel alignment and adjust if necessary.
+12) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+FU(H4DOTC)-76
+
+12FO_US.book
+
+77 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pump
+FUEL INJECTION (FUEL SYSTEMS)
+
+26.Fuel Pump
+
+6) Disconnect the connector from fuel pump.
+
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+• Be careful not to spill fuel.
+• If the fuel gauge indicates that two thirds or
+more of the fuel is remaining, be sure to drain
+fuel before starting work to avoid the fuel to
+spill.
+NOTE:
+Fuel pump assembly consists of fuel pump, fuel filter and fuel level sensor.
+1) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+2) Drain fuel. <Ref. to FU(H4DOTC)-65, DRAINING FUEL (WITH SUBARU SELECT MONITOR),
+PROCEDURE, Fuel.>
+3) Disconnect the ground cable from battery.
+
+FU-03363
+
+7) Disconnect the quick connectors of fuel delivery
+tube (A), fuel return tube (B), and jet pump tube (C).
+<Ref. to FU(H4DOTC)-88, REMOVAL, Fuel Delivery, Return and Evaporation Lines.>
+
+(B)
+(C)
+
+(A)
+
+FU-04246
+
+8) Remove the nuts which hold the fuel pump upper plate to the fuel tank.
+
+IN-00203
+
+4) Remove the rear seat cushion. <Ref. to SE-16,
+REMOVAL, Rear Seat.>
+5) Remove the service hole cover.
+(1) Remove the screws (A).
+(2) Push the grommet (B) down and remove
+service hole cover.
+
+FU-04534
+
+9) Remove the fuel pump assembly from the fuel
+tank.
+
+(A )
+
+(A )
+(B)
+
+FU-06557
+
+FU(H4DOTC)-77
+
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pump
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+Install in the reverse order of removal while being
+careful of the following.
+• Make sure the sealing portion is free from fuel or
+foreign matter before installation.
+• Align protrusion (A) of the gasket to the position
+shown in the figure.
+• Insert the protrusion (B) of gasket to the fuel
+pump upper plate. (3 places)
+• Align the protrusion (C) of fuel pump assembly
+with the cutout on the fuel pump upper plate.
+• Tighten the nuts to the specified torque in the order as shown in the figure.
+NOTE:
+Use a new gasket.
+Tightening torque:
+4.4 N·m (0.4 kgf-m, 3.2 ft-lb)
+2
+
+(C)
+
+3
+
+7
+(B)
+
+(B)
+5
+
+(a)
+
+6
+
+4
+
+8
+(B)
+
+1
+
+(A)
+
+FU-04532
+
+(a) Front side of vehicle
+
+C: INSPECTION
+1) Check that the fuel pump has no deformation,
+cracks or other damages.
+2) Connect battery positive terminal to terminal No.
+5 and battery ground terminal to terminal No. 6, and
+inspect the fuel pump operation.
+WARNING:
+• Wipe off fuel completely.
+• Keep the battery as far apart from fuel pump
+as possible.
+• Do not run the fuel pump for a long time under non-load condition.
+2 1
+4 3
+6 5
+
+FU-04110
+
+FU(H4DOTC)-78
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+27.Fuel Level Sensor
+
+NOTE:
+When inspecting the fuel level sensor, perform the
+work with it installed to the fuel pump.
+
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+
+(1)
+
+CAUTION:
+• Be careful not to spill fuel.
+• If the fuel gauge indicates that two thirds or
+more of the fuel is remaining, be sure to drain
+fuel before starting work to avoid the fuel to
+spill.
+NOTE:
+The fuel level sensor is built in fuel pump assembly.
+1) Remove the fuel pump assembly. <Ref. to
+FU(H4DOTC)-77, REMOVAL, Fuel Pump.>
+2) Disconnect the connector (A) from the sub tank
+bracket assembly.
+3) Remove the fuel temperature sensor (B) from
+sub tank.
+
+(A)
+
+(A)
+(2)
+(B)
+
+(3)
+FU-04302
+
+(1) FULL
+(2) EMPTY
+(3) Fuel tank seating surface
+Float position
+FULL to Fuel tank seating
+surface (A)
+EMPTY to Fuel tank seating
+surface (B)
+
+Standard
+135±4 mm (5.315±0.157 in)
+23.7±4 mm (0.933±0.157 in)
+
+3) Measure the resistance between fuel level sensor terminals.
+
+(B)
+
+(A)
+FU-04301
+
+4) Slide the fuel level sensor in the direction of the
+arrow and remove the fuel level sensor by pressing
+the claw (A) of the fuel level sensor.
+(B)
+(A)
+
+2 1
+4 3
+6 5
+
+FU-04225
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+FU-04303
+
+C: INSPECTION
+1) Check that the fuel level sensor has no damage.
+2) Measure the fuel level sensor float position.
+
+Float position
+FULL (A)
+EMPTY (B)
+
+FU(H4DOTC)-79
+
+Terminal No.
+1 and 4
+
+Standard
+2.0±1.0 Ω
+31.9±1.0 Ω
+

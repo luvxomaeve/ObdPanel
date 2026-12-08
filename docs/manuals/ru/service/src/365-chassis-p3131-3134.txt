@@ -1,0 +1,356 @@
+12FO_US.book
+
+107 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+13.General Diagnostic Table
+A: INSPECTION
+Symptoms
+Poor brake per- Long braking/
+formance
+stopping distance
+
+Poor brake performance
+
+Main probable cause
+• VDCCM&H/U
+• Brake pad
+• Aeration to brake line
+• Tire specifications, tire wear and air
+pressures
+• Incorrect wiring or piping connections
+
+Other probable cause
+• Defective ABS wheel speed sensor or sensor
+gap
+• Defective steering angle sensor or improper
+neutral position
+• Defective yaw rate & G sensor or improper
+installation
+• Master cylinder
+• Brake caliper
+• Disc rotor
+• Brake pipe
+• Brake booster
+• Defective steering angle sensor or improper
+neutral position
+• Defective yaw rate & G sensor or improper
+installation
+• Brake caliper
+• Brake pipe
+
+Wheel lock
+
+• VDCCM&H/U
+• Defective ABS wheel speed sensor or
+sensor gap
+• Incorrect wiring or piping connections
+
+Brake drag
+
+• VDCCM&H/U
+• Defective ABS wheel speed sensor or
+sensor gap
+• Master cylinder
+• Brake caliper
+• Parking brake
+• Axle and wheels
+• Brake pedal play
+
+• Defective steering angle sensor or improper
+neutral position
+• Defective yaw rate & G sensor or improper
+installation
+• Brake pad
+• Brake pipe
+
+Long brake
+pedal stroke
+
+• Aeration to brake line
+• Brake pedal play
+
+Vehicle vertical
+pitching
+
+• VDCCM&H/U
+• Road surface (uneven)
+• Suspension play or fatigue (reduced
+damping)
+• Incorrect wiring or piping connections
+
+• VDCCM&H/U
+• Master cylinder
+• Brake caliper
+• Brake pad
+• Brake pipe
+• Brake booster
+• Defective ABS wheel speed sensor or sensor
+gap
+• Defective steering angle sensor or improper
+neutral position
+• Defective yaw rate & G sensor or improper
+installation
+
+Unstable or
+uneven braking
+
+• VDCCM&H/U
+• Defective ABS wheel speed sensor or
+sensor gap
+• Brake caliper
+• Brake pad
+• Road surface (uneven)
+• Tire specifications, tire wear and air
+pressures
+• Incorrect wiring or piping connections
+
+VDC(diag)-107
+
+• Defective ABS wheel speed sensor or sensor
+gap
+• Defective steering angle sensor or improper
+neutral position
+• Defective yaw rate & G sensor or improper
+installation
+• Master cylinder
+• Disc rotor
+• Brake pipe
+• Axle and wheels
+• Road with crowns or banks
+• Suspension play or fatigue (reduced damping)
+
+12FO_US.book
+
+108 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+Symptoms
+Vibration or
+Excessive
+noise
+brake pedal
+• When braking vibration
+suddenly
+Noise from
+• When accel- VDCH/U
+erating suddenly
+• While driving
+on a slippery
+Noise from the
+road
+front side of
+vehicle
+
+Noise from the
+rear side of
+vehicle
+
+Engine does not accelerate or
+goes into a stall when accelerating suddenly or driving on a slippery surface.
+
+Main probable cause
+• Road surface (uneven)
+• Incorrect wiring or piping connections
+• VDCCM&H/U (mount bushing)
+• Defective ABS wheel speed sensor or
+sensor gap
+• Brake pipe
+• VDCCM&H/U (mount bushing)
+• Defective ABS wheel speed sensor or
+sensor gap
+• Master cylinder
+• Brake caliper
+• Brake pad
+• Disc rotor
+• Brake pipe
+• Brake booster
+• Suspension play or fatigue (reduced
+damping)
+• Defective ABS wheel speed sensor or
+sensor gap
+• Brake caliper
+• Brake pad
+• Disc rotor
+• Parking brake
+• Brake pipe
+• Suspension play or fatigue (reduced
+damping)
+• VDCCM&H/U
+• Defective ABS wheel speed sensor or
+sensor gap
+• Master cylinder
+• Brake caliper
+• Parking brake
+• Incorrect wiring or piping
+
+VDC(diag)-108
+
+Other probable cause
+• VDCCM&H/U
+• Brake booster
+• Suspension play or fatigue (reduced damping)
+• VDCCM&H/U
+• Defective steering angle sensor or improper
+neutral position
+• Defective yaw rate & G sensor or improper
+installation
+• Axle and wheels
+• Tire specifications, tire wear and air pressures
+
+• Axle and wheels
+• Tire specifications, tire wear and air pressures
+
+• Defective steering angle sensor or improper
+neutral position
+• Defective yaw rate & G sensor or improper
+installation
+• Brake pad
+• Brake pipe
+
+12FO_US.book
+
+109 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+Symptoms
+Poor changeDeviation to
+direction-opera- right or left
+tion stability of
+direction
+TCS
+
+Vehicle spin
+
+Steering wheel drag while driving
+
+VDC operates while driving normally.
+
+Main probable cause
+• VDCCM&H/U
+• Defective ABS wheel speed sensor or
+sensor gap
+• Defective steering angle sensor or
+improper neutral position
+• Defective yaw rate & G sensor or
+improper installation
+• Brake caliper
+• Brake pad
+• Wheel alignment
+• Road surface (uneven)
+• Road with crowns or banks
+• Tire specifications, tire wear and air
+pressures
+• Incorrect wiring or piping connections
+• VDCCM&H/U
+• Defective ABS wheel speed sensor or
+sensor gap
+• Defective steering angle sensor or
+improper neutral position
+• Defective yaw rate & G sensor or
+improper installation
+• Brake pad
+• Tire specifications, tire wear and air
+pressures
+• Incorrect wiring or piping connections
+• VDCCM&H/U
+• Defective ABS wheel speed sensor or
+sensor gap
+• Defective steering angle sensor or
+improper neutral position
+• Defective yaw rate & G sensor or
+improper installation
+• Incorrect wiring or piping connections
+• Power steering system
+• VDCCM&H/U
+• Defective ABS wheel speed sensor or
+sensor gap
+• Defective steering angle sensor or
+improper neutral position
+• Defective yaw rate & G sensor or
+improper installation
+• Wheel alignment
+• Road surface (uneven)
+• Road with crowns or banks
+• Suspension play or fatigue (reduced
+damping)
+• Tire specifications, tire wear and air
+pressures
+• Incorrect wiring or piping connections
+• Power steering system
+
+VDC(diag)-109
+
+Other probable cause
+• Disc rotor
+• Brake pipe
+• Axle and wheels
+• Suspension play or fatigue (reduced damping)
+
+• Brake caliper
+• Brake pipe
+
+• Brake caliper
+• Brake pad
+• Disc rotor
+• Wheel alignment
+• Road surface (uneven)
+• Road with crowns or banks
+• Suspension play or fatigue (reduced damping)
+• Tire specifications, tire wear and air pressures
+
+12FO_US.book
+
+110 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+Symptoms
+VDC OFF indicator light does not
+illuminate when the VDC OFF
+switch is depressed.
+NOTE:
+When pressing VDC OFF switch
+for 10 seconds or more, VDC OFF
+indicator light goes off and cannot
+operate any more. When turning
+the ignition switch from OFF to
+ON, the previous status is restored.
+
+Main probable cause
+• Harness
+• Indicator light bulb
+• VDC OFF switch
+
+VDC(diag)-110
+
+Other probable cause
+

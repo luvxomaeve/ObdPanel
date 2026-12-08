@@ -1,0 +1,812 @@
+12FO_US.book
+
+113 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value of «Air Flow Sensor Go to step 2.
+1) Start the engine.
+Voltage» 5 V or more?
+2) Read the value of «Air Flow Sensor Voltage» using Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Go to step 3.
+
+CHECK HARNESS BETWEEN ECM AND
+Is the value of «Air Flow Sensor Repair the short
+MASS AIR FLOW AND INTAKE AIR TEMVoltage» 5 V or more?
+circuit of harness
+PERATURE SENSOR CONNECTOR.
+to power supply
+1) Turn the ignition switch to OFF.
+between ECM and
+2) Disconnect the connectors from the mass
+mass air flow and
+air flow and intake air temperature sensor.
+intake air tempera3) Start the engine.
+ture sensor con4) Read the value of «Air Flow Sensor Voltnector.
+age» using Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 5 Ω? Go to step 4.
+Repair the harness
+MASS AIR FLOW AND INTAKE AIR TEMand connector.
+PERATURE SENSOR CONNECTOR.
+NOTE:
+1) Turn the ignition switch to OFF.
+In this case, repair
+2) Measure the resistance of harness between
+the following item:
+mass air flow and intake air temperature sensor
+• Open circuit in
+connector and engine ground.
+harness between
+Connector & terminal
+ECM and mass air
+(B3) No. 4 — Engine ground:
+flow and intake air
+temperature sensor connector
+• Poor contact of
+ECM connector
+Replace the mass
+Is there poor contact of mass Repair the poor
+CHECK FOR POOR CONTACT.
+Check for poor contact of mass air flow and
+air flow and intake air tempera- contact of mass air air flow and intake
+flow and intake air air temperature
+intake air temperature sensor connector.
+ture sensor connector?
+temperature sen- sensor. <Ref. to
+sor connector.
+FU(H4DO)-70,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+EN(H4DO)(diag)-113
+
+12FO_US.book
+
+114 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+N: DTC P0107 MANIFOLD ABSOLUTE PRESSURE/BAROMETRIC PRESSURE
+CIRCUIT LOW INPUT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-32, DTC P0107 MANIFOLD ABSOLUTE PRESSURE/
+BAROMETRIC PRESSURE CIRCUIT LOW INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+1
+2
+3
+
+MANIFOLD
+ABSOLUTE
+PRESSURE
+SENSOR
+
+E21
+
+6
+23
+28
+
+E2
+
+A29
+D20
+A19
+
+B21
+
+A: B134
+ECM
+D: B137
+
+B21
+A: B134
+E21
+1 2 3
+
+D: B137
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08824
+
+EN(H4DO)(diag)-114
+
+12FO_US.book
+
+115 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value of «Mani. Absolute Go to step 2.
+1) Start the engine.
+Pressure» less than 13.3 kPa
+2) Read the value of «Mani. Absolute Pres(100 mmHg, 3.94 inHg)?
+sure» using the Subaru Select Monitor or a general scan tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+2
+
+CHECK POWER SUPPLY OF MANIFOLD
+ABSOLUTE PRESSURE SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from manifold
+absolute pressure sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between manifold
+absolute pressure sensor connector and
+engine ground.
+Connector & terminal
+(E21) No. 3 (+) — Engine ground (–):
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 4.
+MANIFOLD ABSOLUTE PRESSURE SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance of harness between
+ECM and manifold absolute pressure sensor
+connector.
+Connector & terminal
+(B137) No. 20 — (E21) No. 2:
+
+4
+
+CHECK HARNESS BETWEEN ECM AND
+MANIFOLD ABSOLUTE PRESSURE SENSOR CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 20 — Chassis ground:
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM and manifold
+absolute pressure sensor connector.
+
+5
+
+Is the voltage 4.5 V or more?
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 3.
+
+Go to step 5.
+
+Is there poor contact of ECM or Repair the poor
+manifold absolute pressure
+contact of ECM or
+sensor connector?
+manifold absolute
+pressure sensor
+connector.
+
+EN(H4DO)(diag)-115
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and manifold
+absolute pressure
+sensor connector.
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and manifold
+absolute pressure
+sensor connector.
+• Poor contact of
+coupling connector
+Repair ground
+short circuit of harness between
+ECM and manifold
+absolute pressure
+sensor connector.
+Replace the manifold absolute pressure sensor. <Ref.
+to FU(H4DO)-73,
+Manifold Absolute
+Pressure Sensor.>
+
+12FO_US.book
+
+116 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+O: DTC P0108 MANIFOLD ABSOLUTE PRESSURE/BAROMETRIC PRESSURE
+CIRCUIT HIGH INPUT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-34, DTC P0108 MANIFOLD ABSOLUTE PRESSURE/
+BAROMETRIC PRESSURE CIRCUIT HIGH INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+1
+2
+3
+
+MANIFOLD
+ABSOLUTE
+PRESSURE
+SENSOR
+
+E21
+
+6
+23
+28
+
+E2
+
+A29
+D20
+A19
+
+B21
+
+A: B134
+ECM
+D: B137
+
+B21
+A: B134
+E21
+1 2 3
+
+D: B137
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08824
+
+EN(H4DO)(diag)-116
+
+12FO_US.book
+
+117 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value of «Mani. Absolute Go to step 2.
+1) Start the engine.
+Pressure» 119.5 kPa (896.5
+2) Read the value of «Mani. Absolute PresmmHg, 35.29 inHg) or more?
+sure» using the Subaru Select Monitor or a general scan tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Go to step 3.
+
+CHECK HARNESS BETWEEN ECM AND
+Is the value of «Mani. Absolute Repair the short
+MANIFOLD ABSOLUTE PRESSURE SENcircuit to power in
+Pressure» 119.5 kPa (896.5
+SOR CONNECTOR.
+mmHg, 35.29 inHg) or more? harness between
+1) Turn the ignition switch to OFF.
+ECM and manifold
+2) Disconnect the connector from manifold
+absolute pressure
+absolute pressure sensor.
+sensor connector.
+3) Start the engine.
+4) Read the value of «Mani. Absolute Pressure» using the Subaru Select Monitor or a general scan tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 5 Ω? Go to step 4.
+Repair the harness
+MANIFOLD ABSOLUTE PRESSURE SENand connector.
+SOR CONNECTOR.
+NOTE:
+1) Turn the ignition switch to OFF.
+In this case, repair
+2) Measure the resistance of harness between
+the following item:
+manifold absolute pressure sensor connector
+• Open circuit of
+and engine ground.
+harness between
+Connector & terminal
+ECM and manifold
+(E21) No. 2 — Engine ground:
+absolute pressure
+sensor connector.
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+CHECK FOR POOR CONTACT.
+Is there poor contact of mani- Repair the poor
+Replace the maniCheck for poor contact of manifold absolute
+fold absolute pressure sensor contact of manifold absolute prespressure sensor connector.
+connector?
+fold absolute pres- sure sensor. <Ref.
+sure sensor
+to FU(H4DO)-73,
+connector.
+Manifold Absolute
+Pressure Sensor.>
+
+EN(H4DO)(diag)-117
+
+12FO_US.book
+
+118 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+P: DTC P0111 INTAKE AIR TEMPERATURE SENSOR 1 CIRCUIT RANGE/PERFORMANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-36, DTC P0111 INTAKE AIR TEMPERATURE SENSOR
+1 CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+Yes
+CHECK ENGINE COOLANT TEMPERAIs the value of «Coolant Temp.» Replace the mass
+TURE.
+75°C (167°F) or more?
+air flow and intake
+1) Start the engine and warm up completely.
+air temperature
+2) Read the value of «Coolant Temp.» using
+sensor. <Ref. to
+the Subaru Select Monitor or a general scan
+FU(H4DO)-70,
+tool.
+Mass Air Flow and
+Intake Air TemperNOTE:
+ature Sensor.>
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+EN(H4DO)(diag)-118
+
+No
+Check for DTC
+P0125. <Ref. to
+EN(H4DO)(diag)131, DTC P0125
+INSUFFICIENT
+COOLANT TEMPERATURE FOR
+CLOSED LOOP
+FUEL CONTROL,
+Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+12FO_US.book
+
+119 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+Q: DTC P0112 INTAKE AIR TEMPERATURE SENSOR 1 CIRCUIT LOW
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-38, DTC P0112 INTAKE AIR TEMPERATURE SENSOR
+1 CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+B220
+
+2
+
+1
+
+4
+
+5
+
+3
+
+MASS AIR FLOW &
+INTAKE AIR
+TEMPERATURE
+SENSOR
+
+B3
+B83
+
+B30
+
+C31
+
+C11
+
+C22
+
+C10
+
+*
+*
+
+B: B135
+ECM
+C: B136
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+B220
+B3
+B: B135
+
+C: B136
+
+1 2 3 4 5
+
+B83
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2 3
+4 5 6
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08823
+
+EN(H4DO)(diag)-119
+

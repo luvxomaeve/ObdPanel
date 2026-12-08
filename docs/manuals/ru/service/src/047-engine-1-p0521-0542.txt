@@ -1,0 +1,783 @@
+12FO_US.book
+
+153 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft
+MECHANICAL
+
+19.Camshaft
+A: REMOVAL
+1. CAMSHAFT RH
+The camshaft RH and cam carrier are designed as removing as a unit. Refer to “Cam Carrier” for removal
+procedures of camshaft RH. <Ref. to ME(H4DO)-154, CAM CARRIER RH, REMOVAL, Cam Carrier.> <Ref.
+to ME(H4DO)-185, CAM CARRIER RH, DISASSEMBLY, Cam Carrier.>
+
+2. CAMSHAFT LH
+The camshaft LH and cam carrier are designed as removing as a unit. Refer to “Cam Carrier” for removal procedures of camshaft LH. <Ref. to ME(H4DO)-158, CAM CARRIER LH, REMOVAL, Cam Carrier.> <Ref. to
+ME(H4DO)-186, CAM CARRIER LH, DISASSEMBLY, Cam Carrier.>
+
+B: INSTALLATION
+1. CAMSHAFT RH
+The camshaft RH and cam carrier are designed as installing as a unit. Refer to “Cam Carrier” for installation
+procedures of camshaft RH. <Ref. to ME(H4DO)-188, CAM CARRIER RH, ASSEMBLY, Cam Carrier.>
+<Ref. to ME(H4DO)-164, CAM CARRIER RH, INSTALLATION, Cam Carrier.>
+
+2. CAMSHAFT LH
+The camshaft LH and cam carrier are designed as installing as a unit. Refer to “Cam Carrier” for installation
+procedures of camshaft LH. <Ref. to ME(H4DO)-190, CAM CARRIER LH, ASSEMBLY, Cam Carrier.> <Ref.
+to ME(H4DO)-174, CAM CARRIER LH, INSTALLATION, Cam Carrier.>
+
+ME(H4DO)-153
+
+12FO_US.book
+
+154 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+20.Cam Carrier
+A: REMOVAL
+1. CAM CARRIER RH
+1) Remove the engine from the vehicle. <Ref. to ME(H4DO)-44, REMOVAL, Engine Assembly.>
+2) Remove the chain cover. <Ref. to ME(H4DO)-90, REMOVAL, Chain Cover.>
+3) Remove the timing chain RH. <Ref. to ME(H4DO)-107, TIMING CHAIN RH, REMOVAL, Timing Chain Assembly.>
+4) Remove the cam sprocket RH. <Ref. to ME(H4DO)-129, CAM SPROCKET RH, REMOVAL, Cam Sprocket.>
+NOTE:
+This procedure is required only when disassembling the cam carrier RH.
+5) Remove the rocker cover RH. <Ref. to ME(H4DO)-140, ROCKER COVER RH, REMOVAL, Rocker Cover.>
+6) Remove the clip holding the engine harness from cam carrier RH.
+
+ME-05199
+
+7) Remove the fuel pipe RH and the fuel injector RH.
+(1) Disconnect the connector from fuel injector RH.
+
+ME-05200
+
+ME(H4DO)-154
+
+12FO_US.book
+
+155 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(2) Disconnect the quick connector from fuel pipe RH.
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+ME-05201
+
+(a)
+
+Slider
+
+ME-05202
+
+ME(H4DO)-155
+
+12FO_US.book
+
+156 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(3) Remove the bolts securing the fuel pipe RH, and remove the fuel pipe RH and the fuel injector RH.
+
+ME-05203
+
+8) Insert the steel rods into ST, and set the engine so that the camshaft RH is facing up.
+CAUTION:
+• If the engine is standing on one side without inserting the steel rod into ST, engine may lose balance and fall down. Be sure to insert the steel rod into ST to extend the length.
+• Use the steel rod with enough strength.
+• Be careful not to pinch the engine harness with ST.
+ST 499817100
+ENGINE STAND
+
+ST
+
+ME-05204
+
+ME(H4DO)-156
+
+12FO_US.book
+
+157 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+9) Loosen the bolts holding the cam carrier RH equally, a little at a time in numerical sequence as shown in
+the figure and remove the cam carrier RH.
+
+(4)
+(1)
+(8)
+
+(5)
+
+(6)
+
+(9)
+
+(3)
+
+(7)
+
+(2)
+
+ME-05205
+
+10) Remove the O-ring and the roller rocker arm from cylinder head RH.
+NOTE:
+Be careful not to confuse the roller rocker arms.
+
+ME-05206
+
+ME(H4DO)-157
+
+12FO_US.book
+
+158 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+11) Remove the valve shim and the roller rocker arm pivot from cylinder head RH.
+NOTE:
+Be careful not to confuse the valve shim and the roller rocker arm pivot.
+
+ME-05208
+
+12) Remove the liquid gasket from cam carrier RH and cylinder head RH.
+
+2. CAM CARRIER LH
+1) Remove the engine from the vehicle. <Ref. to ME(H4DO)-44, REMOVAL, Engine Assembly.>
+2) Remove the chain cover. <Ref. to ME(H4DO)-90, REMOVAL, Chain Cover.>
+3) Remove the timing chain LH. <Ref. to ME(H4DO)-110, TIMING CHAIN LH, REMOVAL, Timing Chain Assembly.>
+4) Remove the cam sprocket LH. <Ref. to ME(H4DO)-131, CAM SPROCKET LH, REMOVAL, Cam Sprocket.>
+NOTE:
+This procedure is required only when disassembling the cam carrier LH.
+5) Remove the rocker cover LH. <Ref. to ME(H4DO)-143, ROCKER COVER LH, REMOVAL, Rocker Cover.>
+6) Remove the clip holding the engine harness from cam carrier LH.
+
+ME-05209
+
+ME(H4DO)-158
+
+12FO_US.book
+
+159 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+7) Remove the preheater hose from intake manifold clip (A), and disconnect the preheater hose from throttle
+body.
+
+(A)
+
+ME-05242
+
+8) Disconnect the water pipe hose from oil pan upper, and remove the water pipe assembly.
+
+ME-05214
+
+ME(H4DO)-159
+
+12FO_US.book
+
+160 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+9) Remove the fuel pipe LH and the fuel injector LH.
+(1) Disconnect the connector from fuel injector LH.
+
+ME-05210
+
+(2) Disconnect the quick connector from fuel pipe LH.
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+ME-05201
+
+(a)
+
+Slider
+
+ME(H4DO)-160
+
+12FO_US.book
+
+161 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+ME-05212
+
+(3) Remove the bolts securing the fuel pipe LH, and remove the fuel pipe LH and the fuel injector LH.
+
+ME-05213
+
+ME(H4DO)-161
+
+12FO_US.book
+
+162 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+10) Insert the steel rods into ST, and set the engine so that the camshaft LH is facing up.
+CAUTION:
+• If the engine is standing on one side without inserting the steel rod into ST, engine may lose balance and fall down. Be sure to insert the steel rod into ST to extend the length.
+• Use the steel rod with enough strength.
+• Be careful not to pinch the engine harness with ST.
+ST 499817100
+ENGINE STAND
+
+ST
+ME-05215
+
+11) Loosen the bolts holding the cam carrier LH equally, a little at a time in numerical sequence as shown in
+the figure and remove the cam carrier LH.
+(4)
+(1)
+(8)
+
+(6)
+
+(2)
+
+(9)
+
+(7)
+
+(5)
+
+(3)
+ME-05216
+
+ME(H4DO)-162
+
+12FO_US.book
+
+163 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+12) Remove the O-ring and the roller rocker arm from cylinder head LH.
+NOTE:
+Be careful not to confuse the roller rocker arms.
+
+ME-05217
+
+13) Remove the valve shim and the roller rocker arm pivot from cylinder head LH.
+NOTE:
+Be careful not to confuse the valve shim and the roller rocker arm pivot.
+
+ME-05219
+
+14) Remove the liquid gasket from cam carrier LH and cylinder head LH.
+
+ME(H4DO)-163
+
+12FO_US.book
+
+164 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+B: INSTALLATION
+1. CAM CARRIER RH
+1) Insert the steel rods into ST, and set the engine so that the camshaft RH is facing up.
+CAUTION:
+• If the engine is standing on one side without inserting the steel rod into ST, engine may lose balance and fall down. Be sure to insert the steel rod into ST to extend the length.
+• Use the steel rod with enough strength.
+• Be careful not to pinch the engine harness with ST.
+ST 499817100
+ENGINE STAND
+
+ST
+
+ME-05204
+
+ME(H4DO)-164
+
+12FO_US.book
+
+165 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+2) Apply engine oil to the valve shim and the roller rocker arm pivot, and install the valve shim and the roller
+rocker arm pivot to the cylinder head RH.
+
+ME-05208
+
+3) Apply engine oil to the O-ring and the roller rocker arm, and install the O-ring and the roller rocker arm to
+the cylinder head RH.
+NOTE:
+Use new O-rings.
+
+ME-05206
+
+ME(H4DO)-165
+
+12FO_US.book
+
+166 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+4) Apply liquid gasket to the mating surface of cam carrier RH as shown in the figure.
+NOTE:
+• Before applying liquid gasket, degrease the old liquid gasket seal surface of the cylinder head RH and cam
+carrier RH.
+• Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. 0877Y0100) or equivalent
+Liquid gasket applying diameter:
+2.5±0.5 mm (0.0984±0.0197 in)
+
+A-A(C)
+(F)
+(E)
+
+(H)
+(B)
+
+)A(
+
+B-B(D)
+(G)
+
+(A)
+
+(A)
+
+(E)
+
+B
+A
+(B)
+
+A
+
+(B)
+
+(H)
+
+B
+ME-05220
+
+(A)
+
+Range A
+
+(D)
+
+(B)
+(C)
+
+φ18 mm (0.7087 in)
+Liquid gasket applying position of
+mating surfaces of range A
+
+(E)
+(F)
+
+Liquid gasket applying position of
+mating surfaces other than range
+A
+φ2.5±0.5 mm (0.0984±0.0197 in)
+1 mm (0.0394 in) or less
+
+ME(H4DO)-166
+
+(G)
+
+0±0.5 mm (0±0.0197 in)
+
+(H)
+
+Chamfer edge
+
+12FO_US.book
+
+167 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+5) Install the cam carrier RH to the cylinder head RH.
+(1) Mount the cam carrier RH, then tighten all bolts with a torque of 18 N·m (1.8 kgf-m, 13.3 ft-lb) in numerical order as shown in the figure.
+NOTE:
+Set the intake camshaft RH and the exhaust camshaft RH to the zero-lift position.
+
+ME-05207
+
+(6)
+(9)
+(2)
+
+(5)
+
+(4)
+
+(1)
+
+(7)
+
+(3)
+
+ME(H4DO)-167
+
+(8)
+
+ME-05221
+
+12FO_US.book
+
+168 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(2) Loosen the bolts (3 places) by 180° in numerical order as shown in the figure.
+
+(2)
+
+(3)
+
+(1)
+ME-05121
+
+(3) Tighten the bolts (3 places) with a torque of 18 N·m (1.8 kgf-m, 13.3 ft-lb) in numerical order as shown
+in the figure.
+
+(2)
+
+(1)
+
+(3)
+ME-05122
+
+ME(H4DO)-168
+
+12FO_US.book
+
+169 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(4) Loosen the bolts (3 places) by 180° in numerical order as shown in the figure.
+
+(2)
+
+(3)
+
+(1)
+
+ME-05424
+
+(5) Tighten the bolts (3 places) with a torque of 18 N·m (1.8 kgf-m, 13.3 ft-lb) in numerical order as shown
+in the figure.
+
+(2)
+
+(1)
+
+(3)
+
+ME(H4DO)-169
+
+ME-05455
+
+12FO_US.book
+
+170 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(6) Loosen the bolts (3 places) by 180° in numerical order as shown in the figure.
+
+(2)
+
+(3)
+
+(1)
+ME-05456
+
+(7) Tighten the bolts (3 places) with a torque of 18 N·m (1.8 kgf-m, 13.3 ft-lb) in numerical order as shown
+in the figure.
+NOTE:
+After tightening, if the liquid gasket is squeezed out onto the seal surface of the chain cover, completely remove any squeezed-out liquid gasket.
+
+(2)
+
+(1)
+
+(3)
+ME-05457
+
+ME(H4DO)-170
+
+12FO_US.book
+
+171 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+6) Set the part so that the intake manifold is on the upper side.
+7) Install the cam sprocket RH. <Ref. to ME(H4DO)-133, CAM SPROCKET RH, INSTALLATION, Cam
+Sprocket.>
+NOTE:
+This procedure is required only when the cam carrier RH is removed for disassembly.
+8) Check the cam clearance. <Ref. to ME(H4DO)-39, WHEN TIMING CHAIN ASSEMBLY IS REMOVED, INSPECTION, Cam Clearance.>
+9) Install the timing chain RH. <Ref. to ME(H4DO)-115, TIMING CHAIN RH, INSTALLATION, Timing Chain
+Assembly.>
+10) Install the fuel pipe RH and the fuel injector RH.
+(1) Install the fuel pipe RH and the fuel injector RH, and install the bolts which secure the fuel pipe RH.
+NOTE:
+Use new O-rings, rubbers and seal rings.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05203
+
+ME(H4DO)-171
+
+12FO_US.book
+
+172 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(2) Connect the quick connector to the fuel pipe RH.
+CAUTION:
+• Check that there is no damage or dust on the quick connector. If necessary, clean the seal surface
+of the pipe.
+• When connecting the quick connector, make sure to insert the pipe all the way in before locking the
+slider.
+• When it is difficult to lock the slider, check that the pipe is fully inserted.
+• Make sure that the quick connector is securely connected.
+NOTE:
+Connect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+ME-05211
+
+(a)
+
+Slider
+
+ME-05202
+
+ME(H4DO)-172
+
+12FO_US.book
+
+173 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+(3) Connect the connectors to the fuel injector RH.
+
+ME-05200
+
+11) Secure the engine harness to the cam carrier RH with a clip.
+
+ME-05199
+
+12) Install the rocker cover RH. <Ref. to ME(H4DO)-146, ROCKER COVER RH, INSTALLATION, Rocker
+Cover.>
+13) Install the chain cover. <Ref. to ME(H4DO)-95, INSTALLATION, Chain Cover.>
+14) Install the engine to the vehicle. <Ref. to ME(H4DO)-57, INSTALLATION, Engine Assembly.>
+
+ME(H4DO)-173
+
+12FO_US.book
+
+174 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Carrier
+MECHANICAL
+
+2. CAM CARRIER LH
+1) Insert the steel rods into ST, and set the engine so that the camshaft LH is facing up.
+CAUTION:
+• If the engine is standing on one side without inserting the steel rod into ST, engine may lose balance and fall down. Be sure to insert the steel rod into ST to extend the length.
+• Use the steel rod with enough strength.
+• Be careful not to pinch the engine harness with ST.
+ST 499817100
+ENGINE STAND
+
+ST
+ME-05215
+
+2) Apply engine oil to the valve shim and the roller rocker arm pivot, and install the valve shim and the roller
+rocker arm pivot to the cylinder head LH.
+
+ME-05219
+
+ME(H4DO)-174
+

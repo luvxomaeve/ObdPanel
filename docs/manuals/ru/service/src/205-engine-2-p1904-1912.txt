@@ -1,0 +1,1040 @@
+12FO_US.book
+
+126 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+W: DTC P0125 INSUFFICIENT COOLANT TEMPERATURE FOR CLOSED LOOP
+FUEL CONTROL
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-50, DTC P0125 INSUFFICIENT COOLANT TEMPERATURE FOR CLOSED LOOP FUEL CONTROL, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Engine does not return to idle.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+3
+
+Step
+CHECK TIRE SIZE.
+
+CHECK ENGINE COOLANT.
+Check the following items:
+• Amount of engine coolant
+• Engine coolant freeze
+• Contamination of engine coolant
+CHECK THERMOSTAT.
+
+Check
+Yes
+Is the tire size as specified and Go to step 2.
+the same size as three other
+wheels?
+Is the engine coolant normal? Go to step 3.
+
+Does the thermostat remain
+opened?
+
+EN(H4DOTC)(diag)-126
+
+No
+Replace the tire.
+
+Fill or replace the
+engine coolant.
+<Ref. to
+CO(H4DOTC)-14,
+Engine Coolant.>
+Replace the ther- Replace the
+mostat. <Ref. to
+engine coolant
+CO(H4DOTC)-18, temperature senThermostat.>
+sor. <Ref. to
+FU(H4DOTC)-34,
+Engine Coolant
+Temperature Sensor.>
+
+12FO_US.book
+
+127 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+X: DTC P0126 INSUFFICIENT ENGINE COOLANT TEMPERATURE FOR STABLE OPERATION
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-52, DTC P0126 INSUFFICIENT ENGINE COOLANT
+TEMPERATURE FOR STABLE OPERATION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Hard to start
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+Step
+Check
+Yes
+CHECK ENGINE COOLANT TEMPERATURE Is the resistance of engine cool- Repair the poor
+SENSOR.
+ant temperature sensor differ- contact of ECM
+1) Disconnect the connectors from the engine ent between when engine
+connector.
+coolant temperature sensor.
+coolant is cold and after
+2) Measure the resistance between engine
+warmed up?
+coolant temperature sensor terminals when the
+engine coolant is cold and after warmed up.
+Terminals
+No. 1 — No. 2:
+
+No
+Replace the
+engine coolant
+temperature sensor. <Ref. to
+FU(H4DOTC)-34,
+Engine Coolant
+Temperature Sensor.>
+
+Y: DTC P0128 COOLANT THERMOSTAT (ENGINE COOLANT TEMPERATURE
+BELOW THERMOSTAT REGULATING TEMPERATURE)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-54, DTC P0128 COOLANT THERMOSTAT (ENGINE
+COOLANT TEMPERATURE BELOW THERMOSTAT REGULATING TEMPERATURE), Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Thermostat remains open.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+CHECK ENGINE COOLANT.
+
+Check
+Is the engine coolant amount
+normal?
+
+CHECK RADIATOR FAN.
+1) Start the engine.
+2) Check the radiator fan operation.
+
+Does the radiator fan continuously rotate for 3 minutes or
+more during idling?
+
+EN(H4DOTC)(diag)-127
+
+Yes
+Go to step 2.
+
+No
+Refill the engine
+coolant. <Ref. to
+CO(H4DOTC)-14,
+Engine Coolant.>
+Repair radiator fan Replace the thercircuit. <Ref. to
+mostat. <Ref. to
+CO(H4DOTC)-25, CO(H4DOTC)-18,
+Radiator Main Fan Thermostat.>
+and Fan Motor.>
+<Ref. to
+CO(H4DOTC)-27,
+Radiator Sub Fan
+and Fan Motor.>
+
+12FO_US.book
+
+128 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+Z: DTC P0131 O2 SENSOR CIRCUIT LOW VOLTAGE (BANK 1 SENSOR 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-58, DTC P0131 O2 SENSOR CIRCUIT LOW VOLTAGE (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+2
+
+42
+
+11
+12
+
+SBF-5
+1
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+B220
+
+4
+
+E
+FRONT OXYGEN
+(A/F) SENSOR
+E23
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+
+3
+1
+
+2
+
+B138
+
+B21
+E2
+
+B220
+
+E23
+BATTERY
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+26
+15
+
+43
+
+E2
+B21
+
+*
+*
+
+E
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+C18
+C19
+
+C5
+C6
+
+B138
+
+A: B134
+C: B136
+
+C:
+
+B136
+
+ECM
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D1
+A3
+A6
+D3
+A4
+
+D: B137
+
+D:
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+40
+
+B21
+34
+35
+36
+
+B137
+
+E2
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+EN-08891
+
+1
+
+Step
+CHECK FRONT OXYGEN (A/F) SENSOR
+CONNECTOR AND COUPLING CONNECTOR.
+
+Check
+Yes
+Has water entered the connec- Completely
+tor?
+remove any water
+inside.
+
+EN(H4DOTC)(diag)-128
+
+No
+Go to step 2.
+
+12FO_US.book
+
+129 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+2
+
+3
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+FRONT OXYGEN (A/F) SENSOR CONNEC- more?
+TOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+front oxygen (A/F) sensor connector.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 18 — Chassis ground:
+(B136) No. 19 — Chassis ground:
+CHECK FOR POOR CONTACT.
+Is there poor contact of front
+Check for poor contact of the front oxygen (A/F) oxygen (A/F) sensor connecsensor connector.
+tor?
+
+EN(H4DOTC)(diag)-129
+
+Yes
+Go to step 3.
+
+No
+Repair the ground
+short circuit of harness between
+ECM and front oxygen (A/F) sensor
+connector.
+
+Repair the poor
+contact of front
+oxygen (A/F) sensor connector.
+
+Replace the front
+oxygen (A/F) sensor. <Ref. to
+FU(H4DOTC)-53,
+Front Oxygen (A/F)
+Sensor.>
+
+12FO_US.book
+
+130 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AA:DTC P0132 O2 SENSOR CIRCUIT HIGH VOLTAGE (BANK 1 SENSOR 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-60, DTC P0132 O2 SENSOR CIRCUIT HIGH VOLTAGE (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+2
+
+42
+
+11
+12
+
+SBF-5
+1
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+B220
+
+4
+
+E
+FRONT OXYGEN
+(A/F) SENSOR
+E23
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+
+3
+1
+
+2
+
+B138
+
+B21
+E2
+
+B220
+
+E23
+BATTERY
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+26
+15
+
+43
+
+E2
+B21
+
+*
+*
+
+E
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+C18
+C19
+
+C5
+C6
+
+B138
+
+A: B134
+C: B136
+
+C:
+
+B136
+
+ECM
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D1
+A3
+A6
+D3
+A4
+
+D: B137
+
+D:
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+40
+
+B21
+34
+35
+36
+
+B137
+
+E2
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+EN-08891
+
+1
+
+Step
+CHECK FRONT OXYGEN (A/F) SENSOR
+CONNECTOR AND COUPLING CONNECTOR.
+
+Check
+Yes
+Has water entered the connec- Completely
+tor?
+remove any water
+inside.
+
+EN(H4DOTC)(diag)-130
+
+No
+Go to step 2.
+
+12FO_US.book
+
+131 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+2
+
+Step
+CHECK HARNESS BETWEEN ECM AND
+FRONT OXYGEN (A/F) SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from front oxygen (A/F) sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 18 (+) — Chassis ground (–):
+(B136) No. 19 (+) — Chassis ground (–):
+
+Check
+Is the voltage 8 V or more?
+
+EN(H4DOTC)(diag)-131
+
+Yes
+No
+Repair the short
+Replace the front
+circuit to power in oxygen (A/F) senthe harness
+sor. <Ref. to
+between ECM and FU(H4DOTC)-53,
+front oxygen (A/F) Front Oxygen (A/F)
+sensor connector. Sensor.>
+
+12FO_US.book
+
+132 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AB:DTC P0133 O2 SENSOR CIRCUIT SLOW RESPONSE (BANK 1 SENSOR 1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-62, DTC P0133 O2 SENSOR CIRCUIT SLOW RESPONSE (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+Step
+Check
+CHECK EXHAUST SYSTEM.
+Is there any fault in exhaust
+system?
+NOTE:
+Check the following items.
+• Loose installation of front portion of exhaust
+pipe onto cylinder heads
+• Loose connection between front exhaust pipe
+and front catalytic converter
+• Damage of exhaust pipe resulting in a hole
+
+EN(H4DOTC)(diag)-132
+
+Yes
+No
+Repair the exhaust Replace the front
+system.
+oxygen (A/F) sensor. <Ref. to
+FU(H4DOTC)-53,
+Front Oxygen (A/F)
+Sensor.>
+
+12FO_US.book
+
+133 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AC:DTC P0134 O2 SENSOR CIRCUIT NO ACTIVITY DETECTED (BANK 1 SENSOR 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-65, DTC P0134 O2 SENSOR CIRCUIT NO ACTIVITY
+DETECTED (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+2
+
+42
+
+11
+12
+
+SBF-5
+1
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+B220
+
+4
+
+E
+FRONT OXYGEN
+(A/F) SENSOR
+E23
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+
+3
+1
+
+2
+
+B138
+
+B21
+E2
+
+B220
+
+E23
+BATTERY
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+26
+15
+
+43
+
+E2
+B21
+
+*
+*
+
+E
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+C18
+C19
+
+C5
+C6
+
+B138
+
+A: B134
+C: B136
+
+C:
+
+B136
+
+ECM
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D1
+A3
+A6
+D3
+A4
+
+D: B137
+
+D:
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+40
+
+B21
+34
+35
+36
+
+B137
+
+E2
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+EN-08891
+
+EN(H4DOTC)(diag)-133
+
+12FO_US.book
+
+134 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 2.
+FRONT OXYGEN (A/F) SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+front oxygen (A/F) sensor connector.
+3) Measure the resistance of harness between
+ECM and front oxygen (A/F) sensor connector.
+Connector & terminal
+(B136) No. 19 — (E23) No. 1:
+(B136) No. 18 — (E23) No. 3:
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and front oxygen (A/F) sensor
+connector
+• Poor contact of
+coupling connector
+CHECK FOR POOR CONTACT.
+Is there poor contact of ECM or Repair the poor
+Replace the front
+Check for poor contact of ECM and front oxygen front oxygen (A/F) sensor con- contact of ECM or oxygen (A/F) sen(A/F) sensor connector.
+nector?
+front oxygen (A/F) sor. <Ref. to
+sensor connector. FU(H4DOTC)-53,
+Front Oxygen (A/F)
+Sensor.>
+
+EN(H4DOTC)(diag)-134
+

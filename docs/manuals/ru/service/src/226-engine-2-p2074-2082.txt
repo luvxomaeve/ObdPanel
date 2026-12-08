@@ -1,0 +1,768 @@
+12FO_US.book
+
+296 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DV:DTC P2022 INTAKE MANIFOLD RUNNER POSITION SENSOR / SWITCH
+CIRCUIT HIGH (BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-226, DTC P2022 INTAKE MANIFOLD RUNNER POSITION SENSOR / SWITCH CIRCUIT HIGH (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Engine stalls.
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+TUMBLE
+GENERATOR
+VALVE ASSY LH
+(WITH BUILT-IN SENSOR)
+E51
+
+POSITION SENSOR
+
+3
+1
+2
+
+1 2 3
+4 5
+
+E51
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+E2
+28
+27
+6
+
+A: B134
+B21
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+D:
+
+B137
+
+A19
+D10
+A29
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+A: B134
+ECM
+D: B137
+
+EN-08744
+
+EN(H4DOTC)(diag)-296
+
+12FO_US.book
+
+297 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK CURRENT DATA.
+Is the value of «TGV Position
+1) Start the engine.
+Sensor L» 5 V or more?
+2) Read the value of «TGV Position Sensor L»
+using the Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+
+Yes
+Go to step 2.
+
+CHECK HARNESS BETWEEN ECM AND
+Is the value of «TGV Position Repair the short
+TUMBLE GENERATOR VALVE ASSEMBLY Sensor L» 5 V or more?
+circuit to power in
+LH CONNECTOR.
+harness between
+1) Turn the ignition switch to OFF.
+ECM and tumble
+2) Disconnect the connector from tumble gengenerator valve
+erator valve assembly LH.
+assembly LH con3) Start the engine.
+nector.
+4) Read the value of «TGV Position Sensor L»
+using the Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 5 Ω? Go to step 4.
+TUMBLE GENERATOR VALVE ASSEMBLY
+LH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Measure the resistance of harness between
+tumble generator valve assembly LH connector
+and engine ground.
+Connector & terminal
+(E51) No. 2 — Engine ground:
+
+CHECK FOR POOR CONTACT.
+Check for poor contact of tumble generator
+valve assembly LH connector.
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Go to step 3.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and tumble
+generator
+valve
+assembly LH connector
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Is there poor contact of the tum- Repair the poor
+Replace the tumble generator valve assembly contact of tumble ble generator valve
+assembly LH.
+LH connector?
+generator valve
+assembly LH con- <Ref. to
+nector.
+FU(H4DOTC)-48,
+Tumble Generator
+Valve Assembly.>
+
+EN(H4DOTC)(diag)-297
+
+12FO_US.book
+
+298 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DW:DTC P2088 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-227, DTC P2088 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+27
+
+34
+
+B134 ECM
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+22
+
+21
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B21
+E2
+
+E38
+1 2
+
+2
+
+1
+
+E38
+
+OIL FLOW CONTROL SOLENOID VALVE RH
+
+EN-08901
+
+EN(H4DOTC)(diag)-298
+
+12FO_US.book
+
+299 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance less than 1 Ω? Go to step 2.
+FLOW CONTROL SOLENOID VALVE RH
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+oil flow control solenoid valve RH.
+3) Measure the resistance of harness between
+ECM and oil flow control solenoid valve RH connector.
+Connector & terminal
+(B134) No. 34 — (E38) No. 1:
+(B134) No. 27 — (E38) No. 2:
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance 1 MΩ or
+FLOW CONTROL SOLENOID VALVE RH
+more?
+CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 34 — Chassis ground:
+(B134) No. 27 — Chassis ground:
+CHECK OIL FLOW CONTROL SOLENOID
+Is the resistance 6 — 12 Ω?
+VALVE.
+Measure the resistance between oil flow control
+solenoid valve terminals.
+Terminals
+No. 1 — No. 2:
+
+EN(H4DOTC)(diag)-299
+
+Go to step 3.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and oil flow
+control
+solenoid
+valve RH connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and oil flow
+control solenoid
+valve RH connector.
+
+Repair the poor
+Replace the oil
+contact of ECM
+flow control soleand oil flow control noid valve RH.
+solenoid valve RH <Ref. to
+connector RH.
+ME(H4DOTC)-60,
+Camshaft.>
+
+12FO_US.book
+
+300 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DX:DTC P2089 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+HIGH (BANK 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-228, DTC P2089 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+27
+
+34
+
+B134 ECM
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+22
+
+21
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B21
+E2
+
+E38
+1 2
+
+2
+
+1
+
+E38
+
+OIL FLOW CONTROL SOLENOID VALVE RH
+
+EN-08901
+
+EN(H4DOTC)(diag)-300
+
+12FO_US.book
+
+301 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND OIL Is the voltage less than 1 V?
+Go to step 2.
+FLOW CONTROL SOLENOID VALVE RH
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+oil flow control solenoid valve RH.
+3) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 34 (+) — Chassis ground (–):
+(B134) No. 27 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance less than 1 Ω? Go to step 3.
+FLOW CONTROL SOLENOID VALVE RH
+CONNECTOR.
+Measure the resistance of harness between
+ECM and oil flow control solenoid valve RH connector.
+Connector & terminal
+(B134) No. 34 — (E38) No. 1:
+(B134) No. 27 — (E38) No. 2:
+
+CHECK OIL FLOW CONTROL SOLENOID
+Is the resistance 6 — 12 Ω?
+VALVE.
+Measure the resistance between oil flow control
+solenoid valve terminals.
+Terminals
+No. 1 — No. 2:
+
+EN(H4DOTC)(diag)-301
+
+No
+Repair the short
+circuit to power
+supply in harness
+between ECM and
+oil flow control
+solenoid valve RH
+connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and oil flow
+control
+solenoid
+valve RH connector
+• Poor contact of
+coupling connector
+Repair the poor
+Replace the oil
+contact of ECM
+flow control soleand oil flow control noid valve RH.
+solenoid valve RH <Ref. to
+connector RH.
+ME(H4DOTC)-60,
+Camshaft.>
+
+12FO_US.book
+
+302 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DY:DTC P2092 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+LOW (BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-229, DTC P2092 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+B134 ECM
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+16
+
+17
+
+B134
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+33
+
+32
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B21
+E2
+
+E37
+1 2
+
+2
+
+1
+
+E37
+
+OIL FLOW CONTROL SOLENOID VALVE LH
+
+EN-08902
+
+EN(H4DOTC)(diag)-302
+
+12FO_US.book
+
+303 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance less than 1 Ω? Go to step 2.
+FLOW CONTROL SOLENOID VALVE LH
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+oil flow control solenoid valve LH.
+3) Measure the resistance of harness between
+ECM and oil flow control solenoid valve LH connector.
+Connector & terminal
+(B134) No. 17 — (E37) No. 1:
+(B134) No. 16 — (E37) No. 2:
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance 1 MΩ or
+FLOW CONTROL SOLENOID VALVE LH
+more?
+CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 17 — Chassis ground:
+(B134) No. 16 — Chassis ground:
+CHECK OIL FLOW CONTROL SOLENOID
+Is the resistance 6 — 12 Ω?
+VALVE.
+Measure the resistance between oil flow control
+solenoid valve terminals.
+Terminals
+No. 1 — No. 2:
+
+EN(H4DOTC)(diag)-303
+
+Go to step 3.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and oil flow
+control
+solenoid
+valve LH connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and oil flow
+control solenoid
+valve LH connector.
+
+Repair the poor
+Replace the oil
+contact of ECM
+flow control soleand oil flow control noid valve LH.
+solenoid valve LH <Ref. to
+connector.
+ME(H4DOTC)-60,
+Camshaft.>
+
+12FO_US.book
+
+304 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DZ:DTC P2093 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+HIGH (BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-229, DTC P2093 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+B134 ECM
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+16
+
+17
+
+B134
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+33
+
+32
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B21
+E2
+
+E37
+1 2
+
+2
+
+1
+
+E37
+
+OIL FLOW CONTROL SOLENOID VALVE LH
+
+EN-08902
+
+EN(H4DOTC)(diag)-304
+

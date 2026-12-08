@@ -1,0 +1,699 @@
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Seal
+TRANSFER CASE
+
+5. Oil Seal
+A: NOTE
+For removal, installation and inspection, refer to the
+“4AT” or “5MT” section.
+4AT model:
+<Ref. to 4AT-50, Extension Case Oil Seal.> <Ref.
+to 4AT-51, Differential Side Retainer Oil Seal.>
+5MT model:
+<Ref. to 5MT-32, Oil Seal.> <Ref. to 5MT-33, Differential Side Retainer Oil Seal.>
+
+TC-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Drive Gear
+TRANSFER CASE
+
+6. Transfer Drive Gear
+A: NOTE
+For removal, installation and inspection, refer to the
+“5MT” section. <Ref. to 5MT-43, Transfer Drive
+Gear.>
+
+TC-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Driven Gear
+TRANSFER CASE
+
+7. Transfer Driven Gear
+A: NOTE
+For removal, installation and inspection, refer to the
+“5MT” section. <Ref. to 5MT-45, Transfer Driven
+Gear.>
+
+TC-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reduction Drive Gear
+TRANSFER CASE
+
+8. Reduction Drive Gear
+A: NOTE
+For removal, installation and inspection, refer to the
+“4AT” section. <Ref. to 4AT-84, Reduction Drive
+Gear.>
+
+TC-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reduction Driven Gear
+TRANSFER CASE
+
+9. Reduction Driven Gear
+A: NOTE
+For removal, installation and inspection, refer to the
+“4AT” section. <Ref. to 4AT-82, Reduction Driven
+Gear.>
+
+TC-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Differential
+TRANSFER CASE
+
+10.Center Differential
+A: NOTE
+For removal, installation and inspection, refer to the
+“5MT” section. <Ref. to 5MT-47, Center Differential.>
+
+TC-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Clutch Pressure Test
+TRANSFER CASE
+
+11.Transfer Clutch Pressure
+Test
+A: NOTE
+For inspection, refer to the “4AT” section. <Ref. to
+4AT-34, Transfer Clutch Pressure Test.>
+
+TC-12
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+DRIVE SHAFT SYSTEM
+
+DS
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+Page
+General Description ...................................................................................2
+Propeller Shaft .........................................................................................10
+Front Axle .................................................................................................13
+Front Hub Unit Bearing ............................................................................17
+Rear Axle .................................................................................................19
+Rear Hub Unit Bearing .............................................................................23
+Front Drive Shaft ......................................................................................26
+Rear Drive Shaft .......................................................................................31
+General Diagnostic Table .........................................................................36
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DRIVE SHAFT SYSTEM
+
+1. General Description
+A: SPECIFICATION
+1. PROPELLER SHAFT
+Car line
+Propeller shaft type
+mm (in)
+
+Front propeller shaft Joint-to-joint length: L1
+Rear propeller shaft Joint-to-Joint length: L2
+Outer diameter of tube:
+
+mm (in)
+
+AT
+MT
+
+All models
+EDJ
+675.5 (26.59)
+735.5 (28.96)
+
+mm (in)
+D1
+D2
+
+698 (27.48)
+63.5 (2.500)
+57.5 (2.264)
+
+L1
+
+L2
+
+D1
+
+D2
+
+L
+
+DS-00430
+
+DS-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DRIVE SHAFT SYSTEM
+
+2. FRONT DRIVE SHAFT ASSEMBLY
+Model
+All models
+
+Type of drive shaft
+EBJ + PTJ
+
+Axle diameterφ mm (in)
+26 (1.02)
+
+Axle length mm (in)
+347 (13.66)
+
+(B)
+
+(A)
+
+DS-00446
+
+(A)
+
+Axle diameter
+
+(B)
+
+Axle length
+
+3. REAR DRIVE SHAFT ASSEMBLY
+Model
+All models
+
+Type of drive shaft
+EBJ + DOJ
+
+Axle diameterφ mm (in)
+22 (0.87)
+
+Axle length mm (in)
+383.1 (15.08)
+
+(A)
+
+(B)
+
+DS-00409
+
+(A)
+
+Axle diameter
+
+(B)
+
+Axle length
+
+DS-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DRIVE SHAFT SYSTEM
+
+B: COMPONENT
+1. PROPELLER SHAFT
+
+(1)
+
+(3)
+
+(3)
+
+T2
+
+(2)
+
+T1
+
+DS-00368
+
+(1)
+(2)
+
+Propeller shaft
+Rear differential
+
+(3)
+
+Bushing
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 31 (3.16, 22.9)
+T2: 52 (5.30, 38.4)
+
+DS-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DRIVE SHAFT SYSTEM
+
+2. FRONT AXLE
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(8)
+(9)
+
+(10)
+
+(7)
+
+T2
+(14)
+(11)
+T1
+
+(12)
+(13)
+
+DS-00450
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+Circlip
+Baffle plate
+Outer race (PTJ)
+Snap ring
+Trunnion
+Snap ring
+
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+
+Boot band
+Boot (PTJ)
+O-ring
+EBJ shaft ASSY
+Housing
+Hub bolt
+
+DS-5
+
+(13)
+(14)
+
+Front hub unit bearing
+Axle nut
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 220 (22.43, 162.3)
+T2: 65 (6.63, 47.9)
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DRIVE SHAFT SYSTEM
+
+3. REAR AXLE
+
+(1)
+(2)
+(3)
+
+(5)
+(6)
+(7)
+(8)
+(8)
+
+(10)
+
+(4)
+(9)
+(8)
+(11)
+
+T1
+
+(13)
+(15)
+
+(12)
+
+(16)
+
+(14)
+T2
+
+DS-00463
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Baffle plate
+Outer race (DOJ)
+Snap ring
+Inner race
+Ball
+Cage
+Snap ring
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Boot band
+Boot (DOJ)
+Boot (EBJ)
+EBJ shaft ASSY
+Rear hub unit bearing
+Hub bolt
+Axle nut
+
+DS-6
+
+(15)
+(16)
+
+Rear axle housing
+Rear bushing
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 65 (6.63, 47.9)
+T2: 190 (19.37, 140.1)
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DRIVE SHAFT SYSTEM
+
+C: CAUTION
+• Wear appropriate work clothing, including a helmet, protective goggles and protective shoes when performing any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Use SUBARU genuine grease etc. or equivalent. Do not mix grease etc. of different grades or manufacturers.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Apply grease onto sliding or revolving surfaces before installation.
+• Before installing snap rings, apply sufficient amount of grease to avoid damage and deformation.
+• Before securing a part on a vise, place cushioning materials such as wood blocks, aluminum plates, or
+waste cloth between the part and the vise.
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+28099AC000
+
+DESCRIPTION
+BOOT BAND PLIER
+
+REMARKS
+Used for tightening the boot band.
+(Front PTJ boot band)
+
+925091000
+
+BAND TIGHTENING
+TOOL
+
+Used for tightening the boot band.
+(A) Jig for the band
+(B) Ratchet wrench
+
+926470000
+
+AXLE SHAFT
+PULLER
+
+• Used for removing the axle shaft.
+• Used together with AXLE SHAFT PULLER
+PLATE (28099PA110).
+
+ST28099AC000
+
+(A)
+
+(B)
+
+ST-925091000
+
+ST-926470000
+
+DS-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DRIVE SHAFT SYSTEM
+ILLUSTRATION
+
+TOOL NUMBER
+18675AA000
+
+DESCRIPTION
+DIFFERENTIAL
+SIDE OIL SEAL
+INSTALLER
+
+REMARKS
+Used for installing the differential side retainer oil
+seal.
+
+927080000
+
+HUB STAND
+
+Used for assembling hub bolt in hub.
+
+28099PA110
+
+AXLE SHAFT
+PULLER PLATE
+
+Exchange with the plate of the AXLE SHAFT
+PULLER (926470000) to use.
+
+28099PA090
+
+OIL SEAL PROTEC- • Used for installing the rear drive shaft to the
+TOR
+rear differential.
+• For protecting the oil seal.
+
+28399SA010
+
+OIL SEAL PROTEC- • Used for installing front drive shaft into front
+TOR
+differential.
+• For protecting the oil seal.
+
+ST18675AA000
+
+ST-927080000
+
+ST28099PA110
+
+ST28099PA090
+
+ST28399SA010
+
+DS-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DRIVE SHAFT SYSTEM
+ILLUSTRATION
+
+TOOL NUMBER
+28399AG000
+
+DESCRIPTION
+HUB STAND
+
+REMARKS
+Used for extracting hub bolt.
+
+ST28399AG000
+
+2. GENERAL TOOL
+TOOL NAME
+Puller
+Dial gauge
+Extension cap
+Bar
+
+REMARKS
+Used for removing the ball joint from knuckle arm.
+Used for inspecting the propeller shaft run-out.
+Used for preventing leakage of gear oil or ATF.
+Used for extracting drive shaft.
+
+DS-9
+

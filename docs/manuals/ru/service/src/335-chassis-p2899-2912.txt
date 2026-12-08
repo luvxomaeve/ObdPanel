@@ -1,0 +1,1004 @@
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+15.General Diagnostic Table
+A: INSPECTION
+Symptoms
+Tire pressure warning light illumiTire pressure is reduced.
+nates.
+Tire pressure warning light blinks
+25 times and then illuminates.
+
+Tire pressure monitoring system
+has malfunction.
+
+Tire pressure is dropping but the
+warning light does not illuminate.
+
+Tire pressure warning light does
+not illuminate.
+
+Faulty parts
+• Improper tire pressure adjustment.
+• Punctured tire
+• Air pressure sensor malfunction
+• Air pressure sensor is out of battery.
+• Defective TPMS & keyless entry control module
+• Defective vehicle harness
+• Defective combination meter
+• Air pressure sensor is faulty.
+• Defective TPMS & keyless entry control module
+• Defective combination meter
+
+TPM(diag)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+TPM(diag)-34
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+DIFFERENTIALS
+
+DI
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+Page
+General Description ...................................................................................2
+Differential Gear Oil ..................................................................................16
+Front Differential Assembly ......................................................................17
+Rear Differential .......................................................................................18
+Rear Differential Front Oil Seal ................................................................38
+Rear Differential Side Oil Seal .................................................................40
+Rear Differential Front Member ................................................................41
+Rear Differential Mount Bushing ..............................................................42
+General Diagnostic Table .........................................................................46
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+
+1. General Description
+A: SPECIFICATION
+1. REAR DIFFERENTIAL
+When replacing a rear differential assembly, select the correct one according to the following table.
+NOTE:
+Using a different rear differential assembly will cause the drive train and tires to drag or emit abnormal noise.
+2.5 L non-turbo
+
+Model
+
+4AT
+
+Rear differential type
+Identification
+Type of gear
+Gear ratio (Number of gear teeth)
+Oil capacity
+Rear differential gear oil
+
+5MT
+T-type
+
+TP
+
+T2
+Hypoid gear
+
+4.444 (40/9)
+4.111 (37/9)
+0.8 2 (0.8 US qt, 0.7 Imp qt)
+GL-5
+2.5 L turbo
+4AT
+T-type
+B1
+Hypoid gear
+4.111 (37/9)
+0.8 2 (0.8 US qt, 0.7 Imp qt)
+GL-5
+
+Model
+Rear differential type
+Identification
+Type of gear
+Gear ratio (Number of gear teeth)
+Oil capacity
+Rear differential gear oil
+
+2. IDENTIFICATION
+
+3. REAR DIFFERENTIAL GEAR OIL
+
+Identification label positions are shown in the following figures. For details concerning identification,
+refer to the “ID” section.
+
+Recommended gear oil:
+GL–5
+CAUTION:
+Each oil manufacturer has its base oil and additives. Thus, do not mix two or more brands.
+
+(1)
+
+( C)
+( F)
+
+(1)
+(2)
+(3)
+GL-5
+(4)
+-30 -26 -15 -5 0
+-22 -15 5 23 32
+
+15
+59
+
+25 30
+77 86
+90
+
+85W
+
+DI-00502
+
+80W
+75W -90
+
+(1) Identification
+
+MT-00001
+
+(1)
+(2)
+(3)
+(4)
+
+DI-2
+
+Item
+Rear differential gear oil
+API classification
+SAE viscosity No. and applicable temperature
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+
+4. SERVICE DATA
+Drive pinion bearing preload
+(For new bearing)
+
+Measure with spring measurement.
+(Measured from the companion flange bolt)
+Measure with torque wrench
+
+N (kgf, lbf)
+N·m (kgf-m, ft-lb)
+
+Side gear backlash
+Hypoid driven gear backlash
+Hypoid driven gear runout on its back surface
+Total preload (Measured from the companion flange bolt hole)
+Companion flange mating surface runout
+Companion flange runout on its inner side
+
+mm (in)
+mm (in)
+mm (in)
+N (kgf, lbf)
+mm (in)
+mm (in)
+
+18.1 — 38.8 (1.8 — 4.0, 4.1 — 8.7)
+0.69 — 1.47
+(0.07 — 0.15, 0.51 — 1.08)
+0.10 — 0.20 (0.004 — 0.008)
+0.10 — 0.20 (0.004 — 0.008)
+0.05 (0.002)
+20.7 — 54.4 (2.1 — 5.5, 4.7 — 12.2)
+0.08 (0.003)
+0.08 (0.003)
+
+5. ADJUSTING PARTS
+
+Preload adjusting spacer
+
+Part No.
+383695201
+383695202
+383695203
+383695204
+383695205
+383695206
+
+Length mm (in)
+56.2 (2.213)
+56.4 (2.220)
+56.6 (2.228)
+56.8 (2.236)
+57.0 (2.244)
+57.2 (2.252)
+
+Preload adjusting washer
+
+Part No.
+383705200
+383715200
+383725200
+383735200
+383745200
+383755200
+383765200
+383775200
+383785200
+383795200
+383805200
+383815200
+383825200
+383835200
+383845200
+
+Thickness mm (in)
+2.59 (0.1020)
+2.57 (0.1012)
+2.55 (0.1004)
+2.53 (0.0996)
+2.51 (0.0988)
+2.49 (0.0980)
+2.47 (0.0972)
+2.45 (0.0965)
+2.43 (0.0957)
+2.41 (0.0949)
+2.39 (0.0941)
+2.37 (0.0933)
+2.35 (0.0925)
+2.33 (0.0917)
+2.31 (0.0909)
+
+DI-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+
+Pinion height adjusting washer
+
+Side gear thrust washer
+
+Side retainer shim
+
+383495200
+383505200
+383515200
+383525200
+383535200
+383545200
+383555200
+383565200
+383575200
+383585200
+383595200
+383605200
+383615200
+383625200
+383635200
+383645200
+383655200
+383665200
+383675200
+383685200
+383445201
+383445202
+383445203
+383475201
+383475202
+383475203
+383475204
+383475205
+
+DI-4
+
+3.09 (0.1217)
+3.12 (0.1228)
+3.15 (0.1240)
+3.18 (0.1252)
+3.21 (0.1264)
+3.24 (0.1276)
+3.27 (0.1287
+3.30 (0.1299)
+3.33 (0.1311)
+3.36 (0.1323)
+3.39 (0.1335)
+3.42 (0.1346)
+3.45 (0.1358)
+3.48 (0.1370)
+3.51 (0.1382)
+3.54 (0.1394)
+3.57 (0.1406)
+3.60 (0.1417)
+3.63 (0.1429)
+3.66 (0.1441)
+0.75 — 0.80 (0.0295 — 0.0315)
+0.80 — 0.85 (0.0315 — 0.0335)
+0.85 — 0.90 (0.0335 — 0.0354)
+0.20 (0.0079)
+0.25 (0.0098)
+0.30 (0.0118)
+0.40 (0.0157)
+0.50 (0.0197)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+
+B: COMPONENT
+1. REAR DIFFERENTIAL (T-TYPE)
+(1)
+
+(18)
+(19)
+
+(21)
+
+(2)
+
+(20)
+
+(3)
+(4)
+(19)
+
+(5)
+
+(20)
+(23) (1)
+
+(18)
+
+(21)
+(22)
+(25)
+(26)
+
+T4
+
+(27)
+
+T1
+(16)
+
+(28)
+
+T3
+T3
+
+(15)
+(14)
+
+(24)
+
+(17)
+
+T2
+
+(23)
+
+(30)
+
+(13)
+(31)
+
+(29)
+
+(6)
+(7)
+
+T1
+(13)
+(14)
+(15)
+(8)
+
+(16)
+(17)
+
+(9)
+(10)
+(12)
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+
+T5
+
+(11)
+
+Hypoid driven gear and drive pinion set
+Pinion height adjusting washer
+Rear bearing
+Preload adjusting spacer
+Preload adjusting washer
+Differential carrier
+Front bearing
+Spacer
+Pilot bearing
+Front oil seal
+Companion flange
+Self-locking nut
+Side bearing
+
+DI-00673
+
+(14)
+
+O-ring
+
+(27)
+
+Filler plug
+
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+(25)
+(26)
+
+Side retainer shim
+Side retainer
+Side oil seal
+Side gear thrust washer
+Side gear
+Pinion mate gear
+Pinion mate gear washer
+Pinion shaft lock pin
+Snap ring
+Pinion mate shaft
+Air breather cap
+Stud bolt
+
+(28)
+(29)
+(30)
+(31)
+
+Drain plug
+Rear cover
+Differential case
+Gasket
+
+DI-5
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 10.5 (1.1, 7.7)
+T2: 29.5 (3.0, 21.8)
+T3: 49 (5.0, 36.1)
+T4: 103 (10.5, 76.0)
+T5: 181.5 (18.5, 133.9)
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+
+2. REAR DIFFERENTIAL MOUNTING SYSTEM
+
+T2
+
+(6)
+
+(5)
+(4)
+
+(5)
+
+(3)
+(2)
+
+(6)
+
+(1)
+
+T3
+
+(6)
+T1
+DI-00590
+
+(1)
+(2)
+(3)
+(4)
+
+Rear differential front member
+Rear differential member plate
+Rear differential ASSY
+Sub frame
+
+(5)
+(6)
+
+Rear differential mount bushing
+Self-locking nut
+
+DI-6
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 50 (5.1, 36.9)
+T2: 70 (7.1, 51.6)
+T3: 110 (11.2, 81.1)
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Use SUBARU genuine gear oil, grease. Do not mix gear oil, grease, etc. of different grades or manufacturers.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Apply gear oil onto sliding or revolving surfaces before installation.
+• Before installing the O-ring or snap ring, apply a sufficient amount of gear oil to avoid damage and deformation.
+• Before securing a part on a vise, place cushioning material such as wood blocks, aluminum plate, or cloth
+between the part and the vise.
+• Avoid damaging the mating surface of the case.
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+398477701
+
+DESCRIPTION
+HANDLE
+
+REMARKS
+• Used for installing the rear bearing race.
+• Used for installing the front bearing race.
+
+398477702
+
+DRIFT
+
+Used for installing the front bearing race.
+
+398217700
+
+ATTACHMENT SET
+
+Stand for rear differential carrier disassembly
+and assembly.
+
+ST-398477701
+
+ST-398477702
+
+ST-398217700
+
+DI-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+ILLUSTRATION
+
+TOOL NUMBER
+498447120
+
+DESCRIPTION
+INSTALLER
+
+REMARKS
+Used for installing the front oil seal.
+
+498427200
+
+FLANGE WRENCH
+
+Used for stopping rotation of companion flange
+when removing and tightening self-lock nut.
+
+398467700
+
+DRIFT
+
+Used for removing drive pinion shaft, pilot bearing and front bearing cone.
+
+399780104
+
+WEIGHT
+
+• Used for installing the front bearing cone and
+the companion flange.
+• Used for installing the pilot bearing.
+
+899580100
+
+INSTALLER
+
+Used for installing the front bearing cone and the
+pilot bearing.
+
+ST-498447120
+
+ST-498427200
+
+ST-398467700
+
+ST-399780104
+
+ST-899580100
+
+DI-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+ILLUSTRATION
+
+TOOL NUMBER
+899904100
+
+DESCRIPTION
+STRAIGHT PIN
+REMOVER
+
+REMARKS
+Used for removing and installing the pinion mate
+shaft lock pin.
+
+498247001
+
+MAGNET BASE
+
+• Used for measuring backlash between side
+gear and pinion, and hypoid gear.
+• Used together with DIAL GAUGE
+(498247100).
+
+498247100
+
+DIAL GAUGE
+
+• Used for measuring backlash between side
+gear and pinion, and hypoid gear.
+• Used together with MAGNET BASE
+(498247001).
+
+398507704
+
+BLOCK
+
+Used for adjusting pinion height and preload.
+
+398177700
+
+INSTALLER
+
+Used for installing the rear bearing cone.
+
+ST-899904100
+
+ST-498247001
+
+ST-498247100
+
+ST-398507704
+
+ST-398177700
+
+DI-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+ILLUSTRATION
+
+TOOL NUMBER
+398457700
+
+DESCRIPTION
+ATTACHMENT
+
+REMARKS
+Used for removing the side retainer.
+
+398477703
+
+DRIFT 2
+
+Used for installing the rear bearing race.
+
+398437700
+
+DRIFT
+
+Used for installing the side oil seal.
+
+398507702
+
+DUMMY SHAFT
+
+Used for adjusting pinion height and preload.
+
+398507703
+
+DUMMY COLLAR
+
+Used for adjusting pinion height and preload.
+
+ST-398457700
+
+ST-398477703
+
+ST-398437700
+
+ST-398507702
+
+ST-398507703
+
+DI-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+ILLUSTRATION
+
+TOOL NUMBER
+398517700
+
+DESCRIPTION
+REPLACER
+
+REMARKS
+Used for removing rear bearing cone.
+
+398487700
+
+DRIFT
+
+Used for installing side bearing cone.
+
+398507701
+
+DIFFERENTIAL
+CARRIER GAUGE
+
+Used for adjusting pinion height.
+
+398527700
+
+PULLER ASSY
+
+• Used for removing front oil seal.
+• Used for removing the side bearing race.
+
+398417700
+
+DRIFT
+
+Used for installing side bearing race.
+
+ST-398517700
+
+ST-398487700
+
+ST-398507701
+
+ST-398527700
+
+ST-398417700
+
+DI-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+ILLUSTRATION
+
+TOOL NUMBER
+28099PA090
+
+DESCRIPTION
+REMARKS
+OIL SEAL PROTEC- Used for installing the rear drive shaft to the rear
+TOR
+differential. (For oil seal protection)
+
+ST28099PA090
+
+28099PA100
+
+DRIVE SHAFT
+REMOVER
+
+Used for removing the rear drive shaft from rear
+differential.
+
+399703600
+
+PULLER ASSY
+
+Used for removing companion flange.
+
+899874100
+
+INSTALLER
+
+Used for installing the companion flange.
+
+18759AA000
+
+PULLER ASSY
+
+Used for removing the side bearing cone.
+
+ST28099PA100
+
+ST-399703600
+
+ST-899874100
+
+ST18759AA000
+
+DI-12
+

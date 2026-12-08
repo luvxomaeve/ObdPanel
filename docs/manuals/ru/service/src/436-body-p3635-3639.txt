@@ -1,0 +1,360 @@
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Fog Light System
+LIGHTING SYSTEM
+
+4. Front Fog Light System
+A: WIRING DIAGRAM
+Refer to “Front Fog Light System” in the wiring diagram. <Ref. to WI-109, WIRING DIAGRAM, Front
+Fog Light System.>
+
+B: INSPECTION
+1. FRONT FOG LIGHT SWITCH
+Measure the resistance between front fog light
+switch terminals. <Ref. to LI-10, INSPECTION,
+Combination Switch (Light).>
+
+2. FRONT FOG LIGHT RELAY
+1) Connect terminal No. 4 to the battery positive
+terminal and the terminal No. 3 to the battery negative terminal, and check the resistance value between the front fog light relay terminals.
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+
+LI-00001
+
+Continuity
+Yes
+No
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+
+2) If the result of the inspection is not at the standard value, replace the front fog light relay.
+
+C: NOTE
+For operation procedures of each component of the
+front fog light system, refer to the respective section.
+• Front fog light assembly: <Ref. to LI-26, Front
+Fog Light Assembly.>
+• Front fog light bulb: <Ref. to LI-28, Front Fog
+Light Bulb.>
+• Combination switch (light): <Ref. to LI-10, Combination Switch (Light).>
+• Combination base switch: <Ref. to LI-17, Combination Base Switch Assembly.>
+
+LI-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Turn Signal Light and Hazard Light System
+LIGHTING SYSTEM
+
+5. Turn Signal Light and Hazard
+Light System
+
+C: NOTE
+For operation procedures of each component of the
+turn signal and hazard light system, refer to the respective sections.
+• Rear combination light assembly: <Ref. to LI-30,
+Rear Combination Light Assembly.>
+• Front turn signal light bulb: <Ref. to LI-23, Front
+Turn Signal Light Bulb.>
+• Rear turn signal light bulb: <Ref. to LI-32, Rear
+Turn Signal Light Bulb.>
+• Combination switch (light): <Ref. to LI-10, Combination Switch (Light).>
+• Combination base switch: <Ref. to LI-17, Combination Base Switch Assembly.>
+• Side turn signal light assembly: <Ref. to LI-29,
+Side Turn Signal Light Assembly.>
+
+A: WIRING DIAGRAM
+Refer to “Turn Signal Light and Hazard Light System” in the wiring diagram. <Ref. to WI-118, WIRING DIAGRAM, Turn Signal Light and Hazard Light
+System.>
+
+B: INSPECTION
+1. TURN SIGNAL SWITCH
+Measure the resistance between turn signal switch
+terminals. <Ref. to LI-10, INSPECTION, Combination Switch (Light).>
+
+2. HAZARD SWITCH
+1) Measure the resistance between hazard switch
+terminals.
+
+4 3 2 1
+LI-00799
+
+Switch position
+OFF
+ON
+
+Terminal No.
+2 and 3
+
+Standard
+1 MΩ or more
+Less than 1 Ω
+
+2) If the result of the inspection is not at the standard value, replace the hazard switch.
+
+3. TURN SIGNAL AND HAZARD MODULE
+1) Connect the battery and turn signal light bulb to
+the module. The module is properly functioning if it
+blinks when power is supplied to the circuit.
+
+3
+2 1
+8 7 6 5 4
+
+LI-00262
+
+2) Replace the turn signal & hazard module if it is
+found defective.
+
+LI-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Back-up Light System
+LIGHTING SYSTEM
+
+6. Back-up Light System
+
+3. REFERENCE
+For operation procedures of each component of the
+back-up light system, refer to the respective section.
+• Rear combination light assembly: <Ref. to LI-30,
+Rear Combination Light Assembly.>
+• Back-up light bulb: <Ref. to LI-33, Back-up Light
+Bulb.>
+
+A: WIRING DIAGRAM
+Refer to “Back-up Light System” in the wiring diagram. <Ref. to WI-111, WIRING DIAGRAM, Backup Light System.>
+
+B: INSPECTION
+1. BACK-UP LIGHT SWITCH (MT MODEL)
+1) Measure the resistance between back-up light
+switch terminals.
+
+2 1
+
+LI-00263
+
+Switch position
+When shift lever is
+set in reverse
+position
+Other positions
+
+Terminal No.
+
+1 and 2
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+
+2) Replace the back-up light switch if the inspection
+result is not within the standard value.
+
+2. INHIBITOR SWITCH (AT MODEL)
+1) Measure the resistance between inhibitor switch
+terminals.
+5 4 3 2 1
+9 8 7 6
+
+LI-00863
+
+Switch position
+When the selector lever is in the
+“R” range
+Other positions
+
+Terminal No.
+
+7 and 8
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+
+2) Replace the inhibitor switch if the inspection result is not within the standard value.
+
+LI-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Stop Light System
+LIGHTING SYSTEM
+
+7. Stop Light System
+A: WIRING DIAGRAM
+Refer to “Stop Light System” in the wiring diagram.
+<Ref. to WI-112, WIRING DIAGRAM, Stop Light
+System.>
+
+B: INSPECTION
+1. STOP LIGHT SWITCH
+1) Measure the resistance between stop light
+switch terminals.
+
+2 1
+4 3
+
+LI-00887
+
+Switch position
+When brake pedal
+is depressed
+When brake pedal
+is released
+
+Terminal No.
+
+Standard
+Less than 1 Ω
+
+2 and 3
+1 MΩ or more
+
+2) Replace the stop light switch if the inspection result is not within the standard value.
+
+2. REFERENCE
+For operation procedures of each component of the
+stop light system, refer to the respective section.
+• Rear combination light assembly: <Ref. to LI-30,
+Rear Combination Light Assembly.>
+• Tail light/stop light bulb: <Ref. to LI-31, Tail/Stop
+Light Bulb.>
+• High-mounted stop light: <Ref. to LI-35, Highmounted Stop Light.>
+
+LI-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Room Light System
+LIGHTING SYSTEM
+
+8. Room Light System
+
+3. REFERENCE
+For operation procedures of each component of the
+room light system, refer to the respective section.
+• Spot map light: <Ref. to LI-36, Spot Map Light.>
+• Room light: <Ref. to LI-37, Room Light.>
+• Luggage room light: <Ref. to LI-38, Luggage
+Room Light.>
+• Door step light: <Ref. to LI-39, Door Step Light.>
+• Door switch: <Ref. to LI-46, Door Switch.>
+• Ignition switch illumination: <Ref. to LI-40, Ignition Switch Illumination.>
+
+A: WIRING DIAGRAM
+Refer to “Interior Light System” in the wiring diagram. <Ref. to WI-121, WIRING DIAGRAM, Interior Light System.>
+
+B: INSPECTION
+1. DOOR SWITCH
+1) Measure the resistance between door switch terminals.
+
+1
+2
+3
+
+LI-00007
+
+Switch position
+When door is
+opened
+When door is
+closed
+
+Terminal No.
+
+Standard
+Less than 1 Ω
+
+1 and 3
+1 MΩ or more
+
+2) Replace the door switch if the inspection result is
+not within the standard value.
+
+2. REAR GATE LATCH SWITCH
+1) Measure the resistance between rear gate latch
+switch terminals.
+
+4 3 2 1
+
+LI-00947
+
+Switch position
+When rear gate is
+opened
+When rear gate is
+closed
+
+Terminal No.
+
+Standard
+Less than 1 Ω
+
+3 and 4
+1 MΩ or more
+
+2) If the inspection result is not within the standard
+value, replace the rear gate latch and actuator assembly.
+
+LI-9
+

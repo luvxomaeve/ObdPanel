@@ -1,0 +1,340 @@
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil Filter
+LUBRICATION
+
+8. Engine Oil Filter
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+Do not tighten excessively, or oil may leak.
+1) Clean the oil filter installing surface of cylinder
+block.
+2) Obtain a new oil filter and apply a thin coat of engine oil to the seal rubber.
+3) Install the oil filter turning it by hand, being careful not to damage the seal rubber of the oil filter.
+• Tighten the oil filter (Black) with an outer diameter of 68 mm (2.68 in) (approx. 1 rotation) after the
+seal rubber of the oil filter comes in contact with cylinder block. When using a torque wrench, tighten to
+14 N·m (1.4 kgf-m, 10.3 ft-lb).
+• Tighten the oil filter (Blue) with an outer diameter
+of 67.4 mm (2.65 in) (approx. 7/8 rotation) after the
+seal rubber of the oil filter comes in contact with cylinder block. When using a torque wrench, tighten to
+12 N·m (1.2 kgf-m, 8.9 ft-lb).
+4) Return the service hole cover to its original position. (turbo model)
+5) Lower the vehicle.
+6) After installing, check the engine oil level and replenish it if necessary. <Ref. to LU(H4DOTC)-10,
+INSPECTION, Engine Oil.>
+
+CAUTION:
+If the engine oil is spilt over exhaust pipe or the
+under cover, wipe it off with cloth to avoid emitting smoke or causing a fire.
+1) Lift up the vehicle.
+2) Remove the service hole cover clip located on
+the under cover.
+
+LU-02456
+
+3) Rotate the service hole cover in the arrow direction.
+
+C: INSPECTION
+1) After installing the oil filter, run the engine and
+check for oil leakage around seal rubber.
+
+LU-02457
+
+4) Remove the oil filter.
+• Oil filter (Black)
+Remove using the ST.
+ST 18332AA000 OIL FILTER WRENCH (OUTER DIAMETER: 68 MM (2.68
+IN) FOR OIL FILTER)
+• Oil filter (Blue)
+Remove using a general tool (65/67 mm 14 Flutes).
+
+NOTE:
+The filter element and filter case are permanently
+jointed; therefore, interior cleaning is not necessary.
+2) Check the engine oil level. <Ref. to
+LU(H4DOTC)-10, INSPECTION, Engine Oil.>
+
+LU-02459
+
+LU(H4DOTC)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Lubrication System Trouble in General
+LUBRICATION
+
+9. Engine Lubrication System Trouble in General
+A: INSPECTION
+Before performing diagnostics, make sure that the engine oil level is correct and no oil leakage exists.
+Trouble
+
+Warning light remains ON.
+
+Warning light does not illuminate.
+
+Warning light flickers
+momentarily.
+
+Possible cause
+a. Oil pressure switch failure
+Cracked diaphragm or oil leakage within switch
+Broken spring or seized contacts
+b. Low oil pressure
+Clogging of oil filter
+Malfunction of oil by-pass valve in oil filter
+Malfunction of oil relief valve in oil pump
+Clogged oil passage
+Excessive tip clearance and side clearance of oil pump
+rotor
+Clogged oil strainer or broken pipe
+c. No oil pressure
+Insufficient engine oil (degradation, etc.)
+Broken pipe of oil strainer
+Stuck oil pump rotor
+a. Malfunction of combination meter
+b. Poor contact of switch contact points
+c. Disconnection of wiring
+a. Defective terminal contact
+b. Defective wiring harness
+c. Oil pressure switch failure
+Cracked diaphragm or oil leakage within switch
+Broken spring or seized contacts
+d. Low oil pressure
+Clogging of oil filter
+
+Corrective action
+Replace.
+Replace.
+Replace.
+Replace.
+Clean or replace.
+Clean.
+Replace.
+Clean or replace.
+Replace.
+Replace.
+Replace.
+Replace.
+Replace.
+Repair.
+Repair.
+Repair.
+Replace.
+Replace.
+Replace.
+
+Malfunction of oil by-pass valve in oil filter
+Malfunction of oil relief valve in oil pump
+Clogged oil passage
+Excessive tip clearance and side clearance of oil pump
+
+Replace.
+Clean or replace.
+Clean.
+
+Clogged oil strainer or broken pipe
+
+Clean or replace.
+
+rotor
+
+LU(H4DOTC)-29
+
+Replace.
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Lubrication System Trouble in General
+LUBRICATION
+
+LU(H4DOTC)-30
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+SPEED CONTROL SYSTEMS
+
+SP(H4DOTC)
+1.
+
+Page
+General Description ...................................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SPEED CONTROL SYSTEMS
+
+1. General Description
+A: SPECIFICATION
+Specifications for the turbo model are the same as
+the non-turbo model. <Ref. to SP(H4DO)-2, General Description.>
+
+SP(H4DOTC)-2
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+IGNITION
+
+IG(H4DOTC)
+1.
+2.
+3.
+
+Page
+General Description ...................................................................................2
+Spark Plug ..................................................................................................4
+Ignition Coil ................................................................................................7
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+IGNITION
+
+1. General Description
+A: SPECIFICATION
+Item
+Type
+Ignition system
+Manufacturer
+Manufacturer and type
+Thread size (diameter, pitch, length)
+mm
+Spark plug gap
+mm (in) Standard
+Electrode
+
+Ignition coil
+
+Spark plug
+
+Specifications
+FK0368
+Independent ignition coil
+Diamond Electric
+NGK: SILFR6A
+14, 1.25, 26.5
+0.7 — 0.8 (0.028 — 0.031)
+Iridium
+
+B: COMPONENT
+
+T1
+
+T2
+
+(2)
+(1)
+
+T2
+(1)
+(2)
+
+T1
+
+IG-02119
+
+(1)
+
+Spark plug
+
+(2)
+
+Ignition coil
+
+IG(H4DOTC)-2
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 16 (1.6, 11.8)
+T2: 21 (2.1, 15.5)
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+IGNITION
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap,
+protective goggles and protective shoes when performing any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be
+sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and
+nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified
+points.
+• Before disconnecting connectors of sensors or
+units, be sure to disconnect the ground cable from
+the battery.
+
+IG(H4DOTC)-3
+

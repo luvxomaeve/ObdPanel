@@ -1,0 +1,1048 @@
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+1
+
+2
+
+3
+
+Step
+CHECK WARNING LIGHT.
+Check whether the airbag warning light in the
+combination meter is lit.
+
+Check
+Does the airbag warning light
+illuminate?
+
+READ DTC.
+Is DTC displayed?
+1) Turn the ignition switch to OFF.
+2) Connect the Subaru Select Monitor to data
+link connector.
+3) Turn the ignition switch to ON and run the
+Subaru Select Monitor.
+4) Read the DTC. <Ref. to AB(diag)-29,
+OPERATION, Read Diagnostic Trouble Code
+(DTC).>
+NOTE:
+If the communication function of the Subaru Select Monitor cannot be executed properly,
+check the communication circuit. <Ref. to
+AB(diag)-25, COMMUNICATION FOR INITIALIZING IMPOSSIBLE, INSPECTION, Subaru Select Monitor.>
+5) Record all DTCs and freeze frame data.
+PERFORM DIAGNOSIS.
+Is DTC displayed?
+1) Verify the identification of the vehicle. <Ref.
+to AB(diag)-4, Identification.>
+2) Determine the possible cause from “List of
+Diagnostic Trouble Code (DTC)”. <Ref. to
+AB(diag)-38, List of Diagnostic Trouble Code
+(DTC).>
+3) Inspect the DTC using “List of Diagnostic
+Trouble Code (DTC)”.
+4) Repair the trouble cause.
+5) Perform the Clear Memory Mode. <Ref. to
+AB(diag)-31, Clear Memory Mode.>
+6) Perform the Inspection Mode. <Ref. to
+AB(diag)-30, Inspection Mode.>
+7) Read any other DTCs displayed.
+
+AB(diag)-2
+
+Yes
+Go to step 2.
+
+Go to step 3.
+
+No
+Perform the diagnosis according to
+phenomenon of
+the problem.
+Go to “Airbag
+Warning Light Failure” <Ref. to
+AB(diag)-34, Airbag Warning Light
+Failure.>.
+
+Perform the proce- Finish the diagnodure 1) to 5) in step sis.
+3.
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+2. Check List for Interview
+A: CHECK
+Customer’s name
+
+Inspector’s name
+
+Date vehicle brought in
+
+/
+
+/
+
+km
+V.I.N.
+miles
+
+Odometer reading
+Date problem occurred
+
+Weather
+
+Registration No.
+
+/
+
+/
+
+Registration year
+
+Vehicle operation
+
+/
+
+Fine
+Cloudy
+Rainy
+Snowy
+Others:
+
+Temperature
+
+Road condition
+
+/
+
+°C (
+
+°F)
+
+Flat road
+Uphill
+Downhill
+Gravel road
+Others:
+Starting
+Idling
+Driving
+Constant speed
+Accelerating
+Decelerating
+Turning
+Others:
+
+Details of problem
+
+Airbag warning light operation
+DTC output
+
+Normal (After turning the ignition switch to ON, lit for approximately 6 seconds and goes off.)
+Remains ON
+Remains OFF
+OK code
+DTC: (Code:
+)
+
+AB(diag)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Identification
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+3. Identification
+A: PROCEDURE
+Identify the vehicle using the chassis number, part number of the airbag control module or Subaru Select
+Monitor.
+NOTE:
+Proper identification is necessary to ensure proper diagnosis. Components are not interchangeable between
+airbag system Type A and Airbag System Type B.
+
+1. IDENTIFICATION METHOD USING CHASSIS NUMBER
+Type A
+Type B
+
+Chassis number: From #400018
+Chassis number: Before #400017
+
+2. IDENTIFICATION METHOD USING PART NUMBER OF AIRBAG CONTROL MODULE
+Type A
+Type B
+
+Except for the following part number
+98221SC100
+
+3. IDENTIFICATION METHOD USING SUBARU SELECT MONITOR
+1) Connect the Subaru Select Monitor, and display the main menu screen.
+2) On the main menu screen, select {Each System Check}.
+3) Check the description of the airbag system displayed on the system selection menu, and identify the system.
+Type A
+Type B
+
+Airbag system
+Airbag system B
+
+AB(diag)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+4. General Description
+A: CAUTION
+1. BEFORE STARTING ALL WORKS
+• When servicing a vehicle, be sure to turn the ignition switch to OFF, disconnect the ground cable
+from battery, and wait for 60 seconds or more before starting work.
+• The airbag system is fitted with a backup power
+supply. After disconnecting the battery ground cable, the airbag may operate if you do not wait for 60
+seconds or more before starting the service of airbag system.
+
+• When painting or performing sheet metal work
+on the front part of the vehicle, including the front
+wheel apron, front fender and front side frame, remove the front sub sensors and wiring harness of
+airbag system.
+• When painting or performing sheet metal work
+on the side of the vehicle including the side sill, center pillar and front and rear doors, or on the rear
+floor pan or around the rear crossmember, remove
+the side airbag sensors, curtain airbag sensor, satellite safing sensor and wiring harness of the airbag
+system.
+
+NG
+N
+G
+AB-01542
+IN-00203
+
+• If the airbag warning light illuminates, check or
+repair the vehicle immediately to prevent it from airbag system malfunction.
+• Do not allow water or oil to come in contact with
+the connector terminals. Also, do not touch the connector terminals directly.
+
+• When attaching the steering wheel and steering
+roll connector, be sure to adjust the steering roll
+connector.
+
+2. BEFORE STARTING PARTS REPLACEMENT
+• If any of the airbag sensors, airbag module, airbag control module, pretensioner, harness or satellite safing sensor cover is deformed or damaged,
+replace with new parts.
+
+NG
+N
+G
+AB-01540
+
+• If damage, open circuit or rust is found on airbag
+system wiring harness, do not use a soldering
+equipment to repair. Replace the faulty harness
+with a new genuine part.
+
+NG
+N
+G
+AB-01539
+
+AB(diag)-5
+
+NG
+N
+G
+AB-01534
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• Install the wiring harness securely with the specified clips to avoid interference or tangled with other
+parts.
+
+• Do not drop each airbag module, airbag control
+module and each sensor, or store these parts under high temperature of 85°C (185°F) or more, or
+let water, oil or grease get on them; the internal
+parts may be damaged or the reliability may be decreased.
+
+AB-00125
+
+• Do not use the airbag or pretensioner parts from
+other vehicles. Always replace the defective parts
+with new parts.
+• Never reuse any activated airbag module and
+pretensioner.
+• Do not discard undeployed airbag or pretensioner.
+• When airbag control module, front sub sensor,
+side airbag sensor, curtain airbag sensor and satellite safing sensor are removed, do not reuse the
+bolts and nuts of them. Always replace with the
+specified new bolts and nuts.
+• When attaching the steering wheel and steering
+roll connector, be sure to adjust the steering roll
+connector.
+• After removing each parts of the airbag system,
+keep them with the pad side facing upward on a
+dry, clean and flat surface away from heat, light
+sources, moisture and dust.
+
+NG
+NG
+AB-01538
+
+• When storing a removed airbag module, do not
+place it with the pad side facing downward. Do not
+place any objects on the airbag module. Do not pile
+up the airbag module. If the pad of the airbag module is in contact with other objects, it may cause a
+serious accident if the airbag accidentally operates.
+
+AB-00056
+
+AB(diag)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• Driver’s airbag module
+
+• Do not disassemble driver’s airbag module, passenger’s airbag module, side or curtain airbag
+modules, or pretensioner.
+
+OK
+OK
+
+NG
+NG
+
+NG
+NG
+
+AB-01541
+
+• The removed front seat with airbag module must
+be kept at least 200 mm (8 in) away from walls and
+other objects.
+
+(1)
+AB-02148
+
+• Passenger’s airbag module and side airbag
+module
+AB-00128
+
+O
+OK
+
+(1) 200 mm (8 in) or more
+
+3. BEFORE STARTING TROUBLESHOOTING
+• Even if any part must be replaced as the result of
+troubleshooting, do not use an airbag part or pretensioner part from other vehicles. Always replace
+the defective parts with new parts.
+• When checking the airbag system, be sure to
+use a digital circuit tester. Use of an analog circuit
+tester may cause the airbag to activate erroneously
+due to a minimal current inside tester.
+
+N
+NG
+
+OK
+K
+NG
+N
+G O
+
+AB-02149
+
+AB-01535
+
+AB(diag)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• Do not allow water or oil to come in contact with
+the connector terminals. Also, do not touch the connector terminals directly.
+
+• If damage, open circuit or rust is found on airbag
+system wiring harness, do not use a soldering
+equipment to repair. Replace the faulty harness
+with a new genuine part.
+
+NG
+N
+G
+
+NG
+N
+G
+
+AB-01540
+
+• When checking, use a test harness (1). Damage
+to connector terminal causes malfunction. Do not
+directly put the tester probe on airbag connector
+terminal.
+
+AB-01539
+
+B: INSPECTION
+Measure the battery voltage and check electrolyte.
+Standard voltage: 12 V
+Specific gravity: 1.260 or more
+
+NG
+N
+G
+OK
+O
+K
+(1)
+
+AB-01536
+
+• Do not check continuity of the airbag modules for
+driver’s side, passenger’s side and curtain, or the
+pretensioner.
+
+NG
+NG
+AB-01537
+
+AB(diag)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+C: PREPARATION TOOL
+CAUTION:
+To measure the voltage and resistance of airbag system component, be sure to use the specified test
+harness.
+
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+TOOL NUMBER
+98299FA030
+
+DESCRIPTION
+TEST HARNESS H
+
+REMARKS
+Used when measuring voltage and resistance of
+front sub sensor and satellite safing sensor.
+
+ST1B022XU0
+
+• TEST HARNESS H
+ILLUSTRATION
+2H
+1H
+3H
+
+ST98299FA030
+
+3H
+
+2H
+
+3
+
+1
+
+4
+
+2
+
+5
+
+2
+
+6
+
+1
+1H
+
+3H
+
+2H
+
+1H
+
+1
+2
+3 4 5 6
+
+1 2
+
+2 1
+
+AB-00720
+
+AB(diag)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS N
+ILLUSTRATION
+
+TOOL NUMBER
+98299SA000
+
+DESCRIPTION
+TEST HARNESS N
+
+REMARKS
+Used when measuring voltage and resistance of
+driver’s airbag module, curtain airbag module,
+and seat belt pretensioner.
+
+2N
+
+1N
+
+ST98299SA000
+
+2N
+
+1N
+
+1
+
+2
+
+2
+
+1
+
+1N
+2N
+
+2
+1
+
+1
+
+2
+
+AB-00928
+
+AB(diag)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS P
+ILLUSTRATION
+
+TOOL NUMBER
+98299SA020
+
+DESCRIPTION
+TEST HARNESS P
+
+REMARKS
+Used when measuring voltage and resistance of
+driver’s airbag module and passenger’s airbag
+module.
+
+2P
+1P
+3P
+
+ST98299SA020
+
+1
+1P
+
+2
+
+2P
+
+1
+
+2
+
+3P
+
+4
+
+3
+
+4
+4
+
+3
+
+2
+
+1
+
+3
+2
+1
+
+3
+
+4
+AB-00679
+
+AB(diag)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS Q
+ILLUSTRATION
+
+TOOL NUMBER
+98299SA040
+
+DESCRIPTION
+TEST HARNESS Q
+
+REMARKS
+Used when measuring voltage and resistance of
+driver’s airbag module.
+
+2Q
+
+1Q
+
+ST98299SA040
+
+2Q
+
+1Q
+
+1
+
+2
+
+2
+
+1
+
+1Q
+2Q
+
+2
+1
+
+1
+
+2
+
+AB-00929
+
+AB(diag)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS AG
+ILLUSTRATION
+
+TOOL NUMBER
+98299AG070
+
+DESCRIPTION
+TEST HARNESS
+AG
+
+ST98299AG070
+
+AB(diag)-13
+
+REMARKS
+Used when measuring voltage and resistance of
+airbag control module.
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+2AG
+
+1AG
+
+1 2 3 4 5 6 7 8 9 10
+
+3AG
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+
+4AG
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14
+
+45
+46
+49
+50
+35
+48
+42
+47
+41
+39
+29
+32
+30
+31
+44
+26
+27
+25
+28
+59
+62
+60
+61
+34
+43
+33
+2
+3
+1
+4
+40
+37
+76
+36
+19
+38
+54
+70
+52
+69
+10
+51
+9
+53
+55
+67
+56
+68
+7
+12
+8
+78
+74
+77
+75
+11
+20
+18
+21
+17
+64
+15
+72
+23
+22
+73
+71
+24
+63
+16
+5
+13
+6
+14
+65
+57
+66
+58
+
+5AG
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+7AG
+
+2 3 4 5
+
+2 3 4 5
+
+8AG
+
+6AG
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+
+AB-01902
+
+AB(diag)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1AG
+
+62 61 60 59 58 57 56 55
+70 69 68 67 66 65 64 63
+78 77 76 75 74 73 72 71
+
+34 33 32 31 30 29 28 27 26 25
+44 43 42 41 40 39 38 37 36 35
+54 53 52 51 50 49 48 47 46 45
+
+8 7 6 5 4 3 2 1
+16 15 14 13 12 11 10 9
+24 23 22 21 20 19 18 17
+
+2AG
+
+4AG
+
+1 2
+3 4
+5 6 7 8 9 10
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14
+
+6AG
+
+5AG
+
+3AG
+
+8AG
+
+7AG
+
+1 2 3 4
+5 6 7 8
+9 10 11 12 13 14 15 16 17 18
+
+1 2 3 4
+5 6 7
+8 9 10 11 12 13 14 15 16
+
+1 2 3 4 5
+6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+2
+1
+6 5 4 3
+
+1
+2
+3 4 5 6
+
+AB-01781
+
+• TEST HARNESS AJ
+ILLUSTRATION
+
+TOOL NUMBER
+98299FG000
+
+DESCRIPTION
+REMARKS
+TEST HARNESS AJ Used when measuring power supply and resistance of side airbag harness.
+
+ST98299FG000
+
+2
+
+1
+
+1
+
+2
+
+3AJ
+
+1AJ
+
+1
+2
+3
+
+1
+
+2
+
+3
+
+4
+
+4
+3
+
+4
+
+3
+
+4
+
+2AJ
+
+AB-01852
+
+AB(diag)-15
+

@@ -1,0 +1,733 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PERIODIC MAINTENANCE SERVICES
+
+PM
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+
+Page
+General Description ...................................................................................2
+Schedule ....................................................................................................3
+Engine Oil ...................................................................................................6
+Engine Oil Filter ........................................................................................10
+Spark Plug ................................................................................................12
+V-belt ........................................................................................................15
+Timing Belt ...............................................................................................19
+Fuel Line ..................................................................................................21
+Fuel Filter .................................................................................................22
+Air Cleaner Element .................................................................................23
+Cooling System ........................................................................................27
+Engine Coolant .........................................................................................29
+Clutch System ..........................................................................................31
+Transmission Gear Oil .............................................................................32
+Automatic Transmission Fluid ..................................................................33
+Front & Rear Differential Gear Oil ............................................................35
+Brake Line ................................................................................................37
+Brake Fluid ...............................................................................................39
+Disc Brake Pad and Disc .........................................................................40
+Parking Brake ...........................................................................................41
+Suspension ..............................................................................................42
+Wheel Bearing ..........................................................................................44
+Axle Boots & Joints ..................................................................................45
+Tire Rotation .............................................................................................46
+Steering System (Power Steering) ...........................................................47
+A/C Filter ..................................................................................................50
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+PERIODIC MAINTENANCE SERVICES
+
+1. General Description
+A: GENERAL DESCRIPTION
+Be sure to perform periodic maintenance in order to
+maintain vehicle performance and find problems
+before they occur.
+
+PM-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Schedule
+PERIODIC MAINTENANCE SERVICES
+
+2. Schedule
+A: MAINTENANCE SCHEDULE 1
+1. MODELS WITH US SPECIFICATION
+MAINTENANCE INTERVAL
+[Number of months or km (miles), whichever occurs first]
+Months
+× 1,000 km
+× 1,000 miles
+Engine oil
+Engine oil filter
+Spark plug
+Drive belt(s)
+
+3
+
+7.5
+
+15
+
+22.5
+
+30
+
+37.5
+
+45
+
+52.5
+
+60
+
+67.5
+
+75
+
+82.5
+
+90
+
+97.5 105 112.5 120 132
+
+12
+
+24
+
+36
+
+48
+
+60
+
+72
+
+84
+
+96
+
+108 120 132 144 156 168
+
+3
+
+7.5
+
+15
+
+22.5
+
+30
+
+37.5
+
+45
+
+52.5
+
+60
+
+67.5
+
+75
+
+82.5
+
+90
+
+97.5 105 112.5 120 132
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+R
+R
+
+I
+
+R
+R
+R
+I
+
+I
+
+I
+
+I
+
+R
+
+5 Timing belt
+
+I
+
+I
+
+I
+
+R
+
+6 Fuel line
+7 Fuel filter
+8 Air cleaner
+element
+9 Cooling system
+10 Engine coolant
+
+(I)
+
+(I)
+R
+R
+
+(I)
+
+1
+2
+3
+4
+
+R
+
+R
+R
+
+I
+
+I
+
+P
+
+R
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+R
+I
+
+I
+I
+
+I
+
+I
+
+I
+I
+
+I
+I
+
+I
+I
+
+I
+
+I
+
+I
+
+P
+
+P
+I
+
+P
+
+P
+I
+
+P
+
+I
+
+I
+R
+I
+
+I
+
+I
+R
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+I
+(I)
+I
+
+I
+I
+
+I
+I
+
+I
+I
+
+I
+
+I
+
+I
+
+I
+I
+(I)
+I
+
+P
+I
+
+I
+
+P
+
+P
+I
+
+P
+
+P
+I
+
+I
+
+P
+
+Replace every 12 months or 12,000 km (7,500 miles)
+
+Symbol
+R: Replace
+I: Inspection
+P: Perform
+(I): Inspections recommended for vehicle safety
+
+PM-3
+
+Nonturbo
+model
+Turbo
+model
+Turbo
+model
+Note (1)
+Note (1)
+Note (2)
+
+I
+I
+
+I
+
+I
+
+R
+R
+
+I
+
+I
+I
+R
+I
+
+P
+I
+
+R
+R
+R
+I
+
+I
+R
+R
+
+I
+I
+I
+Replace after the first 11 years or 220,000 km (137,500 miles),
+and every six years or 120,000 km (75,000 miles) thereafter
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+11 Clutch system
+12 Transmission
+gear oil
+13 ATF
+14 Front & rear differential gear oil
+15 Brake line
+16 Brake fluid
+17 Disc brake pad
+and disc
+18 Brake linings
+and drums
+19 Parking brake
+20 Suspension
+21 Wheel bearing
+22 Axle boots and
+joints
+23 Tire rotation
+24 Steering system
+(Power steering)
+25 Air conditioner
+filter
+
+R
+R
+
+180
+
+192 220 Remarks
+
+4.8
+
+P
+I
+
+P
+
+P
+I
+
+P
+
+Note (3)
+
+Note (4)
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Schedule
+PERIODIC MAINTENANCE SERVICES
+NOTE:
+1. This inspection is not necessary to observe exhaust gas regulations or is the responsibility of the manufacturer under the current
+basic EPA regulations that must observed by law.
+2. Replace the air cleaner element more frequently than the periodic replacement if the vehicle is being used in an excessively dusty
+environment.
+3. Replace the tires if the tread-wear indicator has cause a bar-shaped cut across the tread. The indicator will appear when the remaining amount of tread is less than 1.6 mm (0.063 in).
+4. Replace the air conditioner filter more frequently than the periodic replacement if the vehicle is being used in an excessively dusty
+environment.
+
+PM-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Schedule
+PERIODIC MAINTENANCE SERVICES
+
+B: MAINTENANCE SCHEDULE 2
+Item
+
+Engine oil
+
+Maintenance
+interval
+
+Every 3.75 months
+6,000 km
+3,750 miles
+Engine oil filter Every 3.75 months
+6,000 km
+3,750 miles
+Fuel filter
+Every 15 months
+Every 24,000 km
+Every 15,000 miles
+Fuel line
+Every 15 months
+Every 24,000 km
+Every 15,000 miles
+Transmission
+Every 15 months
+gear oil
+Every 24,000 km
+Every 15,000 miles
+ATF
+Every 15 months
+Every 24,000 km
+Every 15,000 miles
+Front & rear dif- Every 15 months
+ferential gear
+Every 24,000 km
+oil
+Every 15,000 miles
+Brake line
+Every 15 months
+Every 24,000 km
+Every 15,000 miles
+Brake fluid
+Every 15 months
+Every 24,000 km
+Every 15,000 miles
+Disc brake pad Every 15 months
+and disc
+Every 24,000 km
+Every 15,000 miles
+Brake linings
+Every 15 months
+and drums
+Every 24,000 km
+Every 15,000 miles
+Parking brake
+Every 15 months
+Every 24,000 km
+Every 15,000 miles
+Suspension
+Every 7.5 months
+Every 12,000 km
+Every 7,500 miles
+Axle boots and Every 7.5 months
+joints
+Every 12,000 km
+Every 7,500 miles
+Steering sysEvery 7.5 months
+tem (Power
+Every 12,000 km
+steering)
+Every 7,500 miles
+
+Repeat
+short
+distance
+driving
+
+Repeat
+driving on
+bumpy
+muddy road
+
+Driving in
+extremely
+cold weather
+
+Area where
+salt or other
+corrosive
+substance
+used, or
+coastal area
+
+High
+humidity or
+mountain
+area
+
+Repeat
+towing trailer
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+I
+
+I
+
+R
+
+R
+
+R
+
+I
+
+I
+
+I
+
+I
+
+R
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+PM-5
+

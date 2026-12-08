@@ -1,0 +1,998 @@
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+P: DTC U1300 CAN-LS MALFUNCTION
+DTC DETECTING CONDITION:
+Open or short in low speed CAN circuit
+TROUBLE SYMPTOM:
+Low speed CAN communication is not normal.
+WIRING DIAGRAM:
+COMBINATION
+METER
+
+ON : WITHOUT NAVIGATION
+
+i10
+
+AA : AUTO A/C
+
+26
+
+27
+
+VN : MODEL WITH DVD NAVIGATION
+
+i88
+
+A:
+
+i85
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+A:
+
+A:
+
+VN
+
+VN
+
+A:
+
+i85
+
+AUDIO
+
+i50
+
+i88
+
+i50
+
+NAVIGATION
+UNIT
+
+i106
+
+1 2 3 4 5 6 7 8 9 10 11 12
+13 14 15 16 17 18 19 20 21 22 23 24
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+A6
+
+ON
+
+i107
+
+AUTO A/C
+CONTROL
+MODULE
+
+A:
+
+A18
+
+ON
+
+A11
+
+A12
+
+CAN JOINT
+CONNECTOR
+
+*1
+*1
+AA
+
+19
+
+*1
+*1
+
+*1
+*1
+*1
+*1
+
+i106
+
+A1
+
+A9
+
+i84
+
+AA
+
+A:
+
+20
+
+BODY INTEGRATED UNIT
+
+CAN JOINT
+CONNECTOR
+
+* 1 : TERMINAL No. OPTIONAL ARRANGEMENT
+
+i107
+
+1 2 3 4
+
+i10
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+LAN00731
+
+1
+
+Step
+Check
+Is U1300 a current malfuncCHECK DTC.
+Read the DTC of body integrated unit using
+tion?
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+OPERATION, Subaru Select Monitor.>
+
+LAN(diag)-65
+
+Yes
+Go to step 2.
+
+No
+Go to step 7.
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+CHECK DTC.
+Is U1300 a current malfunc1) Disconnect all connectors (i84, i10, i88, i85 tion?
+or i50) that are connected to low speed CAN
+communication line.
+2) Connect the disconnected connectors.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is harness normal?
+1) Turn the ignition switch to OFF.
+2) Disconnect all connectors (i84, i10, i88, i85
+or i50) that are connected to low speed CAN
+communication line.
+3) Using the tester, check for open, short
+(power supply-output short, GND-output short)
+in the harness.
+Connector & terminal
+(i84) No. 1 — (i10) No. 27 (combination
+meter):
+(i84) No. 9 — (i10) No. 26 (combination
+meter):
+(i84) No. 1 — (i88) No. 20 (A/C):
+(i84) No. 9 — (i88) No. 19 (A/C):
+(i84) No. 1 — (i85) No. 12 (audio):
+(i84) No. 9 — (i85) No. 11 (audio):
+(i84) No. 1 — (i50) No. 18 (navigation):
+(i84) No. 9 — (i50) No. 6 (navigation):
+CHECK AUDIO OR NAVIGATION.
+Is U1300 a current malfunc1) Connect the disconnected connectors.
+tion?
+2) Disconnect the connector of navigation (i50)
+or audio (i85).
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK AUTO A/C CONTROL MODULE.
+Is U1300 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Connect the audio or navigation connectors.
+3) Disconnect the auto A/C control module
+connector (i88).
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK BODY INTEGRATED UNIT.
+Is U1300 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Connect the auto A/C control module.
+3) Replace the body integrated unit of your
+vehicle with the body integrated unit from other
+vehicle, which is working normally.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is U1300 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Shake the harness used for CAN communication circuit.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+LAN(diag)-66
+
+Yes
+Go to step 3.
+
+No
+Go to step 7.
+
+Go to step 4.
+
+Repair or replace
+the harness.
+
+Go to step 5.
+
+Replace the navigation or audio.
+<Ref. to ET-9,
+REMOVAL,
+Audio.>
+
+Go to step 6.
+
+Replace the auto
+A/C control module. <Ref. to AC35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+Replace the combination meter.
+<Ref. to IDI-22,
+REMOVAL, Combination Meter.>
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+REMOVAL, Body
+Integrated Unit.>
+
+Repair or replace
+the harness.
+
+Go to step 8.
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+8
+
+Step
+Check
+Yes
+No
+CHECK CONNECTOR.
+Is there poor contact at discon- Repair the connec- Temporary com1) Turn the ignition switch to OFF.
+nected connector?
+tor terminal, or
+munication failure
+2) Disconnect the connector that is connected
+replace harness. occurs.
+to low speed CAN circuit.
+
+LAN(diag)-67
+
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+Q: DTC U1301 CAN-LS COUNTER ABNORMAL
+DTC DETECTING CONDITION:
+Communication is unstable because of low speed CAN communication error.
+TROUBLE SYMPTOM:
+Display error may occur in fuel gauge because the CAN communication is not transmitted (sending/receiving) normally.
+WIRING DIAGRAM:
+COMBINATION
+METER
+
+ON : WITHOUT NAVIGATION
+
+i10
+
+AA : AUTO A/C
+
+26
+
+27
+
+VN : MODEL WITH DVD NAVIGATION
+
+A:
+
+i88
+
+A:
+
+i85
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+A:
+
+i50
+
+i50
+
+VN
+
+VN
+NAVIGATION
+UNIT
+
+i106
+
+i88
+
+i84
+
+A:
+
+i85
+
+AUDIO
+
+1 2 3 4 5 6 7 8 9 10 11 12
+13 14 15 16 17 18 19 20 21 22 23 24
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+A6
+
+ON
+
+i107
+
+AUTO A/C
+CONTROL
+MODULE
+
+A:
+
+A18
+
+ON
+
+A11
+
+A12
+
+CAN JOINT
+CONNECTOR
+
+*1
+*1
+AA
+
+19
+
+*1
+*1
+
+*1
+*1
+*1
+*1
+
+i106
+
+A1
+
+A9
+
+i84
+
+AA
+
+A:
+
+20
+
+BODY INTEGRATED UNIT
+
+CAN JOINT
+CONNECTOR
+
+* 1 : TERMINAL No. OPTIONAL ARRANGEMENT
+
+i107
+
+1 2 3 4
+
+i10
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+LAN00731
+
+1
+
+2
+
+Step
+CHECK DTC.
+Read the DTC of body integrated unit using
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+OPERATION, Subaru Select Monitor.>
+CHECK DTC.
+Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+Check
+Are there DTC U1300 or
+U1302?
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC.
+
+Is U1301 a current malfunction?
+
+Go to step 3.
+
+LAN(diag)-68
+
+Go to step 9.
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+CHECK DTC.
+Is U1301 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect all connectors (i84, i10, i88, i85
+or i50) that are connected to low speed CAN
+communication line.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is harness normal?
+1) Turn the ignition switch to OFF.
+2) Disconnect all connectors (i84, i10, i88, i85
+or i50) that are connected to low speed CAN
+communication line.
+3) Using the tester, check for open, short
+(power supply-output short, GND-output short)
+in the harness.
+Connector & terminal
+(i84) No. 1 — (i10) No. 27 (combination
+meter):
+(i84) No. 9 — (i10) No. 26 (combination
+meter):
+(i84) No. 1 — (i88) No. 20 (A/C):
+(i84) No. 9 — (i88) No. 19 (A/C):
+(i84) No. 1 — (i85) No. 12 (audio):
+(i84) No. 9 — (i85) No. 11 (audio):
+(i84) No. 1 — (i50) No. 18 (navigation):
+(i84) No. 9 — (i50) No. 6 (navigation):
+CHECK AUDIO OR NAVIGATION.
+Is U1301 a current malfunc1) Connect the disconnected connectors.
+tion?
+2) Disconnect the connector of navigation (i50)
+or audio (i85).
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK AUTO A/C CONTROL MODULE.
+Is U1301 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Connect the audio or navigation module.
+3) Disconnect the auto A/C control module
+connector (i88).
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK COMBINATION METER.
+Is the self-diagnosis of combi1) Turn the ignition switch to OFF.
+nation meter OK?
+2) Connect the disconnected connectors.
+3) Perform the self-diagnosis of combination
+meter. <Ref. to IDI-5, SELF-DIAGNOSIS,
+INSPECTION, Combination Meter System.>
+CHECK BODY INTEGRATED UNIT.
+Is U1301 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect all connectors (i84, i10, i88, i85
+or i50) that are connected to low speed CAN
+communication line.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+LAN(diag)-69
+
+Yes
+Go to step 4.
+
+No
+Go to step 9.
+
+Go to step 5.
+
+Repair or replace
+the harness.
+
+Go to step 6.
+
+Replace the audio
+or navigation.
+<Ref. to ET-9,
+REMOVAL,
+Audio.>
+
+Go to step 7.
+
+Replace the auto
+A/C control module. <Ref. to AC35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+Go to step 8.
+
+Replace the combination meter.
+<Ref. to IDI-22,
+REMOVAL, Combination Meter.>
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+REMOVAL, Body
+Integrated Unit.>
+
+Go to step 9.
+
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+9
+
+10
+
+Step
+Check
+Yes
+No
+CHECK HARNESS.
+Is U1301 a current malfuncRepair or replace Go to step 10.
+1) Turn the ignition switch to OFF.
+tion?
+the harness.
+2) Shake the harness used for low speed CAN
+communication circuit.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK CONNECTOR.
+Is there poor contact of connec- Repair the connec- Temporary com1) Turn the ignition switch to OFF.
+tor terminal?
+tor terminal, or
+munication failure
+2) Disconnect all connectors (i84, i10, i88, i85
+replace harness. occurs.
+or i50) that are connected to low speed CAN
+communication line.
+
+LAN(diag)-70
+
+12FO_US.book
+
+71 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+R: DTC U1302 CAN-LS BUS OFF
+DTC DETECTING CONDITION:
+Integrated unit communication is shut down because of low speed CAN communication error.
+TROUBLE SYMPTOM:
+Display error may occur in fuel gauge because the CAN communication is not transmitted (sending/receiving) normally.
+WIRING DIAGRAM:
+COMBINATION
+METER
+
+ON : WITHOUT NAVIGATION
+
+i10
+
+AA : AUTO A/C
+
+26
+
+27
+
+VN : MODEL WITH DVD NAVIGATION
+
+i88
+
+A:
+
+i85
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+A:
+
+A:
+
+VN
+
+VN
+
+A:
+
+i85
+
+AUDIO
+
+i50
+
+i88
+
+i50
+
+NAVIGATION
+UNIT
+
+i106
+
+1 2 3 4 5 6 7 8 9 10 11 12
+13 14 15 16 17 18 19 20 21 22 23 24
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+A6
+
+ON
+
+i107
+
+AUTO A/C
+CONTROL
+MODULE
+
+A:
+
+A18
+
+ON
+
+A11
+
+A12
+
+CAN JOINT
+CONNECTOR
+
+*1
+*1
+AA
+
+19
+
+*1
+*1
+
+*1
+*1
+*1
+*1
+
+i106
+
+A1
+
+A9
+
+i84
+
+AA
+
+A:
+
+20
+
+BODY INTEGRATED UNIT
+
+CAN JOINT
+CONNECTOR
+
+* 1 : TERMINAL No. OPTIONAL ARRANGEMENT
+
+i107
+
+1 2 3 4
+
+i10
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+LAN00731
+
+1
+
+Step
+Check
+Is U1302 a current malfuncCHECK DTC.
+Read the DTC of body integrated unit using
+tion?
+Subaru Select Monitor. <Ref. to LAN(diag)-14,
+OPERATION, Subaru Select Monitor.>
+
+LAN(diag)-71
+
+Yes
+Go to step 2.
+
+No
+Go to step 8.
+
+12FO_US.book
+
+72 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+LAN SYSTEM (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+CHECK DTC.
+Is U1302 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Disconnect all connectors (i84, i10, i88, i85
+or i50) that are connected to low speed CAN
+communication line.
+3) Connect the disconnected connectors.
+4) Turn the ignition switch to ON.
+5) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+CHECK HARNESS.
+Is harness normal?
+1) Turn the ignition switch to OFF.
+2) Disconnect all connectors (i84, i10, i88, i85
+or i50) that are connected to low speed CAN
+communication line.
+3) Using the tester, check for open, short
+(power supply-output short, GND-output short)
+in the harness.
+Connector & terminal
+(i84) No. 1 — (i10) No. 27 (combination
+meter):
+(i84) No. 9 — (i10) No. 26 (combination
+meter):
+(i84) No. 1 — (i88) No. 20 (A/C):
+(i84) No. 9 — (i88) No. 19 (A/C):
+(i84) No. 1 — (i85) No. 12 (audio):
+(i84) No. 9 — (i85) No. 11 (audio):
+(i84) No. 1 — (i50) No. 18 (navigation):
+(i84) No. 9 — (i50) No. 6 (navigation):
+CHECK HARNESS.
+Is the resistance 1 MΩ or
+1) Connect the disconnected connectors.
+more?
+2) Using the tester, measure the resistance
+between harness connector and chassis
+ground.
+Connector & terminal
+(i84) No. 1 — Chassis ground:
+(i84) No. 9 — Chassis ground:
+CHECK HARNESS.
+Is the voltage less than 6 V?
+1) Turn the ignition switch to ON.
+2) Using the tester, measure the voltage
+between harness connector and chassis
+ground.
+Connector & terminal
+(i84) No. 1 (+) — Chassis ground (–):
+(i84) No. 9 (+) — Chassis ground (–):
+Is there any control module
+CHECK HARNESS.
+With the tester connected, disconnect control whose voltage has changed?
+module.
+Is there any control module
+whose resistance has
+changed?
+
+7
+
+CHECK HARNESS.
+With the tester connected, disconnect control
+module.
+
+8
+
+CHECK HARNESS.
+Is U1302 a current malfunc1) Turn the ignition switch to OFF.
+tion?
+2) Shake the harness used for low speed CAN
+communication circuit.
+3) Turn the ignition switch to ON.
+4) Read the DTC of body integrated unit using
+Subaru Select Monitor.
+
+LAN(diag)-72
+
+Yes
+Go to step 3.
+
+No
+Go to step 8.
+
+Go to step 4.
+
+Repair or replace
+the harness.
+
+Go to step 5.
+
+Go to step 7.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+REMOVAL, Body
+Integrated Unit.>
+
+Go to step 6.
+
+Replace the con- Repair or replace
+trol module whose the short circuit of
+voltage has
+the harness.
+changed.
+Replace the con- Repair or replace
+trol module whose the short circuit of
+the harness.
+resistance has
+changed.
+Repair or replace Go to step 9.
+the open, short circuit of the harness.
+

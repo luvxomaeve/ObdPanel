@@ -1,0 +1,432 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+SECURITY AND LOCKS
+
+SL
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+
+Page
+General Description ...................................................................................2
+Door Lock Control System .........................................................................8
+Keyless Entry System ..............................................................................13
+Security System .......................................................................................24
+Front Inner Remote ..................................................................................28
+Front Outer Handle ..................................................................................29
+Front Door Latch and Door Lock Actuator Assembly ...............................30
+Rear Inner Remote ...................................................................................31
+Rear Outer Handle ...................................................................................32
+Rear Door Latch and Door Lock Actuator Assembly ...............................33
+Rear Gate Opener Button ........................................................................34
+Rear Gate Latch and Actuator Assembly .................................................35
+Front Hood Lock Assembly ......................................................................36
+Remote Openers ......................................................................................37
+Ignition Key Lock ......................................................................................38
+Key Lock Cylinders ..................................................................................39
+Security Control Module ...........................................................................40
+Impact Sensor ..........................................................................................41
+Keyless Entry Control Module ..................................................................42
+Keyless Buzzer ........................................................................................43
+Body Integrated Unit ................................................................................44
+Transmitter ...............................................................................................45
+Immobilizer Control Module .....................................................................47
+Immobilizer Antenna ................................................................................48
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SECURITY AND LOCKS
+
+1. General Description
+A: COMPONENT
+1. DOOR LOCK ASSEMBLY
+(4)
+
+(5)
+
+(A)
+(3)
+
+T2
+(6)
+(7)
+
+(2)
+T2
+
+T1
+
+(1)
+(8)
+
+T3
+
+(B)
+(4)
+
+(3)
+
+T1
+
+(9)
+
+(6)
+T2
+(10)
+(1)
+T2
+T3
+
+(8)
+
+SL-00860
+
+(A)
+
+Front
+
+(B)
+
+Rear
+
+(1)
+(2)
+
+(6)
+(7)
+
+(3)
+(4)
+
+Inner remote ASSY
+Front door latch and door lock
+actuator ASSY
+Door outer handle
+Door outer handle cover
+
+(5)
+
+Key cylinder (driver’s side only)
+
+(10)
+
+Door outer handle spacer
+Front door outer handle frame
+ASSY
+Striker
+Rear door latch and door lock
+actuator ASSY
+Rear door outer handle frame
+ASSY
+
+(8)
+(9)
+
+SL-2
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.5 (0.66, 4.8)
+T2: 7.5 (0.76, 5.5)
+T3: 18 (1.84, 13.3)
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SECURITY AND LOCKS
+
+2. REAR GATE LOCK
+
+(1)
+
+T
+
+T
+
+(2)
+
+SL-00724
+
+(1)
+(2)
+
+Rear gate latch and actuator ASSY
+Striker
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 25 (2.55, 18.4)
+
+SL-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SECURITY AND LOCKS
+
+3. FRONT HOOD LOCK AND REMOTE OPENERS
+(A)
+
+(B)
+
+(4)
+
+(3)
+(1)
+T2
+
+T2
+T2
+(2)
+
+(2)
+
+(5)
+T1
+
+SL-01405
+
+(A)
+
+Fuel lock release
+
+(B)
+
+Hood lock release
+
+(1)
+(2)
+(3)
+
+Pull handle ASSY
+Cable
+Lever ASSY
+
+(4)
+(5)
+
+Lever ASSY bracket
+Front hood lock ASSY
+
+SL-4
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 33 (3.36, 24.2)
+T2: 7.5 (0.76, 5.5)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SECURITY AND LOCKS
+
+4. KEYLESS ENTRY SYSTEM
+(2)
+
+(3)
+
+(1)
+
+(4)
+
+(5)
+
+(6)
+SL-00923
+
+(1)
+(2)
+
+Body integrated unit
+Power window main switch
+
+(3)
+(4)
+
+Rear gate latch switch
+Keyless entry control module
+
+SL-5
+
+(5)
+(6)
+
+Door switch
+Keyless buzzer
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SECURITY AND LOCKS
+
+5. SECURITY SYSTEM
+(4)
+
+(3)
+
+(5)
+
+(2)
+
+(6)
+
+(7)
+
+(1)
+(8)
+SL-01372
+
+(1)
+
+Horn
+
+(4)
+
+Turn signal and hazard module
+
+(7)
+
+(2)
+(3)
+
+Body integrated unit
+Security indicator light (in combination meter)
+
+(5)
+(6)
+
+Rear gate latch switch
+Door switch
+
+(8)
+
+Impact sensor (driver’s seat instrument panel side) (dealer option)
+Horn relay (in main fuse box)
+
+B: CAUTION
+• Before disassembling or reassembling parts, always disconnect the battery ground cable from battery.
+When replacing the audio, control module and other parts provided with memory functions, record the memory contents before disconnecting the battery ground cable. Otherwise, the memory is cleared.
+• When performing a check after disconnecting the battery or restoring from a dead battery condition, perform the check after turning the ignition to ON and OFF, then opening and closing the driver’s side door a few
+times.
+• Reassemble the parts in the reverse order of disassembly unless otherwise indicated.
+• Adjust the parts to the specifications described in this manual if so designated.
+• Connect the connectors securely during reassembly.
+• After reassembly, make sure that the functional parts operate normally.
+• If any immobilizer related part has been replaced, make sure to register the immobilizer.
+• Yellow connectors and harnesses with yellow tapes around them are the connectors and harnesses for the
+airbag system. Using a tester above such circuits may cause malfunction of airbag system. Follow the cautions for the airbag system in this case. <Ref. to AB-5, CAUTION, General Description.>
+• Be careful not to damage the airbag system wiring harness when servicing the ignition key cylinder.
+
+SL-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SECURITY AND LOCKS
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Drill
+TORX® T30
+Clip remover
+
+REMARKS
+Used for measuring resistance and voltage.
+Used for replacing the ignition key lock.
+Used for removing and installing door outer handles.
+Used for removing trim clip
+
+SL-7
+

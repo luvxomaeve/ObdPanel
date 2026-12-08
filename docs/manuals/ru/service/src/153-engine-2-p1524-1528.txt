@@ -1,0 +1,347 @@
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel System Trouble in General
+FUEL INJECTION (FUEL SYSTEMS)
+
+33.Fuel System Trouble in General
+A: INSPECTION
+Trouble
+
+Possible cause
+a. Fuel pump does not operate.
+Defective terminal contact
+
+Insufficient fuel supply to injector
+
+Trouble in electromagnetic or electronic circuit parts
+b. Decline of fuel pump function
+c. Clogged fuel filter
+d. Clogged or bent pipe, hose or tube of fuel line
+e. Air is mixed in fuel system.
+
+Leakage or run-out
+of fuel
+
+f. Damaged diaphragm of pressure regulator
+a. Loose connection in pipe, hose or tube of fuel
+line
+b. Cracks in pipe, hose or tube of fuel line
+c. Cracks or defective welded part of fuel tank
+d. Clogged or bent pipe, hose or tube of fuel line
+
+Gasoline smell
+inside of compartment
+
+Defective fuel gauge
+Noise
+
+a. Loose connection in pipe, hose or tube of fuel
+line
+b. Defective gasket of fuel saucer or fuel filler
+pipe assembly
+c. Defective canister
+a. Defective operation of fuel level sensor
+b. Defective operation of combination meter
+a. Big operation noise or vibration from fuel pump
+
+Corrective action
+Inspect contact, especially ground, and tighten it
+securely.
+Replace the faulty parts.
+Replace the fuel pump.
+Replace the fuel filter. Clean or replace the fuel tank if
+necessary.
+Clean, correct or replace the pipe, hose or tube of the
+fuel line.
+Check the fuel line connections, and repair or replace
+the defective part.
+Replace the pressure regulator.
+Check the fuel line connections, and repair or replace
+the defective part.
+Replace the pipe, hose or tube of the fuel line.
+Replace the fuel tank.
+Clean, correct or replace the pipe, hose or tube of the
+fuel line.
+Check the fuel line connections, and repair or replace
+the defective part.
+Correct or replace the gasket.
+Replace the canister.
+Replace the fuel level sensor.
+Replace the combination meter.
+Replace the fuel pump.
+
+NOTE:
+• When the vehicle is left unattended for an extended period of time, water may accumulate in the fuel tank.
+Fill fuel fully to prevent the problem.
+• In snow-covered areas, mountainous areas, skiing areas, etc. where ambient temperatures drop to 0°C
+(32°F) or less throughout the winter season, use a water removing agent in the fuel system to prevent freezing fuel system and accumulating water.
+• When water is accumulated in fuel filter, fill the water removing agent in the fuel tank.
+• Before using water removing agent, follow the cautions noted on the bottle.
+
+FU(H4DOTC)-94
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EMISSION CONTROL
+(AUX. EMISSION CONTROL DEVICES)
+
+EC(H4DOTC)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+
+Page
+General Description ...................................................................................2
+Front Catalytic Converter ...........................................................................5
+Rear Catalytic Converter ............................................................................6
+Canister ......................................................................................................7
+Purge Control Solenoid Valve ..................................................................11
+Fuel Level Sensor ....................................................................................15
+Fuel Temperature Sensor ........................................................................16
+Fuel Sub Level Sensor .............................................................................17
+Fuel Tank Pressure Sensor .....................................................................18
+Pressure Control Solenoid Valve Assembly .............................................20
+Drain Filter ................................................................................................21
+Shut Valve ................................................................................................22
+Drain Valve ...............................................................................................23
+Drain Separator ........................................................................................24
+PCV Hose Assembly ................................................................................25
+PCV Valve ................................................................................................27
+Secondary Air Pump ................................................................................29
+Secondary Air Combination Valve ...........................................................30
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+1. General Description
+A: COMPONENT
+1. SECONDARY AIR PUMP
+(5)
+
+T1
+
+(3)
+
+T3
+
+(1)
+
+T2
+
+(2)
+
+T2
+
+(4)
+
+T2
+(6)
+EC-02727
+
+(1)
+(2)
+(3)
+
+Secondary air pump
+Clip
+Secondary air pump bracket
+
+(4)
+(5)
+(6)
+
+Secondary air pump cover
+Harness stay
+Secondary air pump harness
+
+EC(H4DOTC)-2
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 9 (0.9, 6.6)
+T3: 19 (1.9, 14.0)
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+2. SECONDARY AIR COMBINATION VALVE
+T2
+(4)
+
+T2
+
+(6)
+
+T2
+(7)
+(2)
+
+A
+(4)
+
+(5)
+
+(4)
+
+(1)
+(10)
+
+T1
+
+(9)
+
+(3)
+
+(8)
+(11)
+
+T2
+
+T3
+(4)
+A
+EC-02728
+
+(1)
+(2)
+(3)
+
+Gasket
+Gasket
+Gasket
+
+(7)
+(8)
+(9)
+
+(4)
+(5)
+(6)
+
+Clip
+Secondary air pipe RH
+Secondary air combination valve
+RH
+
+(10)
+(11)
+
+Air duct A
+Air duct B
+Secondary air combination valve
+LH
+Secondary air pipe LH
+Gasket
+
+EC(H4DOTC)-3
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 9 (0.9, 6.6)
+T3: 19 (1.9, 14.0)
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+B: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from the battery.
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+18353AA000
+
+DESCRIPTION
+CLAMP PLIERS
+
+REMARKS
+• Used for removing and installing the PCV
+hose.
+• This tool is made by the French company
+CAILLAU. (code) 54.0.000.205
+To make this easier to obtain, it has been provided with a tool number.
+
+ST18353AA000
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Mighty Vac
+
+REMARKS
+Used for measuring resistance and voltage.
+Used for inspecting the fuel tank pressure sensor.
+
+EC(H4DOTC)-4
+

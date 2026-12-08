@@ -1,0 +1,821 @@
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+17.Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+A: CHECK FWD SWITCH
+DIAGNOSIS:
+FWD signal circuit is open or shorted.
+TROUBLE SYMPTOM:
+LED does not illuminate even if FWD switch is ON.
+WIRING DIAGRAM:
+A:
+
+E: B15 8
+
+i5
+
+TO POWER SUPPLY CIRCUIT
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+1 2
+5 6
+
+3
+7
+
+4
+8
+
+2
+
+i10
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AWD
+
+I/F
+MICRO COMPUTER
+
+DRIVE CIRCUIT
+
+26
+
+A:
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+34 35
+26 27 28 29
+30 31 32 33
+
+A9
+
+A1
+
+27
+
+CAN TRANSCEIVER & RECEIVER
+
+COMBINATION METER
+
+B18
+
+B54
+
+B9
+
+i10
+
+B: B280
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+B:
+
+B55
+
+TCM
+
+A10
+
+A:
+
+B: B280 BODY INTEGRATED
+UNIT
+
+B17
+
+i84
+B3
+
+A:
+
+E7
+
+A:
+
+No. 15
+FWD
+FUSE
+
+E:
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+28 29 30 31
+32 33
+34 35
+
+B15 8
+
+A13
+
+FUSE &
+RELAY BOX (F/B)
+
+A:
+
+B54
+
+i5
+B : B55
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+AT-06303
+
+1
+
+2
+
+3
+4
+
+Step
+CHECK INDICATOR.
+Turn the ignition switch to ON.
+
+Check
+Yes
+Is the AWD warning light illumi- Go to step 2.
+nated?
+
+CHECK INDICATOR.
+Is the AWD warning light illumi- Go to step 3.
+Turn the ignition switch to ON and wait for at
+nated?
+least 2 seconds.
+CHECK INDICATOR.
+Does the AWD warning light go Go to step 4.
+Start the engine and wait for 2 seconds or more. off?
+CHECK SPARE FUSE.
+Is the spare fuse OK?
+Go to step 5.
+
+4AT(diag)-78
+
+No
+Perform the selfdiagnosis of combination meter.
+Go to step 6.
+
+Go to step 11.
+Replace the fuse.
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+Step
+CHECK INDICATOR.
+1) Turn the ignition switch to OFF.
+2) Install a fuse to the FWD fuse holder.
+3) Start the engine and wait for 2 seconds or
+more.
+CHECK BODY INTEGRATED UNIT.
+
+Check
+Yes
+No
+Is the AWD warning light illumi- Normal. Finish the Go to step 6.
+nated?
+diagnosis.
+
+Is DTC of CAN communication Perform the diag- Go to step 7.
+displayed?
+nosis according to
+DTC.
+Is “ON” displayed?
+Perform the selfGo to step 8.
+diagnosis of combination meter.
+
+CHECK TCM.
+1) Turn the ignition switch to OFF.
+2) Install a fuse to the FWD fuse holder.
+3) Connect the Subaru Select Monitor to data
+link connector.
+4) Turn the ignition switch to ON.
+5) Read the data of «FWD Switch» using Subaru Select Monitor.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 9.
+TCM AND FUSE BOX.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from TCM and
+fuse box.
+3) Measure the resistance of the harness
+between TCM connector and fuse box.
+Connector & terminal
+(B54) No. 10 — (B158) No. 7:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 10.
+FUSE BOX AND CHASSIS GROUND.
+Measure the resistance of the harness between
+fuse box and chassis ground.
+Connector & terminal
+(i5) No. 13 — Chassis ground:
+CHECK FOR POOR CONTACT.
+Is there poor contact of FWD
+Repair the poor
+Check poor contact of FWD switch circuit.
+switch circuit?
+contact.
+
+Repair the open
+circuit of harness
+between TCM and
+fuse box.
+
+Repair the open
+circuit of harness
+between fuse box
+and chassis
+ground.
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Inspect the ECM.
+
+CHECK TCM.
+Is the measured value 400 rpm Go to step 12.
+1) Turn the ignition switch to OFF.
+or more?
+2) Connect the Subaru Select Monitor to data
+link connector.
+3) Start the engine.
+4) Read the data of «Engine Speed» using
+Subaru Select Monitor.
+Go to step 13.
+Is “OFF” displayed?
+Perform the selfCHECK TCM.
+diagnosis of comRead the data of «FWD Switch» using Subaru
+Select Monitor.
+bination meter.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Replace the TCM. Repair the short
+circuit of harness
+TCM AND FUSE BOX.
+more?
+<Ref. to 4AT-66,
+Transmission Con- between TCM and
+1) Turn the ignition switch to OFF.
+trol Module
+fuse box.
+2) Disconnect the connectors from TCM and
+(TCM).>
+fuse box.
+3) Measure the resistance of harness connector between TCM and chassis ground.
+Connector & terminal
+(B54) No. 10 — Chassis ground:
+
+4AT(diag)-79
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+B: CHECK MANUAL MODE SWITCH
+DIAGNOSIS:
+Input signal circuit of sport/manual mode switch is open or shorted.
+TROUBLE SYMPTOM:
+Does not shift on manual mode.
+WIRING DIAGRAM:
+
+B117
+B55
+
+TCM
+
+A17
+
+1 2
+3 4
+5 6 7 8 9 10
+A18
+
+B:
+
+A19
+
+B54
+
+B17
+
+B18
+
+A:
+
+B280
+
+9
+
+5
+
+SPORT/
+MANUAL
+MODE
+SWITCH
+
+7
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+21 22 23 24
+25 26
+18 19 20
+
+SELECT LEVER
+
+10
+
+6
+
+B54
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+28 29 30 31
+32 33
+34 35
+
+9
+
+3
+
+8
+
+B117
+
+A:
+
+BODY INTEGRATED
+UNIT
+
+B: B55
+
+B280
+
+E
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+AT-04512
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK SHIFT INDICATOR.
+Is the gear position displayed? Go to step 2.
+1) Turn the ignition switch to ON.
+2) Shift the select lever to manual mode.
+3) Set the select lever to + side.
+4) Read the shift indicator display in combination meter.
+CHECK SHIFT INDICATOR.
+Is “2” displayed?
+Go to step 17.
+Read the shift indicator display in combination
+meter.
+CHECK BODY INTEGRATED UNIT.
+Is DTC of CAN communication Perform the diagdisplayed?
+nosis according to
+DTC.
+Is “ON” displayed?
+Go to step 9.
+CHECK TCM.
+Read the data of «Tiptronic Mode Switch»
+using the Subaru Select Monitor.
+
+4AT(diag)-80
+
+No
+Go to step 3.
+
+Go to step 9.
+
+Go to step 4.
+
+Go to step 5.
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+Step
+Check
+Yes
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 6.
+TCM AND SPORT/MANUAL MODE SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from TCM and
+sport/manual mode switch.
+3) Measure the resistance of harness between
+TCM connector and sport/manual mode switch
+connector.
+Connector & terminal
+(B54) No. 17 — (B117) No. 7:
+CHECK SPORT/MANUAL MODE SWITCH.
+Is the resistance less than 1 Ω? Go to step 7.
+Measure the resistance between sport/manual
+mode switch terminals.
+Connector & terminal
+(B117) No. 7 — No. 8:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 8.
+SPORT/MANUAL MODE SWITCH AND
+CHASSIS GROUND.
+Measure the resistance of harness between
+sport/manual mode switch and chassis ground.
+Connector & terminal
+(B117) No. 8 — Chassis ground:
+CHECK FOR POOR CONTACT.
+Is there poor contact of the
+Repair the poor
+Check poor contact of sport/manual mode
+sport/manual mode switch cir- contact.
+switch circuit.
+cuit?
+
+Is “ON” displayed?
+Go to step 14.
+CHECK TCM.
+1) Shift and hold the select lever to + side.
+2) Read the data of «Up Switch» using the
+Subaru Select Monitor.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 11.
+TCM AND + SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and +
+switch.
+3) Measure the resistance of harness between
+TCM and + switch.
+Connector & terminal
+(B54) No. 19 — (B117) No. 5:
+Is the resistance less than 1 Ω? Go to step 12.
+CHECK + SWITCH.
+1) Shift and hold the select lever to + side.
+2) Measure the resistance between + switch
+terminals.
+Connector & terminal
+(B117) No. 5 — No. 6:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 13.
++ SWITCH AND CHASSIS GROUND.
+Measure the resistance of harness between +
+switch and chassis ground.
+Connector & terminal
+(B117) No. 6 — Chassis ground:
+Is there poor contact of + switch Repair the poor
+CHECK FOR POOR CONTACT.
+Check poor contact of + switch circuit.
+circuit?
+contact.
+
+4AT(diag)-81
+
+No
+Repair the open
+circuit of harness
+between TCM and
+sport/manual
+mode switch.
+
+Replace the guide
+plate assembly.
+
+Repair the open
+circuit of the harness between the
+sport/manual
+mode switch and
+chassis ground.
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Go to step 10.
+
+Repair the open
+circuit of harness
+between TCM and
++ switch.
+
+Replace the guide
+plate assembly.
+
+Repair the open
+circuit of harness
+between + switch
+and chassis
+ground.
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+Step
+Check
+Yes
+No
+CHECK TCM.
+Is “OFF” displayed?
+Perform the selfGo to step 15.
+1) Set the select lever to the center position.
+diagnosis of com(Tilt the select lever to manual mode, and
+bination meter.
+release the hold.)
+2) Read the data of «Up Switch» using the
+Subaru Select Monitor.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 16.
+Repair the short
+TCM AND + SWITCH.
+more?
+circuit of harness
+1) Turn the ignition switch to OFF.
+between TCM and
+2) Disconnect the connector from TCM and +
++ switch.
+switch.
+3) Measure the resistance of harness between
+TCM and + switch.
+Connector & terminal
+(B54) No. 19 — Chassis ground:
+CHECK + SWITCH.
+Is the resistance 1 MΩ or
+Replace the TCM. Replace the guide
+Measure the resistance between + switch termi- more?
+<Ref. to 4AT-66,
+plate assembly.
+nals.
+Transmission Control Module
+Connector & terminal
+(B117) No. 5 — No. 6:
+(TCM).>
+Is “1” displayed?
+Normal. Finish the Go to step 18.
+CHECK SHIFT INDICATOR.
+1) Set the select lever to – side.
+diagnosis.
+2) Read the shift indicator display in combination meter.
+Is “ON” displayed?
+Go to step 23.
+Go to step 19.
+CHECK TCM.
+1) Shift and hold the select lever to – side.
+2) Read the data of «Down Switch» using the
+Subaru Select Monitor.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 20.
+Repair the open
+TCM AND – SWITCH.
+circuit of harness
+1) Turn the ignition switch to OFF.
+between TCM and
+2) Disconnect the connector from TCM and –
+– switch.
+switch.
+3) Measure the resistance of harness between
+TCM and – switch.
+Connector & terminal
+(B54) No. 18 — (B117) No. 9:
+Is the resistance less than 1 Ω? Go to step 21.
+Replace the guide
+CHECK – SWITCH.
+plate assembly.
+1) Shift and hold the select lever to – side.
+2) Measure the resistance between – switch
+terminals.
+Connector & terminal
+(B117) No. 9 — No. 10:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 22.
+Repair the open
+– SWITCH AND CHASSIS GROUND.
+circuit of harness
+Measure the resistance of harness between –
+between – switch
+switch and chassis ground.
+and chassis
+Connector & terminal
+ground.
+(B117) No. 10 — Chassis ground:
+Replace the TCM.
+CHECK FOR POOR CONTACT.
+Is there poor contact of – switch Repair the poor
+contact.
+<Ref. to 4AT-66,
+circuit?
+Check poor contact of – switch circuit.
+Transmission Control Module
+(TCM).>
+
+4AT(diag)-82
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure without Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+23
+
+24
+
+25
+
+Step
+Check
+CHECK TCM.
+Is “OFF” displayed?
+1) Set the select lever to the center position.
+(Tilt the select lever to manual mode, and
+release the hold.)
+2) Read the data of «Down Switch» using the
+Subaru Select Monitor.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+TCM AND – SWITCH.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and –
+switch.
+3) Measure the resistance of harness between
+TCM and – switch.
+Connector & terminal
+(B54) No. 18 — Chassis ground:
+CHECK – SWITCH.
+Is the resistance 1 MΩ or
+Measure the resistance between – switch termi- more?
+nals.
+Connector & terminal
+(B117) No. 9 — No. 10:
+
+4AT(diag)-83
+
+Yes
+Perform the selfdiagnosis of combination meter.
+
+No
+Go to step 24.
+
+Go to step 25.
+
+Repair the short
+circuit of harness
+between TCM and
+– switch.
+
+Replace the TCM. Replace the guide
+<Ref. to 4AT-66,
+plate assembly.
+Transmission Control Module
+(TCM).>
+

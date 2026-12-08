@@ -1,0 +1,855 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+4. Electrical Component Location
+A: LOCATION
+
+(7)
+
+(8)
+
+(9)
+
+(6)
+(16) (4) (5)
+
+(3)
+
+(2)
+(1)
+
+(12)
+
+(11)
+
+(10)
+
+(13)
+(14)
+
+(15)
+(10)
+
+(11)
+
+VDC00970
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+VDC control module and hydraulic
+control unit (VDCCM&H/U)
+Connector
+
+(7)
+
+VDC OFF indicator light
+
+(13)
+
+Data link connector
+
+(8)
+
+Steering angle sensor
+
+(14)
+
+Engine control module (ECM)
+Brake warning light (EBD warning
+light)
+ABS warning light
+VDC warning light & VDC indicator light
+
+(9)
+(10)
+
+VDC OFF switch
+Magnetic encoder
+
+(15)
+(16)
+
+Transmission control module
+(TCM)
+Stop light and brake switch
+Hill start assist warning light (MT
+model only)
+
+(11)
+(12)
+
+ABS wheel speed sensor
+Yaw rate & G sensor
+
+VDC(diag)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+(4)
+
+(7)
+
+(1)
+BRAKE
+
+ABS
+
+VDC00900
+(6)
+
+(4)
+
+(5)
+
+(16)
+
+(6)
+
+(5)
+
+VDC00901
+
+(8)
+
+BRAKE
+
+ABS
+
+(7)
+
+VDC00902
+
+VDC00544
+
+(11)
+(10)
+
+(12)
+
+(10)
+
+VDC00234
+
+(13)
+
+VDC00545
+
+VDC(diag)-11
+
+VDC00456
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+5. Control Module I/O Signal
+A: ELECTRICAL SPECIFICATION
+
+B310
+22
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00457
+
+NOTE:
+• Terminal numbers in VDCCM&H/U connector are shown in the figure.
+• When the connector is removed from the VDCCM&H/U, the brake warning light (EBD warning light), ABS
+warning light, VDC warning light & VDC indicator light, VDC OFF indicator light, and the hill start assist warning light illuminate.
+
+VDC(diag)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+Terminal
+No.
+(+) — (–)
+28 — 25
+
+Measured value and measuring conditions
+
+26 — 25
+
+4.5 — 16.5 V
+
+1
+
+5.9 — 16.8 mA: Rectangle waveform
+
+5 — 25
+
+4.5 — 16.5 V
+
+6
+
+5.9 — 16.8 mA: Rectangle waveform
+
+2 — 25
+
+4.5 — 16.5 V
+
+27
+
+5.9 — 16.8 mA: Rectangle waveform
+
+3 — 25
+
+4.5 — 16.5 V
+
+CAN communication line (+)
+CAN communication line (–)
+Valve relay power supply
+Motor relay power supply
+
+4
+35
+10
+24 — 25
+23 — 22
+
+Stop light switch
+
+30 — 25
+
+Subaru Select Monitor
+Vehicle speed output signal
+Ground
+
+7 — 25
+33
+25
+
+VDC OFF switch
+
+31 — 25
+
+5.9 — 16.8 mA: Rectangle waveform
+2.5 — 1.5 V pulse signal
+3.5 — 2.5 V pulse signal
+10 — 15 V when the ignition switch is ON.
+10 — 15 V when the ignition switch is ON.
+1.5 V or less when the stop light is OFF; otherwise,
+10 — 15 V when the stop light is ON.
+0 ←→ 12 V pulse (in communication)
+0 ←→ 12 V pulse
+—
+0.5 Ω or less when the OFF switch is ON;
+1 MΩ or more when the switch is OFF.
+
+Content
+Power supply
+Front LH wheel
+
+Front RH wheel
+ABS wheel speed sensor
+Rear LH wheel
+
+Rear RH wheel
+
+Power
+supply
+Signal
+Power
+supply
+Signal
+Power
+supply
+Signal
+Power
+supply
+Signal
+
+Input/Output signal
+
+10 — 15 V when the ignition switch is ON.
+
+VDC(diag)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+B: WIRING DIAGRAM
+(3)
+
+(5)
+
+(20)
+
+(2)
+
+(1)
+
+(21)
+(22)
+(23)
+(36)
+
+(24)
+(41)
+(6)
+
+(25)
+(26)
+
+(4)
+(29)
+(30)
+(42)
+
+(28)
+(31)
+
+M
+
+(7)
+
+(8)
+(27)
+(43)
+
+(9)
+
+(32)
+
+(10)
+(33)
+
+(11)
+(12)
+
+(34)
+
+(13)
+(35)
+
+(14)
+(15)
+
+(37)
+
+(16)
+(17)
+
+(38)
+(39)
+
+(18)
+(19)
+
+(40)
+
+VDC00681
+
+VDC(diag)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+(1)
+(2)
+(3)
+
+(16)
+(17)
+(18)
+
+Primary cut solenoid valve
+Primary suction solenoid valve
+Secondary cut solenoid valve
+
+(30)
+(31)
+(32)
+
+Stop light
+Body integrated unit
+Engine control module (ECM)
+
+(4)
+
+Battery
+Ignition switch
+VDC control module and hydraulic
+control unit (VDCCM&H/U)
+VDC control module
+
+(19)
+
+Secondary suction solenoid valve
+
+(33)
+
+(5)
+(6)
+(7)
+(8)
+(9)
+
+Valve relay
+Motor relay
+Motor
+Front inlet solenoid valve LH
+Front outlet solenoid valve LH
+
+(20)
+(21)
+(22)
+(23)
+(24)
+
+(34)
+(35)
+(36)
+(37)
+(38)
+
+(10)
+(11)
+
+Front inlet solenoid valve RH
+Front outlet solenoid valve RH
+
+(25)
+(26)
+
+(12)
+
+Rear inlet solenoid valve LH
+
+(27)
+
+Data link connector
+VDC OFF switch
+Combination meter
+VDC OFF indicator light
+VDC warning light & VDC indicator light
+ABS warning light
+Brake warning light (EBD warning
+light)
+Parking brake switch
+
+(13)
+
+Rear outlet solenoid valve LH
+
+(28)
+
+Brake fluid level switch
+
+(42)
+
+(14)
+(15)
+
+Rear inlet solenoid valve RH
+Rear outlet solenoid valve RH
+
+(29)
+
+Stop light and brake switch
+
+(43)
+
+Transmission control module
+(TCM)
+Steering angle sensor
+Yaw rate & G sensor
+Pressure sensor
+Front ABS wheel speed sensor LH
+Front ABS wheel speed sensor
+RH
+Rear ABS wheel speed sensor LH
+Rear ABS wheel speed sensor
+RH
+Hill start assist warning light (MT
+model only)
+Back-up light switch (MT model
+only)
+Clutch switch (MT model only)
+
+VDC(diag)-15
+
+(39)
+(40)
+(41)
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+6. Subaru Select Monitor
+A: OPERATION
+1. HOW TO USE SUBARU SELECT MONITOR
+
+9) If VDC and Subaru Select Monitor cannot communicate, check the communication circuit. <Ref.
+to VDC(diag)-20, COMMUNICATION FOR INITIALIZING IMPOSSIBLE, INSPECTION, Subaru
+Select Monitor.>
+
+1) Prepare the Subaru Select Monitor kit. <Ref. to
+VDC(diag)-9, SPECIAL TOOL, PREPARATION
+TOOL, General Description.>
+
+EN-05692
+
+2) Prepare PC with Subaru Select Monitor installed.
+3) Connect the SDI (Subaru Diagnostic Interface)
+to the PC USB port (exclusively for Subaru Selector
+Monitor) using a USB cable.
+NOTE:
+Port exclusively for Subaru Select Monitor refers to
+the USB port used when installing Subaru Select
+Monitor.
+4) Connect the diagnosis cable to the SDI.
+5) Connect the SDI to the data link connector located in the lower portion of the instrument panel (on
+the driver’s side).
+
+EN-06148
+
+CAUTION:
+Do not connect scan tools other than the Subaru Select Monitor.
+6) Start the PC.
+7) Turn the ignition switch to ON (engine OFF) and
+run the “PC application for Subaru Select Monitor”.
+8) Record the DTC and data.
+NOTE:
+For detailed operation procedure, refer to the “PC
+application help for Subaru Select Monitor”.
+
+VDC(diag)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2. READ CURRENT DATA
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Brake Control System}.
+3) Click the [OK] button after the {VDC} is displayed.
+4) On «Brake Control Diagnosis» display, select {Current Data Display & Save}.
+5) On «Data Display Menu» display, select the data display method.
+6) Using the scroll key, scroll the display screen up or down until necessary data is shown.
+• A list of the support data is shown in the following table.
+Display
+FR Wheel Speed
+FL Wheel Speed
+RR Wheel Speed
+
+Contents to be displayed
+Wheel speed detected by front ABS wheel speed sensor RH is displayed.
+Wheel speed detected by front ABS wheel speed sensor LH is displayed.
+Wheel speed detected by rear ABS wheel speed sensor RH is displayed.
+
+Wheel speed detected by rear ABS wheel speed sensor LH is displayed.
+Steering Angle Sensor Op
+Steering angle detected by steering angle sensor is displayed.
+Yaw Rate Sensor Output
+Vehicle angular speed detected by yaw rate sensor is displayed.
+Pressure Sensor Output
+Brake fluid pressure detected by pressure sensor is displayed.
+Vehicle lateral acceleration detected by lateral G sensor is disLateral G sensor Output
+played.
+IG power supply voltage
+Voltage supplied to VDCCM&H/U is displayed.
+E/G Control Stop Flag
+Engine control command signal is displayed.
+ABS Control Flag
+ABS operation condition is displayed.
+EBD Control Flag
+EBD operation condition is displayed.
+TCS Control Flag
+TCS operation condition is displayed.
+VDC Control Flag
+VDC operation condition is displayed.
+OFF Lamp
+ON/OFF condition of VDC OFF indicator light is displayed.
+EBD Warning Light
+ON operation of the EBD warning light is displayed.
+ABS Warning Light
+ON operation of the ABS warning light is displayed.
+VDC Warning Light
+ON operation of the VDC warning light is displayed.
+Valve Relay Signal
+Valve relay operation signal is displayed.
+Motor Relay Signal
+Motor relay operation signal is displayed.
+M. Relay monitor Voltage
+Voltage applied to the motor relay is displayed.
+OFF SW Signal
+Operation condition of VDC OFF switch is displayed.
+Brake Switch
+Brake ON/OFF is displayed.
+Vehicle longitudinal acceleration detected by longitudinal G sensor
+Longitudinal G sensor output is displayed.
+(For MT vehicle only. For AT vehicle: At –0.1 m/s2 constantly)
+Clutch ON/OFF is displayed. (For MT vehicle only. For AT vehicle:
+Clutch Switch
+OFF fixed)
+RL Wheel Speed
+
+Reverse Signal
+
+Reverse gear ON/OFF is displayed. (For MT vehicle only. For AT
+vehicle: OFF fixed)
+
+Unit of measure
+km/h or MPH
+km/h or MPH
+km/h or MPH
+km/h or MPH
+deg
+deg/s
+bar
+m/s2
+V
+1 or 0
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+ON or OFF
+V
+ON or OFF
+ON or OFF
+m/s2
+ON or OFF
+ON or OFF
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+VDC(diag)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+3. FUNCTION CHECK
+Display
+ABS Sequence Control Mode
+
+Contents of display
+Operate the valve and pump motor continuously
+to perform the ABS sequence control.
+
+Index No.
+<Ref. to VDC-13, ABS Sequence Control.>
+
+VDC Check Mode
+
+Operate the valve and pump motor continuously
+to perform the VDC sequence control.
+
+<Ref. to VDC-16, VDC Sequence Control.>
+
+Set up mode for Neutral of
+Steering Angle Sensor & Lateral G Sensor 0 point
+
+Set the steering angle sensor neutral position
+and the lateral G sensor “0” point.
+
+<Ref. to VDC-21, Steering Angle Sensor.>
+
+4. FREEZE FRAME DATA
+NOTE:
+• Data stored at the time of trouble occurrence is shown on display.
+• Each time a trouble occurs, the latest information is stored in the freeze frame data in memory.
+• If a freeze frame data is not properly stored in memory (due to a drop in VDCCM power supply, etc.), a
+DTC suffixed with a question mark “?” appears on the Subaru Select Monitor display. This shows it may be
+an unreliable reading.
+Display
+Steer Angle
+Sensor Op
+Yaw Rate Sensor Output
+Lateral G sensor Output
+Pressure Sensor Output
+Vehicle Speed
+
+Contents to be displayed
+Steering angle detected by steering
+angle sensor is displayed.
+Vehicle angular speed detected by yaw
+rate sensor is displayed.
+Vehicle lateral acceleration detected by
+lateral G sensor is displayed.
+Brake fluid pressure detected by pressure sensor is displayed.
+Vehicle speed calculated by VDC control
+module is displayed.
+
+Wheel speed detected by front ABS
+wheel speed sensor RH is displayed in
+km/h or MPH.
+Wheel speed detected by front ABS
+FL Wheel Speed wheel speed sensor LH is displayed in
+km/h or MPH.
+Wheel speed detected by rear ABS
+RR Wheel
+wheel speed sensor RH is displayed in
+Speed
+km/h or MPH.
+Wheel speed detected by rear ABS
+RL Wheel
+wheel speed sensor LH is displayed in
+Speed
+km/h or MPH.
+Accel. Opening
+Acceleration opening is displayed.
+Angle
+FR Wheel
+Speed
+
+Engine Speed
+Gear Position
+IG power supply
+voltage
+Steering angle
+flag
+E/G Control
+Stop Flag
+VDC Control
+Flag
+
+Display
+EBD Control
+Flag
+TCS Control
+Flag
+ABS Control
+Flag
+OFF Switch
+Detection
+Brake SW
+Fr Rr G sensor
+Output
+Clutch Switch
+Reverse Signal
+
+Engine speed on malfunction occurrence is displayed.
+Gear position on malfunction occurrence
+is displayed.
+Voltage supplied to VDC control module
+is displayed.
+Whether the absolute angle of the steering angle sensor was determined is displayed.
+Engine control command signal is displayed.
+VDC control condition is displayed.
+
+VDC(diag)-18
+
+Contents to be displayed
+EBD control condition is displayed.
+TCS control condition is displayed.
+ABS control condition is displayed.
+ON/OFF condition of the VDC operated
+by the driver is displayed.
+Brake ON/OFF is displayed.
+Vehicle longitudinal acceleration
+detected by longitudinal G sensor is displayed. (For MT vehicle only. For AT
+vehicle: At –0.1 m/s2 constantly)
+Clutch ON/OFF is displayed. (For MT
+vehicle only. For AT vehicle: OFF fixed)
+Reverse gear ON/OFF is displayed. (For
+MT vehicle only. For AT vehicle: OFF
+fixed)
+

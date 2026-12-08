@@ -1,0 +1,815 @@
+12FO_US.book
+
+118 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+4) Take out the clutch cover, spring retainer, high
+clutch piston and reverse clutch piston.
+(A)
+
+2) Take out the front planetary carrier.
+
+(A)
+
+(B)
+
+(C)
+
+(B)
+
+AT-00260
+AT-00239
+
+(A) Front planetary carrier
+(B) Low clutch drum
+
+(A) Reverse clutch piston
+(B) Clutch cover
+(C) Return spring
+
+3) Take out the rear sun gear.
+
+5) Remove the seal ring and lip seal from the high
+clutch piston and reverse clutch piston.
+
+(A)
+
+(A)
+(B)
+
+AT-00261
+(B)
+
+(A) Rear sun gear
+(B) Rear planetary carrier
+
+AT-00240
+
+4) Take out the rear planetary carrier, washer and
+thrust needle bearing.
+
+(A) High clutch piston
+(B) Reverse clutch piston
+
+2. PLANETARY GEAR AND LOW CLUTCH
+
+(A)
+
+1) Remove the snap ring from low clutch drum.
+
+(A)
+(B)
+
+AT-00262
+(B)
+
+(A) Rear planetary carrier
+(B) Low clutch drum
+AT-00259
+
+(A) Snap ring
+(B) Low clutch drum
+
+4AT-118
+
+12FO_US.book
+
+119 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+5) Take out the rear internal gear.
+
+9) Install the one-way clutch inner race to the low
+clutch drum, and then apply compressed air to remove the low clutch piston.
+
+(A)
+(A)
+(B)
+
+(B)
+
+AT-00263
+
+(A) Rear internal gear
+(B) Low clutch drum
+
+AT-00266
+
+(A) Apply compressed air.
+(B) One-way clutch inner race
+
+6) Remove the snap ring from low clutch drum.
+
+10) Remove the one-way clutch inner race.
+11) Remove the one-way clutch after taking out the
+snap ring.
+
+(A)
+
+(A)
+
+(B)
+
+(C)
+
+(B)
+AT-00264
+
+(A) Snap ring
+(B) Low clutch drum
+AT-00267
+
+7) Compress the spring retainer of the low & reverse brake, and remove the snap ring from the low
+clutch drum using ST1 and ST2.
+ST1 498627100 SEAT
+ST2 398673600 COMPRESSOR
+
+(A) Snap ring
+(B) Plate
+(C) One-way clutch
+
+12) Remove the needle bearing after taking out the
+snap ring.
+
+ST2
+
+(B)
+ST1
+
+(A)
+
+(A)
+
+(B)
+AT-00265
+
+(A) Snap ring
+(B) Low clutch drum
+
+AT-00268
+
+8) Remove the one-way clutch. <Ref. to 4AT-108,
+REMOVAL, AT Main Case.>
+
+4AT-119
+
+(A) Needle bearing
+(B) Snap ring
+
+12FO_US.book
+
+120 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+3. 2-4 BRAKE
+Separate the 2-4 brake piston and piston retainer.
+
+2) Remove the needle bearing after taking out the
+snap ring.
+(B)
+
+(B)
+
+(A)
+
+(A)
+
+AT-00268
+
+AT-00288
+
+(A) Needle bearing
+(B) Snap ring
+
+(A) 2-4 brake piston
+(B) 2-4 brake piston retainer
+
+4. ONE-WAY CLUTCH INNER RACE
+
+D: ASSEMBLY
+
+1) Remove the seal ring.
+
+1. HIGH CLUTCH AND REVERSE CLUTCH
+1) Install the seal ring and lip seal to the high clutch
+piston and reverse clutch piston.
+
+(A)
+
+NOTE:
+Use a new seal ring and lip seal.
+2) Install the high clutch piston to the reverse clutch
+piston.
+NOTE:
+Be careful not to damage the seal ring and lip seal.
+(B)
+
+AT-00298
+
+(A) One-way clutch inner race
+(B) Seal ring
+
+(A)
+
+2) Remove the needle bearing using ST.
+ST 398527700
+PULLER ASSY
+(B)
+
+5. ONE-WAY CLUTCH OUTER RACE
+1) Remove the one-way clutch after taking out the
+snap ring.
+(A)
+
+AT-00240
+
+(A) High clutch piston
+(B) Reverse clutch piston
+
+(C)
+
+(B)
+
+AT-00267
+
+(A) Snap ring
+(B) Plate
+(C) One-way clutch
+
+4AT-120
+
+12FO_US.book
+
+121 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+3) Install the reverse clutch piston to the high clutch
+drum. Align the groove on reverse clutch piston
+with the groove on high clutch drum during installation.
+
+7) Install the snap ring by using ST1, ST2 and ST3.
+ST1 398673600 COMPRESSOR
+ST2 498627100 SEAT
+ST3 498437000 HIGH CLUTCH PISTON
+GUIDE
+
+(A)
+ST1
+ST3
+
+(B)
+ST2
+AT-00241
+AT-00244
+
+(A) Reverse clutch piston
+(B) High clutch drum
+
+4) Install the spring retainer to the high clutch piston.
+(A)
+
+8) Measure the amount of drive plate compression
+and record that value. (non-turbo model)
+(1) Place the dish plate, driven plate, drive plate
+and retaining plate neatly in this order on surface table.
+(2) Set the dial gauge to the clutch, and read its
+scale.
+NOTE:
+The value, which is read in the dial gauge at this
+time, is zero point.
+(3) Scale and record the weight “Z” of the flat
+board that will be placed on the retaining plate.
+NOTE:
+• Use a stiff board which does not bend against
+load as a flat board to be put on retaining plate.
+• Use a flat board weighing less than 25.5 kg (56.2
+lb).
+(4) Put the flat board on retaining plate.
+
+(B)
+AT-00242
+
+(A) Spring retainer
+(B) High clutch drum
+
+5) Attach the ST to the high clutch piston.
+ST 498437000
+HIGH CLUTCH PISTON
+GUIDE
+
+ST
+
+AT-01720
+
+AT-00243
+
+6) Install the high clutch piston cover while making
+sure not to bend the high clutch piston seal.
+
+4AT-121
+
+(5) Using the following formula, read the push/
+pull gauge, and calculate “N”.
+N = 250 N (25.5 kgf, 56.2 lb) – Z
+N: Value indicated on push/pull gauge
+250 N (25.5 kgf, 56.2 lb) : Load applied to clutch
+plate
+Z: Flat board weight
+
+12FO_US.book
+
+122 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+(6) Press the center of retaining plate with a
+force of N using a push/pull gauge, and measure and record the compression amount “A”.
+Measure at three or more locations spaced by
+equal distances and take the average value.
+
+11) Apply compressed air intermittently to check for
+operation.
+
+NOTE:
+If measuring in three locations, measure every
+120°. If measuring in four locations, measure every
+90°.
+
+AT-00246
+
+12) Check the piston stroke. (non-turbo model)
+(1) Measure clearance “B” between the retaining plate and snap ring. (High clutch) At this
+time, do not press down the retaining plate.
+B
+
+A
+
+(A)
+
+(C)
+(B)
+(A)
+AT-01726
+
+(A) Thickness gauge
+
+(2) Piston stroke calculation
+Calculate with A and B dimensions recorded
+before. If the calculated value exceeds the service limits, replace the drive plate and select
+and adjust the retaining plate to be within initial
+standard values.
+T=A+B
+T: Piston stroke
+A: Amount of drive plate compression
+B: Clearance between retaining plate and snap
+ring
+
+AT-01725
+
+(A) Driven plate
+(B) Drive plate
+(C) Retaining plate
+
+9) Install the thickest driven plate to piston side,
+and then install the driven plate, drive plate, retaining plate to high clutch drum.
+
+Initial standard:
+2.0 — 2.3 mm (0.079 — 0.091 in)
+Limit thickness:
+2.6 mm (0.102 in)
+
+AT-00245
+
+10) Install the snap ring to high clutch drum.
+
+4AT-122
+
+12FO_US.book
+
+123 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+14) Selection of the reverse clutch retaining plate
+(1) Place the dish plate, driven plate, drive plate
+and retaining plate neatly in this order on surface table.
+(2) Set the dial gauge to the retaining plate, and
+read its scale.
+
+Retaining plate
+Part No.
+Thickness mm (in)
+31567AA710
+4.7 (0.185)
+31567AA720
+4.8 (0.189)
+31567AA730
+4.9 (0.193)
+31567AA740
+5.0 (0.197)
+31567AA670
+5.1 (0.201)
+31567AA680
+5.2 (0.205)
+31567AA690
+5.3 (0.209)
+31567AA700
+5.4 (0.213)
+
+NOTE:
+The value, which is read in the dial gauge at this
+time, is zero point.
+(3) Scale and record the weight “Z” of the flat
+board that will be placed on the retaining plate.
+
+13) Measure the clearance between the high clutch
+retaining plate and snap ring. (Turbo model) At this
+time, do not press down the retaining plate.
+Initial standard:
+0.8 — 1.1 mm (0.031 — 0.043 in)
+
+NOTE:
+• Use a stiff board which does not bend against
+load as a flat board to be put on retaining plate.
+• Use a flat board weighing less than 15.3 kg (33.7
+lb).
+(4) Put the flat board on retaining plate.
+
+Limit thickness:
+1.5 mm (0.059 in)
+(A)
+
+AT-01720
+
+AT-00249
+
+(A) Thickness gauge
+
+If the clearance exceeds the service limits, replace
+the drive plate, then select and adjust the retaining
+plate so that the clearance is within default standard values.
+High clutch retaining plate
+Part No.
+Thickness mm (in)
+31567AA710
+4.7 (0.185)
+31567AA720
+4.8 (0.189)
+31567AA730
+4.9 (0.193)
+31567AA740
+31567AA670
+31567AA680
+31567AA690
+31567AA700
+
+5.0 (0.197)
+5.1 (0.201)
+5.2 (0.205)
+5.3 (0.209)
+5.4 (0.213)
+
+4AT-123
+
+(5) Using the following formula, read the push/
+pull gauge, and calculate “N”.
+N = 150 N (15.3 kgf, 33.7 lbf) – Z
+N: Value indicated on push/pull gauge
+150 N (15.3 kgf, 33.7 lbf): Load applied to the
+clutch plate
+Z: Flat board weight
+(6) Press the center of retaining plate with a
+force of N using a push/pull gauge, and measure and record the compression amount “A”.
+Measure at three or more locations spaced by
+equal distances and take the average value.
+
+12FO_US.book
+
+124 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+NOTE:
+If measuring in three locations, measure every
+120°. If measuring in four locations, measure every
+90°.
+
+(9) Measure and record the clearance “B” between the retaining plate and snap ring. (Reverse clutch) At this time, do not press down the
+retaining plate.
+(A)
+B
+
+AT-01728
+
+(A) Thickness gauge
+
+A
+
+(10) Piston stroke calculation
+Calculate with A and B dimensions recorded
+before. If the calculated value exceeds the service limits, replace the drive plate and select
+and adjust the retaining plate to be within initial
+standard values.
+T=A+B
+T: Piston stroke
+A: Amount of drive plate compression
+B: Clearance between retaining plate and snap
+ring
+
+(C)
+(B)
+(A)
+
+AT-01727
+
+(A) Driven plate
+(B) Drive plate
+(C) Retaining plate
+
+Initial standard:
+1.1 — 1.4 mm (0.043 — 0.055 in)
+
+(7) Install the driven plate, drive plate, retaining
+plate and snap ring.
+
+Limit thickness:
+1.6 mm (0.063 in)
+
+AT-00247
+
+(8) Apply compressed air intermittently to check
+for operation.
+
+AT-00248
+
+4AT-124
+
+Retaining plate
+Part No.
+Thickness mm (in)
+31567AA910
+4.0 (0.157)
+31567AA920
+4.2 (0.165)
+31567AA930
+4.4 (0.173)
+31567AA940
+4.6 (0.181)
+31567AA950
+4.8 (0.189)
+31567AA960
+5.0 (0.197)
+31567AA970
+5.2 (0.205)
+31567AA980
+5.4 (0.213)
+
+12FO_US.book
+
+125 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+2. PLANETARY GEAR AND LOW CLUTCH
+1) Apply ATF to the D-ring, and install it to the low
+clutch piston.
+NOTE:
+Use a new D-ring.
+2) Install the low clutch piston to low clutch drum.
+NOTE:
+Be careful not to damage the D-ring.
+
+5) Using ST1, ST2 and ST3, set the cover on the
+piston and press against it, and attach the snap
+ring. At this time, be careful not to bend the cover
+seal.
+ST1 498627100 SEAT
+ST2 398673600 COMPRESSOR
+ST3 498437100 LOW CLUTCH PISTON
+GUIDE
+ST2
+
+(A)
+ST3
+
+ST1
+
+(B)
+AT-00272
+AT-00269
+
+(A) Low clutch piston
+(B) Low clutch drum
+
+6) Install the dish plate, driven plate, drive plate and
+retaining plate, and then secure them with a snap
+ring.
+(A)
+
+3) Install the spring retainer to low clutch piston.
+
+(C)
+
+(A)
+(D)
+
+(B)
+AT-02221
+
+(B)
+
+(A)
+(B)
+(C)
+(D)
+
+AT-00270
+
+(A) Spring retainer
+(B) Low clutch drum
+
+4) Attach the ST to the low clutch drum.
+ST 498437100
+LOW CLUTCH PISTON
+GUIDE
+
+Snap ring
+Low clutch drum
+Dish plate
+Low clutch piston side
+
+7) Check the low clutch for operation.
+(1) Remove the one-way clutch. <Ref. to 4AT108, REMOVAL, AT Main Case.>
+(2) Set the one-way clutch inner race, and apply
+compressed air for checking.
+
+ST
+
+(A)
+
+(B)
+AT-00271
+AT-00274
+
+(A) Apply compressed air.
+(B) Low clutch drum
+
+4AT-125
+
+12FO_US.book
+
+126 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+8) Check the low clutch clearance.
+(1) Place same thickness shims on both sides
+to prevent plate from tilting.
+(2) Check the clearance between the retaining
+plate and snap ring.
+
+10) Install the rear internal gear.
+(A)
+
+Initial standard:
+0.7 — 1.1 mm (0.028 — 0.043 in)
+Limit thickness:
+1.6 mm (0.063 in)
+
+(B)
+AT-00276
+
+(A)
+
+(A) Rear internal gear
+(B) Low clutch drum
+
+11) Install the thrust needle bearing in the correct
+direction.
+(B)
+
+(A)
+
+(C)
+
+AT-00283
+(D)
+
+(A) Thickness gauge
+(B) Low clutch drum
+
+(B)
+
+If the clearance exceeds the service limits, replace the drive plate, then select and adjust the
+retaining plate so that the clearance is within
+default standard values.
+Retaining plate
+Part No.
+Thickness mm (in)
+31567AB050
+3.8 (0.150)
+31567AB060
+4.0 (0.157)
+31567AB070
+4.2 (0.165)
+31567AB080
+4.4 (0.173)
+31567AB090
+4.6 (0.181)
+
+AT-02222
+
+(A) Thrust needle bearing
+(B) Low clutch drum
+(C) Rear planetary carrier side
+(D) Low clutch drum side
+
+12) Install the washer by aligning the protrusion of
+the washer with the hole of the rear planetary carrier.
+
+9) Install the washer to the rear internal gear.
+(A)
+(A)
+
+(B)
+
+(B)
+
+AT-00278
+AT-00275
+
+(A) Washer
+(B) Rear planetary carrier
+
+(A) Rear internal gear
+(B) Washer
+
+4AT-126
+

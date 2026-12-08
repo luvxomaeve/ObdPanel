@@ -1,0 +1,802 @@
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+WIPER AND WASHER SYSTEMS
+
+1. General Description
+A: SPECIFICATION
+Front wiper motor
+Rear wiper motor
+Front washer motor
+Rear washer motor
+
+Input
+Input
+Pump type
+Input
+Pump type
+Input
+
+12 V — 72 W or less
+12 V — 42 W or less
+Centrifugal
+12 V — 36 W or less
+Centrifugal
+12 V — 36 W or less
+
+WW-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+WIPER AND WASHER SYSTEMS
+
+B: COMPONENT
+1. FRONT WIPER
+
+T2
+
+(4)
+
+T1
+
+T1
+
+(2)
+(1)
+
+T3
+(5)
+
+(3)
+T4
+
+T4
+
+(1)
+
+(3)
+(2)
+
+WW-00583
+
+(1)
+(2)
+
+Wiper rubber
+Wiper blade ASSY
+
+(3)
+
+Wiper arm
+
+(4)
+(5)
+
+Wiper link
+Wiper motor
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.0 (0.61, 4.4)
+T2: 7.5 (0.76, 5.5)
+T3: <Ref. to WW-18, INSTALLATION, Front Wiper Motor and
+Link.>
+T4: 22 (2.24, 16.2)
+
+WW-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+WIPER AND WASHER SYSTEMS
+
+2. REAR WIPER
+
+(2)
+
+T1
+(1)
+
+(6)
+
+(3)
+
+(4)
+(5)
+
+T2
+
+WW-00568
+
+(1)
+(2)
+(3)
+
+Wiper rubber
+Wiper blade ASSY
+Wiper arm
+
+(4)
+(5)
+(6)
+
+Wiper arm cover
+Pivot cap
+Wiper motor
+
+WW-4
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.0 (0.61, 4.4)
+T2: 8.0 (0.82, 5.9)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+WIPER AND WASHER SYSTEMS
+
+3. WASHER TANK
+(2)
+(1)
+
+(1)
+(4)
+
+(1)
+
+(2)
+(2)
+(2)
+
+(2)
+
+(2)
+
+T
+
+(3)
+
+(7)
+
+(6)
+
+T
+(7)
+
+(5)
+
+(2)
+
+(2)
+(2)
+(8)
+
+(2)
+
+WW-00779
+
+(1)
+(2)
+(3)
+(4)
+
+Washer nozzle
+Washer hose
+Washer tank
+Washer tank cap & level gauge
+
+(5)
+(6)
+(7)
+(8)
+
+Front washer motor
+Rear washer motor
+Grommet
+Washer motor cover
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 6.0 (0.61, 4.4)
+
+C: CAUTION
+• Connect the connectors and hoses securely during reassembly.
+• After reassembly, make sure that the each function operates normally.
+• Be careful with the airbag system wiring harness which passes near electrical parts and switches.
+• Yellow connectors and harnesses with yellow tapes around them are the connectors and harnesses for the
+airbag system. Using a tester above such circuits may cause malfunction of airbag system. Follow the cautions for the airbag system in this case. <Ref. to AB-5, CAUTION, General Description.>
+• Care must be taken when connecting the hose to the pipe so that no bending, jamming, etc. are caused.
+• If even a small amount of silicon oil or grease enters tank and washer fluid passages, an oil film will be
+formed on the glass and will cause the wiper to chatter and judder. Make sure that no oil comes into contact
+with the system.
+
+WW-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+WIPER AND WASHER SYSTEMS
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for setting of each function and troubleshooting for electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+TORX® T50
+
+REMARKS
+Used for removing and installing the wiper motor assembly.
+Used for checking voltage and continuity.
+
+Circuit tester
+
+5 mm (0.20 in)
+
+NOTE:
+Refer to the data described below, prepare the materials to make a front washer nozzle adjustment tool.
+
+29 mm (1.14 in)
+
+25 mm (0.98 in)
+
+WW-00787
+
+WW-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+WIPER AND WASHER SYSTEMS
+
+Materials
+• Vertebra of wiper blade which is to be discarded
+• Vinyl tape
+Steps of making a front washer nozzle adjustment tool
+m )
+m 8 in
+25 0.9
+(
+
+5 mm (0.20 in)
+
+(b)
+
+1
+
+45
+45
+
+2
+m )
+m 4 in
+29 1.1
+(
+
+90 mm (3.54 in)
+
+3
+
+5
+
+4
+
+4
+
+(a)
+
+(a)
+WW-00791
+
+1. Bend the vertebra at the position 25 mm (0.98 in) away from its end by 45°.
+2. Bend the vertebra at the position 29 mm (1.14 in) away from the other end by 45°.
+3. Double up the vertebra so that the longer end (29 mm (1.14 in)) comes upward.
+4. Secure the vertebra with a vise (a) so that the tip clearance becomes 5 mm (0.20 in).
+5. Bend the vertebra at the position approximately 90 mm (3.54 in) away from the bending point for the longer end.
+6. Check that the tip clearance is 5 mm (0.20 in), and secure the vertebra with vinyl tape (b).
+
+WW-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wiper and Washer System
+WIPER AND WASHER SYSTEMS
+
+2. Wiper and Washer System
+A: WIRING DIAGRAM
+1. WIPER AND WASHER (FRONT)
+Refer to “Front Wiper and Washer System” in the wiring diagram. <Ref. to WI-125, WIRING DIAGRAM, Front
+Wiper and Washer System.>
+
+2. WIPER AND WASHER (REAR)
+Refer to “Rear Wiper and Washer System” in the wiring diagram. <Ref. to WI-126, WIRING DIAGRAM, Rear
+Wiper and Washer System.>
+
+B: INSPECTION
+Symptoms
+Wiper and washers do not operate.
+
+Wipers do not operate in LO or HI.
+
+Wipers do not operate in INT.
+
+Washer motor does not operate.
+
+Wipers do not operate when washer switch is ON.
+Washer fluid spray does not operate properly.
+
+Repair order
+1. Wiper fuse
+2. Combination switch
+3. Wiper motor assembly
+4. Wiring harness
+1. Combination switch
+2. Wiper motor assembly
+3. Wiring harness
+1. Combination switch
+2. Wiper motor assembly
+3. Wiring harness
+1. Washer switch
+2. Washer motor
+3. Wiring harness
+1. Wiper motor assembly
+2. Wiring harness
+1. Washer motor
+2. Washer hose and nozzle
+
+C: NOTE
+For procedure of each component of the wiper and washer system, refer to the respective sections.
+• Combination switch (Wiper): <Ref. to WW-9, Combination Switch (Wiper).>
+• Wiper blade: <Ref. to WW-13, Wiper Blade.>
+• Front wiper arm: <Ref. to WW-17, Front Wiper Arm.>
+• Front wiper motor and link: <Ref. to WW-18, Front Wiper Motor and Link.>
+• Rear wiper arm: <Ref. to WW-22, Rear Wiper Arm.>
+• Rear wiper motor: <Ref. to WW-23, Rear Wiper Motor.>
+• Washer tank and motor: <Ref. to WW-15, Washer Tank and Motor.>
+• Front washer nozzle: <Ref. to WW-20, Front Washer Nozzle.>
+• Rear washer nozzle: <Ref. to WW-24, Rear Washer.>
+
+WW-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Switch (Wiper)
+WIPER AND WASHER SYSTEMS
+
+3. Combination Switch (Wiper)
+
+7) Remove the screws and then remove the wiper
+switch.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the screws and remove the steering
+column cover lower.
+
+WW-00300
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+
+WW-00547
+
+3) Remove the harness cover lock.
+4) Remove the screws and detach the knee protector.
+
+1) Operate the switches to check the continuity between terminals.
+
+LI-01143
+
+5) Remove the mounting screws of steering column cover upper.
+
+9 8
+18 17
+
+7 6 5 4 3
+16 15 14 13 12
+
+2 1
+11 10
+
+WW-00301
+
+LI-01144
+
+6) Disconnect the connector from wiper switch.
+Front
+
+Switch position
+OFF
+INT
+LO
+HI
+Washer ON
+OFF
+
+Rear
+
+WW-9
+
+INT
+ON
+Washer ON
+
+Terminal No.
+7 and 16
+7 and 16
+7 and 17
+8 and 17
+2 and 11
+2 and 10
+10 and 12
+2 and 12
+2 and 13
+2 and 10
+2 and 12
+
+Standard
+Less than 1 Ω
+Less than 1 Ω
+Less than 1 Ω
+Less than 1 Ω
+Less than 1 Ω
+1 MΩ or more
+Less than 1 Ω
+Less than 1 Ω
+Less than 1 Ω
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Switch (Wiper)
+WIPER AND WASHER SYSTEMS
+
+2) Replace the switch if the inspection result is not
+within the standard value.
+
+(6) Perform step (1) to (5) above when intermittent control switch is in MIN or MAX, and replace the switch if the operation is not as
+specified.
+
+1. FRONT WIPER
+1) Check with Subaru Select Monitor
+When the front wiper switch is operated, check the
+input signal using the Subaru Select Monitor.
+(1) Prepare the Subaru Select Monitor kit.
+(2) Turn the ignition switch to ON.
+(3) On «System Selection Menu» display, select {Integ. unit mode}.
+(4) Select the {Current Data Display & Save}.
+(5) Check the input signal when the front wiper
+switch is set to LO or HI.
+Is the input signal normal?
+• Yes → Finish the diagnosis.
+• No →
+1. Check the harness.
+2. Check ACC input voltage of body integrated unit.
+
+Intermittent stationary time
+MIN: Approx. 4 seconds
+MAX: Approx. 19 seconds
+
+Connector & terminal
+(B281) No. 5 (+) — Chassis ground (–):
+3. Replace the body integrated unit. <Ref. to
+SL-44, Body Integrated Unit.>
+2) Check the intermittent operation (inspection of
+the wiper switch alone)
+(1) Set the voltage meter between terminal No.
+7 (+) and No. 2 (–).
+(2) Connect the battery to connector. (Terminal
+No. 17 (+), terminal No. 2 & 16 (–))
+(3) Turn the front wiper switch to INT.
+(4) Connect the battery (+) to the terminal No.
+16 for 5 seconds.
+(5) Connect the battery (–) to the terminal No.
+16, and check the voltage between terminal No.
+7 — No. 2 when performing the intermittent operation.
+
+WW-10
+
+(A)
+
+12 V
+
+0V
+S
+WW-00393
+
+(A): Connect the battery (–) to the terminal No. 16.
+S: Intermittent downtime (sec.)
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Switch (Wiper)
+WIPER AND WASHER SYSTEMS
+
+2. REAR WIPER
+1) Check with Subaru Select Monitor
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+No
+CHECK INPUT OF REAR WIPER SWITCH.
+Is the input normal?
+Go to step 4.
+Go to step 2.
+Check the input from body integrated unit using
+the Subaru Select Monitor.
+1) Prepare the Subaru Select Monitor kit.
+2) Turn the ignition switch to ON.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select the {Current Data Display & Save}.
+5) Check the input of the rear wiper switch.
+CHECK HARNESS.
+Is the resistance less than 10 Go to step 3.
+Repair the harness
+1) Disconnect the ground cable from battery. Ω?
+between the body
+2) Disconnect the connector of body inteintegrated unit and
+grated unit.
+wiper switch.
+3) Disconnect the connector from wiper
+switch.
+4) Measure the resistance between body integrated unit and wiper switch.
+Connector & terminal
+(B281) No. 18 — (B70) No. 10:
+(B281) No. 27 — (B70) No. 13:
+(B281) No. 28 — (B70) No. 12:
+CHECK INPUT VOLTAGE OF BODY INTEIs the voltage 10 V or more?
+Go to step 4.
+Check the harness
+GRATED UNIT.
+and fuse.
+1) Connect the ground cable to battery.
+2) Turn the ignition switch to ACC.
+3) Check the input voltage of body integrated
+unit.
+Connector & terminal
+(B280) No. 7 (+) — Chassis ground (–):
+CHECK OUTPUT OF BODY INTEGRATED
+When set to ON, is ON output Check the rear
+Replace the body
+UNIT.
+continuous? When set to INT, is wiper motor circuit. integrated unit.
+When the rear wiper switch is operated, check ON/OFF output repeated? (INT
+<Ref. to SL-44,
+the output using the Subaru Select Monitor.
+OFF time (when vehicle
+Body Integrated
+1) Turn the ignition switch to ON.
+parked): 12 seconds)
+Unit.>
+2) Operate the rear wiper switch and set to
+each position of ON and INT.
+3) At this time, check the body integrated unit
+output.
+
+WW-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Switch (Wiper)
+WIPER AND WASHER SYSTEMS
+
+2) Check rear wiper motor circuit
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+CHECK POWER SUPPLY CIRCUIT OF THE Is the voltage 10 V or more?
+Go to step 2.
+REAR WIPER MOTOR.
+1) Disconnect the harness connector of the
+rear wiper motor.
+2) Turn the ignition switch to ACC.
+3) Measure the voltage between the rear wiper
+motor harness connector terminal and chassis
+ground.
+Connector & terminal
+(D43) No. 3 (+) — Chassis ground (–):
+CHECK GROUND CIRCUIT OF REAR WIPER Is the resistance less than 10 Go to step 3.
+MOTOR.
+Ω?
+1) Turn the ignition switch to OFF.
+2) Measure the resistance between the rear
+wiper motor harness connector terminal and
+chassis ground.
+Connector & terminal
+(D43) No. 4 — Chassis ground:
+CHECK HARNESS BETWEEN BODY INTE- Is the resistance less than 10 Go to step 4.
+GRATED UNIT AND REAR WIPER MOTOR. Ω?
+1) Turn the ignition switch to OFF.
+2) Disconnect the harness connector of body
+integrated unit.
+3) Disconnect the harness connector of the
+rear wiper motor.
+4) Measure the resistance between the harness connector terminals of the body integrated
+unit and rear wiper motor.
+Connector & terminal
+(B279) No. 8 — (D43) No. 1:
+(B279) No. 9 — (D43) No. 2:
+CHECK INPUT VOLTAGE OF BODY INTEIs the voltage 10 V or more?
+Go to step 5.
+GRATED UNIT.
+1) Turn the ignition switch to ACC.
+2) Check the input voltage of body integrated
+unit.
+Connector & terminal
+(B279) No. 21 (+) — Chassis ground (–):
+CHECK OUTPUT OF BODY INTEGRATED
+Go to step 6.
+Is the voltage less than 1.5 V
+UNIT.
+when the rear wiper switch is
+1) Connect the harness connector of body
+OFF, and is the voltage 10 V or
+integrated unit.
+more when the rear wiper
+2) Disconnect the connector of the rear wiper switch is ON?
+motor.
+3) Turn the ignition switch to ACC.
+4) Measure the voltage between rear wiper
+motor connector and chassis ground.
+Connector & terminal
+(D43) No. 2 (+) — Chassis ground (–):
+CHECK OPERATION OF REAR WIPER MO- Does the rear wiper motor
+End.
+rotate normally?
+TOR.
+1) Remove the rear wiper motor.
+2) Check the rear wiper motor. <Ref. to WW23, INSPECTION, Rear Wiper Motor.>
+
+WW-12
+
+No
+• Check the fuse
+(No. 23 in fuse &
+relay box).
+• Check the fusible link (No. 7 in
+main fuse box).
+
+Repair the open
+circuit of the rear
+wiper motor
+ground circuit.
+
+Repair the open
+circuit of the harness between
+body integrated
+unit and rear wiper
+motor.
+
+Check the harness
+and fuse.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Replace the rear
+wiper motor.
+

@@ -1,0 +1,454 @@
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+4. Engine Coolant Temperature
+Sensor
+A: REMOVAL
+
+CAUTION:
+Take care not to allow water to get into the engine coolant temperature sensor connector.
+Completely remove any water inside.
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+(A)
+
+(B)
+
+IN-00203
+
+(C)
+
+3) Remove the generator. <Ref. to SC(H4DO)-35,
+REMOVAL, Generator.>
+4) Drain engine coolant. <Ref. to CO(H4DOTC)14, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+5) Disconnect the connector (A) from the engine
+coolant temperature sensor, and remove the engine coolant temperature sensor.
+
+FU-04053
+
+(A) Thermometer
+(A)
+
+(B) Engine coolant temperature sensor
+(C) Hexagonal part height: To approx.1/3
+
+3) Raise water temperature gradually, measure the
+resistance between the engine coolant temperature sensor terminals when the temperature is
+20°C (68°F) and 80°C (176°F).
+FU-05830
+
+B: INSTALLATION
+
+NOTE:
+Agitate the water for even temperature distribution.
+
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+
+2 1
+
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+C: INSPECTION
+1) Check that the engine coolant temperature sensor has no deformation, cracks or other damages.
+2) Immerse the engine coolant temperature sensor
+and a thermometer in water.
+
+EC-02428
+
+Water temperature
+20°C (68°F)
+80°C (176°F)
+
+FU(H4DOTC)-34
+
+Terminal No.
+
+Standard
+
+1 and 2
+
+2.45±0.2 kΩ
+0.318±0.013 kΩ
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crankshaft Position Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+5. Crankshaft Position Sensor
+
+C: INSPECTION
+
+A: REMOVAL
+
+1. CRANKSHAFT POSITION SENSOR
+(METHOD WITH CIRCUIT TESTER)
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+Measure the resistance between crankshaft position sensor terminals.
+
+2 1
+
+IN-00203
+
+3) Remove the bolt which secures crankshaft position sensor to oil pump.
+
+EC-02428
+
+Terminal No.
+1 and 2
+
+Standard
+2.04±0.204 kΩ
+
+2. CRANKSHAFT POSITION SENSOR
+(METHOD WITH OSCILLOSCOPE)
+
+FU-05818
+
+4) Remove the crankshaft position sensor, and disconnect the connector from the crankshaft position
+sensor.
+
+1) Prepare an oscilloscope.
+2) Remove the glove box lower cover. <Ref. to EI48, REMOVAL, Glove Box.>
+3) Remove the lower inner trim of passenger’s
+side. <Ref. to EI-56, REMOVAL, Lower Inner
+Trim.>
+4) Turn over the floor mat of passenger’s seat.
+5) Remove the protect cover.
+
+FU-03416
+FU-05348
+
+B: INSTALLATION
+
+6) Remove the nuts and bolts which hold the ECM
+to the bracket.
+
+Install in the reverse order of removal.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-03417
+
+FU(H4DOTC)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crankshaft Position Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+7) Connect the probe to ECM connector.
+(A)
+
+7 6 5 4 3 2 1
+17 16 15 14 13 12 11 10 9 8
+25 24
+23 22 21 20 19 18
+31 30
+29 28
+27 26
+
+FU-04758
+
+(A) To ECM connector
+Terminal No.
+17
+25
+
+Probe
++
+–
+
+8) Start the engine and let it idle.
+9) Check the pattern is the same as the waveform
+and voltage shown below.
+10ms
+5V
+
+0
+
+(A)
+
+FU-04057
+
+(A) One crankshaft rotation
+
+10) After inspection, install the related parts in the
+reverse order of removal.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+3. OTHER INSPECTIONS
+Check that the crankshaft position sensor has no
+deformation, cracks or other damages.
+
+FU(H4DOTC)-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft Position Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+6. Camshaft Position Sensor
+
+4) Remove the camshaft position sensor LH.
+
+A: REMOVAL
+1. CAMSHAFT POSITION SENSOR RH
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+FU-05841
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+IN-00203
+
+3) Disconnect the connector (A) from the camshaft
+position sensor RH, and remove the camshaft position sensor RH from the rear side of the cylinder
+head.
+
+(A)
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+C: INSPECTION
+1. CAMSHAFT POSITION SENSOR (METHOD WITH OSCILLOSCOPE)
+1) Prepare an oscilloscope.
+2) Remove the glove box lower cover. <Ref. to EI48, REMOVAL, Glove Box.>
+3) Remove the lower inner trim of passenger’s
+side. <Ref. to EI-56, REMOVAL, Lower Inner
+Trim.>
+4) Turn over the floor mat of passenger’s seat.
+5) Remove the protect cover.
+
+FU-05835
+
+2. CAMSHAFT POSITION SENSOR LH
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+FU-03416
+
+6) Remove the nuts and bolts which hold the ECM
+to the bracket.
+
+IN-00203
+
+3) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+
+FU-03417
+
+FU(H4DOTC)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Camshaft Position Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+7) Connect the probe to ECM connector.
+(A)
+
+7 6 5 4 3 2 1
+17 16 15 14 13 12 11 10 9 8
+25 24
+23 22 21 20 19 18
+31 30
+29 28
+27 26
+
+FU-04757
+
+(A) To ECM connector
+Camshaft
+position sensor
+RH
+LH
+RH and LH
+
+Terminal No.
+
+Probe
+
+24
+16
+30
+
++
++
+–
+
+8) Start the engine and let it idle.
+9) Check the pattern is the same as the waveform
+and voltage shown below.
+
+RH
+0
+
+(A)
+LH
+0
+
+(A)
+
+5V
+50ms
+
+FU-04060
+
+(A) One camshaft rotation
+
+10) After inspection, install the related parts in the
+reverse order of removal.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+2. OTHER INSPECTIONS
+Check that the camshaft position sensor has no deformation, cracks or other damages.
+
+FU(H4DOTC)-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Knock Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+7. Knock Sensor
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install the knock sensor to the cylinder block.
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+NOTE:
+The portion of the knock sensor cord that is pulled
+out must be positioned at a 60° angle relative to the
+engine rear.
+Tightening torque:
+24 N·m (2.4 kgf-m, 17.7 ft-lb)
+(A)
+
+IN-00203
+
+3) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+4) Disconnect the connector from the knock sensor.
+
+60
+FU-05751
+
+(A) Front side of vehicle
+
+2) Connect the connector to the knock sensor.
+
+FU-05716
+
+5) Remove the knock sensor from cylinder block.
+FU-05716
+
+3) Install the intercooler. <Ref. to IN(H4DOTC)-14,
+INSTALLATION, Intercooler.>
+4) Connect the battery ground terminal.
+
+FU-05750
+
+IN-00203
+
+5) Install the collector cover.
+
+FU(H4DOTC)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Knock Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1) Check that the knock sensor has no deformation, cracks or other damages.
+2) Measure the resistance between knock sensor
+terminals.
+
+2 1
+
+EC-02426
+
+Terminal No.
+1 and 2
+
+Standard
+560±28 kΩ
+
+FU(H4DOTC)-40
+

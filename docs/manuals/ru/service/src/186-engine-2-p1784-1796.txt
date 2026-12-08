@@ -1,0 +1,773 @@
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+ENGINE (DIAGNOSTICS)
+
+3. General Description
+
+7) Use ECM mounting stud bolts at the body side
+grounding point when measuring voltage and resistance inside the passenger compartment.
+
+A: CAUTION
+1) Airbag system wiring harness is routed near the
+ECM, main relay and fuel pump relay.
+CAUTION:
+• Do not use electrical test equipment on the
+airbag system circuits.
+• Be careful not to damage the airbag system
+wiring harness when servicing the ECM, TCM,
+main relay and fuel pump relay.
+2) Never connect the battery in reverse polarity.
+Doing so will damage the ECM instantly, and other
+parts will also be damaged.
+3) Do not disconnect the battery terminals while the
+engine is running. A large counter electromotive
+force will be generated in the generator, and this
+voltage may damage electronic parts such as ECM
+etc.
+4) Before disconnecting the connectors of each
+sensor and ECM, be sure to turn the ignition switch
+to OFF. Perform the Clear Memory Mode after connecting the connectors. <Ref. to EN(H4DOTC)(diag)-55, Clear Memory Mode.>
+5) When measuring the voltage or resistance of individual sensor or all electrical control modules,
+use a tapered pin with a diameter of less than 0.6
+mm (0.024 in). Do not insert the pin 4 mm (0.16 in)
+or more into the part.
+CAUTION:
+When replacing the ECM, be careful not to use
+the wrong spec. ECM to avoid any damage on
+the fuel injection system.
+NOTE:
+When replacing the ECM of the models with Immobilizer, immobilizer system must be registered. To
+do so, all ignition keys and ID cards need to be prepared. For detailed operation procedures, refer to
+“PC application help for Subaru Select Monitor”.
+6) Take care not to allow water to get into the connectors when servicing or washing the vehicle in
+rainy weather. Avoid exposure to water even if the
+connectors are waterproof.
+
+(A)
+
+EN-00069
+
+(A) Stud bolt
+
+8) Use the engine ground terminal or engine assembly as the grounding point to chassis when
+measuring the voltage and resistance in engine
+compartment.
+
+FU-01170
+
+9) Every engine control system-related part is a
+precision part. Do not drop them.
+10) Observe the following cautions when installing
+a radio in vehicle.
+CAUTION:
+• The antenna must be kept as far apart as possible from control module. (ECM is installed under the passenger’s side floor mat.)
+• The antenna feeder must be placed as far
+apart as possible from the ECM and engine
+control system harness.
+• Carefully adjust the antenna for correct
+matching.
+• When mounting a large power type radio, pay
+special attention to the three items mentioned
+above.
+• Incorrect installation of the radio may affect
+the operation of ECM.
+11) When disconnecting the fuel hose, release the
+fuel pressure. <Ref. to FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+
+EN(H4DOTC)(diag)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+ENGINE (DIAGNOSTICS)
+
+12) Warning lights may illuminate when performing
+driving test with jacked-up or lifted-up condition, but
+this is not a system malfunction. The reason for this
+is the speed difference between the front and rear
+wheels. After diagnosis of engine control system,
+perform the VDC memory clear procedure of selfdiagnosis function. <Ref. to VDC(diag)-25, Clear
+Memory Mode.>
+
+B: INSPECTION
+Before performing diagnostics, check the following
+item which might affect engine problems.
+
+1. BATTERY
+1) Measure the battery voltage and specific gravity
+of the electrolyte.
+Standard voltage: 12 V
+Specific gravity: 1.260 or more
+2) Check the condition of the main and other fuses,
+and harnesses and connectors. Also check for
+proper grounding.
+
+2. ENGINE GROUND
+Make sure that the engine ground terminal is properly connected to the engine.
+
+FU-01170
+
+C: NOTE
+• The on-board diagnostic (OBD) system detects
+and indicates a fault in various inputs and outputs
+of the complex electronic control. Malfunction indicator light in the combination meter indicates occurrence of a fault or trouble.
+• Further, against such a failure of sensors as may
+disable the drive, the fail-safe function is provided
+to ensure the minimal drivability.
+• The OBD system incorporated with the vehicles
+within this type of engine complies with OBD-II regulations. The OBD system monitors the components and the system malfunction listed in “Engine
+Section” which affects on emissions.
+• When the system decides that a malfunction occurs, malfunction indicator light illuminates. At the
+same time of the malfunction indicator light illumination or blinking, a DTC and a freeze frame engine conditions are stored into on-board computer.
+• The OBD system stores freeze frame engine
+condition data (engine load, engine coolant temperature, fuel trim, engine speed and vehicle
+speed, etc.) into on-board computer when it detects
+a malfunction.
+• Freeze frame engine condition data are stored
+until the DTCs are cleared. However when such
+malfunctions as fuel trim fault and misfire are detected with the freeze frame engine condition data
+stored, they are rewritten into those related to the
+fuel trim fault and misfire.
+• When the malfunction does not occur again for
+three consecutive driving cycles*, malfunction indicator light is turned off, but DTC remains at onboard computer.
+*: One driving cycle means the period between the
+ignition switch ON and the ignition switch OFF after
+driving.
+• When troubleshooting the vehicle which complies with OBD-II regulations, connect the Subaru
+Select Monitor or general scan tool to the vehicle.
+
+EN(H4DOTC)(diag)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+ENGINE (DIAGNOSTICS)
+
+D: PREPARATION TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+CRANKSHAFT
+SOCKET
+
+Used for rotating crankshaft.
+
+ST1B022XU0
+
+499987500
+
+ST-499987500
+
+EN(H4DOTC)(diag)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+4. Electrical Component Location
+A: LOCATION
+1. CONTROL MODULE
+(3)
+
+(1)
+
+(4)
+
+(2)
+
+EN-06644
+
+(1)
+(2)
+
+Engine control module (ECM)
+Malfunction indicator light
+
+(3)
+
+Delivery (test) mode connector
+
+(4)
+
+Data link connector
+
+• Normal meter
+(1)
+
+CHECK
+ENGINE
+
+EN-06142
+
+(2)
+
+EN-08905
+
+• Luminescent meter
+
+CHECK
+ENGINE
+
+(3)
+(2)
+EN-08904
+
+EN(H4DOTC)(diag)-9
+
+EN-06145
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+(4)
+
+EN-06147
+
+EN(H4DOTC)(diag)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+2. SENSOR
+
+(5)
+
+(7)
+
+(8)
+
+(9)
+
+(2)
+
+(3)
+
+(1)
+
+(6)
+
+(9)
+
+(5)
+
+(4)
+
+EN-06645
+
+(1)
+(2)
+
+(3)
+
+Manifold absolute pressure sensor
+Engine coolant temperature sensor
+Electronic throttle control
+
+(4)
+
+Knock sensor
+
+(7)
+
+(5)
+
+Intake camshaft position sensor
+
+(8)
+
+(6)
+
+Crankshaft position sensor
+
+(9)
+
+EN(H4DOTC)(diag)-11
+
+Mass air flow and intake air temperature sensor
+Secondary air pipe pressure sensor (with built-in secondary air
+combination valve RH)
+Tumble generator valve position
+sensor
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+(1)
+
+(2)
+
+EN-01927
+
+EN-00295
+
+(4)
+
+(3)
+EN-01928
+
+EN-02169
+(6)
+
+(5)
+
+EN-02919
+
+EN-01798
+
+(8)
+(7)
+
+EN-06149
+
+(9)
+
+EN-04992
+
+EN(H4DOTC)(diag)-12
+
+EN-05406
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+EN-03863
+
+(1)
+(2)
+
+Front oxygen (A/F) sensor
+Front catalytic converter
+
+(3)
+
+Rear oxygen sensor
+
+(4)
+
+Rear catalytic converter
+
+(1)
+
+(2)
+EN-00303
+
+(3)
+
+(4)
+
+EN-01933
+
+EN(H4DOTC)(diag)-13
+
+EN-01800
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+(1) (2)
+
+(3)
+
+(4)
+EN-06646
+
+(1)
+(2)
+
+Fuel level sensor
+Fuel temperature sensor
+
+(3)
+
+Fuel tank pressure sensor
+
+(4)
+
+Fuel sub level sensor
+
+(1)
+
+(3)
+
+(2)
+EN-03147
+
+(4)
+
+EN-03132
+
+EN(H4DOTC)(diag)-14
+
+EN-06168
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+3. SOLENOID VALVE, ACTUATOR, EMISSION CONTROL SYSTEM PARTS AND IGNITION
+SYSTEM PARTS
+
+(4)
+
+(9)
+
+(5)
+
+(7)
+
+(1)
+
+(8)
+
+(2)
+
+(9)
+
+(3)
+
+(5)
+
+(4)
+
+(6)
+
+EN-06647
+
+(1)
+
+Wastegate control solenoid valve
+
+(4)
+
+Ignition coil
+
+(7)
+
+(2)
+
+Purge control solenoid valve 2
+
+(5)
+
+(8)
+
+(3)
+
+Purge control solenoid valve 1
+
+(6)
+
+Intake oil flow control solenoid
+valve
+Secondary air pump
+
+EN(H4DOTC)(diag)-15
+
+(9)
+
+Secondary air combination valve
+RH
+Secondary air combination valve
+LH
+Tumble generator valve ASSY
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+(3)
+
+(2)
+
+(1)
+
+EN-01935
+
+EN-05069
+
+(4)
+
+(5)
+EN-05070
+
+(6)
+
+EN-05071
+
+(7)
+
+EN-04936
+
+EN-04990
+
+(9)
+
+(8)
+
+EN-04991
+
+EN(H4DOTC)(diag)-16
+
+EN-04992
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+EN-06648
+
+(1)
+(2)
+
+Pressure control solenoid valve
+ASSY
+Canister
+
+(3)
+
+Drain valve
+
+(1)
+
+(4)
+
+Drain filter
+
+(2)
+
+EN-06167
+
+(3)
+(4)
+
+EN-06158
+
+EN(H4DOTC)(diag)-17
+
+EN-06157
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+ENGINE (DIAGNOSTICS)
+
+(3) (4) (5) (12)
+
+(11) (10) (9) (8) (7) (6)
+
+(2)
+
+(1)
+EN-06649
+
+(1)
+
+Starter
+
+(5)
+
+Electronic throttle control relay
+
+(9)
+
+(2)
+
+Fuel pump
+
+(6)
+
+Radiator main fan relay 1
+
+(10)
+
+(3)
+(4)
+
+Main relay
+Fuel pump relay
+
+(7)
+(8)
+
+Radiator sub fan relay
+Radiator main fan relay 2
+
+(11)
+(12)
+
+Secondary air combination valve
+relay 1
+Secondary air combination valve
+relay 2
+Secondary air pump relay
+A/F, oxygen sensor relay
+
+(2)
+(1)
+
+EN-05614
+
+EN-02093
+
+(5)
+
+(3)
+(4)
+
+(12)
+
+(8)
+(7)
+EN-06150
+
+(6)
+
+EN(H4DOTC)(diag)-18
+
+(9) (10) (11)
+
+EN-05073
+

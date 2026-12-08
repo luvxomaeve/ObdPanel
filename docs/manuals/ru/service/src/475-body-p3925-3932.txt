@@ -1,0 +1,408 @@
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roof Spoiler
+EXTERIOR/INTERIOR TRIM
+
+10.Roof Spoiler
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+• Make sure the bolt is tightened securely because improper installation may cause the water leakage.
+• If the clip (b) is deformed or broken, replace it
+with a new part.
+• Install the clip (b) to the spoiler side first.
+• Right side: Install clip (b) to the right of protrusions (c).
+• Left side: Install clip (b) to the left of protrusions (c).
+
+1) Disconnect the ground cable from battery.
+2) Remove the high-mounted stop light. <Ref. to LI35, REMOVAL, High-mounted Stop Light.>
+3) Remove the rear gate trim. <Ref. to EI-67, REMOVAL, Rear Gate Trim.>
+4) Remove the nuts.
+
+EI-03052
+
+5) Open the caps (1), and remove the bolt inside.
+
+(b)
+
+(a)
+
+(1)
+
+(1)
+(c)
+
+(c)
+
+EI-03051
+
+6) Remove the clips (a) and (b), and remove the
+roof spoiler.
+
+(b)
+
+(b)
+EI-03097
+
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+(a)
+
+(b)
+
+EI-03053
+
+EI-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Side Sill Spoiler
+EXTERIOR/INTERIOR TRIM
+
+11.Side Sill Spoiler
+A: REMOVAL
+Remove the clips, and remove the side spoiler.
+
+EI-02449
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+EI-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roof Molding
+EXTERIOR/INTERIOR TRIM
+
+12.Roof Molding
+A: REMOVAL
+1) Peel the end of the roof molding, and slide the inner clip in the direction of the arrow using a flat tip
+screwdriver, to remove the clip from the stud on the
+vehicle side.
+CAUTION:
+Be careful not to damage the body.
+Right side: Slide towards the front of the vehicle.
+Left side: Slide towards the rear of the vehicle.
+
+EI-00659
+
+EI-01565
+
+B: INSTALLATION
+1) Install the roof carrier bracket.
+Tightening torque:
+7.5 N·m (7.6 kgf-m, 5.5 ft-lb)
+2) Remove the clips from the roof molding, and attach to the studs on the vehicle.
+
+EI-01380
+
+2) Pull up the roof molding upward, and remove
+from the vehicle.
+3) Remove the roof trim. <Ref. to EI-64, REMOVAL, Roof Trim.>
+4) Remove the nuts, and remove the roof carrier
+bracket.
+
+CAUTION:
+Always replace clips that were damaged during
+removal of the roof molding.
+3) Push the front end of the roof molding against
+the front window, and attach the forward positioning clip onto the rivet on the body.
+(3)
+(2)
+
+(1)
+
+(5)
+(4)
+EI-01381
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Windshield
+Positioning clip
+Roof molding
+Rivet
+Clip
+
+4) While pushing down on the roof molding from
+above, join the roof molding and clips.
+
+EI-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roof Rail
+EXTERIOR/INTERIOR TRIM
+
+13.Roof Rail
+A: REMOVAL
+1) Remove the roof trim. <Ref. to EI-64, REMOVAL, Roof Trim.>
+2) Remove the front installation nuts.
+
+EI-02073
+
+3) Remove the inflator pad (1) and then remove the
+rear mounting nuts.
+
+(1)
+EI-02074
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+CAUTION:
+When removing or installing the roof rail, be
+careful not to scratch the body panel with the
+stud bolt of roof rail.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+EI-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Trim
+EXTERIOR/INTERIOR TRIM
+
+14.Door Trim
+
+3) Open the cover of the inner remote section, and
+remove the screws.
+
+A: REMOVAL
+1. FRONT DOOR
+1) Disconnect the ground cable from battery.
+2) Remove the gusset cover.
+(1) Pull the gusset cover backward to detach
+the claws (A) on the backside of the gusset cover.
+
+EI-01878
+(A)
+
+4) Remove the power window switch panel.
+
+EI-03078
+
+(2) Insert a plastic remover into the position
+shown in the figure while retaining the condition
+in step (1), and lift up the gusset cover.
+EI-03082
+
+(1) Open the cover and remove the screws.
+(2) Lift up the tip of switch panel by using a plastic remover.
+
+EI-03079
+
+(3) Remove the gusset cover in the direction of
+the arrow to detach the clip section (B), and disconnect the connector.
+EI-01881
+
+(3) Disengage the end face tabs by using a
+plastic remover.
+
+(B)
+
+EI-03080
+
+EI-02372
+
+(4) Disconnect the harness connector, and remove the power window switch panel.
+
+EI-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Trim
+EXTERIOR/INTERIOR TRIM
+
+2. REAR DOOR
+
+5) Remove the door trim screws.
+
+1) Disconnect the ground cable from battery.
+2) Remove the gusset cover.
+(1) Push gusset cover in direction of vehicle
+front to detach the claws (A) on the backside of
+the gusset cover.
+CAUTION:
+Be careful not to damage the claws (A).
+EI-02373
+(A)
+
+6) Remove the door trim.
+
+EI-03081
+
+(2) Insert a plastic remover into the position
+shown in the figure while retaining the condition
+in step (1), and lift up the gusset cover.
+EI-03086
+
+(1) Remove the clips, then lift the door trim.
+NOTE:
+Insert a plastic clip remover into the slit at the bottom of the door trim, to lift the door trim.
+
+EI-03083
+
+(3) Remove the gusset cover in the direction of
+the arrow to detach the clip section.
+
+EI-01658
+
+(2) Remove the cable (1) and (2) from the cable
+holder of inner remote.
+(2)
+
+EI-03084
+
+(1)
+
+SL-00441
+
+(3) Disconnect the harness connector and remove the door trim.
+
+EI-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Trim
+EXTERIOR/INTERIOR TRIM
+
+3) Open the cover of the inner remote section, and
+remove the screws.
+
+5) Remove the door trim screws.
+
+EI-02379
+EI-01878
+
+6) Remove the door trim.
+
+4) Remove the power window switch panel.
+
+EI-03076
+EI-03085
+
+(1) Remove the clips, then lift the door trim.
+
+(1) Open the cover and remove the screws.
+(2) Lift up the tip of switch panel by using a plastic remover.
+
+NOTE:
+Insert a plastic clip remover into the slit at the bottom of the door trim, to lift the door trim.
+
+EI-01881
+
+EI-01658
+
+(3) Disengage the end face tabs by using a
+plastic remover.
+
+(2) Attach the protective tape (a) to the front
+door sash.
+(3) Remove the door trim by rotating it around
+the trim tip part (b).
+(b)
+
+(a)
+
+EI-02378
+
+(4) Disconnect the harness connector, and remove the power window switch panel.
+
+EI-45
+
+EI-03077
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Door Trim
+EXTERIOR/INTERIOR TRIM
+
+(4) Remove the cable (1) and (2) from the cable
+holder of inner remote.
+(2)
+
+(1)
+
+SL-00441
+
+(5) Disconnect the harness connector and remove the door trim.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+EI-46
+

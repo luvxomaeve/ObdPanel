@@ -1,0 +1,42 @@
+12FO_US.book
+
+269 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+FJ: DTC U0416 CAN (VDC) DATA ABNORMAL
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC U0402. <Ref. to GD(H4DOTC)-268, DTC U0402 CAN (TCU) DATA
+ABNORMAL, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+FK:DTC U0422 CAN (BCU) DATA ABNORMAL
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC U0402. <Ref. to GD(H4DOTC)-268, DTC U0402 CAN (TCU) DATA
+ABNORMAL, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-269
+
+12FO_US.book
+
+270 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+GD(H4DOTC)-270
+

@@ -1,0 +1,344 @@
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate
+EXTERIOR BODY PANELS
+
+10.Rear Gate
+
+12) Remove the mounting bolt of rear gate damper
+stay.
+
+A: REMOVAL
+1. REAR GATE PANEL
+1) Disconnect the ground cable from the battery.
+2) Remove the rear gate trim. <Ref. to EI-67, REMOVAL, Rear Gate Trim.>
+3) Remove the rear gate garnish. <Ref. to EI-69,
+REMOVAL, Rear Gate Garnish.>
+4) Remove the rear wiper arm. <Ref. to WW-22,
+REMOVAL, Rear Wiper Arm.>
+5) Remove the rear wiper motor. <Ref. to WW-23,
+REMOVAL, Rear Wiper Motor.>
+6) Remove the rear gate latch and actuator assembly. <Ref. to SL-35, REMOVAL, Rear Gate Latch
+and Actuator Assembly.>
+7) Remove the roof spoiler. <Ref. to EI-39, REMOVAL, Roof Spoiler.>
+8) Remove the connecting part of rubber duct (A).
+
+EB-00282
+
+13) Remove the rear gate hinge bolt, and remove
+the rear gate panel.
+
+EB-00023
+
+(A)
+
+14) Remove the rear gate hinge from the vehicle.
+
+2. REAR GATE DAMPER STAY
+EB-00428
+
+9) Pull off the harness and washer hose from the
+rear gate.
+10) Remove harness clip of each connector from
+the rear gate panel.
+11) Before removing the rear gate damper stay,
+prevent the rear gate from closing using prop or the
+like.
+CAUTION:
+If the prop comes off, operators may get injured
+and vehicle may get damaged. Make sure to
+support the rear gate with secure material to
+prevent injury or damage.
+
+CAUTION:
+• Do not damage piston rods and oil seals.
+• Never disassemble cylinders: They contain
+gas.
+1) Before removing the rear gate damper stay, prevent the rear gate from closing using prop or the
+like.
+CAUTION:
+If the prop comes off, operators may get injured
+and vehicle may get damaged. Make sure to
+support the rear gate with secure material to
+prevent injury or damage.
+
+EB-00389
+EB-00389
+
+EB-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate
+EXTERIOR BODY PANELS
+
+2) Remove the mounting bolt of rear gate damper
+stay.
+
+NOTE:
+To remove the rubber duct from the vehicle side,
+press the tab.
+
+EB-00282
+
+3) Remove the mounting bolts and the damper
+stay.
+
+EB-00518
+
+5) Pull out the rear gate harness and rear washer
+hose.
+6) Before removing the rear gate damper stay, prevent the rear gate from closing using prop or the
+like.
+CAUTION:
+If the prop comes off, operators may get injured
+and vehicle may get damaged. Make sure to
+support the rear gate with secure material to
+prevent injury or damage.
+
+EB-00382
+
+3. REAR GATE HINGE
+1) Disconnect the ground cable from battery.
+2) Remove the roof trim. <Ref. to EI-64, REMOVAL, Roof Trim.>
+3) Disconnect the rear gate harness connector and
+rear washer hose behind the rear quarter.
+4) Remove the connecting part of rubber duct (A).
+EB-00389
+
+7) Remove the mounting bolt of rear gate damper
+stay.
+(A)
+
+EB-00428
+
+EB-00282
+
+EB-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate
+EXTERIOR BODY PANELS
+
+8) Remove the rear gate hinge bolt, and remove
+the rear gate panel.
+
+C: ADJUSTMENT
+For the panel clearance around the rear gate panel,
+refer to “SPECIFICATION” in “General Description”. <Ref. to EB-2, SPECIFICATION, General
+Description.>
+1) Adjust the rear gate panel position in the vertical
+and horizontal directions.
+
+EB-00023
+
+9) Remove the nuts and remove the rear gate
+hinge from the vehicle.
+
+B: INSTALLATION
+1. REAR GATE PANEL
+
+EB-00023
+
+1) Install each part in the reverse order of removal.
+Tightening torque:
+25 N·m (2.55 kgf-m, 18.4 ft-lb)
+2) Install while paying attention to make a uniform
+clearance around the rear gate panel. For the dimension of clearance, refer to “SPECIFICATION”
+in “General Description”. <Ref. to EB-2, SPECIFICATION, General Description.>
+
+(1) Loosen the hinge mounting bolts.
+(2) Adjust the panel clearance for the rear gate
+panel in the vertical and horizontal directions.
+2) Adjust the height difference between the rear
+gate panel and the body.
+
+2. REAR GATE DAMPER STAY
+1) Prevent the rear gate from closing using prop or
+the like.
+CAUTION:
+If the prop comes off, operators may get injured
+and vehicle may get damaged. Make sure to
+support the rear gate with secure material to
+prevent injury or damage.
+
+EB-00389
+
+2) Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EB-10, REAR GATE, COMPONENT, General Description.>
+
+EB-30
+
+EB-00480
+
+(1) Loosen the bolts.
+(2) By tapping on the striker with a plastic hammer, adjust the height difference between the
+rear gate panel and the body.
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate
+EXTERIOR BODY PANELS
+
+D: DISPOSAL
+1. REAR GATE DAMPER STAY
+CAUTION:
+Gas is colorless, odorless, and harmless. However, gas pressure may spray cutting powder or
+oil. Be sure to wear dust-resistant goggles.
+1) Cover with a vinyl sack as shown in the figure.
+(1)
+
+(2)
+EB-00031
+
+(1) Rear gate damper stay
+(2) Vinyl sack
+
+NOTE:
+Prevent the vinyl sack from being caught by drill
+cutting edge.
+2) Lift the body side slightly with piston rods fully
+extended, and secure the body side with vise.
+Drill a hole of 2 to 3 mm (0.08 to 0.12 in) diameter
+at a point 10 to 200 mm (0.39 to 7.87 in) from the
+body side, and bleed the gas in the rear gate damper stay completely.
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(7)
+(5)
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+(6)
+
+EB-00032
+
+Door side
+Body side
+190 mm (7.48 in)
+10 mm (0.39 in)
+Piston rod
+Cylinder
+Portion to be drilled
+
+EB-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Protector Tape
+EXTERIOR BODY PANELS
+
+11.Protector Tape
+A: INSTALLATION
+A
+
+(1)
+
+(a)
+(c)
+
+B
+
+(b)
+
+(1)
+
+B
+
+(1)
+
+(1)
+(1)
+
+A
+(c)
+
+(a) (b) (1)
+
+A-A
+
+B-B
+EB-00757
+
+(a)
+
+Application tape
+
+(1)
+
+Align the application paper to the
+rounded edge of door panel.
+
+(b)
+
+Protector tape
+
+(c)
+
+Door panel
+
+1) Clean the area around applying position to remove any foreign objects on body.
+2) Detach the backing paper and apply the protector tape after positioning it correctly.
+3) Detach the backing papers, and moisten the applying area and the backside of protector tape by spraying
+liquid (mild detergent solution at 3% concentration).
+4) Apply the protector tape to the vehicle body.
+CAUTION:
+Remove the water or air bubbles out of the protector tape by using the plastic or rubber spatula.
+5) Remove the application tape.
+
+EB-32
+

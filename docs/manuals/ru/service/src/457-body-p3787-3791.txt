@@ -1,0 +1,501 @@
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+(1) When the DTC display mode operates, the LCD displays whether diagnostic trouble code (DTC) exists.
+DTC display
+“--”
+“Er”
+B900
+B901
+
+Item
+Power supply system
+Speedometer
+
+B902
+
+Speedometer
+
+Condition
+Normal
+System error (meter error)
+When IG OFF is detected while driving
+Abnormal speed pulse value and CAN data value with engine ON
+Inconsistency between speed pulse value and CAN data value with
+engine ON
+
+Engine coolant temperature gauge
+Fuel gauge
+CAN communication
+Immobilizer collation
+Fuel gauge
+Fuel gauge
+
+U116
+U140
+U155
+U167
+U422
+U431
+
+Abnormal input data with engine ON
+Abnormal input data with engine ON
+CAN communication error
+Collation with body integrated unit failed
+Abnormal input data with IG ON
+When input data out of range is detected with engine ON
+
+(2) If the diagnostic trouble code (DTC) is stored, ODO value at occurrence of trouble is displayed.
+NOTE:
+• Diagnostic trouble code (DTC) is stored for up to four cases. If diagnostic trouble code (DTC) is input exceeding four cases, the code is deleted in order starting with the oldest one.
+• When there are more than one diagnostic trouble code (DTC), the code is displayed according to the following conditions and switches every time when the trip meter knob is pressed.
+1. Displayed in the descending order of ODO value.
+2. If the ODO value is the same, displayed in the ascending order of diagnostic trouble code (DTC) value.
+DTC reading completed
+
+Two DTCs
+
+Short
+
+No DTC (normal)
+
+Short
+
+Three DTCs
+
+Four DTCs
+
+Short
+
+Short
+
+Short
+
+Short
+
+Short
+
+One DTC
+
+Short
+Short
+
+System error
+
+Short : A short press (less than 0.8 sec.) on TRIP SW detected
+
+DTC display mode deactivated
+
+IDI-17
+
+IDI00309
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Meter System
+INSTRUMENTATION/DRIVER INFO
+
+C: NOTE
+For procedure of each component in the combination meter system, refer to the respective section.
+• Combination meter: <Ref. to IDI-22, Combination Meter.>
+• Speedometer: <Ref. to IDI-23, Speedometer.>
+• Tachometer: <Ref. to IDI-24, Tachometer.>
+• Fuel gauge: <Ref. to IDI-25, Fuel Gauge.>
+• Engine coolant temperature gauge (model with luminescent meter): <Ref. to IDI-26, Engine Coolant Temperature Gauge.>
+• ECO gauge (model with luminescent meter): <Ref. to IDI-27, ECO Gauge.>
+
+IDI-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clock System
+INSTRUMENTATION/DRIVER INFO
+
+3. Clock System
+A: WIRING DIAGRAM
+Refer to “Clock System” in the wiring diagram. <Ref. to WI-170, WIRING DIAGRAM, Clock System.>
+
+B: INSPECTION
+1. SYMPTOM CHART
+Symptoms
+No display is shown.
+
+Ambient air temperature/fuel
+economy display does not
+appear.
+
+Repair order
+1. Power supply
+2. Ground circuit
+3. Communication circuit harness
+4. Clock body
+1. Power supply
+2. Ground circuit
+3. Communication circuit harness
+4. Clock body
+
+1. Power supply
+2. Harness
+Only ambient air temperature dis3. Ambient sensor
+play is not displayed.
+4. Communication circuit
+5. Clock body
+1. Setting
+Only fuel economy display is not
+2. Communication circuit
+displayed.
+3. Clock body
+
+Note
+<Ref. to IDI-19, CHECK POWER SUPPLY AND
+GROUND CIRCUIT, INSPECTION, Clock System.>
+
+<Ref. to IDI-20, CHECK CLOCK SYSTEM COMMUNICATION CIRCUIT, INSPECTION, Clock System.>
+
+<Ref. to IDI-20, CHECK AMBIENT TEMPERATURE
+METER SYSTEM COMMUNICATION CIRCUIT,
+INSPECTION, Clock System.>
+
+<Ref. to IDI-21, CHECK FUEL ECONOMY SYSTEM
+COMMUNICATION CIRCUIT, INSPECTION, Clock
+System.>
+
+2. CHECK POWER SUPPLY AND GROUND CIRCUIT
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK POWER SUPPLY.
+Is the voltage 10 V or more?
+1) Disconnect the clock connector.
+2) Measure the voltage between clock connector and chassis ground.
+Connector & terminal
+(i59) No. 10 (+) — Chassis ground (–):
+Is the resistance less than 10
+CHECK GROUND CIRCUIT.
+Measure the resistance between the clock con- Ω?
+nector and chassis ground.
+Connector & terminal
+(i59) No. 6 — Chassis ground:
+CHECK HARNESS BETWEEN CLOCK AND Is the resistance less than 10
+COMBINATION METER.
+Ω?
+1) Disconnect the combination meter connector.
+2) Measure the resistance between the clock
+connector and combination meter connector.
+Connector & terminal
+(i59) No. 5 — (i10) No. 29:
+Is clock normal?
+CHECK CLOCK.
+1) Remove the clock.
+2) Attach the clock to another vehicle on which
+the clock operates normally to check its operation.
+
+IDI-19
+
+Yes
+Go to step 2.
+
+No
+Check the harness
+for a open or short
+between the fuse
+and clock.
+
+Go to step 3.
+
+Repair or replace
+the harness.
+
+Go to step 4.
+
+Repair or replace
+the harness.
+
+Replace the meter Replace the clock
+case assembly.
+body.
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clock System
+INSTRUMENTATION/DRIVER INFO
+
+3. CHECK CLOCK SYSTEM COMMUNICATION CIRCUIT
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK POWER SUPPLY.
+Is the voltage 10 V or more?
+1) Disconnect the clock connector.
+2) Measure the voltage between clock connector and chassis ground.
+Connector & terminal
+(i59) No. 8 (+) — Chassis ground (–):
+CHECK GROUND CIRCUIT.
+Is the resistance less than 10
+Measure the resistance between the clock con- Ω?
+nector and chassis ground.
+Connector & terminal
+(i59) No. 6 — Chassis ground:
+CHECK HARNESS BETWEEN CLOCK AND Is the resistance less than 10
+COMBINATION METER.
+Ω?
+1) Disconnect the combination meter connector.
+2) Measure the resistance between the clock
+connector and combination meter connector.
+Connector & terminal
+(i59) No. 5 — (i10) No. 29:
+CHECK CLOCK.
+Is clock normal?
+1) Remove the clock.
+2) Attach the clock to another vehicle on which
+the clock operates normally to check its operation.
+
+Yes
+Go to step 2.
+
+No
+Repair or replace
+the harness.
+
+Go to step 3.
+
+Repair or replace
+the harness.
+
+Go to step 4.
+
+Repair or replace
+the harness.
+
+Replace the meter Replace the clock
+case assembly.
+body.
+
+4. CHECK AMBIENT TEMPERATURE METER SYSTEM COMMUNICATION CIRCUIT
+1
+
+2
+
+3
+
+Step
+CHECK AMBIENT SENSOR POWER SUPPLY.
+1) Disconnect the ambient sensor connector.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between the ambient
+sensor connector and chassis ground.
+Connector & terminal
+(F78) No. 2 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN AMBIENT
+SENSOR AND COMBINATION METER.
+1) Disconnect the combination meter connector.
+2) Measure the resistance between the ambient sensor connector and the combination
+meter connector.
+Connector & terminal
+(F78) No. 1 — (i10) No. 23:
+(F78) No. 2 — (i10) No. 24:
+CHECK AMBIENT SENSOR.
+1) Remove the ambient sensor. <Ref. to AC50, REMOVAL, Ambient Sensor (Auto A/C
+Model).>
+2) Check the ambient sensor. <Ref. to
+AC(diag)-34, AMBIENT SENSOR, Diagnostic
+Procedure for Sensors.>
+
+Check
+Is the voltage 4 V or more?
+
+Yes
+Go to step 2.
+
+No
+Check the harness
+for a open or short
+between the fuse
+and clock.
+
+Is the resistance less than 10
+Ω?
+
+Go to step 3.
+
+Repair or replace
+the harness.
+
+Is the ambient sensor operating Go to step 4.
+properly?
+
+Replace the ambient sensor.
+
+IDI-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clock System
+INSTRUMENTATION/DRIVER INFO
+
+4
+
+5
+
+6
+
+Step
+Check
+CHECK AMBIENT TEMPERATURE DISDoes the ambient temperature
+PLAY.
+display 25°C (77°F)?
+1) Connect the combination meter connector.
+2) Install the 3 Ω resistance to ambient sensor
+connector terminal.
+3) Turn the ignition switch to ON.
+Connector & terminal
+(F78) No. 1 — No. 2:
+CHECK AMBIENT TEMPERATURE OUTPUT Does the ambient temperature
+DATA.
+display 25°C (77°F)?
+1) Prepare the Subaru Select Monitor kit.
+2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select {Ambient Temperature}.
+CHECK CLOCK.
+Does the ambient temperature
+1) Remove the clock.
+display 25°C (77°F)?
+2) Attach the ambient temperature display to
+another vehicle on which the ambient temperature display operates normally to check its operation.
+
+Yes
+No
+Repair the poor
+Go to step 5.
+contact between
+the ambient sensor
+and harness connector.
+
+Go to step 6.
+
+Replace the meter
+case assembly.
+<Ref. to IDI-22,
+Combination
+Meter.>
+
+Replace the clock
+body.
+
+Replace the meter
+case assembly.
+
+5. CHECK FUEL ECONOMY SYSTEM COMMUNICATION CIRCUIT
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK FUEL ECONOMY DISPLAY OFF
+Does the fuel economy display Go to step 2.
+part blink?
+MODE.
+Hold down the button “+” on the clock for 5 seconds or more.
+Is fuel economy displayed?
+Clock is normal.
+CHECK FUEL ECONOMY DISPLAY OFF
+MODE.
+Turn the ignition switch to ON.
+CHECK DIAGNOSTIC TROUBLE CODE
+Is DTC displayed?
+Go to step 4.
+(DTC).
+1) Prepare the Subaru Select Monitor kit.
+2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select the {Diagnostic Code(s) Display}.
+Is the fuel economy display cor- Replace the clock
+CHECK CLOCK.
+rect?
+body.
+1) Remove the clock.
+2) Attach the fuel economy display to another
+vehicle on which the fuel economy display operates normally to check its operation.
+
+IDI-21
+
+No
+Go to step 3.
+
+Go to step 3.
+
+Replace the meter
+case assembly.
+
+Replace the meter
+case assembly.
+

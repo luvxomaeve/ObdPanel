@@ -1,0 +1,722 @@
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics with Phenomenon
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+9. Diagnostics with Phenomenon
+A: INSPECTION
+Symptoms
+
+A/C system fails to operate.
+
+Fuse is blown out.
+Illumination cannot dim.
+
+Blower fan does not rotate or fan speed cannot be
+controlled.
+
+Unable to switch suction vents.
+
+Unable to switch vents.
+
+Compartment temperature does not rise. (Warm air
+does not come out.)
+
+Compartment temperature does not lower. (Cold air
+does not come out.)
+
+Compartment temperature is higher or lower than
+setting temperature.
+Compartment temperature does not quickly
+respond to setting temperature.
+Radiator fan does not rotate during A/C operation.
+
+Faulty parts
+• Fuse (F/B No. 7, 22, 31)
+• Connector (Poor contact)
+• Ground
+• Auto A/C control module
+• Blower fan motor
+• Blower fan relay
+• A/C relay
+• Compressor (Magnet clutch)
+• Evaporator sensor
+• ECM
+• Fuse (F/B No. 7, 22, 31)
+• Connector (Poor contact)
+• Fuse (F/B No. 7, 22, 31)
+• Connector (Poor contact)
+• Auto A/C control module
+• Fuse (F/B No. 7, 22, 31)
+• Connector (Poor contact)
+• Ground
+• Auto A/C control module
+• Blower fan motor
+• Blower fan relay
+• Power transistor
+• Connector (Poor contact)
+• Auto A/C control module
+• Intake door actuator
+• Connector (Poor contact)
+• Auto A/C control module
+• Mode door actuator
+• Connector (Poor contact)
+• Auto A/C control module
+• Air mix door actuator
+• In-vehicle sensor, ambient sensor, evaporator sensor and sunload sensor
+• In-vehicle sensor aspirator hose
+• Connector (Poor contact)
+• Auto A/C control module
+• Air mix door actuator
+• A/C relay
+• Compressor (Magnet clutch)
+• Radiator fan motor
+• Radiator fan relay
+• In-vehicle sensor, ambient sensor, evaporator sensor and sunload sensor
+• In-vehicle sensor aspirator hose
+• Auto A/C control module
+• Air mix door actuator
+• In-vehicle sensor, ambient sensor, evaporator sensor and sunload sensor
+• In-vehicle sensor aspirator hose
+• Air mix door actuator
+• In-vehicle sensor, ambient sensor, evaporator sensor and sunload sensor
+• In-vehicle sensor aspirator hose
+• Radiator fan motor
+• Radiator fan relay
+• ECM
+
+AC(diag)-42
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AIRBAG SYSTEM
+
+AB
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+
+Page
+General Description ...................................................................................2
+Airbag Connector .....................................................................................10
+Inspection Locations after a Collision .......................................................15
+Driver’s Airbag Module .............................................................................18
+Passenger’s Airbag Module .....................................................................19
+Side Airbag Module ..................................................................................20
+Curtain Airbag Module .............................................................................23
+Airbag Control Module .............................................................................25
+Front Sub Sensor .....................................................................................26
+Side Airbag Sensor ..................................................................................27
+Curtain Airbag Sensor ..............................................................................28
+Satellite Safing Sensor .............................................................................29
+Roll Connector .........................................................................................30
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM
+
+1. General Description
+A: COMPONENT
+
+(1)
+
+(24)
+
+(2)
+
+(23)
+
+(3)
+
+(4)
+
+(22) (21)
+
+(5) (6) (7)
+
+(20)
+
+(19)
+
+(18)
+
+(9)
+
+(8)
+
+(17)
+
+(10)
+
+(16) (15) (14) (13) (12)
+
+(11)
+
+AB-02038
+
+(1)
+(2)
+
+Curtain airbag module LH
+Curtain airbag module RH
+
+(9)
+(10)
+
+(3)
+(4)
+(5)
+
+Side airbag sensor LH
+Side airbag module LH
+Airbag rear harness LH (integrated with rear wiring harness)
+Airbag module ASSY (driver)
+
+(11)
+(12)
+(13)
+
+(6)
+(7)
+(8)
+
+Combination switch ASSY with roll
+connector
+Airbag control module
+
+(17)
+(18)
+
+Side airbag sensor RH
+Seat belt pretensioner RH
+
+(19)
+(20)
+(21)
+
+Buckle switch RH
+Curtain airbag sensor RH
+Satellite safing sensor
+
+(22)
+
+Seat belt pretensioner LH
+
+(15)
+
+Occupant detection control module
+Belt tension sensor
+
+(23)
+
+(16)
+
+Occupant detection sensor
+
+(24)
+
+Airbag rear harness RH (integrated with rear wiring harness)
+Curtain airbag sensor LH
+
+(14)
+
+Front sub sensor LH
+Front airbag harness (integrated
+with bulkhead wiring harness)
+Front sub sensor RH
+Airbag module ASSY (passenger)
+Side airbag module RH
+
+AB-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM
+
+1. DRIVER’S AIRBAG MODULE
+
+4. CURTAIN AIRBAG MODULE
+
+T
+
+T
+AB-02049
+
+AB-01883
+
+Tightening torque:
+10 N·m (1.02 kgf-m, 7.4 ft-lb)
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+2. PASSENGER’S AIRBAG MODULE
+
+5. AIRBAG CONTROL MODULE
+CAUTION:
+Do not reuse mounting bolts and nuts.
+T
+
+(A)
+
+T
+AB-01884
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+AB-02054
+
+3. SIDE AIRBAG MODULE
+
+(A) Bolt
+
+Tightening torque:
+25 N·m (2.55 kgf-m, 18.1 ft-lb)
+
+T
+
+6. FRONT SUB SENSOR
+CAUTION:
+Do not reuse mounting bolts and nuts.
+
+AB-01885
+
+T
+
+Tightening torque:
+6 N·m (0.61 kgf-m, 4.4 ft-lb)
+(A)
+T
+
+(A) Bolt
+
+Tightening torque:
+13 N·m (1.32 kgf-m, 9.6 ft-lb)
+
+AB-3
+
+AB-02041
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM
+
+7. SIDE AIRBAG SENSOR
+
+9. SATELLITE SAFING SENSOR
+
+CAUTION:
+Do not reuse mounting bolts and nuts.
+
+CAUTION:
+Do not reuse mounting bolts and nuts.
+T
+(A)
+
+(A)
+
+T
+AB-02050
+
+AB-01896
+
+(A) Nut
+
+(A) Nut
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+8. CURTAIN AIRBAG SENSOR
+
+10.STEERING ROLL CONNECTOR
+
+CAUTION:
+Do not reuse mounting bolts and nuts.
+
+T
+
+(A)
+
+AB-02077
+
+AB-01748
+
+11.AIRBAG HARNESS
+
+(A) Nut
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+AB-02055
+
+AB-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM
+
+B: CAUTION
+1. BEFORE STARTING ALL WORKS
+• When servicing a vehicle, be sure to turn the ignition switch to OFF, disconnect the ground cable
+from battery, and wait for 60 seconds or more before starting work.
+• The airbag system is fitted with a backup power
+supply. After disconnecting the battery ground cable, the airbag may operate if you do not wait for 60
+seconds or more before starting the service of airbag system.
+
+• When painting or performing sheet metal work
+on the front part of the vehicle, including the front
+wheel apron, front fender and front side frame, remove the front sub sensors and wiring harness of
+airbag system.
+• When painting or performing sheet metal work
+on the side of the vehicle including the side sill, center pillar and front and rear doors, or on the rear
+floor pan or around the rear crossmember, remove
+the side airbag sensors, curtain airbag sensor, satellite safing sensor and wiring harness of the airbag
+system.
+
+NG
+N
+G
+AB-01542
+
+IN-00203
+
+• If the airbag warning light illuminates, check or
+repair the vehicle immediately to prevent it from airbag system malfunction.
+• Do not allow water or oil to come in contact with
+the connector terminals. Also, do not touch the connector terminals directly.
+
+• When attaching the steering wheel and steering
+roll connector, be sure to adjust the steering roll
+connector.
+
+NG
+N
+G
+AB-01540
+
+• If damage, open circuit or rust is found on airbag
+system wiring harness, do not use a soldering
+equipment to repair. Replace the faulty harness
+with a new genuine part.
+
+NG
+N
+G
+AB-01539
+
+AB-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM
+
+2. BEFORE STARTING PARTS REPLACEMENT
+• If any of the airbag sensors, airbag module, airbag control module, pretensioner, harness or satellite safing sensor cover is deformed or damaged,
+replace with new parts.
+
+NG
+N
+G
+
+• After removing each parts of the airbag system,
+keep them with the pad side facing upward on a
+dry, clean and flat surface away from heat, light
+sources, moisture and dust.
+
+AB-00056
+
+AB-01534
+
+• Install the wiring harness securely with the specified clips to avoid interference or tangled with other
+parts.
+
+• Do not drop each airbag module, airbag control
+module and each sensor, or store these parts under high temperature of 85°C (185°F) or more, or
+let water, oil or grease get on them; the internal
+parts may be damaged or the reliability may be decreased.
+
+AB-00125
+
+• Do not use the airbag or pretensioner parts from
+other vehicles. Always replace the defective parts
+with new parts.
+• Never reuse any activated airbag module and
+pretensioner.
+• Do not discard undeployed airbag or pretensioner.
+• When airbag control module, front sub sensor,
+side airbag sensor, curtain airbag sensor and satellite safing sensor are removed, do not reuse the
+bolts and nuts of them. Always replace with the
+specified new bolts and nuts.
+• When attaching the steering wheel and steering
+roll connector, be sure to adjust the steering roll
+connector.
+
+AB-6
+
+NG
+NG
+AB-01538
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM
+
+• When storing a removed airbag module, do not
+place it with the pad side facing downward. Do not
+place any objects on the airbag module. Do not pile
+up the airbag module. If the pad of the airbag module is in contact with other objects, it may cause a
+serious accident if the airbag accidentally operates.
+• Driver’s airbag module
+
+OK
+OK
+
+• Do not disassemble driver’s airbag module, passenger’s airbag module, side or curtain airbag
+modules, or pretensioner.
+
+NG
+NG
+
+AB-01541
+
+• The removed front seat with airbag module must
+be kept at least 200 mm (8 in) away from walls and
+other objects.
+
+NG
+NG
+
+(1)
+
+AB-00128
+AB-02148
+
+(1) 200 mm (8 in) or more
+
+• Passenger’s airbag module and side airbag
+module
+
+O
+OK
+
+N
+NG
+AB-02149
+
+AB-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM
+
+3. BEFORE STARTING TROUBLESHOOTING
+• Even if any part must be replaced as the result of
+troubleshooting, do not use an airbag part or pretensioner part from other vehicles. Always replace
+the defective parts with new parts.
+• When checking the airbag system, be sure to
+use a digital circuit tester. Use of an analog circuit
+tester may cause the airbag to activate erroneously
+due to a minimal current inside tester.
+
+• When checking, use a test harness (1). Damage
+to connector terminal causes malfunction. Do not
+directly put the tester probe on airbag connector
+terminal.
+
+NG
+N
+G
+OK
+O
+K
+
+OK
+K
+NG
+N
+G O
+
+(1)
+
+AB-01535
+
+• Do not allow water or oil to come in contact with
+the connector terminals. Also, do not touch the connector terminals directly.
+
+AB-01536
+
+NG
+N
+G
+
+• Do not check continuity of the airbag modules for
+driver’s side, passenger’s side and curtain, or the
+pretensioner.
+
+NG
+NG
+
+AB-01540
+
+AB-01537
+
+• If damage, open circuit or rust is found on airbag
+system wiring harness, do not use a soldering
+equipment to repair. Replace the faulty harness
+with a new genuine part.
+
+NG
+N
+G
+AB-01539
+
+AB-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AIRBAG SYSTEM
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+98299SA000
+
+DESCRIPTION
+TEST HARNESS N
+
+REMARKS
+Used for inspecting the steering roll connector.
+
+98299SA040
+
+TEST HARNESS Q
+
+Used for inspecting the steering roll connector.
+
+2N
+
+1N
+
+ST98299SA000
+
+2Q
+
+1Q
+
+ST98299SA040
+
+2. GENERAL TOOL
+TOOL NAME
+TORX® T30
+
+REMARKS
+Used for removal/installation of driver’s airbag module
+
+AB-9
+

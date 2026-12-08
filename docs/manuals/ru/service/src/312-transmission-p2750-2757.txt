@@ -1,0 +1,779 @@
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+16.Drive Pinion Shaft Assembly
+A: REMOVAL
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+3) Remove the transmission case. <Ref. to 5MT51, REMOVAL, Transmission Case.>
+4) Remove the drive pinion shaft assembly.
+
+4) Check and adjust the ST.
+(1) Loosen the two bolts and adjust so that the
+scale indicates 0.5 correctly when the plate end
+and the scale end are on the same level.
+(2) Tighten the two bolts.
+ST 499917500
+DRIVE PINION GAUGE
+ASSY
+(A)
+
+NOTE:
+Use a hammer handle, etc. to remove if too tight.
+(A)
+
+(B)
+
+ST
+
+(B)
+
+MT-00242
+
+(A) Plate
+(B) Scale
+
+5) Position the ST by inserting the knock pin of ST
+into the knock hole of transmission case.
+ST 499917500
+DRIVE PINION GAUGE
+ASSY
+6) Slide the drive pinion gauge scale with finger tip
+and read the value at the point where it matches
+with the end face of drive pinion.
+ST 499917500
+DRIVE PINION GAUGE
+ASSY
+
+MT-00161
+
+(A) Main shaft ASSY for single-range
+(B) Drive pinion shaft ASSY
+
+B: INSTALLATION
+1) Remove the front differential assembly.
+2) Hypoid gear set match mark/No.: The number
+(A) on top of the drive pinion, and the number on
+the hypoid driven gear are set numbers for the two
+gears. Use a pair having the same numbers.
+The figure (B) below shows a number for shim adjustment. If no number is shown, the value is zero.
+
+ST
+
+(A)
+
+(A)
+
+MT-00243
+
+(A) Adjust the clearance to zero without shim.
+
+7) The thickness of shim shall be determined by
+adding the value indicated on drive pinion to the
+value indicated on the ST. (Add if the number on
+drive pinion is prefixed by +, and subtract if the
+number is prefixed by –.)
+ST 499917500
+DRIVE PINION GAUGE
+ASSY
+
++0
+
+.1
+
+(A)
+
+(B)
+MT-00990
+
+(A) Set number
+(B) Number for shim adjustment
+
+3) Place the drive pinion shaft assembly on transmission main case RH without shim and tighten the
+bearing mounting bolts.
+
+5MT-60
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+8) Select one to three shims in the following table
+for the value determined as described above, and
+take the shim(s) which thickness is closest to the
+said value.
+Drive pinion shim
+Part No.
+Thickness mm (in)
+32295AA031
+0.150 (0.0059)
+32295AA041
+0.175 (0.0069)
+32295AA051
+0.200 (0.0079)
+32295AA061
+0.225 (0.0089)
+32295AA071
+0.250 (0.0098)
+32295AA081
+0.275 (0.0108)
+32295AA091
+0.300 (0.0118)
+32295AA101
+0.500 (0.0197)
+
+C: DISASSEMBLY
+NOTE:
+Attach a cloth to the end of driven shaft (on the frictional side of the thrust needle bearing) to prevent
+damage during disassembly or reassembly.
+1) Flatten the tab of the lock nut. Remove the lock
+nut with ST1, ST2 and ST3.
+ST1 899884100 HOLDER
+ST2 498427100 STOPPER
+ST3 899988608 SOCKET WRENCH (27)
+ST1
+
+ST2
+
+9) Install the front differential assembly. <Ref. to
+5MT-70, INSTALLATION, Front Differential Assembly.>
+10) Fit the transmission case knock pin to the
+knock pin hole of the roller bearing and install the
+drive pinion shaft assembly.
+11) Install the main shaft assembly for singlerange. <Ref. to 5MT-55, INSTALLATION, Main
+Shaft Assembly for Single-Range.>
+12) Check each shifter fork. <Ref. to 5MT-82, INSPECTION, Shifter Fork and Rod.>
+13) Install the transmission case. <Ref. to 5MT-51,
+INSTALLATION, Transmission Case.>
+14) Install the transfer case together with the extension case assembly. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+15) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+ST3
+MT-00244
+
+2) Draw out the drive pinion shaft from driven shaft.
+Remove the differential bevel gear sleeve, adjusting washer No. 1, adjusting washer No. 2, thrust
+bearing, needle bearing and drive pinion collar.
+(G)
+(H)
+
+(A)
+(B)
+(D)
+(E)
+(F)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+(H)
+
+5MT-61
+
+(C)
+
+MT-02018
+
+Differential bevel gear sleeve
+Adjusting washer No. 1 (25 × 37.5 × t)
+Thrust bearing (25 × 37.5 × 3)
+Adjusting washer No. 2 (25 × 37.5 × t)
+Needle bearing (25 × 30 × 20)
+Drive pinion collar
+Needle bearing (30 × 37 × 23)
+Thrust bearing (33 × 50 × 3)
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+3) Remove the roller bearing and washer using ST
+and a press.
+NOTE:
+Do not reuse the roller bearing.
+ST 498077000
+REMOVER
+
+7) Remove the roller bearing and 3rd-4th driven
+gear using ST1 and ST2.
+ST1 499757002 INSTALLER
+ST2 899714110 REMOVER
+
+ST1
+
+ST2
+
+ST
+
+MT-00249
+MT-00246
+
+4) Flatten the tab of the lock nut. Remove the lock
+nut using ST1 and ST2.
+ST1 499987300 SOCKET WRENCH (50)
+ST2 899884100 HOLDER
+ST2
+
+8) Remove the key.
+9) Remove the 2nd driven gear, inner baulk ring,
+synchro cone and outer baulk ring.
+(D)
+
+(A)
+
+ST1
+
+(B)
+
+(A)
+(B)
+(C)
+(D)
+
+MT-00247
+
+5) Remove the 5th driven gear using ST.
+ST 499857000
+5TH DRIVEN GEAR REMOVER
+
+(C)
+
+MT-02396
+
+2nd driven gear
+Synchro cone
+Inner baulk ring
+Outer baulk ring
+
+10) Remove the 1st driven gear, inner baulk ring,
+synchro cone, outer baulk ring, 2nd gear bushing
+and gear & hub assembly using ST1 and ST2.
+ST
+
+(A)
+
+(D)
+
+(E)
+
+MT-00248
+
+6) Remove the woodruff key.
+(C)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+5MT-62
+
+(B)
+
+1st driven gear
+Synchro cone
+Inner baulk ring
+Outer baulk ring
+Gear & hub ASSY
+2nd gear bushing
+
+(F)
+
+MT-02397
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+NOTE:
+If necessary, use a new gear and hub assembly as
+a set, when replacing the gear or hub. Because
+these must engage at the specified point, avoid disassembly as much as possible. If it must be disassembled, mark the engaging point on the spline
+beforehand.
+ST1 499757002 INSTALLER
+ST2 899714110 REMOVER
+
+• Use the new gear & hub assembly, if replacing
+the gear or hub.
+(B)
+
+(A)
+
+(C)
+
+(D)
+
+ST1
+
+MT-00252
+
+(A)
+(B)
+(C)
+(D)
+
+ST2
+
+MT-00251
+
+11) Remove the sub gear, washer and snap ring
+(outer) of the 1st driven gear.
+
+D: ASSEMBLY
+
+1st gear side
+2nd gear side
+Flush surface
+Stepped surface
+
+2) Install the washer, snap ring (outer) and sub
+gear onto the 1st driven gear.
+3) Install the 1st driven gear, inner baulk ring, synchro cone, outer baulk ring, and gear & hub assembly onto driven shaft.
+
+1) Install the sleeve and the gear & hub assembly
+by matching the alignment marks.
+
+(A)
+
+(D)
+
+(E)
+
+NOTE:
+• Make sure that there is no large clearance at
+both sides of ball detent after assembly.
+(B)
+
+(D)
+
+(C)
+
+(C)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+(A)
+MT-01639
+
+(A)
+(B)
+(C)
+(D)
+
+Ball detent
+1st-2nd synchronizer hub
+Reverse driven gear
+There is no large clearance at this part.
+
+(B)
+
+MT-02398
+
+1st driven gear
+Synchro cone
+Inner baulk ring
+Outer baulk ring
+Gear & hub ASSY
+
+NOTE:
+• Take care to install the gear and hub assembly in
+proper direction.
+• Align the baulk ring and gear & hub assembly
+with the key groove.
+
+5MT-63
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+4) Install the 2nd driven gear bushing onto driven
+shaft using ST1, ST2 and a press.
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+NOTE:
+• Attach a cloth to the end of the driven shaft to
+prevent damage.
+• When press fitting, align the oil holes of the shaft
+and bushing
+ST1 499277200 INSTALLER
+ST2 499587000 INSTALLER
+
+6) After installing key onto the driven shaft, install
+the 3rd-4th driven gear using ST1, ST2 and a
+press.
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+ST1 499277200 INSTALLER
+ST2 499587000 INSTALLER
+
+ST1
+
+ST2
+
+ST1
+
+MT-02403
+
+7) Install a set of roller bearings onto the driven
+shaft using ST1, ST2 and a press.
+
+ST2
+
+MT-00253
+
+5) Install the 2nd driven gear, inner baulk ring, synchro cone and outer baulk ring, and insert them
+onto driven shaft.
+
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+ST1 499277200 INSTALLER
+ST2 499587000 INSTALLER
+
+NOTE:
+Align the groove in baulk ring with the insert.
+(D)
+
+(A)
+ST1
+
+ST2
+
+MT-02404
+(B)
+
+(A)
+(B)
+(C)
+(D)
+
+2nd driven gear
+Synchro cone
+Inner baulk ring
+Outer baulk ring
+
+(C)
+
+MT-02396
+
+8) Position the woodruff key in groove of the rear of
+driven shaft. Install the 5th driven gear to the driven
+shaft using ST1, ST2 and a press.
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+ST1 499277200 INSTALLER
+ST2 499587000 INSTALLER
+
+ST1
+
+ST2
+
+MT-02405
+
+5MT-64
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+9) Install the lock washer. Tighten the lock nuts to
+the specified torque using ST1 and ST2.
+
+11) Crimp the lock nut at two locations so that the
+dimension (B) becomes 41.1 mm (1.62 in) or less.
+
+NOTE:
+• Use new lock nuts and lock washers.
+• Make sure the lock washer is installed in the
+proper direction.
+
+CAUTION:
+When crimping the lock nut, be careful not to
+crack it.
+(A)
+
+Tightening torque:
+260 N·m (26.5 kgf-m, 191.8 ft-lb)
+ST1 499987300 SOCKET WRENCH (50)
+ST2 899884100 HOLDER
+ST2
+
+(B)
+
+ST1
+
+MT-02707
+
+(A) Lock nut
+(B) Outer dimension after crimping
+
+12) Install the roller bearing onto the drive pinion
+shaft.
+NOTE:
+When installing the roller bearing, direct the knock
+pin hole of outer race toward rear.
+
+(C)
+(B)
+
+(A)
+(A)
+
+MT-02391
+
+(A) Lock nut
+(B) Lock washer
+(C) Nut side
+
+(B)
+
+10) Using a spring scale, check that starting torque
+of the roller bearing is 0.1 to 1.5 N (0.01 to 0.15 kgf,
+0.02 to 0.34 lbf).
+
+MT-00259
+
+5MT-65
+
+(A) Roller bearing
+(B) Knock pin hole
+
+MT-00260
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+13) Install the washer using ST1, ST2 and a press.
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+ST1 499277100 BUSHING 1-2 INSTALLER
+ST2 499277200 INSTALLER
+
+ST2
+
+ST1
+(A)
+
+MT-00261
+
+(A) Washer
+
+14) Install the thrust bearing and needle bearing.
+Install the driven shaft assembly.
+
+16) Adjust the thrust bearing preload. <Ref. to
+5MT-67, THRUST BEARING PRELOAD, ADJUSTMENT, Drive Pinion Shaft Assembly.>
+
+E: INSPECTION
+Disassembled parts should be washed with cleaning solvent first, then inspected carefully.
+1) Bearing
+Replace the bearings in the following cases.
+• When the bearing balls, outer races and inner
+races are broken or rusty.
+• When the bearing is worn.
+• When the bearings fail to turn smoothly or emit
+noise in rotation after gear oil lubrication.
+• The bearing on the rear side of the drive pinion
+shaft should be checked for smooth rotation before
+the drive pinion shaft assembly is disassembled. In
+this case, because a preload is working on the
+bearing, its rotation feels like it is slightly dragging
+unlike other bearings.
+
+(A)
+
+(B)
+MT-00264
+
+(A) Drive pinion shaft
+(B) Ball bearing
+
+MT-00262
+
+15) Install the drive pinion collar, needle bearing,
+adjusting washer No. 2, thrust bearing, adjusting
+washer No. 1 and differential bevel gear sleeve in
+this order.
+(A) (B)
+
+(C) (D) (E) (F) (G) (H)
+MT-00263
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+(H)
+
+Driven shaft
+Drive pinion shaft
+Drive pinion collar
+Needle bearing (25 × 30 × 20)
+Adjusting washer No. 2 (25 × 36 × t)
+Thrust bearing (25 × 37.5 × 3)
+Adjusting washer No. 1 (25 × 36 × t)
+Differential bevel gear sleeve
+
+• When bearing has other defects.
+2) Bushing (each gear)
+Replace the bushing in following cases.
+• When the sliding surface is damaged or abnormally worn.
+• When the inner wall is abnormally worn.
+3) Gear
+Replace gears in the following cases.
+• Replace the gear with new part if its tooth surfaces are broken, damaged or excessively worn.
+• Correct or replace if the cone that contacts the
+baulk ring is rough or damaged.
+• Repair or replace if the inner surface or end face
+is damaged.
+
+5MT-66
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+4) Baulk ring, synchro cone
+Replace the baulk ring and synchro cone in the following cases.
+• When the inner surface or end face is damaged.
+• When the ring inner surface is abnormally or partially worn down.
+• When the contact surface of the baulk ring insert
+section is damaged or abnormally worn.
+• If the gap between the end faces of the ring and
+the gear splined part is excessively small, check
+the clearance (A) while pressing the ring against
+the cone.
+
+F: ADJUSTMENT
+1. THRUST BEARING PRELOAD
+1) Select a suitable adjusting washer No. 1 so that
+dimension (H) will be zero in a visual check. Position the washer (18.3 × 30 × 4) and lock washer (18
+× 30 × 2) and attach the lock nut.
+
+Clearance (A):
+0.5 mm (0.020 in) or more
+(A)
+
+(H)
+MT-01674
+
+• Apply gear oil to the cone of the gear and while
+press-fitting the baulk ring, check there is no rotation in the circumferential direction.
+5) Coupling sleeve and synchronizer hub
+• Check the slipping condition of the coupling
+sleeve.
+• Check the splines on the coupling sleeve and
+synchronizer hub for wear.
+6) Shifting insert key
+Replace the shifting insert key if deformed, excessively worn or defective in any way.
+7) Ball detent
+Replace the ball detent if deformed, excessively
+worn or defective in any way.
+8) Oil seal
+Replace the oil seal if the lip is deformed, hardened, worn or defective in any way.
+9) O-ring
+Replace the O-ring if the sealing face is deformed,
+hardened, damaged, worn or defective in any way.
+
+5MT-67
+
+MT-00267
+

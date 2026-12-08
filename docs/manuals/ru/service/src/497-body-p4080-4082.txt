@@ -1,0 +1,391 @@
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Current Data
+LAN SYSTEM (DIAGNOSTICS)
+Items to be displayed
+
+Unit of measure
+
+Remarks
+
+Power Supply Tr
+
+ON/OFF
+
+Body integrated unit output value
+
+Spot map lamp output
+
+ON/OFF
+
+Body integrated unit output value
+
+Eco switch information
+
+ON/OFF
+OFF, Short, Normal, Long
+ON, OFF, Blink 1,
+Blink 2, Blink 3
+
+CAN data output value
+
+Off delay time
+Check engine’ warning lamp
+output
+Rr defogger op. mode
+Security Alarm Setup
+Impact Sensor Setup
+Alarm delay setup
+Lockout prevention
+Impact sensor
+Buzzer beeping setup
+Hazard light setup
+Buzzer setting
+Auto locking
+Passive Alarm
+Door open warning
+Dome Light Alarm Setting
+Map Light Setting
+Belt Warning Switch
+Map lamp 30 sec off record
+A/C ECM setting
+wiperdeicer
+Sedan/Wagon Setting
+MT/AT Setting
+6MT Setting
+Destination Setting
+Factory initial setting
+
+Continuous/Normal
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+ON/OFF
+Sedan/Wagon
+MT/AT
+6MT/Other than
+6MT
+0 — 16
+Factory/Market
+
+Note
+ON when lighting switch is “Head” position without inserting key in key cylinder
+ON when one of the doors is open
+(except for tail gate)
+Not applicable
+
+Body integrated unit setting items
+
+Customize setting
+
+Body integrated unit output value
+
+Warning light is activated
+
+Body integrated unit setting items
+
+Customize setting
+
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+Body integrated unit setting items
+
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+Customize setting
+
+Body integrated unit setting items
+
+Customize setting
+
+Body integrated unit setting items
+
+Customize setting
+
+Body integrated unit setting items
+Body integrated unit setting items
+
+Customize setting
+
+—
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+LAN(diag)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+User Customizing
+LAN SYSTEM (DIAGNOSTICS)
+
+10.User Customizing
+A: OPERATION
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Integ. unit mode}.
+3) On «Integ. unit mode failure diag.» display, select {Integ. Unit customizing}.
+4) Change the setting with UP/DOWN key and set with the [OK] key.
+• List of User Customizing item
+Data
+
+Off delay time
+
+Initial setting value
+
+Long
+
+Customize setting
+
+OFF
+Short
+Normal
+Long
+15 minutes
+
+Rr Defogger op. mode
+
+15 minutes
+Continuous
+
+Security Alarm Setup
+
+ON
+
+Impact Sensor Setup
+
+OFF
+
+ON
+OFF
+ON
+OFF
+
+Alarm delay setup
+
+ON
+
+Lockout prevention
+
+ON
+
+ON
+OFF
+ON
+OFF
+
+Impact sensor (OP)
+
+OFF
+
+ON
+OFF
+ON
+
+Buzzer beeping setup
+
+ON
+OFF
+ON
+
+Emergency light setup
+
+ON
+OFF
+ON
+
+Buzzer setting
+
+ON
+OFF
+
+Initial keyless setting
+
+—
+
+Initial button setting
+
+—
+
+—
+Execution
+—
+Execution
+
+Remarks
+Delay time below can be selected by setting.
+0 second
+10 seconds
+20 seconds
+30 seconds
+Automatically stops in 15 minutes after switch is turned to
+ON.
+Repeats active condition for 15 minutes and inactive condition for 2 minutes until switch is turned to OFF.
+Security alarm (hazard, horn or siren) in active condition
+Security alarm in inactive condition
+Workable when Impact Sensor Setup is set to “ON”. Impact
+sensor function becomes activated.
+Impact sensor in inactive condition (Set to “OFF” in models
+without sensors.)
+After the keyless lock operation, the alarm monitor starts
+after the following delay time has passed.
+Delay time is 30 seconds.
+Delay time is 0 seconds.
+Lockout prevention in active condition. (The function does
+not operate if safety knob is locked by hand.)
+Lockout prevention in inactive condition
+Vehicle is controlled in impact sensor equipped mode.
+(Make sure to set to “OFF” for models without the impact
+sensor. When “ON”, hazard, horn or siren become activated by keyless lock (alarm monitor start).
+Vehicle is controlled in no impact sensor mode.
+When lock/unlock is selected by keyless entry system operation, buzzer operates.
+When lock/unlock is selected by keyless entry system operation, buzzer does not operate.
+When lock/unlock is selected by keyless entry system operation, buzzer operates.
+When lock/unlock is selected by keyless entry system operation, buzzer does not operate.
+Vehicle is controlled in answer-back buzzer equipped
+mode.
+Vehicle is controlled in answer-back buzzer non-equipped
+mode. (Make sure to set to “OFF” in models without answer
+back buzzers.)
+—
+Settings of keyless entry system are initialized.
+—
+Settings of each function are initialized.
+
+LAN(diag)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+User Customizing
+LAN SYSTEM (DIAGNOSTICS)
+Data
+Passive Alarm
+
+Initial setting value
+
+Customize setting
+
+OFF
+
+ON
+OFF
+ON
+
+Door open warning
+
+ON
+OFF
+
+Dome Light Alarm Setting
+
+OFF
+
+ON
+
+Remarks
+Setting only for North American models
+If detecting door open for 20 minutes, room light, map light,
+and key ring illumination that are related to doors are turned
+off to prevent battery run-out.
+Room light, map light, key illumination and door warning
+light are not turned off.
+The room light lights by being interlocked with the activation
+of the alarm.
+
+OFF
+Map Light Setting
+
+ON
+
+ON
+OFF
+ON
+
+Belt Warning Switch
+
+ON
+
+OFF
+
+Illuminates in accordance with the door interlocked room
+light.
+When using normally
+Stop the belt warning buzzer beep and warning light illumination.
+
+5) After setting, make sure that the setting changed in the {Current Data Display & Save} is same as vehicle
+equipment.
+CAUTION:
+• The above settings must match the actual vehicle equipment.
+• Do not change settings except for setting above while setting the functions.
+• Be sure not to change Factory initial setting except when installing a new body integrated unit.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+LAN(diag)-26
+

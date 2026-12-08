@@ -1,0 +1,676 @@
+12FO_US.book
+
+205 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+≥1s
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-205
+
+12FO_US.book
+
+206 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DF:DTC P1443 VENT CONTROL SOLENOID VALVE FUNCTION PROBLEM
+1. OUTLINE OF DIAGNOSIS
+Detect the abnormal function (stuck closed) of the drain valve.
+Judge as NG when fuel tank pressure is low.
+
+2. COMPONENT DESCRIPTION
+(19)
+
+(14)
+
+(9)
+
+(10)
+
+(15)
+
+(11)
+
+(16)
+
+(12)
+
+(8)
+
+(13)
+
+(7)
+
+(17)
+
+(4)
+
+(5)
+
+(2)
+
+(1)
+
+(19)
+
+(6)
+
+(18)
+
+(3)
+EN-02294
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Bobbin
+Coil
+Diode
+Stator core
+End plate
+Body
+Yoke
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+
+Magnetic plate
+Shaft
+Plate
+Valve
+Housing
+Filter
+
+3. ENABLE CONDITION
+Secondary Parameters
+Drain valve
+Battery voltage
+Barometric pressure
+Tank pressure when starter is OFF → ON
+
+Enable Conditions
+Open
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+–0.7 kPa (–5 mmHg, –0.2 inHg)
+and
+1.4 kPa (10.7 mmHg, 0.4 inHg)
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-206
+
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+
+Retainer
+Diaphragm
+Movable core
+Spring
+Cover
+O-ring
+
+12FO_US.book
+
+207 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Fuel tank pressure
+
+Threshold Value
+≤ –4 kPa (–30 mmHg, –1.2 inHg)
+
+Time Needed for Diagnosis: 3000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Fuel tank pressure
+Cumulative time when all the malfunction
+criteria below are met.
+Purge control solenoid valve duty
+Fuel temperature
+Intake manifold relative pressure
+
+Threshold Value
+> –4 kPa (–30 mmHg, –1.2 inHg)
+≥ 30000 ms
+Not = 0
+–10 °C (14 °F) — 55 °C (131 °F)
+≥ – 26.7 kPa (– 200 mmHg, – 7.9 inHg)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-207
+
+12FO_US.book
+
+208 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DG:DTC P1458 CANISTER PURGE CONTROL SOLENOID VALVE 2
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the purge control solenoid valve 2.
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+≥1s
+Low
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+≥1s
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-208
+
+12FO_US.book
+
+209 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DH:DTC P1459 CANISTER PURGE CONTROL SOLENOID VALVE 2
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the purge control solenoid valve 2.
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+≥1s
+High
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+≥1s
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-209
+
+12FO_US.book
+
+210 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DI: DTC P1491 POSITIVE CRANKCASE VENTILATION (BLOW-BY) FUNCTION
+PROBLEM
+1. OUTLINE OF DIAGNOSIS
+Detect the blow-by hose disconnection abnormality.
+Judge as NG when the diagnosis terminal voltage is high.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(4)
+
+(2)
+
+(3)
+
+E
+
+EN-01790
+
+(1)
+(2)
+
+Engine control module (ECM)
+Detecting circuit
+
+(3)
+
+PCV diagnosis connector
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-210
+
+(4)
+
+5V
+
+12FO_US.book
+
+211 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Engine condition
+Positive crankcase ventilation diagnosis
+voltage
+
+Threshold Value
+≥ 10.9 V
+After engine starting
+High
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Engine condition
+Positive crankcase ventilation diagnosis
+voltage
+
+Threshold Value
+≥ 10.9 V
+After engine starting
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-211
+
+12FO_US.book
+
+212 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DJ:DTC P1518 STARTER SWITCH CIRCUIT LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of starter SW.
+If the status becomes post engine start although the starter has not been turned to ON, judge as OFF NG.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as OFF NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Vehicle speed
+Starter ON signal
+Engine condition
+Battery voltage
+
+Threshold Value
+< 1 km/h (0.6 MPH)
+Not detected
+Change from pre-start
+to post-start
+≥8V
+
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OFF OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Starter ON
+Starter ON diagnosis
+Battery voltage
+
+Threshold Value
+Experienced
+No diagnosis experience
+≥8V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-212
+
+12FO_US.book
+
+213 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DK:DTC P1560 BACK-UP VOLTAGE CIRCUIT MALFUNCTION
+1. OUTLINE OF DIAGNOSIS
+Detect the open/short circuit of back-up power supply circuit.
+Judge as NG when the backup power voltage is low.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Voltage of back-up power supply
+Battery voltage
+Engine condition
+
+Threshold Value
+Low
+≥ 10.9 V
+After engine starting
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Voltage of back-up power supply
+Battery voltage
+Engine condition
+
+Threshold Value
+High
+≥ 10.9 V
+After engine starting
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-213
+
+12FO_US.book
+
+214 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DL:DTC P1570 ANTENNA
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DOTC)-184, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DM:DTC P1571 REFERENCE CODE INCOMPATIBILITY
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DOTC)-184, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DN:DTC P1572 IMM CIRCUIT FAILURE (EXCEPT ANTENNA CIRCUIT)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DOTC)-184, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DO:DTC P1574 KEY COMMUNICATION FAILURE
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DOTC)-184, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DP:DTC P1576 EGI CONTROL MODULE EEPROM
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DOTC)-184, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DQ:DTC P1577 IMM CONTROL MODULE EEPROM
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DOTC)-184, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+DR:DTC P1578 METER FAILURE
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0513. <Ref. to GD(H4DOTC)-184, DTC P0513 INCORRECT IMMOBILIZER KEY, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-214
+
+12FO_US.book
+
+215 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DS:DTC P2004 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of tumble generator valve motor function.
+Judge open fixing malfunction when the opening degree is large even after finishing the tumble generator
+valve closing driving.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Engine coolant temperature
+Ambient air temperature
+
+Enable Conditions
+≥ 10.9 V
+≥ –30 °C (–22 °F)
+≥ –30 °C (–22 °F)
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening
+Tumble generator valve “close” signal
+output
+
+Threshold Value
+≥ 64.3 °
+≥ 3200 ms
+
+Time Needed for Diagnosis: 3000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening
+Tumble generator valve “close” signal
+output
+
+Threshold Value
+< 64.3 °
+≥ 3200 ms
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-215
+

@@ -1,0 +1,960 @@
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Warning Light Illumination Pattern
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+H: BRAKE WARNING LIGHT DOES NOT GO OFF
+DETECTING CONDITION:
+• Brake warning light circuit is shorted.
+• Defective sensor/connector
+• Defective CAN communication
+TROUBLE SYMPTOM:
+After starting the engine, the brake warning light remains lit though the parking lever is released.
+WIRING DIAGRAM:
+BATTERY
+
+SBF-6
+
+MAIN SBF
+
+E
+
+2
+
+No.5
+
+IGNITION
+SWITCH
+
+PARKING BRAKE/
+BRAKE FLUID LEVEL
+WARNING LIGHT
+COMBINATION
+METER
+
+MICRO COMPUTER
+
+i10
+
+8
+
+26
+
+27
+
+CAN TRANSCEIVER
+& RECEIVER
+
+i106
+24
+
+*
+*
+
+*
+*
+
+i3
+B38
+B16
+
+i107
+B99
+
+1
+2
+
+R3
+
+BRAKE FLUID
+LEVEL SWITCH
+
+24
+
+*
+
+C15
+
+A1
+
+A9
+
+B9
+
+10
+
+35
+
+B3
+
+R4
+
+i84
+
+B: B280 C: B281
+
+: TERMINAL No.
+OPTIONAL
+ARRANGEMENT
+
+E
+B310
+
+A:
+
+VDCCM & H/U
+
+BODY INTEGRATED UNIT
+
+i107
+
+B16
+
+i106
+
+1
+2
+
+1 2 3 4
+
+PARKING BRAKE
+SWITCH
+
+i10
+
+B310
+
+22 23 24 25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+i3
+i84
+
+B: B280
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+21 22 23 24
+25 26
+18 19 20
+
+A:
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+C: B281
+4 5 6 7
+1 2 3
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+27 28
+22 23
+24 25 26
+
+B99
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+VDC00734
+
+VDC(diag)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Warning Light Illumination Pattern
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+9
+
+10
+
+Step
+CHECK INSTALLATION OF VDCCM&H/U
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Check that the VDCCM&H/U connector is
+inserted until it is locked by clamp.
+READ DTC.
+Read the DTC. <Ref. to VDC(diag)-23, Read
+Diagnostic Trouble Code (DTC).>
+
+Check
+Is the connector firmly
+inserted?
+
+Is DTC displayed?
+
+Yes
+Go to step 2.
+
+No
+Insert the
+VDCCM&H/U connector until it is
+locked by clamp.
+
+Perform the diag- Go to step 3.
+nosis according to
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+CHECK BRAKE FLUID AMOUNT.
+Is the amount of brake fluid
+Go to step 4.
+Replenish brake
+Check the amount of brake fluid in the reservoir between the lines of “MAX” and
+fluid to the specitank of master cylinder.
+“MIN”?
+fied value.
+CHECK BRAKE FLUID LEVEL SWITCH.
+Is the resistance 1 MΩ or
+Go to step 5.
+Replace the mas1) Turn the ignition switch to OFF.
+more?
+ter cylinder. <Ref.
+2) Disconnect the level switch connector (B16)
+to BR-26, Master
+from master cylinder.
+Cylinder.>
+3) Measure the resistance of master cylinder
+terminals.
+Terminals
+No. 1 — No. 2:
+CHECK GROUND SHORT OF HARNESS.
+Is the resistance 1 MΩ or
+Go to step 6.
+Repair the ground
+1) Disconnect the connector (i10) from combi- more?
+short circuit in harnation meter.
+ness between
+2) Measure the resistance between combinacombination meter
+tion meter connector and chassis ground.
+and brake fluid
+Connector & terminal
+level switch.
+(i10) No. 8 — Chassis ground:
+CHECK PARKING BRAKE SWITCH.
+Is the resistance 1 MΩ or
+Go to step 7.
+Replace the park1) Disconnect the connector (R4) from parking more?
+ing brake switch.
+brake switch.
+2) Release the parking brake.
+3) Measure the resistance between parking
+brake switch terminal and chassis ground.
+CHECK GROUND SHORT OF HARNESS.
+Is the resistance 1 MΩ or
+Go to step 8.
+Repair the ground
+1) Disconnect the connector (B281) from body more?
+short circuit of harintegrated unit.
+ness between
+2) Measure the resistance between body intebody integrated
+grated unit connector and chassis ground.
+unit and parking
+Connector & terminal
+brake switch.
+(B281) No. 15 — Chassis ground:
+CHECK POOR CONTACT OF CONNECTOR. Is there poor contact?
+Repair the connec- Go to step 9.
+Check for poor contact of all connectors.
+tor.
+CHECK LAN SYSTEM.
+Is there any fault in LAN sysPerform the diag- Go to step 10.
+Perform the diagnosis for LAN system. <Ref. to tem?
+nosis according to
+LAN(diag)-18, OPERATION, Read Diagnostic
+DTC for LAN sysTrouble Code (DTC).>
+tem. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+CHECK COMBINATION METER.
+Is combination meter OK?
+Replace the
+Replace the comCheck the combination meter. <Ref. to IDI-5,
+VDCCM only.
+bination meter.
+INSPECTION, Combination Meter System.>
+<Ref. to VDC-11, <Ref. to IDI-22,
+REPLACEMENT, REMOVAL, ComVDC Control Mod- bination Meter.>
+ule and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+
+VDC(diag)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+11.List of Diagnostic Trouble Code (DTC)
+A: LIST
+DTC
+
+Detailed
+code
+
+Item
+
+Content of diagnosis
+
+Reference
+
+C0021
+
+07B1H
+07B2H
+07C0H
+
+Front Right ABS Sensor Circuit Open or
+Short
+
+Open/high input of front
+ABS wheel speed sensor RH
+
+<Ref. to VDC(diag)-40, DTC C0021 FRONT RIGHT
+ABS SENSOR CIRCUIT OPEN OR SHORT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+C0022
+
+0720H
+072FH
+0736H
+0737H
+0738H
+073AH
+073CH
+
+Front Right ABS Sensor Signal
+
+Front ABS wheel speed
+sensor RH signal malfunction
+
+<Ref. to VDC(diag)-43, DTC C0022 FRONT RIGHT
+ABS SENSOR SIGNAL, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+C0023
+
+06B1H
+06B2H
+06C0H
+
+Front Left ABS Sensor
+Circuit Open or Short
+
+Open/high input of front
+ABS wheel speed sensor LH
+
+<Ref. to VDC(diag)-40, DTC C0023 FRONT LEFT
+ABS SENSOR CIRCUIT OPEN OR SHORT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+C0024
+
+0620H
+062FH
+0636H
+0637H
+0638H
+063AH
+063CH
+
+Front Left ABS Sensor
+Signal
+
+Front ABS wheel speed
+sensor LH signal malfunction
+
+<Ref. to VDC(diag)-43, DTC C0024 FRONT LEFT
+ABS SENSOR SIGNAL, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+C0025
+
+09B1H
+09B2H
+09C0H
+
+Rear Right ABS Sensor
+Circuit Open or Short
+
+Open/high input of rear
+ABS wheel speed sensor RH
+
+<Ref. to VDC(diag)-40, DTC C0025 REAR RIGHT
+ABS SENSOR CIRCUIT OPEN OR SHORT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+C0026
+
+0920H
+092FH
+0936H
+0937H
+0938H
+093AH
+093CH
+
+Rear Right ABS Sensor
+Signal
+
+Rear ABS wheel speed
+sensor RH signal malfunction
+
+<Ref. to VDC(diag)-43, DTC C0026 REAR RIGHT
+ABS SENSOR SIGNAL, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+C0027
+
+08B1H
+08B2H
+08C0H
+
+Rear Left ABS Sensor
+Circuit Open or Short
+
+Open/high input of rear
+ABS wheel speed sensor LH
+
+<Ref. to VDC(diag)-41, DTC C0027 REAR LEFT
+ABS SENSOR CIRCUIT OPEN OR SHORT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+Rear Left ABS Sensor
+Signal
+
+Rear ABS wheel speed
+sensor LH signal malfunction
+
+<Ref. to VDC(diag)-44, DTC C0028 REAR LEFT
+ABS SENSOR SIGNAL, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+Any of Wheel Sensors
+Signal
+
+ABS wheel speed sensor signal malfunction
+in one of four wheels
+
+<Ref. to VDC(diag)-47, DTC C0029 ANY OF
+WHEEL SENSORS SIGNAL, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+
+C0028
+
+C0029
+
+0820H
+082FH
+0836H
+0837H
+0838H
+083AH
+083CH
+0A10H
+0A41H
+0A4BH
+0A4DH
+0A52H
+0A56H
+0A60H
+
+VDC(diag)-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+DTC
+
+C0031
+
+Detailed
+code
+0DB8H
+0DC0H
+0DC1H
+0DD0H
+
+Item
+
+Content of diagnosis
+
+Reference
+
+Front inlet solenoid
+FR Hold Valve Malfuncvalve RH malfunction in
+tion
+VDCCM&H/U
+
+<Ref. to VDC(diag)-50, DTC C0031 FR HOLD
+VALVE MALFUNCTION, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+C0032
+
+0EB8H
+0EC0H
+0EC1H
+0ED0H
+
+FR Pressure Reducing
+Valve Malfunction
+
+Front outlet solenoid
+valve RH malfunction in
+VDCCM&H/U
+
+<Ref. to VDC(diag)-50, DTC C0032 FR PRESSURE
+REDUCING VALVE MALFUNCTION, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+C0033
+
+0BB8H
+0BC0H
+0BC1H
+0BD0H
+
+FL Hold Valve Malfunction
+
+Front inlet solenoid
+valve LH malfunction in
+VDCCM&H/U
+
+<Ref. to VDC(diag)-50, DTC C0033 FL HOLD
+VALVE MALFUNCTION, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+C0034
+
+0CB8H
+0CC0H
+0CC1H
+0CD0H
+
+FL Pressure Reducing
+Valve Malfunction
+
+Front outlet solenoid
+valve LH malfunction in
+VDCCM&H/U
+
+<Ref. to VDC(diag)-50, DTC C0034 FL PRESSURE
+REDUCING VALVE MALFUNCTION, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+C0035
+
+11B8H
+11C0H
+11C1H
+11D0H
+
+Rear inlet solenoid
+RR Hold Valve Malfuncvalve RH malfunction in
+tion
+VDCCM&H/U
+
+<Ref. to VDC(diag)-50, DTC C0035 RR HOLD
+VALVE MALFUNCTION, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+C0036
+
+12B8H
+12C0H
+12C1H
+12D0H
+
+RR Pressure Reducing
+Valve Malfunction
+
+Rear outlet solenoid
+valve RH malfunction in
+VDCCM&H/U
+
+<Ref. to VDC(diag)-50, DTC C0036 RR PRESSURE
+REDUCING VALVE MALFUNCTION, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+C0037
+
+0FB8H
+0FC0H
+0FC1H
+0FD0H
+
+Rear inlet solenoid
+RL Hold Valve Malfuncvalve LH malfunction in
+tion
+VDCCM&H/U
+
+<Ref. to VDC(diag)-50, DTC C0037 RL HOLD
+VALVE MALFUNCTION, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+C0038
+
+10B8H
+10C0H
+10C1H
+10D0H
+
+RL Pressure Reducing
+Valve Malfunction
+
+Rear outlet solenoid
+valve LH malfunction in
+VDCCM&H/U
+
+<Ref. to VDC(diag)-50, DTC C0038 RL PRESSURE
+REDUCING VALVE MALFUNCTION, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+C0039
+
+0FB5H
+11B5H
+
+Any One of Four Solenoid Valves
+
+Solenoid valve malfunction in one of four
+wheels
+VDC control module
+malfunction
+VDC control module
+parameter selection
+failure
+
+<Ref. to VDC(diag)-50, DTC C0039 ANY ONE OF
+FOUR SOLENOID VALVES, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-54, DTC C0041 ECM, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+—
+C0041
+
+ECM
+
+1630H
+1645H
+16C0H
+
+Parameter Selection
+Error
+
+C0042
+
+0316H
+031CH
+0322H
+0324H
+
+Power Supply Voltage
+Failure
+
+<Ref. to VDC(diag)-57, DTC C0042 POWER SUPPower voltage malfuncPLY VOLTAGE FAILURE, Diagnostic Procedure with
+tion
+Diagnostic Trouble Code (DTC).>
+
+C0044
+
+2921H
+
+TCM Communication
+Circuit
+
+CAN communication
+failure of transmission
+control module
+
+2922H
+2932H
+
+Incorrect VDC Control
+Module Specifications
+
+Different VDC control
+module specification
+
+2923H
+
+TCM Malfunction
+
+AT control module malfunction
+
+C0045
+
+VDC(diag)-35
+
+<Ref. to VDC(diag)-56, DTC C0041 PARAMETER
+SELECTION ERROR, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+<Ref. to VDC(diag)-59, DTC C0044 TCM COMMUNICATION CIRCUIT, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-60, DTC C0045 INCORRECT
+VDC CONTROL MODULE SPECIFICATIONS, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to VDC(diag)-62, DTC C0045 TCM MALFUNCTION, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+DTC
+
+C0047
+
+C0051
+
+C0052
+
+C0054
+
+C0056
+
+Detailed
+code
+1504H
+1505H
+1506H
+1507H
+1508H
+150EH
+1512H
+1514H
+1518H
+1519H
+151AH
+151DH
+151EH
+151FH
+1520H
+1531H
+1540H
+15C0H
+
+Item
+
+Content of diagnosis
+
+Reference
+
+CAN Communication
+
+Improper CAN communication
+
+<Ref. to VDC(diag)-63, DTC C0047 CAN COMMUNICATION, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+Valve Relay
+
+Valve Relay
+
+<Ref. to VDC(diag)-65, DTC C0051 VALVE RELAY,
+Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+Motor and Motor Relay
+Off Failure
+
+Motor/motor relay OFF
+malfunction
+
+<Ref. to VDC(diag)-67, DTC C0052 MOTOR AND
+MOTOR RELAY OFF FAILURE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+05A0H
+
+Motor and Motor Relay
+On Failure
+
+Motor/motor relay ON
+malfunction
+
+0560H
+
+Motor Malfunction
+
+Motor
+
+04B0H
+
+BLS Circuit Open
+
+BLS open circuit
+
+043CH
+
+BLS On Malfunction
+
+BLS ON malfunction
+
+04C1H
+
+BLS Off Malfunction
+
+BLS OFF Malfunction
+
+1760H
+1770H
+1780H
+
+G Sensor Signal
+
+Abnormal longitudinal
+G sensor output signal
+
+2931H
+
+ECM Communication
+Circuit
+
+2930H
+
+ECM Control System
+
+19B8H
+19C0H
+19C1H
+19D0H
+
+Normal Opening Valve
+1 Malfunction
+
+021FH
+0220H
+0221H
+0280H
+0281H
+02B0H
+02B1H
+02C0H
+0562H
+0574H
+0580H
+
+C0057
+
+C0061
+
+<Ref. to VDC(diag)-69, DTC C0052 MOTOR AND
+MOTOR RELAY ON FAILURE, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-70, DTC C0052 MOTOR MALFUNCTION, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to VDC(diag)-71, DTC C0054 BLS CIRCUIT
+OPEN, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-73, DTC C0054 BLS ON MALFUNCTION, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to VDC(diag)-75, DTC C0054 BLS OFF MALFUNCTION, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+CAN communication
+failure of engine control
+module
+Coordinate control prohibition of engine control module
+
+<Ref. to VDC(diag)-77, DTC C0056 G SENSOR
+SIGNAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-79, DTC C0057 ECM COMMUNICATION CIRCUIT, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-80, DTC C0057 ECM CONTROL
+SYSTEM, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+Secondary cut valve
+malfunction in
+VDCCM&H/U
+
+<Ref. to VDC(diag)-51, DTC C0061 NORMAL
+OPENING VALVE 1 MALFUNCTION, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-36
+

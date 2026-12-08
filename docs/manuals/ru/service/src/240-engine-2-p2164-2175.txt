@@ -1,0 +1,679 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+2. Diagnostic Trouble Code (DTC) Detecting Criteria
+A: DTC P0011 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR
+SYSTEM PERFORMANCE (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the AVCS system malfunction.
+Judge NG when the amount of AVCS actual timing advance does not approach to the amount of AVCS target
+timing advance.
+
+2. COMPONENT DESCRIPTION
+
+(3)
+(1)
+(5)
+(2)
+
+(4)
+
+EN-01852
+
+(1)
+(2)
+
+AVCS timing controller
+Vane
+
+(3)
+(4)
+
+Engine control module (ECM)
+Oil flow control solenoid valve
+
+(5)
+
+Oil pressure
+
+3. ENABLE CONDITION
+Secondary Parameters
+Time of establishing all secondary
+parameter conditions
+Battery voltage
+Engine speed
+Engine coolant temperature
+AVCS control
+Target timing advance change amount
+(per 64 ms)
+
+Enable Conditions
+≥ 3000 ms
+≥ 10.9 V
+≥ 1300 rpm
+≥ 60 °C (140 °F)
+Operation
+< 1.07 °CA
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after warming up when the engine speed increases and AVCS operates.
+
+GD(H4DOTC)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+1) When the conditions during which the differences of AVCS target timing advance amount and AVCS actual timing advance amount is large continues for certain amount of time.
+2) When the differences of target timing advance amount and actual timing advance amount is calculated
+during AVCS control, and the difference per predetermined time is the specified value or larger.
+• Abnormality Judgment
+Judge as NG when the following conditions are established within the predetermined time.
+Judgment Value
+Malfunction Criteria
+Σ(Target position – Actual position)
+or
+Σ(Target position – Actual position)
+
+Threshold Value
+> 8000 °CA (Bank 1)
+> 8000 °CA (Bank 2)
+< –8000 °CA (Bank 1)
+< –8000 °CA (Bank 2)
+
+Time Needed for Diagnosis: 30000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established within the predetermined time.
+Judgment Value
+Malfunction Criteria
+Σ(Target position – Actual position)
+
+Threshold Value
+≤ 8000 °CA (Bank 1)
+≤ 8000 °CA (Bank 2)
+and
+≥ –8000 °CA (Bank 1)
+≥ –8000 °CA (Bank 2)
+
+Time Needed for Diagnosis: 30000 ms
+
+GD(H4DOTC)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+B: DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1)
+1. OUTLINE OF DIAGNOSIS
+Detect the AVCS system malfunction.
+Judge as NG when standard timing advance amount is far from learning angle.
+
+2. COMPONENT DESCRIPTION
+
+(3)
+(1)
+(5)
+(2)
+
+(4)
+
+EN-01852
+
+(1)
+(2)
+
+AVCS timing controller
+Vane
+
+(3)
+(4)
+
+Engine control module (ECM)
+Oil flow control solenoid valve
+
+(5)
+
+Oil pressure
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Engine speed
+
+Engine coolant temperature
+AVCS control
+
+Enable Conditions
+≥ 10.9 V
+≥ 500 rpm
+and
+< 1000 rpm
+≥ 70 °C (158 °F)
+Not in operation
+
+Target timing advance
+
+0°CA
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after starting engine and while AVCS is not operating.
+
+GD(H4DOTC)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+Judge as NG when the absolute value of the difference between cam signal input position and learning value
+is out of specification.
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+|Crankshaft position when camshaft
+position sensor signal is input – Learning
+value|
+
+Threshold Value
+> 8.5 °CA
+
+Time Needed for Diagnosis: 20000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+NOTE:
+Initial standard learning value is the value of crank angle initially input at the production plant. And then it will
+be updated every time normal judgment has been completed. Learning value will not be updated if NG judgment occurs because timing belt or chain derails suddenly in process or because wrong assembly occurs
+during servicing.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+|Crankshaft position when camshaft
+position sensor signal is input – Learning
+value|
+
+Threshold Value
+≤ 8.5 °CA
+
+Time Needed for Diagnosis: Less than 1 second
+
+C: DTC P0018 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0016. <Ref. to GD(H4DOTC)-12, DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+D: DTC P0021 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR
+SYSTEM PERFORMANCE (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0011. <Ref. to GD(H4DOTC)-10, DTC P0011 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 1), Diagnostic
+Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+E: DTC P0030 HO2S HEATER CONTROL CIRCUIT (BANK 1 SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+Detect functional errors of the front oxygen (A/F) sensor heater.
+Judge as NG when it is determined that the front oxygen (A/F) sensor impedance is large when looking at engine status such as deceleration fuel cut.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+EN-08982
+
+(1)
+(2)
+
+Element cover (outer)
+Element cover (inner)
+
+(3)
+
+Sensor element
+
+(4)
+
+Sensor housing
+
+3. ENABLE CONDITION
+Secondary Parameters
+Condition established time
+Battery voltage
+Heater current
+A/F sensor heater final control
+After fuel cut
+
+Enable Conditions
+≥ 42000 ms
+≥ 10.9 V
+Permitted
+Main energization status
+≥ 20000 ms
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after 42000 ms seconds or more have passed since the engine started.
+
+GD(H4DOTC)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Front oxygen (A/F) sensor impedance
+
+Threshold Value
+> 50 Ω
+
+Time Needed for Diagnosis: 10000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Front oxygen (A/F) sensor impedance
+
+Threshold Value
+≤ 50 Ω
+
+Time Needed for Diagnosis: 10000 ms
+
+GD(H4DOTC)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+F: DTC P0031 HO2S HEATER CONTROL CIRCUIT LOW (BANK 1 SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+Detect front oxygen (A/F) sensor heater open or short circuit.
+The front oxygen (A/F) sensor heater performs duty control, and the output terminal voltage at ON is 0 V, and
+the output terminal voltage at OFF is the battery voltage.
+Judge as NG when the terminal voltage remains Low.
+
+2. COMPONENT DESCRIPTION
+
+(A)
+OFF
+(B)
+
+(D)
+
+ON
+0V
+
+(C)
+
+EN-01792
+
+(A)
+
+Battery voltage
+
+(D)
+
+Low error
+
+(B)
+
+Front oxygen (A/F) sensor heater
+output voltage
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥ 10.9 V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-16
+
+(C)
+
+128 milliseconds
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage level
+Front oxygen (A/F) sensor heater control
+duty
+
+Threshold Value
+Low
+< 87.5 %
+
+Time Needed for Diagnosis: 4 ms × 250 time(s)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage level
+
+Threshold Value
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+G: DTC P0032 HO2S HEATER CONTROL CIRCUIT HIGH (BANK 1 SENSOR 1)
+1. OUTLINE OF DIAGNOSIS
+Detect front oxygen (A/F) sensor heater open or short circuit.
+The front oxygen (A/F) sensor heater performs duty control, and the output terminal voltage at ON is 0 V, and
+the output terminal voltage at OFF is the battery voltage.
+Judge as NG when the terminal voltage remains High.
+
+2. COMPONENT DESCRIPTION
+
+(A)
+(D)
+
+OFF
+
+(B)
+
+ON
+0V
+
+(C)
+
+EN-01793
+
+(A)
+
+Battery voltage
+
+(D)
+
+High error
+
+(B)
+
+Front oxygen (A/F) sensor heater
+output voltage
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥ 10.9 V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-18
+
+(C)
+
+128 milliseconds
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage level
+Front oxygen (A/F) sensor heater control
+duty
+
+Threshold Value
+High
+≥ 12.5 %
+
+Time Needed for Diagnosis: 4 ms × 500 time(s)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage level
+
+Threshold Value
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+H: DTC P0037 HO2S HEATER CONTROL CIRCUIT LOW (BANK 1 SENSOR 2)
+1. OUTLINE OF DIAGNOSIS
+Detect the rear oxygen sensor heater open or short circuit.
+The rear oxygen sensor heater performs duty control, and the output terminal voltage at ON is 0 V, and the
+output terminal voltage at OFF is the battery voltage.
+Judge as NG when the terminal voltage remains Low.
+
+2. COMPONENT DESCRIPTION
+
+(A)
+OFF
+(B)
+
+ON
+
+(D)
+
+0V
+
+(C)
+
+EN-01792
+
+(A)
+
+Battery voltage
+
+(D)
+
+Low error
+
+(B)
+
+Output voltage of the rear oxygen
+sensor heater
+
+(C)
+
+256 milliseconds (cycles)
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+Engine speed
+
+Enable Conditions
+≥ 10.9 V
+≥ 1 second
+< 8000 rpm
+
+4. GENERAL DRIVING CYCLE
+After starting the engine, perform the diagnosis continuously when engine speed is low.
+
+GD(H4DOTC)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage level
+Rear oxygen sensor heater control duty
+
+Threshold Value
+Low
+< 75 %
+
+Time Needed for Diagnosis: 8 ms × 1250 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage level
+
+Threshold Value
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-21
+

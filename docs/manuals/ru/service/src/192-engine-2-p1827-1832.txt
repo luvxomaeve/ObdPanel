@@ -1,0 +1,690 @@
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Cycle
+ENGINE (DIAGNOSTICS)
+
+12.Drive Cycle
+A: PROCEDURE
+It is necessary to perform the drive cycle listed below if DTC is not found in the Inspection Mode. It is possible
+to complete diagnosis of the DTC by performing the indicated drive cycle. After the repair for the DTC, perform a necessary drive cycle and make sure the function recovers and the DTC is recorded.
+
+1. PREPARATION FOR DRIVE CYCLE
+1) Check that the battery voltage is 12 V or more and fuel remains approx. half [20 — 40 2 (5.3 — 10.6 US
+gal, 4.4 — 8.8 Imp gal)].
+2) After performing the diagnostics and Clear Memory Mode, check that no DTC remains. <Ref. to
+EN(H4DOTC)(diag)-55, Clear Memory Mode.>
+3) Check the delivery (test) mode connector is disconnected.
+NOTE:
+• Perform the drive cycle after warming up the engine except when the engine coolant temperature at engine start is specified.
+• Perform the drive cycle twice if the DTC in the list is marked with *. After completing the first drive cycle,
+stop the engine and perform second diagnosis in same condition.
+
+2. DRIVE CYCLE A
+DTC
+
+Item
+
+*P0125
+
+Insufficient Coolant Temperature for Closed Loop Fuel Control
+
+*P0126
+
+*P0133
+*P0141
+
+Insufficient Engine Coolant Temperature for Stable Operation
+Coolant Thermostat (Engine Coolant Temperature Below Thermostat Regulating Temperature)
+O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)
+O2 Sensor Heater Circuit (Bank1 Sensor2)
+
+*P0171
+
+System Too Lean (Bank 1)
+
+*P0172
+
+System Too Rich (Bank 1)
+
+*P0301
+
+Cylinder 1 Misfire Detected
+
+*P0302
+
+Cylinder 2 Misfire Detected
+
+*P0303
+
+Cylinder 3 Misfire Detected
+
+*P0304
+
+Cylinder 4 Misfire Detected
+
+*P0420
+
+Catalyst System Efficiency Below Threshold (Bank 1)
+
+*P0442
+
+Evaporative Emission Control System Leak Detected (Small Leak)
+
+*P0451
+
+Evaporative Emission Control System Pressure Sensor
+
+*P0456
+
+Evaporative Emission Control System Leak Detected (Very Small Leak)
+
+*P0457
+
+Evaporative Emission Control System Leak Detected (Fuel Cap Loose/Off)
+
+*P0459
+P1443
+
+Evaporative Emission System Purge Control Valve Circuit High
+Vent Control Solenoid Valve Function Problem
+
+*P2096
+
+Post Catalyst Fuel Trim System Too Lean (Bank 1)
+
+*P2097
+
+Post Catalyst Fuel Trim System Too Rich (Bank 1)
+
+*P0128
+
+EN(H4DOTC)(diag)-49
+
+Condition
+«Coolant Temp.» at engine start:
+Less than 20°C (68°F)
+—
+—
+—
+—
+Complete diagnosis with drive
+cycle B or C as well.
+Complete diagnosis with drive
+cycle B or C as well.
+Complete diagnosis with drive
+cycle B or C as well.
+Complete diagnosis with drive
+cycle B or C as well.
+Complete diagnosis with drive
+cycle B or C as well.
+Complete diagnosis with drive
+cycle B or C as well.
+—
+«Coolant Temp.» at engine start:
+Less than 25°C (77°F)
+—
+«Coolant Temp.» at engine start:
+Less than 25°C (77°F)
+«Coolant Temp.» at engine start:
+Less than 25°C (77°F)
+—
+—
+Complete diagnosis with drive
+cycle B or C as well.
+Complete diagnosis with drive
+cycle B or C as well.
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Cycle
+ENGINE (DIAGNOSTICS)
+
+Diagnostic procedure:
+1) Drive for 20 minutes or more at a constant speed of 80 km/h (50 MPH) or more.
+2) Stop the vehicle and idle for one minute.
+
+3. DRIVE CYCLE B
+DTC
+
+Item
+
+*P0171
+
+System Too Lean (Bank 1)
+
+*P0172
+
+System Too Rich (Bank 1)
+
+*P0301
+
+Cylinder 1 Misfire Detected
+
+*P0302
+
+Cylinder 2 Misfire Detected
+
+*P0303
+
+Cylinder 3 Misfire Detected
+
+*P0304
+
+Cylinder 4 Misfire Detected
+
+*P0464
+*P0506
+*P0507
+
+Fuel Level Sensor Circuit Intermittent
+Idle Air Control System RPM Lower Than Expected
+Idle Air Control System RPM Higher Than Expected
+
+*P2096
+
+Post Catalyst Fuel Trim System Too Lean (Bank 1)
+
+*P2097
+
+Post Catalyst Fuel Trim System Too Rich (Bank 1)
+
+*P219A
+
+Bank 1 Air-Fuel Ratio Imbalance
+
+Condition
+Complete diagnosis with drive
+cycle A or C as well.
+Complete diagnosis with drive
+cycle A or C as well.
+Complete diagnosis with drive
+cycle A or C as well.
+Complete diagnosis with drive
+cycle A or C as well.
+Complete diagnosis with drive
+cycle A or C as well.
+Complete diagnosis with drive
+cycle A or C as well.
+—
+—
+—
+Complete diagnosis with drive
+cycle A or C as well.
+Complete diagnosis with drive
+cycle A or C as well.
+Complete diagnosis with drive
+cycle C as well.
+
+Diagnostic procedure:
+1) Drive at 10 km/h (6 MPH) or more.
+2) Stop the vehicle and idle for ten minutes.
+
+4. DRIVE CYCLE C
+DTC
+*P0030
+*P0068
+*P0101
+P0134
+*P013A
+*P013B
+*P013E
+*P013F
+
+Item
+HO2S Heater Control Circuit (Bank 1 Sensor 1)
+MAP/MAF - Throttle Position Correlation
+Mass or Volume Air Flow Circuit Range/Performance
+O2 Sensor Circuit No Activity Detected (Bank 1 Sensor 1)
+O2 Sensor Slow Response - Rich to Lean (Bank 1 Sensor 2)
+O2 Sensor Slow Response - Lean to Rich (Bank 1 Sensor 2)
+O2 Sensor Delayed Response - Rich to Lean (Bank 1 Sensor 2)
+O2 Sensor Delayed Response - Lean to Rich (Bank 1 Sensor 2)
+
+*P0171
+
+System Too Lean (Bank 1)
+
+*P0172
+
+System Too Rich (Bank 1)
+
+P0244
+P0246
+
+Turbo/Super Charger Wastegate Solenoid “A” Range/Performance
+Turbo/Super Charger Wastegate Solenoid “A” High
+
+*P0301
+
+Cylinder 1 Misfire Detected
+
+*P0302
+
+Cylinder 2 Misfire Detected
+
+*P0303
+
+Cylinder 3 Misfire Detected
+
+EN(H4DOTC)(diag)-50
+
+Condition
+—
+—
+—
+—
+—
+—
+—
+—
+Complete diagnosis with drive
+cycle A or B as well.
+Complete diagnosis with drive
+cycle A or B as well.
+—
+—
+Complete diagnosis with drive
+cycle A or B as well.
+Complete diagnosis with drive
+cycle A or B as well.
+Complete diagnosis with drive
+cycle A or B as well.
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Cycle
+ENGINE (DIAGNOSTICS)
+DTC
+
+Item
+
+*P0304
+
+Cylinder 4 Misfire Detected
+
+P2004
+P2005
+
+Intake Manifold Runner Control Stuck Open (Bank 1)
+Intake Manifold Runner Control Stuck Open (Bank 2)
+
+*P2096
+
+Post Catalyst Fuel Trim System Too Lean (Bank 1)
+
+*P2097
+
+Post Catalyst Fuel Trim System Too Rich (Bank 1)
+
+*P219A
+
+Bank 1 Air-Fuel Ratio Imbalance
+
+Condition
+Complete diagnosis with drive
+cycle A or B as well.
+—
+—
+Complete diagnosis with drive
+cycle A or B as well.
+Complete diagnosis with drive
+cycle A or B as well.
+Complete diagnosis with drive
+cycle B as well.
+
+Diagnostic procedure:
+Drive according to the drive pattern described below.
+(H)
+
+(C)
+97 (60)
+(D)
+64 (40)
+
+(G)
+
+(F)
+
+(E)
+
+(B)
+
+(A)
+0
+50
+
+100
+
+150
+
+(I)
+EN-00842
+
+(A)
+(B)
+(C)
+
+Idle the engine for 10 seconds or
+more.
+Accelerate to 97 km/h (60 MPH)
+or more within 20 seconds.
+
+(D)
+
+Drive for 20 seconds or more at 97
+km/h (60 MPH) or more.
+
+(F)
+
+(E)
+
+Decelerate with fully closed throttle to 64 km/h (40 MPH) or less.
+Drive for 20 seconds or more at 64
+km/h (40 MPH) or less.
+
+(G)
+(H)
+
+Stop the vehicle with throttle fully
+closed.
+Vehicle speed km/h (MPH)
+
+Accelerate to 97 km/h (60 MPH)
+or more within 10 seconds.
+
+(I)
+
+Sec.
+
+EN(H4DOTC)(diag)-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Cycle
+ENGINE (DIAGNOSTICS)
+
+5. DRIVE CYCLE D
+DTC
+*P0181
+
+Item
+Fuel Temperature Sensor “A” Circuit Range/Performance
+
+Condition
+—
+
+NOTE:
+In drive cycle D, one drive cycle will be established when both the drift diagnosis and stuck diagnosis have
+completed.
+Diagnostic procedure:
+DRIFT DIAGNOSIS
+1) Make sure of the items below before starting the engine.
+• Engine coolant temperature is less than 30°C (86°F).
+• Remaining fuel is 10 2 (2.6 US gal, 2.2 Imp gal) or more.
+• Battery voltage is 10.9 V or more.
+2) Idle the engine until engine coolant temperature is at least 10°C (18°F) higher than it was when engine
+started.
+3) After the engine has reached the state of procedure 2), idle the engine for another 5 minutes or more.
+STUCK DIAGNOSIS
+1) Make sure that the battery voltage is 10.9 V or more.
+2) Perform the Clear Memory Mode. <Ref. to EN(H4DOTC)(diag)-55, Clear Memory Mode.>
+3) Drive the vehicle for the distance equal to the fuel of 50 2 (13.2 US gal, 11 Imp gal).
+NOTE:
+• It is acceptable to drive the vehicle intermittently.
+• Do not disconnect the battery terminals during stuck diagnosis. (Data will be cleared by disconnecting the
+battery terminals.)
+
+6. DRIVE CYCLE E
+DTC
+*P0461
+
+Item
+Fuel Level Sensor “A” Circuit Range/Performance
+
+Condition
+—
+
+Diagnostic procedure:
+1) Make sure that the battery voltage is 10.9 V or more.
+2) Perform the Clear Memory Mode. <Ref. to EN(H4DOTC)(diag)-55, Clear Memory Mode.>
+3) Drive the vehicle for the distance equal to the fuel of 30 2 (7.9 US gal, 6.6 Imp gal).
+NOTE:
+• It is acceptable to drive the vehicle intermittently.
+• Do not disconnect the battery terminals while diagnosing. (Data will be cleared by disconnecting the battery terminals.)
+
+EN(H4DOTC)(diag)-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Cycle
+ENGINE (DIAGNOSTICS)
+
+7. DRIVE CYCLE F
+DTC
+*P0111
+
+Item
+Intake Air Temperature Sensor 1 Circuit Range/Performance
+
+Condition
+—
+
+Diagnostic procedure:
+1) Make sure that the engine coolant temperature is less than 30°C (86°F).
+2) Drive according to the drive pattern described below.
+(A)
+
+(2)
+
+(4)
+
+(6)
+
+80 km/h
+(50 MPH)
+
+0
+
+(3)
+
+(5)
+
+(7)
+
+(B)
+
+(1)
+EN-07588
+
+(A)
+
+Vehicle speed
+
+(B)
+
+Elapsed time
+
+(1)
+
+Idle the engine for 10 seconds or
+more after engine start.
+
+(4)
+
+(2)
+
+Drive for 8 minutes or more at a
+constant speed of 80 km/h (50
+MPH) or more.
+Stop the vehicle and idle for 30
+seconds or more.
+
+(5)
+
+Drive for 30 seconds or more at a
+constant speed of 80 km/h (50
+MPH) or more.
+Stop the vehicle and idle for 30
+seconds or more.
+
+(3)
+
+(6)
+
+(7)
+
+Drive for 30 seconds or more at a
+constant speed of 80 km/h (50
+MPH) or more.
+Stop the vehicle and idle for 30 seconds.
+
+NOTE:
+• There is no given transition time between idling and cruising.
+• Driving at constant speed only on a downhill causes smaller engine load and may result in failure to obtain
+a right diagnostic result.
+• When the engine stops while performing drive cycle F, perform it again from the state of procedure 1).
+
+EN(H4DOTC)(diag)-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Cycle
+ENGINE (DIAGNOSTICS)
+
+8. DRIVE CYCLE G
+DTC
+*P0410
+*P0411
+P0414
+P0417
+P1418
+*P2440
+*P2441
+*P2442
+*P2443
+
+Item
+Secondary Air Injection System
+Secondary Air Injection System Incorrect Flow Detected
+Secondary Air Injection System Switching Valve “A” Circuit Shorted
+Secondary Air Injection System Switching Valve “B” Circuit Shorted
+Secondary Air Injection System Control “A” Circuit Shorted
+Secondary Air Injection System Switching Valve Stuck Open (Bank1)
+Secondary Air Injection System Switching Valve Stuck Closed (Bank1)
+Secondary Air Injection System Switching Valve Stuck Open (Bank2)
+Secondary Air Injection System Switching Valve Stuck Closed (Bank2)
+
+Condition
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+Diagnostic procedure:
+1) Disconnect the battery negative terminal, and reconnect after at least 10 seconds have passed.
+2) Idle the engine until engine coolant temperature is 80°C (176°F).
+3) Stop the engine to decrease the engine coolant temperature down to 40°C (104°F) or less.
+NOTE:
+Do not let engine coolant temperature drop to 5°C (41°F) or less.
+4) Idle the engine until engine coolant temperature is 80°C (176°F).
+5) Stop the engine to decrease the engine coolant temperature down to 40°C (104°F) or less.
+NOTE:
+Do not let engine coolant temperature drop to 5°C (41°F) or less.
+6) Idle the engine.
+
+9. DRIVE CYCLE H
+DTC
+*P050A
+*P050B
+
+Item
+Cold Start Idle Air Control System Performance
+Cold Start Ignition Timing Performance
+
+Condition
+—
+—
+
+Diagnostic procedure:
+1) Perform the Clear Memory Mode. <Ref. to EN(H4DOTC)(diag)-55, Clear Memory Mode.>
+2) With the ignition switch ON (engine stopped), read the value in «Coolant Temp.», «Intake Air Temp.» and
+«Fuel Temp.». <Ref. to EN(H4DOTC)(diag)-36, READ CURRENT DATA FOR ENGINE (NORMAL MODE),
+OPERATION, Subaru Select Monitor.>
+3) If the values from step 2) satisfy the following two conditions, idle the engine for one minute.
+Condition:
+|Engine coolant temperature — Intake air temperature| ≤ 5°C (9°F)
+|Engine coolant temperature — Fuel temperature| ≤ 2°C (3.6°F)
+NOTE:
+• If the conditions are not satisfied, turn the ignition switch to OFF and wait until the parameters are satisfied.
+• Hold the select lever in “P” range or “N” range at idling.
+
+10.DRIVE CYCLE J
+DTC
+P2610
+
+Item
+ECM/PCM Internal Engine Off Timer Performance
+
+Condition
+—
+
+1) Idle the engine for 15 minutes or more.
+2) Turn the ignition switch to OFF.
+3) After 6 hours passed from the start of step 2), read the temporary code using the Subaru Select Monitor.
+<Ref. to EN(H4DOTC)(diag)-42, OPERATION, Read Diagnostic Trouble Code (DTC).>
+
+EN(H4DOTC)(diag)-54
+

@@ -1,0 +1,872 @@
+12FO_US.book
+
+77 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+5. VALVE SPRING
+1) Check the valve springs for damage, free length,
+and tension. Replace the valve spring if it is not
+within the standard value presented in the table.
+2) To measure the squareness of the valve spring,
+stand the valve spring on a surface plate and measure its deflection at the top of valve spring using a
+right angle gauge.
+Free length
+Tension/spring
+height
+N (kgf, lb)/mm (in)
+Squareness
+
+mm (in) 47.32 (1.863)
+205 — 235 (20.9 — 24.0,
+Set
+46.1 — 52.8)/36.0 (1.417)
+426 — 490 (43.4 — 50.0,
+Lift
+95.8 — 110)/26.50 (1.041)
+2.5°, 2.1 mm (0.083 in) or
+less
+
+ST2
+
+ME-00133
+
+7. VALVE LIFTER
+1) Check the valve lifter visually.
+2) Measure the outer diameter of valve lifter.
+Outer diameter of valve lifter:
+Standard
+34.959 — 34.975 mm (1.3763 — 1.3770 in)
+
+ME-00283
+
+6. INTAKE AND EXHAUST VALVE OIL
+SEAL
+1) For the following, replace the oil seal with a new
+part. See the procedure 2) and subsequent for replacement procedures.
+• When the lip is damaged.
+• When the spring is out of the specified position.
+• When readjusting the surfaces of valve and
+valve seat.
+• When replacing the valve guide.
+2) Place the cylinder head on ST1, and use ST2 to
+press-fit the oil seal.
+ST1 498267600 CYLINDER HEAD TABLE
+ST2 498857100 VALVE OIL SEAL GUIDE
+NOTE:
+• Apply engine oil to oil seal before press-fitting.
+• When press-fitting the oil seal, do not use a hammer to strike in.
+• The intake valve oil seals and exhaust valve oil
+seals are distinguished by their colors.
+Color of rubber part:
+Intake [Gray]
+Exhaust [Green]
+
+ME-00134
+
+3) Measure the inner diameter of valve lifter mating
+surface on cylinder head.
+Valve lifter mating surface inner diameter:
+Standard
+34.994 — 35.016 mm (1.3777 — 1.3786 in)
+
+ME-00135
+
+4) Check the clearance between valve lifter and
+valve lifter mating surface. The clearance can be
+checked by measuring the outer diameter of valve
+lifter and the inner diameter of valve lifter. If it exceeds the standard or offset wear occurs, replace
+the cylinder head.
+Valve lifter and valve lifter mating surface clearance:
+Standard
+0.019 — 0.057 mm (0.0007 — 0.0022 in)
+
+ME(H4DOTC)-77
+
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+20.Cylinder Block
+
+18) Remove the oil pump from cylinder block using
+a flat tip screwdriver.
+
+A: REMOVAL
+NOTE:
+Before conducting this procedure, drain the engine
+oil completely.
+1) Remove the engine from the vehicle. <Ref. to
+ME(H4DOTC)-30, REMOVAL, Engine Assembly.>
+2) Remove the rear side belt. <Ref. to
+ME(H4DOTC)-39, REAR SIDE BELT, REMOVAL,
+V-belt.>
+3) Remove the intake manifold. <Ref. to
+FU(H4DOTC)-18, REMOVAL, Intake Manifold.>
+4) Remove the crank pulley. <Ref. to
+ME(H4DOTC)-47, REMOVAL, Crank Pulley.>
+5) Remove the timing belt cover. <Ref. to
+ME(H4DOTC)-49, REMOVAL, Timing Belt Cover.>
+6) Remove the timing belt. <Ref. to ME(H4DOTC)50, REMOVAL, Timing Belt.>
+7) Remove the cam sprocket. <Ref. to
+ME(H4DOTC)-58, REMOVAL, Cam Sprocket.>
+8) Remove the crank sprocket. <Ref. to
+ME(H4DOTC)-59, REMOVAL, Crank Sprocket.>
+9) Remove the generator and A/C compressor with
+their brackets.
+10) Remove the camshaft. <Ref. to ME(H4DOTC)60, REMOVAL, Camshaft.>
+11) Remove the cylinder head. <Ref. to
+ME(H4DOTC)-69, REMOVAL, Cylinder Head.>
+12) Remove the drive plate. <Ref. to 4AT-73, REMOVAL, Drive Plate.>
+13) Remove the oil separator cover.
+14) Remove the water by-pass pipe for heater.
+15) Remove the oil filter. <Ref. to LU(H4DOTC)-28,
+REMOVAL, Engine Oil Filter.>
+16) Remove the water pump. <Ref. to
+CO(H4DOTC)-16, REMOVAL, Water Pump.>
+17) Remove the bolts which secure oil pump to cylinder block.
+
+CAUTION:
+Be careful not to scratch the mating surface of
+the cylinder block and oil pump.
+
+ME-00138
+
+19) Remove the front oil seal from the oil pump.
+20) Remove the oil pan.
+(1) Set the part so that the cylinder block LH is
+on the upper side.
+(2) Remove the bolts which secure oil pan to
+cylinder block.
+(3) Insert an oil pan cutter blade between cylinder block-to-oil pan clearance and remove the
+oil pan.
+CAUTION:
+Do not use a screwdriver or similar tools in
+place of oil pan cutter.
+21) Remove the oil strainer.
+22) Remove the baffle plate.
+
+NOTE:
+When disassembling and checking the oil pump,
+loosen the relief valve plug before removing the oil
+pump.
+
+LU-00015
+
+ME(H4DOTC)-78
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+23) Remove the water tank pipe assembly from the cylinder block RH.
+NOTE:
+Pinch the clamp of the water tank pipe assembly by fitting the cut out in the ST with the protrusion on the
+clamp as shown in the figure, and unlock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ST
+
+ME-04374
+
+(2)
+
+(1)
+
+(3)
+(4)
+(6)
+(4)
+
+(5)
+(3)
+
+(4)
+(2)
+
+(3)
+
+(1)
+(7)
+
+(8)
+(4)
+
+(7)
+
+(3)
+(2)
+(1)
+
+ME-04723
+
+(1)
+(2)
+(3)
+
+Service hole plug
+Gasket
+Snap ring
+
+(4)
+(5)
+(6)
+
+Piston pin
+Service hole cover
+O-ring
+
+ME(H4DOTC)-79
+
+(7)
+(8)
+
+Seal washer
+Washer
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+24) Remove the service hole plugs using a hexagon wrench [14 mm].
+
+ME-00140
+
+25) Remove the service hole cover.
+26) Rotate the crankshaft to bring #1 and #2 pistons to bottom dead center position, then remove
+the piston snap ring through service hole of #1 and
+#2 cylinders.
+
+ME-00141
+
+27) Draw out the piston pin from #1 and #2 pistons
+using ST.
+ST 499097700
+PISTON PIN REMOVER
+ASSY
+NOTE:
+Be careful not to confuse the original combination
+of piston, piston pin and cylinder.
+
+ST
+
+ME-03325
+
+28) Similarly draw out the piston pins from #3 and
+#4 pistons.
+29) Remove the cylinder block connecting bolt on
+the RH side.
+30) Loosen the cylinder block connecting bolt on
+the LH side by 2 to 3 turns.
+31) Set the part so that the cylinder block LH is on
+the upper side, and remove the cylinder block connecting bolt.
+
+ME(H4DOTC)-80
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+32) Separate the cylinder block LH and RH.
+NOTE:
+When separating the cylinder block, do not allow the connecting rod to fall or damage the cylinder block.
+
+(5)
+(7)
+(1)
+(4)
+
+(2)
+(4)
+(6)
+(3)
+
+(1)
+
+(5)
+ME-04724
+
+(1)
+(2)
+(3)
+
+Cylinder block
+Rear oil seal
+Crankshaft
+
+(4)
+(5)
+
+Crankshaft bearing
+Piston
+
+33) Remove the rear oil seal.
+34) Remove the crankshaft together with connecting rod.
+35) Remove the crankshaft bearings from cylinder
+block using a hammer handle.
+NOTE:
+• Press the crankshaft bearing at the end opposite
+to locking lip to remove.
+• Be careful not to confuse the crankshaft bearing
+combination.
+36) Remove each piston from the cylinder block using a wooden bar or hammer handle.
+NOTE:
+Be careful not to confuse the original combination
+of piston and cylinder.
+
+ME(H4DOTC)-81
+
+(6)
+(7)
+
+Seal washer
+Washer
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+B: INSTALLATION
+(6)
+
+(5)
+
+(4)
+
+(1)
+
+(7)
+
+(3)
+(3)
+
+(7)
+(6)
+
+(2)
+
+(7)
+(6)
+
+ME-04725
+
+(1)
+(2)
+(3)
+
+Crankshaft bearing
+Crankshaft
+Cylinder block
+
+(4)
+(5)
+
+Rear oil seal
+O-ring
+
+(6)
+(7)
+
+Seal washer
+Washer
+
+1) Remove oil on the mating surface of cylinder block before installation. Apply a coat of engine oil to the
+bearing and crankshaft journal.
+2) Position the crankshaft and O-ring on cylinder block RH.
+NOTE:
+Use new O-rings.
+3) Apply liquid gasket to the mating surfaces of cylinder block RH, and position cylinder block LH.
+NOTE:
+• Install within 5 min. after applying liquid gasket.
+• Do not allow liquid gasket to jut into O-ring grooves, oil passages, bearing grooves, etc.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100) or equivalent
+
+ME-00145
+
+ME(H4DOTC)-82
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+4) Apply a coat of engine oil to the washer and bolt
+thread.
+
+8) Tighten the RH side cylinder block connecting
+bolts (E — J) further in alphabetical order.
+
+NOTE:
+Use a new seal washer.
+5) Tighten the 10 mm cylinder block connecting
+bolts on the LH side (A — D) in alphabetical order.
+
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+Tightening torque:
+10 N·m (1.0 kgf-m, 7.4 ft-lb)
+
+(E)
+
+(J)
+
+(G)
+
+(A)
+(I)
+
+(D)
+
+(H)
+(F)
+ME-00780
+
+9) Tighten the LH side cylinder block connecting
+bolts (A — D) further in alphabetical order.
+• (A), (C): Angle tightening
+
+(B)
+(C)
+ME-00779
+
+6) Tighten the 10 mm cylinder block connecting
+bolts on the RH side (E — J) in alphabetical order.
+
+Tightening angle:
+90°
+• (B), (D): Torque tightening
+
+Tightening torque:
+10 N·m (1.0 kgf-m, 7.4 ft-lb)
+
+Tightening torque:
+40 N·m (4.1 kgf-m, 29.5 ft-lb)
+
+(E)
+
+(A)
+
+(J)
+
+(G)
+
+(D)
+
+(B)
+(I)
+
+(H)
+
+(C)
+
+(F)
+ME-00780
+
+ME-00779
+
+7) Tighten the LH side cylinder block connecting
+bolts (A — D) further in alphabetical order.
+
+10) Tighten the RH side cylinder block connecting
+bolts (E — J) further in alphabetical order.
+
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+Tightening angle:
+90°
+
+(A)
+
+(E)
+
+(J)
+
+(G)
+
+(D)
+
+(B)
+(C)
+
+(I)
+ME-00779
+
+ME(H4DOTC)-83
+
+(H)
+(F)
+ME-00780
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+11) Tighten the 8 mm and 6 mm cylinder block connecting bolts on the LH side (A — H) in alphabetical
+order.
+
+15) Position the upper rail gap at (C) in the figure.
+
+Tightening torque:
+(A) — (G): 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+(H): 6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+(G)
+25
+(C)
+
+(E)
+
+(A)
+
+(B)
+
+(C)
+ME-04727
+
+16) Align the upper rail spin stopper (E) to the side
+hole (D) on the piston.
+(D)
+(D)
+
+(E)
+
+(F)
+
+(H)
+
+ME-00147
+
+12) Apply a coat of engine oil to the oil seal inner
+periphery and outer periphery, and install the rear
+oil seal using ST1 and ST2.
+NOTE:
+Use a new rear oil seal.
+ST1 499597100 CRANKSHAFT OIL SEAL
+GUIDE
+ST2 499587200 CRANKSHAFT OIL SEAL INSTALLER
+
+ME-02471
+
+17) Position the expander gap at (F) in the figure on
+the 180° opposite direction of (C).
+
+(A)
+(F)
+ST2
+(B)
+
+ST1
+ME-04728
+
+ME-04998
+
+18) Set the lower rail gap at position (G), located
+120° clockwise from (C) in the figure.
+
+(A) Rear oil seal
+(B) Drive plate installation bolt
+
+13) Position the top ring gap at (A) or (B) in the figure.
+14) Position the second ring gap at 180° on the reverse side the top ring gap.
+(G)
+
+(C)
+
+120
+(A)
+
+(B)
+
+ME-04726
+
+ME-04729
+
+NOTE:
+• Make sure ring gaps do not face the same direction.
+• Make sure ring gaps are not within the piston
+skirt area.
+
+ME(H4DOTC)-84
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+19) Install the snap ring.
+Before positioning the piston on the cylinder block, attach the snap ring in the service hole of the cylinder
+block, and the piston hole on the opposite side.
+NOTE:
+Use new snap rings.
+#3
+
+#1
+#4
+
+(A)
+
+#2
+ME-04764
+
+(A) Front side
+
+(1)
+
+(5)
+
+T
+
+(4)
+
+(5)
+
+(3)
+
+(4)
+(3)
+
+(2)
+
+(2)
+
+(1)
+
+ME-04730
+
+(1)
+
+Piston
+
+(4)
+
+Gasket
+
+(2)
+(3)
+
+Piston pin
+Snap ring
+
+(5)
+
+Service hole plug
+
+ME(H4DOTC)-85
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 70 (7.1, 51.6)
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+20) Install the piston.
+(1) Set the parts so that the #1 and #2 cylinders
+are on the upper side.
+(2) Using the ST1, turn the crankshaft so that
+#1 and #2 connecting rods are set at bottom
+dead center.
+ST1 499987500 CRANKSHAFT SOCKET
+(3) Apply a coat of engine oil to the pistons and
+cylinders and insert pistons in their cylinders using ST2.
+ST2 498747300 PISTON GUIDE
+
+(3) Apply a thin coat of engine oil to piston pin,
+and insert the piston pin into piston and connecting rod through service hole.
+(4) Install the snap ring.
+NOTE:
+Use new snap rings.
+
+ST1
+
+ME-00159
+
+(5) Apply liquid gasket to the threaded portion
+of the service hole plug.
+ST2
+ME-00157
+
+NOTE:
+Face the piston front mark towards the front of the
+engine.
+
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or
+equivalent
+
+(A)
+
+ME-00160
+
+ME-00742
+
+(A) Front mark
+
+21) Install the piston pin.
+(1) Apply a coat of engine oil to ST3.
+(2) Insert ST3 into the service hole to align the
+piston pin hole and the connecting rod small
+end.
+ST3 499017100 PISTON PIN GUIDE
+ST1
+
+ST3
+
+ME-00158
+
+ME(H4DOTC)-86
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(6) Install the service hole plug and gasket.
+NOTE:
+Use a new gasket.
+Tightening torque:
+70 N·m (7.1 kgf-m, 51.6 ft-lb)
+
+ME-00140
+(5)
+
+T2
+
+T1
+(6)
+
+(4)
+
+(3)
+(1)
+
+(7)
+
+(2)
+
+(3)
+(2)
+
+(1)
+ME-05040
+
+(1)
+(2)
+(3)
+(4)
+
+Piston
+Piston pin
+Snap ring
+Gasket
+
+(5)
+(6)
+(7)
+
+Service hole plug
+Service hole cover
+O-ring
+
+ME(H4DOTC)-87
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 70 (7.1, 51.6)
+

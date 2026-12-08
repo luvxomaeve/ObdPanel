@@ -1,0 +1,1089 @@
+12FO_US.book
+
+158 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AU:DTC P0201 INJECTOR #1
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-96, DTC P0201 INJECTOR #1, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+B220
+
+13
+
+B134
+
+B21
+
+51
+
+12
+52
+
+11
+53
+
+54
+
+48
+
+10
+
+ECM
+
+E17
+
+1
+
+2
+
+E6
+
+1
+
+E16
+
+2
+
+1
+
+2
+
+E5
+
+1
+
+2
+
+E2
+
+E
+FUEL INJECTOR
+No. 1
+
+FUEL INJECTOR
+No. 2
+
+FUEL INJECTOR
+No. 4
+
+FUEL INJECTOR
+No. 3
+
+B21
+
+B220
+B134
+E5
+
+E16
+
+E6
+
+E17
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08819
+
+EN(H4DO)(diag)-158
+
+12FO_US.book
+
+159 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+CHECK POWER SUPPLY TO FUEL INJEC- Is the voltage 10 V or more?
+Go to step 2.
+TOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from fuel injector.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between fuel injector
+connector and the engine ground.
+Connector & terminal
+DTC P0201; (E5) No. 2 (+) — Engine
+ground (–):
+DTC P0202; (E16) No. 2 (+) — Engine
+ground (–):
+DTC P0203; (E6) No. 2 (+) — Engine
+ground (–):
+DTC P0204; (E17) No. 2 (+) — Engine
+ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 3.
+FUEL INJECTOR CONNECTOR.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between fuel injector connector and engine ground.
+Connector & terminal
+DTC P0201; (E5) No. 1 — Engine ground:
+DTC P0202; (E16) No. 1 — Engine ground:
+DTC P0203; (E6) No. 1 — Engine ground:
+DTC P0204; (E17) No. 1 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 4.
+FUEL INJECTOR CONNECTOR.
+Measure the resistance of harness between
+ECM connector and fuel injector connector.
+Connector & terminal
+DTC P0201; (B134) No. 10 — (E5) No. 1:
+DTC P0202; (B134) No. 11 — (E16) No. 1:
+DTC P0203; (B134) No. 12 — (E6) No. 1:
+DTC P0204; (B134) No. 13 — (E17) No. 1:
+
+CHECK FUEL INJECTOR.
+Measure the resistance between fuel injector
+terminals on the corresponding cylinder.
+Terminals
+No. 1 — No. 2:
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM connector.
+
+Is the resistance 5 — 20 Ω?
+
+Go to step 5.
+
+Is there poor contact of ECM
+connector?
+
+Repair the poor
+contact of ECM
+connector.
+
+EN(H4DO)(diag)-159
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+main relay and fuel
+injector connector
+• Poor contact of
+main relay connector
+• Poor contact of
+coupling connector
+
+Repair the short
+circuit to ground in
+harness between
+ECM connector
+and fuel injector
+connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM
+connector
+and fuel injector
+connector
+• Poor contact of
+coupling connector
+Replace the fuel
+injector. <Ref. to
+FU(H4DO)-77,
+Fuel Injector.>
+Go to step 6.
+
+12FO_US.book
+
+160 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+6
+
+Step
+Check
+CHECK FUEL INJECTOR OPERATION.
+Does the fuel injector emit
+1) Connect all connectors.
+operating sound?
+2) Start the engine.
+3) Check if the corresponding fuel injector
+emits operating sound.
+NOTE:
+Use a sound scope to check the operating
+sound.
+
+Yes
+No
+Even if DTC is
+Repair the poor
+detected, the cir- contact of fuel
+cuit has returned to injector connector.
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+
+AV:DTC P0202 INJECTOR #2
+NOTE:
+For the diagnostic procedure, refer to DTC P0201. <Ref. to EN(H4DO)(diag)-158, DTC P0201 INJECTOR
+#1, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+AW:DTC P0203 INJECTOR #3
+NOTE:
+For the diagnostic procedure, refer to DTC P0201. <Ref. to EN(H4DO)(diag)-158, DTC P0201 INJECTOR
+#1, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+AX:DTC P0204 INJECTOR #4
+NOTE:
+For the diagnostic procedure, refer to DTC P0201. <Ref. to EN(H4DO)(diag)-158, DTC P0201 INJECTOR
+#1, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-160
+
+12FO_US.book
+
+161 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AY:DTC P0222 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT
+LOW
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-98, DTC P0222 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+• Engine stalls.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+BATTERY
+SBF-7
+
+ELECTRONIC THROTTLE
+B220
+CONTROL RELAY
+29
+31
+32
+30
+
+38
+
+37
+
+4
+
+B220 FUSE
+(RELAY BLOCK)
+
+B17
+
+B220 MAIN RELAY
+B7
+
+3
+
+ECM
+
+E
+
+D: B137
+C4
+
+A18
+
+C: B136
+
+A28
+
+B: B135
+A19
+A1
+A2
+A29
+
+D1
+A3
+A6
+D3
+A4
+
+A: B134
+
+*
+*
+25
+
+24
+
+28
+39
+38
+6
+
+34
+35
+36
+37
+40
+
+B21
+
+B122
+
+E2
+
+E
+
+E
+
+1 2 3 4 5 6
+
+B122
+1 2 3 4
+5 6 7 8
+
+6
+
+E57
+
+ELECTRONIC THROTTLE
+CONTROL
+
+A: B134
+E57
+
+4
+
+5
+1
+2
+3
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+B: B135
+B21
+
+B220
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+D: B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08826
+
+EN(H4DO)(diag)-161
+
+12FO_US.book
+
+162 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+electronic throttle control.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 19 — Chassis ground:
+(B134) No. 28 — Chassis ground:
+CHECK SHORT CIRCUIT INSIDE THE ECM. Is the resistance 1 MΩ or
+1) Connect the connector to ECM.
+more?
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 4 — Engine ground:
+
+EN(H4DO)(diag)-162
+
+Yes
+Go to step 2.
+
+No
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+
+Replace the electronic throttle control. <Ref. to
+FU(H4DO)-17,
+Throttle Body.>
+
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+Replace the ECM if
+defective. <Ref. to
+FU(H4DO)-101,
+Engine Control
+Module (ECM).>
+
+12FO_US.book
+
+163 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AZ:DTC P0223 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT
+HIGH
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-100, DTC P0223 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+• Engine stalls.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+BATTERY
+SBF-7
+
+ELECTRONIC THROTTLE
+B220
+CONTROL RELAY
+29
+31
+32
+30
+
+38
+
+37
+
+4
+
+B220 FUSE
+(RELAY BLOCK)
+
+B17
+
+B220 MAIN RELAY
+B7
+
+3
+
+ECM
+
+E
+
+D: B137
+C4
+
+A18
+
+C: B136
+
+A28
+
+B: B135
+A19
+A1
+A2
+A29
+
+D1
+A3
+A6
+D3
+A4
+
+A: B134
+
+*
+*
+25
+
+24
+
+28
+39
+38
+6
+
+34
+35
+36
+37
+40
+
+B21
+
+B122
+
+E2
+
+E
+
+E
+
+1 2 3 4 5 6
+
+B122
+1 2 3 4
+5 6 7 8
+
+6
+
+E57
+
+ELECTRONIC THROTTLE
+CONTROL
+
+A: B134
+E57
+
+4
+
+5
+1
+2
+3
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+B: B135
+B21
+
+B220
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+D: B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08826
+
+EN(H4DO)(diag)-163
+
+12FO_US.book
+
+164 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 2.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+electronic throttle control.
+3) Measure the resistance of harness between
+ECM and electronic throttle control connector.
+Connector & terminal
+(B134) No. 28 — (E57) No. 4:
+(B134) No. 29 — (E57) No. 3:
+
+2
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 5 Ω? Go to step 3.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Connect the connector to ECM.
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 3 — Engine ground:
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 5 V or more?
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 4 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM connectors.
+Connector & terminal
+(B134) No. 19 — (B134) No. 28:
+
+4
+
+EN(H4DO)(diag)-164
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+
+Repair the poor
+contact of electronic throttle control connector.
+Replace the electronic throttle control if defective.
+<Ref. to
+FU(H4DO)-17,
+Throttle Body.>
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and electronic throttle control
+connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 4.
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+

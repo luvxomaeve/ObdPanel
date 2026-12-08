@@ -1,0 +1,376 @@
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Drive Gear
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+10.Transfer Drive Gear
+
+7) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+A: REMOVAL
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the back-up light switch & neutral position switch. <Ref. to 5MT-34, REMOVAL, Switches
+and Harness.>
+3) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+4) Remove the extension case assembly.
+5) Remove the transfer driven gear.
+6) Remove the transfer drive gear.
+
+C: DISASSEMBLY
+1) Remove the snap ring.
+
+MT-00135
+
+2) Remove the ball bearing.
+
+MT-00133
+
+B: INSTALLATION
+
+MT-00136
+
+1) Install the transfer drive gear.
+
+D: ASSEMBLY
+
+Tightening torque:
+26 N·m (2.7 kgf-m, 19.2 ft-lb)
+
+1) Set the ST against the inner race of the bearing,
+and install the drive shaft.
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+NOTE:
+Use a new ball bearing.
+ST 398177700
+INSTALLER
+
+MT-00133
+
+2) Install the transfer driven gear.
+3) Select a thrust washer. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+4) Install the extension case assembly. <Ref. to
+5MT-37, INSTALLATION, Transfer Case and Extension Case Assembly.>
+5) Install the transfer case and the extension case
+assembly. <Ref. to 5MT-37, INSTALLATION,
+Transfer Case and Extension Case Assembly.>
+6) Install the back-up light switch and the neutral
+position switch. <Ref. to 5MT-34, INSTALLATION,
+Switches and Harness.>
+
+ST
+
+MT-00137
+
+2) Install the snap ring on the transfer drive shaft.
+3) Inspect the clearance between the snap ring and
+the ball bearing. <Ref. to 5MT-44, INSPECTION,
+Transfer Drive Gear.>
+
+5MT-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Drive Gear
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+E: INSPECTION
+1) Bearing
+Replace the bearings in the following cases.
+• In case of broken or rusty bearings
+• In case of worn or damaged bearings
+• When the bearings fail to turn smoothly or emit
+noise in rotation after gear oil lubrication.
+2) Drive gear
+If the drive gear tooth surface and shaft are excessively broken or damaged, replace the drive gear.
+3) Measure the clearance between snap ring and
+inner race of ball bearing with a thickness gauge.
+Clearance:
+0.01 — 0.15 mm (0.0004 — 0.0059 in)
+
+MT-00138
+
+If the measurement is not within specification, select a suitable snap ring and replace it.
+Snap ring (Outer-30)
+Part No.
+Thickness mm (in)
+805030041
+1.53 (0.0602)
+805030042
+1.65 (0.0650)
+805030043
+1.77 (0.0697)
+
+5MT-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Driven Gear
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+11.Transfer Driven Gear
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install the bearing outer race to transfer case.
+
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the back-up light switch & neutral position switch. <Ref. to 5MT-34, REMOVAL, Switches
+and Harness.>
+3) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+4) Remove the extension case assembly.
+5) Remove the transfer driven gear.
+
+(B)
+(A)
+
+MT-02300
+
+(A) Bearing outer race
+(B) Transfer case
+
+2) Install the transfer driven gear.
+
+MT-00118
+
+6) Remove bearing outer races from the extension
+case and transfer case.
+
+MT-00118
+
+3) Select a thrust washer. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+4) Install the transfer case and the extension case
+assembly. <Ref. to 5MT-37, INSTALLATION,
+Transfer Case and Extension Case Assembly.>
+5) Install the back-up light switch and the neutral
+position switch. <Ref. to 5MT-34, INSTALLATION,
+Switches and Harness.>
+6) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+(A)
+
+(B)
+
+MT-00140
+
+(A) Bearing outer race (Transfer case side)
+(B) Bearing outer race (Extension case side)
+
+5MT-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transfer Driven Gear
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+C: DISASSEMBLY
+1) Using the ST, remove the roller bearing (extension case side).
+ST 498077000
+REMOVER
+
+2) Using ST, install the roller bearing (transfer case
+side).
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+ST 499757002
+INSTALLER
+ST
+
+ST
+
+(A)
+
+(A)
+
+MT-00143
+
+(A) Roller bearing
+
+MT-00146
+
+2) Using ST1 and ST2, remove the roller bearing
+(transfer case side).
+ST1 498077000 REMOVER
+ST2 899864100 REMOVER
+
+ST2
+
+(A)
+ST1
+
+(A) Roller bearing
+
+E: INSPECTION
+1) Bearing
+Replace the bearings in the following cases.
+• In case of broken or rusty bearings
+• In case of worn or damaged bearings
+• When the bearings fail to turn smoothly or emit
+noise in rotation after gear oil lubrication.
+2) Driven gear
+If the tooth face of driven gear and the shaft are excessively broken or damaged, replace the driven
+gear.
+
+MT-00144
+
+(A) Roller bearing
+
+D: ASSEMBLY
+1) Using the ST, install the roller bearing (extension
+case side).
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+ST1 398177700 INSTALLER
+ST2 899864100 REMOVER
+ST2
+
+(A)
+
+ST1
+
+MT-00145
+
+(A) Roller bearing
+
+5MT-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Differential
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+12.Center Differential
+
+C: DISASSEMBLY
+
+A: REMOVAL
+
+Remove the ball bearing using ST.
+
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the back-up light switch & neutral position switch. <Ref. to 5MT-34, REMOVAL, Switches
+and Harness.>
+3) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+4) Remove the extension case assembly. <Ref. to
+5MT-37, REMOVAL, Transfer Case and Extension
+Case Assembly.>
+5) Remove the transfer driven gear. <Ref. to 5MT45, REMOVAL, Transfer Driven Gear.>
+6) Remove the center differential.
+
+NOTE:
+• Center differential is a non-disassembled part
+which should not be disassembled.
+• Do not reuse the ball bearing.
+ST 498077300
+CENTER DIFFERENTIAL
+BEARING REMOVER
+
+B: INSTALLATION
+
+D: ASSEMBLY
+
+1) Install the center differential into transfer case.
+2) Install the transfer driven gear. <Ref. to 5MT-45,
+INSTALLATION, Transfer Driven Gear.>
+3) Install the extension case assembly. <Ref. to
+5MT-37, INSTALLATION, Transfer Case and Extension Case Assembly.>
+4) Install the transfer case together with the extension case assembly. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+5) Install the back-up light switch and the neutral
+position switch. <Ref. to 5MT-34, INSTALLATION,
+Switches and Harness.>
+6) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+Install the ball bearing into the center differential
+assembly.
+
+ST
+
+MT-00147
+
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+NOTE:
+Use a new ball bearing.
+
+(A)
+MT-00148
+
+(A) Ball bearing
+
+E: INSPECTION
+1) Bearing
+Replace the bearings in the following cases.
+• In case of broken or rusty bearings
+• In case of worn or damaged bearings
+• When the bearings fail to turn smoothly or emit
+noise in rotation after gear oil lubrication.
+• When bearing has other defects.
+2) Center differential
+If there is wear or damage, replace the center differential case assembly.
+
+5MT-47
+

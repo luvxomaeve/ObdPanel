@@ -1,0 +1,462 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Propeller Shaft
+DRIVE SHAFT SYSTEM
+
+2. Propeller Shaft
+A: REMOVAL
+NOTE:
+• Before removing propeller shaft, wrap metal
+parts with a cloth or rubber material.
+• In case of a EDJ type, wrap the metal parts at the
+rubber boot of center EDJ with a cloth or rubber
+material before removing propeller shaft, as shown
+in the figure. The rubber boot may be damaged due
+to interference with adjacent metal parts while
+bending the EDJ during removal.
+
+9) Remove the three bolts holding the propeller
+shaft to the rear differential.
+10) Remove the remaining bolt.
+11) Remove the two bolts which hold center bearing to vehicle body.
+
+DS-00141
+
+12) Remove the propeller shaft from transmission.
+CAUTION:
+• Be careful not to damage oil seals and contact surface of the sleeve yoke.
+• Cover the center exhaust pipe with a cloth to
+keep off any ATF or oil spilled from transmission when removing propeller shaft.
+
+DS-00239
+
+1) Disconnect the ground cable from battery.
+2) Shift the select lever or gear shift lever to neutral.
+3) Release the parking brake.
+4) Lift up the vehicle.
+5) Remove the center exhaust pipe.
+6) Remove the rear exhaust pipe and muffler.
+7) Remove the heat shield cover.
+
+NOTE:
+Use a container to catch ATF or oil flowing from
+propeller shaft.
+
+(A)
+
+DS-00030
+
+13) Install extension cap (A) to the transmission.
+NOTE:
+If extension cap (A) is not available, place vinyl bag
+over opening and fasten with string to prevent gear
+oil or ATF from leaking.
+
+DS-00230
+
+(A) Heat shield cover
+
+8) Make alignment marks (A) on the flange yoke
+and rear differential before removal.
+
+(A)
+
+(A)
+DS-00031
+
+DS-00028
+
+DS-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Propeller Shaft
+DRIVE SHAFT SYSTEM
+
+B: INSTALLATION
+
+1. JOINTS AND CONNECTORS
+
+1) Insert the sleeve yoke into the transmission and
+attach center bearing to body.
+
+1) Remove the center exhaust pipe.
+2) Remove the heat shield cover.
+3) Check for any looseness of the yoke flange
+mounting bolts which connect to the rear differential and center bearing bracket mounting bolts.
+
+2. SPLINES AND BEARING
+
+DS-00141
+
+Tightening torque:
+52 N·m (5.30 kgf-m, 38.3 ft-lb)
+2) Align the alignment marks (A), and connect the
+flange yoke and rear differential.
+
+1) Remove the center exhaust pipe.
+2) Remove the rear exhaust pipe and muffler.
+3) Remove the heat shield cover.
+4) Turn the propeller shaft by hand to see if abnormal free play exists at splines. Also move yokes to
+see if abnormal free play exists at spiders and
+bearings.
+
+(A)
+
+DS-00035
+
+3. RUNOUT OF PROPELLER SHAFT
+1) Remove the center exhaust pipe.
+2) Remove the rear exhaust pipe and muffler.
+3) Remove the heat shield cover.
+4) Set the dial gauge with its indicator stem at the
+center of the propeller shaft tube.
+5) Turn the propeller shaft slowly by hands to check
+for runout of the propeller shaft.
+
+DS-00028
+
+Tightening torque:
+31 N·m (3.16 kgf-m, 22.9 ft-lb)
+3) Install the heat shield cover.
+4) Install the center exhaust pipe.
+5) Install the rear exhaust pipe and muffler.
+6) Lower the vehicle.
+7) Connect the battery ground terminal.
+
+Runout:
+Limit: 0.6 mm (0.024 in)
+
+C: INSPECTION
+NOTE:
+Do not disassemble propeller shaft. Check the following and replace if necessary.
+• Dents or cracks on the tube surface
+• Splines for deformation or abnormal wear
+• Unsmooth joint operation or abnormal noise
+• Center bearing for free play, noise or nonsmooth operation.
+• Oil seals for abnormal wear or damage
+• Damaged center bearing
+Check the following points with propeller shaft installed in vehicle.
+
+DS-11
+
+(A)
+
+(B)
+
+DS-00036
+
+(A) Propeller shaft
+(B) Dial gauge
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Propeller Shaft
+DRIVE SHAFT SYSTEM
+
+4. CENTER BEARING FREE PLAY
+1) Remove the front and center exhaust pipes.
+2) Remove the rear exhaust pipe and muffler.
+3) Remove the heat shield cover.
+4) Move the propeller shaft near the center bearing
+up, down, left, right by hand, to check for any abnormal free play of the bearings.
+
+DS-00037
+
+DS-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Axle
+DRIVE SHAFT SYSTEM
+
+3. Front Axle
+
+7) Remove the cotter pin and castle nut securing
+the tie-rod end to the housing knuckle arm.
+
+A: REMOVAL
+
+(A)
+
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Lift the crimped section of axle nut.
+
+(B)
+
+(C)
+
+DS-00042
+
+(A) Cotter pin
+(B) Castle nut
+(C) Tie-rod
+
+DS-00038
+
+3) Remove the axle nut using a socket wrench
+while depressing the brake pedal.
+
+8) Using a puller, remove the tie-rod ball joint from
+knuckle arm.
+
+CAUTION:
+Remove the wheel before loosening the axle
+nut. Failure to follow this rule may damage the
+hub bearings.
+4) Remove the stabilizer link.
+
+DS-00043
+
+9) Remove the front ABS wheel speed sensor.
+
+DS-00262
+
+5) Remove the disc brake caliper from the housing,
+and suspend it from strut using a wire.
+6) Remove the disc rotor from the hub.
+NOTE:
+If it is difficult to remove the disc rotor from the hub,
+drive the 8 mm bolt into the threaded end of rotor,
+and then remove the rotor.
+
+DS-00249
+
+10) Remove the bolts which secure the sensor harness to the strut.
+
+DS-00041
+DS-00144
+
+DS-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Axle
+DRIVE SHAFT SYSTEM
+
+11) Remove the front arm ball joint from the housing.
+
+B: INSTALLATION
+1) Align the alignment mark on the camber adjusting bolt head, and tighten the housing and strut using a new self-locking nut.
+Tightening torque:
+155 N·m (15.81 kgf-m, 114.3 ft-lb)
+2) Install the front drive shaft. <Ref. to DS-26, INSTALLATION, Front Drive Shaft.>
+3) Install the front arm ball joint to the housing.
+
+DS-00045
+
+12) Remove the front drive shaft from the transmission.
+13) Remove the front drive shaft assembly from the
+hub. If it is hard to remove, use the ST.
+ST1 926470000 AXLE SHAFT PULLER
+ST2 28099PA110 AXLE SHAFT PULLER
+PLATE
+
+Tightening torque:
+50 N·m (5.10 kgf-m, 36.9 ft-lb)
+4) Install the front ABS wheel speed sensor harness to the strut.
+5) Install the front ABS wheel speed sensor on the
+housing.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+6) Install the disc rotor to hub.
+7) Install the disc brake caliper on the housing.
+Tightening torque:
+80 N·m (8.16 kgf-m, 59 ft-lb)
+8) Install the stabilizer link.
+Tightening torque:
+38 N·m (3.87 kgf-m, 28.0 ft-lb)
+9) Connect the tie-rod end ball joint to the knuckle
+arm with a castle nut.
+
+ST1
+
+ST2
+DS-00145
+
+14) After scribing an alignment mark on camber adjusting bolt head, remove the bolts which connect
+the housing and strut, and disconnect the housing
+from strut.
+
+CAUTION:
+When connecting the tie-rod, do not hit the cap
+at bottom of tie-rod end with a hammer.
+Tightening torque:
+27 N·m (2.75 kgf-m, 19.9 ft-lb)
+10) Tighten the castle nut to specified torque and
+tighten further within 60° until the pin hole is aligned
+with the slot in the nut. Bend the cotter pin to lock.
+(A)
+
+(B)
+
+DS-00046
+(C)
+
+DS-00042
+
+(A) Cotter pin
+(B) Castle nut
+(C) Tie-rod
+
+DS-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Axle
+DRIVE SHAFT SYSTEM
+
+11) While depressing the brake pedal, tighten a
+new axle nut to the specified torque and lock it securely.
+
+C: DISASSEMBLY
+1) Remove the four bolts from the housing (A), and
+remove the front hub unit bearing and disc cover.
+
+CAUTION:
+• Do not apply weight to the front axle before
+tightening the axle nut. Doing so may damage
+the hub bearing.
+• Do not overtighten the nuts as this may damage the hub bearing.
+
+(A)
+
+Tightening torque:
+220 N·m (22.43 kgf-m, 162.3 ft-lb)
+12) After tightening the axle nut, lock it securely.
+DS-00231
+
+CAUTION:
+• Do not get closer the tool which charged
+magnetism to magnetic encoder.
+• Be careful not to damage the magnetic encoder.
+(2)
+(1)
+DS-00048
+
+13) Install the wheel.
+Tightening torque:
+100 N·m (10.20 kgf-m, 73.8 ft-lb)
+14) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+15) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+DS-00250
+
+(1) Magnetic encoder
+(2) Front hub unit bearing
+
+2) Disassemble the front hub unit bearing. <Ref. to
+DS-18, DISASSEMBLY, Front Hub Unit Bearing.>
+
+DS-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Axle
+DRIVE SHAFT SYSTEM
+
+D: ASSEMBLY
+
+E: INSPECTION
+
+1) Assemble the front hub unit bearing. <Ref. to
+DS-18, ASSEMBLY, Front Hub Unit Bearing.>
+2) Place the disc cover between housing (A) and
+front hub unit, and tighten the four bolts.
+
+1) Moving the front tire up and down by hand,
+check there is no play in bearing, and check the
+wheel rotates smoothly.
+
+Tightening torque:
+65 N·m (6.63 kgf-m, 47.9 ft-lb)
+
+(A)
+
+DS-00061
+
+2) Inspect the lean of axis direction using a dial
+gauge. Replace the bearing if the load range exceeds the limitation.
+
+DS-00231
+
+CAUTION:
+• Do not get closer the tool which charged
+magnetism to magnetic encoder.
+• Be careful not to damage the magnetic encoder.
+
+Service limit:
+Maximum: 0.05 mm (0.0020 in)
+
+(2)
+(1)
+
+DS-00062
+
+DS-00250
+
+(1) Magnetic encoder
+(2) Front hub unit bearing
+
+DS-16
+

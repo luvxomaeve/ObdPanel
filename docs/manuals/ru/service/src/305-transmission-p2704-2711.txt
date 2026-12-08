@@ -1,0 +1,514 @@
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+ILLUSTRATION
+
+TOOL NUMBER
+498077300
+
+DESCRIPTION
+CENTER DIFFERENTIAL BEARING
+REMOVER
+
+REMARKS
+Used for removing the center differential ball
+bearing.
+
+498147001
+
+DEPTH GAUGE
+
+Used for adjusting the extension end play and
+main shaft end play.
+
+498247001
+
+MAGNET BASE
+
+• Used for measuring the backlash between differential bevel pinion gear and hypoid gear.
+• Used together with DIAL GAUGE
+(498247100).
+
+498247100
+
+DIAL GAUGE
+
+• Used for measuring the backlash between differential bevel pinion gear and hypoid gear.
+• Used together with MAGNET BASE
+(498247001).
+
+498427100
+
+STOPPER
+
+• Used for removing and installing the drive pinion shaft assembly lock nut.
+• Used for backlash measurement of the hypoid
+gear and preload adjustment of the roller bearing.
+
+ST-498077300
+
+ST-498147001
+
+ST-498247001
+
+ST-498247100
+
+ST-498427100
+
+5MT-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+ILLUSTRATION
+
+TOOL NUMBER
+498937000
+
+DESCRIPTION
+TRANSMISSION
+HOLDER
+
+REMARKS
+Used for removing and installing the lock nut of
+the transmission main shaft.
+
+499277100
+
+BUSHING 1-2
+INSTALLER
+
+• Used for installing drive pinion shaft washer.
+• Used for installing the front differential roller
+bearing inner race.
+
+499277200
+
+INSTALLER
+
+• Used for installing the 2nd driven gear bushing, roller bearing, 3rd-4th driven gear, roller
+bearing and 5th driven gear.
+• Used for installing drive pinion shaft washer.
+
+499757002
+
+INSTALLER
+
+• Used for removing the roller bearing and
+driven gear of the drive pinion shaft.
+• Used for installing the roller bearing (transfer
+case side) of transfer driven gear.
+
+18630AA010
+
+WRENCH COMPL
+RETAINER
+
+• Used for removing and installing the differential side retainer.
+• Used for backlash measurement of the hypoid
+gear and preload adjustment of the roller bearing.
+
+ST-498937000
+
+ST-499277100
+
+ST-499277200
+
+ST-499757002
+
+ST18630AA010
+
+5MT-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+ILLUSTRATION
+
+TOOL NUMBER
+499857000
+
+DESCRIPTION
+5TH DRIVEN GEAR
+REMOVER
+
+REMARKS
+Used for removing the 5th driven gear.
+
+499877000
+
+RACE 4-5
+INSTALLER
+
+• Used for installing the 4th drive gear needle
+bearing race, main shaft ball bearing and 5th
+drive gear thrust washer.
+• Used together with REMOVER (899714110).
+
+499917500
+
+DRIVE PINION
+GAUGE ASSY
+
+Used for adjusting the drive pinion shim.
+
+499927100
+
+HANDLE
+
+Used for adjusting the backlash of hypoid gear.
+
+499937100
+
+TRANSMISSION
+STAND SET
+
+Used for disassembling and assembling the
+transmission.
+
+ST-499857000
+
+ST-499877000
+
+ST-499917500
+
+ST-499927100
+
+ST-499937100
+
+5MT-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+ILLUSTRATION
+
+TOOL NUMBER
+499987003
+
+DESCRIPTION
+SOCKET WRENCH
+(35)
+
+REMARKS
+Used for removing and installing the main shaft
+lock nut.
+
+499987300
+
+SOCKET WRENCH
+(50)
+
+Used for removing and installing the driven gear
+assembly lock nut.
+
+899714110
+
+REMOVER
+
+Used for removing and installing the parts of
+transmission main shaft and drive pinion shaft.
+
+899864100
+
+REMOVER
+
+• Used for removing transmission main shaft
+parts.
+• Used for installing the roller bearing of the
+transfer case.
+• Used for installing the roller bearing of transfer
+driven gear (extension case side).
+• Used for removing the roller bearing of transfer
+driven gear (transfer case side).
+
+899884100
+
+HOLDER
+
+• Used for removing and installing the drive pinion shaft lock nut.
+• Used for removing and installing the driven
+shaft lock nut.
+• Used for measuring the starting torque of the
+drive pinion shaft.
+
+ST-499987003
+
+ST-499987300
+
+ST-899714110
+
+ST-899864100
+
+ST-899884100
+
+5MT-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+ILLUSTRATION
+
+TOOL NUMBER
+899904100
+
+DESCRIPTION
+STRAIGHT PIN
+REMOVER
+
+REMARKS
+Used for removing and installing the straight pin.
+
+899988608
+
+SOCKET WRENCH
+(27)
+
+• Used for removing and installing the drive pinion shaft lock nut.
+• Used for measuring the starting torque of the
+drive pinion shaft.
+
+398497701
+
+ADAPTER
+
+Used for installing the front differential roller
+bearing.
+
+499587000
+
+INSTALLER
+
+Used for installing the parts to driven shaft.
+
+498057300
+
+INSTALLER
+
+Used for installing the oil seal of extension case.
+
+ST-899904100
+
+ST-899988608
+
+ST-398497701
+
+ST-499587000
+
+ST-498057300
+
+5MT-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+ILLUSTRATION
+
+TOOL NUMBER
+498255400
+
+DESCRIPTION
+PLATE
+
+REMARKS
+Used for measuring backlash.
+
+41099AA010
+
+ENGINE SUPPORT
+BRACKET
+
+Used for supporting engine.
+
+41099AA020
+
+ENGINE SUPPORT
+
+Used for supporting engine.
+
+398527700
+
+PULLER ASSY
+
+• Used for removing the extension oil seal.
+• Used for removing the bearing outer race and
+oil seal of front differential side retainer.
+
+398643600
+
+GAUGE
+
+Used for adjusting the extension end play.
+
+ST-498255400
+
+ST-41099AA010
+
+ST41099AA020
+
+ST-398527700
+
+ST-398643600
+
+5MT-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+ILLUSTRATION
+
+TOOL NUMBER
+398177700
+
+DESCRIPTION
+INSTALLER
+
+REMARKS
+• Used for installing the roller bearing of transfer
+driven gear (extension case side).
+• Used for installing the ball bearing of the transfer drive gear.
+
+ST-398177700
+
+28399SA010
+
+OIL SEAL PROTEC- Used for protecting the oil seal from damage
+TOR
+when inserting the front drive shaft.
+
+18675AA000
+
+DIFFERENTIAL
+SIDE OIL SEAL
+INSTALLER
+
+Used for installing the differential side retainer oil
+seal.
+
+398791700
+
+STRAIGHT PIN
+REMOVER 2
+
+Used for removing and installing the straight pin.
+
+498267200
+
+CYLINDER HEAD
+TABLE
+
+Used for removing and installing the roller bearing of the transfer case.
+
+ST28399SA010
+
+ST18675AA000
+
+ST-398791700
+
+ST-498267200
+
+5MT-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MANUAL TRANSMISSION AND DIFFERENTIAL
+ILLUSTRATION
+
+TOOL NUMBER
+
+DESCRIPTION
+
+REMARKS
+
+498267300
+
+CYLINDER HEAD
+TABLE
+
+Used for removing and installing the roller bearing of the transfer case.
+
+ST-498267300
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+TORX® bit T70
+
+REMARKS
+Used for measuring resistance, voltage and current.
+Used for removing and installing the drain plug.
+
+5MT-21
+

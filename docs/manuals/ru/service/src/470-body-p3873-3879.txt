@@ -1,0 +1,377 @@
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmitter
+SECURITY AND LOCKS
+
+22.Transmitter
+
+C: INSPECTION
+
+A: REMOVAL
+
+1. TRANSMITTER BATTERY
+
+1. TRANSMITTER BATTERY
+
+1) Check the voltage between the transmitter battery (+) terminal and (–) terminal.
+
+CAUTION:
+To prevent static electricity damage to the
+transmitter printed circuit board, touch the
+steel area of building with hand to discharge
+static electricity carried on body or clothes before disassembling the transmitter.
+Remove the battery (1) from the transmitter.
+
+NOTE:
+Battery discharge occurs during the inspection.
+Complete the measurement within 5 seconds.
+
+(A)
+
+(1)
+
+SL-00066
+
+(A) Resistance 47 Ω
+SL-00387
+
+Tester connection
+
+B: INSTALLATION
+
+(+)
+Battery
+Positive terminal
+
+1. TRANSMITTER BATTERY
+
+(–)
+Battery
+Ground terminal
+
+Standard
+2.5 — 3.0 V
+
+Install each part in the reverse order of removal.
+2) Replace the battery if the inspection result is not
+within the standard value. (Use CR2025 or equivalent.)
+
+D: REPLACEMENT
+1. REGISTRATION OF KEYLESS TRANSMITTER WITH SUBARU SELECT MONITOR
+NOTE:
+• A maximum of four keyless transmitter can be
+registered for each individual vehicle.
+• When replacing or adding the keyless transmitter, new registration of transmitter is necessary.
+1) Prepare the Subaru Select Monitor kit. <Ref. to
+SL-7, SPECIAL TOOL, PREPARATION TOOL,
+General Description.>
+
+EN-05692
+
+SL-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmitter
+SECURITY AND LOCKS
+
+2) Prepare PC with Subaru Select Monitor installed.
+3) Connect the USB cable to SDI (Subaru Diagnosis Interface) and USB port on the personal computer (dedicated port for the Subaru Select
+Monitor).
+NOTE:
+The dedicated port for the Subaru Select Monitor
+means the USB port which was used to install the
+Subaru Select Monitor.
+4) Connect the diagnosis cable to SDI.
+5) Connect SDI to data link connector located in the
+lower portion of the instrument panel (on the driver’s side).
+
+14) To exit, select «Quit: NO» to return to {Keyless
+ID registration}. If there are additional keyless
+transmitters to be registered, select «The following
+are registered: OK» to return to the step 4).
+NOTE:
+• If the registration fails, «ID cannot register. Try
+again.» will be shown. Select the [OK] key to return
+to the {Keyless ID registration}. Retry starting from
+the step 3).
+• «Quit: NO» is shown on the Subaru Select Monitor when fourth keyless transmitter has been registered. Select the [NO] key to return to {Keyless ID
+registration}.
+
+CAUTION:
+Do not connect scan tools other than the Subaru Select Monitor.
+
+EN-06148
+
+6) Start the PC.
+7) Turn the ignition switch to ON (engine OFF) and
+run the “PC application for Subaru Select Monitor”.
+8) On the «Main Menu» of the Subaru Select Monitor, select the {Each System Check} → {Integ. unit
+mode} → {Keyless ID registration}.
+9) Input the 8-digit ID number attached to the tag
+plate of the transmitter or inside the transmitter,
+from left to right. Press the [OK] key.
+10) The ID number you have entered will be
+shown. Make sure that the ID number shown is the
+same as that of plastic bag or inside of transmitter.
+11) Press the [OK] key if the ID number is correct.
+Press the [EXIT] key if incorrect, to return to the
+step 3) and enter the ID number again.
+12) «ID is being registered···» is displayed and registration starts.
+13) «ID registration completed » will be displayed
+when the registration process is done.
+
+SL-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Immobilizer Control Module
+SECURITY AND LOCKS
+
+23.Immobilizer Control Module
+A: NOTE
+The control of immobilizer system is carried out in
+body integrated unit. For operation procedures, refer to “Body Integrated Unit”.
+• Removal: <Ref. to SL-44, REMOVAL, Body Integrated Unit.>
+• Installation: <Ref. to SL-44, INSTALLATION,
+Body Integrated Unit.>
+
+SL-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Immobilizer Antenna
+SECURITY AND LOCKS
+
+24.Immobilizer Antenna
+
+8) Loosen the screw and release the lock (D) at opposite side using flat tip screwdriver (1), and then
+detach the immobilizer antenna (C).
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the screws and remove the steering
+column cover lower.
+
+CAUTION:
+Do not apply excessive force to remove the immobilizer antenna and lock. Otherwise they
+may be broken because those parts are the
+products made of a plastic.
+(C)
+
+(B)
+WW-00547
+
+3) Remove the harness cover lock.
+4) Remove the screws and detach the knee protector.
+
+(A)
+
+(1)
+(D)
+
+SL-00315
+
+LI-01143
+
+5) Remove the screws and remove the steering
+column cover upper.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+WW-00669
+
+6) Remove the instrument panel lower cover. <Ref.
+to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+7) Disconnect the immobilizer antenna harness
+connector (A) and ignition switch lighting harness
+connector (B).
+
+SL-48
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+SUNROOF/T-TOP/CONVERTIBLE TOP
+(SUNROOF)
+
+SR
+1.
+2.
+3.
+4.
+5.
+6.
+
+Page
+General Description ...................................................................................2
+Sunroof Control System .............................................................................4
+Sunroof Lid .................................................................................................5
+Sunroof Assembly ......................................................................................6
+Sunroof Motor ............................................................................................8
+Sunroof Switch ...........................................................................................9
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SUNROOF/T-TOP/CONVERTIBLE TOP (SUNROOF)
+
+1. General Description
+A: COMPONENT
+
+(16)
+(1)
+(2)
+
+(3)
+(15)
+(5)
+(4)
+
+T
+
+(6)
+
+(13)
+(14)
+T
+
+(7)
+
+T
+(8)
+(10)
+
+(12)
+(6)
+
+(11)
+
+(9)
+
+T
+
+SR-00137
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Sunroof lid
+Rear drain ASSY
+Frame ASSY
+Motor ASSY
+Drive unit
+Drain tube
+Harness
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Sunshade
+Garnish
+Frame bracket
+Cover
+Deflector
+Shim
+Sunroof bracket
+
+SR-2
+
+(15)
+(16)
+
+Band
+Shade stopper
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 7.5 (0.76, 5.5)
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SUNROOF/T-TOP/CONVERTIBLE TOP (SUNROOF)
+
+B: CAUTION
+• Before disassembling or reassembling parts, always disconnect the battery ground cable from battery.
+When replacing the audio, control module and other parts provided with memory functions, record the memory contents before disconnecting the battery ground cable. Otherwise, the memory is cleared.
+• Reassemble the parts in the reverse order of disassembly unless otherwise indicated.
+• Adjust parts to the given specifications.
+• Connect the connectors and hoses securely during reassembly.
+• After reassembly, make sure that the functional parts operate normally.
+
+C: PREPARATION TOOL
+1. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance and voltage.
+
+SR-3
+

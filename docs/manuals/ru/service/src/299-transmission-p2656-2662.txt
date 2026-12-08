@@ -1,0 +1,708 @@
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+CHECK OUTPUT SIGNAL OF TCM.
+Is the measured value 95%?
+Go to step 6.
+1) Connect the connectors to TCM and transmission.
+2) Lift up the vehicle.
+3) Run the Subaru Select Monitor.
+4) Start the engine.
+NOTE:
+If the ambient temperature is below 0°C (32°F),
+drive the vehicle until the ATF reaches its operating temperature.
+5) Shift the select lever to “D” range, and slowly
+increase vehicle speed to 60 km/h (37 MPH).
+6) Read the data of «Lock Up Duty Ratio»
+using Subaru Select Monitor.
+NOTE:
+The speed difference between the front and
+rear wheels will illuminate the ABS warning light
+or VDC warning light, but this does not indicate
+a malfunction. If the warning light illuminates,
+delete the ABS or VDC memory after completing the AT control diagnosis. <Ref. to VDC(diag)-25, Clear Memory Mode.>
+CHECK OUTPUT SIGNAL OF TCM.
+Is the measured value 0%?
+Check the har1) Return the engine speed to idle.
+nesses or connec2) Set the select lever to “N” range.
+tors between TCM
+3) Read the data of «Lock Up Duty Ratio»
+and transmission,
+using Subaru Select Monitor.
+and repair the
+defective part.
+NOTE:
+The speed difference between the front and
+rear wheels will illuminate the ABS warning light
+or VDC warning light, but this does not indicate
+a malfunction. If the warning light illuminates,
+delete the ABS or VDC memory after completing the AT control diagnosis. <Ref. to VDC(diag)-25, Clear Memory Mode.>
+CHECK FOR POOR CONTACT.
+Is there poor contact of lock-up Repair the poor
+duty solenoid circuit?
+contact.
+
+CHECK LOCK-UP DUTY SOLENOID (IN
+TRANSMISSION).
+1) Disconnect the transmission connector.
+2) Drain the automatic transmission fluid.
+CAUTION:
+Do not drain ATF until it cools down.
+3) Remove the oil pan.
+4) Disconnect the connector from the control
+valve body.
+5) Measure the resistance between lock-up
+duty solenoid and transmission ground.
+Connector & terminal
+(AT2) No. 6 — Transmission ground:
+
+Is the resistance 2.0 — 6.0 Ω? Go to step 9.
+
+4AT(diag)-58
+
+No
+Go to step 7.
+
+Go to step 7.
+
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Replace the control valve body.
+<Ref. to 4AT-62,
+Control Valve
+Body.>
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+9
+
+10
+
+Step
+Check
+Yes
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 10.
+LOCK-UP DUTY SOLENOID AND TRANSMISSION.
+Measure the resistance of harness between
+lock-up duty solenoid and transmission connector.
+Connector & terminal
+(T4) No. 12 — (AT2) No. 6:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Check the harLOCK-UP DUTY SOLENOID AND TRANSmore?
+nesses or connecMISSION.
+tors between lockMeasure the resistance of harness between
+up duty solenoid
+transmission connector and transmission
+and transmission,
+ground.
+and repair the
+Connector & terminal
+defective part.
+(T4) No. 12 — Transmission ground:
+
+4AT(diag)-59
+
+No
+Repair the open
+circuit of harness
+between lock-up
+duty solenoid and
+transmission connector.
+
+Repair the short
+circuit of harness
+between lock-up
+duty solenoid and
+transmission connector.
+
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+O: DTC P0748 PRESSURE CONTROL SOLENOID “A” ELECTRICAL
+DTC DETECTING CONDITION:
+Output signal circuit of line pressure linear solenoid is open or shorted.
+TROUBLE SYMPTOM:
+Excessive shift shock
+WIRING DIAGRAM:
+AT2
+TCM
+
+1 2 3 4 5
+6 7 8 9 10
+
+4
+3
+
+B55
+
+B11
+1
+2
+
+B11
+1 2
+
+3 4
+6 7
+8
+9 10
+11 12
+13
+14 15
+16
+19 20
+17 18
+
+5
+10
+
+T4
+
+5
+
+AT2
+B55
+
+LINE
+PRESSURE
+LINEAR
+SOLENOID
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+CONTROL VALVE BODY
+
+AT-06224
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+No
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 2.
+Repair the open
+TCM AND TRANSMISSION.
+circuit of harness
+1) Turn the ignition switch to OFF.
+between TCM and
+2) Disconnect the connectors from TCM and
+transmission contransmission.
+nector.
+3) Measure the resistance of harness between
+TCM connector and transmission connector.
+Connector & terminal
+(B55) No. 3 — (B11) No. 2:
+(B55) No. 4 — (B11) No. 1:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 3.
+Repair the short
+TCM AND CHASSIS GROUND.
+more?
+circuit of harness
+Measure the resistance of harness between
+between TCM and
+TCM connector and chassis ground.
+transmission conConnector & terminal
+nector.
+(B55) No. 3 — Chassis ground:
+(B55) No. 4 — Chassis ground:
+CHECK LINE PRESSURE LINEAR SOLEIs the resistance 4.0 — 8.0 Ω? Replace the TCM. Go to step 4.
+NOID.
+<Ref. to 4AT-66,
+Transmission ConMeasure the resistance between transmission
+connector receptacle’s terminals.
+trol Module
+(TCM).>
+Connector & terminal
+(T4) No. 1 — No. 2:
+
+4AT(diag)-60
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+No
+CHECK LINE PRESSURE LINEAR SOLEIs the resistance 4.0 — 8.0 Ω? Go to step 5.
+Replace the conNOID (IN TRANSMISSION).
+trol valve body.
+1) Remove the transmission connector from
+<Ref. to 4AT-62,
+bracket.
+Control Valve
+2) Drain the automatic transmission fluid.
+Body.>
+CAUTION:
+Do not drain ATF until it cools down.
+3) Remove the oil pan.
+4) Disconnect the connector from the control
+valve body.
+5) Measure the resistance of line pressure linear solenoid connector terminals.
+Connector & terminal
+(AT2) No. 5 — No. 10:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 6.
+Repair the open
+LINE PRESSURE LINEAR SOLENOID AND
+circuit of harness
+TRANSMISSION.
+between line presMeasure the resistance of harness between
+sure linear soleline pressure linear solenoid and transmission
+noid and
+connector.
+transmission conConnector & terminal
+nector.
+(T4) No. 1 — (AT2) No. 5:
+(T4) No. 2 — (AT2) No. 10:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Check the harRepair the short
+LINE PRESSURE LINEAR SOLENOID AND more?
+nesses or connec- circuit of harness
+TRANSMISSION.
+tors between line between line presMeasure the resistance of harness between
+pressure linear
+sure linear soletransmission connector and transmission
+solenoid and trans- noid and
+ground.
+mission, and repair transmission conConnector & terminal
+the defective part. nector.
+(T4) No. 1 — Transmission ground:
+(T4) No. 2 — Transmission ground:
+
+4AT(diag)-61
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+P: DTC P0753 SHIFT SOLENOID “A” ELECTRICAL
+DTC DETECTING CONDITION:
+Output signal circuit of low clutch duty solenoid is open or shorted.
+TROUBLE SYMPTOM:
+Excessive shift shock
+WIRING DIAGRAM:
+AT2
+TCM
+
+1 2 3 4 5
+6 7 8 9 10
+
+7
+
+B54
+
+B11
+B11
+
+3 4
+8
+6 7
+9 10
+11 12
+14 15
+13
+16
+17 18
+19 20
+
+4
+
+1
+
+2
+
+2
+
+5
+
+T4
+
+AT 2
+B54
+LOW CLUTCH
+DUTY
+SOLENOID
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+28 29 30 31
+32 33
+34 35
+
+CONTROL VALVE BODY
+
+AT-04821
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 2.
+TCM AND TRANSMISSION.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from TCM and
+transmission.
+3) Measure the resistance of harness between
+TCM connector and transmission connector.
+Connector & terminal
+(B54) No. 7 — (B11) No. 4:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 3.
+TCM AND TRANSMISSION.
+more?
+Measure the resistance of harness between
+TCM connector and transmission ground.
+Connector & terminal
+(B54) No. 7 — Chassis ground:
+CHECK LOW CLUTCH DUTY SOLENOID.
+Is the resistance 2.0 — 6.0 Ω? Go to step 4.
+Measure the resistance between transmission
+connector terminals.
+Connector & terminal
+(T4) No. 4 — No. 20:
+
+4AT(diag)-62
+
+No
+Repair the open
+circuit of harness
+between TCM and
+transmission connector.
+
+Repair the short
+circuit of harness
+between TCM and
+transmission connector.
+Go to step 7.
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Step
+Check
+CHECK OUTPUT SIGNAL OF TCM.
+Is the measured value 100%?
+1) Connect the connectors to TCM and transmission.
+2) Connect the Subaru Select Monitor to data
+link connector.
+3) Start the engine.
+4) Run the Subaru Select Monitor.
+5) Warm up the transmission until the ATF
+temperature exceeds approximately 80°C
+(176°F).
+6) Stop the engine.
+7) Turn the ignition switch to ON.
+8) Shift the select lever to “P” or “N” range, and
+depress the accelerator pedal.
+9) Read the data of «Low Clutch Duty» using
+Subaru Select Monitor.
+Is the measured value 0%?
+CHECK OUTPUT SIGNAL OF TCM.
+1) Turn the ignition switch to ON.
+2) Set the select lever to “D” range.
+3) Read the data of «Low Clutch Duty» using
+Subaru Select Monitor.
+
+Yes
+Go to step 5.
+
+No
+Go to step 6.
+
+Check the harGo to step 6.
+nesses or connectors between TCM
+and transmission,
+and repair the
+defective part.
+CHECK FOR POOR CONTACT.
+Is there poor contact of low
+Repair the poor
+Replace the TCM.
+clutch duty solenoid circuit?
+contact.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+CHECK LOW CLUTCH DUTY SOLENOID (IN Is the resistance 2.0 — 6.0 Ω? Go to step 8.
+Replace the conTRANSMISSION).
+trol valve body.
+1) Remove the transmission connector from
+<Ref. to 4AT-62,
+bracket.
+Control Valve
+2) Drain the automatic transmission fluid.
+Body.>
+CAUTION:
+Do not drain ATF until it cools down.
+3) Remove the oil pan.
+4) Disconnect the connector from the control
+valve body.
+5) Measure the resistance between low clutch
+duty solenoid connector and transmission
+ground.
+Connector & terminal
+(AT2) No. 2 — Transmission ground:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 9.
+Repair the open
+LOW CLUTCH DUTY SOLENOID AND
+circuit of harness
+TRANSMISSION.
+between low clutch
+Measure the resistance of harness between low
+duty solenoid and
+clutch duty solenoid and transmission connectransmission contor.
+nector.
+Connector & terminal
+(T4) No. 4 — (AT2) No. 2:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Check the harRepair the short
+LOW CLUTCH DUTY SOLENOID AND
+more?
+nesses or connec- circuit of harness
+TRANSMISSION.
+tors between low between low clutch
+Measure the resistance of harness between
+clutch duty soleduty solenoid and
+transmission connector and transmission
+noid and transmis- transmission conground.
+sion, and repair the nector.
+Connector & terminal
+defective part.
+(T4) No. 4 — Transmission ground:
+
+4AT(diag)-63
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+Q: DTC P0758 SHIFT SOLENOID “B” ELECTRICAL
+DTC DETECTING CONDITION:
+Output signal circuit of 2-4 brake duty solenoid is open or shorted.
+TROUBLE SYMPTOM:
+Excessive shift shock
+WIRING DIAGRAM:
+AT2
+B54
+
+TCM
+
+4
+
+1 2 3 4 5
+6 7 8 9 10
+
+B11
+B11
+3
+
+1
+
+3 4
+
+2
+6 7
+
+5
+
+T4
+
+8
+
+9 10
+
+8
+
+11 12
+14 15
+13
+16
+17 18
+19 20
+AT2
+B54
+2-4 BRAKE
+DUTY
+SOLENOID
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+CONTROL VALVE BODY
+
+1
+
+2
+
+3
+
+AT-06225
+
+Step
+Check
+Yes
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 2.
+TCM AND TRANSMISSION.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from TCM and
+transmission.
+3) Measure the resistance of harness between
+TCM connector and transmission connector.
+Connector & terminal
+(B54) No. 4 — (B11) No. 3:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 3.
+TCM AND CHASSIS GROUND.
+more?
+Measure the resistance of harness between
+TCM connector and chassis ground.
+Connector & terminal
+(B54) No. 4 — Chassis ground:
+CHECK 2-4 BRAKE DUTY SOLENOID.
+Is the resistance 2.0 — 6.0 Ω? Go to step 4.
+Measure the resistance between transmission
+connector terminals.
+Connector & terminal
+(T4) No. 3 — No. 20:
+
+4AT(diag)-64
+
+No
+Repair the open
+circuit of harness
+between TCM and
+transmission connector.
+
+Repair the short
+circuit of harness
+between TCM and
+transmission connector.
+Go to step 7.
+

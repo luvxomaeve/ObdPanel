@@ -1,0 +1,1584 @@
+12FO_US.book
+
+118 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Turn Signal Light and Hazard Light System
+WIRING SYSTEM
+
+27.Turn Signal Light and Hazard Light System
+A: WIRING DIAGRAM
+
+WB
+
+GB
+
+L
+
+1
+
+TURN-01
+
+FB-1
+F/B FUSE NO. 1
+(B)
+
+4
+
+TURN-01
+
+TO POWER SUPPLY CIRCUIT
+FB-34
+F/B FUSE NO. 11
+(IG)
+
+MB-28
+M/B FUSE NO. 14
+(B)
+
+7
+
+6
+
+5
+
+B
+
+RB
+
+LB
+
+B32 TURN SIGNAL & HAZARD MODULE
+
+A TURN-03
+B TURN-02
+
+LY
+
+RY
+
+13
+
+14
+16
+
+LB
+1
+
+B360
+THROUGH
+JOINT
+CONNECTOR
+
+17
+
+RB
+3
+
+C TURN-02
+
+2
+B
+
+FRONT
+COMBINATION
+LIGHT RH
+(TURN SIGNAL LIGHT)
+
+B71
+
+7
+
+LH
+
+FRONT
+COMBINATION
+LIGHT LH
+(TURN SIGNAL LIGHT)
+
+Lg
+
+OFF
+
+TURN
+SIGNAL
+SWITCH
+7
+
+H
+
+RH
+
+LB
+
+F109
+TR TL
+
+F126
+
+REF. TO GND
+[GND-01]
+
+REF. TO GND
+[GND-03]
+
+B32
+
+F125 (LIGHT GRAY)
+
+1 2
+3
+4 5 6 7 8
+
+F126 (LIGHT GRAY)
+1 2 3 4
+5 6 7 8
+
+B
+
+B
+
+B
+
+3
+
+3
+
+F125
+
+B360 (GRAY)
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+REF. TO GND
+[GND-01]
+
+B71
+1
+9
+
+2
+3 4 5 6 7
+10 11 12 13 14 15 16
+
+F109
+8
+17
+
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+WI-31097
+
+WI-118
+
+12FO_US.book
+
+119 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Turn Signal Light and Hazard Light System
+
+B32
+
+TURN-02
+
+TURN-02
+
+WIRING SYSTEM
+
+OH : WITHOUT MIRROR HEATER
+
+TURN SIGNAL & HAZARD MODULE
+
+8
+
+3
+
+2
+
+MM : WITH MIRROR TURN
+
+G
+
+LY
+
+RY
+
+WH : WITH MIRROR HEATER
+
+NM : NORMAL METER
+LM
+
+TURN-01 B
+
+: LUMINESCENT METER
+
+G
+
+LY
+
+C18 RY
+
+TURN-01 C
+
+4
+
+C9
+
+B440
+
+A:
+
+E TURN-03
+
+B442
+
+MM
+
+LOr
+
+10
+
+Gr
+
+WH OH
+1
+1
+
+MM
+
+B
+
+3
+
+B
+
+5
+
+LM
+
+LM
+
+NM
+
+NM
+
+9
+
+G
+
+i3
+
+OUTER MIRROR ASSY RH
+
+10 LOr
+
+LgR
+
+28
+
+B38
+
+i5
+
+C: B52
+
+LOr A12
+
+G
+
+LgR A18
+
+G
+
+G
+
+B441
+
+FUSE &
+RELAY
+BOX
+(F/B)
+
+D TURN-03
+
+4
+
+4
+
+MULTI
+JOINT
+CONNECTOR
+
+i76
+
+4
+
+D15
+
+D83
+
+OUTER MIRROR ASSY LH
+
+COMBINATION
+METER
+
+LgR
+
+28
+
+B
+
+3
+
+i101
+
+WR
+
+WH OH
+1
+1
+
+B
+
+5
+
+4
+
+D5
+
+D84
+
+2
+
+G
+
+i10
+
+B
+
+BY
+
+BY
+
+LM
+
+i22
+
+22
+
+REF. TO GND
+[GND-06]
+
+BY
+
+BY
+
+21
+
+BY
+
+C22
+
+C: B281
+
+3
+
+G
+
+ON
+OFF
+
+RH
+NM
+
+LH
+HAZARD
+SWITCH
+
+REF. TO GND
+[GND-07]
+
+BODY INTEGRATED UNIT
+B440 (ORANGE)
+
+i22
+
+B441
+
+1 2 3 4
+
+B442 (BLACK)
+
+B32
+
+OH :
+
+1 2
+3
+4 5 6 7 8
+
+OH :
+
+D5
+
+WH :
+
+D5
+
+D15
+
+WH :
+
+D15
+
+3
+2 1
+8 7 6 5 4
+
+1 2 3 4 5
+
+D84
+
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+i3
+i10
+
+C: B281
+1 2
+3 4
+5 6 7 8 9
+10 11 12 13 14 15
+16 17
+18 19
+20 21 22 23 24 25
+
+i5
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+4 3
+2 1
+10 9 8 7 6 5
+
+D83
+C: B52
+
+A:
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+22 23
+24 25 26
+20 21
+27 28
+
+WI-119
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+WI-35313
+
+12FO_US.book
+
+120 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Turn Signal Light and Hazard Light System
+
+TURN-02 D
+
+FUSE &
+RELAY
+BOX
+(F/B)
+B: R168
+
+LB
+
+B3
+
+Lg B20
+
+TURN-02 E
+
+TURN-03
+
+TURN-03
+
+WIRING SYSTEM
+
+LB
+
+R79
+
+4
+1
+2
+8
+
+Lg
+
+Lg
+L
+LB
+BY
+
+TURN-01 A
+
+2
+
+2
+
+TRAILER
+CONNECTOR
+
+REAR
+COMBINATION
+LIGHT RH
+
+R28
+
+R26
+
+REF. TO GND
+[GND-05]
+
+R26
+
+(BLACK)
+
+R28
+
+(LIGHT GRAY)
+
+R79
+1 2
+3
+4 5 6 7 8
+
+B
+
+BY
+
+BR
+
+B
+
+BR
+
+4
+
+4
+
+REAR
+COMBINATION
+LIGHT LH
+
+REF. TO GND
+[GND-05]
+
+B: R168
+1 2 3 4
+10 11 12 13 14
+
+5 6 7 8 9
+15 16 17 18 19 20
+
+1 2 3
+4 5 6
+
+WI-25184
+
+WI-120
+
+12FO_US.book
+
+121 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Interior Light System
+WIRING SYSTEM
+
+28.Interior Light System
+A: WIRING DIAGRAM
+FB-29
+F/B FUSE NO. 31
+(ACC)
+
+FB-38
+F/B FUSE NO. 12
+(IG)
+
+MB-28
+M/B FUSE NO. 14
+(B)
+
+WL
+
+YR
+
+GR
+
+WB
+
+i10
+
+DRIVE
+CIRCUIT
+
+MICRO COMPUTER
+
+22
+
+1 2
+
+B350
+
+i106
+
+1 2 3 4
+
+i107
+
+D: B279
+
+B: B280
+
+C: B281
+
+A:
+
+i84
+
+(DARK GRAY)
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+GR
+B1
+
+1
+
+BW
+
+C23 BL
+
+YR
+B7
+
+BODY INTEGRATED UNIT
+
+B: B280 (DARK GRAY)
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+D2 BW
+
+REF. TO
+KEYLESS ENTRY SYSTEM
+[K/L-01]
+
+D: B279
+
+i102
+
+1 2 3 4
+
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+i84
+
+BL
+
+4
+A:
+
+B224
+
+WL
+B6
+
+A28 BY
+
+L
+A9
+
+REF. TO GND
+[GND-06]
+
+A24 GrR
+
+BY
+
+CAN JOINT
+CONNECTOR
+
+No. OPTIONAL
+* 1 : TERMINAL
+ARRANGEMENT
+
+L
+
+P
+A1
+
+P
+
+*
+*1
+
+L
+
+*1
+*1
+
+i107
+
+P
+1
+
+CAN JOINT
+CONNECTOR
+i106
+
+B224
+
+B350
+
+BY
+
+27
+
+21
+BY
+
+L
+
+P
+
+26
+
+CAN TRANSCEIVER &
+RECEIVER
+
+KEY
+ILLUMINATION
+
+COMBINATION
+METER
+
+2
+
+DOOR
+WARNING
+LIGHT
+
+WB
+
+R167
+
+KEY WARNING
+SWITCH
+
+POWER
+SUPPLY
+CIRCUIT
+
+i102
+
+WB
+
+1
+
+I/F
+
+3
+
+3
+
+2
+
+WL
+
+WL
+
+C/L-01
+
+FB-18
+F/B FUSE NO. 7
+(B)
+
+WL
+
+BrW
+
+C/L-01
+
+TO POWER SUPPLY CIRCUIT
+FB-17
+F/B FUSE NO. 7
+(B)
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+C: B281
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+i10
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+WI-31099
+
+WI-121
+
+12FO_US.book
+
+122 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Interior Light System
+WIRING SYSTEM
+
+C/L-02
+
+C/L-02
+
+TO POWER SUPPLY CIRCUIT
+
+LR
+
+MB-29
+M/B FUSE NO. 8
+(B)
+
+A C/L-03
+2
+
+B90
+
+7
+
+LR
+
+* 2 LR
+
+LR
+2
+
+2
+
+LR
+
+R50
+
+PUDDLE
+LIGHT RH
+
+PUDDLE
+LIGHT LH
+
+B430
+
+B407
+
+SPOT MAP
+LIGHT
+
+ROOM
+LIGHT
+ON
+
+DOOR
+
+R52
+
+R310
+
+8
+
+6
+
+B
+
+BL
+
+2
+
+*1
+
+BR
+
+B
+
+1
+BR
+
+BR
+
+1
+BR
+
+OFF
+
+5
+B90
+
+BR
+
+BL
+
+D5
+
+D4
+
+C: B281
+
+D: B279
+
+LR
+
+OS : WITHOUT SUNROOF
+
+C2
+
+B
+
+BL
+
+BR
+
+4
+
+3
+
+R50
+
+WS : WITH SUNROOF
+WITHOUT SUNROOF : 1
+* 1 : WITH
+SUNROOF : 3
+2 : WITHOUT SUNROOF : 3
+* WITH SUNROOF : 1
+
+B407
+
+(BLACK)
+
+B430
+
+(BLACK)
+
+1 2
+
+OS :
+
+WS :
+
+REF. TO GND
+[GND-04]
+
+BODY INTEGRATED UNIT
+
+R52
+
+R310
+
+1 2 3
+
+1 2
+3
+4 5 6 7 8
+
+R50
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+R52
+
+C: B281
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+1 2 3
+
+WI-35314
+
+WI-122
+
+12FO_US.book
+
+123 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Interior Light System
+WIRING SYSTEM
+
+TO POWER SUPPLY CIRCUIT
+
+LR
+
+C/L-03
+
+FB-10
+M/B FUSE NO. 8
+(B)
+
+LR
+
+C/L-03
+
+FB-11
+M/B FUSE NO. 8
+(B)
+
+LR
+
+LR
+4
+
+D34
+
+i76
+23
+
+B101
+
+4
+
+R38
+
+LR
+
+C/L-02 A
+
+LR
+
+D83
+
+DOOR
+
+D37
+
+LR
+D20
+1
+
+1
+
+L
+
+LG
+
+W
+
+B
+
+2
+
+D10
+
+3
+
+1
+
+OFF
+
+DOOR STEP
+LIGHT RH
+
+ON
+
+2
+
+LUGGAGE
+ROOM LIGHT
+
+DOOR STEP
+LIGHT LH
+
+LR
+
+2
+
+LR
+
+LR
+
+D11
+
+1
+
+D34
+
+L
+
+LG
+
+B
+
+R38
+
+LOr
+
+Y
+
+i101
+B
+
+D83
+22
+
+27
+
+D84
+
+i76
+
+B C/L-04
+C C/L-04
+D C/L-04
+
+REF. TO GND
+[GND-04]
+
+D10
+D20
+
+D37
+1 2 3
+
+D11 (BLACK)
+1 2
+3
+4 5 6 7 8
+
+D34
+
+D83
+
+1
+2 3
+4 5 6 7 8
+
+1 2
+3 4
+5 6 7 8 9
+10 11 12 13 14 15
+16 17
+18 19
+20 21 22 23 24 25
+
+1 2
+
+D84
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+WI-31100
+
+WI-123
+
+12FO_US.book
+
+124 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Interior Light System
+WIRING SYSTEM
+
+C: B281 D: B279
+
+C/L-04
+
+B17
+
+C20
+B
+
+B
+
+BY D27
+
+W
+W
+
+A33
+
+LOr A32
+LOr
+
+BODY INTEGRATED UNIT
+
+WR A6
+
+B: B280
+
+WR
+
+i84
+
+OrW A19
+
+YR A20
+
+C/L-04
+
+A:
+
+C/L-03 B
+
+5
+R98
+W
+
+LOr
+
+WR
+
+R167
+
+3
+
+i53
+4
+
+OrW
+
+i102
+
+4
+OrW
+
+Y
+18
+Y
+
+YR
+
+5
+
+YR
+
+C/L-03 C
+
+LOr
+
+W
+
+D35
+
+2
+
+W
+D80
+
+D81
+
+YL
+
+FRONT DOOR
+SWITCH RH
+
+1
+
+3
+
+3
+
+3
+
+3
+
+BY
+
+B
+
+B
+
+R12
+
+3
+
+REAR DOOR
+SWITCH RH
+
+OrW
+1
+
+WR
+
+Y
+2
+
+1
+
+R16
+
+R9
+
+BY
+
+R22
+
+FRONT DOOR
+SWITCH LH
+
+YR
+1
+
+REAR DOOR
+SWITCH LH
+
+5
+
+R39
+
+REAR GATE
+LATCH
+SWITCH
+
+4
+
+D46
+
+B
+
+C/L-03 D
+
+REF. TO GND
+[GND-05]
+
+6
+
+B
+D34
+
+D80
+
+B
+D81
+
+REF. TO GND
+[GND-02]
+
+REF. TO GND
+[GND-04·05]
+
+B
+
+R38
+
+1
+
+BY
+
+B
+
+BY
+
+B
+
+REF. TO GND
+[GND-01·03]
+
+R9
+
+R16
+
+D46
+
+D34
+
+D80
+
+D35
+
+i53
+
+i102
+
+R12
+
+R22
+
+1 2 3 4
+
+1
+2 3
+4 5 6 7 8
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+1
+2
+3
+B: B280 (DARK GRAY)
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+C: B281
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+A:
+
+i84
+
+(DARK GRAY)
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+WI-31101
+
+WI-124
+

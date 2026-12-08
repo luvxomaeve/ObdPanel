@@ -1,0 +1,452 @@
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Conditioning System
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+2. Air Conditioning System
+A: WIRING DIAGRAM
+Refer to “Air Conditioning System” in the wiring diagram. <Ref. to WI-83, WIRING DIAGRAM, Air Conditioning System.>
+
+B: INSPECTION
+Refer to “Basic Diagnostic Procedure” for “HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)” section. <Ref. to
+AC(diag)-2, Basic Diagnostic Procedure.>
+
+C: NOTE
+For procedure of each component in the air conditioning system, refer to the respective section.
+• Blower motor unit assembly: <Ref. to AC-29, Blower Motor Unit Assembly.>
+• Blower motor: <Ref. to AC-30, Blower Motor.>
+• Power transistor (auto A/C model): <Ref. to AC-31, Power Transistor (Auto A/C Model).>
+• Blower resistor (manual A/C model): <Ref. to AC-32, Blower Resistor (Manual A/C Model).>
+• Heater core: <Ref. to AC-33, Heater Core.>
+• Control unit (manual A/C model): <Ref. to AC-34, Control Unit (Manual A/C Model).>
+• Control unit (Auto A/C model): <Ref. to AC-35, Control Unit (Auto A/C Model).>
+• Compressor: <Ref. to AC-36, Compressor.>
+• Condenser: <Ref. to AC-38, Condenser.>
+• Heater and cooling unit: <Ref. to AC-40, Heater and Cooling Unit.>
+• Evaporator: <Ref. to AC-41, Evaporator.>
+• Hose & pipe: <Ref. to AC-47, Hose and Pipe.>
+• Ambient sensor (auto A/C model): <Ref. to AC-50, Ambient Sensor (Auto A/C Model).>
+• Sunload sensor (auto A/C model): <Ref. to AC-52, Sunload Sensor (Auto A/C Model).>
+• In-vehicle sensor (auto A/C model): <Ref. to AC-53, In-Vehicle Sensor (Auto A/C Model).>
+
+AC-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Refrigerant Pressure with Manifold Gauge Set
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+3. Refrigerant Pressure with Manifold Gauge Set
+A: PROCEDURE
+1) Place the vehicle in the shade and windless condition.
+2) Open the front hood.
+3) Connect the manifold gauge set.
+4) Open the front windows and close all doors.
+5) Increase the engine to 1,500 rpm.
+6) Turn the A/C switch to ON.
+7) Turn the temperature control dial to MAX COOL position.
+8) Turn the FRESH/RECIRC switch to RECIRC position.
+9) Turn the fan speed control dial or switch to HI (MAX) position.
+10) Read the gauge.
+Specification:
+Low pressure: 127 — 196 kPa (1.3 — 2.0 kgf/cm2, 18 — 28 psi)
+High pressure: 1,471 — 1,667 kPa (15 — 17 kgf/cm2, 213 — 242 psi)
+Ambient temperature: 30 — 35°C (86 — 95°F)
+
+B: INSPECTION
+Symptoms
+
+High-pressure side is unusually high.
+
+High-pressure side is unusually low.
+
+Low-pressure side is unusually high.
+
+Low-pressure side is unusually low.
+
+Probable cause
+• Defective condenser fan motor
+• Clogged condenser fin
+• Too much refrigerant
+• Air inside the system
+• Defective receiver dryer (condenser)
+
+Repair order
+• Replace the fan motor.
+• Clean the condenser fin.
+• Discharge refrigerant.
+• Replace the condenser.
+• After evacuating again, charge an
+appropriate amount of refrigerant.
+
+• Defective compressor
+• Not enough refrigerant
+• Clogged expansion valve
+• Expansion valve frozen temporarily by
+moisture.
+• Defective compressor
+• Defective expansion valve
+• Too much refrigerant
+• Not enough refrigerant
+• Clogged expansion valve
+• Expansion valve frozen temporarily by
+moisture.
+• Saturated receiver dryer (condenser)
+
+• Replace the compressor.
+• Check for leaks.
+• Replace the expansion valve.
+• Fully evacuate the expansion valve.
+
+AC-22
+
+• Replace the compressor.
+• Replace the expansion valve.
+• Discharge refrigerant.
+• Check for leaks.
+• Replace the expansion valve.
+• Replace the condenser.
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Refrigerant Recovery Procedure
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+4. Refrigerant Recovery Procedure
+
+4) Install the low/high pressure hoses to the service
+ports on the low/high pressure sides of the vehicle
+respectively.
+
+A: PROCEDURE
+CAUTION:
+• During operation, be sure to wear protective
+goggles and protective gloves.
+• Connect the refrigerant recovery system with
+the manifold gauge set to discharge the refrigerant from the A/C system and recycle the gas.
+• When recycling the discharged refrigerant,
+keep service cans on hand. Because the recovery rate with the recovery system is approx.
+90%, service cans are necessary to charge the
+refrigerant.
+• Follow the detailed operation procedure described in the operation manual attached to the
+refrigerant recovery system.
+1) Perform compressor oil return operation. <Ref.
+to AC-28, PROCEDURE, Compressor Oil.>
+2) Stop the engine.
+3) Make sure the valves on low/high pressure sides
+of manifold gauge set are fully closed.
+
+(1)
+
+(2)
+
+(3)
+
+AC-00147
+
+L
+
+(1) Low-pressure side service port
+(2) High-pressure side service port
+(3) Close
+
+H
+
+5) Connect the center hose to the refrigerant recovery system.
+6) Follow the operation manual to activate the refrigerant recovery system.
+
+(3)
+
+(1)
+
+(4)
+
+(2)
+
+(6)
+
+(5)
+
+(3)
+(1)
+
+L:
+H:
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+(2)
+
+AC-00146
+
+Low pressure gauge
+High pressure gauge
+Low pressure valve
+Vacuum pump valve
+High pressure valve
+For low pressure
+For vacuum pump
+For high pressure
+
+AC-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Refrigerant Charging Procedure
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+5. Refrigerant Charging Procedure
+
+2) Attach the low pressure side and high pressure
+side hoses to the vehicle service port.
+CAUTION:
+Confirm that the connections are secure.
+
+A: PROCEDURE
+CAUTION:
+• While working, be sure to wear protective
+goggles and protective gloves.
+• Air in the cycle can cause insufficient air conditioning, and water in the cycle can cause
+clogging in the cycle (icing) and rust. To remove this air and water content, use a vacuum
+pump to perform evacuation before filling with
+refrigerant. By making the inside of the cycle a
+vacuum, the water content will evaporate even
+at normal temperatures, and can be removed.
+1) Close all valves of the manifold gauge.
+
+L
+
+(1)
+
+(2)
+
+H
+(3)
+(3)
+
+(1)
+
+AC-00147
+(4)
+
+(2)
+
+(1) Low-pressure side service port
+(2) High-pressure side service port
+(3) Close
+
+(6)
+
+(5)
+
+3) Connect the center manifold hose of the manifold gauge to the vacuum pump.
+4) Operate the vacuum pump and open the low
+pressure and high pressure side valves. Next, open
+the center manifold hose valve, and begin evacuation.
+
+(3)
+(1)
+
+L:
+H:
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+(2)
+
+Low pressure gauge
+High pressure gauge
+Low pressure valve
+Vacuum pump valve
+High pressure valve
+For low pressure
+For vacuum pump
+For high pressure
+
+AC-00146
+
+CAUTION:
+Make sure to perform evacuation using a vacuum pump.
+
+(2)
+
+(1)
+AC-00148
+
+(1) Vacuum pump
+(2) Open
+
+AC-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Refrigerant Charging Procedure
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+5) Perform evacuation for 5 minutes or more, and
+when the low pressure gauge needle reaches
+–100.0 kPa (–750 mmHg, –29.5 inHg), close the
+center manifold hose valve, and stop the vacuum
+pump.
+6) Leave alone for 5 to 10 minutes after closing the
+low pressure side and high pressure side valves,
+and check whether there is any change in the low
+pressure gauge needle indication. If the needle position changes, this indicates a leak. Check the
+pipe and hose connections, and repair the location
+with the problem. In this case, repeat again from
+step 1).
+7) If there is no leakage, continue evacuation for
+additional 20 to 30 minutes.
+8) Close all valves and stop the vacuum pump.
+9) Follow the can tap operation manual, install to
+the refrigerant can.
+(1)
+
+13) Loosen the center manifold hose connection on
+the manifold gauge for a few seconds (if there is a
+purge valve on the manifold gauge, push this instead) to allow the air in the center manifold hose to
+be bled by the refrigerant pressure.
+
+AC-00216
+
+14) Open the high pressure side and low pressure
+side valves of the manifold gauge to fill with refrigerant.
+CAUTION:
+When filling with the engine running, do not
+open the high pressure side valve. Always fill
+from the low pressure side.
+
+(2)
+
+(1)
+
+AC-00214
+
+(2)
+
+(1) Tap valve
+(2) To the center manifold hose
+
+10) Disconnect the center manifold hose from the
+vacuum pump, and connect the hose to the tap
+valve.
+11) When a 13.6 kg (30 lb) refrigerant container is
+used, measure the amount of refrigerant with a refrigerant charging scale, and connect with the center manifold hose.
+(1)
+
+(2)
+
+AC-00215
+
+(1) Refrigerant container (HFC-134a)
+(2) Weight scale
+
+12) Open the valve on the HFC-134a source.
+
+AC-00217
+
+(1) Open (low pressure)
+(2) Open (high pressure)
+
+15) When the gauge needle reaches approximately 200 kPa (1,500 mmHg, 59.1 inHg), close all
+valves.
+16) Using a leak tester, check for refrigerant leaks
+in the system.
+17) After checking that there are no refrigerant
+leaks, fill with refrigerant up to the specified
+amount.
+18) If the HFC-134a supply container becomes
+empty, close all valves, and close the can tap valve
+to replace the empty container. After replacing with
+a new HFC-134a supply container, perform air
+purge, and resume the filling operation.
+19) If the refrigerant filling efficiency drops, close all
+valves.
+20) Check that both the low pressure and high
+pressure valves are closed. Start the engine with
+the A/C switch OFF.
+
+AC-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Refrigerant Charging Procedure
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+21) To prevent damage to the compressor, push
+the A/C switch ON-OFF quickly a few times.
+22) Set up the vehicle to the following status:
+CAUTION:
+When filling with the engine running, do not
+open the high pressure side valve.
+Always fill from the low pressure side valve.
+• A/C switch: ON
+• Engine running at 1,500 rpm
+• Fan speed control dial or switch: HI
+• Temperature control dial: MAX COOL
+• FRESH/RECIRC switch: RECIRC
+• Window: open
+23) Open the low pressure side valve and fill with
+refrigerant up to the specified amount.
+24) After filling with refrigerant, close all valves and
+disconnect the hose from the service port.
+25) Attach the cap to the service port.
+
+AC-26
+

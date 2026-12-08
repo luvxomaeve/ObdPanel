@@ -1,0 +1,874 @@
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+DTC
+
+Detailed
+code
+1AB8H
+1AC0H
+1AC1H
+1AD0H
+
+Item
+
+Content of diagnosis
+
+Normal Opening Valve
+2 Malfunction
+
+Primary cut valve malfunction in VDCCM&H/
+U
+
+<Ref. to VDC(diag)-51, DTC C0062 NORMAL
+OPENING VALVE 2 MALFUNCTION, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+C0063
+
+1BB8H
+1BC0H
+1BC1H
+1BD0H
+
+Normal Closing Valve 1
+Malfunction
+
+Secondary suction
+valve malfunction in
+VDCCM&H/U
+
+<Ref. to VDC(diag)-51, DTC C0063 NORMAL
+CLOSING VALVE 1 MALFUNCTION, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+C0064
+
+1CB8H
+1CC0H
+1CC1H
+1CD0H
+
+Normal Closing Valve 2
+Malfunction
+
+Primary suction valve
+malfunction in
+VDCCM&H/U
+
+<Ref. to VDC(diag)-52, DTC C0064 NORMAL
+CLOSING VALVE 2 MALFUNCTION, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+
+2130H
+
+Steering Angle Sensor
+Offset Is Too Big
+
+Excessive steering
+angle sensor output
+offset
+
+2134H
+
+Change Range of
+Steering Angle Sensor
+Is Too Big
+
+Excessive variation
+amount of steering
+angle sensor output
+
+<Ref. to VDC(diag)-81, DTC C0071 STEERING
+ANGLE SENSOR OFFSET IS TOO BIG, Diagnostic
+Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-83, DTC C0071 CHANGE
+RANGE OF STEERING ANGLE SENSOR IS TOO
+BIG, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+212EH
+2132H
+2136H
+2138H
+213CH
+2150H
+2151H
+2152H
+2153H
+2154H
+2155H
+2156H
+2157H
+2158H
+2159H
+215AH
+
+Steer Angle Sensor Op
+
+Steering angle sensor
+output
+
+<Ref. to VDC(diag)-85, DTC C0071 STEER ANGLE
+SENSOR OP, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+2104H
+
+Steering Angle Sensor
+Malfunction
+
+Steering angle sensor
+power supply malfunction
+
+<Ref. to VDC(diag)-87, DTC C0071 STEERING
+ANGLE SENSOR MALFUNCTION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+C0062
+
+C0071
+
+VDC(diag)-37
+
+Reference
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+DTC
+
+Detailed
+code
+1E1AH
+1E1EH
+1E22H
+1E26H
+1E28H
+1E2CH
+1E34H
+1E38H
+1E3AH
+1E3FH
+
+Content of diagnosis
+
+Reference
+
+Abnormal Yaw Rate
+Sensor Output
+
+Yaw rate sensor output
+
+<Ref. to VDC(diag)-89, DTC C0072 ABNORMAL
+YAW RATE SENSOR OUTPUT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+1EB6H
+
+Voltage Inputted to Yaw
+Rate Sensor Exceeds
+Specification
+
+Yaw rate sensor power
+supply/output
+
+1E30H
+
+Change Range of Yaw
+Rate Sensor Signal Is
+Too Big
+
+Excessive variation
+amount of yaw rate
+sensor output
+
+1EB7H
+1EBFH
+1EB5H
+1EBCH
+1EBDH
+1EBEH
+1EC0H
+1EC2H
+1EC3H
+1EC4H
+1EC6H
+1ECEH
+1ECFH
+1ED0H
+1ED3H
+1ED4H
+1ED5H
+
+Yaw Rate Sensor Communication
+
+Yaw rate sensor communication
+
+<Ref. to VDC(diag)-95, DTC C0072 YAW RATE
+SENSOR COMMUNICATION, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+1EB9H
+1ED6H
+
+Sensor Type Abnormal
+
+Different yaw rate sensor specification
+
+<Ref. to VDC(diag)-97, DTC C0072 SENSOR TYPE
+ABNORMAL, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+1D46H
+1D47H
+
+Lateral G Sensor Offset
+Is Too Big
+
+Excessive amount of
+lateral G sensor output
+offset
+
+1D44H
+1D45H
+
+Abnormal Lateral G
+Sensor Output
+
+1D49H
+
+Excessive Lateral G
+Sensor Signal
+
+Excessive lateral G
+sensor output
+
+<Ref. to VDC(diag)-98, DTC C0073 EXCESSIVE
+LATERAL G SENSOR SIGNAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+C0074
+
+1F4EH
+1F4FH
+1FB1H
+1FC0H
+
+Pressure Sensor
+
+Pressure sensor
+
+<Ref. to VDC(diag)-100, DTC C0074 PRESSURE
+SENSOR, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+C0075
+
+2510H
+2520H
+
+Reverse Signal
+
+Abnormal reverse signal
+
+C0076
+
+2610H
+2620H
+
+Clutch Signal
+
+Abnormal clutch signal
+
+C0072
+
+C0073
+
+Item
+
+<Ref. to VDC(diag)-91, DTC C0072 VOLTAGE INPUTTED TO YAW RATE SENSOR EXCEEDS SPECIFICATION, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+<Ref. to VDC(diag)-93, DTC C0072 CHANGE
+RANGE OF YAW RATE SENSOR SIGNAL IS TOO
+BIG, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+<Ref. to VDC(diag)-97, DTC C0073 LATERAL G
+SENSOR OFFSET IS TOO BIG, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-97, DTC C0073 ABNORMAL
+Lateral G sensor output LATERAL G SENSOR OUTPUT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-38
+
+<Ref. to VDC(diag)-101, DTC C0075 REVERSE
+SIGNAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to VDC(diag)-103, DTC C0076 CLUTCH SIGNAL, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+DTC
+
+Detailed
+code
+
+Item
+
+C0081
+
+2201H
+2202H
+
+System Failure
+
+Content of diagnosis
+System malfunction
+
+VDC(diag)-39
+
+Reference
+<Ref. to VDC(diag)-106, DTC C0081 SYSTEM FAILURE, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+12.Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+A: DTC C0021 FRONT RIGHT ABS SENSOR CIRCUIT OPEN OR SHORT
+NOTE:
+For the diagnostic procedure, refer to DTC C0027 “RL WHEEL SPEED SENSOR CIRCUIT OPEN/HIGH INPUT”. <Ref. to VDC(diag)-41, DTC C0027 REAR LEFT ABS SENSOR CIRCUIT OPEN OR SHORT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+B: DTC C0023 FRONT LEFT ABS SENSOR CIRCUIT OPEN OR SHORT
+NOTE:
+For the diagnostic procedure, refer to DTC C0027 “RL WHEEL SPEED SENSOR CIRCUIT OPEN/HIGH INPUT”. <Ref. to VDC(diag)-41, DTC C0027 REAR LEFT ABS SENSOR CIRCUIT OPEN OR SHORT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+C: DTC C0025 REAR RIGHT ABS SENSOR CIRCUIT OPEN OR SHORT
+NOTE:
+For the diagnostic procedure, refer to DTC C0027 “RL WHEEL SPEED SENSOR CIRCUIT OPEN/HIGH INPUT”. <Ref. to VDC(diag)-41, DTC C0027 REAR LEFT ABS SENSOR CIRCUIT OPEN OR SHORT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+D: DTC C0027 REAR LEFT ABS SENSOR CIRCUIT OPEN OR SHORT
+DTC DETECTING CONDITION:
+• Defective ABS wheel speed sensor (broken wire, input voltage too high)
+• Defective harness connector
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+WIRING DIAGRAM:
+
+TWISTED PAIR LINE
+
+19
+20
+
+B99
+3
+4
+
+TWISTED PAIR LINE
+
+B6
+
+R1
+
+R72
+2
+1
+
+2
+1
+
+R73
+
+2
+1
+
+2
+1
+
+B97
+
+TWISTED PAIR LINE
+
+TWISTED PAIR LINE
+
+R3
+
+B15
+
+25
+
+TWISTED PAIR LINE
+
+3
+4
+
+2
+27
+
+VDCCM & H/U
+
+TWISTED PAIR LINE
+
+5
+6
+
+26
+1
+
+B310
+
+E
+FRONT ABS
+WHEEL SPEED
+SENSOR LH
+B6
+
+R72
+
+B15
+
+R73
+
+REAR ABS
+WHEEL SPEED
+SENSOR LH
+
+FRONT ABS
+WHEEL SPEED
+SENSOR RH
+B97
+
+B310
+
+B99
+22
+
+2 1
+
+1
+
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+REAR ABS
+WHEEL SPEED
+SENSOR RH
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00629
+
+Step
+Check
+CHECK POOR CONTACT OF CONNECTOR. Is there poor contact?
+Check if there is poor contact between
+VDCCM&H/U and ABS wheel speed sensor.
+
+VDC(diag)-41
+
+Yes
+No
+Repair the connec- Go to step 2.
+tor.
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 3.
+VDCCM&H/U AND ABS WHEEL SPEED
+SENSOR.
+1) Disconnect the connector (B310) from the
+VDCCM&H/U.
+2) Disconnect the connector from ABS wheel
+speed sensor.
+3) Measure the resistance between
+VDCCM&H/U connector and ABS wheel speed
+sensor connector.
+Connector & terminal
+DTC C0021
+(B310) No. 6 — (B6) No. 1:
+(B310) No. 5 — (B6) No. 2:
+DTC C0023
+(B310) No. 1 — (B15) No. 1:
+(B310) No. 26 — (B15) No. 2:
+DTC C0025
+(B310) No. 4 — (R72) No. 1:
+(B310) No. 3 — (R72) No. 2:
+DTC C0027
+(B310) No. 27 — (R73) No. 1:
+(B310) No. 2 — (R73) No. 2:
+CHECK GROUND SHORT OF HARNESS.
+Is the resistance 1 MΩ or
+Go to step 4.
+Measure the resistance between VDCCM&H/U more?
+connector and chassis ground.
+Connector & terminal
+DTC C0021
+(B310) No. 6 — Chassis ground:
+DTC C0023
+(B310) No. 1 — Chassis ground:
+DTC C0025
+(B310) No. 4 — Chassis ground:
+DTC C0027
+(B310) No. 27 — Chassis ground:
+CHECK ABS WHEEL SPEED SENSOR POW- Is the voltage 5 — 16 V?
+Go to step 6.
+ER SUPPLY CIRCUIT.
+1) Connect the VDCCM&H/U connector.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between ABS wheel
+speed sensor connector and chassis ground.
+Connector & terminal
+DTC C0021
+(B6) No. 2 (+) — Chassis ground (–):
+DTC C0023
+(B15) No. 2 (+) — Chassis ground (–):
+DTC C0025
+(R72) No. 2 (+) — Chassis ground (–):
+DTC C0027
+(R73) No. 2 (+) — Chassis ground (–):
+CHECK VDCCM&H/U POWER SUPPLY CIR- Is the voltage 10 — 15 V?
+Go to step 6.
+CUIT.
+1) Turn the ignition switch to OFF.
+2) Disconnect the VDCCM&H/U connector.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between VDCCM&H/U
+connector terminals.
+Connector & terminal
+(B310) No. 28 (+) — (B310) No. 25 (–):
+
+VDC(diag)-42
+
+No
+Repair the harness
+connector between
+VDCCM&H/U and
+ABS wheel speed
+sensor.
+
+Repair the harness
+connector between
+VDCCM&H/U and
+ABS wheel speed
+sensor.
+
+Go to step 5.
+
+Check the generator, battery and
+VDCCM&H/U
+power supply circuit.
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+6
+
+7
+
+8
+
+Step
+Check
+CHECK ABS WHEEL SPEED SENSOR SIG- Is the pattern the same waveNAL.
+form as shown in the figure?
+1) Install the ABS wheel speed sensor.
+2) Prepare an oscilloscope.
+3) Check the ABS wheel speed sensor. <Ref.
+to VDC-24, ABS WHEEL SPEED SENSOR,
+INSPECTION, Front ABS Wheel Speed Sensor.>
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+CHECK OTHER DTC DETECTION.
+
+Is any other DTC displayed?
+
+Yes
+Go to step 7.
+
+No
+Replace the ABS
+wheel speed sensor. <Ref. to VDC23, Front ABS
+Wheel Speed Sensor.>
+
+Replace the
+Go to step 8.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+E: DTC C0022 FRONT RIGHT ABS SENSOR SIGNAL
+NOTE:
+For the diagnostic procedure, refer to DTC C0028 “RL WHEEL SPEED SENSOR SIGNAL”. <Ref. to VDC(diag)-44, DTC C0028 REAR LEFT ABS SENSOR SIGNAL, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+F: DTC C0024 FRONT LEFT ABS SENSOR SIGNAL
+NOTE:
+For the diagnostic procedure, refer to DTC C0028 “RL WHEEL SPEED SENSOR SIGNAL”. <Ref. to VDC(diag)-44, DTC C0028 REAR LEFT ABS SENSOR SIGNAL, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+G: DTC C0026 REAR RIGHT ABS SENSOR SIGNAL
+NOTE:
+For the diagnostic procedure, refer to DTC C0028 “RL WHEEL SPEED SENSOR SIGNAL”. <Ref. to VDC(diag)-44, DTC C0028 REAR LEFT ABS SENSOR SIGNAL, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+VDC(diag)-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+H: DTC C0028 REAR LEFT ABS SENSOR SIGNAL
+DTC DETECTING CONDITION:
+• Defective ABS wheel speed sensor signal (noise, irregular signal, etc.)
+• Defective harness connector
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+WIRING DIAGRAM:
+
+TWISTED PAIR LINE
+
+19
+20
+
+B99
+3
+4
+
+TWISTED PAIR LINE
+
+B6
+
+R1
+
+R72
+2
+1
+
+2
+1
+
+R73
+
+2
+1
+
+2
+1
+
+B97
+
+TWISTED PAIR LINE
+
+TWISTED PAIR LINE
+
+R3
+
+B15
+
+25
+
+TWISTED PAIR LINE
+
+3
+4
+
+2
+27
+
+VDCCM & H/U
+
+TWISTED PAIR LINE
+
+5
+6
+
+26
+1
+
+B310
+
+E
+FRONT ABS
+WHEEL SPEED
+SENSOR LH
+B6
+
+R72
+
+B15
+
+R73
+
+REAR ABS
+WHEEL SPEED
+SENSOR LH
+
+FRONT ABS
+WHEEL SPEED
+SENSOR RH
+B97
+
+B310
+
+B99
+22
+
+2 1
+
+1
+
+REAR ABS
+WHEEL SPEED
+SENSOR RH
+
+23
+
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+VDC00629
+
+Step
+CHECK OUTPUT OF ABS WHEEL SPEED
+SENSOR USING SUBARU SELECT MONITOR.
+1) Select {Current Data Display & Save} in
+Subaru Select Monitor.
+2) Read the defective ABS wheel speed sensor output.
+
+Check
+Yes
+Does the speed indicated on
+Go to step 2.
+the display change in response
+to the speedometer reading
+during acceleration/deceleration when the steering wheel is
+in the straight-ahead position?
+
+VDC(diag)-44
+
+No
+Go to step 7.
+

@@ -1,0 +1,642 @@
+12FO_US.book
+
+347 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+13
+
+14
+
+15
+
+16
+
+Step
+Check
+Yes
+CHECK MASS AIR FLOW AND INTAKE AIR Subtract ambient temperature Go to step 14.
+TEMPERATURE SENSOR.
+from «Intake Air Temp.». Is the
+1) Start the engine and warm up engine until obtained value –10 — 50°C
+coolant temperature is higher than 75°C
+(–18 — 90°F)?
+(167°F).
+2) Place the select lever in “P” range or “N”
+range.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Open the front hood.
+6) Measure the ambient temperature.
+7) Read the value of «Intake Air Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK REAR OXYGEN SENSOR DATA.
+Is the value of «Rear O2 Sen- Go to step 15.
+1) Warm up the engine until engine coolant
+sor» 0.490 V or more?
+temperature is higher than 75°C (167°F), and
+keep the engine speed at 3,000 rpm. (2 minutes
+maximum)
+2) Read the value of «Rear O2 Sensor» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK REAR OXYGEN SENSOR DATA.
+Is the value of «Rear O2 Sen- Go to step 17.
+1) Warm up the engine until engine coolant
+sor» 0.250 V or less?
+temperature is higher than 75°C (167°F), and
+rapidly reduce the engine speed from 3,000
+rpm.
+2) Read the value of «Rear O2 Sensor» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK REAR OXYGEN SENSOR CONNEC- Has water entered the connec- Completely
+TOR AND COUPLING CONNECTOR.
+tor?
+remove any water
+inside.
+
+EN(H4DOTC)(diag)-347
+
+No
+Check the mass air
+flow and intake air
+temperature sensor. <Ref. to
+FU(H4DOTC)-42,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+Go to step 16.
+
+Go to step 16.
+
+Go to step 18.
+
+12FO_US.book
+
+348 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+17
+
+18
+
+19
+
+20
+
+Step
+Check
+Yes
+No
+CHECK FRONT OXYGEN (A/F) SENSOR US- Is the value in «Rear O2 Sen- Replace the front Go to step 18.
+ING REAR OXYGEN SENSOR SIGNAL.
+sor» kept at 0.250 V or less for 5 oxygen (A/F) sen1) Warm up the engine until engine coolant
+minutes or more?
+sor. <Ref. to
+temperature is higher than 75°C (167°F), then
+FU(H4DOTC)-53,
+keep the engine idling for 5 minutes or more.
+Front Oxygen (A/F)
+2) Read the value of «Rear O2 Sensor» using
+Sensor.>
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 19.
+Repair the harness
+REAR OXYGEN SENSOR CONNECTOR.
+and connector.
+1) Turn the ignition switch to OFF.
+NOTE:
+2) Disconnect the connector from ECM and
+In this case, repair
+rear oxygen sensor.
+the following item:
+3) Measure the resistance of harness between
+• Open circuit in
+ECM and rear oxygen sensor connector.
+harness between
+Connector & terminal
+ECM and rear oxy(B136) No. 20 — (T6) No. 3:
+gen sensor con(B135) No. 30 — (T6) No. 4:
+nector
+• Poor contact of
+coupling connector
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 0.2 — 0.5 V?
+Replace the rear
+Go to step 20.
+REAR OXYGEN SENSOR CONNECTOR.
+oxygen sensor.
+1) Connect the connector to ECM.
+<Ref. to
+2) Turn the ignition switch to ON.
+FU(H4DOTC)-55,
+3) Measure the voltage between rear oxygen
+Rear Oxygen Sensensor connector and chassis ground.
+sor.>
+Connector & terminal
+(T6) No. 3 (+) — Chassis ground (–):
+CHECK OUTPUT SIGNAL OF ECM.
+Is the voltage 10 V or more?
+Go to step 25.
+Go to step 21.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between ECM and
+chassis ground on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 (+) — Chassis ground (–
+):
+#2 (B134) No. 11 (+) — Chassis ground (–
+):
+#3 (B134) No. 12 (+) — Chassis ground (–
+):
+#4 (B134) No. 13 (+) — Chassis ground (–
+):
+
+EN(H4DOTC)(diag)-348
+
+12FO_US.book
+
+349 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+21
+
+22
+
+23
+
+24
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 22.
+FUEL INJECTOR CONNECTOR.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from fuel injector
+on faulty cylinders.
+3) Measure the resistance between fuel injector connector and engine ground on faulty cylinders.
+Connector & terminal
+#1 (E5) No. 2 — Engine ground:
+#2 (E16) No. 2 — Engine ground:
+#3 (E6) No. 2 — Engine ground:
+#4 (E17) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 23.
+FUEL INJECTOR CONNECTOR.
+Measure the resistance of harness between
+ECM and fuel injector connector on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 — (E5) No. 2:
+#2 (B134) No. 11 — (E16) No. 2:
+#3 (B134) No. 12 — (E6) No. 2:
+#4 (B134) No. 13 — (E17) No. 2:
+CHECK FUEL INJECTOR.
+Measure the resistance between fuel injector
+terminals on faulty cylinder.
+Terminals
+No. 1 — No. 2:
+CHECK POWER SUPPLY LINE.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between fuel injector
+connector of faulty cylinders and engine
+ground.
+Connector & terminal
+#1 (E5) No. 1 (+) — Engine ground (–):
+#2 (E16) No. 1 (+) — Engine ground (–):
+#3 (E6) No. 1 (+) — Engine ground (–):
+#4 (E17) No. 1 (+) — Engine ground (–):
+
+Is the resistance 5 — 20 Ω?
+
+Go to step 24.
+
+Is the voltage 10 V or more?
+
+Repair the poor
+contact of all connectors in fuel
+injector circuit.
+
+EN(H4DOTC)(diag)-349
+
+No
+Repair the short
+circuit to ground in
+harness between
+ECM and fuel
+injector connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and fuel injector connector
+• Poor contact of
+coupling connector
+Replace the faulty
+fuel injector. <Ref.
+to FU(H4DOTC)45, Fuel Injector.>
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+the main relay and
+fuel injector connector on faulty
+cylinders
+• Poor contact of
+coupling connector
+• Poor contact of
+main relay connector
+
+12FO_US.book
+
+350 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+25
+
+26
+
+27
+
+28
+
+29
+
+30
+
+31
+
+Check
+Yes
+No
+Step
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+Repair the short
+Go to step 26.
+FUEL INJECTOR CONNECTOR.
+circuit to power in
+1) Turn the ignition switch to OFF.
+harness between
+2) Disconnect the connector from fuel injector
+ECM and fuel
+on faulty cylinders.
+injector connector.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ECM and
+chassis ground on faulty cylinders.
+Connector & terminal
+#1 (B134) No. 10 (+) — Chassis ground (–
+):
+#2 (B134) No. 11 (+) — Chassis ground (–
+):
+#3 (B134) No. 12 (+) — Chassis ground (–
+):
+#4 (B134) No. 13 (+) — Chassis ground (–
+):
+CHECK FUEL INJECTOR.
+Is the resistance 5 — 20 Ω?
+Go to step 27.
+Replace the faulty
+1) Turn the ignition switch to OFF.
+fuel injector. <Ref.
+2) Measure the resistance between fuel injecto FU(H4DOTC)tor terminals on faulty cylinder.
+45, Fuel Injector.>
+Terminals
+No. 1 — No. 2:
+CHECK INSTALLATION CONDITION OF
+Is the camshaft position sensor Tighten the cam- Go to step 28.
+CAMSHAFT POSITION SENSOR/CRANKor crankshaft position sensor
+shaft position senSHAFT POSITION SENSOR.
+loosely installed?
+sor or crankshaft
+position sensor.
+<Ref. to
+FU(H4DOTC)-37,
+Camshaft Position
+Sensor.> <Ref. to
+FU(H4DOTC)-35,
+Crankshaft Position Sensor.>
+Is the crank sprocket rusted or Replace the crank Go to step 29.
+CHECK CRANK SPROCKET.
+does it have broken teeth?
+sprocket. <Ref. to
+Remove the timing belt cover. <Ref. to
+ME(H4DOTC)-59,
+ME(H4DOTC)-49, REMOVAL, Timing Belt
+Crank Sprocket.>
+Cover.>
+CHECK INSTALLATION CONDITION OF
+Is the timing belt dislocated
+Repair the installa- Go to step 30.
+TIMING BELT.
+from its proper position?
+tion condition of
+Turn the crankshaft using ST, and align the
+timing belt. <Ref. to
+alignment mark on crank sprocket with alignME(H4DOTC)-50,
+ment mark on cylinder block.
+Timing Belt.>
+ST 499987500
+CRANKSHAFT
+SOCKET
+CHECK FUEL LEVEL.
+Is the fuel meter indication
+Go to step 31.
+Refill the fuel so
+higher than the “Lower” level?
+that the fuel meter
+indication is higher
+than the “Lower”
+level, and proceed
+to the next step. Go
+to step 31.
+CHECK STATUS OF MALFUNCTION INDIDoes the malfunction indicator Go to step 33.
+Go to step 32.
+CATOR LIGHT.
+light illuminate or blink?
+1) Clear the memory using the Subaru Select
+Monitor or general scan tool. <Ref. to
+EN(H4DOTC)(diag)-55, Clear Memory Mode.>
+2) Start the engine, and drive the vehicle 10
+minutes or more.
+
+EN(H4DOTC)(diag)-350
+
+12FO_US.book
+
+351 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+32
+
+Step
+CHECK CAUSE OF MISFIRE.
+
+Check
+Yes
+Was the cause of misfire identi- Finish diagnostics
+fied when the engine is runoperation, if the
+ning?
+engine has no
+abnormality.
+
+33
+
+CHECK AIR INTAKE SYSTEM.
+
+Is there any fault in air intake
+system?
+
+34
+
+CHECK MISFIRE SYMPTOM.
+1) Turn the ignition switch to ON.
+2) Check for DTC. <Ref. to
+EN(H4DOTC)(diag)-42, Read Diagnostic Trouble Code (DTC).>
+CHECK DTC.
+Is DTC P0301 and P0303 displayed on the Subaru Select
+Monitor or general scan tool?
+CHECK DTC.
+Is DTC P0302 and P0304 displayed on the Subaru Select
+Monitor or general scan tool?
+ONLY ONE CYLINDER.
+Is there any fault in the cylinder?
+
+35
+
+36
+
+37
+
+No
+Repair the poor
+contact of connector.
+NOTE:
+In this case, repair
+the following item:
+• Poor contact of
+ignition coil connector
+• Poor contact of
+fuel injector connector on faulty
+cylinders
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 34.
+
+Repair the air
+intake system.
+NOTE:
+Check the following items.
+• Are there air
+leaks or air suction
+caused by loose or
+dislocated
+nuts
+and bolts?
+• Are there cracks
+or any disconnection of hoses?
+Go to step 35.
+Does the Subaru Select Moni- Go to step 37.
+tor or general scan tool indicate
+only one DTC?
+
+EN(H4DOTC)(diag)-351
+
+Go to step 38.
+
+Go to step 36.
+
+Go to step 39.
+
+Go to step 40.
+
+Repair or replace Go to DTC P0171.
+faulty parts.
+<Ref. to
+EN(H4DOTC)(diag
+NOTE:
+Check the follow- )-143, DTC P0171
+SYSTEM TOO
+ing items.
+LEAN (BANK 1),
+• Spark plug
+Diagnostic Proce• Ignition coil
+dure with Diagnos• Fuel injector
+• Compression ra- tic Trouble Code
+(DTC).>
+tio
+
+12FO_US.book
+
+352 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+38
+
+Step
+GROUP OF #1 AND #3 CYLINDERS.
+
+Check
+Are there any faults in #1 and
+#3 cylinders?
+
+39
+
+GROUP OF #2 AND #4 CYLINDERS.
+
+Are there any faults in #2 and
+#4 cylinders?
+
+40
+
+CYLINDER AT RANDOM.
+
+Is the engine idle rough?
+
+EN(H4DOTC)(diag)-352
+
+Yes
+No
+Repair or replace Go to DTC P0171.
+faulty parts.
+<Ref. to
+EN(H4DOTC)(diag
+NOTE:
+Check the follow- )-143, DTC P0171
+SYSTEM TOO
+ing items.
+LEAN (BANK 1),
+• Spark plug
+Diagnostic Proce• Ignition coil
+dure with Diagnos• Fuel injector
+• Compression ra- tic Trouble Code
+(DTC).>
+tio
+• Skipping timing
+belt teeth
+Repair or replace Go to DTC P0171.
+faulty parts.
+<Ref. to
+EN(H4DOTC)(diag
+NOTE:
+Check the follow- )-143, DTC P0171
+SYSTEM TOO
+ing items.
+LEAN (BANK 1),
+• Spark plug
+Diagnostic Proce• Ignition coil
+dure with Diagnos• Fuel injector
+• Compression ra- tic Trouble Code
+(DTC).>
+tio
+• Skipping timing
+belt teeth
+Go to DTC P0171. Repair or replace
+<Ref. to
+faulty parts.
+EN(H4DOTC)(diag NOTE:
+)-143, DTC P0171 Check the followSYSTEM TOO
+ing items.
+LEAN (BANK 1), • Spark plug
+Diagnostic Proce- • Ignition coil
+dure with Diagnos- • Fuel injector
+tic Trouble Code
+• Compression ra(DTC).>
+tio
+

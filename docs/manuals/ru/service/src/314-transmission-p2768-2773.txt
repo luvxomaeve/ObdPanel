@@ -1,0 +1,569 @@
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reverse Idler Gear
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+18.Reverse Idler Gear
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install the reverse shifter lever, washer, reverse
+idler gear, washer and reverse idler gear shaft, and
+secure them with the straight pin.
+
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the back-up light switch & neutral position switch. <Ref. to 5MT-34, REMOVAL, Switches
+and Harness.>
+3) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+4) Remove the transmission case. <Ref. to 5MT51, REMOVAL, Transmission Case.>
+5) Remove the drive pinion shaft assembly. <Ref.
+to 5MT-60, REMOVAL, Drive Pinion Shaft Assembly.>
+6) Remove the main shaft assembly for singlerange. <Ref. to 5MT-55, REMOVAL, Main Shaft
+Assembly for Single-Range.>
+7) Remove the front differential assembly. <Ref. to
+5MT-70, REMOVAL, Front Differential Assembly.>
+8) Remove the shifter forks and rods. <Ref. to 5MT80, REMOVAL, Shifter Fork and Rod.>
+9) Pull out the straight pin, and remove the reverse
+idler gear shaft, washer, reverse idler gear and
+washer.
+(E)
+(B)
+(F)
+(A)
+
+(C)
+
+(D)
+
+MT-01565
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+Straight pin
+Reverse idler gear shaft
+Reverse idler gear
+Washer
+Washer
+Reverse shifter lever
+
+10) Remove the reverse shifter lever.
+
+NOTE:
+• Use a new straight pin.
+• Be sure to install the reverse idler gear shaft from
+rear side.
+(E)
+(B)
+(F)
+(A)
+
+(C)
+
+(D)
+
+MT-01565
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+Straight pin
+Reverse idler gear shaft
+Reverse idler gear
+Washer
+Washer
+Reverse shifter lever
+
+2) Check and adjust clearance between the reverse idler gear and the timing case wall surface.
+<Ref. to 5MT-78, INSTALLATION, Reverse Idler
+Gear.> <Ref. to 5MT-79, ADJUSTMENT, Reverse
+Idler Gear.>
+3) Install the shifter forks and rods. <Ref. to 5MT81, INSTALLATION, Shifter Fork and Rod.>
+4) Install the front differential assembly. <Ref. to
+5MT-70, INSTALLATION, Front Differential Assembly.>
+5) Install the main shaft assembly for single-range.
+<Ref. to 5MT-55, INSTALLATION, Main Shaft Assembly for Single-Range.>
+6) Install the drive pinion shaft assembly. <Ref. to
+5MT-60, INSTALLATION, Drive Pinion Shaft Assembly.>
+7) Install the transmission case. <Ref. to 5MT-51,
+INSTALLATION, Transmission Case.>
+8) Install the transfer case together with the extension case assembly. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+9) Install the back-up light switch and the neutral
+position switch. <Ref. to 5MT-34, INSTALLATION,
+Switches and Harness.>
+10) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+5MT-78
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reverse Idler Gear
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+C: INSPECTION
+
+D: ADJUSTMENT
+
+1) Move the reverse shifter rod toward the reverse
+side. Check the clearance between the reverse
+idler gear and the transmission case wall surface. If
+out of specification, select the appropriate reverse
+shifter lever and adjust.
+
+1) Select the appropriate reverse shifter lever from
+the table below, and adjust until the clearance between the reverse idler gear and transmission case
+wall is within specification.
+
+Clearance A:
+6.0 — 7.5 mm (0.236 — 0.295 in)
+
+Clearance A:
+6.0 — 7.5 mm (0.236 — 0.295 in)
+
+A
+A
+
+MT-00305
+MT-00305
+
+2) After installing a suitable reverse shifter lever,
+shift into neutral. Check the clearance between the
+reverse idler gear and the transmission case wall
+surface. If out of specification, select the appropriate washer and adjust.
+Clearance:
+0 — 0.5 mm (0 — 0.020 in)
+
+Part No.
+32820AA070
+32820AA080
+32820AA090
+
+Reverse shifter lever
+Mark
+Remarks
+7
+Far from case wall
+8
+Standard
+9
+Closer to case wall
+
+2) Select the appropriate washer from the table below, and adjust until the clearance between the reverse idler gear and transmission case wall is
+within specification.
+Clearance:
+0 — 0.5 mm (0 — 0.020 in)
+
+MT-00306
+
+3) Check the reverse idler gear and shaft for damage. Replace if it is damaged.
+MT-00306
+
+Washer
+Part No.
+803020151
+803020152
+803020153
+803020154
+803020155
+
+5MT-79
+
+Thickness mm (in)
+0.4 (0.016)
+1.1 (0.043)
+1.5 (0.059)
+1.9 (0.075)
+2.3 (0.091)
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Shifter Fork and Rod
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+19.Shifter Fork and Rod
+
+10) Drive out the straight pin by tapping with the
+ST, and remove the 3rd-4th fork rod and shifter
+fork.
+
+A: REMOVAL
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the back-up light switch and the neutral
+position switch. <Ref. to 5MT-34, REMOVAL,
+Switches and Harness.>
+3) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+4) Remove the transmission case. <Ref. to 5MT51, REMOVAL, Transmission Case.>
+5) Remove the drive pinion shaft assembly. <Ref.
+to 5MT-60, REMOVAL, Drive Pinion Shaft Assembly.>
+6) Remove the main shaft assembly. <Ref. to 5MT55, REMOVAL, Main Shaft Assembly for SingleRange.>
+7) Remove the front differential assembly. <Ref. to
+5MT-70, REMOVAL, Front Differential Assembly.>
+8) Drive out the straight pin by tapping with the ST,
+and remove the 5th shifter fork.
+ST 398791700
+STRAIGHT PIN REMOVER 2
+
+(B)
+
+(A)
+
+MT-00309
+
+(A) Straight pin
+(B) 5th shifter fork
+
+NOTE:
+• When removing the rod, keep other rods in neutral.
+• When driving out the straight pin, remove it toward the inside of case so that it does not hit
+against the case.
+ST 398791700
+STRAIGHT PIN REMOVER 2
+(C)
+
+(A)
+
+(B)
+
+MT-00994
+
+(A) Straight pin
+(B) 3rd-4th fork rod
+(C) Shifter fork
+
+11) Drive out the straight pin by tapping with the
+ST, and remove the 1st-2nd fork rod and shifter
+fork.
+ST 398791700
+STRAIGHT PIN REMOVER 2
+12) Remove the snap ring (outer), and pull out the
+reverse fork rod from the reverse fork rod arm.
+Then take out the ball, spring and interlock plunger
+from the reverse fork rod arm.
+And then remove the rod.
+NOTE:
+When pulling out the reverse fork rod arm, be careful not to let the ball pop out of arm.
+13) Remove the reverse shifter lever.
+
+9) Remove the plugs, springs and check balls.
+
+5MT-80
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Shifter Fork and Rod
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+B: INSTALLATION
+1) Install the spring and ball to the reverse fork rod
+arm, and press in the ST.
+ST 399411700
+ACCENT BALL INSTALLER
+2) Install the reverse fork rod through the hole on
+the rear of the transmission case. Press out the ST
+using the reverse fork rod, and fix with outer snap
+ring.
+3) Install the interlock plunger to reverse fork rod
+arm.
+
+10) Install the 5th shifter fork onto the rear of reverse fork rod. Align the holes in the two parts and
+drive straight pin into the specified place.
+NOTE:
+Use a new straight pin.
+ST 398791700
+STRAIGHT PIN REMOVER 2
+(B)
+
+NOTE:
+Apply grease to the plunger to prevent it from falling.
+4) Position the ball, spring and gasket in the reverse fork rod hole on the left side of transmission
+case, and tighten the checking ball plug.
+
+(A)
+
+NOTE:
+Use a new gasket.
+Tightening torque:
+20 N·m (2.0 kgf-m, 14.8 ft-lb)
+5) Install the 1st-2nd fork rod to the 1st-2nd shifter
+fork through the hole on the rear of the transmission case.
+NOTE:
+• Set other rods to neutral.
+• Check that the positions of interlock plunger is
+correct.
+6) Align the holes in the rod and the fork, and drive
+in the straight pin using the ST.
+
+(C)
+
+MT-00311
+
+(A) 5th shifter fork
+(B) Reverse fork rod
+(C) Straight pin
+
+11) Position the balls, checking ball springs and
+gaskets to the 3rd-4th fork rod and 1st-2nd fork rod
+holes, and install plugs.
+NOTE:
+Use a new gasket.
+Tightening torque:
+20 N·m (2.0 kgf-m, 14.8 ft-lb)
+
+NOTE:
+Use a new straight pin.
+ST 398791700
+STRAIGHT PIN REMOVER 2
+7) Install the interlock plunger (thin) onto the 3rd4th fork rod.
+NOTE:
+Apply grease to the plunger to prevent it from falling.
+8) Install the 3rd-4th fork rod to the 3rd-4th shifter
+fork and reverse fork rod arm through the hole on
+the rear of the transmission case.
+9) Align the holes in the rod and the fork, and drive
+the straight pin into these holes.
+NOTE:
+• Use a new straight pin.
+• Set other fork rods to neutral.
+• Check that the positions of interlock plunger is
+correct.
+ST 398791700
+STRAIGHT PIN REMOVER 2
+
+MT-00366
+
+12) Install the front differential assembly. <Ref. to
+5MT-70, INSTALLATION, Front Differential Assembly.>
+13) Install the main shaft assembly for singlerange. <Ref. to 5MT-55, INSTALLATION, Main
+Shaft Assembly for Single-Range.>
+14) Install the drive pinion shaft assembly. <Ref. to
+5MT-60, INSTALLATION, Drive Pinion Shaft Assembly.>
+15) Install the transmission case. <Ref. to 5MT-51,
+INSTALLATION, Transmission Case.>
+16) Install the transfer case together with the extension case assembly. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+
+5MT-81
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Shifter Fork and Rod
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+17) Install the back-up light switch and the neutral
+position switch. <Ref. to 5MT-34, INSTALLATION,
+Switches and Harness.>
+18) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+4) Inspect the clearance between the 3rd, 4th drive
+gear and the coupling sleeve. If any clearance is
+not within specifications, replace the shifter fork as
+required.
+Clearance (a) and (b):
+9.3 mm (0.366 in)
+
+C: INSPECTION
+(a)
+
+1) Check the fork and rod for damage. Replace if it
+is damaged.
+2) Gearshift mechanism
+Repair or replace the gearshift mechanism if excessively worn, bent or defective in any way.
+3) Inspect the clearance between 1st, 2nd driven
+gear and reverse driven gear. If any clearance is
+not within specifications, replace the shifter fork as
+required.
+Clearance (a) and (b):
+9.5 mm (0.374 in)
+(A)
+
+(B)
+
+32810AA071
+32810AA101
+MT-01635
+
+(A) 1st driven gear
+(B) Reverse driven gear
+(C) 2nd driven gear
+
+32804AA070
+32804AA080
+
+(C)
+
+(C)
+
+32810AA061
+
+32804AA060
+
+(b)
+
+MT-00940
+
+Part No.
+
+Part No.
+
+(B)
+
+(A) 3rd drive gear
+(B) Coupling sleeve
+(C) 4th drive gear
+
+(b)
+
+(a)
+
+(A)
+
+1st-2nd shifter fork
+Mark
+Remarks
+Approaches 1st gear
+1
+by 0.2 mm (0.008 in).
+No mark
+Standard
+Approaches 2nd gear
+3
+by 0.2 mm (0.008 in).
+
+5MT-82
+
+3rd-4th shifter fork
+Mark
+Remarks
+Approaches 4th gear
+1
+by 0.2 mm (0.008 in).
+No mark
+Standard
+Approaches 3rd gear
+3
+by 0.2 mm (0.008 in).
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Shifter Fork and Rod
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+5) Inspect the clearance between 5th drive gear
+and coupling sleeve. If any clearance is not within
+specifications, replace the shifter fork as required.
+Clearance (a):
+9.3 mm (0.366 in)
+(A)
+
+(B)
+
+(a)
+
+MT-01512
+
+(A) 5th drive gear
+(B) Coupling sleeve
+
+Part No.
+32812AA201
+32812AA211
+32812AA221
+
+5th shifter fork
+Mark
+Remarks
+Approaches 5th gear by
+7
+0.2 mm (0.008 in).
+No mark
+Standard
+Moves away from 5th gear
+9
+by 0.2 mm (0.008 in).
+
+6) Inspect the rod end clearances (A) and (B). If
+any clearance is not within specifications, replace
+the rod or fork as required.
+Clearance (A):
+3rd-4th — 5th
+0.5 — 1.3 mm (0.020 — 0.051 in)
+Clearance (B):
+1st-2nd — 3rd-4th
+0.4 — 1.4 mm (0.016 — 0.055 in)
+(A)
+
+(B)
+
+MT-00316
+
+5MT-83
+

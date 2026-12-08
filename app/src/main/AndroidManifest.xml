@@ -45,5 +45,24 @@
                 android:minHeight="240dp"
                 android:gravity="center" />
         </activity>
+
+        <!-- Второй значок в меню Android: мануалы открываются отдельно от приборов, чтобы в
+             гараже не поднимать всю приборную панель ради одной страницы. -->
+        <activity
+            android:name=".ManualsActivity"
+            android:label="@string/manuals_name"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|uiMode"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:resizeableActivity="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".PdfViewActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|uiMode"
+            android:exported="false" />
     </application>
 </manifest>

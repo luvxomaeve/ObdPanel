@@ -1,0 +1,792 @@
+12FO_US.book
+
+108 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+34.AT Main Case
+
+12) Take out the high clutch hub and thrust needle
+bearing.
+
+A: REMOVAL
+
+(A)
+
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Pull out the torque converter clutch assembly.
+<Ref. to 4AT-72, REMOVAL, Torque Converter
+Clutch Assembly.>
+3) Remove the input shaft.
+
+(B)
+
+AT-00233
+
+(A) High clutch hub
+(B) Thrust needle bearing
+
+13) Take out the front sun gear and thrust needle
+bearing.
+(A)
+AT-00114
+
+4) Lift up the lever on the rear side of transmission
+harness connector, and then disconnect it from the
+stay.
+5) Disconnect the inhibitor switch connector from
+the stay.
+6) Disconnect the air breather hose. <Ref. to 4AT70, REMOVAL, Air Breather Hose.>
+7) Remove the oil charge pipe. <Ref. to 4AT-71,
+REMOVAL, Oil Charge Pipe.>
+8) Remove the ATF cooler inlet pipe and outlet
+pipe. <Ref. to 4AT-67, REMOVAL, ATF Cooler
+Pipe and Hose.>
+9) Separate the converter case from the transmission case. <Ref. to 4AT-87, REMOVAL, Converter
+Case.>
+10) Remove the oil pump housing. <Ref. to 4AT90, REMOVAL, Oil Pump Housing.>
+11) Take out the high clutch, thrust needle bearing
+and reverse clutch assembly.
+
+(B)
+
+AT-00251
+
+(A) Front sun gear
+(B) Thrust needle bearing
+
+14) Remove the snap ring and thrust needle bearing.
+(A)
+(B)
+
+(A)
+(B)
+AT-00253
+
+(A) Snap ring
+(B) Thrust needle bearing
+
+AT-00232
+
+(A) High clutch and reverse clutch ASSY
+(B) Thrust needle bearing
+
+4AT-108
+
+12FO_US.book
+
+109 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+15) Take out the retaining plate, drive plate and
+driven plate of the 2-4 brake.
+
+19) Take out the 2-4 brake spring retainer.
+
+AT-00286
+AT-00254
+
+16) Take out the thrust needle bearing, planetary
+gear assembly and low clutch assembly.
+
+20) Remove the 2-4 brake piston and 2-4 brake
+piston retainer while taking care not to damage
+them.
+(A)
+
+(B)
+
+AT-00255
+
+AT-00287
+
+17) Remove the 2-4 brake seal.
+
+(A) 2-4 brake piston
+(B) 2-4 brake piston retainer
+
+21) Pull out the leaf spring of the low & reverse
+brake while being careful not to bend it.
+(A)
+
+AT-04848
+
+18) Remove the snap ring.
+(A)
+(B)
+
+AT-00293
+
+(A) Leaf spring
+
+AT-00285
+
+(A) Snap ring
+(B) 2-4 brake piston
+
+4AT-109
+
+12FO_US.book
+
+110 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+22) Remove the snap ring.
+
+26) Take out the return spring.
+(A)
+
+AT-00294
+
+AT-00301
+
+27) Apply compressed air.
+
+(A) Snap ring
+
+23) Take out the retaining plate, drive plate, driven
+plate and dish plate of the low & reverse brake.
+
+AT-04782
+
+28) Take out the low & reverse brake piston.
+AT-00295
+
+24) Turn the transmission case upside down, and
+then take out the socket bolts while holding the
+one-way clutch inner race by hand.
+
+AT-00300
+
+AT-00296
+
+25) Remove the spring retainer.
+
+AT-00302
+
+4AT-110
+
+12FO_US.book
+
+111 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+B: INSTALLATION
+1) Apply ATF to the lip, and install the low & reverse
+brake piston.
+NOTE:
+Take care not to damage the lip seal.
+
+6) Place the front side of transmission body up.
+7) Install the thrust needle bearing.
+8) Place the dish plate, driven plate, drive plate and
+retaining plate neatly in this order on surface table.
+9) Set the dial gauge to the retaining plate, and
+read its scale.
+NOTE:
+The value, which is read in the dial gauge at this
+time, is zero point.
+10) Scale and record the weight “Z” of the flat board
+that will be placed on the retaining plate.
+NOTE:
+• Use a stiff board which does not bend against
+load as a flat board to be put on retaining plate.
+• Use a flat board weighing less than 8.5 kgf (18.7
+lb).
+11) Put the flat board on retaining plate.
+
+AT-00300
+
+2) Install the return spring.
+
+AT-00301
+
+AT-01720
+
+3) Install the spring retainer.
+
+12) Using the following formula, read the push/pull
+gauge, and calculate “N”.
+N = 83 N (8.5 kgf, 18.7 lb) – Z
+N: Value indicated on push/pull gauge
+83 N (8.5 kgf, 18.7 lb) : Load applied to clutch plate
+Z: Flat board weight
+
+AT-00302
+
+4) Install the one-way clutch inner race.
+5) Tighten the socket head bolts evenly from the
+rear side of transmission case.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+AT-00296
+
+4AT-111
+
+12FO_US.book
+
+112 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+13) Press the center of retaining plate with a force
+of N using a push/pull gauge, and measure and
+record the drive plate compression amount “A”.
+Measure at three or more locations spaced by
+equal distances and take the average value.
+
+15) Apply compressed air intermittently to check for
+operation.
+
+NOTE:
+If measuring in three locations, measure every
+120°. If measuring in four locations, measure every
+90°.
+
+AT-04782
+
+16) Place same thickness shims on both sides to
+prevent plate from tilting, then measure and record
+the clearance “B”.
+NOTE:
+Do not push in the shim down with force to a point
+where the waves on the drive plate will be crushed.
+B
+
+(D)
+
+A
+
+(B)
+(C)
+(A)
+AT-02216
+AT-01721
+
+(A)
+(B)
+(C)
+(D)
+
+Dish plate
+Drive plate
+Driven plate
+Retaining plate
+
+14) Installation of the low & reverse brake:
+Install the dish plate, driven plate, drive plate and
+retaining plate, and then secure them with a snap
+ring.
+NOTE:
+Pay attention to the orientation of the dish plate.
+(A)
+
+AT-00294
+
+(A) Snap ring
+
+4AT-112
+
+12FO_US.book
+
+113 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+17) Piston stroke calculation
+Calculate from the recorded dimensions A and B,
+and if the service limit is exceeded, replace the
+drive plate with a new part, and select a retaining
+plate to make an adjustment so that it is within standard.
+T=A+B
+T: Piston stroke
+A: Amount of drive plate compression
+B: Clearance between retaining plate and snap ring
+
+19) Install the 2-4 brake piston and 2-4 brake retainer by aligning the hole of the 2-4 brake retainer
+with the hole on the transmission case.
+(A)
+
+(B)
+
+Non-turbo model
+Initial standard:
+2.15 — 2.65 mm (0.085 — 0.104 in)
+Limit thickness:
+2.95 mm (0.116 in)
+
+AT-00287
+
+(A) 2-4 brake piston
+(B) 2-4 brake piston retainer
+
+Turbo model
+Initial standard:
+2.70 — 3.20 mm (0.106 — 0.126 in)
+Limit thickness:
+3.90 mm (0.154 in)
+
+20) Install the 2-4 brake piston spring retainer to
+the transmission case.
+
+Retaining plate
+Part No.
+Thickness mm (in)
+31667AA420
+3.8 (0.150)
+31667AA320
+4.1 (0.161)
+31667AA330
+4.4 (0.173)
+31667AA340
+4.7 (0.185)
+31667AA350
+5.0 (0.197)
+31667AA360
+5.3 (0.209)
+31667AA370
+5.6 (0.220)
+31667AA380
+5.9 (0.232)
+
+AT-00286
+
+18) Install the leaf spring of the low & reverse
+brake.
+
+21) Position the snap ring in the transmission. Using ST, press the snap ring into the specified location.
+ST 498677100
+COMPRESSOR
+ST
+
+(A)
+
+AT-00289
+AT-00293
+
+(A) Leaf spring
+
+4AT-113
+
+12FO_US.book
+
+114 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+22) Install the planetary gear and low clutch assembly to the transmission case.
+NOTE:
+Install carefully while rotating the low clutch and
+planetary gear assembly slowly, being careful not
+to damage the seal ring.
+
+(6) Press the center of retaining plate with a
+force of N using a push/pull gauge, and measure and record the compression amount “A”.
+Measure at three or more locations spaced by
+equal distances and take the average value.
+NOTE:
+If measuring in three locations, measure every
+120°. If measuring in four locations, measure every
+90°.
+
+AT-00255
+
+23) Measure the amount of drive plate compression and record that value. (non-turbo model)
+(1) Place the dish plate, driven plate, drive plate
+and retaining plate neatly in this order on surface table.
+(2) Set the dial gauge to the clutch, and read its
+scale.
+A
+
+NOTE:
+The value, which is read in the dial gauge at this
+time, is zero point.
+(3) Scale and record the weight “Z” of the flat
+board that will be placed on the retaining plate.
+
+(C)
+(B)
+(A)
+
+NOTE:
+• Use a stiff board which does not bend against
+load as a flat board to be put on retaining plate.
+• Use a flat board weighing less than 10.2 kg (22.5
+lb).
+(4) Put the flat board on retaining plate.
+
+AT-01723
+
+(A) Driven plate
+(B) Drive plate
+(C) Retaining plate
+
+24) Install pressure rear plate, drive plate of 2-4
+brake, driven plate, retaining plate, and snap ring.
+
+AT-01720
+
+(5) Using the following formula, read the push/
+pull gauge, and calculate “N”.
+N = 100 N (10.2 kgf, 22.5 lb) – Z
+N: Value indicated on push/pull gauge
+100 N (10.2 kgf, 22.5 lb) : Load applied to clutch
+plate
+Z: Flat board weight
+
+4AT-114
+
+AT-00254
+
+12FO_US.book
+
+115 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+25) Install a new 2-4 brake seal to the transmission
+case.
+
+AT-04848
+
+26) After all 2-4 brake component parts have been
+installed, blow in air intermittently and confirm the
+operation of the brake.
+
+(2) Piston stroke calculation
+Calculate with A and B dimensions recorded
+before. If the calculated value exceeds the service limits, replace the drive plate and select
+and adjust the retaining plate to be within standard values.
+T=A+B
+T: Piston stroke
+A: Amount of drive plate compression
+B: Clearance between retaining plate and snap
+ring
+Initial standard:
+1.7 — 2.1 mm (0.067 — 0.083 in)
+Limit thickness:
+2.3 mm (0.091 in)
+Part No.
+31567AA991
+31567AB001
+31567AB011
+31567AB021
+31567AB031
+31567AB041
+
+AT-00290
+
+27) Check the piston stroke. (non-turbo model)
+(1) Measure clearance “B” between the retaining plate and snap ring.
+At this time, do not press down the retaining
+plate.
+B
+
+Retaining plate
+Thickness mm (in)
+5.6 (0.220)
+5.8 (0.228)
+6.0 (0.236)
+6.2 (0.244)
+6.4 (0.252)
+6.6 (0.260)
+
+28) Check the clearance between the retaining
+plate and snap ring. (turbo model)
+NOTE:
+If the clearance exceeds the service limits, replace
+the driven plate and select and adjust the retaining
+plate to make the clearance fall within initial standard values.
+Initial standard:
+0.8 — 1.2 mm (0.031 — 0.047 in)
+Limit thickness:
+1.5 mm (0.059 in)
+
+AT-01724
+
+AT-00292
+
+4AT-115
+
+12FO_US.book
+
+116 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+32) Install the thrust needle bearing in the correct
+direction.
+
+Retaining plate
+Part No.
+Thickness mm (in)
+31567AA991
+5.6 (0.220)
+31567AB001
+5.8 (0.228)
+31567AB011
+6.0 (0.236)
+31567AB021
+6.2 (0.244)
+31567AB031
+6.4 (0.252)
+31567AB041
+6.6 (0.260)
+
+(C)
+(E)
+(D)
+
+(B)
+
+29) Install the thrust needle bearing in the correct
+direction.
+
+(A)
+AT-02219
+
+(C)
+
+(A)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+(E)
+(D)
+
+High clutch hub
+Thrust needle bearing
+Upside
+Downside
+Outside
+
+(B)
+
+33) Install the high clutch assembly and reverse
+clutch assembly.
+AT-02217
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+(A)
+
+Snap ring
+Thrust needle bearing
+Upside
+Downside
+Outside
+
+30) Install the front sun gear and the thrust needle
+bearing.
+(A)
+
+AT-00235
+
+(C)
+
+(A) High clutch ASSY and reverse clutch ASSY
+
+(E)
+(D)
+
+34) Adjust the total end play. <Ref. to 4AT-94, ADJUSTMENT, Oil Pump Housing.>
+35) Install the thrust needle bearing in the correct
+direction.
+
+(B)
+
+(A)
+AT-02218
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+(C)
+(B)
+
+(E)
+(D)
+
+Front sun gear
+Thrust needle bearing
+Upside
+Downside
+Outside
+AT-02220
+
+31) Apply vaseline, and attach the thrust needle
+bearing to the high clutch hub, then engage the
+splines of the front planetary carrier correctly to install the high clutch hub.
+
+4AT-116
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+High clutch ASSY and reverse clutch ASSY
+Thrust needle bearing
+Upside
+Downside
+Outside
+
+12FO_US.book
+
+117 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+36) Install a new gasket along with the oil pump
+housing assembly. <Ref. to 4AT-90, INSTALLATION, Oil Pump Housing.>
+37) Install the converter case to the transmission
+case assembly. <Ref. to 4AT-87, INSTALLATION,
+Converter Case.>
+38) Insert the inhibitor switch connector and transmission harness connector onto the stay.
+(B)
+
+C: DISASSEMBLY
+1. HIGH CLUTCH AND REVERSE CLUTCH
+1) Remove the snap ring, and then take out the retaining plate, drive plate and driven plate.
+(A)
+
+(A)
+
+AT-00236
+
+(A) Snap ring
+AT-01351
+
+2) Remove the snap ring, and then take out the retaining plate, drive plate and driven plate.
+
+(A) Transmission harness connectors
+(B) Inhibitor switch connector
+
+(A)
+
+39) Install the air breather hose. <Ref. to 4AT-70,
+INSTALLATION, Air Breather Hose.>
+40) Install the ATF cooler pipe. <Ref. to 4AT-68, INSTALLATION, ATF Cooler Pipe and Hose.>
+41) Install the oil charge pipe together with an Oring. <Ref. to 4AT-71, INSTALLATION, Oil Charge
+Pipe.>
+42) Apply ATF to the O-ring, insert the input shaft
+while rotating the shaft slowly by hand, and check
+the amount of protrusion.
+NOTE:
+Use new O-rings.
+
+AT-00237
+
+(A) Snap ring
+
+3) Using the ST1 and ST2, remove the snap ring.
+ST1 398673600 COMPRESSOR
+ST2 498627100 SEAT
+
+Normal protrusion A:
+50 — 55 mm (1.97 — 2.17 in)
+
+ST1
+(A)
+A
+ST2
+
+AT-00238
+AT-02384
+
+43) Install the torque converter clutch assembly.
+<Ref. to 4AT-72, INSTALLATION, Torque Converter Clutch Assembly.>
+44) Install the transmission assembly to the vehicle. <Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+4AT-117
+
+(A) Snap ring
+

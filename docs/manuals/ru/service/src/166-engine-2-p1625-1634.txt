@@ -1,0 +1,736 @@
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+13.Crank Pulley
+
+(2) Draw reference lines (A) and (B) using a
+marker to set the socket to the crank pulley bolt
+as shown in the figure.
+
+A: REMOVAL
+NOTE:
+When replacing a single part, perform the work with
+the engine assembly installed to body.
+1) Remove the V-belts. <Ref. to ME(H4DOTC)-39,
+REMOVAL, V-belt.>
+2) Use the ST to lock the crank pulley, and remove
+the crank pulley bolt.
+ST 499977400
+CRANK PULLEY WRENCH
+
+NOTE:
+Set the socket onto the crank pulley bolt so that reference lines (A) and (B) is visible.
+ST 499977400
+CRANK PULLEY WRENCH
+
+(A) (B)
+(a)
+
+(A) (B)
+(b)
+
+ST
+
+ME-04141
+
+3) Remove the crank pulley.
+
+B: INSTALLATION
+ST
+
+1. METHOD WITHOUT ANGLE GAUGE
+1) Clean the crankshaft thread using compressed
+air.
+2) Install the crank pulley.
+3) Apply engine oil to the crank pulley bolt seat and
+thread.
+4) Tighten the crank pulley bolts.
+(1) Use the ST to lock the crank pulley, and
+temporarily tighten the crank pulley bolt.
+ST 499977400
+CRANK PULLEY WRENCH
+Tightening torque:
+47 N·m (4.8 kgf-m, 34.7 ft-lb)
+
+(A)
+
+(B)
+ME-04955
+
+(a) When using 6-point socket
+(b) When using 12-point socket
+
+(3) Draw end line (C) on ST using a marker at
+the same position as reference line (B) drawn
+on the socket in step (2).
+ST 499977400
+CRANK PULLEY WRENCH
+
+(C)
+
+ST
+
+ST
+(B)
+
+ME-04144
+ME-04142
+
+ME(H4DOTC)-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+(4) Use the ST to lock the crank pulley, and
+tighten the crank pulley bolt to the angle where
+reference line (A) and end line (C) are aligned.
+
+(3) Set the ST2, use the ST1 to lock the crank
+pulley, and tighten the crank pulley bolt to the
+specified angle.
+
+NOTE:
+It should be approx. 60° when reference line (A)
+and end line (C) are aligned.
+ST 499977400
+CRANK PULLEY WRENCH
+
+NOTE:
+Attach the magnet used for securing the ST2 (ANGLE GAUGE) to ST1.
+ST1 499977400 CRANK PULLEY WRENCH
+ST2 18854AA000 ANGLE GAUGE
+
+Tightening angle:
+60°±5°
+
+Tightening angle:
+60°±5°
+
+(C)
+
+ST1
+ST
+
+(A)
+
+ST2
+
+ME-04145
+
+5) Install the V-belts. <Ref. to ME(H4DOTC)-39,
+INSTALLATION, V-belt.>
+
+2. METHOD WITH ANGLE GAUGE
+1) Clean the crankshaft thread using compressed
+air.
+2) Install the crank pulley.
+3) Apply engine oil to the crank pulley bolt seat and
+thread.
+4) Tighten the crank pulley bolts.
+(1) Remove the radiator main fan motor assembly and radiator sub fan motor assembly. <Ref.
+to CO(H4DOTC)-25, REMOVAL, Radiator
+Main Fan and Fan Motor.> <Ref. to
+CO(H4DOTC)-27, REMOVAL, Radiator Sub
+Fan and Fan Motor.>
+(2) Use the ST1 to lock the crank pulley, and
+temporarily tighten the crank pulley bolt.
+ST1 499977400 CRANK PULLEY WRENCH
+
+ME-04147
+
+(4) Install the radiator main fan motor assembly
+and radiator sub fan motor assembly. <Ref. to
+CO(H4DOTC)-26, INSTALLATION, Radiator
+Main Fan and Fan Motor.> <Ref. to
+CO(H4DOTC)-27, INSTALLATION, Radiator
+Sub Fan and Fan Motor.>
+5) Install the V-belts. <Ref. to ME(H4DOTC)-39,
+INSTALLATION, V-belt.>
+
+C: INSPECTION
+1) Check that the crank pulley has no deformation,
+cracks or other damages.
+
+Tightening torque:
+47 N·m (4.8 kgf-m, 34.7 ft-lb)
+
+ST1
+
+ME-04146
+
+ME(H4DOTC)-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt Cover
+MECHANICAL
+
+14.Timing Belt Cover
+A: REMOVAL
+NOTE:
+When replacing a single part, perform the work with
+the engine assembly installed to body.
+1) Remove the secondary air pump. <Ref. to
+EC(H4DOTC)-29, REMOVAL, Secondary Air
+Pump.>
+2) Remove the crank pulley. <Ref. to
+ME(H4DOTC)-47, REMOVAL, Crank Pulley.>
+3) Remove the timing belt cover RH (A).
+4) Remove the timing belt cover LH (B).
+5) Remove the front timing belt cover (C).
+
+(C)
+(B)
+(A)
+
+ME-04754
+
+B: INSTALLATION
+1) Install the front timing belt cover (C).
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+2) Install the timing belt cover LH (B).
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+3) Install the timing belt cover RH (A).
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+(C)
+(B)
+(A)
+
+ME-04754
+
+4) Install the crank pulley. <Ref. to ME(H4DOTC)47, INSTALLATION, Crank Pulley.>
+5) Install the secondary air pump. <Ref. to
+EC(H4DOTC)-29, INSTALLATION, Secondary Air
+Pump.>
+
+C: INSPECTION
+Check the timing belt cover for damage.
+
+ME(H4DOTC)-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+MECHANICAL
+
+15.Timing Belt
+
+(2) Using white paint, put an alignment mark or
+an arrow mark on timing belts in relation to the
+crank sprocket and cam sprockets.
+
+A: REMOVAL
+NOTE:
+• When replacing a single part, perform the work
+with the engine assembly installed to body.
+• When performing the work with the engine installed to body, the following parts must also be removed/installed.
+• Radiator main fan motor assembly <Ref. to
+CO(H4DOTC)-25, REMOVAL, Radiator Main
+Fan and Fan Motor.> <Ref. to CO(H4DOTC)-26,
+INSTALLATION, Radiator Main Fan and Fan
+Motor.>
+• Radiator sub fan motor assembly <Ref. to
+CO(H4DOTC)-27, REMOVAL, Radiator Sub Fan
+and Fan Motor.> <Ref. to CO(H4DOTC)-27, INSTALLATION, Radiator Sub Fan and Fan Motor.>
+• When performing the work with the engine installed to body, protect the radiator with cardboards
+or blankets.
+
+ME-00070
+
+1. TIMING BELT
+
+ME-03175
+
+1) Remove the crank pulley. <Ref. to
+ME(H4DOTC)-47, REMOVAL, Crank Pulley.>
+2) Remove the timing belt cover. <Ref. to
+ME(H4DOTC)-49, REMOVAL, Timing Belt Cover.>
+3) If the alignment mark or arrow mark (which indicates the direction of rotation) on timing belt fade
+away, put new marks before removing the timing
+belt as shown in procedures below.
+(1) Turn the crankshaft using ST, and align the
+alignment marks on crank sprocket, intake cam
+sprocket LH, exhaust cam sprocket LH, intake
+cam sprocket RH and exhaust cam sprocket
+RH with marks on oil pump and notches of timing belt cover.
+ST 499987500
+CRANKSHAFT SOCKET
+
+Z1: 54.5 teeth
+Z2: 51 teeth
+Z3: 28 teeth
+
+Z3
+
+ST
+ME-00231
+
+ME(H4DOTC)-50
+
+Z1
+
+Z2
+
+Z3
+
+ME-03176
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+MECHANICAL
+
+4) Remove the belt idler (A).
+
+(A)
+
+3) Remove the automatic belt tension adjuster assembly.
+
+ME-03935
+ME-04978
+
+5) Remove the timing belt.
+CAUTION:
+After the timing belt has been removed, never
+rotate the intake and exhaust sprocket. If the
+cam sprocket is rotated, the intake and exhaust
+valve heads strike together and valve stems are
+bent.
+
+B: INSTALLATION
+
+2. AUTOMATIC BELT TENSION ADJUSTER ASSEMBLY AND BELT IDLER
+
+CAUTION:
+• Always use a vertical type pressing tool to
+move the adjuster rod down.
+• Do not use a lateral type vise.
+• Push the adjuster rod vertically.
+• Press-in the push adjuster rod gradually taking three minutes or more.
+• Do not allow press pressure to exceed 9,807
+N (1,000 kgf, 2,205 lb).
+• Push in the adjuster rod to the end face of the
+cylinder. However, do not press the adjuster
+rod below the end face of the cylinder. Doing so
+may damage the cylinder.
+• Do not release the press pressure until stopper pin is completely inserted.
+(1) Attach the automatic belt tension adjuster
+assembly to vertical pressing tool.
+(2) Slowly push in the adjuster rod with a pressure of 165 N (16.8 kgf, 37.1 lbf) or more until
+the adjuster rod is aligned with the stopper pin
+hole in the cylinder.
+
+1) Remove the belt idler (A) and (B).
+(B)
+(A)
+
+ME-03936
+
+2) Remove the belt idler No. 2.
+
+1. AUTOMATIC BELT TENSION ADJUSTER ASSEMBLY AND BELT IDLER
+1) Prepare for installation of the automatic belt tension adjuster assembly.
+
+ME-04977
+
+ME-00239
+
+ME(H4DOTC)-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+MECHANICAL
+
+(3) With a 2 mm (0.08 in) dia. stopper pin or a 2
+mm (nominal) dia. hex wrench inserted into the
+stopper pin hole in cylinder, secure the adjuster
+rod.
+
+4) Install the belt idlers.
+Tightening torque:
+39 N·m (4.0 kgf-m, 28.8 ft-lb)
+
+ME-04980
+
+ME-00350
+
+2) Install the automatic belt tension adjuster assembly.
+
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+Tightening torque:
+39 N·m (4.0 kgf-m, 28.8 ft-lb)
+
+ME-04981
+
+ME-04979
+
+3) Install the belt idler No. 2.
+Tightening torque:
+39 N·m (4.0 kgf-m, 28.8 ft-lb)
+
+ME-04977
+
+ME(H4DOTC)-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+MECHANICAL
+
+2. TIMING BELT
+1) Prepare for installation of the automatic belt tension adjuster assembly. <Ref. to ME(H4DOTC)-51,
+AUTOMATIC BELT TENSION ADJUSTER ASSEMBLY AND BELT IDLER, INSTALLATION,
+Timing Belt.>
+2) Align the mark (B) on crank sprocket with the
+mark (A) on oil pump.
+
+(B)
+
+5) Align the single line mark (B) on exhaust cam
+sprocket LH with notch (A) on the timing belt cover
+by turning the sprocket counterclockwise (as
+viewed from front of engine).
+
+(A)
+
+(A)
+(B)
+
+ME-04089
+
+ME-04082
+
+3) Align the single line mark (B) on the exhaust cam
+sprocket RH with notch (A) on the timing belt cover.
+
+6) Align the single line mark (B) on intake cam
+sprocket LH with notch (A) on the timing belt cover
+by turning the sprocket clockwise (as viewed from
+front of engine). Make sure that the double line
+marks (C) on intake cam sprocket and exhaust cam
+sprocket are aligned.
+(A)
+
+(B)
+
+(B)
+
+(A)
+(C)
+
+ME-04088
+
+4) Align the single line mark (B) on the intake cam
+sprocket RH with notch (A) on the timing belt cover.
+Make sure that the double line marks (C) on intake
+cam sprocket and exhaust cam sprocket are
+aligned.
+(A)
+(B)
+
+(C)
+
+ME-04084
+
+ME(H4DOTC)-53
+
+ME-04086
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+MECHANICAL
+
+7) Make sure that the cam and crank sprockets are
+positioned properly.
+CAUTION:
+• Intake and exhaust camshafts for this DOHC
+engine can be independently rotated with the
+timing belts removed. As can be seen from the
+figure, if the intake and exhaust valves are lifted
+simultaneously, heads will interfere with each
+other, resulting in bent valves.
+
+• Do not allow the camshafts to rotate in the direction shown in the upper figure. Doing this
+may cause both the intake and exhaust valves
+to lift simultaneously, resulting in mutual interference of valve heads.
+(A)
+
+(A)
+
+(A)
+(B)
+(A)
+
+(A)
+(B)
+ME-04680
+
+(A) Direction of rotation
+(B) Timing belt installation position
+(B)
+ME-04111
+
+(A) Intake camshaft
+(B) Exhaust camshaft
+
+• When the timing belts are not installed, four
+camshafts are held at the “zero-lift” position,
+where all cams on camshafts are not pushing
+down on the intake and exhaust valves. (Under
+this condition, all valves remain unlifted.)
+• When the camshafts are rotated to install the
+timing belts, #2 intake and #4 exhaust cam of
+camshaft LH are held, pushing their corresponding valves down. (Under this condition,
+these valves are held lifted.) Camshaft RH are
+held so that their cams do not push the valves
+down.
+• Camshafts LH must be rotated from the zerolift position to the position where the timing belt
+is to be installed with the smallest possible angle, in order to prevent mutual interference of
+intake and exhaust valve heads.
+
+ME(H4DOTC)-54
+
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+MECHANICAL
+
+8) Align the alignment mark on the timing belt with marks on the sprockets in the alphabetical order shown
+in the figure. While aligning marks, position the timing belt properly, and install the timing belt.
+CAUTION:
+• If the timing belt slips by 1 or more teeth, the valve and piston may hit each other.
+• Make sure that the direction of belt rotation is correct.
+(1)
+
+(4)
+
+(3)
+
+(2)
+
+(5)
+
+(D)
+
+(6)
+(B)
+
+(A)
+RH-IN
+
+LH-IN
+
+RH-EX
+
+LH-EX
+
+(E)
+
+(1)
+(2)
+(3)
+
+Arrow mark
+Timing belt
+28 teeth
+
+(7)
+
+(4)
+(5)
+
+(C)
+
+54.5 teeth
+51 teeth
+
+9) Install the belt idlers.
+Tightening torque:
+39 N·m (4.0 kgf-m, 28.8 ft-lb)
+NOTE:
+Make sure that the marks on the timing belt and sprockets are aligned.
+
+ME-04982
+
+ME(H4DOTC)-55
+
+(6)
+(7)
+
+28 teeth
+Install it in the end
+
+ME-04718
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Timing Belt
+MECHANICAL
+
+10) After ensuring that the marks on the timing belt
+and sprockets are aligned, remove the stopper pin
+from tensioner adjuster.
+
+ME-00245
+
+11) Install the timing belt cover. <Ref. to
+ME(H4DOTC)-49, INSTALLATION, Timing Belt
+Cover.>
+12) Install the crank pulley. <Ref. to ME(H4DOTC)47, INSTALLATION, Crank Pulley.>
+
+C: INSPECTION
+1. TIMING BELT
+1) Check the timing belt teeth for breaks, cracks or
+wear. If any fault is found, replace the timing belt.
+2) Check the condition on the back surface of the
+timing belt. If cracks are found, replace the timing
+belt.
+CAUTION:
+• Be careful not to let oil, grease or coolant
+contact the timing belt. Remove quickly and
+thoroughly if this happens.
+• Do not bend the timing belt sharply.
+In radial diameter h:
+60 mm (2.36 in) or more
+
+h
+
+2. AUTOMATIC BELT TENSION ADJUSTER
+1) Visually check the oil seals for leaks, and rod
+ends for abnormal wear and scratches. If necessary, replace the automatic belt tension adjuster
+assembly.
+NOTE:
+Slight traces of oil on the oil seal of the rod does not
+indicate a problem.
+2) Check that the adjuster rod does not move when
+a pressure of 165 N (16.8 kgf, 37.1 lb) is applied to
+it. This is to check adjuster rod stiffness.
+3) If the adjuster rod is not stiff and moves freely
+when applying 165 N (16.8 kgf, 37.1 lb), check it using the following procedures:
+(1) Slowly press the adjuster rod down to the
+end surface of cylinder. Repeat this operation
+two to three times.
+(2) With the adjuster rod moved all the way up,
+apply a pressure of 165 N (16.8 kgf, 37.1 lb) to
+it, and check the adjuster rod stiffness.
+(3) If the adjuster rod is not stiff and moves
+down, replace the automatic belt tension adjuster assembly with a new part.
+CAUTION:
+• Always use a vertical type pressing tool to
+move the adjuster rod down.
+• Do not use a lateral type vise.
+• Push the adjuster rod vertically.
+• Press-in the push adjuster rod gradually taking three minutes or more.
+• Do not allow press pressure to exceed 9,807
+N (1,000 kgf, 2,205 lb).
+• Push in the adjuster rod to the end face of the
+cylinder. However, do not press the adjuster
+rod below the end face of the cylinder. Doing so
+may damage the cylinder.
+4) Measure the amount of adjuster rod protrusion
+“L” from the end surface of the cylinder. If it is not
+within specifications, replace the automatic belt
+tension adjuster assembly with a new part.
+Protrusion amount of adjuster rod L:
+5.2 — 6.2 mm (0.205 — 0.244 in)
+
+ME-00248
+
+L
+
+ME-04106
+
+ME(H4DOTC)-56
+

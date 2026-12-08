@@ -1,0 +1,815 @@
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air By-pass Valve
+INTAKE (INDUCTION)
+
+8. Air By-pass Valve
+
+4) Set a dial gauge to the end of valve rod of the air
+by-pass valve.
+
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the air by-pass pipe (A) and vacuum
+hose (B) from the air by-pass valve, and remove
+the air by-pass valve from the intercooler.
+
+(B)
+
+(A)
+
+IN-02605
+
+IN-03076
+
+B: INSTALLATION
+
+5) Using the Mighty Vac, generate the negative
+pressure, and check the pressure when dial gauge
+needle (valve stroke) shows 0.5 mm (0.02 in). If it is
+not within the standard, replace the air by-pass
+valve.
+Opening pressure (valve stroke 0.5 mm (0.02
+in)):
+Standard
+–53.3 — –61.3 kPa (–0.54 — –0.63 kgf/cm2,
+–7.73 — –8.89 psi)
+6) Generate the additional negative pressure from
+5), and check the pressure when dial gauge needle
+(valve stroke) shows 7.5 mm (0.3 in). If it is not within the standard, replace the air by-pass valve.
+
+Install in the reverse order of removal.
+NOTE:
+• Use new O-rings.
+• Be careful not to pinch the O-ring.
+Tightening torque:
+6.5 N·m (0.7 kgf-m, 4.8 ft-lb)
+
+C: INSPECTION
+1. AIR BY-PASS VALVE
+1) Check that the air by-pass valve has no deformation, cracks or other damages.
+2) Connect the Mighty Vac to the nipple (A) of the
+air by-pass valve.
+
+Full open pressure (valve stroke 7.5 mm (0.3
+in)):
+Standard
+–93.4 — –108 kPa (–0.95 — –1.10 kgf/cm2, –
+13.5 — –15.7 psi)
+
+2. OTHER INSPECTIONS
+Check that the vacuum hose and air by-pass pipe
+have no cracks, damage or loose part.
+
+(A)
+
+IN-02604
+
+3) Using the Mighty Vac, generate the negative
+pressure to –93.3 kPa (–0.95 kgf/cm2, –13.5 psi).
+Check that the Mighty Vac gauge needle holds 10
+seconds without falling by –92.6 kPa (–0.94 kgf/
+cm2, –13.4 psi).
+
+IN(H4DOTC)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Resonator Chamber
+INTAKE (INDUCTION)
+
+9. Resonator Chamber
+A: REMOVAL
+The resonator chamber and air cleaner case are integrated into one unit; therefore, refer to “Air Cleaner Case” for removal procedure. <Ref. to
+IN(H4DOTC)-8, REMOVAL, Air Cleaner Case.>
+
+B: INSTALLATION
+The resonator chamber and air cleaner case are integrated into one unit; therefore, refer to “Air Cleaner Case” for installation procedure. <Ref. to
+IN(H4DOTC)-8, INSTALLATION, Air Cleaner
+Case.>
+
+C: INSPECTION
+Check that the resonator chamber has no deformation, cracks or other damages.
+
+IN(H4DOTC)-20
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MECHANICAL
+
+ME(H4DOTC)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+
+Page
+General Description ...................................................................................2
+Compression ............................................................................................20
+Idle Speed ................................................................................................21
+Ignition Timing ..........................................................................................22
+Intake Manifold Vacuum ...........................................................................23
+Engine Oil Pressure .................................................................................24
+Fuel Pressure ...........................................................................................25
+Valve Clearance .......................................................................................26
+Engine Assembly .....................................................................................30
+Engine Mounting ......................................................................................37
+Preparation for Overhaul ..........................................................................38
+V-belt ........................................................................................................39
+Crank Pulley .............................................................................................47
+Timing Belt Cover .....................................................................................49
+Timing Belt ...............................................................................................50
+Cam Sprocket ..........................................................................................58
+Crank Sprocket ........................................................................................59
+Camshaft ..................................................................................................60
+Cylinder Head ..........................................................................................69
+Cylinder Block ..........................................................................................78
+Intake and Exhaust Valve ......................................................................101
+Piston .....................................................................................................102
+Connecting Rod .....................................................................................103
+Crankshaft ..............................................................................................104
+Engine Trouble in General .....................................................................105
+Engine Noise ..........................................................................................111
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+
+1. General Description
+A: SPECIFICATION
+Model
+Cylinder arrangement
+Valve system mechanism
+Bore × Stroke
+Displacement
+Compression ratio
+Compression pressure
+(at 200 — 300 rpm)
+Number of piston rings
+
+Engine
+
+Intake valve timing
+
+2.5 L
+Horizontally opposed, liquid cooled, 4-cylinder,
+4-stroke gasoline engine
+Belt driven, double overhead camshaft, 4valve/cylinder
+mm (in)
+99.5 × 79.0 (3.92 × 3.11)
+cm3 (cu in)
+kPa (kg/cm2, psi) Standard
+
+2,457 (149.94)
+8.4
+981 — 1,177 (10 — 12, 142 — 171)
+Pressure ring: 2, Oil ring: 1
+
+Max.
+retard
+Open
+Min.
+advance
+Max.
+retard
+Close
+Min.
+advance
+
+Open
+Close
+Intake
+Inspection
+value
+Exhaust
+Valve clearmm (in)
+ance
+Adjustment Intake
+value
+Exhaust
+No
+load
+Standard
+Idle rpm
+rpm
+(select lever in “P” or “N” range)
+A/C ON
+Standard
+Ignition order
+Ignition timing
+BTDC/rpm Standard
+Exhaust valve timing
+
+ME(H4DOTC)-2
+
+ATDC 5°
+BTDC 35°
+ABDC 65°
+ABDC 25°
+BBDC 55°
+ATDC 5°
+0.20+0.04 –0.06 (0.0079+0.0016 –0.0024)
+0.35±0.05 (0.0138±0.0020)
++0.01
++0.0004
+0.20
+–0.03 (0.0079
+–0.0012)
+0.35±0.02 (0.0138±0.0008)
+700±100
+825±100
+1→3→2→4
+17°±10°/700
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+
+NOTE:
+OS: Oversize
+Belt tension
+adjuster
+
+US: Undersize
+Adjuster rod protrusion amount
+Bending limit
+Cam lobe height
+
+Camshaft
+
+Cam base circle diameter
+Journal O.D.
+Oil clearance
+Thrust clearance
+
+Cylinder
+head
+
+Valve seat
+
+Valve guide
+
+Valve spring
+
+Valve lifter
+
+Cylinder
+block
+
+Piston
+
+mm (in)
+Standard
+Standard
+mm (in) Standard
+Front
+Standard
+mm (in)
+Center, rear
+Standard
+mm (in) Standard
+mm (in) Standard
+Intake
+mm (in)
+Exhaust
+
+Warping limit (Mating surface with cylinder block)
+Grinding limit
+Standard height
+Seating angle between valve and valve seat
+Intake
+Contacting width between
+mm (in)
+valve and valve seat
+Exhaust
+Intake
+Clearance between the
+mm (in)
+valve guide and valve stem
+Exhaust
+Inside diameter
+Intake
+Valve stem outer
+mm (in)
+diameters
+Exhaust
+Valve guide protrusion amount
+Intake
+mm (in)
+Exhaust
+Intake
+mm (in)
+Exhaust
+
+mm (in)
+mm (in)
+mm (in)
+Standard
+Standard
+Standard
+Standard
+mm (in)
+
+mm (in)
+Standard
+Standard
+
+5.2 — 6.2 (0.205 — 0.244)
+0.020 (0.00079)
+46.55 — 46.65 (1.833 — 1.837)
+46.75 — 46.85 (1.841 — 1.844)
+37.0 (1.457)
+37.946 — 37.963 (1.4939 — 1.4946)
+29.946 — 29.963 (1.1790 — 1.1796)
+0.037 — 0.072 (0.0015 — 0.0028)
+0.068 — 0.116 (0.0027 — 0.0047)
+0.035 (0.0014)
+0.3 (0.012)
+127.5 (5.02)
+90°
+0.6 — 1.4 (0.024 — 0.055)
+1.2 — 1.8 (0.047 — 0.071)
+0.030 — 0.057 (0.0012 — 0.0022)
+0.040 — 0.067 (0.0016 — 0.0026)
+6.000 — 6.012 (0.2362 — 0.2367)
+5.955 — 5.970 (0.2344 — 0.2350)
+5.945 — 5.960 (0.2341 — 0.2346)
+15.8 — 16.2 (0.622 — 0.638)
+
+1.0 — 1.4 (0.039 — 0.055)
+1.3 — 1.7 (0.051 — 0.067)
+104.4 (4.110)
+Overall length
+104.65 (4.1201)
+Free length
+mm (in)
+47.32 (1.863)
+205 — 235
+Set
+(20.9 — 24.0, 46.1 — 52.8)/36.0 (1.417)
+Tension/spring height
+N (kgf, lb)/mm (in)
+426 — 490
+Lift
+(43.4 — 50.0, 95.8 — 110)/26.50 (1.043)
+Squareness
+2.5°, 2.1 mm (0.083 in) or less
+Outer diameter
+mm (in) Standard
+34.959 — 34.975 (1.3763 — 1.3770)
+Valve lifter mating surface inner diameter
+mm (in) Standard
+34.994 — 35.016 (1.3777 — 1.3786)
+Valve lifter and valve lifter mating surface
+mm (in) Standard
+0.019 — 0.057 (0.0007 — 0.0022)
+clearance
+Warping limit (Mating surface with cylinder head)
+mm (in)
+0.025 (0.0098)
+Grinding limit
+mm (in)
+0.1 (0.004)
+Standard height
+mm (in)
+201.0 (7.91)
+Cylindricality
+mm (in) Limit
+0.015 (0.0006)
+Out-of-roundness
+mm (in) Limit
+0.010 (0.0004)
+Clearance between cylinder and piston at 20°C
+mm (in) Standard –0.010 — 0.010 (–0.00039 — 0.00039)
+(68°F)
+Cylinder inner diameter boring limit (diameter)
+mm (in)
+To 100.005 (3.9372)
+Piston grade point
+mm (in)
+38.2 (1.50)
+A
+99.505 — 99.515 (3.9175 — 3.9179)
+Standard
+B
+99.495 — 99.505 (3.9171 — 3.9175)
+Outer diameter
+mm (in)
+0.25 (0.0098) OS
+99.745 — 99.765 (3.9270 — 3.9278)
+0.50 (0.0197) OS
+99.995 — 100.015 (3.9368 — 3.9376)
+Head edge thickness
+
+Valve
+
+mm (in)
+
+ME(H4DOTC)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+Piston pin must be fitted into position
+with thumb at 20°C (68°F).
+
+Degree of fit
+Piston pin
+
+Piston ring
+
+Clearance between piston pin hole and piston
+mm (in)
+pin
+Top ring
+Piston ring gap
+mm (in) Second ring
+Oil ring
+Clearance between piston
+ring and piston ring groove
+
+Connecting
+rod and
+connecting
+rod bearing
+
+Bushing of
+small end
+
+mm (in)
+
+0.004 — 0.008 (0.0002 — 0.0003)
+
+Standard
+Standard
+Standard
+
+0.20 — 0.25 (0.0079 — 0.0098)
+0.37 — 0.52 (0.015 — 0.0203)
+0.20 — 0.50 (0.0079 — 0.0197)
+
+Standard
+Standard
+
+0.040 — 0.080 (0.0016 — 0.0031)
+0.030 — 0.070 (0.0012 — 0.0028)
+
+mm (in) Limit
+mm (in) Standard
+mm (in) Standard
+
+0.10 (0.0039)
+0.070 — 0.330 (0.0028 — 0.0130)
+0.017 — 0.045 (0.0007 — 0.0018)
+
+Top ring
+Second ring
+
+Bend or twist per 100 mm (3.94 in) in length
+Thrust clearance
+Oil clearance
+Bearing size
+(Thickness at center)
+
+Standard
+
+Standard
+0.03 (0.0012) US
+mm (in)
+0.05 (0.0020) US
+0.25 (0.0098) US
+
+Clearance between piston pin and bushing
+
+mm (in) Standard
+
+Bending limit
+
+mm (in)
+mm (in) Limit
+Crank pin
+mm (in) Limit
+mm (in)
+mm (in) Limit
+Crank journal
+mm (in) Limit
+mm (in)
+Standard
+0.03 (0.0012) US
+Crank pin outer diameter
+mm (in)
+0.05 (0.0020) US
+0.25 (0.0098) US
+Standard
+0.03 (0.0012) US
+Crank journal outer diameter
+mm (in)
+0.05 (0.0020) US
+0.25 (0.0098) US
+Standard
+0.03 (0.0012) US
+#1, #3
+0.05 (0.0020) US
+0.25 (0.0098) US
+Bearing size
+mm (in)
+(Thickness at center)
+Standard
+#2, #4, 0.03 (0.0012) US
+#5
+0.05 (0.0020) US
+0.25 (0.0098) US
+Thrust clearance
+mm (in) Standard
+Oil clearance
+mm (in) Standard
+Cylindricality
+Out-of-roundness
+Grinding limit (dia.)
+Cylindricality
+Out-of-roundness
+Grinding limit (dia.)
+
+Crankshaft
+and
+crankshaft
+bearing
+
+ME(H4DOTC)-4
+
+1.490 — 1.506 (0.0587 — 0.0593)
+1.504 — 1.512 (0.0592 — 0.0595)
+1.514 — 1.522 (0.0596 — 0.0599)
+1.614 — 1.622 (0.0635 — 0.0639)
+0 — 0.022 (0 — 0.0009)
+0.035 (0.0014)
+0.004 (0.0002)
+0.003 (0.0001)
+To 51.750 (2.0374)
+0.006 (0.0002)
+0.005 (0.0002)
+To 59.758 (2.3527)
+51.976 — 52.000 (2.0463 — 2.0472)
+51.954 — 51.970 (2.0454 — 2.0461)
+51.934 — 51.950 (2.0447 — 2.0453)
+51.734 — 51.750 (2.0368 — 2.0374)
+59.984 — 60.008 (2.3616 — 2.3625)
+59.962 — 59.978 (2.3607 — 2.3613)
+59.942 — 59.958 (2.3599 — 2.3605)
+59.742 — 59.758 (2.3520 — 2.3527)
+1.998 — 2.015 (0.0787 — 0.0793)
+2.017 — 2.020 (0.0794 — 0.0795)
+2.027 — 2.030 (0.0798 — 0.0799)
+2.127 — 2.130 (0.0837 — 0.0839)
+2.000 — 2.017 (0.0787 — 0.0794)
+2.019 — 2.022 (0.0795 — 0.0796)
+2.029 — 2.032 (0.0799 — 0.0800)
+2.129 — 2.132 (0.0838 — 0.0839)
+0.030 — 0.115 (0.0012 — 0.0045)
+0.010 — 0.030 (0.0004 — 0.0012)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+MECHANICAL
+
+B: COMPONENT
+1. TIMING BELT
+(1)
+
+(3)
+
+T2
+
+(4)
+(19)
+
+T3
+T6
+
+T1
+
+(12)
+
+(9)
+
+T2
+
+(5)
+
+(6)
+
+(20)
+(7)
+
+T2
+
+(8)
+
+T4
+
+T5
+T2
+
+T1
+
+T6
+
+(2)
+
+T2
+
+T6
+
+T5
+(10)
+
+(14)
+(20)
+
+(19)
+
+T5
+
+(17)
+
+(11)
+(13)
+
+T6
+
+T2
+
+(16)
+
+(15)
+
+T2
+T7
+(18)
+
+T2
+T2
+ME-05005
+
+(1)
+(2)
+
+Timing belt cover No. 2 RH
+Belt idler
+
+(11)
+(12)
+
+Exhaust cam sprocket LH
+Timing belt
+
+(3)
+(4)
+(5)
+(6)
+
+(13)
+(14)
+(15)
+(16)
+
+Belt idler No. 2
+Belt idler
+Timing belt cover LH
+Front belt cover
+
+T2:
+T3:
+T4:
+T5:
+
+(7)
+
+Crank sprocket
+Timing belt cover No. 2 LH
+Tensioner bracket
+Automatic belt tension adjuster
+ASSY
+Belt idler
+
+(17)
+
+Timing belt cover RH
+
+(8)
+
+Exhaust cam sprocket RH
+
+(18)
+
+Crank pulley
+
+T6: <Ref. to ME(H4DOTC)-58,
+INSTALLATION, Cam
+Sprocket.>
+T7: <Ref. to ME(H4DOTC)-47,
+INSTALLATION, Crank Pulley.>
+
+(9)
+(10)
+
+Intake cam sprocket RH
+Intake cam sprocket LH
+
+(19)
+(20)
+
+O-ring
+Actuator cover
+
+ME(H4DOTC)-5
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 3.4 (0.3, 2.5)
+5 (0.5, 3.7)
+24.5 (2.5, 18.1)
+25 (2.5, 18.4)
+39 (4.0, 28.8)
+

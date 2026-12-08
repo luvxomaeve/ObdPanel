@@ -1,0 +1,298 @@
+12FO_US.book
+
+223 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+ST
+
+499765700
+
+VALVE GUIDE REMOVER AND INSTALLER
+
+ST
+
+ME-05270
+
+(2) Before installing the valve guide, make sure that neither scratches nor damages exist on the inner surface of valve guide holes in cylinder head.
+(3) Draw a reference line (A) for insert on the valve guide using a marker as shown in the figure.
+NOTE:
+• Use a new valve guide.
+• A reference line for insert is used as a guide when tapping-in the valve guide.
+Valve guide inserting reference line position L:
+15 mm (0.5906 in)
+L
+
+(A)
+
+ME-05271
+
+ME(H4DO)-223
+
+12FO_US.book
+
+224 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+(4) Apply a enough coat of engine oil to the valve guide, and set the valve guide on the cylinder head with
+the combustion chamber downward.
+(5) Insert the ST into the valve guide, and tap-in the valve guide to the reference line (A) for insert using
+plastic hammer.
+CAUTION:
+• During work, place a waste cloth, etc. to avoid scratching the mating surface of the cylinder head.
+• Use special care not to damage the cylinder head during work.
+ST 499765700
+VALVE GUIDE REMOVER AND INSTALLER
+
+ST
+
+ME-05272
+
+(6) Measure the valve guide protrusion amount “L” as shown in the figure using a caliper gauge. Insert the
+ST into the valve guide again, and tap-in the valve guide so that it is positioned within standard by referring to the measured value using plastic hammer.
+CAUTION:
+• During work, place a waste cloth, etc. to avoid scratching the mating surface of the cylinder head.
+• Use special care not to damage the cylinder head during work.
+NOTE:
+Be careful not to tap-in excessively by repeating the steps of Tapping-in → Measurement → Tapping-in →
+Measurement … when installing the valve guide.
+
+ME(H4DO)-224
+
+12FO_US.book
+
+225 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+ST
+
+499765700
+
+VALVE GUIDE REMOVER AND INSTALLER
+
+Valve guide protrusion amount L:
+Standard
+11.4 — 11.8 mm (0.449 — 0.465 in)
+
+L
+
+ME-05273
+
+ST
+
+ME-05466
+
+ME(H4DO)-225
+
+12FO_US.book
+
+226 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+(7) Ream the inside of valve guide with the combustion chamber upward using ST. Put the ST in valve
+guide, and rotate the ST slowly clockwise while pushing it lightly. Bring the ST back while rotating it clockwise.
+CAUTION:
+• Place a wood board wrapped with a waste cloth to stabilize the cylinder head before work.
+• Use special care not to damage the cylinder head during work.
+NOTE:
+• Apply engine oil to the ST when reaming.
+• If the inner surface of valve guide is damaged, the edge of ST should be slightly ground with oil stone.
+• If the inner surface of valve guide becomes lustrous and the ST does not chip, use a new ST or remedy
+the ST.
+ST 499765900
+VALVE GUIDE REAMER
+
+ST
+
+ME-05274
+
+(8) After reaming, clean the valve guide to remove chips.
+(9) Recheck the contact condition between valve and valve seat after replacing the valve guide.
+
+ME(H4DO)-226
+
+12FO_US.book
+
+227 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+4. INTAKE VALVE AND EXHAUST VALVE
+1) Check the valve flange and valve stem for damage, wear or deformation.
+2) Check the height “H” in the figure using a caliper gauge. If it is not within the standard, replace the valve.
+NOTE:
+• It is possible to differentiate between the intake valve and the exhaust valve by their overall length.
+Valve overall length:
+Intake
+103.8 mm (4.087 in)
+Exhaust
+94.1 mm (3.705 in)
+• If the valve is replaced, put a small amount of grinding compound on the valve seat surface of cylinder
+head, and lap the valve and valve seat surfaces.
+Head edge thickness H:
+Intake (A)
+Standard
+0.8 — 1.2 mm (0.031 — 0.047 in)
+Exhaust (B)
+Standard
+1.0 — 1.4 mm (0.039 — 0.055 in)
+
+(A)
+
+(B)
+
+H
+
+H
+
+ME-05275
+
+ME(H4DO)-227
+
+12FO_US.book
+
+228 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+5. VALVE SPRING
+1) Check the valve spring for damage and deformation.
+2) Check the valve spring free length, tension and squareness. If it is not within the standard, replace the
+valve spring.
+NOTE:
+To check the squareness of the valve spring, stand the valve spring on a surface plate and check its deflection at the top of the valve spring using a try square.
+
+ME-05276
+
+Free length:
+Standard
+41.06 mm (1.617 in)
+Tension/spring height:
+Set
+Standard
+182 — 210 N (18.56 — 21.41 kgf, 40.92 — 47.22 lbf)/33.0 mm (1.299 in)
+Lift
+Standard
+552 — 610 N (56.29 — 62.20 kgf, 124.11 — 137.15 lbf)/22.0 mm (0.866 in)
+Squareness:
+Standard
+2.5°, 1.8 mm (0.071 in) or less
+
+ME(H4DO)-228
+
+12FO_US.book
+
+229 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+6. VALVE SHIM
+1) Visually check the valve shim for damage.
+2) Check the clearance between valve shim and valve stem end. Check the clearance between valve shim
+and valve stem end by measuring the inner diameter of valve shim and the outer diameter of valve stem end
+respectively.
+(1) Using a caliper gauge, measure the inner diameter of valve shim. If it is not within the standard, replace the valve shim.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• If the valve shim has to be replaced, check the cam clearance and replace with the suitable valve shim.
+<Ref. to ME(H4DO)-39, WHEN TIMING CHAIN ASSEMBLY IS REMOVED, INSPECTION, Cam Clearance.>
+Valve shim inner diameter:
+Standard
+5.500 — 5.560 mm (0.2165 — 0.2189 in)
+
+ME-05279
+
+ME(H4DO)-229
+
+12FO_US.book
+
+230 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Head
+MECHANICAL
+
+(2) Measure the outer diameter of valve stem end with a micrometer. If it is not within the standard, replace the valve.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• If the valve is replaced, put a small amount of grinding compound on the valve seat surface of cylinder
+head, and lap the valve and valve seat surfaces.
+Valve stem end outer diameter:
+Intake
+Standard
+5.455 — 5.470 mm (0.2148 — 0.2154 in)
+Exhaust
+Standard
+5.445 — 5.460 mm (0.2144 — 0.2150 in)
+
+ME-05280
+
+(3) Calculate the clearance between valve shim and valve stem end. If the clearance exceeds the standard, replace the valve shim or valve, whichever shows the greater amount of wear or damage.
+NOTE:
+• If the valve is replaced, put a small amount of grinding compound on the valve seat surface of cylinder
+head, and lap the valve and valve seat surfaces.
+• If the valve shim has to be replaced, check the cam clearance and replace with the suitable valve shim.
+<Ref. to ME(H4DO)-39, WHEN TIMING CHAIN ASSEMBLY IS REMOVED, INSPECTION, Cam Clearance.>
+Clearance between the valve shim and valve stem end:
+Standard
+0.030 — 0.105 mm (0.0012 — 0.0041 in)
+
+ME(H4DO)-230
+

@@ -1,0 +1,401 @@
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+2. General Description
+A: CAUTION
+Airbag system wiring harness is routed near the cruise control command switch.
+CAUTION:
+• Do not use the electrical test equipment on the airbag system wiring harnesses and connector circuits.
+• Be careful not to damage the airbag system wiring harness when servicing the cruise control command switch. Airbag system wiring harness is routed near the cruise control command switch.
+
+B: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance, voltage and current.
+
+C: INSPECTION
+Measure the battery voltage and specific gravity of electrolyte.
+Standard voltage:
+12 V or more
+Specific gravity:
+1.260 or more
+
+CC(diag)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+3. Electrical Component Location
+A: LOCATION
+(6)
+
+(7)
+
+(4)
+
+(2)
+(1)
+
+(5)
+
+(3)
+
+(8)
+
+CC-00679
+
+(1)
+
+Engine control module (ECM)
+
+(4)
+
+(2)
+
+Cruise control command switch
+
+(5)
+
+(3)
+
+Stop light & brake switch
+
+(6)
+
+Cruise indicator light and cruise
+set indicator light
+Transmission control module
+(TCM) (AT model)
+Inhibitor switch (AT model)
+
+CC(diag)-5
+
+(7)
+(8)
+
+Neutral position switch (MT
+model)
+Clutch switch (MT model)
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM) I/O Signal
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+4. Engine Control Module (ECM) I/O Signal
+A: ELECTRICAL SPECIFICATION
+
+TO A: B134
+7 6 5 4 3 2 1
+17 16 15 14 13 12 11 10 9 8
+27 26 25 24 23 22 21 20 19 18
+34 33
+32 31 30 29 28
+
+TO B: B135
+
+TO C: B136
+
+7 6 5 4 3
+2 1
+19 18 17 16 15 14 13 12 11 10 9 8
+23 22 21 20
+25 24
+27 26
+35 34
+31 30 29 28
+33 32
+
+6 5
+4 3 2 1
+16 15 14 13 12 11 10 9 8 7
+27 26 25 24 23 22 21 20 19 18 17
+30 29 28
+35 34 33 32 31
+
+TO D: B137
+7 6 5 4 3 2 1
+17 16 15 14 13 12 11 10 9 8
+23 22 21 20 19 18
+25 24
+31 30
+29 28
+27 26
+
+CC-00197
+
+Content
+Main
+power
+supply
+
+VB (CONTROL 1)
+VB (CONTROL 2)
+
+Command switch
+
+Brake switch 1
+(brake switch)
+Brake switch 2
+(stop light switch)
+Main switch
+Ground
+
+Terminal No.
+C1
+D7
+
+C12
+
+C15
+C3
+C13
+
+GND (CONTROL)
+
+A6
+
+Ignition switch
+
+C30
+
+Clutch switch
+(MT model)
+
+B9
+
+Neutral position switch (MT
+model)
+
+C35
+
+Neutral signal (AT model)
+
+C35
+
+Measurement condition and I/O signal
+(Idling with ignition ON: except for cruise set light)
+• Battery voltage is detected when the main power is turned ON.
+• “0 V” is detected when the main power is turned OFF.
+• “0 V” is detected when the command switch is in CANCEL position.
+• “Approx. 1 V” is detected when the command switch is in SET/
+COAST position.
+• “Approx. 3 V” is detected when the command switch is in RESUME/
+ACCEL position.
+• “Approx. 4 V” is detected when the command switch is released.
+• Battery voltage is detected when the brake pedal is released.
+• “0 V” is detected when brake pedal is depressed.
+• Battery voltage is detected when brake pedal is depressed.
+• “0 V” is detected when the brake pedal is released.
+• “0 V” is detected while the main switch is pressed or turned ON.
+• Approx. “5 V” is detected when the main switch is OFF.
+—
+• Battery voltage is detected when the ignition switch is turned ON.
+• “0 V” is detected when the ignition switch is turned OFF.
+• “0 V” is detected when clutch pedal is depressed.
+• Battery voltage is detected when the clutch pedal is released.
+• Battery voltage is detected when the shift lever is in any position
+except for neutral.
+• “Approx. 0 V” is detected when the shift lever is in neutral position.
+• Battery voltage is detected when the shift lever is in any position
+except for “P” or “N”.
+• “0 V” is detected when the shift lever is in “P” or “N” position.
+
+B: WIRING DIAGRAM
+<Ref. to WI-185, WIRING DIAGRAM, Cruise Control System.>
+
+CC(diag)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+5. Subaru Select Monitor
+A: OPERATION
+1) Prepare the Subaru Select Monitor kit.
+2) Prepare PC with Subaru Select Monitor installed.
+3) Connect the SDI (Subaru Diagnostic Interface)
+to the PC USB port (exclusively for Subaru Selector
+Monitor) using a USB cable.
+NOTE:
+Port exclusively for Subaru Select Monitor refers to
+the USB port used when installing Subaru Select
+Monitor.
+4) Connect the diagnosis cable to the SDI.
+5) Connect the SDI to data link connector located in
+the lower portion of the instrument panel (on the
+driver’s side).
+
+IM-00275
+
+CAUTION:
+Do not connect scan tools other than the Subaru Select Monitor.
+6) Turn the ignition switch to ON.
+7) Start the PC.
+8) Run the “PC application for Subaru Select Monitor”.
+
+CC(diag)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+6. Read Cancel Code
+A: OPERATION
+1. GENERAL DESCRIPTION
+The on-board diagnosis function operates in two
+categories, which are used depending on the type
+of problems;
+1) Cruise Control Cancel Conditions Diagnosis:
+(1) This category of diagnosis requires actual
+vehicle driving in order to determine the cause,
+as when cruise speed is cancelled during driving although cruise cancel condition is not entered.
+(2) Cruise control memory in ECM stores the
+cancel code which occurred during driving.
+When there are multiple cancel code, they are
+shown on the Subaru Select Monitor.
+CAUTION:
+• The cruise control memory stores not only
+the cruise “cancel” which occurred (although
+“cancel” operation is not entered by the driver),
+but also the “cancel” condition input by the
+driver.
+• The latest memory content (latest code) is
+cleared when ignition switch is turned to OFF.
+However, the memory content by the diagnosis
+of faulty switches relating to the system and
+cruise control is retained as the fault history
+(memory code) after the ignition switch is
+turned OFF.
+2) Real-time Diagnosis:
+Real-time diagnosis function is used to determine
+whether or not the input signal system is in good order, according to signal emitted from switches, sensors, etc.
+(1) Vehicle cannot be driven at cruise speed
+when the problem occurs in the cruise control
+system or relevant circuits.
+(2) Monitor the signal conditions from switches
+and sensors.
+
+2. CRUISE CONTROL CANCEL CONDITIONS DIAGNOSIS
+1) Run the Subaru Select Monitor.
+2) On «Main Menu» display, select {Each System
+Check}.
+On «System Selection Menu» display, select {Engine Control System} and select the [OK]. Select
+[OK] after the engine type information is displayed.
+3) Drive vehicle at 40 km/h (25 MPH) or more and
+set the cruise control.
+CAUTION:
+• When performing diagnosis, observe the legal speed limit on the road.
+
+• The cancel code will be also appear when
+cruise control is cancelled by the driver’s operation. Do not confuse them.
+• Be sure to get an assistant to support the diagnosis while driving, and have him/her operate the select monitor.
+4) When the set speed is cancelled by itself (without any cancel operations such as applying brake)
+or when the cruise control could not be set by performing the setting operation, selecting the {Cancel
+Code(s) Display} on the engine malfunction diagnosis screen will display the cancel code on the select monitor display.
+NOTE:
+The {Latest Diagnostic Code(s)} and {Memorized
+Diagnostic Code(s)} are contained in the cancel
+code. The latest code recognized during current
+test drive is displayed in {Latest Diagnostic
+Code(s)}. Cancel codes resulting from fault diagnosis of switches relating to the system and cruise
+control are also displayed in {Memorized Diagnostic Code(s)}.
+5) Perform Engine DTC Clear Memory operation.
+<Ref. to EN(H4DO)(diag)-55, OPERATION, Clear
+Memory Mode.> <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>
+Cancel codes for switches relating to the system
+and cruise control are deleted by clearing memory
+on the engine side.
+NOTE:
+The latest code will be cleared by turning ignition
+switch to OFF.
+
+3. REAL-TIME DIAGNOSIS
+1) Select {Current Data Display & Save} in «Engine
+Diagnosis» display screen.
+2) Make sure that normal display is shown when
+operated as follows:
+• Depress and release the brake pedal. (Stop light
+switch and brake switch are turned ON.)
+• Turn the main switch to ON.
+• Turn the “CANCEL” switch to ON.
+• Turn the “SET/COAST” switch to ON.
+• Turn the “RESUME/ACCEL” switch to ON.
+• Depress or release the clutch pedal.
+• Place the shift lever in any position other than
+neutral.
+NOTE:
+• For details concerning the operation procedure,
+refer to the “PC application help for Subaru Select
+Monitor”.
+• For detailed concerning cancel code, refer to the
+“List of Cancel Codes”. <Ref. to CC(diag)-11, List
+of Cancel Code.>
+
+CC(diag)-8
+

@@ -1,0 +1,1183 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+2012 FORESTER SERVICE MANUAL
+
+QUICK REFERENCE INDEX
+
+ENGINE 1 SECTION
+
+This service manual has been prepared
+to provide SUBARU service personnel
+with the necessary information and data
+for the correct maintenance and repair
+of SUBARU vehicles.
+This manual includes the procedures
+for maintenance, disassembling, reassembling, inspection and adjustment of
+components and diagnostics for guidance of experienced mechanics.
+Please peruse and utilize this manual
+fully to ensure complete repair work for
+satisfying our customers by keeping
+their vehicle in optimum condition.
+When replacement of parts during
+repair work is needed, be sure to use
+SUBARU genuine parts.
+
+FUEL INJECTION (FUEL SYSTEMS)
+
+FU(H4DO)
+
+EMISSION CONTROL
+(AUX. EMISSION CONTROL DEVICES)
+
+EC(H4DO)
+
+INTAKE (INDUCTION)
+
+IN(H4DO)
+
+MECHANICAL
+
+ME(H4DO)
+
+EXHAUST
+
+EX(H4DO)
+
+COOLING
+
+CO(H4DO)
+
+LUBRICATION
+
+LU(H4DO)
+
+SPEED CONTROL SYSTEMS
+
+SP(H4DO)
+
+IGNITION
+
+IG(H4DO)
+
+STARTING/CHARGING SYSTEMS
+
+SC(H4DO)
+
+ENGINE (DIAGNOSTICS)
+
+EN(H4DO)(diag)
+
+GENERAL DESCRIPTION
+
+GD(H4DO)
+
+All information, illustration and specifications contained in this manual are
+based on the latest product information
+available at the time of publication
+approval.
+FUJI HEAVY INDUSTRIES LTD.
+
+G8170BE2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+FUEL INJECTION (FUEL SYSTEMS)
+
+FU(H4DO)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+32.
+
+Page
+General Description ...................................................................................2
+Throttle Body ............................................................................................17
+Intake Manifold .........................................................................................23
+Engine Coolant Temperature Sensor .......................................................46
+Engine Oil Temperature Sensor ...............................................................50
+Crankshaft Position Sensor ......................................................................52
+Crankshaft Position Sensor Plate ............................................................58
+Camshaft Position Sensor ........................................................................59
+Oil Control Solenoid .................................................................................63
+Knock Sensor ...........................................................................................65
+Throttle Position Sensor ...........................................................................69
+Mass Air Flow and Intake Air Temperature Sensor .................................70
+Manifold Absolute Pressure Sensor .........................................................73
+EGR Control Valve ...................................................................................76
+Fuel Injector .............................................................................................77
+Tumble Generator Valve Assembly .........................................................84
+Tumble Generator Valve Actuator ............................................................91
+Front Oxygen (A/F) Sensor ......................................................................93
+Rear Oxygen Sensor ................................................................................97
+Engine Control Module (ECM) ...............................................................101
+Main Relay .............................................................................................103
+Fuel Pump Relay ....................................................................................105
+Electronic Throttle Control Relay ...........................................................107
+Fuel ........................................................................................................109
+Fuel Tank ...............................................................................................112
+Fuel Filler Pipe .......................................................................................133
+Fuel Pump ..............................................................................................138
+Fuel Level Sensor ..................................................................................143
+Fuel Sub Level Sensor ...........................................................................147
+Fuel Filter ...............................................................................................152
+Fuel Delivery and Evaporation Lines .....................................................158
+Fuel System Trouble in General ............................................................169
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+1. General Description
+A: SPECIFICATION
+Fuel tank
+
+Fuel pump
+
+Capacity
+Location
+Type
+Shutoff discharge pressure
+Discharge rate
+
+Fuel filter
+
+64 2 (16.9 US gal, 14.1 Imp gal)
+Under rear seat
+Impeller
+677 kPa (6.9 kgf/cm2, 98.2 psi) or less
+105 2 (27.7 US gal, 23.1 Imp gal)/h or more
+[12 V at 300 kPa (3.06 kgf/cm2, 43.5 psi)]
+In-tank type
+
+FU(H4DO)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: COMPONENT
+1. INTAKE MANIFOLD 1
+T1
+(3)
+(4)
+
+T4
+(6)
+
+T4
+T3
+(5)
+
+(1)
+
+(2)
+T5
+
+T3
+
+(12)
+(11)
+(12)
+
+T5
+(10)
+
+T2
+(9)
+
+(8)
+
+(7)
+
+T2
+
+(8)
+
+FU-06471
+
+(1)
+(2)
+(3)
+
+Intake manifold protector LH
+Cap
+Manifold absolute pressure sensor
+
+(7)
+(8)
+(9)
+
+(4)
+(5)
+
+O-ring
+Intake manifold
+
+(10)
+(11)
+
+(6)
+
+Intake manifold protector RH
+
+(12)
+
+Tumble generator valve LH
+Gasket
+Tumble generator valve actuator
+LH
+Tumble generator valve RH
+Tumble generator valve actuator
+RH
+Gasket
+
+FU(H4DO)-3
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 3.4 (0.3, 2.5)
+T2: 6 (0.6, 4.4)
+T3: 6.4 (0.7, 4.7)
+T4: 8.3 (0.8, 6.1)
+T5: 25 (2.5, 18.4)
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+2. INTAKE MANIFOLD 2
+(2)
+T
+(3)
+
+A
+T
+
+(4)
+
+(9)
+T
+(1)
+
+A
+
+(8)
+(7)
+
+(4)
+
+(8)
+(7)
+
+(5)
+(6)
+
+(9)
+
+(8)
+
+(8)
+
+(5)
+(5)
+
+(7)
+
+(6)
+(7)
+(6)
+
+FU-06483
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Fuel delivery pipe
+Vacuum hose
+Fuel pipe A
+Fuel pipe B
+Injector
+
+(6)
+(7)
+(8)
+(9)
+
+Seal ring
+Rubber
+O-ring
+Cylinder head plate
+
+FU(H4DO)-4
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 6.4 (0.7, 4.7)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+3. THROTTLE BODY
+
+(1)
+(2)
+
+(3)
+
+T
+
+FU-05942
+
+(1)
+(2)
+
+Gasket
+Throttle body
+
+(3)
+
+Blow-by hose stay
+
+FU(H4DO)-5
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 8 (0.8, 5.9)
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+4. CRANKSHAFT POSITION, CAMSHAFT POSITION AND KNOCK SENSORS
+T2
+T1
+
+T1
+
+(4)
+
+T1
+
+(2)
+(3)
+
+(6)
+
+(5)
+
+(10)
+(6)
+(9)
+(8)
+(1)
+
+T1
+
+(8)
+
+T1
+
+(9)
+
+(7)
+FU-08126
+
+(1) Intake oil control solenoid RH
+(2) Camshaft position sensor RH
+(3) Crankshaft position sensor
+(4) Knock sensor
+(5) Camshaft position sensor LH
+* Use one or no spacer to adjust the gap.
+
+(6)
+(7)
+(8)
+(9)
+(10)
+
+O-ring
+Intake oil control solenoid LH
+Back-up ring
+O-ring
+Spacer
+
+FU(H4DO)-6
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 24 (2.4, 17.7)
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+5. FUEL TANK
+T4
+
+(23)
+T5
+
+T5
+
+(7)
+(9)
+(14)
+
+(6)
+
+(8)
+
+(12)
+
+(10)
+(1)
+
+(11)
+
+(15)
+(13)
+
+T3
+
+(16 )
+
+(18)
+
+(3)
+(2)
+
+T3
+
+(17)
+T3
+
+(5)
+(18)
+
+T2
+T2
+
+T2
+T2
+
+(24)
+
+(19)
+(4)
+(20)
+
+(21)
+
+T2
+(22)
+(22)
+T1
+
+T1
+
+FU(H4DO)-7
+
+T2
+FU-06656
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+
+Fuel tank
+Fuel tank band RH
+Fuel tank band LH
+Delivery tube
+Jet pump tube
+Fuel pump ASSY
+Fuel pump upper plate
+Fuel pump gasket
+
+(12)
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+
+Fuel sub level sensor upper plate
+Fuel sub level sensor gasket
+Fuel sub level sensor protector
+Fuel sub level sensor filter
+Stopper RH
+Stopper LH
+Retainer
+Heat shield cover
+
+(9)
+
+Fuel level sensor
+
+(20)
+
+Fuel tank protector RH
+
+(10)
+
+Fuel sub level sensor upper plate
+cushion
+Fuel sub level sensor
+
+(21)
+
+Fuel tank protector LH
+
+(22)
+
+Self-locking nut
+
+(11)
+
+FU(H4DO)-8
+
+(23)
+(24)
+
+Rubber cap
+Tube clamp
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 9 (0.9, 6.6)
+T2: 18 (1.8, 13.3)
+T3: 33 (3.4, 24.3)
+T4: <Ref. to FU(H4DO)-141, INSTALLATION, Fuel Pump.>
+T5: <Ref. to FU(H4DO)-150, INSTALLATION, Fuel Sub Level Sensor.>
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+6. FUEL LINE
+T5
+
+T5
+
+(29)
+T5
+(30)
+T4
+T2
+(27)
+(33)
+(32)
+
+(35)
+
+T1
+
+(34)
+(31)
+
+(28)
+(26)
+
+(14)
+
+T3
+
+(25)
+(24)
+
+(16)
+
+F
+
+(14)
+
+(18)
+
+(22)
+T3
+
+(21)
+T3
+
+D
+(20)
+E
+
+(23)
+
+(19)
+
+(14)
+(1)
+
+(17)
+
+C
+
+F
+(15)
+
+(4)
+
+A
+
+(5)
+
+T3
+D
+
+(3)
+(3)
+
+B
+
+(2)
+
+E
+(13)
+
+A
+(6)
+(7)
+
+(8)
+
+(12)
+
+(9)
+
+(11)
+
+C
+B
+
+(10)
+(11)
+
+FU-06733
+
+FU(H4DO)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Fuel delivery hose
+Evaporation hose A
+Clip
+Hose clamp
+Hose clamp bracket
+Fuel pipe ASSY
+Bushing
+Fuel pipe front grommet
+Pipe clamp
+Pipe clamp
+Pipe clamp
+Pipe clamp
+Fuel pipe rear grommet
+Clip
+
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+(25)
+(26)
+(27)
+(28)
+
+Evaporation hose B
+Leak check valve
+Drain tube B
+Drain tube C
+Leak check valve bracket
+Hose connector
+Hose connector
+Grommet
+Drain hose
+Drain separator
+Drain separator bracket
+Canister tube ASSY
+Canister
+Canister cover LH
+
+FU(H4DO)-10
+
+(29)
+(30)
+(31)
+(32)
+(33)
+(34)
+(35)
+
+Center canister cover
+Canister cover RH
+Clamp
+Fuel filler hose
+Clamp
+Evaporation hose C
+Quick connector
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 2 (0.2, 1.5)
+T2: 2.5 (0.3, 1.8)
+T3: 7.5 (0.8, 5.5)
+T4: 8 (0.8, 5.9)
+T5: 18 (1.8, 13.3)
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+7. FUEL FILLER PIPE
+
+T1
+
+(6)
+
+(5)
+(4)
+(3)
+
+(2)
+(1)
+
+T2
+
+T2
+
+T2
+
+FU-06040
+
+(1)
+(2)
+(3)
+
+Fuel filler pipe ASSY
+Air vent pipe
+Fuel filler pipe gasket
+
+(4)
+(5)
+(6)
+
+Fuel filler ring
+Fuel filler cap
+Clip
+
+FU(H4DO)-11
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 4.4 (0.4, 3.2)
+T2: 7.5 (0.8, 5.5)
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+8. FUEL PUMP
+(1)
+B
+(3)
+
+A
+
+B
+
+(4)
+
+(2)
+(5)
+
+(2)
+
+A
+(6)
+
+A
+(7)
+
+(10)
+(8)
+
+(9)
+
+FU-08399
+
+(1)
+(2)
+
+Fuel filter ASSY
+Pump module spring
+
+(5)
+(6)
+
+Fuel pump
+Support rubber cushion
+
+(8)
+(9)
+
+(3)
+
+Fuel pump harness
+
+(7)
+
+Fuel pump holder
+
+(10)
+
+(4)
+
+Gasket spacer
+
+FU(H4DO)-12
+
+Fuel chamber ASSY
+Fuel level sensor (model with fuel
+level sensor bent in 3 locations)
+Fuel level sensor (model with fuel
+level sensor bent in 2 locations)
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+
+9. ENGINE HARNESS
+• Structural diagram 1
+T1
+
+(3)
+
+(4)
+(5)
+
+(11)
+
+(6) (7) (8) (9) (10)
+
+(2)
+(1)
+(12)
+(13)
+(22)
+
+T2
+
+(21)
+(14)
+(20)
+
+(19) (18) (17) (16)
+(15)
+(35)
+(23)
+
+(24)
+
+(25)
+
+(34)
+
+(33)
+(32)
+
+(26)
+
+(31)
+
+(27)
+(28)
+
+(30)
+
+(29)
+FU-06472
+
+FU(H4DO)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+FUEL INJECTION (FUEL SYSTEMS)
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+(25)
+(26)
+(27)
+(28)
+(29)
+(30)
+(31)
+(32)
+(33)
+(34)
+(35)
+
+Tumble generator valve actuator RH
+Be careful of pinching when installing the intake manifold.
+Engine harness connector (16P)
+Engine harness connector (54P)
+Throttle position sensor connector
+Manifold pressure sensor connector
+Engine ground (2 locations)
+Crankshaft position sensor
+Knock sensor
+Purge control solenoid valve connector
+Tumble generator valve actuator LH
+Be careful of pinching when installing the intake manifold.
+Fuel injector (#4)
+Fuel injector (#2)
+Be careful of pinching when installing the intake manifold and A/C bracket.
+Power steering switch connector
+Engine coolant temperature sensor
+Secure the clip to the screw hole.
+Be careful of pinching when installing the intake manifold.
+Fuel injector (#1)
+EGR valve
+Fuel injector (#3)
+Oil pressure switch
+Engine oil temperature sensor
+Camshaft position sensor LH
+Intake oil control solenoid LH
+Secure the clip to the screw hole.
+Secure the clip to the screw hole.
+Secure the clip to the oval hole.
+Secure the clip to the screw hole.
+Secure the clip to the screw hole.
+Intake oil control solenoid RH
+Camshaft position sensor RH
+Maximum of 0 — 2 mm (0 — 0.079 in) gap is allowed.
+Secure the clip to the screw hole.
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.8, 5.5)
+T2: 19 (1.9, 14.0)
+
+FU(H4DO)-14
+

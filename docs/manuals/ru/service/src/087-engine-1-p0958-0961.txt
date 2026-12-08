@@ -1,0 +1,574 @@
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+19.List of Diagnostic Trouble Code (DTC)
+A: LIST
+DTC
+P0011
+
+Item
+Intake Camshaft Position - Timing
+Over-Advanced or System Performance (Bank 1)
+Crankshaft Position - Camshaft Position Correlation (Bank1)
+
+Note
+<Ref. to EN(H4DO)(diag)-94, DTC P0011 INTAKE CAMSHAFT POSITION TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 1), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-95, DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1), Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+P0018
+
+Crankshaft Position - Camshaft Position Correlation (Bank2)
+
+P0021
+
+Intake Camshaft Position - Timing
+Over-Advanced or System Performance (Bank 2)
+HO2S Heater Control Circuit (Bank 1
+Sensor 1)
+
+<Ref. to EN(H4DO)(diag)-96, DTC P0018 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK2), Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-97, DTC P0021 INTAKE CAMSHAFT POSITION TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 2), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-98, DTC P0030 HO2S HEATER CONTROL CIRCUIT (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+<Ref. to EN(H4DO)(diag)-100, DTC P0031 HO2S HEATER CONTROL CIRCUIT LOW (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-102, DTC P0032 HO2S HEATER CONTROL CIRCUIT HIGH (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-104, DTC P0037 HO2S HEATER CONTROL CIRCUIT LOW (BANK 1 SENSOR 2), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-106, DTC P0038 HO2S HEATER CONTROL CIRCUIT HIGH (BANK 1 SENSOR 2), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-108, DTC P0068 MAP/MAF - THROTTLE POSITION CORRELATION, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to EN(H4DO)(diag)-109, DTC P0101 MASS OR VOLUME AIR FLOW
+CIRCUIT RANGE/PERFORMANCE, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-110, DTC P0102 MASS OR VOLUME AIR FLOW
+CIRCUIT LOW INPUT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to EN(H4DO)(diag)-112, DTC P0103 MASS OR VOLUME AIR FLOW
+CIRCUIT HIGH INPUT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to EN(H4DO)(diag)-114, DTC P0107 MANIFOLD ABSOLUTE PRESSURE/BAROMETRIC PRESSURE CIRCUIT LOW INPUT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-116, DTC P0108 MANIFOLD ABSOLUTE PRESSURE/BAROMETRIC PRESSURE CIRCUIT HIGH INPUT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-118, DTC P0111 INTAKE AIR TEMPERATURE
+SENSOR 1 CIRCUIT RANGE/PERFORMANCE, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-119, DTC P0112 INTAKE AIR TEMPERATURE
+SENSOR 1 CIRCUIT LOW, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+
+P0016
+
+P0030
+
+P0031
+
+HO2S Heater Control Circuit Low
+(Bank 1 Sensor 1)
+
+P0032
+
+HO2S Heater Control Circuit High
+(Bank 1 Sensor 1)
+
+P0037
+
+HO2S Heater Control Circuit Low
+(Bank 1 Sensor 2)
+
+P0038
+
+HO2S Heater Control Circuit High
+(Bank 1 Sensor 2)
+
+P0068
+
+MAP/MAF - Throttle Position Correlation
+
+P0101
+
+Mass or Volume Air Flow Circuit
+Range/Performance
+
+P0102
+
+Mass or Volume Air Flow Circuit Low
+Input
+
+P0103
+
+Mass or Volume Air Flow Circuit High
+Input
+
+P0107
+
+Manifold Absolute Pressure/Barometric Pressure Circuit Low Input
+
+P0108
+
+Manifold Absolute Pressure/Barometric Pressure Circuit High Input
+
+P0111
+
+Intake Air Temperature Sensor 1 Circuit Range/Performance
+
+P0112
+
+Intake Air Temperature Sensor 1 Circuit Low
+
+EN(H4DO)(diag)-86
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+DTC
+
+Item
+
+Note
+
+P0113
+
+Intake Air Temperature Sensor 1 Circuit High
+
+P0117
+
+Engine Coolant Temperature Circuit
+Low
+
+P0118
+
+Engine Coolant Temperature Circuit
+High
+
+P0122
+
+Throttle/Pedal Position Sensor/Switch
+“A” Circuit Low
+
+P0123
+
+Throttle/Pedal Position Sensor/Switch
+“A” Circuit High
+
+P0125
+
+Insufficient Coolant Temperature for
+Closed Loop Fuel Control
+
+P0126
+
+Insufficient Engine Coolant Temperature for Stable Operation
+
+P0128
+
+Coolant Thermostat (Engine Coolant
+Temperature Below Thermostat Regulating Temperature)
+
+P0131
+
+O2 Sensor Circuit Low Voltage (Bank
+1 Sensor 1)
+
+P0132
+
+O2 Sensor Circuit High Voltage (Bank
+1 Sensor 1)
+
+P0133
+
+O2 Sensor Circuit Slow Response
+(Bank 1 Sensor 1)
+
+P0134
+
+O2 Sensor Circuit No Activity
+Detected (Bank 1 Sensor 1)
+
+P0137
+
+O2 Sensor Circuit Low Voltage (Bank
+1 Sensor 2)
+
+P0138
+
+O2 Sensor Circuit High Voltage (Bank
+1 Sensor 2)
+
+P013A
+
+O2 Sensor Slow Response - Rich to
+Lean (Bank 1 Sensor 2)
+
+P013B
+
+O2 Sensor Slow Response - Lean to
+Rich (Bank 1 Sensor 2)
+
+P013E
+
+O2 Sensor Delayed Response - Rich
+to Lean (Bank 1 Sensor 2)
+
+P013F
+
+O2 Sensor Delayed Response - Lean
+to Rich (Bank 1 Sensor 2)
+
+<Ref. to EN(H4DO)(diag)-121, DTC P0113 INTAKE AIR TEMPERATURE
+SENSOR 1 CIRCUIT HIGH, Diagnostic Procedure with Diagnostic Trouble
+Code (DTC).>
+<Ref. to EN(H4DO)(diag)-123, DTC P0117 ENGINE COOLANT TEMPERATURE CIRCUIT LOW, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to EN(H4DO)(diag)-125, DTC P0118 ENGINE COOLANT TEMPERATURE CIRCUIT HIGH, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to EN(H4DO)(diag)-127, DTC P0122 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “A” CIRCUIT LOW, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-129, DTC P0123 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “A” CIRCUIT HIGH, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-131, DTC P0125 INSUFFICIENT COOLANT TEMPERATURE FOR CLOSED LOOP FUEL CONTROL, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-132, DTC P0126 INSUFFICIENT ENGINE COOLANT TEMPERATURE FOR STABLE OPERATION, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-133, DTC P0128 COOLANT THERMOSTAT
+(ENGINE COOLANT TEMPERATURE BELOW THERMOSTAT REGULATING
+TEMPERATURE), Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to EN(H4DO)(diag)-134, DTC P0131 O2 SENSOR CIRCUIT LOW
+VOLTAGE (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-136, DTC P0132 O2 SENSOR CIRCUIT HIGH
+VOLTAGE (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-138, DTC P0133 O2 SENSOR CIRCUIT SLOW
+RESPONSE (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-139, DTC P0134 O2 SENSOR CIRCUIT NO
+ACTIVITY DETECTED (BANK 1 SENSOR 1), Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-141, DTC P0137 O2 SENSOR CIRCUIT LOW
+VOLTAGE (BANK 1 SENSOR 2), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-143, DTC P0138 O2 SENSOR CIRCUIT HIGH
+VOLTAGE (BANK 1 SENSOR 2), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-145, DTC P013A O2 SENSOR SLOW RESPONSE
+- RICH TO LEAN (BANK 1 SENSOR 2), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-146, DTC P013B O2 SENSOR SLOW RESPONSE
+- LEAN TO RICH (BANK 1 SENSOR 2), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-146, DTC P013E O2 SENSOR DELAYED
+RESPONSE - RICH TO LEAN (BANK 1 SENSOR 2), Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-146, DTC P013F O2 SENSOR DELAYED
+RESPONSE - LEAN TO RICH (BANK 1 SENSOR 2), Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-87
+
+12FO_US.book
+
+88 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+DTC
+P0140
+
+Item
+O2 Sensor Circuit No Activity
+Detected (Bank1 Sensor2)
+
+P0141
+
+O2 Sensor Heater Circuit (Bank1
+Sensor2)
+
+P014C
+
+O2 Sensor Slow Response - Rich to
+Lean (Bank 1 Sensor 1)
+
+P014D
+
+O2 Sensor Slow Response - Lean to
+Rich (Bank 1 Sensor 1)
+
+P015A
+
+O2 Sensor Delayed Response - Rich
+to Lean (Bank 1 Sensor 1)
+
+P015B
+
+O2 Sensor Delayed Response - Lean
+to Rich (Bank 1 Sensor 1)
+
+P0171
+
+System Too Lean (Bank 1)
+
+P0172
+
+System Too Rich (Bank 1)
+
+P0196
+
+Engine Oil Temperature Sensor Circuit Range/Performance
+
+P0197
+
+Engine Oil Temperature Sensor Low
+
+P0198
+
+Engine Oil Temperature Sensor High
+
+P0201
+
+Injector #1
+
+P0202
+
+Injector #2
+
+P0203
+
+Injector #3
+
+P0204
+
+Injector #4
+
+P0222
+
+Throttle/Pedal Position Sensor/Switch
+“B” Circuit Low
+
+P0223
+
+Throttle/Pedal Position Sensor/Switch
+“B” Circuit High
+
+P0301
+
+Cylinder 1 Misfire Detected
+
+P0302
+
+Cylinder 2 Misfire Detected
+
+P0303
+
+Cylinder 3 Misfire Detected
+
+P0304
+
+Cylinder 4 Misfire Detected
+
+P0327
+
+Knock Sensor 1 Circuit Low (Bank 1
+or Single Sensor)
+
+Note
+<Ref. to EN(H4DO)(diag)-147, DTC P0140 O2 SENSOR CIRCUIT NO
+ACTIVITY DETECTED (BANK1 SENSOR2), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-149, DTC P0141 O2 SENSOR HEATER CIRCUIT
+(BANK1 SENSOR2), Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to EN(H4DO)(diag)-150, DTC P014C O2 SENSOR SLOW RESPONSE
+- RICH TO LEAN (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-150, DTC P014D O2 SENSOR SLOW RESPONSE
+- LEAN TO RICH (BANK 1 SENSOR 1), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-150, DTC P015A O2 SENSOR DELAYED
+RESPONSE - RICH TO LEAN (BANK 1 SENSOR 1), Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-150, DTC P015B O2 SENSOR DELAYED
+RESPONSE - LEAN TO RICH (BANK 1 SENSOR 1), Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-150, DTC P0171 SYSTEM TOO LEAN (BANK 1),
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-151, DTC P0172 SYSTEM TOO RICH (BANK 1),
+Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-153, DTC P0196 ENGINE OIL TEMPERATURE
+SENSOR CIRCUIT RANGE/PERFORMANCE, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-154, DTC P0197 ENGINE OIL TEMPERATURE
+SENSOR LOW, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-156, DTC P0198 ENGINE OIL TEMPERATURE
+SENSOR HIGH, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-158, DTC P0201 INJECTOR #1, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-160, DTC P0202 INJECTOR #2, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-160, DTC P0203 INJECTOR #3, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-160, DTC P0204 INJECTOR #4, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-161, DTC P0222 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “B” CIRCUIT LOW, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-163, DTC P0223 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “B” CIRCUIT HIGH, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-165, DTC P0301 CYLINDER 1 MISFIRE
+DETECTED, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-165, DTC P0302 CYLINDER 2 MISFIRE
+DETECTED, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-165, DTC P0303 CYLINDER 3 MISFIRE
+DETECTED, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-166, DTC P0304 CYLINDER 4 MISFIRE
+DETECTED, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-171, DTC P0327 KNOCK SENSOR 1 CIRCUIT
+LOW (BANK 1 OR SINGLE SENSOR), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+
+EN(H4DO)(diag)-88
+
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+DTC
+P0328
+
+P0335
+
+P0336
+
+P0340
+
+P0345
+
+P0351
+
+P0352
+
+P0353
+
+P0354
+
+P0400
+P0420
+
+P0441
+
+P0451
+
+P0452
+
+P0453
+
+P0455
+
+P0456
+
+P0458
+
+P0459
+
+Item
+Knock Sensor 1 Circuit High (Bank 1
+or Single Sensor)
+
+Note
+<Ref. to EN(H4DO)(diag)-173, DTC P0328 KNOCK SENSOR 1 CIRCUIT
+HIGH (BANK 1 OR SINGLE SENSOR), Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+Crankshaft Position Sensor “A” Circuit <Ref. to EN(H4DO)(diag)-175, DTC P0335 CRANKSHAFT POSITION SENSOR “A” CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+Crankshaft Position Sensor “A” Circuit <Ref. to EN(H4DO)(diag)-177, DTC P0336 CRANKSHAFT POSITION SENRange/Performance
+SOR “A” CIRCUIT RANGE/PERFORMANCE, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+Camshaft Position Sensor “A” Circuit <Ref. to EN(H4DO)(diag)-178, DTC P0340 CAMSHAFT POSITION SENSOR
+(Bank 1 or Single Sensor)
+“A” CIRCUIT (BANK 1 OR SINGLE SENSOR), Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+Camshaft Position Sensor “A” Circuit <Ref. to EN(H4DO)(diag)-180, DTC P0345 CAMSHAFT POSITION SENSOR
+(Bank 2)
+“A” CIRCUIT (BANK 2), Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+Ignition Coil A Primary/Secondary
+<Ref. to EN(H4DO)(diag)-182, DTC P0351 IGNITION COIL A PRIMARY/
+Circuit
+SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+Ignition Coil B Primary/Secondary
+<Ref. to EN(H4DO)(diag)-184, DTC P0352 IGNITION COIL B PRIMARY/
+Circuit
+SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+Ignition Coil C Primary/Secondary
+<Ref. to EN(H4DO)(diag)-184, DTC P0353 IGNITION COIL C PRIMARY/
+Circuit
+SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+Ignition Coil D Primary/Secondary
+<Ref. to EN(H4DO)(diag)-184, DTC P0354 IGNITION COIL D PRIMARY/
+Circuit
+SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+Exhaust Gas Recirculation Flow
+<Ref. to EN(H4DO)(diag)-185, DTC P0400 EXHAUST GAS RECIRCULATION
+FLOW, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Catalyst System Efficiency Below
+<Ref. to EN(H4DO)(diag)-186, DTC P0420 CATALYST SYSTEM EFFICIENCY
+Threshold (Bank 1)
+BELOW THRESHOLD (BANK 1), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Evaporative Emission Cont. Sys.
+<Ref. to EN(H4DO)(diag)-190, DTC P0441 EVAPORATIVE EMISSION CONT.
+Incorrect Purge Flow
+SYS. INCORRECT PURGE FLOW, Diagnostic Procedure with Diagnostic
+Trouble Code (DTC).>
+Evaporative Emission System Pres<Ref. to EN(H4DO)(diag)-191, DTC P0451 EVAPORATIVE EMISSION SYSsure Sensor/Switch Range/PerforTEM PRESSURE SENSOR/SWITCH RANGE/PERFORMANCE, Diagnostic
+mance
+Procedure with Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Pres<Ref. to EN(H4DO)(diag)-192, DTC P0452 EVAPORATIVE EMISSION SYSsure Sensor/Switch Low
+TEM PRESSURE SENSOR/SWITCH LOW, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Pres<Ref. to EN(H4DO)(diag)-194, DTC P0453 EVAPORATIVE EMISSION SYSsure Sensor/Switch High
+TEM PRESSURE SENSOR/SWITCH HIGH, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Leak
+<Ref. to EN(H4DO)(diag)-196, DTC P0455 EVAPORATIVE EMISSION SYSDetected (Large Leak)
+TEM LEAK DETECTED (LARGE LEAK), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+Evaporative Emission Control Sys<Ref. to EN(H4DO)(diag)-197, DTC P0456 EVAPORATIVE EMISSION CONtem Leak Detected (Very Small Leak) TROL SYSTEM LEAK DETECTED (VERY SMALL LEAK), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to EN(H4DO)(diag)-198, DTC P0458 EVAPORATIVE EMISSION SYSEvaporative Emission System Purge
+TEM PURGE CONTROL VALVE CIRCUIT LOW, Diagnostic Procedure with
+Control Valve Circuit Low
+Diagnostic Trouble Code (DTC).>
+Evaporative Emission System Purge
+<Ref. to EN(H4DO)(diag)-200, DTC P0459 EVAPORATIVE EMISSION SYSControl Valve Circuit High
+TEM PURGE CONTROL VALVE CIRCUIT HIGH, Diagnostic Procedure with
+Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-89
+

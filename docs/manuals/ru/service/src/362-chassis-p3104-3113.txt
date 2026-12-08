@@ -1,0 +1,1048 @@
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AM:DTC C0057 ECM CONTROL SYSTEM
+DTC DETECTING CONDITION:
+Cooperation control prohibition of ECM
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+NOTE:
+Warning lights go off if the cooperation control of ECM returns.
+1
+
+2
+3
+
+Step
+CHECK WARNING LIGHT.
+Check whether the VDC warning light illuminates after driving for 1 minute or more at a
+speed of 10 km/h or more.
+
+Check
+Yes
+Does the VDC warning light illu- Go to step 2.
+minate?
+
+CHECK POOR CONTACT OF CONNECIs there poor contact of ECM
+TORS.
+connector?
+CHECK ECM.
+Is ECM normal?
+Refer to the basic diagnostic procedure for each
+engine (diagnostics).
+
+4
+
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+
+Is the same DTC displayed?
+
+5
+
+CHECK OTHER DTC DETECTION.
+
+Is any other DTC displayed?
+
+VDC(diag)-80
+
+No
+VDC is normal.
+Perform the Clear
+Memory Mode.
+NOTE:
+DTC may be recorded if cranking
+is performed during driving.
+Repair the connec- Go to step 3.
+tor.
+Go to step 4.
+Replace the ECM.
+<Ref. to
+FU(H4DO)-101,
+Engine Control
+Module (ECM).>
+<Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+Replace the
+Go to step 5.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AN:DTC C0071 STEERING ANGLE SENSOR OFFSET IS TOO BIG
+DTC DETECTING CONDITION:
+Defective steering angle sensor
+TROUBLE SYMPTOM:
+VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+1 2 3 4
+
+B310
+22
+
+1
+
+23
+
+24
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+25
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+Step
+Check
+Yes
+Is the deviation from the center Go to step 2.
+CHECK STEERING WHEEL.
+1) Drive the vehicle on a flat road.
+of steering wheel less than 5°?
+2) Park the vehicle straight.
+3) Check the steering wheel for deviation from
+center.
+
+VDC(diag)-81
+
+No
+Perform the centering adjustment
+of steering wheel.
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+3
+
+Step
+CHECK VDCCM&H/U.
+1) Turn the ignition switch to OFF.
+2) Connect all connectors.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK OTHER DTC DETECTION.
+
+Check
+Is the same DTC displayed?
+
+Is any other DTC displayed?
+
+VDC(diag)-82
+
+Yes
+No
+Replace the
+Go to step 3.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AO:DTC C0071 CHANGE RANGE OF STEERING ANGLE SENSOR IS TOO BIG
+DTC DETECTING CONDITION:
+Defective steering angle sensor
+TROUBLE SYMPTOM:
+VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+B310
+
+1 2 3 4
+
+22
+
+1
+
+23
+
+24
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+25
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+Step
+CHECK VDCCM&H/U.
+1) Turn the ignition switch to OFF.
+2) Connect all connectors.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+
+Check
+Is the same DTC displayed?
+
+VDC(diag)-83
+
+Yes
+No
+Replace the
+Go to step 2.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+Step
+CHECK OTHER DTC DETECTION.
+
+Check
+Is any other DTC displayed?
+
+VDC(diag)-84
+
+Yes
+No
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AP:DTC C0071 STEER ANGLE SENSOR OP
+DTC DETECTING CONDITION:
+Signal does not come from steering angle sensor.
+TROUBLE SYMPTOM:
+VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+B310
+
+1 2 3 4
+
+22
+
+1
+
+23
+
+24
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+25
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+Step
+CHECK POWER SUPPLY FOR STEERING
+ANGLE SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from steering
+angle sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between steering
+angle sensor and chassis ground.
+Connector & terminal
+(B231) No. 4 (+) — Chassis ground (–):
+
+Check
+Is the voltage 10 — 15 V?
+
+VDC(diag)-85
+
+Yes
+Go to step 2.
+
+No
+Repair the steering
+angle sensor
+power supply circuit.
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+No
+CHECK GROUND CIRCUIT OF STEERING
+Is the resistance less than 10 Go to step 3.
+Repair ground cirANGLE SENSOR.
+Ω?
+cuit in the steering
+Measure the resistance between steering angle
+angle sensor.
+sensor and chassis ground.
+Connector & terminal
+(B231) No. 3 — Chassis ground:
+CHECK STEERING ANGLE SENSOR HAR- Is the resistance less than 1 Ω? Go to step 4.
+Repair the harness
+NESS.
+between the steer1) Disconnect the connector from the
+ing angle sensor
+VDCCM&H/U.
+and VDCCM&H/U.
+2) Measure the resistance between
+VDCCM&H/U and steering angel sensor.
+Connector & terminal
+(B231) No. 1 — (B310) No. 10:
+(B231) No. 2 — (B310) No. 35:
+CHECK GROUND SHORT CIRCUIT OF
+Is the resistance 1 MΩ or
+Go to step 5.
+Repair the harness
+STEERING ANGLE SENSOR HARNESS.
+more?
+between the steerMeasure the resistance between steering angle
+ing angle sensor
+sensor and chassis ground.
+and VDCCM&H/U.
+Connector & terminal
+(B231) No. 1 — Chassis ground:
+(B231) No. 2 — Chassis ground:
+CHECK STEERING ANGLE SENSOR.
+Is the same DTC displayed?
+Go to step 6.
+Go to step 7.
+1) Turn the ignition switch to OFF.
+2) Connect all connectors.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+Replace the
+Go to step 8.
+1) Turn the ignition switch to OFF.
+VDCCM only.
+2) Replace the steering angle sensor. <Ref. to
+<Ref. to VDC-11,
+VDC-21, Steering Angle Sensor.>
+REPLACEMENT,
+3) Clear the memory. <Ref. to VDC(diag)-25,
+VDC Control ModClear Memory Mode.>
+ule and Hydraulic
+4) Perform the Inspection Mode. <Ref. to
+Control Unit
+VDC(diag)-24, Inspection Mode.>
+(VDCCM&H/U).>
+5) Read the DTC.
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- Original steering
+nosis according to angle sensor malDTC. <Ref. to
+function
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-86
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AQ:DTC C0071 STEERING ANGLE SENSOR MALFUNCTION
+DTC DETECTING CONDITION:
+Defective steering angle sensor
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+NOTE:
+• Warning light does not illuminate though problem is detected.
+• The ABS and VDC operate normally if voltage returns.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+1 2 3 4
+
+B310
+22
+
+1
+
+23
+
+24
+
+25
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+VDC(diag)-87
+
+12FO_US.book
+
+88 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+5
+
+Step
+Check
+CHECK POWER SUPPLY FOR STEERING
+Is the voltage 10 — 15 V?
+ANGLE SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from steering
+angle sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between steering
+angle sensor and chassis ground.
+Connector & terminal
+(B231) No. 4 (+) — Chassis ground (–):
+Is the resistance less than 10
+CHECK GROUND CIRCUIT OF STEERING
+Ω?
+ANGLE SENSOR.
+Measure the resistance between steering angle
+sensor and chassis ground.
+Connector & terminal
+(B231) No. 3 — Chassis ground:
+CHECK STEERING ANGLE SENSOR.
+Is the same DTC displayed?
+1) Turn the ignition switch to OFF.
+2) Connect all connectors.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+1) Turn the ignition switch to OFF.
+2) Replace the steering angle sensor. <Ref. to
+VDC-21, Steering Angle Sensor.>
+3) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+4) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+
+6
+
+CHECK OTHER DTC DETECTION.
+
+1
+
+2
+
+3
+
+4
+
+Is any other DTC displayed?
+
+VDC(diag)-88
+
+Yes
+Go to step 2.
+
+No
+Repair the steering
+angle sensor
+power supply circuit.
+
+Go to step 3.
+
+Repair ground circuit in the steering
+angle sensor.
+
+Go to step 4.
+
+Go to step 5.
+
+Replace the
+Go to step 6.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+Perform the diag- Original steering
+nosis according to angle sensor malDTC. <Ref. to
+function
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AR:DTC C0072 ABNORMAL YAW RATE SENSOR OUTPUT
+DTC DETECTING CONDITION:
+Defective yaw rate sensor
+TROUBLE SYMPTOM:
+VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+B310
+
+1 2 3 4
+
+22
+
+1
+
+23
+
+24
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+25
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+2
+
+Step
+INTERVIEW CUSTOMERS.
+Check if the vehicle ran the road with banks or
+sandy surface (which does not mean a dirt
+road).
+
+CHECK YAW RATE & G SENSOR INSTALLATION.
+
+Check
+Did the vehicle run the road
+with banks or sandy surface
+(which does not mean a dirt
+road)?
+
+Yes
+No
+VDCCM&H/U may Go to step 2.
+record DTC when
+the vehicle ran the
+road with banks or
+sandy surface
+(which does not
+mean a dirt road).
+Is the yaw rate & G sensor
+Go to step 3.
+Tighten the yaw
+installation bolt tightened to 7.5
+rate & G sensor
+N·m (0.76 kgf-m, 5.5 ft-lb)?
+attachment bolt.
+
+VDC(diag)-89
+

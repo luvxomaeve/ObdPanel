@@ -1,0 +1,345 @@
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LIGHTING SYSTEM
+
+1. General Description
+A: SPECIFICATION
+Low beam (Halogen type)
+Low beam (HID type)
+High beam
+
+Headlight
+
+12 V — 55 W
+12 V — 35 W
+12 V — 60 W
+12 V — 21 W
+12 V — 5 W
+12 V — 51 W
+12 V — 1.4 W (LED)
+12 V — 5 W
+12 V — 5 / 21 W
+12 V — 21 W
+12 V — 21 W
+12 V — 5 W
+12 V — 3.3 W (LED)
+12 V — 3.8 W (LED)
+12 V — 8 W
+12 V — 8 W
+12 V — 13 W
+12 V — 5 W
+
+Front turn signal light
+Parking light
+Front fog light
+Side turn signal light
+Front side marker light
+Tail/stop light
+Turn signal light
+Back-up light
+
+Rear combination light
+License plate light
+
+9 light bulb type
+12 light bulb type
+
+High-mounted stop light
+Room light
+Spot map light
+Luggage room light
+Door step light
+
+B: CAUTION
+• Before removing or installing parts, always disconnect the battery ground cable from battery. When replacing the audio, control module and other parts provided with memory functions, record the memory contents
+before disconnecting the battery ground cable. Otherwise, the memory is cleared.
+• Reassemble the parts in the reverse order of disassembly procedure unless otherwise indicated.
+• Connect the connectors securely during reassembly.
+• After reassembly, make sure that the functional parts operate normally.
+• Yellow connectors and harnesses with yellow tapes around them are the connectors and harnesses for the
+airbag system. Using a tester above such circuits may cause malfunction of airbag system. Follow the cautions for the airbag system in this case. <Ref. to AB-5, CAUTION, General Description.>
+• Be careful not to damage the airbag system wiring harness when servicing electrical parts and switches.
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance and voltage.
+
+LI-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Headlight and Tail Light System
+LIGHTING SYSTEM
+
+2. Headlight and Tail Light System
+
+4. TAIL AND ILLUMINATION RELAY
+1) Connect terminal No. 4 to the battery positive
+terminal and terminal No. 3 to the battery ground
+terminal, and check the resistance between tail and
+illumination relay terminals.
+
+A: WIRING DIAGRAM
+1. HALOGEN TYPE HEADLIGHT
+Refer to “Headlight System” in the wiring diagram.
+<Ref. to WI-104, WIRING DIAGRAM, Headlight
+System.>
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+2. HID TYPE HEADLIGHT
+Refer to “Headlight System” in the wiring diagram.
+<Ref. to WI-104, WIRING DIAGRAM, Headlight
+System.>
+
+(3)
+
+(4)
+
+3. CLEARANCE LIGHT AND ILLUMINATION LIGHT
+
+LI-00001
+
+Continuity
+Yes
+No
+
+Refer to “Clearance Light and Illumination Light
+System” in the wiring diagram. <Ref. to WI-113,
+WIRING DIAGRAM, Clearance Light and Illumination Light System.>
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+
+B: INSPECTION
+
+2) If the result of the inspection is not at the standard value, replace the tail & illumination relay.
+
+1. LIGHTING SWITCH
+
+C: NOTE
+
+Measure the resistance between lighting switch terminals. <Ref. to LI-10, INSPECTION, Combination
+Switch (Light).>
+
+For operation procedures of each component of the
+headlight and tail light system, refer to the respective section.
+• Headlight Assembly: <Ref. to LI-18, Headlight
+Assembly.>
+• Headlight bulb: <Ref. to LI-21, Headlight Bulb.>
+• Combination switch (light): <Ref. to LI-10, Combination Switch (Light).>
+• Combination base switch: <Ref. to LI-17, Combination Base Switch Assembly.>
+• License plate light: <Ref. to LI-34, License Plate
+Light.>
+• Parking light bulb: <Ref. to LI-24, Clearance/
+Parking Light Bulb.>
+• Rear combination light assembly: <Ref. to LI-30,
+Rear Combination Light Assembly.>
+• Tail light/stop light bulb: <Ref. to LI-31, Tail/Stop
+Light Bulb.>
+• Front side marker light bulb: <Ref. to LI-25, Front
+Side Marker Light Bulb.>
+
+2. DIMMER & PASSING SWITCH
+Measure the resistance between dimmer & passing
+switch terminals. <Ref. to LI-10, INSPECTION,
+Combination Switch (Light).>
+
+3. HEADLIGHT RELAY
+1) Connect terminal No. 4 to the battery positive
+terminal and the terminal No. 3 to the battery negative terminal, and check the resistance value between the headlight relay terminals.
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+
+LI-00001
+
+Continuity
+Yes
+No
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+
+2) Replace the headlight relay if the inspection result is not within the standard value.
+
+LI-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Day Time Running Light System
+LIGHTING SYSTEM
+
+3. Day Time Running Light System
+A: WIRING DIAGRAM
+Refer to “Headlight System” in the wiring diagram. <Ref. to WI-104, WIRING DIAGRAM, Headlight System.>
+
+B: INSPECTION
+1. DAYTIME RUNNING LIGHT MODULE CHECK
+Step
+1
+
+Check
+Is DTC displayed?
+
+CHECK DTC.
+1) Prepare the Subaru Select Monitor kit.
+2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select the {Diagnostic Code(s) Display}.
+CHECK INPUT SIGNAL.
+Is the input signal normal?
+1) From the state in step 1), select {Integ. unit
+mode}.
+2) Select the following input signals.
+(1) Parking Brake Switch Input
+(2) Shift position
+(3) Lighting II Switch Input
+CHECK RELAY.
+Is the relay OK?
+Check the daytime running light relay.
+CHECK HARNESS.
+Is harness normal?
+
+2
+
+3
+4
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC.
+
+Go to step 3.
+
+Check the defective part.
+
+Go to step 4.
+
+Replace the relay.
+
+Replace the body
+integrated unit.
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+Repair or replace
+the harness.
+
+2. DAYTIME RUNNING LIGHT RELAY
+1) Check the resistance between the daytime running relay terminals when connecting terminal No. 3 to the
+battery positive terminal and terminal No. 5 to the battery ground terminal.
+(7)
+(4)
+(7)
+(6)
+
+(6)
+(3)
+
+(3)
+
+(5)
+
+(5)
+(4)
+LI-00829
+
+Continuity
+Yes
+No
+Yes
+No
+
+Terminal No.
+7 and 6
+7 and 4
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+1 MΩ or more
+Less than 1 Ω
+
+2) Replace the daytime running light relay if the inspection result is not within the standard value.
+
+LI-4
+

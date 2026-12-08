@@ -1,0 +1,896 @@
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+3. General Description
+
+3. ATF LEVEL
+
+A: CAUTION
+
+Make sure that ATF level is the specified amount.
+<Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+
+1. SUPPLEMENTAL RESTRAINT SYSTEM
+“AIRBAG”
+
+(A)
+
+CAUTION:
+• All the airbag system wiring harnesses and
+connectors are colored yellow. Do not use an
+electric test equipment to check these circuits.
+• Be careful not to damage the airbag system
+wiring harness when performing TCM diagnostics or servicing.
+
+(C)
+
+(E)
+
+B: INSPECTION
+1. BATTERY
+Measure the battery voltage and specific gravity of
+the electrolyte.
+
+(B)
+
+(C)
+(D)
+AT-06164
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+2. MEASUREMENT
+When measuring the voltage and resistance of the
+ECM, TCM or each sensor, use a tapered pin with
+a diameter of less than 0.64 mm (0.025 in) in order
+to avoid poor contact. Do not insert a pin of more
+than 0.65 mm (0.026 in) diameter.
+
+COLD
+L
+
+F
+
+(D)
+
+L
+F
+HOT
+
+The airbag system wiring harness is routed near
+the TCM.
+
+Level gauge
+Inspection position when “HOT”
+Upper level
+Lower level
+Inspection position when “COLD”
+
+4. FRONT DIFFERENTIAL OIL LEVEL
+Make sure the front differential oil level is the specified amount. <Ref. to 4AT-29, INSPECTION, Differential Gear Oil.>
+(A)
+
+Standard voltage:
+12 V or more
+
+(B)
+
+(A)
+
+(C)
+
+Specific gravity:
+1.260 or more
+
+2. TRANSMISSION GROUND
+Make sure that the ground terminal bolt is tightened
+securely.
+• Chassis side
+
+AT-04863
+
+(A) Oil level gauge
+(B) Upper level
+(C) Lower level
+
+Tightening torque:
+13 N·m (1.3 kgf-m, 9.6 ft-lb)
+
+5. OPERATION OF SELECT LEVER
+Make sure there is no noise, dragging or contact
+pattern in each select lever range.
+WARNING:
+Stop the engine while checking the operation of
+the select lever.
+AT-01464
+
+4AT(diag)-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Oscilloscope
+
+REMARKS
+Used for measuring resistance, voltage and current.
+Used for measuring the sensor.
+
+4AT(diag)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+4. Electrical Component Location
+A: LOCATION
+1. CONTROL MODULE
+(1)
+
+(5)
+
+(3)
+
+(4)
+
+(2) (6)
+AT-06078
+
+(1)
+
+Engine control module (ECM)
+
+(3)
+
+(2)
+
+AT OIL TEMP light
+
+(4)
+
+Transmission control module
+(TCM)
+Data link connector
+
+4AT(diag)-7
+
+(5)
+
+Body integrated unit
+
+(6)
+
+AWD light
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+(1)
+
+AT-06137
+
+(6)
+
+(2)
+
+AT-06228
+
+(4)
+
+(3)
+
+AT-04854
+
+(5)
+
+AT-04851
+
+4AT(diag)-8
+
+AT-06211
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+2. SENSOR
+(3)
+
+(5)
+
+(4) (1) (2)
+AT-06081
+
+(1)
+(2)
+
+Accelerator pedal position sensor
+Front vehicle speed sensor
+
+(3)
+(4)
+
+Inhibitor switch
+Torque converter turbine speed
+sensor
+
+4AT(diag)-9
+
+(5)
+
+ATF temperature sensor
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+(2)
+
+(1)
+
+AT-00375
+
+AT-06083
+
+(4)
+
+(3)
+
+AT-04909
+
+(5)
+
+AT-06085
+
+4AT(diag)-10
+
+AT-06084
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+3. SOLENOID
+
+(7)
+
+(1)
+
+(2)
+
+(6)
+
+(3)
+
+(5)
+
+(4)
+AT-06165
+
+(1)
+(2)
+(3)
+
+Line pressure linear solenoid
+High clutch duty solenoid
+2-4 brake duty solenoid
+
+(4)
+(5)
+
+(2) (3)
+
+(4)
+
+(7) (6)
+
+(5)
+
+Low & reverse duty solenoid
+Low clutch duty solenoid
+
+(1)
+
+AT-04843
+
+4AT(diag)-11
+
+(6)
+(7)
+
+Transfer duty solenoid
+Lock-up duty solenoid
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Control Module (TCM) I/O Signal
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+5. Transmission Control Module (TCM) I/O Signal
+A: ELECTRICAL SPECIFICATION
+
+TO
+
+TO
+
+B 54
+
+7 6 5 4 3
+2 1
+19 18 17 16 15 14 13 12 11 10 9 8
+27 26
+25 24
+23 22 21 20
+35 34
+33 32
+31 30 29 28
+
+B 55
+
+6 5
+4 3 2 1
+16 15 14 13 12 11 10 9 8 7
+27 26 25 24 23 22 21 20 19 18 17
+35 34 33 32 31
+30 29 28
+
+AT-04576
+
+Item
+
+Backup power supply
+
+Ignition power supply
+
+“P” range
+Switch
+
+“R” range switch
+
+Check with ignition switch ON.
+Measured terminal (Connector &
+Measuring conTerminal No.)
+dition
+Positive terminal Ground terminal
+(B54) No. 25
+Ignition switch
+(B54) No. 26
+Chassis ground
+OFF
+(B54) No. 27
+(B54) No. 1
+Ignition switch
+Chassis ground
+ON
+(B54) No. 2
+
+(B55) No. 14
+
+(B55) No. 13
+
+Chassis ground
+
+Chassis ground
+
+Inhibitor switch
+“N” range switch
+
+“D” range switch
+
+(B55) No. 11
+
+(B55) No. 10
+
+Chassis ground
+
+Chassis ground
+
+4AT(diag)-12
+
+Select lever in
+“P” range
+Select lever in
+any other than
+“P” range
+Select lever in
+“R” range
+Select lever in
+any other than
+“R” range
+Select lever in
+“N” range
+Select lever in
+any other than
+“N” range
+Select lever in
+“D” range
+Select lever in
+any other than
+“D” range
+
+Voltage (V)
+
+Resistance (Ω)
+
+10 — 13
+
+—
+
+10 — 13
+
+—
+
+Less than 1
+—
+8 or more
+Less than 1
+—
+8 or more
+Less than 1
+—
+8 or more
+Less than 1
+—
+8 or more
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Control Module (TCM) I/O Signal
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+Item
+
+ATF temperature sensor
+
+ATF temperature sensor ground
+
+Front vehicle speed sensor
+
+Front vehicle speed sensor ground
+
+Check with ignition switch ON.
+Measured terminal (Connector &
+Measuring conTerminal No.)
+dition
+Positive terminal Ground terminal
+ATF temperature 20°C (68°F)
+(B55) No. 23
+(B55) No. 12
+ATF temperature 80°C
+(176°F)
+(B55) No. 12
+Chassis ground
+—
+Vehicle stopped
+Vehicle speed
+(B55) No. 27
+(B55) No. 16
+20 km/h (12
+MPH) or more
+(B55) No. 16
+Chassis ground
+—
+
+Torque converter turbine speed
+sensor
+
+(B55) No. 1
+
+Torque converter turbine speed
+sensor ground
+
+(B55) No. 2
+
+Line pressure linear solenoid
+
+Line pressure linear solenoid
+ground
+
+Lock-up duty solenoid
+
+Transfer duty solenoid
+
+(B55) No. 4
+
+(B55) No. 3
+
+(B55) No. 6
+
+(B55) No. 5
+
+Engine idling
+after warm up
+(“D” range)
+Engine idling
+after warm up
+(“N” range)
+
+(B55) No. 2
+
+Chassis ground
+
+(B55) No. 3
+
+Chassis ground
+
+Chassis ground
+
+Chassis ground
+
+2-4 brake duty solenoid
+
+(B54) No. 4
+
+Chassis ground
+
+High clutch duty solenoid
+
+(B54) No. 6
+
+Chassis ground
+
+Low clutch duty solenoid
+
+(B54) No. 7
+
+Chassis ground
+
+Low & reverse duty solenoid
+
+(B54) No. 5
+
+Chassis ground
+
+Resistance (Ω)
+
+3.5 — 4.3
+
+2.5 k — 7 k
+
+1.0 — 2.2
+
+300 — 800
+
+0
+0
+
+Less than 1
+
+1 or more
+(AC range)
+
+450 — 650
+
+—
+
+—
+
+0
+450 — 650
+1 or more
+(AC range)
+
+—
+
+—
+
+Ignition switch
+ON
+“R” range throttle fully closed
+after engine
+warm up.
+
+3.7 — 7.7
+
+Ignition switch
+ON
+“R” range throttle fully open
+after engine
+warm up.
+
+1.1 — 5.1
+
+—
+
+Less than 1
+
+When lock up
+occurs.
+When lock up is
+released.
+With fuse
+installed to FWD
+switch
+With fuse
+removed from
+FWD switch (1st
+gear)
+2nd or 4th gear
+“P” or “N” range
+3rd or 4th gear
+“P” or “N” range
+1st or 2nd gear
+“P” or “N” range
+Except “1” range
+“1” range signal
+
+4AT(diag)-13
+
+Voltage (V)
+
+—
+
+4.0 — 6.0
+
+Less than 1
+
+10.5 or more
+2.0 — 4.5
+Less than 1
+Less than 1
+2.0 — 4.5
+2.0 — 3.0
+Less than 1
+5.0 or more
+Less than 1
+5.0 or more
+Less than 1
+5.0 or more
+5.0 or more
+2.5 — 5.0
+
+2.0 — 4.5
+2.0 — 4.5
+2.0 — 4.5
+2.0 — 4.5
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Control Module (TCM) I/O Signal
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+Item
+
+FWD switch
+CAN communication signal (+)
+CAN communication signal (–)
+
+Check with ignition switch ON.
+Measured terminal (Connector &
+Measuring conTerminal No.)
+dition
+Positive terminal Ground terminal
+Fuse removed
+(B54) No. 10
+Chassis ground
+Fuse installed
+(B55) No. 18
+Chassis ground
+Ignition switch
+ON
+(B55) No. 17
+Chassis ground
+
+Voltage (V)
+10.5 or more
+Less than 1
+Pulse signal
+Pulse signal
+
+Resistance (Ω)
+
+—
+—
+
+System ground
+
+(B54) No. 20
+(B54) No. 21
+(B54) No. 22
+(B54) No. 23
+
+Chassis ground
+Chassis ground
+Chassis ground
+Chassis ground
+
+—
+
+0
+
+Less than 1
+
+Data link signal (Subaru Select
+Monitor)
+
+(B54) No. 8
+
+Chassis ground
+
+—
+
+—
+
+—
+
+Less than 1
+
+—
+
+8 or more
+
+—
+
+Less than 1
+
+—
+
+8 or more
+
+—
+
+Less than 1
+
+—
+
+8 or more
+
+—
+
+Manual mode switch
+
+Manual mode DOWN switch
+
+Manual mode UP switch
+
+(B54) No. 17
+
+(B54) No. 18
+
+(B54) No. 19
+
+Chassis ground
+
+Chassis ground
+
+Chassis ground
+
+Ignition switch
+ON
+When the manual mode switch
+is ON
+Ignition switch
+ON
+When the manual mode switch
+is OFF
+Ignition switch
+ON
+When the manual mode down
+switch is ON
+Ignition switch
+ON
+When the manual mode down
+switch is OFF
+Ignition switch
+ON
+When the manual mode up
+switch is ON
+Ignition switch
+ON
+When the manual mode up
+switch is OFF
+
+4AT(diag)-14
+

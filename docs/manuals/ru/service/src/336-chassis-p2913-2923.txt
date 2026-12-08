@@ -1,0 +1,757 @@
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+ILLUSTRATION
+(6)
+
+TOOL NUMBER
+41399FG001
+
+DESCRIPTION
+SPECIAL TOOL
+ASSY
+
+41399FG010
+
+SPECIAL TOOL A
+
+41399FG020
+
+SPECIAL TOOL B
+
+• Used for installing the rear differential mount
+bushing.
+• For combination of tools for installation, refer
+to “SPECIAL TOOL ASSY (41399FG001)”.
+
+41399FG031
+
+SPECIAL TOOL C
+
+• Used for removing the rear differential mount
+bushing.
+• For combination of tools for removal, refer to
+“SPECIAL TOOL ASSY (41399FG001)”.
+
+(2)
+(5)
+(7)
+(4)
+(3)
+(8)
+
+(1)
+
+(9)
+ST41399FG001
+
+REMARKS
+• Used for removing and installing the rear differential mount bushing.
+• Use (1), (3), (5), (6), (7), (8) and (9) for
+removal.
+• Use (2), (4), (5), (6), (7), (8) and (9) for installation.
+(1) SPECIAL TOOL A (41399FG010)
+(2) SPECIAL TOOL B (41399FG020)
+(3) SPECIAL TOOL C (41399FG031)
+(4) SPECIAL TOOL D (41399FG041)
+(5) SPECIAL TOOL SLEEVE (41399FG050)
+(6) SPECIAL TOOL RING (41399FG061)
+(7) SPECIAL TOOL NUT (41399FG070)
+(8) SPECIAL TOOL BEARING (41399FG080)
+(9) SPECIAL TOOL SHAFT (41399FG091)
+• Used for removing the rear differential mount
+bushing.
+• For combination of tools for removal, refer to
+“SPECIAL TOOL ASSY (41399FG001)”.
+
+ST41399FG010
+
+ST41399FG020
+
+ST41399FG031
+
+DI-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+ILLUSTRATION
+
+TOOL NUMBER
+41399FG041
+
+DESCRIPTION
+SPECIAL TOOL D
+
+REMARKS
+• Used for installing the rear differential mount
+bushing.
+• For combination of tools for installation, refer
+to “SPECIAL TOOL ASSY (41399FG001)”.
+
+41399FG050
+
+SPECIAL TOOL
+SLEEVE
+
+• Used for removing and installing the rear differential mount bushing.
+• For combination of tools for removal and installation, refer to “SPECIAL TOOL ASSY
+(41399FG001)”.
+
+41399FG061
+
+SPECIAL TOOL
+RING
+
+• Used for removing and installing the rear differential mount bushing.
+• For combination of tools for removal and installation, refer to “SPECIAL TOOL ASSY
+(41399FG001)”.
+
+41399FG070
+
+SPECIAL TOOL
+NUT
+
+• Used for removing and installing the rear differential mount bushing.
+• For combination of tools for removal and installation, refer to “SPECIAL TOOL ASSY
+(41399FG001)”.
+
+41399FG080
+
+SPECIAL TOOL
+BEARING
+
+• Used for removing and installing the rear differential mount bushing.
+• For combination of tools for removal and installation, refer to “SPECIAL TOOL ASSY
+(41399FG001)”.
+
+ST41399FG041
+
+ST41399FG050
+
+ST41399FG061
+
+ST41399FG070
+
+ST41399FG080
+
+DI-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+DIFFERENTIALS
+ILLUSTRATION
+
+TOOL NUMBER
+41399FG091
+
+DESCRIPTION
+SPECIAL TOOL
+SHAFT
+
+REMARKS
+• Used for removing and installing the rear differential mount bushing.
+• For combination of tools for removal and installation, refer to “SPECIAL TOOL ASSY
+(41399FG001)”.
+
+ST41399FG091
+
+2. GENERAL TOOL
+TOOL NAME
+Transmission jack
+Puller
+Thickness gauge
+
+REMARKS
+Used for removing and installing the rear differential.
+Used for removing the side bearing retainer.
+Used for measuring clearance.
+
+DI-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Differential Gear Oil
+DIFFERENTIALS
+
+2. Differential Gear Oil
+
+3) Tighten the drain plug.
+
+A: INSPECTION
+
+NOTE:
+Apply liquid gasket to the drain plug.
+
+1) Lift up the vehicle.
+2) Remove the filler plug, and then check the gear
+oil. Replace the gear oil if it is contaminated, deteriorated or cloudy. <Ref. to DI-16, REPLACEMENT, Differential Gear Oil.>
+3) Check that the gear oil level is within –5 mm (–
+0.2 in) from the bottom of the filler plug hole. If the
+level is low, refill up to the bottom of filler plug.
+
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or
+equivalent
+Tightening torque:
+49 N·m (5.0 kgf-m, 36.1 ft-lb)
+4) Fill the differential carrier with gear oil to the bottom of filler plug.
+NOTE:
+Carefully refill oil while watching the level. Excessive or insufficient oil must be avoided.
+
+(A)
+
+Recommended gear oil:
+<Ref. to DI-2, SPECIFICATION, General Description.>
+Oil capacity:
+0.8 2 (0.8 US qt, 0.7 Imp qt)
+DI-00711
+(A)
+
+(A) Filler plug
+
+B: REPLACEMENT
+CAUTION:
+• Gear oil is extremely hot just after driving. Be
+wary of receiving burns.
+• Be careful not to spill the differential gear oil
+on exhaust pipe. If gear oil is spilled, wipe it off
+completely.
+1) Lift up the vehicle.
+2) Remove the drain plug and filler plug, and drain
+the gear oil.
+
+(B)
+DI-00521
+
+(A) Filler plug
+(B) Drain plug
+
+5) Install the filler plug.
+NOTE:
+Apply liquid gasket to the filler plug.
+
+(A)
+
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or
+equivalent
+(B)
+
+DI-00522
+
+Tightening torque:
+49 N·m (5.0 kgf-m, 36.1 ft-lb)
+6) Lower the vehicle.
+
+(A) Filler plug
+(B) Drain plug
+
+DI-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Differential Assembly
+DIFFERENTIALS
+
+3. Front Differential Assembly
+A: NOTE
+1. AT MODEL
+For front differential of automatic transmissions, refer to the “4AT” section. <Ref. to 4AT-102, Front
+Differential Assembly.>
+
+2. MT MODEL
+For front differential of the manual transmission, refer to “5MT” section. <Ref. to 5MT-70, Front Differential Assembly.>
+
+DI-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+4. Rear Differential
+A: REMOVAL
+1) Shift the select lever or gear shift lever to neutral.
+2) Release the parking brake.
+3) Disconnect the ground cable from battery.
+4) Loosen the wheel nuts.
+5) Lift up the vehicle.
+6) Remove the wheels.
+7) Drain differential gear oil. <Ref. to DI-16, REPLACEMENT, Differential Gear Oil.>
+8) Remove the rear exhaust pipe and muffler.
+• Non-turbo model
+<Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust
+Pipe.> <Ref. to EX(H4DO)-16, REMOVAL, Muffler.>
+• Turbo model
+<Ref. to EX(H4DOTC)-12, REMOVAL, Rear Exhaust Pipe.> <Ref. to EX(H4DOTC)-14, REMOVAL, Muffler.>
+9) Remove the heat shield cover.
+
+(2) Disconnect the connector, and then remove
+the nut to remove the rear vehicle height sensor. (model with auto headlight beam leveler,
+left side only)
+
+RS-00259
+
+(3) Remove the bolts which secure the rear stabilizer link to the rear lateral link.
+
+DI-00508
+
+(4) Remove the bolts which secure the shock
+absorber to the rear lateral link.
+AT-04522
+
+10) Remove the propeller shaft. <Ref. to DS-10,
+REMOVAL, Propeller Shaft.>
+11) Remove the DOJ of rear drive shaft from rear
+differential.
+(1) Remove the ABS wheel speed sensor cable
+from the clamp.
+FU-03359
+
+(A)
+
+(5) Remove the bolts which secure the rear lateral link to the housing.
+
+DI-00507
+
+(A) ABS wheel speed sensor cable
+DI-00509
+
+DI-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+(6) Remove the bolts which secure the trailing
+link to the housing.
+
+13) Support the rear differential with the transmission jack.
+
+DI-00510
+
+DI-00745
+
+(7) Remove the DOJ from the rear differential
+by using ST.
+
+14) Remove the rear differential front member.
+
+NOTE:
+When removing the DOJ from the rear differential,
+fit the ST to the bolts as shown in the figure so as
+not to damage the side retainer.
+ST 28099PA100 DRIVE SHAFT REMOVER
+ST
+DI-00742
+
+15) Remove the self-lock nuts which hold the rear
+differential to the rear crossmember.
+
+(A)
+
+DI-00270
+
+(A) Bolt
+
+12) Suspend the rear drive shaft to the rear crossmember using wire.
+DI-00544
+
+16) While slowly lowering the transmission jack,
+move the rear differential forward, and remove the
+rear differential from the vehicle.
+
+DI-00551
+
+DI-00744
+
+DI-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+17) Remove the rear differential member plate from
+the rear differential.
+(A)
+
+4) After inserting the rear differential stud bolt into
+the rear crossmember bushing, lift up the transmission jack and align the rear differential to its attachment position.
+
+DI-00359
+
+(A) Rear differential member plate
+
+DI-00743
+
+B: INSTALLATION
+1) Attach the rear differential member plate to the
+rear differential.
+
+5) Tighten a new self-locking nut temporarily to rear
+crossmember.
+
+(A)
+
+DI-00544
+
+6) Install the rear differential front member with a
+new self-locking nut.
+
+DI-00359
+
+(A) Rear differential member plate
+
+2) Set the rear differential to transmission jack.
+3) Adjust the transmission jack and properly insert
+the rear differential stud bolt into rear crossmember
+bushing.
+
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 110 N·m (11.2 kgf-m, 81.1 ft-lb)
+
+T2
+
+T1
+DI-00284
+
+DI-00744
+
+DI-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+7) Tighten the self-locking nut.
+
+13) Installing procedure hereafter is in the reverse
+order of removal.
+14) After installing, fill the differential carrier with
+gear oil up to the bottom of the filler plug hole. <Ref.
+to DI-16, Differential Gear Oil.>
+15) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, Wheel Alignment.>
+16) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+Tightening torque:
+70 N·m (7.1 kgf-m, 51.6 ft-lb)
+
+C: DISASSEMBLY
+To detect the real cause of trouble, inspect the following items before disassembling.
+• Tooth contact and backlash between hypoid
+driven gear and drive pinion
+• Hypoid driven gear runout on its back surface
+• Total preload of drive pinion
+1) Set the ST on vise and install the differential assembly to ST.
+ST 398217700
+ATTACHMENT SET
+
+DI-00544
+
+8) Attach the ST to rear differential.
+ST 28099PA090 OIL SEAL PROTECTOR
+
+ST
+
+DI-00279
+
+9) Insert the spline shaft until the spline portion
+comes inside the side oil seal.
+ST
+DI-00061
+
+2) Remove the drain plug and filler plug, and drain
+the gear oil.
+3) Remove the air breather cap.
+
+DI-00280
+
+10) Remove ST from rear differential.
+11) Push the housing to fully insert the DOJ into the
+rear differential.
+
+NOTE:
+• Do not attempt to replace the air breather cap unless necessary.
+• Whenever the air breather cap is removed, replace it with a new part.
+(A)
+
+(B)
+
+DI-00672
+
+(A) Air breather cap
+(B) Rear cover
+
+DI-00518
+
+12) Lower the transmission jack.
+
+DI-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+4) Remove the bolts, and then remove the rear
+cover.
+5) Remove the side retainer attachment bolts, set
+the ST to differential case, and extract the side retainers RH and LH with a puller.
+NOTE:
+• Side retainer shim of each side should be kept
+together with its mating retainer.
+• Keep the side retainers separate by attaching
+tags or in similar ways to make it possible to identify
+RH and LH sides.
+ST 398457700
+ATTACHMENT
+
+9) Using the ST, remove the bearing cone.
+NOTE:
+• Do not attempt to disassemble the parts unless
+necessary.
+• Set the puller so that its claws catch the edge of
+the bearing cone.
+• Never mix up the RH and LH bearing races and
+cones.
+ST 18759AA000 PULLER ASSY
+ST
+
+ST
+
+DI-00316
+
+10) Remove the hypoid driven gear by loosening
+hypoid driven gear bolts.
+DI-00064
+
+6) Pull out the differential case assembly from the
+differential carrier.
+NOTE:
+Be careful not to hit the teeth of hypoid driven gear
+against the differential carrier.
+
+DI-00068
+
+11) Remove the pinion shaft lock pin from driven
+gear side using ST.
+ST 899904100
+STRAIGHT PIN REMOVER
+
+DI-00065
+
+7) Remove the oil seal and O-ring from the side retainer.
+8) When replacing the side bearing, remove the
+bearing cup from the side retainer using ST.
+ST 398527700
+PULLER ASSY
+
+ST
+
+DI-00701
+
+ST
+
+DI-00066
+
+DI-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Differential
+DIFFERENTIALS
+
+12) Draw out the pinion mate shaft, and remove
+pinion mate gears, pinion mate gear washers, side
+gears, and thrust washers.
+
+15) Press the end of drive pinion shaft by using the
+ST, and remove the drive pinion shaft, rear bearing
+cone, preload adjusting spacer and washer.
+
+NOTE:
+The gears and thrust washers should be marked or
+kept separately right and left, and front and rear.
+
+NOTE:
+Hold the drive pinion so as not to drop it.
+ST 398467700
+DRIFT
+
+(A)
+
+(F)
+
+(B)
+
+(C)
+
+(A)
+
+ST
+(C)
+
+(F)
+
+(E)
+
+(D)
+DI-00685
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+DI-00073
+
+16) Remove the rear bearing cone from drive pinion by supporting the cone with ST.
+
+Side gear
+Pinion mate gear
+Thrust washer
+Differential case
+Pinion mate shaft
+Pinion mate gear washer
+
+NOTE:
+Place the replacer so that its center-recessed side
+faces the bearing cone.
+ST 398517700
+REPLACER
+
+13) Remove the self-locking nut while holding the
+companion flange with ST.
+ST 498427200
+FLANGE WRENCH
+ST
+
+DI-00074
+
+17) Remove the front oil seal from differential carrier using ST.
+ST 398527700
+PULLER ASSY
+
+ST
+DI-00071
+
+(A)
+
+14) Extract the companion flange with a puller.
+(A)
+
+(B)
+DI-00145
+(B)
+
+(A) Differential carrier
+(B) Front oil seal
+
+DI-00142
+
+(A) Companion flange
+(B) Puller
+
+DI-23
+

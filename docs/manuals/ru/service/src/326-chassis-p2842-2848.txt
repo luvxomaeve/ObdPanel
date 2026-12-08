@@ -1,0 +1,378 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Alignment
+REAR SUSPENSION
+
+2. Wheel Alignment
+A: INSPECTION
+NOTE:
+Measure and adjust the front and rear wheel alignment at a time. Refer to “Front Suspension” section
+for measurement and adjustment of wheel alignment. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+
+RS-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Stabilizer
+REAR SUSPENSION
+
+3. Rear Stabilizer
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+• Use a new flange nut.
+• Always tighten the bushing in the state where
+the vehicle is at curb weight and the wheels are
+in full contact with the ground.
+• Align the paint mark end of stabilizer to the
+end of bushing when installing.
+
+1) Lift up the vehicle, and then remove the rear
+wheels.
+2) Remove the stabilizer link.
+
+(1)
+
+RS-00251
+
+3) Remove the stabilizer clamp.
+
+(2)
+RS-00273
+
+(1) Identification paint
+(2) Bushing
+
+Install each part in the reverse order of removal.
+
+RS-00252
+
+Tightening torque:
+Stabilizer link
+38 N·m (3.87 kgf-m, 28.0 ft-lb)
+Stabilizer clamp
+30 N·m (3.06 kgf-m, 22.1 ft-lb)
+
+C: INSPECTION
+1) Check the bushing for abnormal cracks, fatigue
+or damage.
+2) Check the stabilizer link for damage.
+
+RS-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Trailing Link
+REAR SUSPENSION
+
+4. Rear Trailing Link
+
+C: DISASSEMBLY
+
+A: REMOVAL
+
+1. REAR TRAILING LINK BUSHING
+
+1) Lift up the vehicle, and then remove the rear
+wheels.
+2) Remove the bracket, and remove the parking
+brake cable from the guide (1).
+
+Using the ST A and ST B, press the bushing out.
+STA 8998741000 INSTALLER
+STB 499755602 PRESS
+
+ST-A
+(1)
+
+RS-00253
+
+3) Remove the trailing link.
+
+ST-B
+
+RS-00255
+RS-00254
+
+B: INSTALLATION
+CAUTION:
+• Be sure to use a new self-locking nut.
+• Always tighten the bushing in the state where
+the vehicle is at curb weight and the wheels are
+in full contact with the ground.
+Install each part in the reverse order of removal.
+Tightening torque:
+90 N·m (9.18 kgf-m, 66.4 ft-lb)
+
+RS-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Trailing Link
+REAR SUSPENSION
+
+2. REAR HOUSING BUSHING
+
+D: ASSEMBLY
+
+1) Remove the rear housing. <Ref. to DS-19, REMOVAL, Rear Axle.>
+2) Using the ST and a hydraulic press, push out the
+bushing.
+ST1 20099FG000 BUSHING REMOVER
+ST2 20099PA010 INSTALLER & REMOVER
+(BASE)
+
+1. REAR TRAILING LINK BUSHING
+Using the ST A and ST B, press-fit the bushing.
+CAUTION:
+Make sure to press the bushing straight in.
+ST A 8998741000 INSTALLER
+ST B 20299AG010 BASE
+
+ST1
+ST-A
+ST2
+
+DS-00458
+
+ST1
+
+ST-B
+
+RS-00256
+
+(1)
+
+(2)
+
+ST2
+
+DS-00459
+
+(1) Rear housing
+(2) Bushing
+
+RS-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Trailing Link
+REAR SUSPENSION
+
+2. REAR HOUSING BUSHING
+Press-fit the bushing using ST and the hydraulic
+press.
+CAUTION:
+Make sure to press the bushing straight in.
+ST 1 20099FG000 BUSHING REMOVER
+ST 2 20099PA010 INSTALLER & REMOVER
+(BASE)
+ST1
+(2)
+
+(1)
+ST2
+RS-00381
+
+ST1
+
+(1)
+
+(2)
+
+ST2
+
+DS-00461
+
+(1) Rear housing
+(2) Bushing
+
+E: INSPECTION
+Visually check the trailing link for damage and deformation.
+
+RS-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Upper Arm
+REAR SUSPENSION
+
+5. Upper Arm
+A: REMOVAL
+1) Lift up the vehicle, and then remove the rear
+wheels.
+2) Remove the rear ABS wheel speed sensor
+bracket.
+
+RS-00257
+
+3) Remove the bolts, then remove the upper arm.
+
+RS-00258
+
+B: INSTALLATION
+CAUTION:
+• Use a new self-locking nut.
+• Always tighten the bushing when the arm is
+positioned in the state where the vehicle is at
+curb weight and the wheels are in full contact
+with the ground.
+1) Install each part in the reverse order of removal.
+2) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+Tightening torque:
+Upper arm — Rear sub frame
+90 N·m (9.18 kgf-m, 66.4 ft-lb)
+Upper arm — Rear housing
+80 N·m (8.16 kgf-m, 59.0 ft-lb)
+Rear ABS wheel speed sensor bracket
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+C: INSPECTION
+1) Visually check the upper arm for damage and
+deformation.
+2) Visually check the bushing for abnormal cracks,
+fatigue or damage.
+
+RS-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Shock Absorber
+REAR SUSPENSION
+
+6. Rear Shock Absorber
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the luggage floor mat.
+3) Remove the strut cap of the quarter trim.
+4) Lift up the vehicle, and then remove the rear
+wheels.
+5) Disconnect the connector, and then remove the
+nut to remove the rear vehicle height sensor. (model with auto headlight beam leveler, left side only)
+
+• Always tighten the bushing in the state where
+the vehicle is at curb weight and the wheels are
+in full contact with the ground.
+1) Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description” for the tightening torque. <Ref. to RS-3,
+COMPONENT, General Description.>
+2) Check the wheel alignment and adjust it if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+3) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+C: DISASSEMBLY
+Refer to “Front Strut” for disassembly procedure.
+<Ref. to FS-22, DISASSEMBLY, Front Strut.>
+
+D: ASSEMBLY
+RS-00259
+
+6) Remove the nut and disconnect the rear stabilizer link.
+7) Remove the shock absorber lower bolt.
+8) Disconnect the rear lateral link.
+
+Refer to “Front Strut” for installation procedures.
+<Ref. to FS-22, ASSEMBLY, Front Strut.>
+
+E: INSPECTION
+Refer to “Front Strut” for inspection procedures.
+<Ref. to FS-23, INSPECTION, Front Strut.>
+
+F: DISPOSAL
+
+RS-00260
+
+9) Remove the shock absorber mount nut.
+
+CAUTION:
+• Before handling the shock absorber, be sure
+to wear goggles to protect eyes from gas, oil
+and cutting powder.
+• Do not disassemble the shock absorber or
+place it into a fire.
+• Drill a hole into shock absorbers in case of
+discarding shock absorbers filled with gas.
+1) Place the shock absorber on a level surface with
+the piston rod fully expanded.
+2) Make a hole into the specified position 30 mm
+(1.18 in) deep using a drill with 2 — 3 mm (0.08 —
+0.12 in) diameter.
+
+RS-00261
+
+10) Remove the shock absorber.
+(1)
+
+B: INSTALLATION
+
+RS-00135
+
+CAUTION:
+• Be sure to use a new self-locking nut.
+
+(1) 40 mm (1.57 in)
+
+RS-14
+

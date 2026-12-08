@@ -1,0 +1,364 @@
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Bumper
+EXTERIOR/INTERIOR TRIM
+Process
+No.
+
+Process name
+
+Job contents
+Using a heater gun and PP welding rod, weld the beveled spot while melting both the rod and
+damaged area.
+(2)
+(2)
+
+(3)
+
+(1)
+
+9
+
+Welding
+EI-00237
+
+(1) Welding rod
+(2) Melt hatched area
+(3) Section
+NOTE:
+• Melt the sections indicated by hatched area.
+• Do not melt the welding rod until it flows out, in order to provide strength.
+• Always keep the heater gun 1 to 2 cm (0.4 to 0.8 in) away from the welding spot.
+• Leave the welded spot unattended until it cools completely.
+Remove excess part of weld with a putty knife. If a drill or disc wheel is used instead of the knife,
+operate it at a rate lower than 1,500 rpm and grind the excess part little by little. A higher rpm will
+cause the PP substrate to melt from the heat.
+
+10
+
+Sanding (II)
+
+EI-00042
+
+11
+12
+
+Masking
+Cleaning/degreasing
+
+13
+
+Primer coating
+
+14
+
+Leave unattended
+
+15
+
+Surfacer coating
+
+16
+17
+
+Drying
+Sanding (III)
+Cleaning/degreasing
+
+18
+
+Sand the welded spot smooth with #240 sand paper.
+Mask the black substrate section using masking tape.
+Completely clean the entire coated area, using solvent similar to that used in process No. 4.
+Apply a coat of primer for bumpers to the repaired surface and its surrounding areas. Mask these
+areas, if necessary.
+NOTE:
+Be sure to apply a coat of primer using a spray gun at a pressure of 245 — 343 kPa (2.5 — 3.5 kgf/cm2,
+36 — 50 psi).
+Leave the repaired area unattended at 20°C (68°F) for 10 to 15 minutes until primer is half-dry.
+NOTE:
+If dirt or dust comes in contact with the coated area, wipe it off with a cloth dampened with alcohol.
+(Do not use thinner since the coated area tends to melt.)
+Apply a coat of surfacer for PP bumpers to the repaired area two or three times at an interval of 3
+— 5 minutes.
+For surfacer/hardener mixture, viscosity and paint thickness, observe the specifications of the surfacers to be used.
+Allow the coated surface to dry for 20 minutes at 20°C (68°F) [or 30 minutes at 60°C (140°F)].
+Sand the coated surface and its surrounding areas using #400 sand paper and water.
+Same as process No. 12.
+
+EI-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Bumper
+EXTERIOR/INTERIOR TRIM
+Process
+No.
+
+Process name
+
+19
+
+Top coat (I)
+
+20
+
+Leave unattended
+
+21
+
+Top coat (II)
+
+22
+
+Drying
+
+23
+
+Inspection
+Removal of masking
+Parts installation
+Bumper installation
+
+24
+25
+26
+
+Job contents
+Non-colored
+Use a “block” coating method.
+For paint/hardener mixture, observe the specifications recommended by the manufacturers.
+• Viscosity: 11 — 13 sec./20°C (68°F)
+• Coating film thickness: 40 — 50 µ
+• Spraying pressure: 245 — 343 kPa
+(2.5 — 3.5 kgf/cm2, 36 — 50 psi)
+
+Metallic paint
+
+Use a “block” coating method.
+For paint/hardener mixture, observe the specifications recommended by the manufacturers.
+• Viscosity: 11 — 13 sec./20°C (68°F)
+• Coating film thickness: 20 — 30 µ
+• Spraying pressure: 245 — 343 kPa
+(2.5 — 3.5 kgf/cm2, 36 — 50 psi)
+Leave unattended at 20°C (68°F) for at least 10
+minutes until the topcoated area is half-dry.
+Not required.
+NOTE:
+Be careful to keep dust or dirt from coming in
+contact with the affected area.
+Apply a clear coat three times at an interval of 3
+to 5 minutes.
+For paint/hardener mixture, observe the specifications recommended by the manufacturers.
+Not required.
+• Viscosity: 10 — 13 sec./20°C (68°F)
+• Coating film thickness: 20 — 30 µ
+• Spraying pressure: 245 — 343 kPa
+(2.5 — 3.5 kgf/cm2, 36 — 50 psi)
+Allow the coated surface to dry for two hours at 20°C (68°F) or 30 minutes at 60°C (140°F).
+NOTE:
+Do not allow the temperature to exceed 80°C (176°F) since this will deform the PP substrate.
+Carefully check the condition of the repaired area.
+Remove the masking tape applied in process No. 11 and 13.
+Install parts on the bumper in reverse order of removal.
+Install the bumper.
+
+EI-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Bumper
+EXTERIOR/INTERIOR TRIM
+
+8. Rear Bumper
+
+CAUTION:
+Do not pull with a excessive force. Otherwise
+the bracket installation area may be damaged.
+
+A: REMOVAL
+1. REAR BUMPER FACE
+1) Remove the clips inside the wheel housing.
+
+(6)
+(3)
+
+(5)
+
+(2)
+
+(1)
+
+(4)
+EI-02153
+
+5) Remove the reflector.
+
+2. REAR BUMPER BEAM ASSEMBLY
+
+EI-01630
+
+1) Disconnect the ground cable from the battery.
+2) Remove the rear bumper face. <Ref. to EI-36,
+REAR BUMPER FACE, REMOVAL, Rear
+Bumper.>
+3) Remove the nuts, and remove the bumper beam
+assembly from the vehicle body.
+
+2) Remove the bolt.
+
+EI-02152
+
+3) Remove the clips on the lower side of rear
+bumper.
+EI-02144
+
+NOTE:
+After all nuts are removed, raise the whole bumper
+beam a little to remove it from the vehicle body.
+
+3. REAR BUMPER BRACKET
+Remove the rear bumper face from vehicle body,
+and remove each bumper bracket.
+
+EI-02064
+
+4) Remove the rear bumper from vehicle body.
+(1) Detach from the fender side in order from (1)
+to (3) while pulling up on the bumper face and
+twisting it towards you. (Both sides)
+(2) Detach in order from (4) to (6) while pulling
+up on the center part of the bumper face.
+
+EI-02068
+
+EI-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Bumper
+EXTERIOR/INTERIOR TRIM
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+NOTE:
+If the bumper face comes off easily from the beam
+upper rear, adjust the hook of the bracket side.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EI-6, REAR BUMPER, COMPONENT, General Description.>
+
+C: REPAIR
+Refer to front bumper repair. <Ref. to EI-31, REPAIR, Front Bumper.>
+
+EI-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cowl Panel
+EXTERIOR/INTERIOR TRIM
+
+9. Cowl Panel
+
+5) Remove clips (A) and (B), and remove the cowl
+panel.
+
+A: REMOVAL
+1) Open the front hood.
+2) Remove the wiper arm. <Ref. to WW-17, REMOVAL, Front Wiper Arm.>
+3) Detach the tabs and remove the cowl panel,
+side.
+(A)
+
+(A)
+
+(A)
+
+(A)
+
+(B)
+
+(B)
+
+(B)
+
+(A)
+
+(B)
+(C)
+
+EI-02070
+
+CAUTION:
+Press on the clip tabs from the left and right
+when removing clips (B).
+Do not pull forcibly on the clips to prevent damaging them.
+
+(D)
+(E)
+
+EI-02367
+
+(1) Detach tabs (A), (B), and (C) from the vehicle exterior.
+(2) Detach tabs (D) and (E).
+4) Pull out and disconnect the washer hose.
+
+EI-01686
+
+6) Disconnect the washer hose.
+7) Remove the washer nozzle. <Ref. to WW-20,
+REMOVAL, Front Washer Nozzle.>
+EI-02135
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+NOTE:
+Hook the claw of the cowl panel on the lower end of
+the windshield.
+
+(1)
+EI-00888
+
+(1) Windshield cross section
+
+EI-38
+

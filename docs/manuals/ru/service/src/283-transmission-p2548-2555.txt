@@ -1,0 +1,513 @@
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reduction Driven Gear
+AUTOMATIC TRANSMISSION
+
+27.Reduction Driven Gear
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Set the range select lever to the “P” range.
+2) Using a plastic hammer, install the reduction
+driven gear assembly and the new washer, and
+tighten the drive pinion lock nut.
+
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Separate the extension case from the transmission case. <Ref. to 4AT-75, REMOVAL, Extension
+Case.>
+3) Set the range select lever to the “P” range.
+4) Lift the crimped section, and then remove the
+lock nut.
+
+NOTE:
+Use a new washer and lock nut.
+Tightening torque:
+100 N·m (10.2 kgf-m, 73.8 ft-lb)
+(B)
+
+(B)
+(A)
+(A)
+
+AT-02212
+
+(A) Reduction driven gear
+
+AT-02212
+
+(B) Reduction drive gear
+(A) Reduction driven gear
+(B) Reduction drive gear
+
+5) Using the ST1 and ST2, extract the reduction
+driven gear.
+ST1 499737000 PULLER
+ST2 899524100 PULLER SET
+(B)
+
+3) After tightening, stake the lock nut securely.
+4) Connect the transmission case with the extension case. <Ref. to 4AT-75, INSTALLATION, Extension Case.>
+5) Install the transmission assembly to the vehicle.
+<Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+C: DISASSEMBLY
+1) Remove the snap ring from reduction driven
+gear.
+
+ST2
+ST1
+
+(A)
+AT-04870
+
+(A)
+
+(A) Reduction driven gear
+(B) Reduction drive gear
+AT-00156
+
+(A) Snap ring
+
+4AT-82
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reduction Driven Gear
+AUTOMATIC TRANSMISSION
+
+2) Remove the ball bearing from reduction driven
+gear using ST.
+ST 498077600
+REMOVER
+(A)
+
+E: INSPECTION
+Check the ball bearing and gear for break or damage.
+
+ST
+
+AT-00157
+
+(A) Ball bearing
+
+3) Remove the gear inner groove snap ring from
+the reduction driven gear.
+
+D: ASSEMBLY
+1) Install the snap ring to the gear inner grove on
+the reduction driven gear.
+2) Install the ball bearing to the reduction driven
+gear using a press.
+NOTE:
+Use a new ball bearing.
+
+(A)
+
+AT-00158
+
+(A) Ball bearing
+
+3) Install the snap ring to reduction driven gear.
+
+(A)
+
+AT-00156
+
+(A) Snap ring
+
+4AT-83
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reduction Drive Gear
+AUTOMATIC TRANSMISSION
+
+28.Reduction Drive Gear
+
+C: DISASSEMBLY
+
+A: REMOVAL
+
+1) Remove the seal ring from the reduction drive
+shaft.
+
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Separate the extension case from the transmission case. <Ref. to 4AT-75, REMOVAL, Extension
+Case.>
+3) Remove the reduction driven gear. <Ref. to 4AT82, REMOVAL, Reduction Driven Gear.>
+4) Using the ST, extract the reduction drive gear
+assembly.
+ST1 499737100 PULLER SET
+ST2 899524100 PULLER SET
+
+(A)
+
+(B)
+
+AT-00161
+
+(A) Seal ring
+(B) Reduction drive shaft
+
+(A)
+
+2) Remove the ball bearing from the reduction drive
+shaft using the ST.
+ST 498077600
+REMOVER
+
+ST1
+
+ST2
+
+(A)
+
+ST
+
+AT-00159
+
+(A) Reduction drive gear ASSY
+(B)
+
+B: INSTALLATION
+1) Install the reduction drive gear assembly.
+
+AT-00162
+
+NOTE:
+Press-fit it to the bottom of bearing shoulder completely.
+
+(A) Ball bearing
+(B) Reduction drive gear
+
+3) Remove the reduction drive gear from the reduction drive shaft using the press.
+
+(A)
+
+(A)
+
+AT-02213
+
+(A) Reduction drive gear ASSY
+AT-00163
+
+2) Install the reduction driven gear. <Ref. to 4AT82, INSTALLATION, Reduction Driven Gear.>
+3) Connect the transmission case with the extension case. <Ref. to 4AT-75, INSTALLATION, Extension Case.>
+4) Install the transmission assembly to the vehicle.
+<Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+4AT-84
+
+(A) Reduction drive gear
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reduction Drive Gear
+AUTOMATIC TRANSMISSION
+
+D: ASSEMBLY
+1) Press-fit the reduction drive gear to the reduction
+drive shaft.
+2) Press-fit the ball bearing to the reduction drive
+shaft.
+NOTE:
+Use a new ball bearing.
+3) Apply vaseline onto the seal ring outer surface
+and shaft grooves.
+4) Apply ATF to the seal ring and install it to the reduction drive shaft.
+NOTE:
+Use a new seal ring.
+
+(A)
+
+(B)
+
+AT-00161
+
+(A) Seal ring
+(B) Reduction drive shaft
+
+E: INSPECTION
+• Rotate the bearing by hand, and check that it rotates smoothly.
+• Check parts for holes, damage or adhesion of
+dust and other foreign particles.
+• Inspect the extension end play, and adjust it to
+within the standard value. <Ref. to 4AT-80, ADJUSTMENT, Transfer Clutch.>
+
+4AT-85
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Parking Pawl
+AUTOMATIC TRANSMISSION
+
+29.Parking Pawl
+A: REMOVAL
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Separate the extension case from the transmission case. <Ref. to 4AT-75, REMOVAL, Extension
+Case.>
+3) Remove the reduction drive gear. <Ref. to 4AT84, REMOVAL, Reduction Drive Gear.>
+4) Remove the parking pawl, return spring and
+shaft.
+(A)
+
+(B)
+
+AT-02214
+
+(A) Return spring
+(B) Parking pawl
+
+B: INSTALLATION
+1) Install the parking pawl, return spring and shaft.
+(A)
+
+(B)
+
+AT-02214
+
+(A) Return spring
+(B) Parking pawl
+
+2) Install the reduction drive gear. <Ref. to 4AT-84,
+INSTALLATION, Reduction Drive Gear.>
+3) Install the extension case. <Ref. to 4AT-75, INSTALLATION, Extension Case.>
+4) Install the transmission assembly to the vehicle.
+<Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+C: INSPECTION
+Check the tab of the parking pole on the reduction
+gear for wear or other damage.
+
+4AT-86
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Converter Case
+AUTOMATIC TRANSMISSION
+
+30.Converter Case
+
+9) Remove the converter case alignment bolt, and
+then separate the transmission case and converter
+case by lightly tapping with a plastic hammer.
+
+A: REMOVAL
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Pull out the torque converter clutch assembly.
+<Ref. to 4AT-72, REMOVAL, Torque Converter
+Clutch Assembly.>
+3) Remove the input shaft.
+
+NOTE:
+• Be careful not to damage the oil seal and bushing in the converter case with the oil pump cover.
+• Be careful not to loosen the rubber seal.
+
+AT-04678
+
+10) Remove the seal pipe.
+AT-00114
+
+4) Lift up the lever on the rear side of transmission
+harness connector, and then disconnect it from the
+stay.
+5) Disconnect the inhibitor switch connector from
+the stay.
+(B)
+
+(A)
+AT-00176
+
+(A) Seal pipe
+
+11) Remove the front differential assembly. <Ref.
+to 4AT-102, REMOVAL, Front Differential Assembly.>
+12) Remove the oil seal from converter case.
+
+AT-01351
+
+B: INSTALLATION
+
+(A) Transmission harness connectors
+(B) Inhibitor switch connector
+
+6) Remove the air breather hose. <Ref. to 4AT-70,
+REMOVAL, Air Breather Hose.>
+7) Remove the oil charge pipe. <Ref. to 4AT-71,
+REMOVAL, Oil Charge Pipe.>
+8) Remove the ATF cooler inlet pipe and outlet
+pipe. <Ref. to 4AT-67, REMOVAL, ATF Cooler
+Pipe and Hose.>
+
+1) Check the appearance of each component and
+clean them.
+2) Press-fit the oil seal to the converter case using
+ST.
+NOTE:
+Use a new oil seal.
+ST 398437700
+DRIFT
+
+AT-00177
+
+4AT-87
+
+12FO_US.book
+
+88 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Converter Case
+AUTOMATIC TRANSMISSION
+
+3) Install the front differential assembly to the case.
+<Ref. to 4AT-102, INSTALLATION, Front Differential Assembly.>
+4) Install the right and left side retainers. <Ref. to
+4AT-106, ADJUSTMENT, Front Differential Assembly.>
+5) Install the seal pipe to the converter case.
+
+7) Apply proper amount of liquid gasket to the entire matching surface of converter case.
+Liquid gasket:
+THREE BOND 1215 (Part No. 004403007) or
+equivalent
+(B)
+
+NOTE:
+Use a new seal pipe.
+
+(A)
+AT-00179
+
+(A) THREE BOND 1215
+(B) Rubber seal
+AT-00176
+
+(A) Seal pipe
+
+6) Install the rubber seal to the converter case.
+NOTE:
+Use a new rubber seal.
+(A)
+
+8) Install the converter case without damaging
+bushing and oil seal.
+NOTE:
+Use new bolts for the oil charge pipe.
+Tightening torque:
+Oil charge pipe section
+38 N·m (3.9 kgf-m, 28.0 ft-lb)
+Excluding the oil charge pipe section
+41 N·m (4.2 kgf-m, 30.2 ft-lb)
+
+AT-00178
+
+(A) Rubber seal
+AT-04678
+
+9) Insert the inhibitor switch connector and transmission harness connector onto the stay.
+10) Install the air breather hose. <Ref. to 4AT-70,
+INSTALLATION, Air Breather Hose.>
+11) Install the ATF cooler pipe. <Ref. to 4AT-68, INSTALLATION, ATF Cooler Pipe and Hose.>
+12) Install the oil charge pipe with O-ring. <Ref. to
+4AT-71, INSTALLATION, Oil Charge Pipe.>
+
+4AT-88
+
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Converter Case
+AUTOMATIC TRANSMISSION
+
+13) Apply ATF to the O-ring, insert the input shaft
+while rotating the shaft slowly by hand, and check
+the amount of protrusion.
+NOTE:
+Use new O-rings.
+Normal protrusion A:
+50 — 55 mm (1.97 — 2.17 in)
+
+A
+
+AT-02384
+
+14) Install the torque converter clutch assembly.
+<Ref. to 4AT-72, INSTALLATION, Torque Converter Clutch Assembly.>
+15) Install the transmission assembly to the vehicle. <Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+C: INSPECTION
+Measure the backlash, and then adjust it to be within specification. <Ref. to 4AT-99, ADJUSTMENT,
+Drive Pinion Shaft Assembly.>
+
+4AT-89
+

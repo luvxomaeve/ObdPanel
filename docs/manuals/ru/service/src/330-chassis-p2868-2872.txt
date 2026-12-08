@@ -1,0 +1,427 @@
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+CAUTION:
+Remove foreign matter (dust, water, oil etc.) from the TPMS & keyless entry control module connector when removing and installing.
+NOTE:
+To check harness for open or short circuits, shake the suspected trouble spot or connector.
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK PRE-INSPECTION.
+Is the component that might
+Go to step 2.
+Repair or replace
+1) Check with the user regarding when the
+affect the tire pressure monitor
+each component.
+warning light lit or started blinking.
+system normal?
+2) Before performing diagnostics, check all
+components which may adversely affect the tire
+pressure monitor system. <Ref. to TPM(diag)3, INSPECTION, General Description.>
+CHECK DIAGNOSTIC TROUBLE CODE
+Is DTC displayed?
+Go to step 4.
+Go to step 3.
+(DTC).
+1) Turn the ignition switch to OFF.
+2) Connect the Subaru Select Monitor to data
+link connector.
+3) Turn the ignition switch to ON and run the
+Subaru Select Monitor.
+NOTE:
+If the communication function of the Subaru Select Monitor cannot be executed normally,
+check the communication circuit. <Ref. to
+TPM(diag)-7, INSPECTION, Subaru Select
+Monitor.>
+4) Read the DTC. <Ref. to TPM(diag)-10,
+OPERATION, Read Diagnostic Trouble Code
+(DTC).>
+PERFORM GENERAL DIAGNOSTICS.
+Does the tire pressure warning Finish the diagno- Check the tire infla1) Perform the inspection by referring to “Gen- light illuminates for about 2 sec- sis.
+tion pressure
+eral Diagnostic Table”. <Ref. to TPM(diag)-33, onds and then foes off after
+warning light blinkGeneral Diagnostic Table.>
+ing patterns. <Ref.
+turning on the ignition switch,
+2) Perform the Clear Memory Mode. <Ref. to and then go out?
+to TPM(diag)-16,
+TPM(diag)-11, Clear Memory Mode.>
+INSPECTION, Tire
+3) Perform the Inspection Mode. <Ref. to
+Pressure Warning
+TPM(diag)-15, Inspection Mode.>
+Light / Trouble Indi4) Read the DTC. <Ref. to TPM(diag)-10,
+cator Light IllumiRead Diagnostic Trouble Code (DTC).>
+nation Pattern.>
+Check the DTC is not displayed.
+CHECK FREEZE FRAME DATA.
+Are freeze frame data
+Record the freeze Go to step 5.
+Using the Subaru Select Monitor, check the
+recorded?
+frame data. Go to
+freeze frame data.
+step 5.
+PERFORM DIAGNOSIS.
+Is DTC displayed?
+Repeat steps 1 to 4 Finish the diagno1) Refer to “List of Diagnostic Trouble Code
+sis.
+until DTC is not
+(DTC)”.
+shown.
+2) Correct the cause of trouble.
+3) Perform the Clear Memory Mode. <Ref. to
+TPM(diag)-11, Clear Memory Mode.>
+4) Perform the drive test.
+Drive the vehicle at 40 km/h (25 MPH) or faster
+for at least 10 minutes.
+5) Read the DTC. <Ref. to TPM(diag)-10,
+Read Diagnostic Trouble Code (DTC).>
+
+TPM(diag)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+2. General Description
+
+B: INSPECTION
+
+A: CAUTION
+
+Before performing diagnosis, check the following
+item which might affect the quality of the tire pressure monitoring system.
+
+1. SUPPLEMENTAL RESTRAINT SYSTEM
+“AIRBAG”
+Airbag system wiring harness is routed near the
+TPM control module.
+CAUTION:
+• Do not use electrical test equipment on any
+of the airbag system wiring harness circuits.
+• Be careful not to damage the wiring harness
+of the airbag system when servicing the TPMS
+& keyless entry control module.
+
+2. TPMS & KEYLESS ENTRY CONTROL
+MODULE
+• If the transmitter is replaced, ID registration for
+the transmitter is required. <Ref. to TPM(diag)-13,
+Register Transmitter (ID).>
+• When adjusting tire pressure indoors in winter,
+there is a big temperature difference between the
+indoor facilities and outside. Once the car is outside
+where the temperature is lower, the air pressure in
+the tires will drop, causing the tire pressure warning
+light to illuminate, even if the pressure in the tires
+was adjusted to standard values indoors. To avoid
+this, it is necessary to adjust the tire pressure to the
+high side in consideration of the difference in temperature between inside and outside according to
+the following table.
+• 215/65R16
+Temperature
+°C (°F)
+
+Air pressure
+kPa (psi)
+
+Indoor
+temperature
+Ambient
+temperature
+Front
+
+–1 (30)
+
+–12 (10)
+
+–23 (–10)
+
+230 (33)
+
+240 (35)
+
+255 (37)
+
+Rear
+
+220 (32)
+
+235 (34)
+
+250 (36)
+
+1. TIRE
+• Inspect that the tire pressure is within the specification while the tire is cool. (Refer to Tire Caution
+Label.)
+• Check the tires for damage or the insertion of foreign matters.
+
+2. BATTERY
+Check that amount of battery fluid, gravity and voltage are within the specifications.
+Standard voltage: 12 V or more
+Specific gravity: 1.260 or more
+
+15.5 (60)
+
+• 225/55R17
+Temperature
+°C (°F)
+
+Air pressure
+kPa (psi)
+
+Indoor
+temperature
+Ambient
+temperature
+Front
+
+–1 (30)
+
+–12 (10)
+
+–23 (–10)
+
+240 (32)
+
+255 (37)
+
+270 (39)
+
+Rear
+
+230 (33)
+
+240 (35)
+
+255 (37)
+
+15.5 (60)
+
+TPM(diag)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Transmitter registration tool
+
+REMARKS
+Used for measuring resistance, voltage and current.
+Used to register the transmitter ID. Manufacturer: Kent-Moore
+Item number: J45295
+
+TPM(diag)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electrical Component Location
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+3. Electrical Component Location
+A: LOCATION
+
+(2)
+(1)
+
+(3)
+
+TPM00088
+
+(1)
+
+TPMS & keyless entry control
+module
+
+(2)
+
+Tire pressure warning light
+
+(3)
+
+Snap-in type transmitter
+
+(1)
+
+(2)
+
+TPM00089
+
+(3)
+
+TPM00049
+
+TPM(diag)-5
+
+TPM00048
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Module I/O Signal
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+4. Control Module I/O Signal
+A: ELECTRICAL SPECIFICATION
+
+6 5 4 3 2 1
+12 11 10 9 8 7
+TO
+
+R221
+
+TPM00081
+
+Terminal
+No.
+1
+
+Content
+—
+
+Measured value and measuring conditions
+—
+
+2
+
+Tire pressure warning light output
+
+Illuminate when malfunction occurs, or
+tire pressure decreases
+
+3
+
+Speed sensor signal
+
+While driving (Pulse signal)
+
+4
+5
+6
+7
+8
+9
+10
+11
+12
+
+Ignition power supply
+GND
+Battery power supply
+—
+—
+—
+—
+Body integrated unit
+Select monitor communication
+
+IG switch ON (Battery voltage)
+0 V (Always)
+Battery voltage (Always)
+—
+—
+—
+—
+—
+Serial communication
+
+B: WIRING DIAGRAM
+<Ref. to WI-82, WIRING DIAGRAM, Tire Pressure Monitoring System.>
+
+TPM(diag)-6
+
+Remarks
+—
+System failure: blinks 25 times →
+illuminates
+Tire pressure decreases: turns on
+Change according to vehicle
+speed
+—
+—
+—
+—
+—
+—
+—
+—
+—
+

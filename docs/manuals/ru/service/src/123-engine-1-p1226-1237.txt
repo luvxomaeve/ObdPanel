@@ -1,0 +1,893 @@
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+T: DTC P0118 ENGINE COOLANT TEMPERATURE CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the engine coolant temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+
+(B)
+
+(2)
+EN-02917
+
+(A)
+
+Resistance value (kΩ)
+
+(B)
+
+Temperature °C (°F)
+
+(1)
+
+Connector
+
+(2)
+
+Thermistor element
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.702 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.702 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+U: DTC P0122 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT
+LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of throttle position sensor 1.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-46
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+≤ 0.23 V
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+> 0.23 V
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DO)-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+V: DTC P0123 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT
+HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of throttle position sensor 1.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-48
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+≥ 4.858 V
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+< 4.858 V
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DO)-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+W: DTC P0125 INSUFFICIENT COOLANT TEMPERATURE FOR CLOSED LOOP
+FUEL CONTROL
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of engine coolant temperature output property.
+Judge as NG when the engine coolant temperature does not rise in driving conditions where it should.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+
+(B)
+
+(2)
+EN-02917
+
+(A)
+
+Resistance value (kΩ)
+
+(B)
+
+Temperature °C (°F)
+
+(1)
+
+Connector
+
+(2)
+
+Thermistor element
+
+3. ENABLE CONDITION
+Secondary Parameters
+Engine speed
+Battery voltage
+
+Enable Conditions
+≥ Value from Map
+≥ 10.9 V
+
+Map
+Engine coolant temperature
+°C (°F)
+Engine speed
+rpm
+
+–40
+(–40)
+
+–30
+(–22)
+
+–20
+(–4)
+
+–10
+(14)
+
+0
+(32)
+
+10
+(50)
+
+20
+(68)
+
+30
+(86)
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+Engine coolant temperature
+°C (°F)
+Engine speed
+rpm
+
+40
+(104)
+
+50
+(122)
+
+60
+(140)
+
+70
+(158)
+
+80
+(176)
+
+90
+(194)
+
+100
+(212)
+
+110
+(230)
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+500
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis only once after engine start.
+
+GD(H4DO)-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG if the criteria below are met.
+Judgment Value
+Malfunction Criteria
+Engine coolant temperature
+Timer for diagnosis after engine start
+
+Threshold Value
+< 20 °C (68 °F)
+≥ Judgment value of timer after engine start
+
+Timer for diagnosis after engine start
+a. Timer stop at fuel cut
+b. During the driving conditions except a) above, timer counts up as follows.
+64 ms + TWCNT ms (when at 64 ms)
+TWCNT is defined as follows,
+TWCNT = 0 at idle switch ON,
+TWCNT show on the following table at idle switch OFF.
+
+Temperature
+°C (°F)
+
+–20 (–4)
+–10 (14)
+0 (32)
+10 (50)
+20 (68)
+
+0 (0)
+0 ms
+0 ms
+0 ms
+0 ms
+0 ms
+
+8 (5)
+32.076 ms
+25.704 ms
+17.646 ms
+7.901 ms
+7.901 ms
+
+16 (9.9)
+39.977 ms
+33.606 ms
+25.548 ms
+15.802 ms
+15.802 ms
+
+Vehicle speed km/h (MPH)
+24 (14.9)
+32 (19.9)
+40 (24.9)
+48 (29.8)
+56 (34.8)
+47.879 ms 82.544 ms 117.209 ms 154.214 ms 185.26 ms
+41.508 ms
+68.52 ms
+95.532 ms 125.667 ms 155.802 ms
+33.45 ms
+53.652 ms 73.855 ms
+97.12 ms 120.386 ms
+23.704 ms 37.941 ms 52.177 ms 68.573 ms 82.538 ms
+23.704 ms 37.941 ms 52.177 ms 68.573 ms 82.538 ms
+
+Judgment value of timer after engine starting
+t = 424954 ms – 26406 ms × Ti
+Ti : The lowest coolant temperature after engine start
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+Engine coolant temperature
+
+Threshold Value
+≥ 20 °C (68 °F)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+X: DTC P0126 INSUFFICIENT ENGINE COOLANT TEMPERATURE FOR STABLE OPERATION
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of the engine coolant temperature sensor characteristics.
+When the ignition is ON after the specified period of soaking time has elapsed, compare the engine coolant
+temperature with intake air temperature. Judge as NG if the difference between two temperatures is larger
+than the predetermined value and the engine coolant temperature becomes the specified value or more.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+
+(B)
+
+(2)
+EN-02917
+
+(A)
+
+Resistance value (kΩ)
+
+(B)
+
+Temperature °C (°F)
+
+(1)
+
+Connector
+
+(2)
+
+Thermistor element
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Soaking time
+Engine coolant temperature at the last engine stop
+
+Enable Conditions
+≥ 10.9 V
+≥ 21600 s
+≥ Value from Map
+
+Map
+Estimate ambient temperature
+°C (°F)
+Engine coolant temperature at the last engine stop
+°C (°F)
+
+–7
+(19.4)
+76.2
+(169.2)
+
+8
+(46.4)
+80.5
+(176.9)
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis only once after starting the engine.
+
+GD(H4DO)-52
+
+10
+(50)
+80.5
+(176.9)
+
+25
+(77)
+80.5
+(176.9)
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+All of the following conditions are established.
+Engine coolant temperature – intake air
+temperature
+Engine coolant temperature
+
+Threshold Value
+
+> 15°C (27°F)
+> 35 °C (95 °F)
+
+Time Needed for Diagnosis: 512 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+When any one of the followings is established.
+Engine coolant temperature – intake air
+temperature
+Engine coolant temperature
+
+Threshold Value
+
+≤ 15°C (27°F)
+≤ 35 °C (95 °F)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Y: DTC P0128 COOLANT THERMOSTAT (ENGINE COOLANT TEMPERATURE
+BELOW THERMOSTAT REGULATING TEMPERATURE)
+1. OUTLINE OF DIAGNOSIS
+Detect malfunctions of the thermostat function.
+Judge as NG when any one of the following conditions is established.
+• When the actual engine coolant temperature does not reach the maximum temperature necessary to perform other OBDII diagnosis and Σ (Estimated engine coolant temperature – actual engine coolant temperature) exceeded the predetermined value. (Judgment 1)
+• When the actual engine coolant temperature does not reach the range within –11°C (–19.8°F) from the
+regulated temperature and Σ (Estimated engine coolant temperature – actual engine coolant temperature)
+exceeded the predetermined value. (Judgment 2)
+• When the difference between the estimated coolant temperature and the actual engine coolant temperature exceeds the predetermined value, and Σ (Estimated engine coolant temperature – actual engine coolant
+temperature) exceeded the predetermined value. (Judgment 3)
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+(3)
+(4)
+(5)
+
+(6)
+(7)
+(8)
+
+(9)
+(10)
+(11)
+EN-08985
+
+(1)
+
+Jiggle valve
+
+(5)
+
+Dust seal
+
+(9)
+
+Bypass spring
+
+(2)
+(3)
+(4)
+
+Piston
+Flange
+Stop ring
+
+(6)
+(7)
+(8)
+
+Main spring
+Wax element
+Frame
+
+(10)
+(11)
+
+Bypass valve
+Stop ring
+
+GD(H4DO)-54
+
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+<Judgment 1>
+Battery voltage
+Estimate ambient temperature
+Vehicle speed
+Estimated coolant temperature
+<Judgment 2>
+Battery voltage
+Estimate ambient temperature
+Vehicle speed
+Estimated coolant temperature
+<Judgment 3>
+Battery voltage
+Estimate ambient temperature
+Vehicle speed
+Estimated coolant temperature
+
+Enable Conditions
+≥ 10.9 V
+≥ –7 °C (19.4 °F)
+≥ 30 km/h (18.6 MPH)
+≥ Value of Map 1
+≥ 10.9 V
+≥ –7 °C (19.4 °F)
+≥ 30 km/h (18.6 MPH)
+≥ Value from Map 2
+≥ 10.9 V
+≥ –7 °C (19.4 °F)
+≥ 30 km/h (18.6 MPH)
+≥ Value from Map 3
+
+Map 1
+Engine coolant temperature at
+engine starting
+°C (°F)
+Estimated coolant temperature
+°C (°F)
+
+–7
+(19.4)
+
+8
+(46.4)
+
+10
+(50)
+
+25
+(77)
+
+75
+(167)
+
+75
+(167)
+
+75
+(167)
+
+75
+(167)
+
+–7
+(19.4)
+
+8
+(46.4)
+
+10
+(50)
+
+25
+(77)
+
+76.2
+(169.2)
+
+80.5
+(176.9)
+
+80.5
+(176.9)
+
+80.5
+(176.9)
+
+–7
+(19.4)
+
+10
+(50)
+
+25
+(77)
+
+79
+(174.2)
+
+53.5
+(128.3)
+
+59
+(138.2)
+
+63.8
+(146.8)
+
+80.5
+(176.9)
+
+Map 2
+Engine coolant temperature at
+engine starting
+°C (°F)
+Estimated coolant temperature
+°C (°F)
+
+Map 3
+Engine coolant temperature at
+engine starting
+°C (°F)
+Estimated coolant temperature
+°C (°F)
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis only once after starting the engine.
+
+GD(H4DO)-55
+

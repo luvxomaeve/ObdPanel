@@ -1,0 +1,612 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+OD(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+Check List for Interview ..............................................................................3
+General Description ...................................................................................4
+Electrical Component Location ................................................................10
+Airbag Connector .....................................................................................11
+Control Module I/O Signal ........................................................................12
+Subaru Select Monitor ..............................................................................13
+Read Diagnostic Trouble Code (DTC) .....................................................14
+Inspection Mode .......................................................................................15
+Clear Memory Mode .................................................................................16
+Display of Status Information ...................................................................17
+System Calibration (Rezeroing) ...............................................................18
+Airbag Warning Light Illumination Pattern ................................................20
+Passenger’s Airbag ON/OFF Indicator Light Illumination Pattern ............21
+List of Diagnostic Trouble Code (DTC) ....................................................22
+Diagnostic Procedure with Diagnostic Trouble Code (DTC) ....................23
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Basic Diagnostic Procedure
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+1. Basic Diagnostic Procedure
+A: PROCEDURE
+1
+
+2
+
+3
+
+Step
+CHECK WARNING LIGHT.
+Check whether the airbag warning light in the
+combination meter is lit.
+
+Check
+Does the airbag warning light
+illuminate?
+
+READ DTC.
+Is DTC displayed?
+1) Turn the ignition switch to OFF.
+2) Connect the Subaru Select Monitor to the
+data link connector.
+3) Turn the ignition switch to ON and run the
+Subaru Select Monitor.
+4) Read the DTC. <Ref. to OD(diag)-14, Read
+Diagnostic Trouble Code (DTC).>
+NOTE:
+If the communication function of the Subaru Select Monitor cannot be executed normally,
+check the communication circuit. <Ref. to
+AB(diag)-25, COMMUNICATION FOR INITIALIZING IMPOSSIBLE, INSPECTION, Subaru Select Monitor.>
+5) Record all DTCs and freeze frame data.
+PERFORM DIAGNOSIS.
+Is DTC displayed?
+1) Determine the possible cause from “List of
+Diagnostic Trouble Code (DTC)”. <Ref. to
+OD(diag)-22, List of Diagnostic Trouble Code
+(DTC).>
+2) Inspect the DTC using “List of Diagnostic
+Trouble Code (DTC)”.
+3) Repair the trouble cause.
+4) Perform the Clear Memory Mode. <Ref. to
+OD(diag)-16, Clear Memory Mode.>
+5) Perform the Inspection Mode. <Ref. to
+OD(diag)-15, Inspection Mode.>
+6) Read any other DTCs displayed.
+
+OD(diag)-2
+
+Yes
+Go to step 2.
+
+Go to step 3.
+
+No
+Perform the diagnosis according to
+phenomenon of
+the problem.
+Go to “Airbag
+Warning Light Failure”. <Ref. to
+AB(diag)-34, Airbag Warning Light
+Failure.>
+
+Perform the proce- Finish the diagnodure 1) to 5) in step sis.
+3.
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Check List for Interview
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+2. Check List for Interview
+A: CHECK
+Customer’s name
+Date vehicle brought in
+
+/
+
+/
+
+Inspector’s name
+Registration No.
+
+/
+
+km
+V.I.N.
+miles
+Registration year
+
+Odometer reading
+Date problem occurred
+
+Weather
+
+/
+
+Vehicle operation
+
+/
+
+Fine
+Cloudy
+Rainy
+Snowy
+Others:
+
+Temperature
+
+Road condition
+
+/
+
+°C (
+
+°F)
+
+Flat road
+Uphill
+Downhill
+Gravel road
+Others:
+Starting
+Idling
+Driving
+Constant speed
+Accelerating
+Decelerating
+Turning
+Others:
+
+Details of problem
+Airbag warning light operation
+
+Passengers airbag ON/OFF
+indicator operation
+DTC output
+
+Normal (After turning the ignition switch to ON, illuminates for 6 seconds then goes off.)
+Remains ON
+Remains OFF
+Normal (After turning the ignition switch to ON, illuminates for 6 seconds then goes off for 2
+seconds; Lights ON (adult) or OFF (children/unoccupied).)
+Both remain ON
+Both remain OFF
+OK code
+DTC: (Code:
+)
+
+OD(diag)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+3. General Description
+
+B: INSPECTION
+
+A: CAUTION
+
+Measure the battery voltage and check electrolyte.
+
+1) If the seat cushion cover is removed or replaced,
+make sure to perform passenger detection system
+adjustment after installing the seat to the vehicle.
+<Ref. to OD(diag)-18, System Calibration (Rezeroing).>
+Failure to do so may cause improper operation of
+the occupant detection system.
+2) The passenger detection system (passenger
+seat only) control unit and the passenger detection
+sensor are fixed to the seat cushion frame. Never
+remove the passenger detection control unit or the
+pressure sensor from the seat cushion frame.
+3) Do not replace the seat cushion pad by itself. Always replace the seat cushion pad and frame assembly as a set. The seat cushion pad and cushion
+frame are adjusted as a set at the time of manufacture. If cushion pads and cushion frames are combined from those of other vehicles or other sets, the
+passenger detection system may not operate properly.
+4) If the seat cushion cover is removed, make sure
+to replace the hang wire on the seat cushion side
+with a new wire.
+5) Never connect the battery in reverse polarity.
+Occupant detection system may be destroyed instantly.
+6) Do not disconnect the battery terminals while the
+engine is running.
+A large counter electromotive force will be generated in the generator, and this voltage may damage
+electronic parts such as occupant detection control
+module.
+7) Before disconnecting the connectors of each
+sensor and control module, be sure to turn the ignition switch to OFF and wait for 60 seconds or more.
+Occupant detection control module may be damaged.
+8) Every occupant detection system-related part is
+a precision part. Do not drop them.
+
+Standard voltage:
+12 V
+Specific gravity:
+1.260 or more
+Fluid level:
+Between the upper level and lower level
+
+CAUTION:
+• Do not use electrical test equipment on wiring harness and connector circuits of the airbag system.
+• Be careful not to damage the airbag system
+wiring harness when servicing the occupant
+detection system.
+• Refer to CAUTION in Airbag System when repairing the occupant detection system. <Ref. to
+AB(diag)-5, CAUTION, General Description.>
+
+OD(diag)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+C: PREPARATION TOOL
+CAUTION:
+To measure the voltage and resistance of airbag system and occupant detection system components, be sure to use the specified test harness.
+
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+TOOL NUMBER
+98299AG040
+
+DESCRIPTION
+TEST HARNESS Y
+
+REMARKS
+Used for troubleshooting seat belt buckle switch.
+
+ST1B022XU0
+
+• TEST HARNESS Y
+ILLUSTRATION
+
+1Y
+
+2Y
+
+ST98299AG040
+
+1Y
+
+1
+
+2
+
+1
+
+2
+2Y
+1Y
+
+2
+
+2Y
+
+1
+
+2
+
+1
+
+AB-01069
+
+OD(diag)-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS AB
+ILLUSTRATION
+
+TOOL NUMBER
+98299XA000
+
+DESCRIPTION
+TEST HARNESS
+AB
+
+REMARKS
+Used when measuring voltage and resistance of
+occupant detection system.
+
+ST98299XA000
+
+1AB
+
+2AB
+
+6
+
+6
+
+5
+
+5
+
+4
+
+4
+
+3
+
+3
+
+2
+
+2
+
+1
+
+1
+
+3
+
+2
+
+1
+
+1
+
+2
+
+3
+
+6
+
+5
+
+4
+
+4
+
+5
+
+6
+
+OD-00029
+
+OD(diag)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS AE
+ILLUSTRATION
+
+TOOL NUMBER
+98299XA030
+
+DESCRIPTION
+TEST HARNESS
+AE
+
+REMARKS
+TEST HARNESS Y adapter harness
+Used for troubleshooting seat belt buckle switch.
+
+ST98299XA030
+
+1
+
+2
+
+2
+
+1
+
+1
+
+1AE
+
+2AE
+
+1
+
+2
+
+2
+
+OD-00026
+
+OD(diag)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS AC
+ILLUSTRATION
+
+TOOL NUMBER
+98299XA010
+
+DESCRIPTION
+TEST HARNESS
+AC
+
+REMARKS
+Used for troubleshooting seat belt tension sensor.
+
+ST98299XA010
+
+A
+B
+C
+AC
+
+A
+
+B
+
+C
+
+OD-00027
+
+OD(diag)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+• TEST HARNESS AD
+ILLUSTRATION
+
+TOOL NUMBER
+98299XA020
+
+DESCRIPTION
+TEST HARNESS
+AD
+
+REMARKS
+Used when measuring voltage and resistance of
+the seat belt tension sensor.
+
+ST98299XA020
+
+3
+
+2
+
+1
+
+3
+
+3
+
+2
+
+2
+
+1
+
+1
+
+1AD
+
+1
+
+2
+
+3
+
+2AD
+
+OD-00028
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance, voltage and current.
+
+OD(diag)-9
+

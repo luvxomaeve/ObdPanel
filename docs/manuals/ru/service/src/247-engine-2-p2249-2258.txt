@@ -1,0 +1,951 @@
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AV:DTC P0223 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT
+HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of throttle position sensor 2.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-95
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+96 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+≥ 4.858 V
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+< 4.858 V
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DOTC)-96
+
+12FO_US.book
+
+97 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AW:DTC P0230 FUEL PUMP PRIMARY CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of fuel pump control unit.
+Judge as NG when the NG signal is sent through a diagnostic line coming from the fuel pump control unit.
+Fuel pump control unit detects the open or short circuit malfunction for each line, and then sends NG signals
+if one of them is found NG.
+
+2. COMPONENT DESCRIPTION
+
++B
+FP+
+
+FPC
+(1)
+
+(3)
+
+(2)
+DI
+
+(4)
+
+FP-
+
+E
+
+E
+EN-01771
+
+(1)
+(2)
+
+Engine control module (ECM)
+Fuel pump control unit
+
+(3)
+
+Fuel pump
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-97
+
+(4)
+
+Battery
+
+12FO_US.book
+
+98 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Fuel pump control
+Fuel pump control unit output diagnosis
+signal
+Fuel level
+
+Threshold Value
+≥8V
+≥ 180000 ms
+ON
+Low
+≥ 10 2 (2.64 US gal, 2.2 Imp gal)
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Fuel pump control
+Fuel pump control unit output diagnosis
+signal
+Fuel level
+
+Threshold Value
+≥8V
+≥ 180000 ms
+ON
+High
+≥ 10 2 (2.64 US gal, 2.2 Imp gal)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-98
+
+12FO_US.book
+
+99 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AX:DTC P0244 TURBO/SUPER CHARGER WASTEGATE SOLENOID “A”
+RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of wastegate control solenoid valve function.
+Judge as NG when becoming high wastegate pressure.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+EN-01772
+
+(1)
+
+Coil
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-99
+
+12FO_US.book
+
+100 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Intake manifold pressure
+
+Threshold Value
+≥ Value from Map
+
+Map
+
+1000
+2000
+Engine
+speed
+(rpm)
+
+3000
+4000
+5000
+6000
+
+58.7
+(440, 17.3)
+113.4
+(851, 33.5)
+159.8
+(1199, 47.2)
+159.8
+(1199, 47.2)
+159.8
+(1199, 47.2)
+133.4
+(1001, 39.4)
+123.4
+(926, 36.5)
+
+Barometric pressure (kPa (mmHg, inHg))
+77.3
+89.3
+96
+98.6
+(580, 22.8)
+(670, 26.4)
+(720, 28.3)
+(740, 29.1)
+132.2
+144
+144
+144
+(992, 39.1)
+(1080 , 42.5)
+(1080 , 42.5)
+(1080 , 42.5)
+188.6
+206.6
+206.6
+206.6
+(1415, 55.7)
+(1550 , 61)
+(1550 , 61)
+(1550 , 61)
+188.6
+206.6
+206.6
+206.6
+(1415, 55.7)
+(1550 , 61)
+(1550 , 61)
+(1550 , 61)
+188.6
+206.6
+206.6
+206.6
+(1415, 55.7)
+(1550 , 61)
+(1550 , 61)
+(1550 , 61)
+160.1
+179.7
+186.9
+204.6
+(1201, 47.3)
+(1348 , 53.1)
+(1402 , 55.2)
+(1535 , 60.4)
+147.7
+165.4
+171.8
+188
+(1108, 43.6)
+(1241 , 48.9)
+(1289 , 50.7)
+(1410 , 55.5)
+
+101.3
+(760, 29.9)
+144
+(1080 , 42.5)
+206.6
+(1550 , 61)
+206.6
+(1550 , 61)
+206.6
+(1550 , 61)
+204.6
+(1535 , 60.4)
+188
+(1410 , 55.5)
+kPa (mmHg, inHg)
+
+Time Needed for Diagnosis: 2000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Intake manifold pressure
+
+Threshold Value
+< Value from Map – 22.4 kPa (168 mmHg, 6.6 inHg)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-100
+
+12FO_US.book
+
+101 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AY:DTC P0245 TURBO/SUPER CHARGER WASTEGATE SOLENOID “A” LOW
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the wastegate control solenoid valve.
+Judge as NG when the terminal output voltage remains Low during outputting the duty signal.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+EN-01772
+
+(1)
+
+Coil
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+
+Enable Conditions
+≥ 10.9 V
+≥ 1 second
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after starting the engine.
+
+5. DIAGNOSTIC METHOD
+Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Terminal output voltage
+Duty ratio of wastegate control
+
+Threshold Value
+Low
+< 75%
+
+Time Needed for Diagnosis: 640 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Terminal output voltage
+
+Threshold Value
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-101
+
+12FO_US.book
+
+102 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AZ:DTC P0246 TURBO/SUPER CHARGER WASTEGATE SOLENOID “A” HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the wastegate control solenoid valve.
+Judge as NG when the terminal output voltage remains Low or High during outputting the duty signal.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+EN-01772
+
+(1)
+
+Coil
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+
+Enable Conditions
+≥ 10.9 V
+≥ 1 second
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after starting the engine.
+
+5. DIAGNOSTIC METHOD
+Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Terminal output voltage
+Duty ratio of wastegate control
+
+Threshold Value
+High
+≥ 25%
+
+Time Needed for Diagnosis: 640 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Terminal output voltage
+
+Threshold Value
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-102
+
+12FO_US.book
+
+103 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BA:DTC P0301 CYLINDER 1 MISFIRE DETECTED
+1. OUTLINE OF DIAGNOSIS
+Detect the presence of misfire occurrence. (Revolution fluctuation method)
+Monitoring Misfire which influences exhaust deterioration (1.5 times of FTP) and catalyst damage is made
+obligatory by the law. Misfire affecting these two has two patterns below:
+• Intermittent misfire (The same cylinder misfires in random, or different cylinders misfire in random.): FTP
+1.5 times misfire
+• Every time misfire (The same cylinder misfires every time.): FTP 1.5 times misfire, Catalyst damage misfire
+The following detecting methods are adopted for these detection.
+1) Intermittent misfire: FTP 1.5 times misfire
+• 180° Interval Difference Method
+• 360° Interval Difference Method (whole range)
+• 720° Interval Difference Method (3,000 rpm or more)
+2) Misfire every time: FTP 1.5 times misfire, Catalyst damage misfire
+• 360° Interval Difference Method
+
+2. ENABLE CONDITION
+Secondary Parameters
+All secondary parameters enable conditions
+Intake manifold pressure change at
+180°CA
+Throttle position change during 16 milliseconds
+Fuel shut-off function
+Fuel level
+Vehicle dynamic control or AT torque
+control
+Evaporative system leak check
+Engine speed
+Intake manifold pressure
+Battery voltage
+Fuel parameter determination
+Elapsed time after starting the engine
+Engine speed change during 32 milliseconds
+
+Enable Conditions
+≥ 1024 ms
+< Value of Map 1
+< 14 °
+Not in operation
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+Not in operation
+Not in operation
+450 rpm — 6700 rpm
+≥ Value from Map 2
+≥8V
+Not extremely low volatility
+≥ 0 ms
+< 1000 rpm
+
+Map 1
+rpm
+kPa
+(mmHg,
+inHg)
+
+700
+26.7
+(200,
+7.9)
+
+1000
+26.7
+(200,
+7.9)
+
+1500
+26.7
+(200,
+7.9)
+
+2000
+26.7
+(200,
+7.9)
+
+2500
+26.7
+(200,
+7.9)
+
+3000
+26.7
+(200,
+7.9)
+
+3500
+26.7
+(200,
+7.9)
+
+4000
+26.7
+(200,
+7.9)
+
+GD(H4DOTC)-103
+
+4500
+26.7
+(200,
+7.9)
+
+5000
+26.7
+(200,
+7.9)
+
+5500
+26.7
+(200,
+7.9)
+
+6000
+26.7
+(200,
+7.9)
+
+6500
+26.7
+(200,
+7.9)
+
+6700
+26.7
+(200,
+7.9)
+
+12FO_US.book
+
+104 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Map 2
+• Normal ignition
+
+700
+1000
+1500
+2000
+2500
+3000
+
+Engine
+speed
+(rpm)
+
+3500
+4000
+4500
+5000
+5500
+6000
+6500
+6700
+
+66.7
+(500, 19.7)
+23.7
+(177.9 , 7)
+20.1
+(150.7 , 5.9)
+
+76.6
+(575, 22.6)
+23.7
+(177.9 , 7)
+20.1
+(150.7 , 5.9)
+
+Barometric pressure (kPa (mmHg, inHg))
+80
+84
+86.6
+(600, 23.6)
+(630, 24.8)
+(650, 25.6)
+24.2
+25.8
+25.9
+(181.4 , 7.1)
+(193.6 , 7.6)
+(194.5 , 7.7)
+21.7
+21.8
+23.8
+(162.5 , 6.4)
+(163.4 , 6.4)
+(178.8 , 7)
+
+92
+(690, 27.2)
+27.2
+(203.9 , 8)
+24.5
+(183.6 , 7.2)
+
+100.2
+(752, 29.6)
+29.2
+(219.1 , 8.6)
+26.1
+(195.5 , 7.7)
+
+20.7
+(155.0 , 6.1)
+20.7
+(155.0 , 6.1)
+20.8
+(156.1 , 6.1)
+22.8
+(171.3 , 6.7)
+26.9
+(201.6 , 7.9)
+27.5
+(206.0 , 8.1)
+27.7
+(207.8 , 8.2)
+31.6
+(237.3 , 9.3)
+35.7
+(267.9 , 10.5)
+39.6
+(296.7 , 11.7)
+44.3
+(332.7 , 13.1)
+
+20.7
+(155.0 , 6.1)
+20.7
+(155.0 , 6.1)
+20.8
+(156.1 , 6.1)
+22.8
+(171.3 , 6.7)
+26.9
+(201.6 , 7.9)
+27.5
+(206.0 , 8.1)
+27.7
+(207.8 , 8.2)
+31.6
+(237.3 , 9.3)
+35.7
+(267.9 , 10.5)
+39.6
+(296.7 , 11.7)
+44.3
+(332.7 , 13.1)
+
+21.6
+(162.2 , 6.4)
+21.7
+(163.0 , 6.4)
+21.9
+(164.3 , 6.5)
+23.6
+(177.3 , 7)
+27.6
+(207.2 , 8.2)
+28.1
+(210.9 , 8.3)
+28.2
+(211.7 , 8.3)
+32.5
+(243.8 , 9.6)
+36.4
+(272.7 , 10.7)
+39.6
+(297.0 , 11.7)
+45
+(337.7 , 13.3)
+
+21.9
+(164.0 , 6.5)
+22.4
+(168.3 , 6.6)
+22.3
+(167.6 , 6.6)
+22.6
+(169.4 , 6.7)
+27.7
+(207.5 , 8.2)
+28.5
+(213.7 , 8.4)
+28.5
+(214.2 , 8.4)
+33.4
+(250.4 , 9.9)
+36.6
+(274.2 , 10.8)
+40
+(300.3 , 11.8)
+45.7
+(343.1 , 13.5)
+
+29
+(217.4 , 8.6)
+29.6
+(221.8 , 8.7)
+29.3
+(219.6 , 8.6)
+33.4
+(250.3 , 9.9)
+37.4
+(280.7 , 11.1)
+40.8
+(305.8 , 12)
+45.3
+(339.5 , 13.4)
+
+24
+(179.8 , 7.1)
+24.1
+(180.8 , 7.1)
+24
+(180.2 , 7.1)
+24.3
+(182.2 , 7.2)
+29.6
+(222.3 , 8.8)
+30.4
+(228.1 , 9)
+30.4
+(227.9 , 9)
+33.9
+(254.7 , 10)
+38.3
+(287.2 , 11.3)
+42.1
+(315.5 , 12.4)
+46
+(344.7 , 13.6)
+
+25.1
+(188.4 , 7.4)
+25.4
+(190.9 , 7.5)
+25.2
+(189.0 , 7.4)
+25.5
+(191.0 , 7.5)
+30.8
+(231.1 , 9.1)
+31.4
+(235.6 , 9.3)
+31
+(232.3 , 9.1)
+34.7
+(260.4 , 10.3)
+39.7
+(298.0 , 11.7)
+44.6
+(334.6 , 13.2)
+47.7
+(357.9 , 14.1)
+
+45.7
+(343.065,
+13.5)
+
+46.5
+(348.472,
+13.7)
+
+46
+(344.896,
+13.6)
+
+45.1
+45.1
+(338.08, 13.3) (338.08, 13.3)
+
+GD(H4DOTC)-104
+
+22.8
+(170.9 , 6.7)
+22.9
+(171.5 , 6.8)
+22.9
+(172.1 , 6.8)
+24.5
+(183.6 , 7.2)
+
+46.7
+48.4
+(350.118,
+(363.306,
+13.8)
+14.3)
+kPa (mmHg, inHg)
+

@@ -1,0 +1,555 @@
+12FO_US.book
+
+143 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+28.Fuel Level Sensor
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the working area.
+CAUTION:
+• Be careful not to spill fuel.
+• If the fuel gauge indicates that two thirds or more of the fuel is remaining, be sure to drain fuel before starting work to avoid the fuel to spill.
+NOTE:
+The fuel level sensor is built in fuel pump assembly.
+1) Remove the fuel pump assembly. <Ref. to FU(H4DO)-138, REMOVAL, Fuel Pump.>
+2) Disconnect the connector (A) from fuel level sensor.
+3) Remove the fuel level sensor (B).
+
+(A)
+
+(B)
+
+FU-05966
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+FU(H4DO)-143
+
+12FO_US.book
+
+144 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1) Check that the fuel level sensor has no damage.
+2) Measure the fuel level sensor float position.
+NOTE:
+When inspecting the fuel level sensor, perform the work with the sensor installed to the fuel pump.
+• Model with fuel level sensor bent in 3 locations
+
+(1)
+
+(A)
+
+(3)
+
+(2)
+(B)
+FU-05967
+
+(1)
+
+FULL
+
+(2)
+
+EMPTY
+
+Float position
+FULL to Fuel tank seating surface (A)
+EMPTY to Fuel tank seating surface (B)
+
+(3)
+
+Fuel tank seating surface
+
+Standard
+126.4±4 mm (4.976±0.157 in)
+11.0±4 mm (0.433±0.157 in)
+
+FU(H4DO)-144
+
+12FO_US.book
+
+145 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+• Model with fuel level sensor bent in 2 locations
+
+(1)
+
+(A)
+
+(2)
+(3)
+(B)
+FU-06664
+
+(1)
+
+FULL
+
+(2)
+
+EMPTY
+
+Float position
+FULL to Fuel tank seating surface (A)
+EMPTY to Fuel tank seating surface (B)
+
+(3)
+
+Fuel tank seating surface
+
+Standard
+120.9±4 mm (4.759±0.157 in)
+14.8±4 mm (0.582±0.157 in)
+
+FU(H4DO)-145
+
+12FO_US.book
+
+146 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Measure the resistance between fuel level sensor terminals.
+• Model with fuel level sensor bent in 3 locations
+
+2 1
+4 3
+6 5
+
+(A)
+
+(B)
+
+FU-05968
+
+• Model with fuel level sensor bent in 2 locations
+
+2 1
+4 3
+6 5
+
+(A)
+
+(B)
+
+FU-06665
+
+Float position
+FULL (A)
+EMPTY (B)
+
+Terminal No.
+1 and 4
+
+FU(H4DO)-146
+
+Standard
+2.0+0.5 –1.0 Ω
+31.9±1.0 Ω
+
+12FO_US.book
+
+147 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+29.Fuel Sub Level Sensor
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the working area.
+CAUTION:
+• Be careful not to spill fuel.
+• If the fuel gauge indicates that two thirds or more of the fuel is remaining, be sure to drain fuel before starting work to avoid the fuel to spill.
+1) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+2) Drain fuel. <Ref. to FU(H4DO)-109, DRAINING FUEL (WITH SUBARU SELECT MONITOR), PROCEDURE, Fuel.>
+3) Disconnect the ground cable from battery.
+
+SC-02510
+
+4) Remove the rear seat cushion. <Ref. to SE-16, REMOVAL, Rear Seat.>
+5) Remove the service hole cover of fuel sub level sensor.
+
+FU-06478
+
+FU(H4DO)-147
+
+12FO_US.book
+
+148 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Disconnect the connector from the fuel sub level sensor.
+
+FU-06049
+
+7) Disconnect the quick connector of fuel delivery tube (A) and jet pump tube (B). <Ref. to FU(H4DO)-158,
+REMOVAL, Fuel Delivery and Evaporation Lines.>
+8) Remove the rubber cap (C) from the nut.
+
+(A)
+
+(B)
+
+(C)
+FU-06050
+
+FU(H4DO)-148
+
+12FO_US.book
+
+149 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+9) Remove the bolts and nuts which hold fuel sub level sensor protector and fuel sub level sensor upper plate
+to the fuel tank.
+
+FU-06052
+
+10) Remove the fuel sub level sensor from the fuel tank.
+
+FU(H4DO)-149
+
+12FO_US.book
+
+150 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+Install in the reverse order of removal while being careful of the following.
+• Make sure the sealing portion is free from fuel or foreign matter before installation.
+• Align protrusion (A) of the gasket to the position shown in the figure.
+• Align protrusion (B) of the fuel sub level sensor to the cutout in the fuel sub level sensor upper plate.
+• Tighten the nuts and bolts to the specified torque in the order as shown in the figure.
+• After tightening, install the rubber cap (C) at the position shown in the figure.
+NOTE:
+• Use a new gasket.
+• Do not forget to install rubber cap (C).
+Tightening torque:
+4.4 N·m (0.4 kgf-m, 3.2 ft-lb)
+
+4
+2
+
+6
+
+5
+(a)
+1
+
+(B)
+3
+(A)
+FU-06053
+
+(a)
+
+Front side of vehicle
+
+(C)
+FU-06054
+
+FU(H4DO)-150
+
+12FO_US.book
+
+151 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1) Check that the fuel sub level sensor has no damage.
+2) Measure the fuel sub level sensor float position.
+(A)
+(1)
+
+(3)
+
+(B)
+
+(2)
+FU-05969
+
+(1)
+
+FULL
+
+(2)
+
+EMPTY
+
+(3)
+
+Float position
+FULL to Datum point (A)
+EMPTY to Datum point (B)
+
+Datum points
+
+Standard
+5.31±3.5 mm (0.209±0.138 in)
+160.6±3.5 mm (6.32±0.138 in)
+
+3) Measure the resistance between fuel sub level sensor terminals.
+
+(A)
+
+2 1
+
+(B)
+
+FU-05970
+
+Float position
+FULL (A)
+EMPTY (B)
+
+Terminal No.
+1 and 2
+
+FU(H4DO)-151
+
+Standard
+2.0+0.5 –1.0 Ω
+62.1±1.0 Ω
+
+12FO_US.book
+
+152 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+30.Fuel Filter
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the working area.
+CAUTION:
+• Be careful not to spill fuel.
+• If the fuel gauge indicates that two thirds or more of the fuel is remaining, be sure to drain fuel before starting work to avoid the fuel to spill.
+• Be careful not to drop or apply any impact to the fuel pump during work. This may deteriorate its
+performance.
+NOTE:
+The fuel filter is built in fuel pump assembly.
+1) Remove the fuel pump assembly. <Ref. to FU(H4DO)-138, REMOVAL, Fuel Pump.>
+2) Remove the fuel level sensor. <Ref. to FU(H4DO)-143, REMOVAL, Fuel Level Sensor.>
+3) Disconnect the fuel pump connector (A).
+
+(A)
+
+FU-05971
+
+FU(H4DO)-152
+
+12FO_US.book
+
+153 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) Remove the claw connecting the fuel filter assembly and fuel chamber assembly in order to separate the
+fuel filter assembly and fuel chamber assembly.
+
+FU-05972
+
+5) Remove the fuel pump holder from the fuel filter assembly.
+
+FU-05973
+
+FU(H4DO)-153
+
+12FO_US.book
+
+154 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Remove the fuel pump from the fuel filter assembly.
+
+FU-05974
+
+FU(H4DO)-154
+
+12FO_US.book
+
+155 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+1) Assemble the gasket spacer (A) and support rubber cushion (B) to the fuel pump, and install the fuel pump
+to the fuel filter assembly.
+NOTE:
+• Use a new gasket spacer.
+• Use a new support rubber cushion.
+• Apply gasoline to the surface of gasket spacer and support rubber cushion.
+
+(B)
+
+(A)
+
+FU-05975
+
+2) Install the fuel pump holder to the fuel filter assembly.
+
+FU-05976
+
+FU(H4DO)-155
+
+12FO_US.book
+
+156 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Install the pump module spring (A) to fuel filter assembly, and install the fuel chamber assembly (B).
+NOTE:
+• Use a new fuel chamber assembly.
+• Check that the claw connecting the fuel filter assembly and fuel chamber assembly is securely fastened.
+
+(B)
+
+(A)
+
+(A)
+
+FU-05977
+
+FU-05972
+
+FU(H4DO)-156
+
+12FO_US.book
+
+157 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) Connect the connector (A) of fuel pump.
+
+(A)
+
+FU-05971
+
+5) Install the fuel level sensor. <Ref. to FU(H4DO)-143, INSTALLATION, Fuel Level Sensor.>
+6) Inspect the fuel level sensor. <Ref. to FU(H4DO)-144, INSPECTION, Fuel Level Sensor.>
+7) Install the fuel pump assembly. <Ref. to FU(H4DO)-141, INSTALLATION, Fuel Pump.>
+
+FU(H4DO)-157
+

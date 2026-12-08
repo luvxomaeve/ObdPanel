@@ -1,0 +1,341 @@
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Cap
+COOLING
+
+7. Radiator Cap
+A: INSPECTION
+1) Check that the radiator cap does not have deformation, cracks or damage.
+2) Attach the radiator cap tester to radiator cap.
+
+CO-02796
+
+3) Increase pressure until the radiator cap tester gauge needle stops. Radiator cap is functioning properly if
+it holds the service limit pressure for 5 — 6 seconds. Replace the radiator cap if its valve opens at less than
+the service limit.
+Standard:
+93 — 123 kPa (0.95 — 1.25 kgf/cm2, 14 — 18 psi)
+Service limit:
+83 kPa (0.85 kgf/cm2, 12 psi)
+CAUTION:
+Be sure to remove foreign matter and rust from the cap in advance. Otherwise, results of pressure
+test will be incorrect.
+
+CO(H4DO)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Main Fan and Fan Motor
+COOLING
+
+8. Radiator Main Fan and Fan Motor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the reservoir tank. <Ref. to CO(H4DO)-40, REMOVAL, Reservoir Tank.>
+3) Disconnect the connector from the main fan motor assembly.
+
+CO-02921
+
+4) Remove the ATF radiator hose from the clip of the radiator main fan shroud. (AT model)
+
+CO(H4DO)-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Main Fan and Fan Motor
+COOLING
+
+5) Remove the bolts which hold the radiator main fan shroud onto the radiator.
+
+CO-02803
+
+6) Remove the radiator main fan and fan motor from vehicle.
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+If the installation of the radiator main fan and fan motor is difficult, attempt installation after loosening the bolts
+which hold the radiator sub fan shroud to the radiator.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+C: DISASSEMBLY
+1) Remove the clip which holds the main fan motor assembly connector onto the radiator main fan shroud.
+2) Remove the main fan motor assembly from the radiator main fan shroud.
+
+CO-02852
+
+CO(H4DO)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Main Fan and Fan Motor
+COOLING
+
+D: ASSEMBLY
+Assemble in the reverse order of disassembly.
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+E: INSPECTION
+Check that the radiator main fan, radiator main fan shroud and main fan motor assembly do not have deformation, cracks or damage.
+
+CO(H4DO)-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Sub Fan and Fan Motor
+COOLING
+
+9. Radiator Sub Fan and Fan Motor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the air intake duct (rear). <Ref. to IN(H4DO)-14, REMOVAL, Air Intake Duct.>
+3) Disconnect the connector from the sub fan motor assembly.
+
+CO-02922
+
+CO(H4DO)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Sub Fan and Fan Motor
+COOLING
+
+4) Remove the bolts which hold the radiator sub fan shroud onto the radiator.
+
+CO-02794
+
+5) Remove the radiator sub fan and fan motor from vehicle.
+
+B: INSTALLATION
+CAUTION:
+Confirm that the radiator hose is securely connected.
+Install in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+C: DISASSEMBLY
+1) Remove the clip which holds the sub fan motor assembly connector onto the radiator sub fan shroud.
+2) Remove the sub fan motor assembly from the radiator sub fan shroud.
+
+CO-02852
+
+CO(H4DO)-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator Sub Fan and Fan Motor
+COOLING
+
+D: ASSEMBLY
+Assemble in the reverse order of disassembly.
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+
+E: INSPECTION
+Check that the radiator sub fan, radiator sub fan shroud and sub fan motor assembly do not have deformation, cracks or damage.
+
+CO(H4DO)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Reservoir Tank
+COOLING
+
+10.Reservoir Tank
+A: REMOVAL
+1) Disconnect the over flow hose (A) connected to the radiator filler neck from the reservoir tank.
+2) Pull out the reservoir tank to the arrow direction while pushing the claw (B).
+(B)
+(A)
+
+CO-02916
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+C: INSPECTION
+1) Check that the reservoir tank does not have deformation, cracks or damage.
+2) Make sure the over flow hoses are not cracked, damaged or loose.
+3) Make sure the engine coolant level is between “FULL” and “LOW”.
+
+CO(H4DO)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Cooling System Trouble in General
+COOLING
+
+11.Engine Cooling System Trouble in General
+A: INSPECTION
+Trouble
+
+Possible cause
+a. Insufficient engine coolant
+b. Defective thermostat
+c. Malfunction of water pump
+d. Clogged engine coolant passage
+e. Improper ignition timing
+f. Clogged or leaking radiator
+g. Defective radiator cap
+
+Over-heating
+
+h. Improper engine oil in engine coolant
+i. Air/fuel mixture ratio too lean
+j. Excessive back pressure in exhaust system
+k. Insufficient clearance between piston and cylinder
+l. Slipping clutch
+m. Dragging brake
+n. Malfunction of radiator fan
+
+Over-cooling
+
+Engine coolant
+leaks
+
+Noise
+
+a. Ambient temperature extremely low
+b. Defective thermostat
+a. Loosened or damaged connecting units on hoses
+b. Leakage from water pump
+c. Leakage from water pipe
+d. Leakage around cylinder head gasket
+e. Damaged or cracked cylinder head and cylinder
+block
+f. Damaged or cracked thermostat cover
+g. Leakage from radiator
+a. Defective radiator fan
+b. Defective water pump bearing
+c. Defective water pump mechanical seal
+
+Corrective action
+Replenish engine coolant, inspect for leakage, and
+repair it if necessary.
+Replace.
+Replace.
+Clean.
+Inspect and repair ignition control system. <Ref. to
+EN(H4DO)(diag)-2, Basic Diagnostic Procedure.>
+Clean, repair or replace.
+Replace.
+Replace the engine coolant. If ineffective, check, repair
+or replace engine components.
+Inspect and repair the fuel injection system. <Ref. to
+EN(H4DO)(diag)-2, Basic Diagnostic Procedure.>
+Clean or replace.
+Adjust or replace.
+Repair or replace.
+Adjust.
+Inspect the radiator fan relay, engine coolant temperature sensor or fan motor and replace them.
+Partly cover radiator front area.
+Replace.
+Repair or replace.
+Replace.
+Repair or replace.
+Retighten cylinder head bolts or replace cylinder head
+gasket.
+Repair or replace.
+Repair or replace.
+Repair or replace.
+Replace.
+Replace water pump.
+Replace water pump.
+
+CO(H4DO)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Cooling System Trouble in General
+COOLING
+
+CO(H4DO)-42
+

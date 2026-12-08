@@ -1,0 +1,1037 @@
+12FO_US.book
+
+118 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+S: DTC P0117 ENGINE COOLANT TEMPERATURE CIRCUIT LOW
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-42, DTC P0117 ENGINE COOLANT TEMPERATURE
+CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Hard to start
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+E8
+
+ENGINE
+COOLANT
+TEMPERATURE
+SENSOR
+
+1 2
+
+2
+1
+
+E8
+
+A:
+
+B134
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+D:
+
+B137
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+12
+6
+
+E2
+B21
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+D22
+A29
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+A: B134
+ECM
+D: B137
+
+EN-08726
+
+EN(H4DOTC)(diag)-118
+
+12FO_US.book
+
+119 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value of «Coolant Temp.» Go to step 2.
+1) Start the engine.
+150°C (302°F) or more?
+2) Read the value of «Coolant Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+CHECK HARNESS BETWEEN ECM AND EN- Is the resistance 1 MΩ or
+GINE COOLANT TEMPERATURE SENSOR more?
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+engine coolant temperature sensor.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 22 — Chassis ground:
+
+EN(H4DOTC)(diag)-119
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Replace the
+Repair short cirengine coolant
+cuit in harness to
+temperature sen- ground between
+sor. <Ref. to
+ECM and engine
+FU(H4DOTC)-34, coolant temperaEngine Coolant
+ture sensor conTemperature Sen- nector.
+sor.>
+
+12FO_US.book
+
+120 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+T: DTC P0118 ENGINE COOLANT TEMPERATURE CIRCUIT HIGH
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-44, DTC P0118 ENGINE COOLANT TEMPERATURE
+CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Hard to start
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+E8
+
+ENGINE
+COOLANT
+TEMPERATURE
+SENSOR
+
+1 2
+
+2
+1
+
+E8
+
+A:
+
+B134
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+D:
+
+B137
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+12
+6
+
+E2
+B21
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+D22
+A29
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+A: B134
+ECM
+D: B137
+
+EN-08726
+
+EN(H4DOTC)(diag)-120
+
+12FO_US.book
+
+121 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value of «Coolant Temp.» Go to step 2.
+1) Start the engine.
+less than –40°C (–40°F)?
+2) Read the value of «Coolant Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+Is there poor contact of ECM or Repair the poor
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM and engine cool- engine coolant temperature
+contact of ECM or
+engine coolant
+ant temperature sensor connector.
+sensor connector?
+temperature sensor connector.
+CHECK HARNESS BETWEEN ECM AND EN- Is the resistance less than 1 Ω? Go to step 4.
+GINE COOLANT TEMPERATURE SENSOR
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+engine coolant temperature sensor.
+3) Measure the resistance of harness between
+ECM and engine coolant temperature sensor
+connector.
+Connector & terminal
+(B137) No. 22 — (E8) No. 2:
+(B134) No. 29 — (E8) No. 1:
+CHECK HARNESS BETWEEN ECM AND EN- Is the voltage 5 V or more?
+GINE COOLANT TEMPERATURE SENSOR
+CONNECTOR.
+1) Connect all connectors.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 22 (+) — Chassis ground (–):
+
+EN(H4DOTC)(diag)-121
+
+Repair the short
+circuit to power in
+harness between
+ECM and engine
+coolant temperature sensor connector.
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Go to step 3.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and engine
+coolant temperature sensor connector
+• Poor contact of
+coupling connector
+Replace the
+engine coolant
+temperature sensor. <Ref. to
+FU(H4DOTC)-34,
+Engine Coolant
+Temperature Sensor.>
+
+12FO_US.book
+
+122 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+U: DTC P0122 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT
+LOW
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-46, DTC P0122 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Engine stalls.
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+BATTERY
+SBF-7
+ELECTRONIC THROTTLE
+CONTROL RELAY
+
+FUSE
+B220 (RELAY BLOCK)
+
+B220
+
+15A
+
+29
+31
+32
+30
+
+22
+
+21
+
+4
+
+3
+
+MAIN RELAY
+
+B17
+
+B7
+
+B220
+
+E
+
+ECM
+D: B137
+
+A28
+
+D3
+A4
+D1
+A3
+A6
+
+C4
+
+C: B136
+
+A18
+
+B: B135
+
+A19
+A1
+A2
+A29
+
+A: B134
+
+25
+
+24
+
+40
+34
+35
+36
+
+28
+39
+38
+6
+
+B122
+
+*
+*
+
+B21
+E2
+
+6
+
+4
+
+5
+1
+2
+3
+
+* : TERMINAL No. OPTIONAL ARRANGEMENT
+E
+ELECTRONIC THROTTLE
+CONTROL
+
+E
+
+E57
+
+E57
+
+B122
+
+1 2 3 4 5 6
+
+1 2 3 4
+5 6 7 8
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+B135
+
+B21
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+B:
+
+C:
+
+B220
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B136
+
+1
+2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D:
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B137
+
+1 2 3 4
+5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+EN-08727
+
+EN(H4DOTC)(diag)-122
+
+12FO_US.book
+
+123 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+electronic throttle control.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 19 — Chassis ground:
+(B134) No. 18 — Chassis ground:
+(B134) No. 18 — (B136) No. 4:
+CHECK SHORT CIRCUIT INSIDE THE ECM. Is the resistance 1 MΩ or
+1) Connect the connector to ECM.
+more?
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 6 — Engine ground:
+
+EN(H4DOTC)(diag)-123
+
+Yes
+Go to step 2.
+
+No
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+
+Replace the electronic throttle control. <Ref. to
+FU(H4DOTC)-15,
+Throttle Body.>
+
+Repair the short
+circuit to ground in
+harness between
+ECM and electronic throttle control connector.
+Replace the ECM if
+defective. <Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+
+12FO_US.book
+
+124 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+V: DTC P0123 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT
+HIGH
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-48, DTC P0123 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Engine stalls.
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+BATTERY
+SBF-7
+ELECTRONIC THROTTLE
+CONTROL RELAY
+
+FUSE
+B220 (RELAY BLOCK)
+
+B220
+
+15A
+
+29
+31
+32
+30
+
+22
+
+21
+
+4
+
+3
+
+MAIN RELAY
+
+B17
+
+B7
+
+B220
+
+E
+
+ECM
+D: B137
+
+A28
+
+D3
+A4
+D1
+A3
+A6
+
+C4
+
+C: B136
+
+A18
+
+B: B135
+
+A19
+A1
+A2
+A29
+
+A: B134
+
+25
+
+24
+
+40
+34
+35
+36
+
+28
+39
+38
+6
+
+B122
+
+*
+*
+
+B21
+E2
+
+6
+
+4
+
+5
+1
+2
+3
+
+* : TERMINAL No. OPTIONAL ARRANGEMENT
+E
+ELECTRONIC THROTTLE
+CONTROL
+
+E
+
+E57
+
+E57
+
+B122
+
+1 2 3 4 5 6
+
+1 2 3 4
+5 6 7 8
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+B135
+
+B21
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+B:
+
+C:
+
+B220
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B136
+
+1
+2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D:
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B137
+
+1 2 3 4
+5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+EN-08727
+
+EN(H4DOTC)(diag)-124
+
+12FO_US.book
+
+125 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 2.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+electronic throttle control.
+3) Measure the resistance of harness between
+ECM and electronic throttle control connector.
+Connector & terminal
+(B134) No. 18 — (E57) No. 6:
+(B134) No. 29 — (E57) No. 3:
+
+2
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 5 Ω? Go to step 3.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Connect the connector to ECM.
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 3 — Engine ground:
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 5 V or more?
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 6 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM connectors.
+Connector & terminal
+(B134) No. 19 — (B134) No. 18:
+
+4
+
+EN(H4DOTC)(diag)-125
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+
+Repair the poor
+contact of electronic throttle control connector.
+Replace the electronic throttle control if defective.
+<Ref. to
+FU(H4DOTC)-15,
+Throttle Body.>
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and electronic throttle control
+connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 4.
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+

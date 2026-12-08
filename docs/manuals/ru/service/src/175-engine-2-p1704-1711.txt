@@ -1,0 +1,642 @@
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Muffler
+EXHAUST
+
+6. Muffler
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install in the reverse order of removal.
+
+CAUTION:
+Vehicle components are extremely hot after
+driving. Be wary of receiving burns from heated
+parts.
+1) Lift up the vehicle.
+2) Remove the rear exhaust pipe from the muffler.
+
+NOTE:
+• Use a new gasket and self-locking nut.
+• After assembling, degrease the lubricant which
+was applied to the cushion rubber while removing/
+installing.
+Tightening torque:
+48 N·m (4.9 kgf-m, 35.4 ft-lb)
+
+EX-02261
+
+3) Apply a coat of spray type lubricant to the mating
+area of cushion rubber.
+4) Remove the muffler from the cushion rubber.
+CAUTION:
+Be careful not to drop the muffler during removal.
+
+EX-02261
+
+C: INSPECTION
+1) Check the connections and welds for exhaust
+leaks.
+2) Make sure there are no holes or rusting.
+3) Check the cushion rubber for wear or crack.
+
+EX-02808
+
+EX(H4DOTC)-14
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+COOLING
+
+CO(H4DOTC)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
+Page
+General Description ...................................................................................2
+Radiator Fan System .................................................................................8
+Engine Coolant .........................................................................................14
+Water Pump .............................................................................................16
+Thermostat ...............................................................................................18
+Radiator ....................................................................................................20
+Radiator Cap ............................................................................................24
+Radiator Main Fan and Fan Motor ...........................................................25
+Radiator Sub Fan and Fan Motor .............................................................27
+Reservoir Tank .........................................................................................29
+Coolant Filler Tank ...................................................................................30
+Engine Cooling System Trouble in General .............................................31
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+COOLING
+
+1. General Description
+A: SPECIFICATION
+Cooling system
+2 (US qt, Imp qt)
+
+Total engine coolant capacity
+Type
+
+Discharge
+performance
+Water pump
+
+Thermostat
+
+Radiator fan
+
+Radiator
+
+Discharge
+rate
+
+Pump speed — Discharge pressure
+
+Engine coolant temperature
+Impeller diameter
+Number of impeller vanes
+Pump pulley diameter
+Clearance between impeller and pump case
+Type
+Starting temperature to open
+Fully opens
+Valve lift
+Valve bore
+Main fan
+Motor input
+Sub fan
+Fan diameter / Main fan
+Blade
+Sub fan
+Type
+Core
+Width × Height × Thickness
+dimensions
+
+Pressure
+range in which
+cap valve is
+open
+
+Coolant filler
+tank side
+
+Radiator side
+
+Reservoir tank
+
+2 (US gal, Imp gal) /min.
+
+Water for dilution
+Cooling system protective
+agent
+
+mm (in)
+mm (in) Standard
+
+mm (in)
+mm (in)
+W
+W
+
+mm (in)
+
+Positive
+pressure
+side
+kPa (kg/cm2, psi)
+Negative
+pressure
+side
+Positive
+kPa (kg/cm2, psi) pressure
+side only
+
+Fins
+Capacity
+
+Coolant
+
+mm (in)
+
+Recommended materials
+SUBARU SUPER COOLANT
+(Concentrated type)
+SUBARU SUPER COOLANT
+(Diluted type)
+Distilled water
+Cooling system conditioner
+
+Standard
+Limit
+
+Electric fan + Forced engine
+coolant circulation system
+Approx. 8.0 (8.5, 7.0)
+Centrifugal impeller type
+200 (52.8, 44.0)
+6,000 rpm — 225.4 kPa
+(23.0 mAq)
+80°C (176°F)
+76 (2.99)
+8
+60 (2.36)
+0.5 — 1.5 (0.020 — 0.059)
+Wax pellet type
+76 — 80°C (169 — 176°F)
+91°C (196°F)
+9.0 (0.354) or more
+35 (1.38)
+120
+120
+318.5 mm (12.54 in)/9
+318.5 mm (12.54 in)/11
+Down flow
+687.4 × 340 × 16
+(27.06 × 13.39 × 0.63)
+93 — 123 (0.95 — 1.25, 14 — 18)
+83 (0.85, 12)
+
+Standard
+
+–1.0 — –4.9
+(–0.01 — –0.05, –0.1 — –0.7)
+
+Standard
+
+122 — 152 (1.24 — 1.55, 18 — 22)
+
+Limit
+
+112 (1.14, 16)
+
+2 (US qt, Imp qt)
+
+Corrugated fin type
+0.45 (0.48, 0.40)
+
+Item number
+
+Alternative
+
+—
+—
+K0670Y0001
+—
+
+Soft water or tap water
+
+SOA345001
+
+—
+
+CO(H4DOTC)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+COOLING
+
+B: COMPONENT
+1. WATER PUMP
+
+(2)
+(9)
+
+(1)
+
+T1
+
+(8)
+
+(8)
+
+(7)
+
+(3)
+(4)
+T2
+
+(5)
+
+(6)
+
+CO-02779
+
+(1)
+(2)
+
+Water pump ASSY
+Gasket
+
+(6)
+(7)
+
+Thermostat cover
+Coolant filler by-pass hose
+
+(3)
+(4)
+(5)
+
+Heater by-pass hose
+Thermostat
+Gasket
+
+(8)
+(9)
+
+Clip
+Water pump sealing
+
+CO(H4DOTC)-3
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: First 12 (1.2, 8.9)
+Second 12 (1.2, 8.9)
+T2: 12 (1.2, 8.9)
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+COOLING
+
+2. RADIATOR AND RADIATOR FAN
+
+(23)
+(26)
+(22)
+
+(25)
+(24)
+(8)
+
+(26)
+T4
+
+(5)
+
+T4
+
+(6)
+
+(10)
+T4
+
+(28)
+
+(30)
+
+(5)
+
+T5
+
+(11)
+
+(31)
+
+(7)
+
+T3
+
+(13)
+(4)
+
+T1
+
+(12)
+
+(9)
+
+T2
+
+(3)
+
+T3
+
+(2)
+
+(14)
+T2
+(5)
+(29)
+A
+
+(15)
+(16)
+
+A
+(19)
+
+B
+
+B
+
+(21)
+
+(18)
+
+(15)
+
+(1)
+
+(20)
+(27)
+
+(5)
+(17)
+
+CO-02929
+
+CO(H4DOTC)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+COOLING
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+
+Radiator lower cushion
+Radiator
+Radiator upper cushion
+Radiator upper bracket
+Clip
+Radiator inlet hose
+Engine coolant reservoir tank cap
+Over flow hose A
+Engine coolant reservoir tank
+Over flow pipe
+
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+
+(11)
+(12)
+(13)
+
+Radiator sub fan shroud
+Radiator main fan shroud
+Radiator sub fan
+
+(24)
+(25)
+(26)
+
+Radiator main fan
+Clip
+ATF pipe
+ATF radiator inlet hose
+ATF radiator outlet hose
+Radiator outlet hose
+Radiator drain plug
+O-ring
+Coolant filler tank
+Radiator cap (Coolant filler tank
+cap)
+Engine coolant hose A
+Engine coolant hose B
+Clip
+
+CO(H4DOTC)-5
+
+(27)
+(28)
+(29)
+(30)
+(31)
+
+Radiator lower bracket
+Over flow hose B
+Heat shield cover
+Sub fan motor
+Main fan motor
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 3 (0.3, 2.2)
+T2: 3.4 (0.3, 2.5)
+T3: 4.41 (0.45, 3.25)
+T4: 7.5 (0.8, 5.5)
+T5: 12 (1.2, 8.9)
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+COOLING
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from the battery.
+• Prepare a container and cloth to prevent scattering of engine coolant when performing work where engine
+coolant can be spilled. If the fuel spills, wipe it off immediately to prevent from penetrating into floor or flowing
+out for environmental protection.
+• Follow all government and local regulations concerning disposal of refuse when disposing engine coolant.
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+499207400
+
+DESCRIPTION
+CAM SPROCKET
+WRENCH
+
+REMARKS
+Used for removing and installing exhaust cam
+sprocket.
+
+499977400
+
+CRANK PULLEY
+WRENCH
+
+Used for removing and installing the crank pulley.
+
+499977500
+
+CAM SPROCKET
+WRENCH
+
+Used for removing and installing intake cam
+sprocket.
+
+ST-499207400
+
+ST-499977400
+
+ST-499977500
+
+CO(H4DOTC)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+COOLING
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+REMARKS
+Used for troubleshooting the electrical system.
+
+ST1B022XU0
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+Radiator cap tester
+
+REMARKS
+Used for measuring resistance and voltage.
+Used for checking radiator and radiator cap.
+
+CO(H4DOTC)-7
+

@@ -1,0 +1,647 @@
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+2. Front Seat
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install each part in the reverse order of removal.
+
+CAUTION:
+The airbag system is fitted with a backup power
+supply. After disconnecting the battery ground
+cable, the airbag may operate if you do not wait
+for 60 seconds before starting the service of
+airbag system.
+
+CAUTION:
+• The seat mounting bolts differ between the
+front mounting points and the rear mounting
+points. Make sure that you are using correct
+bolts at correct positions.
+• Tighten the slide rail installing bolt gradually
+in several steps to the specified torque in the
+order as shown in the figure.
+
+1. DRIVER’S SEAT
+1) Disconnect the ground cable from battery, and
+wait for 60 seconds or more before starting work.
+NOTE:
+Remove the front and rear bolts from the slide rail
+of the power seat before removing the battery
+ground.
+2) Remove the headrest.
+3) Remove the slide rail installing bolt.
+(1) Tilt the backrest forward and move the seat
+to the front most position.
+(2) Remove the rear bolt cover at the rear side
+of the slide rail and remove the bolt.
+(3) Move the seat to the rearmost position, and
+remove the bolt on the front side of the slide rail.
+4) Disconnect the connector under the seat.
+• Seat belt warning light connector (driver’s seat)
+• Side airbag connector
+• Seat heater connector (model with seat heater)
+• Power seat connector (model with power seats)
+5) Remove the front seat from vehicle.
+
+2. PASSENGER’S SEAT
+CAUTION:
+Always refer to “CAUTION” of “General Description” before starting the work. <Ref. to SE6, CAUTION, General Description.>
+1) Disconnect the ground cable from battery, and
+wait for 60 seconds or more before starting work.
+2) Remove the headrest.
+3) Remove the slide rail installing bolt.
+(1) Tilt the backrest forward and move the seat
+to the front most position.
+(2) Remove the rear bolt cover at the rear side
+of the slide rail and remove the bolt.
+(3) Move the seat to the rearmost position, and
+remove the bolt on the front side of the slide rail.
+4) Disconnect all the connectors of connector holder in the backside of seat cushion.
+• Harness connector of occupant detection control
+module
+• Side airbag connector
+• Seat heater connector (model with seat heater)
+5) Remove the seat from vehicle.
+
+(1)
+
+(3)
+(4)
+
+(2)
+SE-00704
+
+Tightening torque:
+53 N·m (5.40 kgf-m, 39.1 ft-lb)
+
+C: DISASSEMBLY
+1. DRIVER’S SEAT (NORMAL)
+CAUTION:
+Before assembling, make sure how the harnesses of the side airbag and inner seat belt are
+routed in order to avoid misarranging. Assembling with harnesses improperly routed may
+cause the harness to get caught and short out.
+1) Remove the seat from vehicle. <Ref. to SE-7,
+REMOVAL, Front Seat.>
+2) Remove the seat lifter cover using a flat tip
+screwdriver and loosen the inner bolt to remove the
+seat lifter lever.
+
+SE-7
+
+SE-00290
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+3) Disengage the tab on the backside while pulling
+the reclining lever, and remove the reclining lever
+cover.
+
+7) Remove the bolts on the side of seat cushion assembly, and then remove the slide rail.
+CAUTION:
+Do not reuse the removed bolts because they
+are coated with the thread lock material. Always
+use new bolts during assembly.
+
+SE-00877
+
+4) Remove screws (A) and clips (B), and then detach the seat side cover outside.
+SE-00882
+
+8) Remove the bolts from reclining hinge of both
+sides.
+
+(B)
+(B)
+
+(A)
+
+(A)
+SE-00405
+
+5) Remove the bolts, then remove the inner seat
+belt assembly.
+
+SB-00399
+
+6) Remove the screws and detach the seat side
+cover inside.
+
+SE-00408
+
+9) Remove the plastic fastener at the back side
+(bottom) of backrest.
+
+SE-00884
+SE-00300
+
+SE-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+15) Remove all the hog rings at front side of seat
+back, and then remove the seat back cover from
+seat back.
+16) Remove the plastic hooks of the seat cushion
+cover, and then remove the seat cushion assembly.
+
+10) Open the fastener at the rear side of backrest.
+
+SE-00804
+
+11) Remove the hog rings of backrest cover.
+CAUTION:
+Be careful not to tear the vinyl inside the seat
+when removing the hog rings.
+If torn, replace with a new part.
+
+SE-00881
+
+17) Remove all the hog rings, and then remove the
+seat cushion cover from seat cushion pad.
+
+2. DRIVER’S SEAT (POWER SEAT)
+
+SE-00794
+
+12) Remove the pad (A), and remove the mounting
+nut from the side airbag module.
+
+CAUTION:
+• Make sure how the harnesses of the side airbag and inner seat belt are routed before assembling to avoid misarranging. Assembling
+with harnesses improperly routed may cause
+the harness to get caught and short out.
+• Do not disassemble the backrest assembly
+and seat cushion frame and slide rail assembly.
+1) Remove the seat from vehicle. <Ref. to SE-7,
+REMOVAL, Front Seat.>
+2) Remove the power seat switch knob.
+
+(A)
+
+SE-00796
+
+13) Remove the headrest bushing.
+
+SE-00872
+
+NOTE:
+Push outside to remove it from the inside of seat.
+
+3) Disconnect the connector for reclining motor
+from the backside of seat cushion.
+
+SE-00243
+
+SE-00383
+
+14) Pull out the backrest frame.
+
+SE-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+4) Remove the screw (A) and clips (B), and then
+disconnect the seat switch connector to remove
+seat side cover outside.
+
+7) Remove the bolts from reclining hinge of both
+sides.
+
+(B)
+(A)
+(B)
+SE-00584
+
+5) Remove the bolts, then remove the inner seat
+belt assembly.
+
+SE-00413
+
+8) Remove the plastic fastener at the back side
+(bottom) of backrest.
+
+SB-00399
+
+6) Remove the screw (A) and clip (B), and then remove the seat side cover inside.
+
+(B)
+SE-00300
+
+(A)
+
+9) Open the fastener at the rear side of backrest.
+SE-00412
+
+SE-00804
+
+SE-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+10) Remove the hog rings of backrest cover.
+CAUTION:
+Be careful not to tear the vinyl inside the seat
+when removing the hog rings.
+If torn, replace with a new part.
+
+15) Remove the clip (A) and straps (B) on the back
+of seat cushion.
+
+(B)
+
+(A)
+
+SE-00971
+
+16) Remove the bolts on left and right side, and remove the seat cushion frame from the slide rail assembly.
+
+SE-00794
+
+11) Remove the pad (A), and remove the mounting
+nut from the side airbag module.
+
+(A)
+
+SE-00887
+
+17) Remove the hooks (A), and then remove the
+seat cushion from seat cushion frame.
+
+SE-00796
+
+12) Remove the headrest bushing.
+
+(A)
+
+NOTE:
+Push outside to remove it from the inside of seat.
+(A)
+
+SE-00391
+
+18) Remove the hog rings, and then remove the
+seat cushion cover from the seat cushion pad.
+SE-00243
+
+13) Pull out the backrest frame.
+14) Remove all the hog rings at front side of seat
+back, and then remove the seat back cover from
+seat back.
+
+SE-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+3. PASSENGER’S SEAT
+
+(1)
+
+CAUTION:
+• If the seat cushion cover is removed or replaced, make sure to perform passenger detection system adjustment after installing the seat
+to the vehicle. <Ref. to OD(diag)-18, OPERATION, System Calibration (Rezeroing).>
+Failure to do so may prevent the passenger’s
+airbag from operating properly.
+• The passenger detection system (passenger
+seat only) control unit, passenger detection
+sensor, seat cushion pad and seat cushion
+frame are considered as a single seat cushion
+pad and frame assembly. Never remove the
+passenger detection control unit or the pressure sensor from the seat cushion frame.
+• If the seat cushion cover is removed, make
+sure to replace the hang wire on the seat cushion side with a new wire.
+1) Remove the seat from the vehicle. <Ref. to SE7, PASSENGER’S SEAT, REMOVAL, Front Seat.>
+2) Refer to the disassembly procedures for the driver’s seat. <Ref. to SE-7, DRIVER’S SEAT (NORMAL), DISASSEMBLY, Front Seat.>
+
+D: ASSEMBLY
+CAUTION:
+• Do not confuse the harness routing of the
+side airbag and inner seat belt etc. Assembling
+with harnesses improperly routed may cause
+the harness to get caught and short out.
+• When installing the side airbag module assembly, be sure to put the side airbag module
+between backrest cover and airbag guide cloth.
+(B)
+
+(C)
+
+(2)
+
+(5)
+
+(3)
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+(4)
+AB-01905
+
+Backrest frame ASSY
+Airbag guide cloth
+Backrest cover
+Side airbag module ASSY
+Hexagon cap nut
+
+Besides, if the backrest cover is not installed
+securely, the side airbag module may not be activated properly, therefore keep strictly to the
+following procedures.
+• Be careful not to stain or damage the backrest cover during assembly.
+• Do not reuse hog rings.
+• Secure the hog ring using hog ring pliers.
+• Install the hog rings to the specified points
+securely and make sure that there is no wrinkle
+or twisting on backrest cover.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SE-2, FRONT SEAT LH, COMPONENT, General Description.> <Ref. to SB2, FRONT SEAT BELT, COMPONENT, General Description.>
+
+(A)
+
+(A)
+(B)
+
+SE-00798
+
+(A) Airbag guide cloth
+(B) Backrest cover
+(C) Side airbag module ASSY
+
+SE-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+1) Assemble the seat cover.
+(1) Adjust so that the left and right clearances
+between wire and seat pad become equal, and
+mark the seat pad.
+
+(4) Mark the wire on the seat cover side according to the markings on the seat pad.
+
+(1)
+
+(1)
+
+SE-01262
+
+(1) Marking
+
+SE-01259
+
+(5) Perform Steps 1) — 4) to all sections to
+which the hog rings are attached.
+(6) Make sure that all hog rings (A) are attached
+securely.
+
+(1) Marking
+
+(2) Mark the center of the wire on the pad side
+to which the hog ring is attached.
+
+:A
+
+(1)
+
+SE-01260
+
+(1) Marking
+
+(3) Insert the wire into the seat cover, and align
+the wire with the position marked in Step 1).
+
+SE-01263
+
+2) Assemble each part in the reverse order of disassembly.
+SE-01261
+
+SE-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+3) If any wrinkles are found after the assembly of
+the seat cover, finish the seat cover with iron.
+(1) Place the wet towel on wrinkles.
+
+SE-01257
+
+(2) Touch up with warm iron.
+CAUTION:
+Keep moving the iron, otherwise the seat cover
+surface can be damaged.
+
+1. DRIVER’S SEAT
+NOTE:
+• When installing the inner seat belt assembly, follow the procedures described in the seat belt section. <Ref. to SB-18, INSTALLATION, Front Seat
+Belt.>
+• Install the backrest assembly and seat cushion
+assembly in the following procedure.
+1) Make sure that there is no foreign matter on side
+airbag module.
+2) Temporarily tighten the reclining hinge bolts.
+3) Place the backrest in the most upright position.
+4) Tighten the reclining hinge bolts (1) through (4)
+in order, in two or three steps by gradually increasing the torque until they reach the specified torque.
+
+NOTE:
+This method is available for genuine leather, synthetic leather, cloth, etc.
+
+(2)
+(1)
+
+(4)
+(A)
+(3)
+(B)
+
+SE-00514
+
+(A) Vehicle inside
+(B) Vehicle outside
+
+SE-01258
+
+5) Assemble each part in the reverse order of disassembly.
+
+SE-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Seat
+SEATS
+
+2. PASSENGER’S SEAT
+CAUTION:
+Make sure to adhere to the following rules when
+assembling the passenger seat. Improper work
+procedures can cause the passenger detection
+system to not operate properly.
+• If the seat cushion cover is removed or replaced, make sure to perform occupant detection system adjustment after installing the seat.
+<Ref. to OD(diag)-18, OPERATION, System Calibration (Rezeroing).>
+Failure to do so may prevent the passenger’s
+airbag from operating properly.
+• The passenger detection system (passenger
+seat only) control unit, passenger detection
+sensor, seat cushion pad and seat cushion
+frame are considered as a single seat cushion
+pad and frame assembly. Never remove the
+passenger detection control unit or the pressure sensor from the seat cushion frame.
+• If the seat cushion cover is removed, make
+sure to replace the hang wire on the seat cushion side with a new wire.
+• Make sure to install the hog rings/clips to the
+specified locations. Do not reuse hog rings.
+1) Assemble the seat cushion in the reverse order
+of disassembly.
+2) Assemble the backrest in the reverse order of
+disassembly.
+3) When assembling the backrest assembly to the
+seat cushion assembly, fill up the gap in the front
+side of slide rail LH and in the rear side of slide rail
+RH using cloth etc.
+
+4) Temporarily tighten the reclining hinge bolts in
+the order of (1) through (4) to an extent that the seat
+backrest assembly is not held securely.
+
+(2)
+(1)
+
+(4)
+(A)
+(3)
+(B)
+
+SE-00538
+
+(A) Vehicle inside
+(B) Vehicle outside
+
+5) Use the reclining lever to place the backrest in
+the most upright position, and check the first lock
+position of recliner.
+6) Hold the seat cushion assembly securely, and
+tighten the reclining hinge bolts in the order described above until they reach the specified torque.
+CAUTION:
+Do not touch the backrest assembly when tightening the reclining hinge bolts.
+7) Assemble each harness, inner belt assembly
+and each cover in the reverse order of removal.
+8) Install the seat assembly.
+CAUTION:
+Tighten the slide rail installing bolt gradually in
+several steps to the specified torque in the order as shown in the figure.
+Tightening torque:
+53 N·m (5.40 kgf-m, 39.1 ft-lb)
+
+E: INSPECTION
+Check that no tear or fray on the backrest cover
+and seat cushion cover.
+
+SE-00537
+
+NOTE:
+For model with side airbag, if the door side of the
+backrest cover is torn or frayed, the side airbag
+may not be deployed properly. In this case, replace
+the backrest cover.
+
+SE-15
+

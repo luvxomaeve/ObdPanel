@@ -1,0 +1,454 @@
+12FO_US.book
+
+312 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+3. PISTON RING
+1) Make sure the piston ring is not broken or damaged.
+2) Using a cylindrical guide, insert the piston ring and oil ring into the cylinder liner so that they are perpendicular to the cylinder wall, and check the piston ring gap using a thickness gauge. If it is not within the standard, replace the piston ring or oil ring.
+NOTE:
+Use piston ring with same size as piston when replacing piston ring.
+Piston ring gap:
+Top ring
+Standard
+0.20 — 0.30 mm (0.0079 — 0.0118 in)
+Second ring
+Standard
+0.30 — 0.45 mm (0.0118 — 0.0177 in)
+Oil ring rail
+Standard
+0.20 — 0.50 mm (0.0079 — 0.0197 in)
+
+ME-05371
+
+3) Fit the piston ring straight into the piston ring groove, then check the clearance between piston ring and
+piston ring groove with a thickness gauge. If it is not within the standard, replace the piston ring or oil ring.
+NOTE:
+• Before measuring the clearance, clean the piston ring groove and piston ring.
+• Use piston ring with same size as piston when replacing piston ring.
+Clearance between piston ring and piston ring groove:
+Top ring
+Standard
+0.040 — 0.080 mm (0.0016 — 0.0031 in)
+
+ME(H4DO)-312
+
+12FO_US.book
+
+313 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+Second ring
+Standard
+0.030 — 0.070 mm (0.0012 — 0.0028 in)
+
+ME-05372
+
+4. CONNECTING ROD
+1) Check that the large or small end thrust surface is not damaged.
+2) Install the connecting rod to the crankshaft, and check the thrust clearance using a thickness gauge. If it
+is not within the standard, replace the connecting rod.
+NOTE:
+• Do not forget to install the connecting rod bearing and the connecting rod cap bearing, when installing the
+connecting rod to the crankshaft.
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Measure the thrust clearance of each connecting rod at several points, and replace the connecting rod if
+there is uneven wear.
+Connecting rod thrust clearance:
+Standard
+0.070 — 0.330 mm (0.0028 — 0.0130 in)
+
+ME-05373
+
+ME(H4DO)-313
+
+12FO_US.book
+
+314 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+3) Check for bend or twist using a connecting rod aligner. If it exceeds the limit, replace the connecting rod.
+Limit of bend or twist per 100 mm (3.94 in) in length:
+0.10 mm (0.0039 in)
+(A)
+
+(A)
+
+(B)
+
+(B)
+
+ME-05374
+
+(A)
+
+Thickness gauge
+
+(B)
+
+Connecting rod
+
+4) Inspect the connecting rod bearing for scar, peeling, seizure, melting or wear, etc.
+5) Check the oil clearance on each connecting rod bearing using plastigauge. If it is not within the standard,
+replace the connecting rod bearing.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Measure the outer diameter of crank pin using micrometer, and select the suitable size connecting rod
+bearing when replacing the connecting rod bearing.
+Unit: mm (in)
+Bearing
+Standard
+0.03 (0.0012)
+Undersize
+0.05 (0.0020)
+Undersize
+0.25 (0.0098)
+Undersize
+
+Bearing size
+(Thickness at center)
+1.492 — 1.508
+(0.0587 — 0.0594)
+1.511 — 1.515
+(0.0595 — 0.0596)
+1.521 — 1.525
+(0.0599 — 0.0600)
+1.621 — 1.625
+(0.0638 — 0.0640)
+
+Connecting rod oil clearance:
+Standard
+0.017 — 0.047 mm (0.0007 — 0.0019 in)
+6) Check that the connecting rod bushing is not damaged.
+
+ME(H4DO)-314
+
+Outer diameter of crank pin
+47.976 — 48.000
+(1.8888 — 1.8898)
+47.946 — 47.970
+(1.8876 — 1.8886)
+47.926 — 47.950
+(1.8868 — 1.8878)
+47.726 — 47.750
+(1.8790 — 1.8799)
+
+12FO_US.book
+
+315 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+7) Check the clearance between piston pin and connecting rod bushing. Check the clearance between piston
+pin and connecting rod bushing by measuring the outer diameter of piston pin and the inner diameter of connecting rod bushing respectively.
+(1) Measure the outer diameter of piston pin with a micrometer.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Record the measured value.
+
+ME-06113
+
+(2) Using a caliper gauge, measure the inner diameter of connecting rod bushing.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Record the measured value.
+
+ME-05376
+
+(3) Calculate the clearance between piston pin and connecting rod bushing.
+Clearance between piston pin and connecting rod bushing:
+Standard
+0.004 — 0.026 mm (0.0002 — 0.0010 in)
+
+ME(H4DO)-315
+
+12FO_US.book
+
+316 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+8) If the clearance between piston pin and connecting rod bushing is not within the standard, replace the connecting rod bushing and piston pin as a set. For replacement procedure of connecting rod bushing, refer to
+the following.
+(1) Using the ST and a press, pull out the connecting rod bushing from the small end of the connecting
+rod.
+NOTE:
+The direction of ST for pulling out and for press fitting is different. Therefore, attention must be paid to the direction of usage for ST.
+ST 18350AA000 CONNECTING ROD BUSHING REMOVER AND INSTALLER
+
+ST
+
+ME-05377
+
+(2) Press the connecting rod bushing with ST and the press, after applying engine oil on the periphery of
+connecting rod bushing.
+NOTE:
+• Clinch area of the connecting rod bushing is as shown in the figure.
+
+(a)
+
+(a)
+
+ME-06136
+
+(a)
+
+Clinch area of connecting rod bushing
+
+ME(H4DO)-316
+
+12FO_US.book
+
+317 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+• The direction of ST for pulling out and for press fitting is different. Therefore, attention must be paid to the
+direction of usage for ST.
+ST 18350AA000 CONNECTING ROD BUSHING REMOVER AND INSTALLER
+
+ST
+
+ME-06112
+
+(3) Make two 3 mm (0.12 in) holes in the pressed connecting rod bushing by aligning with the pre-manufactured holes provided on the small end of the connecting rod.
+(4) Using a reamer, ream the inside surface of the connecting rod bushing. Insert the reamer in the connecting rod bushing, and turn slowly clockwise while pushing lightly. Bring the reamer back while rotating
+it clockwise.
+NOTE:
+• Use a reamer with a diameter of φ22.
+• Apply engine oil to the reamer.
+• If the inner surface of connecting rod bushing is damaged, the edge of reamer should be slightly ground
+with oil stone.
+• If the inner surface of connecting rod bushing becomes lustrous and the reamer does not chip, use a new
+reamer or remedy the reamer.
+(5) After completion of reaming, clean the connecting rod bushing to remove chips.
+
+ME(H4DO)-317
+
+s12usen163.fm
+
+318 ページ
+
+２０１５年２月２０日
+
+金曜日
+
+午前１１時１１分
+
+Cylinder Block
+MECHANICAL
+
+5. CRANKSHAFT AND CRANKSHAFT BEARING
+1) Clean the crankshaft completely, and check it for cracks using liquid penetrant tester.
+2) Using a dial gauge, check the crankshaft bend. If it exceeds the limit, grind to correct or replace the crankshaft.
+NOTE:
+• If a suitable V-block is not available, using just the #1 and #5 crankshaft bearings on cylinder block, position the crankshaft on cylinder block. Then, measure the crankshaft bend using a dial gauge.
+• Measurement should be performed at a temperature of 20°C (68°F).
+• When grinding to correct the crankshaft, refer to step 3).
+Crankshaft bend limit:
+0.035 mm (0.0014 in)
+
+ME-05378
+
+3) Using micrometer, check the outer diameter of crank journal and crank pin, cylindricality, out-of-roundness. If it is not within the standard, replace the connecting rod bearing or crankshaft bearing, and grind to
+correct or replace the crankshaft as required.
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Select the suitable size connecting rod bearing or crankshaft bearing when replacing the connecting rod
+bearing or crankshaft bearing.
+• When grinding to correct the crank journal or crank pin, finish them to the suitable dimensions as shown
+in the table below according to the undersize bearing to be used.
+
+ME(H4DO)-318
+
+12FO_US.book
+
+319 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+Unit: mm (in)
+
+Journal O.D.
+Standard
+
+0.03 (0.0012)
+Undersize
+
+0.05 (0.0020)
+Undersize
+
+0.25 (0.0098)
+Undersize
+
+Bearing size
+(Thickness at center)
+Journal O.D.
+Bearing size
+(Thickness at center)
+Journal O.D.
+Bearing size
+(Thickness at center)
+Journal O.D.
+Bearing size
+(Thickness at center)
+
+Crank journal diameter
+#1, #2, #3, #4
+#5
+67.985 — 68.009
+67.985 — 68.009
+(2.6766 — 2.6775)
+(2.6766 — 2.6775)
+2.495 — 2.513
+2.493 — 2.511
+(0.0982 — 0.0989)
+(0.0981 — 0.0989)
+67.955 — 67.979
+67.955 — 67.979
+(2.6754 — 2.6763)
+(2.6754 — 2.6763)
+2.519 — 2.522
+2.517 — 2.520
+(0.0992 — 0.0993)
+(0.0991 — 0.0992)
+
+Crank pin outer diameter
+47.976 — 48.000
+(1.8888 — 1.8898)
+1.492 — 1.508
+(0.0587 — 0.0594)
+47.946 — 47.970
+(1.8876 — 1.8886)
+1.511 — 1.515
+(0.0595 — 0.0596)
+
+67.935 — 67.959
+(2.6746 — 2.6755)
+2.529 — 2.532
+(0.0996 — 0.0997)
+
+67.935 — 67.959
+(2.6746 — 2.6755)
+2.527 — 2.530
+(0.0995 — 0.0996)
+
+47.926 — 47.950
+(1.8868 — 1.8878)
+1.521 — 1.525
+(0.0599 — 0.0600)
+
+67.735 — 67.759
+(2.6667 — 2.6677)
+2.629 — 2.632
+(0.1035 — 0.1036)
+
+67.735 — 67.759
+(2.6667 — 2.6677)
+2.627 — 2.630
+(0.1034 — 0.1035)
+
+47.726 — 47.750
+(1.8790 — 1.8799)
+1.621 — 1.625
+(0.0638 — 0.0640)
+
+Crank pin and crank journal:
+Cylindricality
+Limit
+0.006 mm (0.0002 in)
+Out-of-roundness
+Limit
+0.005 mm (0.0002 in)
+Grinding limit (dia.)
+Crank pin: To 47.726 mm (1.8790 in)
+Crank journal: To 67.735 mm (2.6667 in)
+
+ME-05379
+
+4) Inspect the crankshaft bearing for scar, peeling, seizure, melting or wear, etc.
+
+ME(H4DO)-319
+
+12FO_US.book
+
+320 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+5) Use a thickness gauge to check the thrust clearance of crankshaft at #5 crankshaft bearing. If it is not within the standard, replace the #5 crankshaft bearing.
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Select the suitable size by referring to step 3) when replacing #5 crankshaft bearing.
+Crankshaft thrust clearance:
+Standard
+0.130 — 0.308 mm (0.00512 — 0.01213 in)
+
+ME-05380
+
+6) Check the oil clearance on each crankshaft bearing using plastigauge. If it is not within the standard, replace the crankshaft bearing, and grind to correct or replace the crankshaft as required.
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Select the suitable size by referring to step 3) when replacing crankshaft bearing.
+• When grinding to correct the crank journal, finish it to the suitable dimensions by referring to step 3) according to the undersize bearing to be used.
+Crankshaft oil clearance:
+Standard
+0.013 — 0.031 mm (0.00051 — 0.00122 in)
+
+ME(H4DO)-320
+

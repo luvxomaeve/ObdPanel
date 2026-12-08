@@ -1,0 +1,379 @@
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Level Sensor
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+6. Fuel Level Sensor
+A: REMOVAL
+For
+removal
+procedures,
+refer
+to
+the
+“FU(H4DOTC)” section. <Ref. to FU(H4DOTC)-79,
+REMOVAL, Fuel Level Sensor.>
+
+B: INSTALLATION
+For installation procedures, refer to the
+“FU(H4DOTC)” section. <Ref. to FU(H4DOTC)-79,
+INSTALLATION, Fuel Level Sensor.>
+
+C: INSPECTION
+For inspection procedures, refer to the
+“FU(H4DOTC)” section. <Ref. to FU(H4DOTC)-79,
+INSPECTION, Fuel Level Sensor.>
+
+EC(H4DOTC)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Temperature Sensor
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+7. Fuel Temperature Sensor
+
+C: INSPECTION
+
+A: REMOVAL
+
+1) Check that the fuel temperature sensor has no
+deformation, cracks or other damages.
+2) Check the resistance between the fuel temperature sensor terminals.
+
+The fuel temperature sensor and fuel level sensor
+are integrated into one unit; therefore, refer to “Fuel
+Level Sensor” for removal procedure. <Ref. to
+FU(H4DOTC)-79, REMOVAL, Fuel Level Sensor.>
+
+CAUTION:
+When measuring the resistance, check the circuit tester specification and be careful not to
+turn on electricity 3 V or more to prevent damaging the fuel temperature sensor.
+
+1 2
+3 4
+
+(A)
+
+EC-02083
+
+(A) Fuel temperature sensor
+
+B: INSTALLATION
+
+EC-02452
+
+The fuel temperature sensor and fuel level sensor
+are integrated into one unit; therefore, refer to “Fuel
+Level Sensor” for installation procedure. <Ref. to
+FU(H4DOTC)-79, INSTALLATION, Fuel Level
+Sensor.>
+
+Temperature
+
+Terminal No.
+
+Standard
+
+2 and 3
+
+11.21±0.69 kΩ (measured
+current 0.10 mA)
+2.502±0.08 kΩ (measured
+current 0.10 mA)
+0.7176±0.034 kΩ (measured
+current 0.10 mA)
+
+–10°C (14°F)
+20°C (68°F)
+50°C (122°F)
+
+(A)
+
+EC-02083
+
+(A) Fuel temperature sensor
+
+EC(H4DOTC)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+8. Fuel Sub Level Sensor
+A: REMOVAL
+For
+removal
+procedures,
+refer
+to
+the
+“FU(H4DOTC)” section. <Ref. to FU(H4DOTC)-80,
+REMOVAL, Fuel Sub Level Sensor.>
+
+B: INSTALLATION
+For installation procedures, refer to the
+“FU(H4DOTC)” section. <Ref. to FU(H4DOTC)-81,
+INSTALLATION, Fuel Sub Level Sensor.>
+
+C: INSPECTION
+For inspection procedures, refer to the
+“FU(H4DOTC)” section. <Ref. to FU(H4DOTC)-81,
+INSPECTION, Fuel Sub Level Sensor.>
+
+EC(H4DOTC)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank Pressure Sensor
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+9. Fuel Tank Pressure Sensor
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install in the reverse order of removal.
+
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+1) Disconnect the ground cable from battery.
+
+Tightening torque:
+7.35 N·m (0.7 kgf-m, 5.4 ft-lb)
+
+EC-02297
+
+IN-00203
+
+2) Open the fuel filler lid and remove the fuel filler
+cap.
+3) Lift up the vehicle.
+4) Disconnect the connector (A) and the pressure
+hose (B) from the fuel tank pressure sensor and remove the fuel tank pressure sensor together with
+the bracket.
+EC-02303
+
+(A)
+(B)
+
+EC-03022
+
+5) Remove the vacuum hose (A) from the fuel tank
+pressure sensor, and remove the fuel tank pressure sensor from the bracket.
+
+(A)
+
+EC-03023
+
+EC(H4DOTC)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank Pressure Sensor
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+C: INSPECTION
+1. FUEL TANK PRESSURE SENSOR
+1) Check that the fuel tank pressure sensor has no
+deformation, cracks or other damages.
+2) Connect dry-cell battery positive terminal to terminal No. 3 and dry-cell battery ground terminal to
+terminal No. 2, circuit tester positive terminal to terminal No. 1 and the circuit tester negative terminal
+to terminal No. 2.
+NOTE:
+• Use new dry-cell batteries.
+• Using circuit tester, check the voltage of a single
+dry-cell battery is 1.6 V or more. And also check the
+voltage of three batteries in series is between 4.8 V
+and 5.2 V.
+
+4) Check the voltage when generating vacuum and
+positive pressure using Mighty Vac.
+CAUTION:
+Do not apply pressure out of the range of –10 —
+20 kPa (–0.1 — 0.2 kgf/cm2, –1.45 — 2.90 psi).
+Doing so may damage the fuel tank pressure
+sensor.
+Pressure
+–6.666 kPa (–0.07
+kgf/cm2, –0.97
+psi)
+–2.000 kPa (–0.02
+kgf/cm2, –0.29
+psi)
+
+Terminal No.
+
+1 (+) and 2 (–)
+
+2.000 kPa (0.02
+kgf/cm2, 0.29 psi)
+6.666 kPa (0.07
+kgf/cm2, 0.97 psi)
+
+3 2 1
+
+Standard
+Approx. 0.5 V
+(when 25°C
+(77°F))
+Approx. 1.9 V
+(when 25°C
+(77°F))
+Approx. 3.1 V
+(when 25°C
+(77°F))
+Approx. 4.5 V
+(when 25°C
+(77°F))
+
+2. OTHER INSPECTIONS
+Check that the hose has no cracks, damage or
+loose part.
+V
+
+1.5V
+
+1.5V
+4.8
+
+1.5V
+
+5.2V
+FU-04491
+
+3) Connect the Mighty Vac to the pressure port (A)
+of fuel tank pressure sensor.
+
+(A)
+EC-02522
+
+EC(H4DOTC)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pressure Control Solenoid Valve Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+10.Pressure Control Solenoid
+Valve Assembly
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+C: INSPECTION
+1. PRESSURE CONTROL SOLENOID
+VALVE ASSEMBLY
+1) Check that the pressure control solenoid valve
+assembly has no deformation, cracks or other damages.
+2) Check the resistance between the pressure control solenoid valve assembly terminals.
+
+2 1
+IN-00203
+
+2) Lift up the vehicle.
+3) Disconnect the connector (A) and evaporation
+hose (B) from the pressure control solenoid valve
+assembly.
+4) Remove the nut (C) securing the bracket to the
+fuel tank and remove the pressure control solenoid
+valve assembly.
+(B)
+
+(C)
+
+EC-02454
+
+Terminal No.
+1 and 2
+
+Standard
+20 — 30 Ω
+
+3) Connect the Mighty Vac to fuel tank side of the
+pressure control solenoid valve assembly.
+
+(A)
+(C)
+
+(B)
+
+EC-03067
+(B)
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+2.5 N·m (0.3 kgf-m, 1.8 ft-lb)
+
+(A)
+EC-03225
+
+(A) Fuel tank side
+(B) Canister side
+(C) Barometric pressure
+
+4) Using the Mighty Vac, generate the positive
+pressure. Check that the Mighty Vac gauge needle
+rises at the pressure (0.55 — 1.55 kPa (0.006 —
+0.016 kgf/cm2, 0.08 — 0.23 psi)) then lowers.
+5) Using the Mighty Vac, generate the negative
+pressure. Check that the Mighty Vac gauge needle
+does not rise.
+
+2. OTHER INSPECTIONS
+Check that the evaporation hose has no cracks,
+damage or loose part.
+
+EC(H4DOTC)-20
+

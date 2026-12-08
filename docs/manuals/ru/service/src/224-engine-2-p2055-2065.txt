@@ -1,0 +1,790 @@
+12FO_US.book
+
+277 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+2
+
+3
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+MAIN FUSE BOX CONNECTOR.
+more?
+1) Disconnect the connector from ECM.
+2) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 2 — Chassis ground:
+CHECK FUSE NO. 13.
+Is the fuse blown out?
+
+EN(H4DOTC)(diag)-277
+
+Yes
+Go to step 3.
+
+No
+Repair the ground
+short circuit of harness between
+ECM and battery
+terminal.
+
+Replace the fuse.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and battery
+• Poor contact of
+ECM connector
+• Poor contact of
+battery terminal
+
+12FO_US.book
+
+278 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DK:DTC P2004 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK
+1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-215, DTC P2004 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.> and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DOTC)(diag
+)-80, List of Diagnostic Trouble
+Code (DTC).>
+CHECK TUMBLE GENERATOR VALVE RH. Is there any dirt or clogging with Clean the tumble Replace the tum1) Remove the tumble generator valve assem- foreign objects in the tumble
+generator valve.
+ble generator valve
+bly RH.
+generator valve?
+assembly RH.
+2) Check the tumble generator valve body.
+<Ref. to
+FU(H4DOTC)-48,
+Tumble Generator
+Valve Assembly.>
+
+EN(H4DOTC)(diag)-278
+
+12FO_US.book
+
+279 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DL:DTC P2005 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK
+2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-216, DTC P2005 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.> and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DOTC)(diag
+)-80, List of Diagnostic Trouble
+Code (DTC).>
+CHECK TUMBLE GENERATOR VALVE LH. Is there any dirt or clogging with Clean the tumble Replace the tum1) Remove the tumble generator valve assem- foreign objects in the tumble
+generator valve.
+ble generator valve
+bly LH.
+generator valve?
+assembly LH.
+2) Check the tumble generator valve body.
+<Ref. to
+FU(H4DOTC)-48,
+Tumble Generator
+Valve Assembly.>
+
+EN(H4DOTC)(diag)-279
+
+12FO_US.book
+
+280 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DM:DTC P2006 INTAKE MANIFOLD RUNNER CONTROL STUCK CLOSED
+(BANK 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-217, DTC P2006 INTAKE MANIFOLD RUNNER CONTROL STUCK CLOSED (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.> and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DOTC)(diag
+)-80, List of Diagnostic Trouble
+Code (DTC).>
+CHECK TUMBLE GENERATOR VALVE RH. Is there any dirt or clogging with Clean the tumble Replace the tum1) Remove the tumble generator valve assem- foreign objects in the tumble
+generator valve.
+ble generator valve
+bly RH.
+generator valve?
+assembly RH.
+2) Check the tumble generator valve body.
+<Ref. to
+FU(H4DOTC)-48,
+Tumble Generator
+Valve Assembly.>
+
+EN(H4DOTC)(diag)-280
+
+12FO_US.book
+
+281 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DN:DTC P2007 INTAKE MANIFOLD RUNNER CONTROL STUCK CLOSED
+(BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-218, DTC P2007 INTAKE MANIFOLD RUNNER CONTROL STUCK CLOSED (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.> and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DOTC)(diag
+)-80, List of Diagnostic Trouble
+Code (DTC).>
+CHECK TUMBLE GENERATOR VALVE LH. Is there any dirt or clogging with Clean the tumble Replace the tum1) Remove the tumble generator valve assem- foreign objects in the tumble
+generator valve.
+ble generator valve
+bly LH.
+generator valve?
+assembly LH.
+2) Check the tumble generator valve body.
+<Ref. to
+FU(H4DOTC)-48,
+Tumble Generator
+Valve Assembly.>
+
+EN(H4DOTC)(diag)-281
+
+12FO_US.book
+
+282 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DO:DTC P2008 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT / OPEN
+(BANK 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-219, DTC P2008 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT / OPEN (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+4
+
+5
+
+TUMBLE
+GENERATOR
+VALVE ASSY RH
+(WITH BUILT-IN SENSOR)
+
+E55
+
+19
+
+8
+
+E2
+
+26
+
+25
+
+B21
+
+B134 ECM
+
+E55
+
+B21
+
+B134
+
+1 2 3
+4 5
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08741
+
+EN(H4DOTC)(diag)-282
+
+12FO_US.book
+
+283 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 2.
+TUMBLE GENERATOR VALVE ASSEMBLY
+RH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from the ECM
+and tumble generator valve assembly RH.
+3) Measure the resistance of harness between
+ECM and tumble generator valve assembly RH.
+Connector & terminal
+(B134) No. 25 — (E55) No. 5:
+(B134) No. 26 — (E55) No. 4:
+
+CHECK HARNESS BETWEEN ECM AND
+TUMBLE GENERATOR VALVE ASSEMBLY
+RH CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 25 — Chassis ground:
+(B134) No. 26 — Chassis ground:
+CHECK FOR POOR CONTACT.
+Check for poor contact of tumble generator
+valve assembly RH connector.
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 3.
+
+Is there poor contact of the tum- Repair the poor
+ble generator valve assembly contact of tumble
+RH connector?
+generator valve
+assembly RH connector.
+
+EN(H4DOTC)(diag)-283
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and tumble
+generator
+valve
+assembly RH connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and tumble
+generator valve
+assembly RH connector.
+Replace the tumble generator valve
+assembly RH.
+<Ref. to
+FU(H4DOTC)-48,
+Tumble Generator
+Valve Assembly.>
+
+12FO_US.book
+
+284 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DP:DTC P2009 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK
+1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-220, DTC P2009 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+4
+
+5
+
+TUMBLE
+GENERATOR
+VALVE ASSY RH
+(WITH BUILT-IN SENSOR)
+
+E55
+
+19
+
+8
+
+E2
+
+26
+
+25
+
+B21
+
+B134 ECM
+
+E55
+
+B21
+
+B134
+
+1 2 3
+4 5
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08741
+
+EN(H4DOTC)(diag)-284
+
+12FO_US.book
+
+285 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 5 V or more?
+TUMBLE GENERATOR VALVE ASSEMBLY
+RH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 25 (+) — Chassis ground (–):
+(B134) No. 26 (+) — Chassis ground (–):
+
+EN(H4DOTC)(diag)-285
+
+Yes
+Repair the short
+circuit to power in
+harness between
+ECM and tumble
+generator valve
+assembly RH connector.
+
+No
+Replace the tumble generator valve
+assembly RH.
+<Ref. to
+FU(H4DOTC)-48,
+Tumble Generator
+Valve Assembly.>
+
+12FO_US.book
+
+286 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DQ:DTC P2011 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT / OPEN
+(BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-221, DTC P2011 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT / OPEN (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+4
+
+5
+
+TUMBLE
+GENERATOR
+VALVE ASSY LH
+(WITH BUILT-IN SENSOR)
+
+E51
+
+30
+
+29
+
+E2
+
+24
+
+23
+
+B21
+
+B134 ECM
+
+E51
+
+B21
+
+B134
+
+1 2 3
+4 5
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08742
+
+EN(H4DOTC)(diag)-286
+
+12FO_US.book
+
+287 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 2.
+TUMBLE GENERATOR VALVE ASSEMBLY
+LH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+tumble generator valve assembly LH.
+3) Measure the resistance of harness between
+ECM and tumble generator valve assembly LH.
+Connector & terminal
+(B134) No. 23 — (E51) No. 5:
+(B134) No. 24 — (E51) No. 4:
+
+CHECK HARNESS BETWEEN ECM AND
+TUMBLE GENERATOR VALVE ASSEMBLY
+LH CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 23 — Chassis ground:
+(B134) No. 24 — Chassis ground:
+CHECK FOR POOR CONTACT.
+Check for poor contact of tumble generator
+valve assembly LH connector.
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 3.
+
+Is there poor contact of the tum- Repair the poor
+ble generator valve assembly contact of tumble
+LH connector?
+generator valve
+assembly LH connector.
+
+EN(H4DOTC)(diag)-287
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and tumble
+generator
+valve
+assembly LH connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and tumble
+generator valve
+assembly LH connector.
+Replace the tumble generator valve
+assembly LH.
+<Ref. to
+FU(H4DOTC)-48,
+Tumble Generator
+Valve Assembly.>
+

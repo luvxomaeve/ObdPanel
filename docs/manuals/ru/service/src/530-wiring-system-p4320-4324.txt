@@ -1,0 +1,1389 @@
+12FO_US.book
+
+180 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Immobilizer System
+WIRING SYSTEM
+
+50.Immobilizer System
+A: WIRING DIAGRAM
+FB-17
+F/B FUSE NO. 7
+(B)
+
+GR
+
+WB
+
+LR
+
+WL
+
+IMB-01
+
+MB-29
+M/B FUSE NO. 8
+(B)
+
+WL
+
+WL
+
+WL
+
+i102
+
+1
+
+i10
+
+B: B135
+ECM
+
+WL
+B4
+
+B15 BR
+
+A10 BrR
+
+L
+B9
+
+L
+A9
+
+R
+
+P
+A1
+
+B3
+
+LR
+
+C20
+
+BY
+
+B
+
+B
+
+BY D27
+
+B17
+
+C: B281 D: B279 BODY INTEGRATED UNIT
+
+B
+
+B: B280
+
+BY A28
+
+BR B25
+BR
+
+i84
+
+BY
+
+WR B26
+WR
+
+A:
+
+C2
+
+GR
+B1
+
+D2 BW
+
+WL
+B6
+
+39
+
+BW
+
+4
+
+B350
+
+3
+
+SECURITY/
+IMMOBILIZER
+INDICATOR
+LIGHT
+
+KEY
+WARNING
+SWITCH
+
+REF. TO CAN
+COMMUNICATION SYSTEM
+[CAN-02]
+
+3
+
+REF. TO CAN
+COMMUNICATION SYSTEM
+[CAN-01]
+
+WB
+
+R167
+
+BR B24
+
+MB-28
+M/B FUSE NO. 14
+(B)
+
+WL B25
+
+FB-38
+F/B FUSE NO. 12
+(IG)
+
+COMBINATION
+METER
+
+FB-18
+F/B FUSE NO. 7
+(B)
+WL
+
+IMB-01
+
+TO POWER SUPPLY CIRCUIT
+
+REF. TO GND
+[GND-02]
+
+REF. TO GND
+[GND-01·03]
+
+1
+
+2
+
+B415
+
+REF. TO GND
+[GND-06]
+
+IMMOBILIZER ANTENNA
+B415 (BLACK)
+1 2
+
+B350
+
+i102
+
+1 2 3 4
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+B: B135
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+28 29 30 31
+32 33
+34 35
+
+B: B280 (DARK GRAY)
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+A:
+
+i84
+
+(DARK GRAY)
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+C: B281
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+i10
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+WI-31143
+
+WI-180
+
+12FO_US.book
+
+181 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+WIRING SYSTEM
+
+51.Keyless Entry System
+A: WIRING DIAGRAM
+
+PB
+
+LR
+
+K/L-01
+
+GR
+
+REF. TO
+TURN SIGNAL &
+HAZARD LIGHT
+SYSTEM
+[TURN-02]
+
+LR
+
+WL
+
+FB-11
+M/B FUSE NO. 8
+(B)
+
+1 2 3
+
+: TPMS & KEYLESS
+ENTRY CM
+
+C: B281
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+22 23
+24 25 26
+20 21
+27 28
+
+LR
+
+BR
+
+TP
+
+B
+
+B
+
+* 1 : OT CM
+
+* 2 : OT : R80
+TP
+
+: R221
+
+REF. TO GND
+[GND-07]
+
+REF. TO GND
+[GND-01·03]
+
+R80
+
+R221
+
+1 2 3 4
+5 6 7 8
+
+1 2 3 4 5 6
+7 8 9 10 11 12
+
+REF. TO GND
+[GND-05]
+A:
+
+D7
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+B: B280 (DARK GRAY)
+
+i102
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+BR
+
+16
+3
+
+: KEYLESS ENTRY
+
+LOCK
+OFF
+UNLOCK
+POWER WINDOW
+MAIN SWITCH
+(DOOR LOCK SWITCH)
+
+B: D102
+
+4
+OT TP
+7
+5
+
+LB
+B
+
+Lg
+15
+REF. TO GND
+[GND-06]
+
+TP : WITH TPMS
+
+OE WE
+B2 A10 Lg
+B1 A2 LB
+B3 B3 B
+
+BY
+
+D84
+
+B: D102
+
+*2
+*1
+
+OE : WITHOUT AUTO REVERSE
+FUNCTION
+WE : WITH AUTO REVERSE
+FUNCTION
+OT : WITHOUT TPMS
+
+i101
+
+D7
+
+6
+
+C20
+B
+
+TP OT
+11 3 GrR
+
+B17
+
+BODY INTEGRATED UNIT
+
+A K/L-02
+B K/L-02
+
+A:
+
+GrR
+
+LR
+C2
+
+A24 GrR
+
+G
+C22
+
+BR
+D5
+
+A34 PB
+
+BL
+
+D: B279
+
+R167
+
+B
+
+C: B281
+
+D4
+
+GR
+B1
+
+B: B280
+
+C23 BL
+
+L
+B9
+
+R
+
+A9
+
+B3
+
+L
+
+WL
+i84
+LB A29
+
+P
+A1
+
+B6
+A:
+Lg A15
+
+YR
+BY A28
+
+B7
+
+1
+
+i102
+
+GrR
+
+MB-29
+M/B FUSE NO. 8
+(B)
+
+REF. TO
+INTERIOR LIGHT
+SYSTEM
+[C/L-01·02]
+
+FB-6
+F/B FUSE NO. 3
+(B)
+
+REF. TO CAN
+COMMUNICATION
+SYSTEM [CAN-02]
+
+FB-38
+F/B FUSE NO. 12
+(IG)
+
+REF. TO CAN
+COMMUNICATION
+SYSTEM [CAN-01]
+
+FB-18
+F/B FUSE NO. 7
+(B)
+
+YR
+
+K/L-01
+
+TO POWER SUPPLY CIRCUIT
+FB-29
+F/B FUSE NO. 31
+(ACC)
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+D84
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+WI-181
+
+A:
+
+i84
+
+(DARK GRAY)
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+WI-31144
+
+12FO_US.book
+
+182 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+WIRING SYSTEM
+
+D35
+7
+
+GW
+
+D80
+GW
+
+K/L-02
+
+MB-20
+M/B FUSE NO. 9
+BY
+
+RW
+
+R39
+GR
+
+MB-19
+M/B FUSE NO. 9
+RL
+
+MB-21
+HORN RELAY
+
+WB
+
+K/L-02
+
+TO POWER SUPPLY CIRCUIT
+MB-28
+M/B FUSE NO. 14
+(B)
+
+D81
+GR
+
+8
+
+GR
+
+KEY WARNING
+SWITCH
+
+4
+
+3
+
+WB
+
+5
+
+16
+
+R1
+BW
+
+B97
+
+REAR GATE
+OPENER
+BUTTON
+
+B350
+
+B
+
+6
+
+D24 YB
+
+C K/L-03
+
+BODY INTEGRATED UNIT
+
+LY
+AT
+
+YB
+
+K/L-01 A
+
+AT
+SELECT
+LEVER
+
+D83
+
+B117
+
+KEYLESS
+BUZZER
+
+F5
+
+B
+
+RL
+
+BY
+
+B
+
+Lg
+LB
+B
+
+BY
+
+AT
+
+BY
+
+2
+
+Lg
+LB
+B
+
+15
+16
+3
+
+i76
+
+P RANGE
+SWITCH
+
+Lg
+LB
+B
+
+1
+
+1
+
+B164
+2
+
+K/L-01 B
+
+B
+
+BY D27
+
+D: B279
+
+C4
+
+C: B281
+
+C24 GR
+
+D2
+
+D29 RW
+
+BW
+
+D99
+
+F47
+
+4
+2
+5
+
+D125
+
+LOCK
+OFF
+UNLOCK
+PASSENGER'S
+DOOR LOCK SWITCH
+
+B164 (BLACK)
+
+B350
+1 2 3 4
+
+1 2
+
+REF. TO GND
+[GND-07]
+
+D125
+
+REF. TO GND
+[GND-02]
+
+HORN
+
+B117 (GRAY)
+
+D99
+
+1 2 3 4 5
+6 5 4 3 2 1
+
+1 2
+3 4
+5 6 7 8 9 10
+
+HORN
+
+REF. TO GND
+[GND-03]
+
+D80
+
+D35
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14
+
+D83
+
+B97
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+1 2
+3 4
+5 6 7 8 9
+10 11 12 13 14 15
+16 17
+18 19
+20 21 22 23 24 25
+
+C: B281
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+WI-31145
+
+WI-182
+
+12FO_US.book
+
+183 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+WIRING SYSTEM
+
+GOr A22
+
+K/L-03
+
+BODY INTEGRATED UNIT
+
+i84
+
+13
+
+RG
+
+i53
+R98
+
+GOr
+
+RG
+
+14 GOr
+
+RG
+
+A8
+
+YB A23
+
+LgY A7
+
+K/L-03
+
+A:
+
+LgY
+
+i53
+
+R98
+GOr
+
+LgY 12
+
+15
+
+R38
+
+RG
+3
+
+RG
+
+8
+
+7
+
+D80
+
+D28
+
+D81
+
+GOr
+
+D22
+
+RG
+
+7
+
+8
+
+R13
+LgY
+
+D83
+
+RG
+
+18
+
+7
+
+R10
+
+GY
+
+RG
+
+LgY
+
+RG
+
+R167
+LgY
+
+i102
+
+LgY
+
+D84
+
+RG
+
+LgY 17
+
+RG
+
+LgY
+
+i76
+
+18
+
+i101
+LgY 17
+
+LgY 14
+
+RG
+
+LgY
+
+YB
+
+LgY
+
+GY
+
+D34
+
+D K/L-04
+
+D26
+
+REAR DOOR LOCK
+ACTUATOR LH
+
+GOr
+
+B
+
+RG
+
+LgY
+
+REAR DOOR LOCK
+ACTUATOR RH
+
+1
+
+2
+
+D46
+
+2
+
+1
+
+D32
+
+2
+
+1
+
+D26
+
+2
+
+FRONT DOOR LOCK
+ACTUATOR RH
+
+RG
+
+LgY
+
+RG
+
+LgY
+
+FRONT DOOR LOCK
+ACTUATOR LH
+
+1
+
+D72
+
+2
+
+D18
+1
+D18
+
+RG
+
+LgY
+
+K/L-02 C
+
+REAR GATE
+LOCK ACTUATOR
+
+D46
+
+D34
+
+D80
+
+i53
+
+i102
+
+1 2 3 4
+
+R10
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+R13
+
+D32
+D72
+D83
+
+1
+2 3
+4 5 6 7 8
+
+D84
+
+1 2
+1 2
+3 4
+5 6 7 8 9
+10 11 12 13 14 15
+16 17
+18 19
+20 21 22 23 24 25
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+A:
+
+i84
+
+(DARK GRAY)
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+WI-183
+
+WI-31146
+
+12FO_US.book
+
+184 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+WIRING SYSTEM
+
+A33
+W
+
+WR A6
+
+K/L-04
+
+BODY INTEGRATED UNIT
+
+LOr A32
+
+i84
+
+OrW A19
+
+YR A20
+
+K/L-04
+
+A:
+
+5
+
+i53
+
+3
+
+R39
+
+R98
+5
+
+LOr
+
+4
+R167
+
+W
+
+i53
+
+D35
+W
+
+WR
+
+OrW
+
+5
+YR
+
+LOr
+
+WR
+i102
+
+4
+
+YR
+
+OrW
+
+R98
+
+YL
+3
+4
+
+3
+B
+
+D46
+
+D34
+
+R38
+B
+
+1
+
+D80
+
+B
+
+B
+
+B
+
+3
+B
+
+D81
+
+REF. TO
+INTERIOR LIGHT
+SYSTEM [C/L-04]
+
+3
+
+YL
+
+REAR GATE
+LATCH SWITCH
+
+FRONT DOOR
+SWITCH RH
+
+LOr
+1
+
+REAR DOOR
+SWITCH RH
+
+WR
+1
+
+D80
+
+R12
+
+BY
+
+R16
+
+3
+
+R9
+
+BY
+
+R22
+
+FRONT DOOR
+SWITCH LH
+
+1
+
+REAR DOOR
+SWITCH LH
+
+1
+
+YR
+
+OrW
+
+2
+
+D81
+
+6
+
+B
+
+BY
+
+B
+
+K/L-03 D
+
+REF. TO GND
+[GND-05]
+
+REF. TO GND
+[GND-04·05]
+
+R9
+
+R16
+
+D46
+
+D34
+
+D80
+
+D35
+
+i53
+
+R12
+
+R22
+
+1 2 3 4
+
+1
+2 3
+4 5 6 7 8
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+1
+2
+3
+i102
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+A:
+
+i84
+
+(DARK GRAY)
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+WI-31147
+
+WI-184
+

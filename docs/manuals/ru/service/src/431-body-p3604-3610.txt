@@ -1,0 +1,553 @@
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+15.List of Diagnostic Trouble Code (DTC)
+A: LIST
+DTC
+2A
+
+Item
+ODS Calibration Error
+
+Content of diagnosis
+System calibration (Rezeroing) was not completed
+normally.
+
+2B
+
+ODS System Wrong Parts
+
+• Wrong airbag control module is installed.
+• Wrong occupant detection system is installed.
+• Occupant detection system is faulty.
+
+2C
+
+Belt Tension Sensor Failure
+
+• Passenger’s seat belt tension sensor is faulty.
+• Airbag rear harness circuit is open or shorted.
+• Occupant detection system is faulty.
+• Occupant detection harness is faulty.
+
+27
+
+ODS Communication Error
+
+• Occupant detection control module and airbag control module communication is faulty.
+• Airbag rear harness circuit is open, shorted,
+shorted to ground or shorted to power supply.
+• Occupant detection harness is faulty.
+• Occupant detection system is faulty.
+• Airbag control module is faulty.
+
+<Ref. to OD(diag)-25,
+DTC 27 ODS COMMUNICATION ERROR,
+Diagnostic Procedure
+with Diagnostic Trouble
+Code (DTC).>
+
+29
+
+ODS Failure
+
+• Occupant detection sensor is faulty.
+• Occupant detection control module is faulty.
+• Occupant detection harness is faulty.
+• Fuse No. 25 (in joint box) is blown.
+
+37
+
+Buckle Switch RH Failure
+
+• Passenger’s buckle switch circuit is open, shorted
+or shorted to ground.
+• Occupant detection system is faulty.
+• Occupant detection harness is faulty.
+
+<Ref. to OD(diag)-26,
+DTC 29 ODS FAILURE,
+Diagnostic Procedure
+with Diagnostic Trouble
+Code (DTC).>
+<Ref. to OD(diag)-27,
+DTC 37 BUCKLE
+SWITCH RH FAILURE,
+Diagnostic Procedure
+with Diagnostic Trouble
+Code (DTC).>
+
+OD(diag)-22
+
+Reference
+<Ref. to OD(diag)-23,
+DTC 2A ODS CALIBRATION ERROR, Diagnostic Procedure with
+Diagnostic Trouble Code
+(DTC).>
+<Ref. to OD(diag)-23,
+DTC 2B ODS SYSTEM
+WRONG PARTS, Diagnostic Procedure with
+Diagnostic Trouble Code
+(DTC).>
+<Ref. to OD(diag)-24,
+DTC 2C BELT TENSION
+SENSOR FAILURE,
+Diagnostic Procedure
+with Diagnostic Trouble
+Code (DTC).>
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+16.Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+A: DTC 2A ODS CALIBRATION ERROR
+DTC DETECTING CONDITION:
+System calibration (Rezeroing) was not completed properly.
+1
+
+Step
+PERFORM RE-ZEROING.
+Perform system calibration using the Subaru
+Select Monitor. <Ref. to OD(diag)-18, System
+Calibration (Rezeroing).>
+
+Check
+Yes
+No
+Did the system calibration com- Finish the diagno- Follow the system
+plete properly?
+sis.
+calibration procedures. <Ref. to
+OD(diag)-18, System Calibration
+(Rezeroing).>
+
+B: DTC 2B ODS SYSTEM WRONG PARTS
+DTC DETECTING CONDITION:
+• Wrong airbag control module is installed.
+• Wrong occupant detection system is installed.
+1
+
+2
+
+Step
+Check
+Yes
+CHECK OCCUPANT DETECTION SYSTEM. Did the system calibration com- Finish the diagno1) Turn the ignition switch to OFF, disconnect plete properly?
+sis.
+the battery ground cable, and wait for 60 seconds or more.
+2) Replace the passenger’s seat cushion pad
+frame assembly. <Ref. to SE-7, REMOVAL,
+Front Seat.> <Ref. to SE-9, DRIVER’S SEAT
+(POWER SEAT), DISASSEMBLY, Front Seat.>
+3) Connect the ground cable to battery.
+4) Connect Subaru Select Monitor to the vehicle and perform the system calibration. <Ref. to
+OD(diag)-18, System Calibration (Rezeroing).>
+CHECK AIRBAG CONTROL SYSTEM.
+Did the system calibration com- Finish the diagno1) Turn the ignition switch to OFF, disconnect plete properly?
+sis.
+the battery ground cable, and wait for 60 seconds or more.
+2) Replace the airbag control module. <Ref. to
+AB-25, REMOVAL, Airbag Control Module.>
+3) Connect the ground cable to battery.
+4) Connect Subaru Select Monitor to the vehicle and perform the system calibration. <Ref. to
+OD(diag)-18, System Calibration (Rezeroing).>
+
+OD(diag)-23
+
+No
+Go to step 2.
+
+Check between the
+occupant detection
+control module and
+airbag control
+module.
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+C: DTC 2C BELT TENSION SENSOR FAILURE
+DTC DETECTING CONDITION:
+• Passenger’s seat belt tension sensor is faulty.
+• Airbag main harness circuit is open or shorted.
+• Occupant detection control module is faulty.
+WIRING DIAGRAM:
+BELT
+TENSION
+SENSOR
+
+TO POWER SUPPLY CIRCUIT
+
+AB56
+
+FB-47
+F/B FUSE NO. 25
+(IG)
+
+3
+
+2
+
+1
+
+1 2 3
+
+AB56
+AB53
+1 2 3
+4 5 6
+
+AB61
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18
+
+4
+
+5
+
+6
+
+3
+
+AB53
+
+16
+
+14
+
+4
+
+9
+
+AB59
+
+AB61
+
+OCCUPANT DETECTION
+CONTROL MODULE
+
+OD-00074
+
+OD(diag)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+TORS.
+Check for poor contact of the connectors
+between the occupant detection control module
+and belt tension sensor.
+CHECK BELT TENSION SENSOR.
+Does the airbag warning light
+1) Turn the ignition switch to OFF, disconnect illuminate for approximately 6
+the battery ground cable, and wait for 60 sec- seconds and go off?
+onds or more.
+2) Disconnect the belt tension sensor connector (AB56) from the airbag harness.
+3) Connect the test harness AC to the connector (AB56).
+4) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK AIRBAG HARNESS.
+Is the resistance less than 10
+1) Turn the ignition switch to OFF, disconnect Ω?
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the test harness AC from the
+belt tension sensor connector (AB56).
+3) Connect the test harness AD (1AD) to the
+connector (AB56).
+4) Disconnect the airbag harness connector
+(AB53), and connect connector (1AB) of test
+harness AB.
+5) Measure the resistance between test harness terminals.
+Connector & terminal
+(2AB) No. 5 — (2AD) No. 1:
+(2AB) No. 4 — (2AD) No. 3:
+(2AB) No. 6 — (2AD) No. 2:
+CHECK AIRBAG HARNESS.
+Is the resistance 1 MΩ or
+Measure the resistance between test harness more?
+terminals, and between test harness terminal
+and chassis ground.
+Connector & terminal
+(2AB) No. 4 — (2AD) No. 1:
+(2AB) No. 4 — (2AD) No. 2:
+(2AB) No. 4 — chassis ground:
+(2AB) No. 5 — (2AD) No. 2:
+(2AB) No. 5 — chassis ground:
+CHECK AIRBAG HARNESS.
+Is the voltage 1 V or less?
+1) Connect the battery ground terminal and
+turn the ignition switch to ON.
+2) Measure the voltage between test harness
+and chassis ground.
+Connector & terminal
+(2AD) No. 1 (+) — Chassis ground (–):
+(2AD) No. 3 (+) — Chassis ground (–):
+
+Yes
+No
+Reconnect the
+Go to step 2.
+connector. If the
+fault is not fixed,
+replace the airbag
+harness.
+Replace the seat Go to step 3.
+belt outer. <Ref. to
+SB-17, OUTER
+SEAT BELT
+ASSEMBLY,
+REMOVAL, Front
+Seat Belt.>
+
+Go to step 4.
+
+Replace the airbag
+harness along with
+chassis harness.
+
+Go to step 5.
+
+Replace the airbag
+harness along with
+chassis harness.
+
+Replace the airbag Check the seat
+harness along with harness, and if any
+chassis harness. fault is found,
+replace the seat
+harness. If no fault
+is found in the seat
+harness, replace
+the seat cushion
+frame assembly.
+<Ref. to SE-12,
+PASSENGER’S
+SEAT, DISASSEMBLY, Front Seat.>
+
+D: DTC 27 ODS COMMUNICATION ERROR
+Perform the diagnosis following diagnostic procedures for the airbag system. <Ref. to AB(diag)-77, DTC 27
+ODS COMMUNICATION ERROR, Diagnostic Chart with Trouble Code.>
+
+OD(diag)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+E: DTC 29 ODS FAILURE
+DTC DETECTING CONDITION:
+• Occupant detection sensor is faulty.
+• Occupant detection control module is faulty.
+• Occupant detection harness is faulty.
+• Rear airbag harness is faulty.
+• Fuse No. 25 (in joint box) is blown.
+1
+
+2
+
+Step
+Check
+Yes
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+Reconnect the
+TORS.
+connector. If the
+Check for poor contact of the connectors
+fault is not fixed,
+between the occupant detection control module
+replace the airbag
+and airbag control module.
+harness.
+CHECK DIAGNOSTIC TROUBLE CODE
+Is “2C Belt Tension Sensor Fail- Perform the diag(DTC).
+ure or 37 Buckle Switch Failure” nosis according to
+Read diagnostic trouble code (DTC) for the air- displayed in the diagnostics
+each DTC.
+bag system.
+code?
+
+OD(diag)-26
+
+No
+Go to step 2.
+
+Check the seat
+harness, and if any
+fault is found,
+replace the seat
+harness. If the fault
+is not fixed, replace
+the occupant
+detection system.
+<Ref. to SE-12,
+PASSENGER’S
+SEAT, DISASSEMBLY, Front Seat.>
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+F: DTC 37 BUCKLE SWITCH RH FAILURE
+DTC DETECTING CONDITION:
+• Passenger’s buckle switch circuit is open, shorted or shorted to ground.
+• Seat harness circuit is open, shorted or shorted to ground.
+• Occupant detection control module is faulty.
+WIRING DIAGRAM:
+
+2
+
+1
+
+BUCKLE SWITCH
+
+AB60
+
+AB60
+1 2
+
+AB61
+
+2
+
+1
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18
+
+AB61
+
+OCCUPANT DETECTION
+CONTROL MODULE
+
+OD-00075
+
+1
+
+2
+
+Step
+Check
+Yes
+No
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+Reconnect the
+Go to step 2.
+TORS.
+connector. If the
+Check for poor contact of the connectors
+fault is not fixed,
+between the occupant detection control module
+replace the airbag
+and buckle switch.
+harness.
+CHECK BUCKLE SWITCH.
+Does the airbag warning light Replace the buckle Check the seat
+1) Turn the ignition switch to OFF, disconnect illuminate for 6 seconds and go switch. <Ref. to
+harness, and if any
+the battery ground terminal, and wait for 60 sec- off?
+SB-17, INNER
+fault is found,
+onds.
+SEAT BELT
+replace the seat
+2) Disconnect the buckle switch connector
+ASSEMBLY,
+harness. If the fault
+(AB60).
+REMOVAL, Front is not fixed, replace
+3) Connect the test harness AE and test harSeat Belt.>
+the occupant
+ness connector Y to buckle switch connector
+detection system.
+(AB60).
+4) Connect the battery ground terminal and
+turn the ignition switch to ON.
+
+OD(diag)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+OCCUPANT DETECTION SYSTEM (DIAGNOSTICS)
+
+OD(diag)-28
+

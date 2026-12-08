@@ -1,0 +1,636 @@
+12FO_US.book
+
+166 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+BM:DTC 9D CURTAIN AIRBAG MODULE RH FAILURE
+DTC DETECTING CONDITION:
+• Curtain airbag harness (RH) circuit is open.
+• Curtain airbag module (RH) is faulty.
+• Airbag control module is faulty.
+
+AB18
+
+AB18
+
+AIRBAG CM
+
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+6
+
+5
+
+17
+
+18
+
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+WIRING DIAGRAM:
+
+17 18 19 20 21 22 23 24
+
+AB33
+
+AB28
+
+AB34
+
+2
+
+1
+
+4
+
+3
+
+2
+
+1
+
+4
+
+3
+
+1 2
+
+AB33
+AB28
+
+AB34
+
+1 2 3 4
+CURTAIN AIRBAG
+SENSOR RH
+
+SIDE AIRBAG
+SENSOR RH
+
+CURTAIN AIRBAG
+MODULE RH
+
+AB(diag)-166
+
+AB-02617
+
+12FO_US.book
+
+167 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+Replace the airbag Go to step 2.
+TORS.
+rear harness along
+Check for poor contact of the connectors
+with body harness.
+between the airbag control module, curtain airbag module RH and the curtain airbag sensor
+RH.
+CHECK CURTAIN AIRBAG MODULE.
+Does the airbag warning light Replace the curGo to step 3.
+1) Turn the ignition switch to OFF, disconnect illuminate for 6 seconds and go tain airbag module
+the battery ground cable, and wait for 60 sec- off?
+(RH). <Ref. to ABonds or more.
+23, Curtain Airbag
+2) Disconnect the connector (AB33) from curModule.>
+tain airbag module (RH).
+3) Connect the connector (1N) in the test harness N to the connector (AB33).
+4) Connect the airbag resistor to the connector
+(2N) of test harness N.
+5) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK AIRBAG REAR HARNESS (CURIs the resistance less than 10 Go to step 4.
+Replace the airbag
+TAIN AIRBAG MODULE HARNESS RH).
+Ω?
+rear harness along
+1) Turn the ignition switch to OFF, disconnect
+with body harness.
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the connector (AB26) from seat
+belt pretensioner (RH).
+3) Disconnect connector (AB24) from side airbag module (RH).
+4) Disconnect the airbag resistor from test harness N.
+5) Disconnect the connectors (AB6, AB17,
+AB18) from airbag control module.
+6) Connect the connector (1AG) in the test harness AG to the connectors (AB6, AB17, AB18).
+7) Measure the resistance between connector
+(6AG) in the test harness AG and connector
+(2N) in the test harness N.
+Connector & terminal
+(6AG) No. 6 — (2N) No. 1:
+(6AG) No. 8 — (2N) No. 2:
+CHECK AIRBAG CONTROL MODULE.
+Is the same DTC displayed?
+Replace the airbag Go to step 5.
+1) Connect all connectors.
+control module.
+2) Clear the memory.
+<Ref. to AB-25,
+3) Perform the Inspection Mode.
+Airbag Control
+4) Read the DTC.
+Module.>
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+Check DTC using Finish the diagno“List of Diagnostic sis.
+Trouble Code
+(DTC)”. <Ref. to
+AB(diag)-38, List
+of Diagnostic Trouble Code (DTC).>
+
+AB(diag)-167
+
+12FO_US.book
+
+168 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+BN:DTC 9E CURTAIN AIRBAG MODULE LH FAILURE
+DTC DETECTING CONDITION:
+• Curtain airbag harness (LH) circuit is open.
+• Curtain airbag module (LH) is faulty.
+• Airbag control module is faulty.
+
+AB17
+
+AB17
+
+AIRBAG CM
+
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+3
+
+4
+
+24
+
+23
+
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors of the driver’s
+and passenger’s seats for safety.
+• When inspecting the airbag rear harness, disconnect the side airbag module connector, curtain
+airbag module connector and seat belt pretensioner connector for safety reasons.
+WIRING DIAGRAM:
+
+17 18 19 20 21 22 23 24
+
+AB31
+
+AB32
+
+AB23
+
+2
+
+1
+
+4
+
+3
+
+2
+
+1
+
+4
+
+3
+
+1 2
+
+AB31
+AB23
+
+AB32
+
+1 2 3 4
+CURTAIN AIRBAG
+SENSOR LH
+
+SIDE AIRBAG
+SENSOR LH
+
+CURTAIN AIRBAG
+MODULE LH
+
+AB(diag)-168
+
+AB-02618
+
+12FO_US.book
+
+169 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+Replace the airbag Go to step 2.
+TORS.
+rear harness along
+Check for poor contact of the connectors
+with body harness.
+between the airbag control module, curtain airbag module LH and the curtain airbag sensor
+LH.
+CHECK CURTAIN AIRBAG MODULE.
+Does the airbag warning light Replace the curGo to step 3.
+1) Turn the ignition switch to OFF, disconnect illuminate for 6 seconds and go tain airbag module
+the battery ground cable, and wait for 60 sec- off?
+(LH). <Ref. to ABonds or more.
+23, Curtain Airbag
+2) Disconnect the connector (AB31) from curModule.>
+tain airbag module (LH).
+3) Connect the connector (1N) in the test harness N to the connector (AB31).
+4) Connect the airbag resistor to the connector
+(2N) of test harness N.
+5) Connect the battery ground terminal and
+turn the ignition switch to ON.
+CHECK AIRBAG REAR HARNESS (CURIs the resistance less than 10 Go to step 4.
+Replace the airbag
+TAIN AIRBAG MODULE HARNESS LH).
+Ω?
+rear harness along
+1) Turn the ignition switch to OFF, disconnect
+with body harness.
+the battery ground cable, and wait for 60 seconds or more.
+2) Disconnect the connector (AB21) from seat
+belt pretensioner (LH).
+3) Disconnect connector (AB19) from side airbag module (LH).
+4) Disconnect the airbag resistor from test harness N.
+5) Disconnect the connectors (AB6, AB17,
+AB18) from airbag control module.
+6) Connect the connector (1AG) in the test harness AG to the connectors (AB6, AB17, AB18).
+7) Measure the resistance between connector
+(6AG) in the test harness AG and connector
+(2N) in the test harness N.
+Connector & terminal
+(6AG) No. 1 — (2N) No. 2:
+(6AG) No. 3 — (2N) No. 1:
+CHECK AIRBAG CONTROL MODULE.
+Is the same DTC displayed?
+Replace the airbag Go to step 5.
+1) Connect all connectors.
+control module.
+2) Clear the memory.
+<Ref. to AB-25,
+3) Perform the Inspection Mode.
+Airbag Control
+4) Read the DTC.
+Module.>
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+Check DTC using Finish the diagno“List of Diagnostic sis.
+Trouble Code
+(DTC)”. <Ref. to
+AB(diag)-38, List
+of Diagnostic Trouble Code (DTC).>
+
+AB(diag)-169
+
+12FO_US.book
+
+170 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+BO:DTC A1 FRONT SENSOR BUS COMMUNICATION ERROR
+DTC DETECTING CONDITION:
+• Harness between airbag control module and front sub sensor is open or shorted.
+• Front sub sensor is faulty.
+• Airbag control module is faulty.
+CAUTION:
+• Before diagnosing the airbag system, be sure to turn the ignition switch to OFF, disconnect the
+ground cable from battery, and wait 60 seconds or more before starting to work.
+• When replacing the airbag module, seat belt pretensioner, roll connector, control module and sensor, reconnect each part and check that the warning light operates properly.
+• When inspecting the airbag main harness, disconnect the airbag module connectors and seat belt
+pretensioner connectors of the driver’s and passenger’s seats for safety reasons.
+WIRING DIAGRAM:
+
+AB6
+AB6
+
+AIRBAG CM
+1 2 3 4 5 6 7 8 9 10
+
+29
+27
+
+30
+28
+
+11 12 13 14 15 16 17 18 19 20
+
+AB16
+2
+1
+
+2
+1
+
+AB13
+
+21 22 23 24 25 26 27 28 29 30
+
+AB13
+
+AB16
+
+1 2
+
+FRONT SUB SENSOR LH
+
+FRONT SUB SENSOR RH
+
+AB(diag)-170
+
+AB-02465
+
+12FO_US.book
+
+171 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK POOR CONTACT OF CONNECIs there poor contact?
+TORS.
+Check for poor contact of the connectors
+between the airbag control module and the front
+sub sensor.
+CHECK AIRBAG MAIN HARNESS (FRONT Is the resistance less than 10
+SENSOR BUS LH).
+Ω?
+1) Turn the ignition switch to OFF, disconnect
+the battery ground cable, and wait for 60 seconds or more.
+2) Remove the instrument panel lower cover
+and column cover, and disconnect the connectors (AB7) and (AB2).
+3) Remove the console front panel and disconnect the connector (AB9).
+4) Disconnect the connectors (AB6, AB17,
+AB18) from airbag control module.
+5) Connect the connector (1AG) in the test harness AG to the connectors (AB6, AB17, AB18).
+6) Disconnect the connector (AB13) from the
+front sub sensor (LH), and then connect the
+connector (1H) in the test harness H to connector (AB13).
+7) Measure the resistance between connector
+(4AG) in the test harness AG and connector
+(3H) in the test harness H.
+Connector & terminal
+(4AG) No. 7 — (3H) No. 5:
+(4AG) No. 9 — (3H) No. 6:
+CHECK AIRBAG MAIN HARNESS (FRONT Is the resistance 1 MΩ or
+SENSOR BUS LH).
+more?
+Measure the resistance between connector
+(4AG) in the test harness AG and chassis
+ground, and the resistance between connector
+(4AG) terminals in the test harness AG.
+Connector & terminal
+(4AG) No. 7 — Chassis ground:
+(4AG) No. 9 — Chassis ground:
+(4AG) No. 7 — (4AG) No. 9:
+CHECK AIRBAG MAIN HARNESS (FRONT Is the resistance less than 10
+SENSOR BUS RH).
+Ω?
+1) Disconnect the connector (1H) in the test
+harness H from connector (AB13).
+2) Disconnect the connector (AB16) from the
+front sub sensor (RH), and then connect the
+connector (1H) in the test harness H to connector (AB16).
+3) Measure the resistance between connector
+(4AG) in the test harness AG and connector
+(3H) in the test harness H.
+Connector & terminal
+(4AG) No. 14 — (3H) No. 5:
+(4AG) No. 12 — (3H) No. 6:
+
+AB(diag)-171
+
+Yes
+No
+Replace the airbag Go to step 2.
+main harness
+along with body
+harness.
+Go to step 3.
+
+Replace the airbag
+main harness
+along with body
+harness.
+
+Go to step 4.
+
+Replace the airbag
+main harness
+along with body
+harness.
+
+Go to step 5.
+
+Replace the airbag
+main harness
+along with body
+harness.
+
+12FO_US.book
+
+172 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+5
+
+6
+
+7
+
+Step
+Check
+CHECK AIRBAG MAIN HARNESS (FRONT Is the resistance 1 MΩ or
+SENSOR BUS RH).
+more?
+Measure the resistance between connector
+(4AG) in the test harness AG and chassis
+ground, and the resistance between connector
+(4AG) terminals in the test harness AG.
+Connector & terminal
+(4AG) No. 12 — Chassis ground:
+(4AG) No. 14 — Chassis ground:
+(4AG) No. 12 — (4AG) No. 14:
+CHECK AIRBAG CONTROL MODULE.
+Is the same DTC displayed?
+1) Connect all connectors.
+2) Clear the memory.
+3) Perform the Inspection Mode.
+4) Read the DTC.
+
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+AB(diag)-172
+
+Yes
+Go to step 6.
+
+No
+Replace the airbag
+main harness
+along with body
+harness.
+
+Replace the front Go to step 7.
+sub sensor (LH)
+and front sub sensor (RH). <Ref. to
+AB-26, REMOVAL,
+Front Sub Sensor.> Replace the
+airbag control
+module if not operating normally
+even after replacing the sensor.
+<Ref. to AB-25,
+REMOVAL, Airbag
+Control Module.>
+Check DTC using Finish the diagno“List of Diagnostic sis.
+Trouble Code”.
+<Ref. to AB(diag)38, List of Diagnostic Trouble Code
+(DTC).>
+
+12FO_US.book
+
+173 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart with Trouble Code
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+BP:DTC BB ROLL OVER: FIRING OUTPUT
+This DTC is indicated when the curtain airbag module and the seat belt pretensioner are deployed.
+Once this DTC is displayed, the memory cannot be cleared. Replace the following parts.
+• Airbag control module <Ref. to AB-25, Airbag Control Module.>
+• Curtain airbag module (operating side) <Ref. to AB-23, Curtain Airbag Module.>
+• Curtain airbag sensor (operating side) <Ref. to AB-28, Curtain Airbag Sensor.>
+• Front outer seat belt with pretensioner (operating side) <Ref. to SB-17, Front Seat Belt.>
+
+BQ:DTC E2 FRONT SENSOR BUS RH COMMUNICATION ERROR
+NOTE:
+Refer to DTC E4 for details on DTC E2. <Ref. to AB(diag)-174, DTC E4 FRONT SENSOR BUS RH COMMUNICATION ERROR, Diagnostic Chart with Trouble Code.>
+
+BR:DTC E3 FRONT SENSOR BUS RH COMMUNICATION ERROR
+NOTE:
+Be sure to properly identify the airbag system type prior to performing any diagnostics.
+
+1. TYPE A
+NOTE:
+Refer to DTC E4 for details on DTC E3. <Ref. to AB(diag)-174, DTC E4 FRONT SENSOR BUS RH COMMUNICATION ERROR, Diagnostic Chart with Trouble Code.>
+
+2. TYPE B
+NOTE:
+Refer to DTC A1 for DTC E3. <Ref. to AB(diag)-170, DTC A1 FRONT SENSOR BUS COMMUNICATION
+ERROR, Diagnostic Chart with Trouble Code.>
+
+AB(diag)-173
+

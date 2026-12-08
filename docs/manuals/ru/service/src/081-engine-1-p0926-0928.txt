@@ -1,0 +1,221 @@
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Cycle
+ENGINE (DIAGNOSTICS)
+
+15) When «Conditions have been enabled to control this function. Turn the ignition switch off to terminate the
+test.» display appears, wait for 30 minutes without clicking the [OK] button.
+CAUTION:
+Do not leave the vehicle for an extended period of time after the test is complete. This may cause early deterioration of the battery or discharged battery.
+NOTE:
+• Clicking the [OK] button bring the «Evaporative System Leak Test» display back, although the test is continuing.
+• The Subaru Select Monitor screen does not change after the evaporative system leak test is complete or
+when the test is aborted by turning off the ignition switch.
+• If «Test conditions are not correct» display appears, check that the values in «Coolant Temp.» and «Intake
+Air Temp.» are within the specified range using Subaru Select Monitor. If the conditions are satisfied, make
+the necessary preparation for the drive cycle again. <Ref. to EN(H4DO)(diag)-48, PREPARATION FOR
+DRIVE CYCLE, PROCEDURE, Drive Cycle.>
+16) After 30 minutes passed from the start of step 14), click the [OK] button to return to the «Evaporative System Leak Test» display.
+17) Click buttons until the «OBD Menu» display appears, then select {Result of on-board monitor test}.
+18) In the {Result of on-board monitor test}, check TID $C1 — $CA of MID $3C.
+Result of on-board monitor test
+Display
+$0000 is stored in all Val.
+
+Details
+During the evaporative system leak test,
+the test conditions were not met and the
+test was canceled.
+
+All Val. are stored with values and OK is
+set to all the results.
+
+Evaporative system leak test is completed correctly.
+
+Some results were no good.
+
+The evaporative system leak test completed successfully but the results were
+faulty.
+
+Remarks
+Once the test conditions are met, perform
+the test again.
+While the ignition switch is ON, read temporary codes using the Subaru Select
+Monitor.
+While the ignition switch is ON, read temporary codes using the Subaru Select
+Monitor.
+
+19) When the evaporative system leak test is completed correctly, read the temporary codes with the ignition
+switch turned to ON position. If the DTC is recorded, check the appropriate DTC. <Ref. to EN(H4DO)(diag)42, OPERATION, Read Diagnostic Trouble Code (DTC).>
+NOTE:
+The temporary code will be cleared by turning ignition switch to OFF.
+
+9. DRIVE CYCLE J
+DTC
+P2610
+
+Item
+ECM/PCM Internal Engine Off Timer Performance
+
+Condition
+—
+
+1) Idle the engine for 15 minutes or more.
+2) Turn the ignition switch to OFF.
+3) After 6 hours passed from the start of step 2), read the temporary code using the Subaru Select Monitor.
+<Ref. to EN(H4DO)(diag)-42, OPERATION, Read Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-54
+
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+ENGINE (DIAGNOSTICS)
+
+13.Clear Memory Mode
+
+3. GENERAL SCAN TOOL
+
+A: OPERATION
+
+For clear memory procedures using the general
+scan tool, refer to “General Scan Tool Instruction
+Manual”.
+
+1. SUBARU SELECT MONITOR (NORMAL
+MODE)
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On «Engine Diagnosis» display, select {Clear
+Memory}.
+5) When the “Clear Memory?” is shown on the
+screen, click the [YES] button.
+6) When “Done” and “Turn off the ignition switch.”
+are shown on the display screen, turn the ignition
+switch to OFF.
+
+NOTE:
+Initial diagnosis of electronic throttle control is performed after memory clearance. Wait for 10 seconds or more after turning the ignition switch to ON,
+and then start the engine.
+
+NOTE:
+• Initial diagnosis of electronic throttle control is
+performed after memory clearance. Wait for 10
+seconds or more after turning the ignition switch to
+ON, and then start the engine.
+• For detailed operation procedures, refer to “PC
+application help for Subaru Select Monitor”.
+
+2. SUBARU SELECT MONITOR (OBD
+MODE)
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On «Engine Diagnosis» display, select {OBD
+System}.
+5) On «OBD Menu» display, select {Clear Diagnostic Code(s)}.
+6) When the “Clear Diagnostic Code?” is shown on
+the screen, click the [Yes] button.
+7) When “Done” and “Turn off the ignition switch.”
+are shown on the display screen, turn the ignition
+switch to OFF.
+NOTE:
+• Initial diagnosis of electronic throttle control is
+performed after memory clearance. Wait for 10
+seconds or more after turning the ignition switch to
+ON, and then start the engine.
+• For detailed operation procedures, refer to “PC
+application help for Subaru Select Monitor”.
+
+EN(H4DO)(diag)-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Compulsory Valve Operation Check Mode
+ENGINE (DIAGNOSTICS)
+
+14.Compulsory Valve Operation
+Check Mode
+
+6) Connect SDI to data link connector located in the
+lower portion of the instrument panel (on the driver’s side).
+
+A: OPERATION
+
+CAUTION:
+Do not connect the scan tools except for Subaru Select Monitor and general scan tool.
+
+1) Prepare the Subaru Select Monitor kit. <Ref. to
+EN(H4DO)(diag)-8, PREPARATION TOOL, General Description.>
+
+EN-06148
+EN-05692
+
+2) Prepare PC with Subaru Select Monitor installed.
+3) Connect the USB cable to SDI (Subaru Diagnosis Interface) and USB port on the personal computer (dedicated port for the Subaru Select
+Monitor).
+NOTE:
+The dedicated port for the Subaru Select Monitor
+means the USB port which was used to install the
+Subaru Select Monitor.
+4) Connect the diagnosis cable to SDI.
+5) Connect the delivery (test) mode connector (A)
+located under the glove box.
+
+7) Start the PC.
+8) Turn the ignition switch to ON (engine OFF) and
+run the “PC application for Subaru Select Monitor”.
+9) On «Main Menu» display, select {Each System
+Check}.
+10) On «System Selection Menu» display, select
+{Engine Control System}.
+11) Click the [OK] button after the information of
+engine type has been displayed.
+12) On «Engine Diagnosis» display, select {System Operation Check Mode}.
+13) On «System Operation Check Mode» display,
+select {Actuator ON/OFF Operation}.
+14) Select the actuator to be forcibly driven on the
+«Actuator ON/OFF Operation» display and click
+the [Next] button.
+15) Clicking the [Finished] button completes the
+compulsory drive mode of actuator. The display will
+then return to the «Actuator ON/OFF Operation»
+screen.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+(A)
+
+EN-06146
+
+EN(H4DO)(diag)-56
+

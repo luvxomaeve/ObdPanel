@@ -1,0 +1,691 @@
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+3. Keyless Entry System
+A: WIRING DIAGRAM
+1. KEYLESS ENTRY
+Refer to “Keyless Entry System” in the wiring diagram. <Ref. to WI-181, WIRING DIAGRAM, Keyless Entry
+System.>
+
+B: ELECTRICAL SPECIFICATION
+1. KEYLESS ENTRY CONTROL MODULE
+• Model without tire pressure monitoring system
+
+TO
+
+R80
+
+4 3 2 1
+8 7 6 5
+SL-00990
+
+Terminal No.
+3 (U-ART com.)
+4 (+B) ←→ chassis ground
+7 (GND) ←→ chassis ground
+
+Item
+—
+Voltage
+Resistance
+
+Measuring condition
+Cannot be measured
+Always
+Always
+
+SL-13
+
+Standard
+—
+10 — 14 V
+Less than 1 Ω
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+• Model with tire pressure monitoring system
+
+TO R221
+
+6 5 4 3 2 1
+12 11 10 9 8 7
+SL-01308
+
+Terminal No.
+
+Item
+
+2 ← → Chassis ground
+
+Voltage
+
+3 ← → Chassis ground
+4 (IG) ←→ chassis ground
+5 (GND) ←→ chassis ground
+6(+B) ←→ chassis ground
+11 (U-ART com.)
+12 (SSM communication)
+
+Waveform
+Resistance
+Resistance
+Voltage
+—
+—
+
+Measuring condition
+Tire pressure warning light: Not illuminated → Illuminated
+Speedometer
+IG OFF → ON
+Always
+Always
+Cannot be measured
+Cannot be measured
+
+Standard
+0 V → 10 — 14 V
+Pulse generation
+0 V → 10 — 14 V
+Less than 1 Ω
+10 — 14 V
+—
+—
+
+2. BODY INTEGRATED UNIT
+Refer to “Control Module I/O Signal” of “LAN SYSTEM (DIAGNOSTICS)” section. <Ref. to LAN(diag)-10,
+ELECTRICAL SPECIFICATION, Control Module I/O Signal.>
+
+SL-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+C: INSPECTION
+1. SYMPTOM CHART
+Symptoms
+None of the functions of the keyless
+entry system operate.
+
+Repair order
+1. Check the keyless transmitter battery.
+
+2. Remove the following fuses and inspect visually.
+• No. 31 (in fuse & relay box)
+• No. 7 (in fuse & relay box)
+
+3. Check the keyless entry control module.
+
+4. Check the power supply and ground circuit for
+body integrated unit.
+
+5. Check the key warning switch.
+
+6. Check the door switch.
+
+7. Check the body integrated unit.
+The keyless transmitter cannot be
+registered.
+
+1. Check the keyless transmitter battery.
+
+2. Check the key warning switch.
+
+3. Check the door lock switch signal.
+
+4. Check the body integrated unit.
+
+SL-15
+
+Reference
+<Ref. to SL-17, CHECK KEYLESS
+TRANSMITTER BATTERY AND
+FUNCTIONS, INSPECTION, Keyless
+Entry System.>
+If the fuse is blown out, replace the
+fuse with a new part.
+When there is no defective with the
+fuse, check the power supply and
+ground circuit. <Ref. to SL-9, CHECK
+POWER SUPPLY & GROUND CIRCUIT, INSPECTION, Door Lock Control System.>
+<Ref. to SL-18, CHECK KEYLESS
+ENTRY CONTROL MODULE,
+INSPECTION, Keyless Entry System.>
+<Ref. to SL-18, CHECK BODY INTEGRATED UNIT POWER SUPPLY
+AND GROUND CIRCUIT, INSPECTION, Keyless Entry System.>
+<Ref. to SL-20, CHECK KEY WARNING SWITCH, INSPECTION, Keyless
+Entry System.>
+<Ref. to SL-19, CHECK DOOR
+SWITCH, INSPECTION, Keyless
+Entry System.>
+<Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+<Ref. to SL-17, CHECK KEYLESS
+TRANSMITTER BATTERY AND
+FUNCTIONS, INSPECTION, Keyless
+Entry System.>
+<Ref. to SL-20, CHECK KEY WARNING SWITCH, INSPECTION, Keyless
+Entry System.>
+<Ref. to SL-23, CHECK DOOR LOCK
+SWITCH, INSPECTION, Keyless
+Entry System.>
+<Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+Symptoms
+Repair order
+Door lock or unlock does not operate. 1. Check the keyless transmitter battery.
+NOTE:
+If the door lock control system does
+not operate when using the door lock
+switch, check the door lock control
+2. Check the keyless entry control module.
+system. <Ref. to SL-8, INSPECTION,
+Door Lock Control System.>
+3. Check the key warning switch.
+
+4. Check the door switch.
+
+5. Check the body integrated unit.
+Buzzer and hazard light do not operate.
+
+1. Check the buzzer operation.
+
+2. Check the hazard light operation.
+
+3. Check the body integrated unit.
+Room light does not operate.
+
+1. Check the room light operation.
+
+2. Check the body integrated unit.
+Ignition switch illumination does not
+operate.
+
+1. Check the ignition switch illumination.
+
+2. Check the body integrated unit.
+
+SL-16
+
+Reference
+<Ref. to SL-17, CHECK KEYLESS
+TRANSMITTER BATTERY AND
+FUNCTIONS, INSPECTION, Keyless
+Entry System.>
+<Ref. to SL-18, CHECK KEYLESS
+ENTRY CONTROL MODULE,
+INSPECTION, Keyless Entry System.>
+<Ref. to SL-20, CHECK KEY WARNING SWITCH, INSPECTION, Keyless
+Entry System.>
+<Ref. to SL-19, CHECK DOOR
+SWITCH, INSPECTION, Keyless
+Entry System.>
+<Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+<Ref. to SL-22, CHECK KEYLESS
+BUZZER, INSPECTION, Keyless
+Entry System.>
+<Ref. to SL-22, CHECK HAZARD
+LIGHT OPERATION, INSPECTION,
+Keyless Entry System.>
+<Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+<Ref. to SL-21, CHECK ROOM
+LIGHT OPERATION, INSPECTION,
+Keyless Entry System.>
+<Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+<Ref. to SL-23, CHECK IGNITION
+SWITCH ILLUMINATION, INSPECTION, Keyless Entry System.>
+<Ref. to LAN(diag)-2, Basic Diagnostic Procedure.>
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+2. CHECK KEYLESS TRANSMITTER BATTERY AND FUNCTIONS
+CAUTION:
+Be sure to reset keyless transmitter of other vehicles registered to the inspection target vehicle, and
+vehicles to which keyless transmitters were registered for inspection, to the condition before performing the inspection. (Re-register the keyless transmitters.)
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK KEYLESS TRANSMITTER BATIs the voltage 2.5 V or more?
+Go to step 2.
+TERY.
+1) Remove the battery from the keyless transmitter. <Ref. to SL-45, REMOVAL, Transmitter.>
+2) Check the battery voltage. <Ref. to SL-45,
+INSPECTION, Transmitter.>
+CHECK KEYLESS TRANSMITTER.
+Can the check vehicle be
+Go to step 3.
+Register the keyless transmitter which operates locked and unlocked properly?
+normally on other vehicles to the inspection target vehicle. <Ref. to SL-45, REGISTRATION
+OF KEYLESS TRANSMITTER WITH SUBARU
+SELECT MONITOR, REPLACEMENT, Transmitter.>
+1) Close all the doors and rear gate of inspection target vehicle.
+2) Using the keyless transmitter, lock and
+unlock the doors and rear gate of vehicle.
+CHECK KEYLESS TRANSMITTER.
+Is the keyless transmitter regis- Go to step 4.
+Register the keyless transmitter of inspection tered correctly?
+target vehicle to the another vehicle on which
+the keyless system operates normally. <Ref. to
+SL-45, REGISTRATION OF KEYLESS
+TRANSMITTER WITH SUBARU SELECT
+MONITOR, REPLACEMENT, Transmitter.>
+
+Does the vehicle operate lock
+CHECK KEYLESS TRANSMITTER.
+and unlock normally?
+Check the registered keyless transmitter.
+1) Close all the doors and rear gate of the vehicle which keyless system operates normally.
+2) Using the keyless transmitter, lock and
+unlock the doors and rear gate of vehicle.
+
+SL-17
+
+No
+Replace the keyless transmitter
+battery. <Ref. to
+SL-45, Transmitter.>
+Due to vehicle malfunction, continue
+the keyless entry
+system diagnosis.
+
+Replace the keyless transmitter.
+<Ref. to SL-45,
+REGISTRATION
+OF KEYLESS
+TRANSMITTER
+WITH SUBARU
+SELECT MONITOR, REPLACEMENT,
+Transmitter.>
+The keyless trans- Replace the keymitter is working
+less transmitter.
+properly.
+<Ref. to SL-45,
+REGISTRATION
+OF KEYLESS
+TRANSMITTER
+WITH SUBARU
+SELECT MONITOR, REPLACEMENT,
+Transmitter.>
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+3. CHECK KEYLESS ENTRY CONTROL MODULE
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+CHECK DIAGNOSTIC TROUBLE CODE
+Is DTC B1500 “Keyless UART
+(DTC).
+com. Malfunction” displayed?
+1) Prepare the Subaru Select Monitor kit.
+2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select the {Diagnostic Code(s) Display}.
+CHECK POWER SUPPLY.
+Is the voltage 10 V or more?
+1) Disconnect the keyless entry control module harness connector.
+2) Measure the voltage between keyless entry
+control module and chassis ground.
+Connector & terminal
+Model without tire pressure monitoring
+system:
+(R80) No. 4 (+) — Chassis ground (–):
+Model with tire pressure monitoring system:
+(R221) No. 6 (+) — Chassis ground (–):
+CHECK GROUND CIRCUIT.
+Is the resistance less than 10
+Measure the resistance between keyless entry Ω?
+control module and chassis ground.
+Connector & terminal
+Model without tire pressure monitoring
+system
+(R80) No. 7 — Chassis ground:
+Model with tire pressure monitoring system
+(R221) No. 5 — Chassis ground:
+CHECK KEYLESS ENTRY CONTROL MOD- Is the resistance less than 10
+ULE CIRCUIT.
+Ω?
+1) Disconnect the harness connector of body
+integrated unit.
+2) Measure the resistance between body integrated unit and keyless entry control module.
+Connector & terminal
+Model without tire pressure monitoring
+system
+(i84) No. 24 — (R80) No. 3:
+Model with tire pressure monitoring system
+(i84) No. 24 — (R221) No. 11:
+
+Yes
+Go to step 2.
+
+No
+Keyless entry control module is normal.
+
+Go to step 3.
+
+Check the harness
+for open circuits
+and shorts
+between the keyless entry control
+module and fuse.
+
+Go to step 4.
+
+Repair or replace
+the harness.
+
+Replace the key- Repair or replace
+less entry control the harness.
+module. <Ref. to
+SL-42, Keyless
+Entry Control Module.>
+
+4. CHECK BODY INTEGRATED UNIT POWER SUPPLY AND GROUND CIRCUIT
+Refer to the “INSPECTION of POWER SUPPLY AND GROUND CIRCUIT” of “Door Lock Control System”
+for detailed procedures. <Ref. to SL-9, CHECK POWER SUPPLY & GROUND CIRCUIT, INSPECTION,
+Door Lock Control System.>
+
+SL-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+5. CHECK DOOR SWITCH
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+No
+CHECK INPUT CIRCUIT.
+Does the display switch
+The door and rear Go to step 2.
+1) Prepare the Subaru Select Monitor kit.
+between OFF ←→ ON when
+gate latch switch
+2) Turn the ignition switch to ON (engine OFF) each door or rear gate is
+circuits are normal.
+and run the “PC application for Subaru Select opened?
+Monitor”.
+3) On «System Selection Menu» display,
+select {Integ. unit mode}.
+4) Select {Current Data Display & Save}.
+5) Select {Driver’s door SW input}, {P-door SW
+input}, {Rear right door SW input}, {Rear left
+door SW input}, and {R Gate SW input}.
+CHECK HARNESS.
+Is harness normal?
+Go to step 3.
+Repair or replace
+1) Turn the ignition switch to OFF.
+the harness.
+2) Disconnect the harness connector of body
+integrated unit.
+3) Disconnect the door switch harness connector that the display does not change.
+4) Check the harness between body integrated unit and defective door switch.
+Connector & terminal
+Front door LH
+(i84) No. 19 — (R9) No. 1:
+Front door RH
+(i84) No. 32 — (R12) No. 1:
+Rear door LH
+(i84) No. 20 — (R22) No. 1:
+Rear door RH
+(i84) No. 6 — (R16) No. 1:
+Rear gate
+(i84) No. 33 — (D46) No. 3:
+CHECK HARNESS CIRCUIT.
+Is the resistance less than 10 Go to step 4.
+Repair or replace
+Measure the resistance between defective door Ω?
+the harness.
+switch harness connector terminal and chassis
+ground.
+Connector & terminal
+Front door LH
+(R9) No. 3 — Chassis ground:
+Front door RH
+(R12) No. 3 — Chassis ground:
+Rear door LH
+(R22) No. 3 — Chassis ground:
+Rear door RH
+(R16) No. 3 — Chassis ground:
+Rear gate
+(D46) No. 4 — Chassis ground:
+CHECK DOOR SWITCH.
+Is the resistance 1 MΩ or more Go to step 5.
+Replace the faulty
+Measure the resistance between faulty door
+when the door switch is pushed
+parts.
+switch or rear gate latch switch terminals.
+• Door switch
+or the rear gate is closed?
+Connector & terminal
+• Rear gate latch
+Front LH door switch
+and actuator ASSY
+(R9) No. 1 — No. 3:
+Front RH door switch
+(R12) No. 1 — No. 3:
+Rear LH door switch
+(R22) No. 1 — No. 3:
+Rear RH door switch
+(R16) No. 1 — No. 3:
+Rear gate latch switch
+(D46) No. 3 — No. 4:
+
+SL-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Keyless Entry System
+SECURITY AND LOCKS
+
+5
+
+Step
+CHECK DOOR SWITCH.
+Measure the resistance between faulty door
+switch or rear gate latch switch terminals.
+Connector & terminal
+Front LH door switch
+(R9) No. 1 — No. 3:
+Front RH door switch
+(R12) No. 1 — No. 3:
+Rear LH door switch
+(R22) No. 1 — No. 3:
+Rear RH door switch
+(R16) No. 1 — No. 3:
+Rear gate latch switch
+(D46) No. 3 — No. 4:
+
+Check
+Yes
+Is the resistance less than 10 Ω Replace the body
+when door switch is released or integrated unit.
+the rear gate is opened?
+<Ref. to SL-44,
+Body Integrated
+Unit.>
+
+No
+Replace the door
+switch, or rear gate
+latch and actuator
+assembly.
+
+6. CHECK KEY WARNING SWITCH
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+CHECK KEY WARNING SWITCH.
+Is the normal input signal dis- The key warning
+played when the key is inserted switch is OK.
+1) Prepare the Subaru Select Monitor kit.
+2) On «System Selection Menu» display,
+in/removed from the ignition
+switch?
+select {Integ. unit mode}.
+3) Select {Current Data Display & Save}.
+4) Select the {key-lock warning SW}.
+CHECK FUSE.
+Is the fuse blown out?
+Replace the fuse
+with a new part.
+Remove and visually check fuse No. 14 (in the
+main fuse box).
+CHECK KEY WARNING SWITCH CIRCUIT. Is the voltage 9 V or more?
+Go to step 4.
+1) Disconnect the harness connector of body
+integrated unit.
+2) Insert the key into ignition switch. (LOCK
+position)
+3) Measure the voltage between body integrated unit and chassis ground.
+Connector & terminal
+(B279) No. 2 (+) — Chassis ground (–):
+CHECK KEY WARNING SWITCH CIRCUIT. Is the voltage 1.5 V?
+The key warning
+1) Remove the key from ignition switch.
+switch is OK.
+2) Measure the voltage between body integrated unit and chassis ground.
+Connector & terminal
+(B279) No. 2 (+) — Chassis ground (–):
+CHECK KEY WARNING SWITCH.
+Is the resistance less than 1 Ω? Go to step 6.
+1) Disconnect the key warning switch connector.
+2) Insert the key into ignition switch. (LOCK
+position)
+3) Measure the resistance between key warning switch terminals.
+Connector & terminal
+(B350) No. 3 — No. 4:
+
+SL-20
+
+No
+Go to step 2.
+
+Go to step 3.
+
+Go to step 5.
+
+Go to step 5.
+
+Replace the key
+warning switch.
+

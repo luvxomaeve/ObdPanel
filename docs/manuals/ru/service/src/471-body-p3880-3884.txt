@@ -1,0 +1,329 @@
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Sunroof Control System
+SUNROOF/T-TOP/CONVERTIBLE TOP (SUNROOF)
+
+2. Sunroof Control System
+A: WIRING DIAGRAM
+Refer to “Sunroof Control System” in the wiring diagram. <Ref. to WI-176, WIRING DIAGRAM, Sunroof Control System.>
+
+B: INSPECTION
+Symptoms
+Water leakage
+
+Booming noise, wind noise and other noise
+
+Abnormal motor noise
+
+Failure of sunroof
+(Motor operates properly.)
+
+Motor does not rotate or it rotates improperly.
+
+Inspection order
+1. Check roof panel and sunroof lid for improper or poor sealing.
+2. Check drain tube for clogging.
+3. Check sunroof frame seal and body for improper fit.
+1. Check the deflector upright position without binding.
+2. Check sunroof lid and roof panel for improper clearance.
+3. Check sunshade and roof trim for improper clearance.
+1. Check the motor mounting screws for looseness.
+2. Check gears and bearings for wear.
+3. Check cable for wear.
+4. Check cable pipe for deformities.
+1. Check guide rail for foreign particles.
+2. Check guide rail for improper installation.
+3. Check parts for mutual interference.
+4. Check cable slider for improper clinching.
+5. Check cable for improper installation.
+1. Check fuse for blown out.
+2. Check switch for improper function.
+3. Check motor for incorrect terminal voltage.
+4. Check the relay for improper operation.
+5. Check poor grounding system.
+6. Check harness for open or short and terminals for poor connections.
+
+C: NOTE
+For procedure of each component in the sunroof control system, refer to the respective section.
+• Sunroof lid: <Ref. to SR-5, Sunroof Lid.>
+• Sunroof assembly: <Ref. to SR-6, Sunroof Assembly.>
+• Sunroof motor: <Ref. to SR-8, Sunroof Motor.>
+• Sunroof switch: <Ref. to SR-9, Sunroof Switch.>
+
+SR-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Sunroof Lid
+SUNROOF/T-TOP/CONVERTIBLE TOP (SUNROOF)
+
+3. Sunroof Lid
+
+Difference in height between sunroof and roof
+panel
+2.0±1.0 mm (0.079±0.039 in)
+
+A: REMOVAL
+1) Completely close the sunroof lid, and open the
+sunshade.
+2) Remove the cover (A), then remove the nuts.
+
+(C)
+
+2.0
+
+1.0 mm (0.079
+
+0.039 in)
+
+(B)
+
+SR-00002
+
+3) Remove the sunroof lid carefully.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: ADJUSTMENT
+
+(A)
+
+Adjust the height between sunroof lid and roof panel.
+Loosen the sunroof lid nuts, and then adjust the
+height by adding (max: four pieces) or extracting
+(min: zero pieces) shims (normally two pieces)
+which are installed between the sunroof lid and the
+roof panel.
+
+SR-5
+
+SR-00003
+
+(A) Shim
+(B) Sunroof lid
+(C) Roof panel
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Sunroof Assembly
+SUNROOF/T-TOP/CONVERTIBLE TOP (SUNROOF)
+
+4. Sunroof Assembly
+A: REMOVAL
+CAUTION:
+Use great care not to damage the roof trim.
+1) Disconnect the ground cable from battery.
+2) Remove the roof trim. <Ref. to EI-64, REMOVAL, Roof Trim.>
+3) Remove the sunroof lid. <Ref. to SR-5, REMOVAL, Sunroof Lid.>
+4) Disconnect the sunroof motor connector.
+5) Remove the bolts and then move the curtain airbag module.
+6) Remove the bolts and then remove the frame
+bracket.
+
+NOTE:
+• Be sure to connect the harness connector.
+• When installing the drain tube, insert it securely
+into drain pipe.
+Length A:
+15 mm (0.59 in) or more
+
+A
+
+SR-00005
+
+C: DISASSEMBLY
+1) Remove the sunroof frame. <Ref. to SR-6, REMOVAL, Sunroof Assembly.>
+2) Remove the shade stopper (A).
+3) Remove the motor bracket screw (B).
+4) Remove the guide pipe screw (C), slightly pull
+out the guide pipe from the guide rail and then lower the motor bracket.
+
+SR-00136
+
+7) Remove the drain tube (A) from the sunroof
+frame.
+8) Remove the nuts and bolts to remove the sunroof frame.
+
+(A)
+
+(A)
+
+(A)
+
+(C)
+
+(B)
+(C)
+
+SR-00138
+
+B: INSTALLATION
+CAUTION:
+Be careful not to snag the harness.
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SR-2, COMPONENT, General
+Description.>
+
+SR-6
+
+SR-00139
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Sunroof Assembly
+SUNROOF/T-TOP/CONVERTIBLE TOP (SUNROOF)
+
+5) Pull out the sunshade (D) from sunroof frame.
+
+(D)
+
+SR-00140
+
+D: ASSEMBLY
+Assemble each part in the reverse order of disassembly.
+
+E: INSPECTION
+Check the moving load of the sunshade.
+1) Attach a spring scale to sunshade edge using a
+cloth.
+
+SR-00008
+
+2) Pull the spring scale to measure moving load of
+the sunshade.
+Moving load of sunshade:
+20 N (2.04 kgf, 4.5 lb) or less
+NOTE:
+Moving load is larger at the beginning of pulling a
+spring scale, so take a spring scale reading while
+sunshade sliding smoothly.
+3) If it exceeds the specification, check the sunroof
+lid, sunshade, deflector and guide rail assembly for
+improper installation.
+
+SR-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Sunroof Motor
+SUNROOF/T-TOP/CONVERTIBLE TOP (SUNROOF)
+
+5. Sunroof Motor
+
+D: INSPECTION
+
+A: REMOVAL
+
+CAUTION:
+Do not place objects in the way to check the
+auto-reverse mechanism.
+Inspect the sunroof lid auto-reverse mechanism.
+1) Open the sunroof lid.
+2) Forcefully push the sunroof lid in the opening direction while auto-closing, to check whether the
+window auto-reverse mechanism functions.
+3) Check whether the window auto-reverse mechanism operates and the roof moves back 150 mm
+(5.91 in) in the opening direction.
+
+CAUTION:
+• When removing the sunroof motor, completely close the sunroof.
+• When removing the clip, use great care not to
+damage the roof trim.
+1) Completely close the sunroof.
+2) Disconnect the ground cable from battery.
+3) Remove the roof trim. <Ref. to EI-64, REMOVAL, Roof Trim.>
+4) Disconnect sunroof motor connector (A).
+5) Remove the screws (B) and nuts (C), and remove the sunroof motor.
+
+(A)
+(C)
+
+NOTE:
+• The auto-function is cancelled when the window
+auto-reverse mechanism is activated more than
+five times.
+• If the auto function is cancelled, reset it. <Ref. to
+SR-8, ADJUSTMENT, Sunroof Motor.>
+
+(B)
+
+(C)
+
+SR-00141
+
+B: INSTALLATION
+CAUTION:
+When installing the sunroof motor assembly,
+be careful not to move the sunroof cable.
+1) Install the sunroof motor.
+2) Connect the sunroof motor connector, and connect the ground cable to battery.
+3) Reset the sunroof motor. <Ref. to SR-8, ADJUSTMENT, Sunroof Motor.>
+4) Check the sunroof operation as follows:
+Inspection order
+(1) Sunroof closes completely.
+(2) Sunroof opens 500 mm (19.7 in) away
+from completely closed position.
+(3) Sunroof opens completely.
+(4) Sunroof closes 200 mm (7.87 in) in front
+of the completely closed position.
+(5) Sunroof closes completely.
+
+Switch position
+Close
+Open
+Open
+Close
+Close
+
+5) Install the roof trim. <Ref. to EI-65, INSTALLATION, Roof Trim.>
+
+C: ADJUSTMENT
+Reset the sunroof motor.
+1) Completely close the sunroof lid.
+2) After completely closing the sunroof lid, press
+and hold the switch to CLOSE side again for one
+second or more.
+
+SR-8
+

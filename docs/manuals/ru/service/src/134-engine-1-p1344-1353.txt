@@ -1,0 +1,832 @@
+12FO_US.book
+
+162 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Idle speed diagnosis
+Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Actual engine speed – Target engine speed
+
+Threshold Value
+< – 125 rpm
+
+Time Needed for Diagnosis: 5000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Actual engine speed – Target engine speed
+
+Threshold Value
+≥ – 125 rpm
+
+Time Needed for Diagnosis: 5000 ms
+• Final ignition timing diagnosis
+Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Final ignition timing – ignition timing during CSERS*
+*: Ignition timing during CSERS (Cold Start Emission
+Reduction Strategy) = Base ignition timing – retard
+amount
+
+Threshold Value
+> Value of Map 5
+
+Map 5
+Engine coolant temperature
+Threshold value
+(AT model)
+Threshold value
+(MT model)
+
+–40 °C
+(–40 °F)
+
+–30 °C
+(–22 °F)
+
+–20 °C
+(–4 °F)
+
+–10 °C
+(14 °F)
+
+0 °C
+(32 °F)
+
+10 °C
+(50 °F)
+
+20 °C
+(68 °F)
+
+30 °C
+(86 °F)
+
+40 °C
+(104 °F)
+
+50 °C
+(122 °F)
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+3.5 °CA
+
+Time Needed for Diagnosis: 5000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Final ignition timing – ignition timing during CSERS*
+*: Ignition timing during CSERS (Cold Start Emission
+Reduction Strategy) = Base ignition timing – retard
+amount
+
+Threshold Value
+≤ Value of Map 5
+
+Time Needed for Diagnosis: 5000 ms
+
+CF:DTC P050B COLD START IGNITION TIMING PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P050A. <Ref. to GD(H4DO)-159, DTC P050A COLD START IDLE
+AIR CONTROL SYSTEM PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-162
+
+12FO_US.book
+
+163 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CG:DTC P0512 STARTER REQUEST CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of starter SW.
+Judge as ON NG when the starter SW signal remains ON.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Engine condition
+Starter OFF signal
+Battery voltage
+
+Threshold Value
+After engine starting
+Not detected
+≥8V
+
+Time Needed for Diagnosis: 30000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Starter OFF signal
+Battery voltage
+
+Threshold Value
+Detected
+≥8V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-163
+
+12FO_US.book
+
+164 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CH:DTC P0513 INCORRECT IMMOBILIZER KEY
+1. OUTLINE OF DIAGNOSIS
+DTC
+
+Item
+
+P0513
+
+Incorrect Immobilizer Key
+
+P1570
+
+Antenna
+
+P1571
+
+Reference Code Incompatibility
+
+P1572
+
+IMM Circuit Failure (Except
+Antenna Circuit)
+
+P1574
+
+Key Communication Failure
+
+P1576
+P1577
+
+EGI Control Module EEPROM
+IMM Control Module EEPROM
+
+P1578
+
+Meter Failure
+
+Outline of Diagnosis
+Incorrect immobilizer key (Use of unregistered key in body integrated unit)
+Faulty antenna
+Reference code incompatibility between body integrated unit and
+ECM
+Communication failure between body integrated unit and ECM
+Failure of body integrated unit to verify key (transponder) ID code
+or transponder failure
+ECM malfunctioning
+Body integrated unit malfunctioning
+Reference code incompatibility between body integrated unit and
+combination meter
+
+2. ENABLE CONDITION
+When starting the engine.
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis only after starting the engine.
+
+4. DIAGNOSTIC METHOD
+Judge as NG when the conditions for the outline of the diagnosis of the top are established.
+
+GD(H4DO)-164
+
+12FO_US.book
+
+165 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CI: DTC P0604 INTERNAL CONTROL MODULE RANDOM ACCESS MEMORY
+(RAM) ERROR
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of microcomputer (RAM).
+When there is a problem in the CPU normal RAM, judge as NG.
+If it is possible to write data to the whole area of RAM in the initial routine, and is possible to read the same
+data, it is judged as OK, and if not, NG.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+Diagnosis with the initial routine.
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis as soon as the ignition switch is turned to ON.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Write the specified value to RAM and
+then read.
+
+Threshold Value
+The written value cannot be read.
+
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Write the specified value to RAM and
+then read.
+
+Threshold Value
+The written value can
+be read.
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-165
+
+12FO_US.book
+
+166 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CJ:DTC P0605 INTERNAL CONTROL MODULE READ ONLY MEMORY (ROM)
+ERROR
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when SUM value of ROM is outside the standard value.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+
+Enable Conditions
+ON
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+Abnormality Judgment
+Judge as NG if the criteria below are met.
+Judgment Value
+Malfunction Criteria
+SUM value of ROM
+
+Threshold Value
+Standard
+
+Time Needed for Diagnosis: Undetermined
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+
+GD(H4DO)-166
+
+12FO_US.book
+
+167 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CK:DTC P0607 THROTTLE CONTROL SYSTEM CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when any one of the followings is established.
+(1) Monitoring IC operates abnormally. (Monitoring IC malfunction)
+(2) Input amplifier circuit of throttle position sensor 1 operates abnormally. (fourfold amplifier malfunction)
+(3) CPU operates abnormally. (Instruction/flow check)
+(4) A/D converter operates abnormally. (ADC malfunction)
+(5) EEPROM operates abnormally. (EEPROM malfunction)
+(6) Output IC operates abnormally. (Output driver malfunction)
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(9)
+
+(8)
+
+(12)
+
+(7)
+
+(10)
+(7)
+
+(2)
+
+(3)
+
+(4)
+
+(7)
+(13)
+
+(5)
+
+(11)
+
+(7)
+
+(6)
+
+EN-08016
+
+(1)
+
+Throttle position sensor
+
+(6)
+
+(2)
+(3)
+(4)
+(5)
+
+Throttle position sensor 1
+Throttle position sensor 2
+Accelerator pedal position sensor
+Accelerator pedal position sensor
+1
+
+(7)
+(8)
+(9)
+
+Accelerator pedal position sensor
+2
+I/F circuit
+Amplifier circuit
+Engine control module (ECM)
+
+GD(H4DO)-167
+
+(10)
+
+CPU
+
+(11)
+(12)
+(13)
+
+Monitoring IC
+EEPROM
+Output IC
+
+12FO_US.book
+
+168 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+(1) Battery voltage
+(2) Ignition switch
+(2) Battery voltage
+(3) Ignition switch
+(3) ETC control
+(4) Ignition switch
+(4) Battery voltage
+(5) Starter switch
+(5) Battery voltage
+(6) Ignition switch
+(6) Battery voltage
+
+Enable Conditions
+≥6V
+ON
+≥6V
+ON
+Permitted
+ON
+≥6V
+OFF
+>6V
+ON
+≥ 10.9 V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+(1) Monitoring IC operation
+(2) | Throttle position sensor 1 opening angle –
+(Throttle position sensor 1 opening angle after
+passing amplifier)/4 |
+(3) Main CPU calculation result
+(4) | Standard voltage – Voltage reading |
+(5) EEPROM writing
+(6) Communication with output IC
+
+Threshold Value
+The result and estimated value match.
+<3°
+
+The result and estimated value match.
+< 0.078125 V
+Writing completed
+Possible to communicate
+
+Time Needed for Diagnosis:
+(1): 200 ms
+(2): 24 ms
+(3): 192 ms
+(4): 200 ms
+(5): 48 ms
+(6): 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+
+GD(H4DO)-168
+
+12FO_US.book
+
+169 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CL:DTC P0638 THROTTLE ACTUATOR CONTROL RANGE/PERFORMANCE
+(BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the target opening angle and actual opening angle is mismatched or the current to motor
+is the specified duty or more for specified time continuously.
+
+2. COMPONENT DESCRIPTION
+
+(3)
+
+(1)
+
+(4)
+
+(2)
+
+EN-01863
+
+(1)
+(2)
+
+Motor
+Throttle position sensor
+
+(3)
+
+Engine control module (ECM)
+
+(4)
+
+Drive circuit
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Normal operation of electronic throttle
+control
+
+Enable Conditions
+ON
+ON
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously when the electronic throttle control is operating.
+
+5. DIAGNOSTIC METHOD
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+Difference between target opening angle
+and actual opening angle
+Output duty to drive circuit
+
+Threshold Value
+Within the OK range of judgment
+value detail
+< 95 %
+
+Time Needed for Diagnosis:
+• Difference between target opening angle and actual opening angle:
+• NG judgment: Refer to the judgment time detail.
+• OK judgment: 2000 ms
+• Output duty to drive circuit: 2000 ms
+
+GD(H4DO)-169
+
+12FO_US.book
+
+170 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Details of Judgment Value
+
+(Y5)
+
+Difference between
+target opening angle
+and
+actual opening angle ( )
+
+(NG area)
+
+(Y4)
+(Y3)
+(Y1)
+(Y2)
+
+(OK area)
+0
+0
+(X1)
+
+(X2)
+
+(X3)
+
+(X4)
+
+(X5)
+
+Target throttle opening angle ( )
+EN-08017
+
+(X1)
+(X4)
+
+6.915 °
+21.285 °
+
+(X2)
+(X5)
+
+11.565 °
+29.965 °
+
+(X3)
+
+15.785 °
+
+(Y1)
+(Y4)
+
+4.65 °
+8.68 °
+
+(Y2)
+(Y5)
+
+4.22 °
+25 °
+
+(Y3)
+
+5.5 °
+
+Judgment time detail
+
+(Y1)
+
+Judgment time
+(milliseconds)
+
+(Y2)
+(Y3)
+(Y4)
+
+0
+0
+
+(X1)
+
+(X2)
+
+(X3)
+
+(X4)
+
+Throttle position sensor 1 opening angle (˚)
+EN-08018
+
+(X1)
+(X4)
+
+8.049999237 °
+23.5 °
+
+(X2)
+
+9.5 °
+
+(X3)
+
+14.5 °
+
+(Y1)
+(Y4)
+
+1000 ms
+248 ms
+
+(Y2)
+
+400 ms
+
+(Y3)
+
+304 ms
+
+NOTE:
+Judgment time is constantly 1000 ms with Actual opening angle ≤ Target opening angle.
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+
+GD(H4DO)-170
+
+12FO_US.book
+
+171 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CM:DTC P0700 TRANSMISSION CONTROL SYSTEM (MIL REQUEST)
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when there is CAN communication with the TCM and there is a MIL lighting request.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+MIL lighting request from TCM
+
+Threshold Value
+≥ 10.9 V
+Yes
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+MIL lighting request from TCM
+
+Threshold Value
+≥ 10.9 V
+None
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-171
+

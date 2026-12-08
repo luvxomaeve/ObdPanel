@@ -1,0 +1,361 @@
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Lateral Link
+REAR SUSPENSION
+
+7. Front Lateral Link
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+• Be sure to use a new self-locking nut.
+• Always tighten the bushing in the state where
+the vehicle is at curb weight and the wheels are
+in full contact with the ground.
+1) Install each part in the reverse order of removal.
+
+1) Lift up the vehicle, and then remove the rear
+wheels.
+2) Remove the rear trailing link. <Ref. to RS-10,
+REMOVAL, Rear Trailing Link.>
+3) Remove the snap pin and nut.
+
+Tightening torque:
+Front lateral link — Sub frame
+100 N·m (10.20 kgf-m, 73.8 ft-lb)
+Front lateral link — Rear axle housing
+60 N·m (6.12 kgf-m, 44.3 ft-lb)
+2) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+
+(1)
+
+(2)
+
+C: INSPECTION
+RS-00189
+
+Visually check the front lateral link for damage and
+deformation.
+
+(1) Snap pin
+(2) Nut
+
+D: DISASSEMBLY
+Using the ST A and ST B, press the bushing out.
+STA 20099AE000 INSTALLER & REMOVER
+STB 20099AE000 INSTALLER & REMOVER
+
+4) Using a puller, remove the ball joint.
+
+ST-A
+
+ST-B
+
+RS-00190
+
+5) Scribe an alignment mark on the front lateral link
+adjusting bolt and rear sub frame.
+6) Remove the adjusting bolt, and remove the front
+lateral link.
+
+E: ASSEMBLY
+
+CAUTION:
+When removing the adjusting bolt, make sure
+to fix the bolt head in place when loosening the
+nut.
+
+CAUTION:
+Make sure to press the bushing straight in.
+STA 20099AE000 INSTALLER & REMOVER
+STB 20099AE000 INSTALLER & REMOVER
+
+RS-00192
+
+Using the ST A and ST B, press-fit the bushing.
+
+RS-00262
+
+RS-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Lateral Link
+REAR SUSPENSION
+
+8. Rear Lateral Link
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Lift up the vehicle, and then remove the rear
+wheels.
+3) Disconnect the connector, and remove the rear
+vehicle height sensor (models with auto headlight
+beam leveler, left side only).
+
+3) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+C: DISASSEMBLY
+Using the ST A and ST B, press the bushing out.
+STA 20099AE010 INSTALLER & REMOVER
+STB 20099AE010 INSTALLER & REMOVER
+
+ST-A
+
+ST-B
+RS-00083
+
+RS-00259
+
+4) Remove the nut and disconnect the stabilizer
+link.
+5) Remove the shock absorber lower bolt.
+6) Remove the bolt, and remove rear lateral link.
+
+D: ASSEMBLY
+Using the ST A and ST B, press-fit the bushing.
+STA 20099AE010 INSTALLER & REMOVER
+STB 20099AE010 INSTALLER & REMOVER
+
+ST-A
+
+ST-B
+RS-00263
+
+RS-00083
+
+B: INSTALLATION
+
+E: INSPECTION
+
+CAUTION:
+• Be sure to use a new self-locking nut.
+• Always tighten the bushing in the state where
+the vehicle is at curb weight and the wheels are
+in full contact with the ground.
+1) Install each part in the reverse order of removal.
+
+Visually check the rear lateral link for damage and
+deformation.
+
+Tightening torque:
+Rear lateral link
+80 N·m (8.16 kgf-m, 59.0 ft-lb)
+Shock absorber
+80 N·m (8.16 kgf-m, 59.0 ft-lb)
+Stabilizer link
+38 N·m (3.87 kgf-m, 28.0 ft-lb)
+Rear vehicle height sensor (models with auto
+headlight beam leveler, left side only)
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+2) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+
+RS-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Sub Frame
+REAR SUSPENSION
+
+9. Rear Sub Frame
+
+10) Disconnect the ABS wheel speed sensor connector.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Lift up the vehicle, and then remove the rear
+wheels.
+3) Disconnect the connector, and then remove the
+rear vehicle height sensor. (model with auto headlight beam leveler, left side only)
+
+RS-00266
+
+11) Remove the shock absorber lower bolt.
+
+RS-00259
+
+4) Separate the front exhaust pipe and rear exhaust pipe.
+5) Remove the rear exhaust pipe and muffler.
+6) Remove the propeller shaft. <Ref. to DS-10, REMOVAL, Propeller Shaft.>
+7) Remove the brake hose bracket.
+
+RS-00267
+
+12) Support the sub frame using a jack.
+13) Remove the support plate.
+
+RS-00264
+
+RS-00268
+
+8) Remove the rear disc brake caliper, and suspend it from the shock absorber.
+
+14) Remove the rear sub frame.
+
+RS-00269
+
+FU-03358
+
+9) Remove the rear parking brake cable from the
+parking brake assembly. <Ref. to PB-6, REMOVAL, Parking Brake Assembly (Rear Disc Brake).>
+
+RS-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Sub Frame
+REAR SUSPENSION
+
+B: INSTALLATION
+CAUTION:
+• Be sure to use a new self-locking nut.
+• Always tighten the bushing in the state where
+the vehicle is at curb weight and the wheels are
+in full contact with the ground.
+1) Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description” for the tightening torque. <Ref. to RS-3,
+COMPONENT, General Description.>
+2) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+3) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+C: INSPECTION
+Check the removed parts for wear, damage and
+crack, and repair or replace them if faulty.
+
+RS-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+REAR SUSPENSION
+
+10.General Diagnostic Table
+A: INSPECTION
+1. IMPROPER VEHICLE POSTURE OR IMPROPER WHEEL ARCH HEIGHT
+Possible cause
+(1) Permanent distortion or damaged coil spring
+(2) Rough operation of strut or shock absorber
+(3) Improper installation of strut or shock absorber
+(4) Installation of the wrong coil spring
+
+Corrective action
+Replace.
+Replace.
+Replace with proper parts.
+Replace with proper parts.
+
+2. POOR RIDE COMFORT
+1) Large rebound shock
+2) Rocking of the vehicle continues too long after running over bump and hump.
+3) Excessive shock in bumping
+Possible cause
+
+Corrective action
+
+(1) Damaged coil spring
+(2) Overinflation of tires
+(3) Improper wheel arch height
+(4) Fault in operation of strut or shock absorber
+(5) Damage or deformation of strut mount or shock absorber mount
+(6) Unsuitable length (maximum or minimum) of strut or shock absorber
+(7) Deformation or loss of bushing
+(8) Deformation or damage of helper in strut assembly or shock absorber
+(9) Oil leakage from the strut or shock absorber
+
+Replace.
+Adjust.
+Replace the coil springs with new parts.
+Replace.
+Replace.
+Replace with appropriate parts.
+Replace.
+Replace.
+Replace.
+
+3. NOISE
+Possible cause
+(1) Wear or damage of strut or shock absorber component parts
+(2) Loosening of the suspension link installing bolt
+
+Replace.
+Tighten to the specified torque.
+
+(3) Deformation or loss of bushing
+(4) Unsuitable length (maximum or minimum) of strut or shock absorber
+(5) Damaged coil spring
+(6) Wear or damage of the ball joint
+(7) Deformation of the stabilizer clamp
+
+Replace.
+Replace with appropriate parts.
+Replace.
+Replace.
+Replace.
+
+RS-19
+
+Corrective action
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+REAR SUSPENSION
+
+RS-20
+

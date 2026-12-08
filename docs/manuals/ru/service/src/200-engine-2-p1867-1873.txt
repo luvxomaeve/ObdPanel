@@ -1,0 +1,819 @@
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+20.Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+A: DTC P0011 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR
+SYSTEM PERFORMANCE (BANK 1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-10, DTC P0011 INTAKE CAMSHAFT POSITION TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value of «VVT Adv. Ang. Go to step 2.
+1) Start the engine and let it idle.
+Amount R» approx. 0 deg?
+2) Read the value of «VVT Adv. Ang. Amount
+R» using the Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+
+No
+Check the following item and repair
+or replace if necessary.
+• Oil pipe (clog)
+• Oil flow control
+solenoid valve
+(clog or dirt of oil
+routing, setting of
+spring)
+• Intake camshaft
+(dirt, damage of
+camshaft)
+CHECK CURRENT DATA.
+When the value of «OCV Duty Check the follow- Perform the follow1) Drive with acceleration and deceleration at R» increases more than 10%, ing item and repair ing procedures,
+80 km/h (50 MPH) or less.
+is the value of «VVT Adv. Ang. or replace if neces- and clean the oil
+Amount R» approx. 0 deg?
+sary.
+routing.
+NOTE:
+• Oil pipe (clog)
+Replace the
+Drive to an extent that the duty output of oil flow
+• Oil flow control engine oil and idle
+control solenoid valve increases.
+solenoid valve
+the engine for 5
+2) Read the values of «OCV Duty R» and
+(clog or dirt of oil
+minutes, and then
+«VVT Adv. Ang. Amount R» using the Subaru
+routing, setting of replace the oil filter
+Select Monitor.
+spring)
+and engine oil.
+NOTE:
+• Intake camshaft <Ref. to
+For detailed operation procedures, refer to
+(dirt, damage of
+LU(H4DOTC)-10,
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+camshaft)
+REPLACEMENT,
+to EN(H4DOTC)(diag)-35, Subaru Select MoniEngine Oil.> <Ref.
+tor.>
+to LU(H4DOTC)28, Engine Oil Filter.>
+
+EN(H4DOTC)(diag)-89
+
+12FO_US.book
+
+90 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+B: DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-12, DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+Step
+Check
+CHECK CURRENT DATA.
+Is the value of «VVT Adv. Ang.
+1) Start the engine and let it idle.
+Amount R» approx. 0 deg, and
+2) Read the values of «VVT Adv. Ang. Amount the value of «OCV Duty R»
+R» and «OCV Duty R» using the Subaru Select approx. 10%?
+Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+
+EN(H4DOTC)(diag)-90
+
+Yes
+No
+Perform the follow- Check the following procedures,
+ing item and repair
+and clean the oil
+or replace if necesrouting.
+sary.
+Replace the
+• Oil pipe (clog)
+engine oil and idle • Oil flow control
+the engine for 5
+solenoid valve
+minutes, and then (clog or dirt of oil
+replace the oil filter routing, setting of
+and engine oil.
+spring)
+<Ref. to
+• Intake camshaft
+LU(H4DOTC)-10, (dirt, damage of
+REPLACEMENT, camshaft)
+Engine Oil.> <Ref. • Timing belt
+to LU(H4DOTC)- (matching of timing
+28, Engine Oil Fil- mark)
+ter.>
+
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+C: DTC P0018 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK2)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-13, DTC P0018 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+Step
+Check
+CHECK CURRENT DATA.
+Is the value of «VVT Adv. Ang.
+1) Start the engine and let it idle.
+Amount L» approx. 0 deg, and
+2) Read the values of «VVT Adv. Ang. Amount the value of «OCV Duty L»
+L» and «OCV Duty L» using the Subaru Select approx. 10%?
+Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+
+EN(H4DOTC)(diag)-91
+
+Yes
+No
+Perform the follow- Check the following procedures,
+ing item and repair
+and clean the oil
+or replace if necesrouting.
+sary.
+Replace the
+• Oil pipe (clog)
+engine oil and idle • Oil flow control
+the engine for 5
+solenoid valve
+minutes, and then (clog or dirt of oil
+replace the oil filter routing, setting of
+and engine oil.
+spring)
+<Ref. to
+• Intake camshaft
+LU(H4DOTC)-10, (dirt, damage of
+REPLACEMENT, camshaft)
+Engine Oil.> <Ref. • Timing belt
+to LU(H4DOTC)- (matching of timing
+28, Engine Oil Fil- mark)
+ter.>
+
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+D: DTC P0021 INTAKE CAMSHAFT POSITION - TIMING OVER-ADVANCED OR
+SYSTEM PERFORMANCE (BANK 2)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-13, DTC P0021 INTAKE CAMSHAFT POSITION TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value of «VVT Adv. Ang. Go to step 2.
+1) Start the engine and let it idle.
+Amount L» approx. 0 deg?
+2) Read the value of «VVT Adv. Ang. Amount
+L» using the Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+
+No
+Check the following item and repair
+or replace if necessary.
+• Oil pipe (clog)
+• Oil flow control
+solenoid valve
+(clog or dirt of oil
+routing, setting of
+spring)
+• Intake camshaft
+(dirt, damage of
+camshaft)
+CHECK CURRENT DATA.
+When the value of «OCV Duty Check the follow- Perform the follow1) Drive with acceleration and deceleration at L» increases more than 10%, is ing item and repair ing procedures,
+80 km/h (50 MPH) or less.
+the value of «VVT Adv. Ang.
+or replace if neces- and clean the oil
+sary.
+Amount
+L»
+approx.
+0
+deg?
+routing.
+NOTE:
+• Oil pipe (clog)
+Replace the
+Drive to an extent that the duty output of oil flow
+• Oil flow control engine oil and idle
+control solenoid valve increases.
+solenoid valve
+the engine for 5
+2) Read the values of «OCV Duty L» and «VVT
+(clog or dirt of oil
+minutes, and then
+Adv. Ang. Amount L» using the Subaru Select
+routing, setting of replace the oil filter
+Monitor.
+spring)
+and engine oil.
+NOTE:
+• Intake camshaft <Ref. to
+For detailed operation procedures, refer to
+(dirt, damage of
+LU(H4DOTC)-10,
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+camshaft)
+REPLACEMENT,
+to EN(H4DOTC)(diag)-35, Subaru Select MoniEngine Oil.> <Ref.
+tor.>
+to LU(H4DOTC)28, Engine Oil Filter.>
+
+EN(H4DOTC)(diag)-92
+
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+E: DTC P0030 HO2S HEATER CONTROL CIRCUIT (BANK 1 SENSOR 1)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-14, DTC P0030 HO2S HEATER CONTROL CIRCUIT
+(BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+2
+
+42
+
+11
+12
+
+SBF-5
+1
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+B220
+
+4
+
+E
+FRONT OXYGEN
+(A/F) SENSOR
+E23
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+
+3
+1
+
+2
+
+B138
+
+B21
+E2
+
+B220
+
+E23
+BATTERY
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+26
+15
+
+43
+
+E2
+B21
+
+*
+*
+
+E
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+C18
+C19
+
+C5
+C6
+
+B138
+
+A: B134
+C: B136
+
+C:
+
+B136
+
+ECM
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D1
+A3
+A6
+D3
+A4
+
+D: B137
+
+D:
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+40
+
+B21
+34
+35
+36
+
+B137
+
+E2
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+EN-08891
+
+EN(H4DOTC)(diag)-93
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 2.
+FRONT OXYGEN (A/F) SENSOR CONNECTOR.
+1) Start and warm up the engine.
+2) Turn the ignition switch to OFF.
+3) Disconnect the connectors from ECM and
+front oxygen (A/F) sensor.
+4) Measure the resistance of harness between
+ECM and front oxygen (A/F) sensor connector.
+Connector & terminal
+(B136) No. 5 — (E23) No. 2:
+(B136) No. 6 — (E23) No. 2:
+(B136) No. 19 — (E23) No. 1:
+(B136) No. 18 — (E23) No. 3:
+CHECK FRONT OXYGEN (A/F) SENSOR.
+Is the resistance less than 2 — Go to step 3.
+Measure the resistance between front oxygen 3 Ω?
+(A/F) sensor terminals.
+Terminals
+No. 2 — No. 4:
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and front oxygen (A/F) sensor
+connector
+• Poor contact of
+coupling connector
+
+Replace the front
+oxygen (A/F) sensor. <Ref. to
+FU(H4DOTC)-53,
+Front Oxygen (A/F)
+Sensor.>
+Replace the front
+CHECK FOR POOR CONTACT.
+Is there poor contact of ECM or Repair the poor
+Check for poor contact of ECM and front oxygen front oxygen (A/F) sensor con- contact of ECM or oxygen (A/F) sen(A/F) sensor connector.
+nector?
+front oxygen (A/F) sor. <Ref. to
+sensor connector. FU(H4DOTC)-53,
+Front Oxygen (A/F)
+Sensor.>
+
+EN(H4DOTC)(diag)-94
+
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+F: DTC P0031 HO2S HEATER CONTROL CIRCUIT LOW (BANK 1 SENSOR 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-16, DTC P0031 HO2S HEATER CONTROL CIRCUIT
+LOW (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+2
+
+42
+
+11
+12
+
+SBF-5
+1
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+B220
+
+4
+
+E
+FRONT OXYGEN
+(A/F) SENSOR
+E23
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+
+3
+1
+
+2
+
+B138
+
+B21
+E2
+
+B220
+
+E23
+BATTERY
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+26
+15
+
+43
+
+E2
+B21
+
+*
+*
+
+E
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+C18
+C19
+
+C5
+C6
+
+B138
+
+A: B134
+C: B136
+
+C:
+
+B136
+
+ECM
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D1
+A3
+A6
+D3
+A4
+
+D: B137
+
+D:
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+40
+
+B21
+34
+35
+36
+
+B137
+
+E2
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+EN-08891
+
+EN(H4DOTC)(diag)-95
+

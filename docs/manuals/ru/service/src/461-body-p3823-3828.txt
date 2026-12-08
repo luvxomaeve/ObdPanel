@@ -1,0 +1,445 @@
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Seat System
+SEATS
+
+• Malfunction of lumbar operation
+1
+
+2
+
+3
+
+Step
+Check
+CHECK SWITCH.
+Is there any problem on the
+1) Disconnect the connector of lumbar switch inspection result?
+assembly.
+2) Measure the resistance between connector
+terminals when moving the switch to lumbar forward and lumbar backward. <Ref. to SE-21,
+CHECK SWITCH, INSPECTION, Power Seat
+System.>
+CHECK HARNESS.
+Is the resistance less than 10
+1) Disconnect the lumbar switch connector
+Ω?
+and lumbar motor connector.
+2) Measure the resistance between lumbar
+switch connector and lumbar motor connector.
+Connector & terminal
+(R198) No. 1 — (R195) No. 3:
+(R198) No. 2 — (R195) No. 4:
+CHECK LUMBAR MOTOR.
+Does the motor rotate nor1) Connect the lumbar switch connector and mally?
+lumbar motor connector.
+2) Apply 12 V to the lumbar motor and check
+the motor rotation.
+Connector & terminal
+(R195) No. 3 (+) — (R195) No. 4 (–):
+(R195) No. 4 (+) — (R195) No. 3 (–):
+
+SE-25
+
+Yes
+Go to step 2.
+
+No
+Replace the lumbar switch assembly.
+
+Go to step 3.
+
+Check power seat
+harness.
+
+Check for temporary poor contact
+or mechanical
+trouble in lumbar
+mechanism.
+
+Lumbar motor
+problem. Replace
+the lumbar motor
+assembly.
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Seat Heater System
+SEATS
+
+5. Seat Heater System
+
+2. DIAGNOSIS CHART
+
+A: REMOVAL
+
+Symptoms
+
+1. SEAT HEATER UNIT
+1) Remove the front seats. <Ref. to SE-7, REMOVAL, Front Seat.>
+2) Remove the backrest cover of front seat and
+seat cushion cover. <Ref. to SE-7, DISASSEMBLY, Front Seat.>
+3) Remove the seat heater unit.
+
+SE-00082
+
+Seat heater does not
+operate.
+
+Repair order
+1. Check the fuse. <Ref. to SE26, CHECK SEAT HEATER
+FUSE, INSPECTION, Seat
+Heater System.>
+2. Check the seat heater system power supply and ground
+circuit. <Ref. to SE-26, CHECK
+POWER SUPPLY AND
+GROUND CIRCUIT, INSPECTION, Seat Heater System.>
+3. Check the seat heater module. <Ref. to SE-27, SEAT
+HEATER UNIT, INSPECTION,
+Seat Heater System.>
+4. Check the seat heater switch
+circuit. <Ref. to SE-27, SEAT
+HEATER SWITCH, INSPECTION, Seat Heater System.>
+
+3. CHECK SEAT HEATER FUSE
+
+2. SEAT HEATER SWITCH
+1) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+2) Remove the seat heater switch from the console
+box.
+
+B: INSTALLATION
+
+Remove the seat heater fuse, and then visually
+check.
+Is the fuse blown out?
+• Yes → Replace the fuse.
+• No → Check the power supply and ground circuits.
+
+4. CHECK POWER SUPPLY AND GROUND
+CIRCUIT
+
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1. WIRING DIAGRAM
+Refer to “Seat Heater System” in the wiring diagram. <Ref. to WI-102, WIRING DIAGRAM, Seat
+Heater System.>
+
+1) Check power supply circuit.
+(1) Disconnect the seat heater switch.
+(2) Turn the ignition switch to ON.
+(3) Measure the voltage between harness connector terminal and chassis ground.
+Connector & terminal
+(R43) No. 7 (+) — Chassis ground (–):
+Is the voltage 12 V or more?
+• Yes → Go to step 2.
+• No → Check the harness between the seat
+heater switch and fuse.
+2) Check ground circuit.
+Measure the resistance between harness connector terminal and chassis ground.
+Connector & terminal
+(R43) No. 2 — Chassis ground:
+Is the resistance less than 10 Ω?
+• Yes → Go to step 3.
+• No → Repair the harness.
+
+SE-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Seat Heater System
+SEATS
+
+3) Check ground circuit.
+Measure the resistance between seat heater
+switch terminals.
+
+6. SEAT HEATER SWITCH
+1) Inspect the continuity between the seat heater
+switch terminals.
+
+Connector & terminal
+(R43) No. 7 — (R43) No. 2:
+Is the resistance less than 10 Ω?
+• Yes → The power supply and ground circuits are
+normal.
+• No → Replace the seat heater switch.
+
+3
+8
+
+7
+
+6
+
+2
+
+1
+
+5
+
+4
+
+5. SEAT HEATER UNIT
+1) Disconnect the seat heater unit connector, and
+check the continuity between terminals of connector.
+
+SE-01251
+
+Connector & terminal
+HI
+No. 7 — No. 2:
+No. 7 — No. 4:
+No. 7 — No. 8:
+LOW
+No. 7 — No. 1:
+No. 7 — No. 2:
+No. 7 — No. 3:
+2) If no continuity exists, replace the seat heater
+switch with a new part.
+
+Connector & terminal
+No. 1 — No. 3:
+No. 1 — No. 4:
+No. 3 — No. 4:
+
+2 1
+4 3
+
+SE-00765
+
+2) If no continuity exists, replace the seat heater
+module with a new part.
+
+SE-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Seat Reclining System
+SEATS
+
+6. Rear Seat Reclining System
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Remove the backrest shoulder. <Ref. to SE-16,
+REMOVAL, Rear Seat.>
+3) Remove the rear quarter lower trim. <Ref. to EI60, REMOVAL, Rear Quarter Trim.>
+4) Remove the bolts and the wire, and remove the
+rear seat backrest striker assembly.
+
+SE-00893
+
+5) Remove the nuts and remove the reclining button bracket.
+
+SE-00892
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+SE-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Remote Control Back Rest System
+SEATS
+
+7. Remote Control Back Rest
+System
+
+3. CHECK REMOTE CONTROL BACK
+REST SYSTEM FUSE
+
+A: REMOVAL
+1. REMOTE CONTROL BACK REST
+SWITCH
+1) Disconnect the ground cable from battery.
+2) Remove the rear quarter lower trim. <Ref. to EI60, REMOVAL, Rear Quarter Trim.>
+3) Remove the remote control back rest switch
+from the rear quarter lower trim.
+
+2. REMOTE CONTROL BACK REST ACTUATOR
+1) Remove the rear seat backrest. <Ref. to SE-16,
+REMOVAL, Rear Seat.>
+2) Remove the remote control back rest actuator
+from the rear seat backrest. <Ref. to SE-18, DISASSEMBLY, Rear Seat.>
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+1. WIRING DIAGRAM
+Refer to “Remote Control Back Rest System” in the
+wiring diagram. <Ref. to WI-103, WIRING DIAGRAM, Remote Control Back Rest System.>
+
+2. DIAGNOSTIC CHART
+Symptoms
+
+Remote control back rest
+system does not operate.
+
+Repair order
+1. Check the fuse. <Ref. to SE29, CHECK REMOTE CONTROL BACK REST SYSTEM
+FUSE, INSPECTION, Remote
+Control Back Rest System.>
+2. Check the power supply and
+ground circuit for the remote
+control back rest system. <Ref.
+to SE-29, CHECK POWER
+SUPPLY AND GROUND CIRCUIT, INSPECTION, Remote
+Control Back Rest System.>
+3. Perform the inspection of
+switch unit. <Ref. to SE-30,
+INSPECTION OF SWITCH
+UNIT, INSPECTION, Remote
+Control Back Rest System.>
+4. Perform the inspection of
+actuator unit. <Ref. to SE-30,
+INSPECTION OF ACTUATOR
+UNIT, INSPECTION, Remote
+Control Back Rest System.>
+
+Remove the fuse (FB-6) of remote control back rest
+system, and visually check.
+Is the fuse blown out?
+• Yes → Replace the fuse.
+• No → Check the power supply and ground circuits.
+
+4. CHECK POWER SUPPLY AND GROUND
+CIRCUIT
+1) Check power supply circuit.
+(1) Disconnect the remote control back rest
+switch.
+(2) Turn the ignition switch to ON.
+(3) Measure the voltage between harness connector terminal and chassis ground.
+Connector & terminal
+RH side:
+(R172) No. 5 (+) — Chassis ground (–):
+LH side:
+(R173) No. 5 (+) — Chassis ground (–):
+Is the voltage 12 V or more?
+• Yes → Go to step 2.
+• No → Check the harness between the remote control back rest switch and fuse.
+2) Check ground circuit.
+Measure the resistance between harness connector terminal and chassis ground.
+Connector & terminal
+RH side:
+(R172) No. 1 — Chassis ground:
+LH side:
+(R173) No. 1 — Chassis ground:
+Is the resistance less than 10 Ω when the switch is
+ON?
+• Yes → Go to step 3.
+• No → Check the switch.
+
+SE-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Remote Control Back Rest System
+SEATS
+
+3) Check power supply circuit.
+(1) Connect the remote control back rest
+switch.
+(2) Disconnect the remote control back rest actuator.
+(3) Turn the ignition switch to ON.
+(4) Measure the voltage between harness connector terminal and chassis ground.
+Connector & terminal
+RH side:
+(R170) No. 1 (+) — Chassis ground (–):
+LH side:
+(R171) No. 1 (+) — Chassis ground (–):
+Is the voltage 12 V or more when the switch is
+ON?
+• Yes → Go to step 4.
+• No → Check the harness between the remote control back rest switch and actuator.
+4) Check ground circuit.
+Measure the resistance between harness connector terminal and chassis ground.
+
+6. INSPECTION OF ACTUATOR UNIT
+1) Disconnect the connector of actuator.
+2) Connect the battery to the actuator connector.
+Connector & terminal
+RH side:
+(R170) No. 1 (+) — (R170) No. 2 (–):
+LH side:
+(R171) No. 1 (+) — (R171) No. 2 (–):
+Does the actuator operate?
+• Yes → Normal operation.
+• No → Replace the actuator.
+
+Connector & terminal
+RH side:
+(R170) No. 2 — Chassis ground:
+LH side:
+(R171) No. 2 — Chassis ground:
+Is the resistance 1 MΩ or more when the switch is
+ON?
+• Yes → Perform the inspection of actuator unit.
+• No → Repair the harness of ground circuit.
+
+5. INSPECTION OF SWITCH UNIT
+1) Disconnect the remote control back rest switch
+connector.
+2) Measure the resistance between terminals of remote control back rest switch connector.
+Connector & terminal
+RH side:
+(R172) No. 5 — (R172) No. 1:
+LH side:
+(R173) No. 5 — (R173) No. 1:
+Is the resistance less than 10 Ω when the switch is
+ON?
+• Yes → Normal operation.
+• No → Replace the switch.
+
+SE-30
+

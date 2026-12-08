@@ -1,0 +1,516 @@
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+19) Install the bolts which secure the air bypass
+pipe to the intake manifold, and install the brake
+booster vacuum hose to the clip (A).
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+(A)
+
+28) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+29) Lower the vehicle.
+30) Fill engine coolant. <Ref. to CO(H4DOTC)-14,
+FILLING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+31) Charge the A/C system with refrigerant. <Ref.
+to AC-24, PROCEDURE, Refrigerant Charging
+Procedure.>
+32) Install the collector cover.
+
+C: DISASSEMBLY
+1) Remove the fuel pipe protector RH from the intake manifold.
+FU-06600
+
+20) Connect the brake booster vacuum hose.
+
+FU-06561
+
+FU-06599
+
+21) Install the A/C pressure hoses to A/C compressor. <Ref. to AC-47, INSTALLATION, Hose and
+Pipe.>
+22) Install the coolant filler tank. <Ref. to
+CO(H4DOTC)-30, INSTALLATION, Coolant Filler
+Tank.>
+23) Install the generator. <Ref. to SC(H4DO)-40,
+INSTALLATION, Generator.>
+24) Install the intercooler. <Ref. to IN(H4DOTC)14, INSTALLATION, Intercooler.>
+25) Install the air intake duct (rear) and air cleaner
+case. <Ref. to IN(H4DOTC)-8, INSTALLATION, Air
+Cleaner Case.> <Ref. to IN(H4DOTC)-10, INSTALLATION, Air Intake Duct.>
+26) Connect the battery ground terminal.
+
+2) Remove the engine ground terminal from the
+fuel pipe protector LH and remove the fuel pipe protector LH from the intake manifold.
+
+FU-06540
+
+3) Disconnect the vacuum hose (A) from intake
+manifold.
+4) Disconnect the vacuum hose (B) and the connector (C) from the fuel pipe, and remove the purge
+control solenoid valve 1 from the intake manifold.
+
+(A)
+(B)
+(C)
+
+IN-00203
+
+27) Lift up the vehicle.
+
+FU(H4DOTC)-26
+
+FU-05440
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Disconnect the filter assembly.
+
+10) Disconnect the connector from the fuel injector
+and tumble generator valve assembly.
+• RH side
+
+FU-05342
+
+6) Disconnect the connector from the wastegate
+control solenoid valve and the manifold absolute
+pressure sensor, and remove the solenoid valve
+bracket assembly from the intake manifold.
+
+FU-06541
+
+• LH side
+
+FU-06542
+FU-05365
+
+7) Disconnect the connector from the purge control
+solenoid valve 2, and disconnect the vacuum hose
+from the intake duct and the fuel pipe.
+8) Disconnect the connectors from the throttle position sensor.
+
+11) Remove the PCV pipe (A), harness assembly
+(B), intake duct (C), brake booster vacuum hose
+(D) and vacuum hose (E) from the intake manifold.
+(B)
+
+(D)
+
+(E)
+(A)
+
+(C)
+FU-06543
+
+FU-05673
+
+9) Remove the throttle body from the intake manifold.
+
+12) Remove the bolt which secures the fuel injector
+pipe LH onto the intake manifold, and disconnect
+the pressure regulator vacuum hose from the intake manifold.
+
+FU-06544
+FU-05674
+
+FU(H4DOTC)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+13) Remove the bolts which hold fuel injector pipe
+onto intake manifold.
+• RH side
+
+15) Remove the bolts which hold fuel pipe onto intake manifold.
+
+FU-05236
+FU-06545
+
+• LH side
+
+16) Remove the bolt which holds fuel injector pipe
+RH onto intake manifold.
+
+FU-06560
+
+14) Remove the fuel injector.
+• RH side
+
+FU-05715
+
+17) Loosen the clamp which holds the fuel hose to
+the fuel injector pipe RH and the fuel pipe, and then
+disconnect the pipe from the fuel hose.
+
+FU-06546
+FU-05237
+
+• LH side
+
+18) Remove the fuel injector pipe and the fuel pipe.
+
+FU-06547
+
+FU(H4DOTC)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+19) Remove the tumble generator valve assembly
+from the intake manifold.
+
+2) Install the tumble generator valve assembly onto
+intake manifold.
+NOTE:
+Use new O-rings.
+Tightening torque:
+8.3 N·m (0.8 kgf-m, 6.1 ft-lb)
+
+FU-04751
+
+20) Remove the nipple from the intake manifold.
+
+FU-04751
+
+FU-05688
+
+3) Install the fuel injector pipe.
+4) Connect fuel hoses to the fuel injector pipe and
+the fuel pipe. <Ref. to FU(H4DOTC)-93, CONNECTING THE FUEL DELIVERY HOSE, FUEL
+RETURN HOSE AND FUEL HOSE, INSTALLATION, Fuel Delivery, Return and Evaporation
+Lines.>
+
+D: ASSEMBLY
+1) Apply liquid gasket to the nipple threads, and install the nipple to the intake manifold.
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or
+equivalent
+Tightening torque:
+23 N·m (2.3 kgf-m, 17.0 ft-lb)
+FU-05237
+
+FU-05689
+
+FU(H4DOTC)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Secure the fuel injector pipe RH to intake manifold with bolt.
+
+• LH side
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-06547
+
+8) Secure the fuel injector pipe to intake manifold
+with bolts.
+FU-05715
+
+6) Secure the fuel pipe to intake manifold with
+bolts.
+
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+• RH side
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-06545
+
+• LH side
+FU-05236
+
+7) Install the fuel injector.
+NOTE:
+Use new O-rings, rubbers and seal rings.
+• RH side
+
+FU-06560
+
+9) Secure the fuel injector pipe LH to intake manifold with bolt, and connect the pressure regulator
+vacuum hose to the intake manifold.
+FU-06546
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-06544
+
+FU(H4DOTC)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+10) Install the PCV pipe (A), harness assembly (B),
+intake duct (C), brake booster vacuum hose (D)
+and vacuum hose (E) to the intake manifold.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+12) Install the throttle body to the intake manifold.
+NOTE:
+Use new O-rings.
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+(B)
+
+(D)
+
+(E)
+(A)
+
+(C)
+FU-06543
+
+11) Connect the connector to the fuel injector and
+the tumble generator valve assembly.
+• RH side
+
+FU-05674
+
+13) Connect the connector to the throttle position
+sensor.
+
+FU-05673
+FU-06541
+
+• LH side
+
+FU-06542
+
+FU(H4DOTC)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+14) Connect the vacuum hose to the intake duct
+and the fuel pipe, then connect the connector to the
+purge control solenoid valve 2.
+
+16) Connect the filter assembly.
+
+NOTE:
+Connect the vacuum hose as shown in the figure.
+(A)
+
+FU-05342
+
+17) Connect the vacuum hose and the connector
+the fuel pipe, and install the purge control solenoid
+valve 1 to the intake manifold.
+NOTE:
+Connect the vacuum hose as shown in the figure.
+(A)
+(c)
+
+(a)
+
+(B)
+
+(b)
+
+(c)
+
+(A)
+(B)
+(a)
+(b)
+(c)
+
+EC-02517
+
+Purge control solenoid valve 1
+Purge control solenoid valve 2
+To intake manifold
+To intake duct
+To fuel pipe
+
+(c)
+
+(b)
+
+15) Install the solenoid valve bracket assembly to
+the intake manifold, and connect the connector to
+the wastegate control solenoid valve and the manifold absolute pressure sensor.
+
+(c)
+
+Tightening torque:
+T1: 17 N·m (1.7 kgf-m, 12.5 ft-lb)
+T2: 19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+T1
+
+(a)
+
+(B)
+
+(A)
+(B)
+(a)
+(b)
+(c)
+
+T2
+
+FU-05439
+
+FU(H4DOTC)-32
+
+Purge control solenoid valve 1
+Purge control solenoid valve 2
+To intake manifold
+To intake duct
+To fuel pipe
+
+EC-02517
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-05367
+FU-05441
+
+18) Connect the vacuum hose to the intake manifold.
+NOTE:
+Connect the vacuum hose as shown in the figure.
+
+19) Install the fuel pipe protector LH to the intake
+manifold, and install the engine ground terminal to
+the fuel pipe protector LH.
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+(A)
+
+FU-06540
+
+20) Install the fuel pipe protector RH to the intake
+manifold.
+(c)
+
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+(a)
+
+(B)
+
+(b)
+
+(c)
+
+(A)
+(B)
+(a)
+(b)
+(c)
+
+Purge control solenoid valve 1
+Purge control solenoid valve 2
+To intake manifold
+To intake duct
+To fuel pipe
+
+EC-02517
+
+FU-06561
+
+E: INSPECTION
+1) Check that the intake manifold and fuel pipe
+have no deformation, cracks and other damages.
+2) Check that the hose has no cracks, damage or
+loose part.
+
+FU(H4DOTC)-33
+

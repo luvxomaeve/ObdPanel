@@ -1,0 +1,1127 @@
+12FO_US.book
+
+181 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BJ:DTC P0345 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-119, DTC P0345 CAMSHAFT POSITION SENSOR
+“A” CIRCUIT (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Failure of engine to start
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+FUSE
+B220 (RELAY BLOCK)
+
+MAIN RELAY
+
+BATTERY
+
+15A
+21
+22
+
+4
+
+SBF-7
+3
+
+23
+24
+
+INTAKE
+CAMSHAFT
+POSITION
+SENSOR LH
+
+B220
+
+INTAKE
+CAMSHAFT
+POSITION
+SENSOR RH
+
+2
+3
+
+1
+
+2
+3
+
+1
+
+E
+E35
+
+E36
+
+13
+2
+
+5
+
+48
+
+E2
+
+30
+
+16
+24
+
+B21
+
+B137
+
+B220
+
+B137
+
+B21
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+E35
+E36
+
+1 2 3
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+ECM
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+EN-08732
+
+EN(H4DOTC)(diag)-181
+
+12FO_US.book
+
+182 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+CHECK POWER SUPPLY OF CAMSHAFT
+Is the voltage 10 V or more?
+POSITION SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from camshaft
+position sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between camshaft
+position sensor connector and engine ground.
+Connector & terminal
+(E35) No. 1 (+) — Engine ground (–):
+
+Yes
+Go to step 2.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit or
+short circuit to
+ground in harness
+between main relay connector and
+camshaft position
+sensor connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM
+connector
+and camshaft position sensor connector
+• Poor contact of
+coupling connector
+Repair short circuit to ground in
+harness between
+ECM and camshaft
+position sensor
+connector.
+
+2
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 3.
+CAMSHAFT POSITION SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM and
+camshaft position sensor connector.
+Connector & terminal
+(B137) No. 16 — (E35) No. 2:
+(B137) No. 30 — (E35) No. 3:
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+CAMSHAFT POSITION SENSOR CONNECTOR.
+Measure the resistance between camshaft
+position sensor connector and engine ground.
+Connector & terminal
+(E35) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+CAMSHAFT POSITION SENSOR CONNECTOR.
+Measure the voltage between camshaft position sensor connector and engine ground.
+Connector & terminal
+(E35) No. 2 (+) — Engine ground (–):
+CHECK CONDITION OF CAMSHAFT POSITION SENSOR.
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 4.
+
+Is the voltage 5 V or more?
+
+Repair the short
+Go to step 5.
+circuit to power in
+the harness
+between ECM and
+camshaft position
+sensor connector.
+
+CHECK CAMSHAFT POSITION SENSOR.
+Check the waveform of the camshaft position
+sensor. <Ref. to EN(H4DOTC)(diag)-19,
+Engine Control Module (ECM) I/O Signal.>
+
+Is there any abnormality in
+waveform?
+
+4
+
+5
+
+6
+
+Is the camshaft position sensor Go to step 6.
+installation bolt tightened
+securely?
+
+EN(H4DOTC)(diag)-182
+
+Tighten the camshaft position sensor installation bolt
+securely. <Ref. to
+FU(H4DOTC)-37,
+Camshaft Position
+Sensor.>
+Replace the cam- Repair the followshaft position sen- ing item.
+sor. <Ref. to
+• Poor contact of
+FU(H4DOTC)-37, ECM connector
+Camshaft Position • Poor contact of
+Sensor.>
+camshaft position
+sensor connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+183 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BK:DTC P0351 IGNITION COIL A PRIMARY/SECONDARY CIRCUIT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-120, DTC P0351 IGNITION COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+BATTERY
+
+MAIN
+SBF
+
+ECM
+
+32
+
+31
+
+22
+
+21
+
+B134
+
+IGNITION
+SWITCH
+No. 12
+
+SBF-6
+3
+
+1
+B72
+
+E
+
+10
+
+31
+
+9
+1
+
+20
+
+49
+3
+
+B21
+
+2
+
+1
+
+3
+
+2
+
+1
+
+3
+
+2
+
+1
+
+3
+
+2
+
+E2
+
+E
+
+E31
+
+B21
+
+E32
+E33
+E34
+1
+2
+3
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+IGNITION COIL
+No. 1
+
+IGNITION COIL
+No. 2
+
+IGNITION COIL
+No. 3
+
+IGNITION COIL
+No. 4
+
+E31
+
+E32
+
+E33
+
+E34
+
+B72
+
+B134
+
+1 2 3
+4 5 6
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+EN-08716
+
+EN(H4DOTC)(diag)-183
+
+12FO_US.book
+
+184 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK IGNITION COIL POWER SUPPLY
+Is the voltage 10 V or more?
+Go to step 2.
+CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ignition coil.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ignition coil
+connector and engine ground.
+Connector & terminal
+DTC P0351; (E31) No. 3 (+) — engine
+ground (–):
+DTC P0352; (E32) No. 3 (+) — engine
+ground (–):
+DTC P0353; (E33) No. 3 (+) — engine
+ground (–):
+DTC P0354; (E34) No. 3 (+) — engine
+ground (–):
+CHECK HARNESS OF IGNITION COIL
+Is the resistance less than 5 Ω? Go to step 3.
+GROUND CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Measure the resistance of harness between
+ignition coil connector and engine ground.
+Connector & terminal
+DTC P0351; (E31) No. 2 — Engine ground:
+DTC P0352; (E32) No. 2 — Engine ground:
+DTC P0353; (E33) No. 2 — Engine ground:
+DTC P0354; (E34) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND IG- Is the resistance 1 MΩ or
+Go to step 4.
+NITION COIL CONNECTOR.
+more?
+1) Disconnect the connector from ECM.
+2) Measure the resistance between ignition
+coil connector and engine ground.
+Connector & terminal
+DTC P0351; (E31) No. 1 — engine ground:
+DTC P0352; (E32) No. 1 — engine ground:
+DTC P0353; (E33) No. 1 — engine ground:
+DTC P0354; (E34) No. 1 — engine ground:
+CHECK HARNESS BETWEEN ECM AND IG- Is the resistance less than 1 Ω? Go to step 5.
+NITION COIL CONNECTOR.
+Measure the resistance of harness between
+ECM connector and ignition coil connector.
+Connector & terminal
+DTC P0351; (B134) No. 21 — (E31) No. 1:
+DTC P0352; (B134) No. 22 — (E32) No. 1:
+DTC P0353; (B134) No. 31 — (E33) No. 1:
+DTC P0354; (B134) No. 32 — (E34) No. 1:
+
+5
+
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM connector.
+
+6
+
+CHECK SPARK PLUG CONDITION.
+1) Remove the spark plug of the corresponding cylinder. <Ref. to IG(H4DOTC)-4,
+REMOVAL, Spark Plug.>
+2) Check the spark plug condition. <Ref. to
+IG(H4DOTC)-5, INSPECTION, Spark Plug.>
+
+Is there poor contact of ECM
+connector?
+
+Repair the poor
+contact of ECM
+connector.
+Is the spark plug condition nor- Replace the ignimal?
+tion coil. <Ref. to
+IG(H4DOTC)-7,
+Ignition Coil.>
+
+EN(H4DOTC)(diag)-184
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit or
+short circuit to
+ground in harness
+of power supply
+circuit
+• Blown out of fuse
+• Poor contact of
+coupling connector
+
+Repair the open
+circuit in harness
+between ignition
+coil connector and
+engine grounding
+terminal.
+
+Repair the ground
+short circuit of harness between
+ECM connector
+and ignition coil
+connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM
+connector
+and the ignition coil
+connector
+• Poor contact of
+coupling connector
+Go to step 6.
+
+Replace the spark
+plug. <Ref. to
+IG(H4DOTC)-4,
+Spark Plug.>
+
+12FO_US.book
+
+185 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BL:DTC P0352 IGNITION COIL B PRIMARY/SECONDARY CIRCUIT
+NOTE:
+For the diagnostic procedure, refer to DTC P0351. <Ref. to EN(H4DOTC)(diag)-183, DTC P0351 IGNITION
+COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+BM:DTC P0353 IGNITION COIL C PRIMARY/SECONDARY CIRCUIT
+NOTE:
+For the diagnostic procedure, refer to DTC P0351. <Ref. to EN(H4DOTC)(diag)-183, DTC P0351 IGNITION
+COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+BN:DTC P0354 IGNITION COIL D PRIMARY/SECONDARY CIRCUIT
+NOTE:
+For the diagnostic procedure, refer to DTC P0351. <Ref. to EN(H4DOTC)(diag)-183, DTC P0351 IGNITION
+COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+EN(H4DOTC)(diag)-185
+
+12FO_US.book
+
+186 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BO:DTC P0410 SECONDARY AIR INJECTION SYSTEM
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-121, DTC P0410 SECONDARY AIR INJECTION SYSTEM, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+
+EN(H4DOTC)(diag)-186
+
+12FO_US.book
+
+187 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+WIRING DIAGRAM:
+MAIN RELAY
+
+B220
+B220
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+
+15A
+
+SBF-7
+
+4
+
+21
+22
+
+3
+
+MAIN SBF
+
+23
+24
+
+E
+
+F9
+
+RELAY HOLDER
+
+6
+10A
+
+5
+15
+16
+MAIN FUSE BOX
+(M/B)
+B143
+F37
+
+A: B134
+B: B135
+D: B137
+
+9
+2
+14
+12
+10
+4
+
+B8
+B20
+B27
+A19
+D9
+A29
+
+60A
+
+4
+3
+
+11
+5
+16
+18
+20
+8
+
+SECONDARY
+AIR COMBINATION
+VALVE RELAY 1
+
+1
+2
+7
+8
+
+SECONDARY
+AIR COMBINATION
+VALVE RELAY 2
+
+10
+9
+
+6
+1
+28
+47
+46
+
+ECM
+
+B21
+
+4
+
+14
+
+B144
+
+F37
+
+14
+11
+
+SECONDARY
+AIR PUMP
+RELAY
+
+12
+13
+
+E2
+
+E41
+
+1
+2
+
+3
+2
+1
+6
+4
+
+F11
+
+SECONDARY
+AIR COMBINATION
+VALVE RH
+(WITH BUILT-IN
+PRESSURE SENSOR)
+
+E
+
+SECONDARY
+AIR COMBINATION
+VALVE LH
+B220
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+SECONDARY
+AIR PUMP
+
+E
+
+B: B135
+
+A: B134
+
+D:
+
+2
+1
+
+E40
+
+B137
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+B21
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+F9
+
+6
+
+F37
+
+11
+
+5
+1
+3 4
+2
+
+7 8
+
+9
+10
+
+12
+
+13
+14
+
+15
+
+16
+
+1 2 3 4
+10 11 12 13 14
+
+B143
+
+5 6 7 8 9
+15 16 17 18 19 20
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+F11
+1 2
+
+E40
+1 2
+
+E41
+1 2 3
+4 5 6
+
+B144
+1
+5
+
+2
+6
+
+7
+
+3
+8
+
+4
+9
+
+EN-08734
+
+1
+
+Step
+Check
+CHECK SECONDARY AIR PUMP FUSE.
+Is the fuse blown out?
+Check if the secondary air pump fuse (60 A) is
+blown out.
+
+EN(H4DOTC)(diag)-187
+
+Yes
+Go to step 2.
+
+No
+Go to step 3.
+
+12FO_US.book
+
+188 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+CHECK HARNESS BETWEEN RELAY
+Is the resistance 1 MΩ or
+HOLDER AND SECONDARY AIR PUMP
+more?
+CONNECTOR.
+1) Remove the secondary air pump fuse from
+the relay holder.
+2) Disconnect the secondary air pump connector.
+3) Measure the resistance between the secondary air pump fuse and secondary air pump
+connector, and chassis ground.
+Connector & terminal
+(F9) No. 16 — Chassis ground:
+(F11) No. 2 — Chassis ground:
+CHECK SECONDARY AIR PUMP OPERADoes the secondary air pump
+TION.
+operate?
+1) Connect the delivery (test) mode connector.
+2) Turn the ignition switch to ON.
+3) Perform the Clear Memory Mode.
+4) Perform operation check for the secondary
+air pump using the Subaru Select Monitor.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedure, refer to
+“Clear
+Memory
+Mode”
+<Ref.
+to
+EN(H4DOTC)(diag)-55, Clear Memory Mode.>
+and “Compulsory Valve Operation Check
+Mode” <Ref. to EN(H4DOTC)(diag)-56, Compulsory Valve Operation Check Mode.>.
+• The compulsory operation using the Subaru
+Select Monitor is performed only for 5 seconds
+in order to protect the secondary air pump.
+When operating again, perform the Clear Memory Mode.
+CHECK DUCT BETWEEN SECONDARY AIR Is there damage, clog or disPUMP AND COMBINATION VALVE.
+connection of the duct?
+Check the duct between secondary air pump
+and combination valve.
+
+Yes
+Replace the fuse
+with a new part,
+and connect the
+secondary air
+pump connector.
+Go to step 3.
+
+No
+Repair the short
+circuit to ground in
+harness between
+relay holder and
+secondary air
+pump connector.
+
+Go to step 4.
+
+Go to step 5.
+
+Replace, clean or
+connect the duct.
+
+CHECK POWER SUPPLY TO SECONDARY Is the voltage 10 V or more?
+AIR PUMP.
+1) Perform the Clear Memory Mode.
+2) Turn the ignition switch to OFF.
+3) Disconnect the secondary air pump connector.
+4) In the condition of step 3, measure the voltage between the secondary air pump connector
+and the chassis ground.
+NOTE:
+For detailed procedures, refer to “Clear Memory
+Mode”. <Ref. to EN(H4DOTC)(diag)-55, Clear
+Memory Mode.>
+Connector & terminal
+(F11) No. 2 (+) — Chassis ground (–):
+
+Replace the secondary air pump.
+<Ref. to
+EC(H4DOTC)-29,
+Secondary Air
+Pump.>
+
+Replace the secondary air combination valve RH.
+<Ref. to
+EC(H4DOTC)-30,
+Secondary Air
+Combination
+Valve.>
+Go to step 6.
+
+EN(H4DOTC)(diag)-188
+

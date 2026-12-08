@@ -1,0 +1,344 @@
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Thermostat
+COOLING
+
+5. Thermostat
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install a gasket to thermostat.
+
+1) Lift up the vehicle.
+2) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+3) Drain engine coolant. <Ref. to CO(H4DOTC)14, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+4) Disconnect the radiator outlet hose from thermostat cover.
+
+NOTE:
+Use a new gasket.
+2) Install the thermostat and thermostat cover.
+NOTE:
+Install the parts with the jiggle pin facing upward.
+Tightening torque:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+(D)
+
+CO-02559
+
+5) Remove the thermostat cover, and then remove
+the gasket and thermostat.
+(C)
+(B)
+
+(A)
+
+CO-02781
+
+(A)
+(B)
+(C)
+(D)
+(C)
+(B)
+
+(A)
+
+CO-02780
+
+Thermostat cover
+Gasket
+Thermostat
+Jiggle pin
+
+3) Connect the radiator outlet hose to thermostat
+cover.
+4) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+5) Lower the vehicle.
+6) Fill engine coolant. <Ref. to CO(H4DOTC)-14,
+FILLING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+
+(A) Thermostat cover
+(B) Gasket
+(C) Thermostat
+
+CO(H4DOTC)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Thermostat
+COOLING
+
+C: INSPECTION
+1) Check that the thermostat does not have deformation, cracks or damage.
+2) Check that the thermostat valve closes completely at an ambient temperature.
+3) Immerse the thermostat and a thermometer in
+water. Raise water temperature gradually, and
+check the temperature and valve lift when the valve
+begins to open and when the valve is fully opened.
+Replace the thermostat if faulty.
+NOTE:
+• During the test, agitate the water for even temperature distribution.
+• Leave the thermostat in the boiling water for five
+minutes or more before measuring the valve lift.
+• Hold the thermostat with a wire or the like to
+avoid contacting the container.
+Starting temperature to open:
+76 — 80°C (169 — 176°F)
+Full open temperature:
+91°C (196°F)
+Total valve lift:
+9.0 mm (0.354 in) or more
+
+(A)
+
+(B)
+
+CO-02420
+
+(A) Thermometer
+(B) Thermostat
+
+CO(H4DOTC)-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+6. Radiator
+
+7) Disconnect the connector (A) from the main fan
+motor and the connector (B) from the sub fan motor.
+
+A: REMOVAL
+CAUTION:
+The radiator is pressurized when the engine
+and radiator are hot. Wait until engine and radiator cool down before working on the radiator.
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+(A)
+
+CO-02730
+
+IN-00203
+
+3) Lift up the vehicle.
+4) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+5) Remove the heat shield cover from radiator.
+
+(B)
+
+CO-02728
+
+8) Disconnect the radiator outlet hose from thermostat cover.
+
+CO-02355
+
+6) Drain engine coolant. <Ref. to CO(H4DOTC)14, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+
+CO-02560
+
+9) Disconnect the ATF radiator inlet hose and ATF
+radiator outlet hose from the ATF pipe.
+NOTE:
+Plug the ATF pipe to prevent ATF from leaking.
+
+CO-02561
+
+10) Lower the vehicle.
+11) Remove the air intake duct. <Ref. to
+IN(H4DOTC)-10, REMOVAL, Air Intake Duct.>
+
+CO(H4DOTC)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+12) Remove the reservoir tank. <Ref. to
+CO(H4DOTC)-29, REMOVAL, Reservoir Tank.>
+13) Disconnect the radiator inlet hose from the radiator.
+
+B: INSTALLATION
+1) Attach the radiator lower cushion to the radiator
+lower bracket.
+
+CO-02729
+
+CO-02562
+
+14) Disconnect the two engine coolant hoses from
+the radiator.
+
+2) Install the radiator to vehicle.
+NOTE:
+Make pins on the lower side of radiator be fitted into
+the radiator lower cushions.
+3) Install the radiator upper brackets.
+Tightening torque:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+CO-02563
+
+15) Remove the radiator upper brackets.
+
+CO-02451
+
+4) Connect the two engine coolant hoses to the radiator.
+
+CO-02451
+
+16) Move the radiator to the left while lifting it upward.
+17) Lift the radiator up and remove the radiator
+from vehicle.
+18) Remove the radiator lower cushion from the radiator lower bracket.
+
+CO-02729
+
+CO(H4DOTC)-21
+
+CO-02563
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+5) Connect the radiator inlet hose.
+
+11) Connect the connector (A) to the main fan motor and the connector (B) to the sub fan motor.
+(A)
+
+CO-02562
+CO-02730
+
+6) Install
+the
+reservoir
+tank.
+<Ref.
+to
+CO(H4DOTC)-29, INSTALLATION, Reservoir
+Tank.>
+7) Install the air intake duct. <Ref. to IN(H4DOTC)10, INSTALLATION, Air Intake Duct.>
+8) Lift up the vehicle.
+9) Connect the ATF radiator inlet hose and ATF radiator outlet hose to the ATF pipe.
+
+(B)
+
+NOTE:
+Use a new ATF radiator inlet hose and ATF radiator
+outlet hose.
+
+CO-02728
+
+12) Install the heat shield cover to the radiator.
+Tightening torque:
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+CO-02561
+
+10) Connect the radiator outlet hose.
+CO-02355
+
+13) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+14) Lower the vehicle.
+15) Connect the battery ground terminal.
+
+CO-02560
+
+IN-00203
+
+16) Fill engine coolant. <Ref. to CO(H4DOTC)-14,
+FILLING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+
+CO(H4DOTC)-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Radiator
+COOLING
+
+17) Check the ATF level. <Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+18) Install the collector cover.
+
+C: INSPECTION
+1) Check that the radiator does not have deformation, cracks or damage.
+2) Check that the hose has no cracks, damage or
+loose part.
+3) Remove the coolant filler tank cap, fill the coolant filler tank with engine coolant, then install the
+radiator cap tester to the filler neck of coolant filler
+tank.
+
+CO-02244
+
+4) Apply a pressure of 122 kPa (1.2 kg/cm2, 18 psi)
+to the radiator and check the following points:
+• Leakage from the radiator or its vicinity
+• Leakage from the hose or its connections
+CAUTION:
+• Inspection must be carried out at the side of
+coolant filler tank, not at the side of radiator.
+• Engine should be turned off.
+• Wipe engine coolant from check points in advance.
+• Be careful not to deform the filler neck of the
+coolant filler tank when installing and removing
+the radiator cap tester.
+• Be careful of engine coolant from spurting
+out when removing the radiator cap tester.
+
+CO(H4DOTC)-23
+

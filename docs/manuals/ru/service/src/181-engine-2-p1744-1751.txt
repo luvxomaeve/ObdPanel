@@ -1,0 +1,673 @@
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pressure System
+LUBRICATION
+
+2. Oil Pressure System
+A: WIRING DIAGRAM
+TO POWER SUPPLY CIRCUIT
+
+OIL PRESSURE
+WARNING
+LIGHT
+
+2
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+COMBINATION
+METER
+
+19
+
+i10
+
+12
+
+i1
+B36
+
+37
+
+B21
+E2
+
+E11
+
+OIL
+PRESSURE
+SWITCH
+
+i10
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+i1
+
+B21
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+LU-02702
+
+LU(H4DOTC)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pressure System
+LUBRICATION
+
+B: INSPECTION
+1
+
+2
+
+3
+
+Step
+Check
+CHECK COMBINATION METER.
+Does the warning light illumi1) Turn the ignition switch to ON. (engine OFF) nate?
+2) Check the warning light in the combination
+meter.
+
+Yes
+Go to step 2.
+
+CHECK HARNESS CONNECTOR BETWEEN Is the voltage 10 V or more?
+COMBINATION METER AND OIL PRESSURE SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from oil pressure
+switch.
+3) Turn the ignition switch to ON.
+4) Measure the voltage of harness between oil
+pressure switch connector and chassis ground.
+Connector & terminal
+(E11) No. 1 (+) — Chassis ground (–):
+CHECK COMBINATION METER.
+Is the resistance less than 10
+1) Turn the ignition switch to OFF.
+Ω?
+2) Remove the combination meter.
+3) Measure the resistance of combination
+meter.
+Terminals
+No. 2 — No. 19:
+
+Replace the oil
+pressure switch.
+<Ref. to
+LU(H4DOTC)-20,
+Oil Pressure
+Switch.>
+
+LU(H4DOTC)-9
+
+No
+Repair or replace
+the combination
+meter. <Ref. to IDI5, INSPECTION,
+Combination Meter
+System.>
+Go to step 3.
+
+Repair the harness Repair or replace
+and connector.
+the combination
+meter. <Ref. to IDINOTE:
+In this case, repair 5, INSPECTION,
+the following item: Combination Meter
+• Open circuit of System.>
+harness between
+combination meter
+and oil pressure
+switch
+• Poor contact of
+combination meter
+connector
+• Poor contact of
+oil pressure switch
+connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+LUBRICATION
+
+3. Engine Oil
+
+B: REPLACEMENT
+
+A: INSPECTION
+
+CAUTION:
+If the engine oil is spilt over exhaust pipe or the
+under cover, wipe it off with cloth to avoid emitting smoke or causing a fire.
+1) Open the engine oil filler cap for quick draining of
+engine oil.
+2) Lift up the vehicle.
+3) Drain engine oil by loosening the engine oil drain
+plug.
+
+CAUTION:
+If the engine oil is spilt over exhaust pipe or the
+under cover, wipe it off with cloth to avoid emitting smoke or causing a fire.
+1) Park the vehicle on a level surface.
+2) Remove the oil level gauge and wipe away the
+oil.
+3) Reinsert the oil level gauge all the way. Be sure
+that the oil level gauge is correctly inserted and
+properly orientated.
+4) Pull out the oil level gauge again, and check the
+oil level. If the engine oil level is below “L” line,
+check for oil leakage from engine and add oil to
+bring the level up to “F” line.
+5) Start the engine to circulate the oil in engine
+room.
+6) After turning off the engine, wait a few minutes
+for the oil to return to the oil pan before checking
+the level.
+NOTE:
+• Just after driving or while the engine is warm, engine oil level shows in the range between the “F”
+line and the notch mark. This is caused by thermal
+expansion of engine oil.
+• To prevent overfilling of engine oil, do not add oil
+above “F” line when the engine is cold.
+• As the oil level gauge is used for daily maintenance, “F” line and “L” line is set assuming that the
+engine is cold.
+
+NOTE:
+Prepare the container for draining of engine oil.
+
+LU-02424
+
+4) Tighten the engine oil drain plug after draining
+engine oil.
+NOTE:
+Use a new drain plug gasket.
+Tightening torque:
+44 N·m (4.5 kgf-m, 32.5 ft-lb)
+
+(F)
+(A)
+(C)
+(B)
+
+(E)
+(D)
+LU-02424
+LU-02460
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+Oil level gauge
+Engine oil filler cap
+“F” line
+“L” line
+Approx. 1.0 2 (1.1 US qt, 0.9 Imp qt)
+Notch mark
+
+5) Lower the vehicle.
+6) Select engine oil of adequate quality and viscosity and fill it through the oil filler duct to the “F” line
+on the oil level gauge. Make sure that the vehicle is
+parked on a level surface when checking oil level.
+Recommended oil:
+Refer to “SPECIFICATION” for recommended
+oil. <Ref. to LU(H4DOTC)-2, SPECIFICATION,
+General Description.>
+Engine oil capacity:
+Refer to “SPECIFICATION” for engine oil capacity. <Ref. to LU(H4DOTC)-2, SPECIFICATION, General Description.>
+7) Close the engine oil filler cap.
+
+LU(H4DOTC)-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil
+LUBRICATION
+
+8) Start the engine to circulate the oil in engine
+room.
+9) After stopping the engine, recheck the oil level. If
+necessary, add engine oil up to the “F” line on oil
+level gauge.
+
+(F)
+(A)
+(C)
+(B)
+
+(E)
+(D)
+
+LU-02460
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Oil level gauge
+Engine oil filler cap
+“F” line
+“L” line
+Approx. 1.0 2 (1.1 US qt, 0.9 Imp qt)
+
+(F) Notch mark
+
+LU(H4DOTC)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+LUBRICATION
+
+4. Oil Pump
+
+8) Remove the oil pump by using flat tip screwdriver.
+
+A: REMOVAL
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+CAUTION:
+Be careful not to scratch the mating surface of
+the cylinder block and oil pump.
+
+IN-00203
+
+3) Remove the radiator. <Ref. to CO(H4DOTC)-20,
+REMOVAL, Radiator.>
+4) Remove the crankshaft position sensor. <Ref. to
+FU(H4DOTC)-35, REMOVAL, Crankshaft Position
+Sensor.>
+5) Remove
+the
+water
+pump.
+<Ref.
+to
+CO(H4DOTC)-16, REMOVAL, Water Pump.>
+6) Remove the crank sprocket. <Ref. to
+ME(H4DOTC)-59, REMOVAL, Crank Sprocket.>
+
+LU-00016
+
+9) Remove the front oil seal from the oil pump.
+
+B: INSTALLATION
+1) Using the ST, install the front oil seal.
+ST 499587100
+OIL SEAL INSTALLER
+NOTE:
+Use a new front oil seal.
+
+ST
+
+LU-00021
+LU-02111
+
+7) Remove the bolts which secure oil pump to cylinder block.
+NOTE:
+When disassembling and checking the oil pump,
+loosen the relief valve plug before removing the oil
+pump.
+
+2) Apply liquid gasket to the mating surfaces of oil
+pump.
+NOTE:
+Install within 5 min. after applying liquid gasket.
+Liquid gasket:
+THREE BOND 1217G (Part No. K0877Y0100)
+or equivalent
+
+(A)
+
+ME-00165
+
+LU-00015
+
+(A) O-ring
+
+LU(H4DOTC)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+LUBRICATION
+
+3) Apply a coat of engine oil to the inside of front oil
+seal.
+
+10) Connect the battery ground terminal.
+
+IN-00203
+ME-00312
+
+4) Install the oil pump to cylinder block.
+CAUTION:
+• Be careful not to damage the front oil seal
+during installation.
+• Make sure the front oil seal lip is not folded.
+NOTE:
+• Align the flat surface of oil pump’s inner rotor with
+that of crankshaft before installation.
+• Use new O-rings.
+• Do not forget to assemble O-rings.
+5) Apply liquid gasket to the three bolts thread
+shown in figure. (when reusing bolts)
+
+11) Install the collector cover.
+
+C: DISASSEMBLY
+Remove the screw which secures oil pump cover
+and then disassemble oil pump. Inscribe alignment
+marks on the inner rotor and outer rotor so that they
+can be replaced in their original positions during reassembly.
+NOTE:
+Before disassembling the oil pump, remove the relief valve.
+
+(E)
+
+Liquid gasket:
+THREE BOND 1324 (Part No. 004403042) or
+equivalent
+
+(D)
+
+(B)
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(C)
+
+(A)
+(I)
+
+(F)
+
+(G)
+(H)
+ME-04946
+
+6) Install the crank sprocket. <Ref. to
+ME(H4DOTC)-59, INSTALLATION, Crank Sprocket.>
+7) Install the water pump. <Ref. to CO(H4DOTC)16, INSTALLATION, Water Pump.>
+8) Install the crankshaft position sensor. <Ref. to
+FU(H4DOTC)-35, INSTALLATION, Crankshaft Position Sensor.>
+9) Install the radiator. <Ref. to CO(H4DOTC)-21,
+INSTALLATION, Radiator.>
+
+LU-00020
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+(H)
+(I)
+
+LU(H4DOTC)-13
+
+Front oil seal
+Oil pump case
+Inner rotor
+Outer rotor
+Oil pump cover
+Relief valve
+Relief valve spring
+Plug
+Gasket
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+LUBRICATION
+
+D: ASSEMBLY
+
+5) Install the oil pump cover.
+
+1) Using the ST, install the front oil seal.
+ST 499587100
+OIL SEAL INSTALLER
+
+Tightening torque:
+T1: 5.4 N·m (0.6 kgf-m, 4.0 ft-lb)
+T2: 44 N·m (4.5 kgf-m, 32.5 ft-lb)
+
+NOTE:
+Use a new front oil seal.
+
+T1
+(E)
+(D)
+(B)
+
+ST
+
+LU-00021
+
+(C)
+
+(A)
+
+2) Apply a coat of engine oil to the inner rotor and
+outer rotor.
+3) Install the inner rotor and outer rotor.
+4) Assemble the oil relief valve and install relief
+valve spring and plug.
+
+(F)
+
+NOTE:
+Use a new gasket.
+
+(G)
+
+(I)
+
+(H)
+
+T2
+
+LU-02134
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+(H)
+(I)
+
+LU(H4DOTC)-14
+
+Front oil seal
+Oil pump case
+Inner rotor
+Outer rotor
+Oil pump cover
+Relief valve
+Relief valve spring
+Plug
+Gasket
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+LUBRICATION
+
+E: INSPECTION
+
+3. SIDE CLEARANCE
+
+1. TIP CLEARANCE
+
+Measure the gap between the inner rotor and the
+oil pump case to measure the clearance between
+the inner rotor and the oil pump cover as shown in
+the figure. If clearance is out of standard, replace
+the rotor or the oil pump case.
+
+Measure the tip clearance of rotors. If the clearance
+is out of standard, replace the rotors as a set.
+Tip clearance between inner and outer rotors:
+Standard
+0.04 — 0.14 mm (0.0016 — 0.0055 in)
+
+Side clearance between inner rotor and pump
+case:
+Standard
+0.02 — 0.07 mm (0.0008 — 0.0028 in)
+
+LU-00023
+
+2. CASE CLEARANCE
+Measure the clearance between outer rotor and oil
+pump case. If clearance exceeds the standard, replace the oil pump case.
+Case clearance between outer rotor and pump
+case:
+Standard
+0.10 — 0.175 mm (0.0039 — 0.0069 in)
+
+LU-00025
+
+4. OIL RELIEF VALVE
+Check the valve for assembly condition and damage, and the relief valve spring for damage and deterioration. Replace the parts if defective.
+Relief valve spring:
+Free length
+73.7 mm (2.902 in)
+Installed length
+54.7 mm (2.154 in)
+Load when installed
+93.1 N (9.49 kgf, 20.93 lbf)
+
+5. OIL PUMP CASE
+Check for worn shaft hole, clogged oil passage,
+worn rotor chamber, cracks and other faults.
+LU-00024
+
+6. FRONT OIL SEAL
+Check the front oil seal lips for deformation, hardening, wear, etc. and replace if defective.
+
+LU(H4DOTC)-15
+

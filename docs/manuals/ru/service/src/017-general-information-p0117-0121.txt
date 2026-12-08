@@ -1,0 +1,430 @@
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Fluid
+PERIODIC MAINTENANCE SERVICES
+
+18.Brake Fluid
+
+5) Install one end of a vinyl tube onto the air bleeder
+and insert the other end of the tube into a container
+to collect the brake fluid.
+
+A: INSPECTION
+1) Check that the brake fluid level remains between
+MIN and MAX. If out of the specified range, refill or
+drain fluid. If the fluid level becomes close to MIN,
+check the brake pad for wear and refill fluid.
+2) Check the fluid for discoloration. If the fluid color
+has excessively changed, drain the fluid and refill
+with new fluid.
+
+B: REPLACEMENT
+CAUTION:
+• Do not let brake fluid come into contact with
+the painted surface of the vehicle body. Wash
+away with water immediately and wipe off if it is
+spilled by accident.
+• Avoid mixing brake fluid of different brands
+to prevent fluid performance from degrading.
+• Be careful not to allow dirt or dust to enter the
+reservoir tank.
+• If any brake fluid is spilt over the exhaust
+pipe, wipe it off with a cloth to avoid emitting
+smoke or causing a fire.
+• During the operation, keep the reservoir tank
+filled with brake fluid to prevent entry of air.
+• Operate the brake pedal slowly.
+• For convenience and safety, two people
+should do the work.
+NOTE:
+The required amount of brake fluid is approximately
+500 m2 (16.9 US fl oz, 17.6 Imp fl oz) for the entire
+brake system.
+1) Either jack-up the vehicle and place a rigid rack
+under it, or have the vehicle lifted.
+2) Remove all the wheels.
+3) Drain brake fluid from the reservoir tank.
+4) Refill the reservoir tank with recommended
+brake fluid.
+Recommended brake fluid
+Refer to “RM” section. <Ref. to RM-4, FLUID,
+RECOMMENDED MATERIALS, Recommended Materials.>
+
+PM-00388
+
+6) Instruct your co-worker to depress the brake
+pedal slowly two or three times and then hold it depressed.
+7) Loosen the bleeder screw approximately 1/4
+turn until a small amount of brake fluid drains into
+the container, and then quickly tighten the screw.
+8) Repeat steps 6) and 7) until there are no air bubbles in drained brake fluid and new fluid flows
+through vinyl tube.
+NOTE:
+Add brake fluid as necessary while performing the
+air bleed operation, in order to prevent the tank
+from running short of brake fluid.
+9) After completing the bleeding operation, hold the
+brake pedal depressed and tighten the screw and
+install bleeder cap.
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+10) Bleed air from each wheel cylinder by following
+steps from 5) to 9).
+11) Start the engine and depress the brake pedal
+with a pedal force of approximately 294 N (30 kgf,
+66 lbf) and maintain for approximately 20 seconds.
+At this time check the pedal to see if it makes any
+unusual movement. Visually inspect the bleeder
+screws and brake pipe joints to confirm there is no
+fluid leakage.
+
+PM-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Disc Brake Pad and Disc
+PERIODIC MAINTENANCE SERVICES
+
+19.Disc Brake Pad and Disc
+
+3) Check the disc rotor, and correct or replace if it is
+damaged or worn.
+• Front
+
+A: INSPECTION
+1. DISC BRAKE PAD AND DISC
+1) Jack up the vehicle and support it with rigid
+racks. Remove the wheels.
+2) Visually check the pad thickness through inspection hole of disc brake assembly. Replace the pad if
+necessary.
+NOTE:
+When replacing a pad, always replace the pads for
+both the left and right wheels at the same time. Also
+replace the pad clips if they are twisted or worn.
+
+(A)
+
+Disc rotor thickness
+Standard
+Wear limit
+
+mm (in)
+24 (0.94)
+22 (0.87)
+
+• Rear
+Disc rotor thickness
+Standard
+Wear limit
+
+mm (in)
+10 (0.39)
+8.5 (0.33)
+
+4) Remove the caliper body. <Ref. to BR-15, Front
+Disc Brake Assembly.> <Ref. to BR-23, Rear Disc
+Brake Assembly.>
+5) Tighten the wheel nuts to secure disc rotor.
+6) Set a dial gauge at a point of 10 mm (0.39 in) or
+less from outer periphery of the rotor, and then
+measure the disc rotor runout.
+Disc rotor runout limit:
+Front: 0.050 mm (0.0020 in)
+Rear: 0.050 mm (0.0020 in)
+
+PM-00389
+
+(A) Inspection hole
+
+(B)
+
+(C)
+PM-00051
+
+(A)
+PM-00396
+
+(A) Pad thickness
+(B) Back metal
+(C) Lining
+
+• Front (except for back metal)
+Pad thickness
+Standard
+Wear limit
+
+mm (in)
+11 (0.43)
+1.5 (0.059)
+
+• Rear (except for back metal)
+Pad thickness
+Standard
+Wear limit
+
+mm (in)
+9.0 (0.354)
+1.5 (0.059)
+
+PM-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Parking Brake
+PERIODIC MAINTENANCE SERVICES
+
+20.Parking Brake
+
+5) Turn back the adjusting screw 5 notches to opposite direction of arrow.
+
+A: INSPECTION
+1) Measure the brake disc rotor inside diameter. If
+the disc is scored or worn, replace the brake disc
+rotor.
+Disc rotor inside diameter:
+Standard:
+190 mm (7.48 in)
+Service limit:
+191 mm (7.52 in)
+2) Measure the lining thickness. If it exceeds the
+limit, replace the brake shoes.
+
+CAUTION:
+• Check there is no brake drag.
+• If the amount that the adjusting screw is
+turned back is little, securely turn back 5 notches to avoid dragging.
+6) Install the adjusting hole cover to the disc rotor.
+7) Adjust the parking lever stroke. <Ref. to PB-8,
+LEVER STROKE, ADJUSTMENT, Parking Brake
+Assembly (Rear Disc Brake).>
+
+Lining thickness:
+Standard:
+2.8 mm (0.11 in)
+Service limit:
+1.5 mm (0.059 in)
+CAUTION:
+Replace the right and left brake shoe as a set.
+
+B: ADJUSTMENT
+Adjust the parking brake after bleeding air.
+1) Return the parking brake lever fully.
+2) Loosen the adjusting nut, and make the cable
+free.
+3) Remove the adjusting hole cover from the disc
+rotor.
+4) Using a flat tip screwdriver as shown in the figure, rotate the adjusting screw towards the arrow
+mark (shoe extension direction) until it is locked
+(until disk brake does not rotate further using both
+hands).
+
+(2)
+(1)
+
+(3)
+PM-00537
+
+(1) Adjusting screw
+(2) Flat tip screwdriver
+(3) Disc rotor
+
+PM-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Suspension
+PERIODIC MAINTENANCE SERVICES
+
+21.Suspension
+
+NOTE:
+When the front arm ball joint has been removed or
+replaced, check the toe of front wheel. If the front
+wheel toe is outside the specified range, adjust toein <Ref. to FS-7, Wheel Alignment.>.
+
+A: INSPECTION
+1. SUSPENSION BALL JOINT
+1) Jack up the vehicle until front tires are off
+ground.
+2) Grasp the bottom of tire and move it in and out in
+axial direction. If relative movement (B) is observed
+between the brake disc cover (A) and end of front
+arm (D), ball joint (C) may be excessively worn.
+
+(A)
+
+PM-00059
+
+(A) Dust cover
+
+2. FRONT/REAR SUSPENSION BUSHING
+
+(A)
+
+(D)
+(C)
+
+(B)
+PM-00258
+
+3) Grasp the end of front arm and move it up and
+down. If relative movement (A) is observed between the housing (D) and front arm (C) boss, ball
+joint (B) may be excessively worn.
+
+(D)
+
+(A)
+(C)
+(B)
+
+PM-00259
+
+4) If the relative movement is observed in the preceding two steps, remove and inspect the ball joint.
+If the free play exceeds standard value, replace the
+ball joint. <Ref. to FS-16, Front Ball Joint.>
+5) Damage of dust cover
+Visually inspect the ball joint dust cover. If it is damaged, remove the front arm. <Ref. to FS-18, Front
+Arm.> Measure the play of the ball joint. <Ref. to
+FS-16, Front Ball Joint.>
+(1) If the free play exceeds standard value, replace the ball joint.
+(2) If the dust cover is damaged, replace with a
+new ball joint.
+
+Apply pressure using the tire lever, and check the
+bushing for abnormal fatigue or damage. Replace
+the bushing if there is any damage.
+
+3. WHEEL ARCH HEIGHT
+1) Unload the cargoes and set the vehicle in curb
+weight (empty) condition.
+2) Check the wheel arch height of the front and rear
+suspensions to ensure that they are within tolerance. <Ref. to FS-7, Wheel Alignment.>
+3) When the wheel arch height is out of the tolerance value, visually inspect the following components and replace deformed parts.
+• Suspension components [Front strut assembly
+and rear shock absorber assembly]
+• Parts connecting suspension and body
+4) When no components are deformed, adjust the
+wheel arch height by replacing the suspension for
+which the wheel arch height is not within tolerance.
+<Ref. to FS-7, Wheel Alignment.>
+
+PM-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Suspension
+PERIODIC MAINTENANCE SERVICES
+
+4. WHEEL ALIGNMENT OF FRONT SUSPENSION
+
+7. TIGHTNESS OF BOLTS AND NUTS
+
+1) Check the alignment of front suspension to
+make sure the following items are within tolerance.
+• Toe-in
+• Camber
+• Caster (Referential Value)
+• Steering angle
+<Ref. to FS-7, Wheel Alignment.>
+2) When the caster angle does not conform to the
+reference value obviously, visually inspect the following components and replace deformed parts.
+• Suspension components [Strut assembly, crossmember, front arm, etc.]
+• Parts connecting suspension and body
+3) When the toe-in and camber are outside of the
+tolerance value, adjust each one so that they conform to the specified value. <Ref. to FS-7, Wheel
+Alignment.>
+4) When the rotating angles of the right and left
+tires are not within tolerance, adjust them to standard.
+
+5. WHEEL ALIGNMENT OF REAR SUSPENSION
+1) Inspect the alignment of the rear suspension and
+check the following items are within the specified
+range.
+• Toe-in
+• Camber
+• Thrust angle
+<Ref. to RS-8, Wheel Alignment.>
+2) If camber is out of the specification, visually
+check the items listed below. If the deformation is
+found, replace the damaged part.
+• Suspension component [shock absorber, front
+lateral link, rear lateral link, upper arm, trailing link,
+sub frame etc.]
+• Parts connecting suspension and body
+3) If the toe-in or thrust angle is out of the specification, adjust to the standard value. <Ref. to FS-7,
+Wheel Alignment.>
+
+Check the bolts and nuts for looseness. Retighten
+the bolts and nuts to specified torque. If the selflocking nuts and bolts are removed, replace them
+with new parts.
+Front suspension: <Ref. to FS-2, General Description.>
+Rear suspension: <Ref. to RS-2, General Description.>
+
+8. DAMAGE TO SUSPENSION PARTS
+Check the following parts and the fastening portion
+of the vehicle body for deformation or excessive
+rusting which impairs the suspension. If necessary,
+replace the damaged parts with new parts. If minor
+rust, pitting, etc. are noted, remove the rust and
+take rust prevention measure.
+• Front suspension
+• Front arm
+• Crossmember
+• Strut
+• Rear suspension
+• Sub frame
+• Front lateral link
+• Rear lateral link
+• Upper arm
+• Trailing link
+• Shock absorber
+• In the area where salt is sprayed to melt snow on
+a road in winter, check suspension parts for damage caused by rust every 12 months after lapse of
+60 months. Take rust prevention measures as necessary.
+
+6. OIL LEAKAGE OF STRUT AND SHOCK
+ABSORBER
+Visually inspect the front strut and rear shock absorber for oil leakage. If there is a bad oil leak, replace the front strut and rear shock absorber.
+
+PM-43
+

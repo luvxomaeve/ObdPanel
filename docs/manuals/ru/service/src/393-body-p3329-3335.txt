@@ -1,0 +1,786 @@
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+C: BLOWER MOTOR TURNS AROUND EARLY
+TROUBLE SYMPTOM:
+• The blower rotates even though the blower switch is not turned on.
+• The blower motor continues to rotate at high speed. (Not adjustable.)
+WIRING DIAGRAM:
+TO POWER SUPPLY CIRCUIT
+FB-46
+F/B FUSE NO. 22
+(IG)
+
+B386
+
+FB-8
+F/B FUSE NO.27 (B)
+F/B FUSE NO.28 (B)
+
+1
+2
+
+3
+
+1
+
+2
+
+4
+
+BLOWER MOTOR RELAY
+B57
+
+1 2
+
+1 2
+3 4
+
+2
+
+i1
+BLOWER
+MOTOR
+
+POWER TRANSISTOR
+
+B87
+1
+
+3
+
+1
+
+2
+
+B57
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+23
+
+B36
+11
+
+B87
+
+4
+4
+
+3
+
+B386
+
+i1
+
+9
+
+40
+
+i88
+i88
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AUTO A/C
+CONTROL MODULE
+
+AC-02508
+
+1
+
+2
+
+3
+
+Step
+CHECK BLOWER MOTOR CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Disconnect the power transistor connector.
+3) Use a tester to measure the resistance
+between the power transistor connector and
+chassis ground.
+Connector & terminal
+(B57) No. 3 — Chassis ground:
+CHECK HARNESS.
+1) Remove the auto A/C control module.
+2) Use a tester to measure the resistance
+between the power transistor connector and
+chassis ground.
+Connector & terminal
+(B57) No. 2 — Chassis ground:
+CHECK POWER TRANSISTOR.
+1) Connect the disconnected connectors.
+2) Turn the ignition switch to ON.
+3) Use a tester to measure the voltage
+between the power transistor connector and
+chassis ground.
+Connector & terminal
+(B57) No. 2 (+) — Chassis ground (–):
+
+Check
+Is there continuity?
+
+Yes
+No
+Repair or replace Go to step 2.
+the short circuit of
+the harness.
+
+Is there continuity?
+
+Repair or replace Go to step 3.
+the short circuit of
+the harness.
+
+Is the voltage approx. 10 V
+Replace the power Go to step 4.
+when fan speed control dial or transistor. <Ref. to
+fan switch is in 1st position, and AC-31, REMOVAL,
+approx. 1 V in 7th position?
+Power Transistor
+(Auto A/C Model).>
+
+AC(diag)-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+4
+
+Step
+Check
+CHECK AUTO A/C CONTROL MODULE.
+When turning the fan speed
+1) Turn the fan speed control dial or fan switch control dial or fan switch from
+OFF.
+OFF to another position, does
+2) Disconnect the power transistor connector. the resistance change?
+3) Use a tester to measure the resistance
+between the power transistor connector and
+chassis ground.
+Connector & terminal
+(B57) No. 2 — Chassis ground:
+
+AC(diag)-22
+
+Yes
+No
+Replace the power Replace the auto
+transistor. <Ref. to A/C control modAC-31, REMOVAL, ule. <Ref. to ACPower Transistor
+35, REMOVAL,
+(Auto A/C Model).> Control Unit (Auto
+A/C Model).>
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+D: COMPARTMENT TEMPERATURE DOES NOT CHANGE, OR A/C SYSTEM
+DOES NOT RESPOND PROMPTLY
+TROUBLE SYMPTOM:
+• Compartment temperature does not change. (Cold air does not come out.)
+• A/C system does not respond. (Response is extremely slow)
+WIRING DIAGRAM:
+TO POWER SUPPLY
+CIRCUIT
+
+F27
+
+B10
+
+FB-46
+F/B FUSE NO. 22
+(IG)
+
+1
+3 4 5
+6
+7
+9
+
+B360
+
+14
+
+1
+
+B35
+B361
+
+C7
+C29
+
+9
+
+9
+
+THROUGH JOINT
+CONNECTOR
+
+8
+
+F109
+
+10 11
+B: B135
+C: B136
+
+RELAY HOLDER
+
+B361
+
+B360
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+A:
+
+B13
+
+5 6 7 8 9
+15 16 17 18 19 20
+
+3
+
+2
+
+17
+C7
+
+15
+C3
+
+C:
+
+MAIN
+FUSE BOX
+(M/B)
+
+B: B143
+
+F35
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+A: F37
+A4
+
+F37
+
+1 2 3 4
+10 11 12 13 14
+
+B10
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+B: B143
+
+B434
+
+B: B135
+
+C: F35
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+B434
+
+F24
+
+18
+19
+20 21 22
+
+16
+17
+
+4
+
+1
+
+PRESSURE
+SWITCH
+
+16
+
+F27
+
+14 15
+
+2
+
+ECM
+
+F108
+14
+
+12
+13
+
+THROUGH JOINT
+CONNECTOR
+
+A/C
+RELAY
+
+4
+
+4
+
+B436
+
+4
+
+1
+4
+2
+
+3
+
+MULTI JOINT
+B435
+CONNECTOR
+5
+
+24
+
+i1
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+36
+
+11
+
+MAGNET
+CLUTCH
+
+B436
+1 2 3 4 5
+
+i1
+
+C: B136
+B36
+
+B435
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+i88
+i88
+A/C COMPRESSOR
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AUTO A/C
+CONTROL
+MODULE
+
+AC-02396
+
+AC(diag)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+No
+CHECK FUSE.
+Is the fuse blown out?
+Replace the fuse. Go to step 2.
+1) Turn the ignition switch to OFF.
+2) Remove the fuse No. 22 from fuse & relay
+box.
+3) Check the condition of fuse.
+CHECK SIGNAL TO A/C RELAY AND AUTO Is the voltage 10 V or more?
+Go to step 5.
+Go to step 3.
+A/C CONTROL MODULE.
+1) Disconnect the A/C relay and auto A/C control module harness connector.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between A/C relay
+connector terminal and chassis ground.
+4) Measure the voltage between auto A/C control module harness connector terminal and
+chassis ground.
+Connector & terminal
+(F27) No. 17 (+) — Chassis ground (–):
+(i88) No. 11 (+) — Chassis ground (–):
+CHECK POWER SUPPLY FOR PRESSURE Is the voltage 10 V or more?
+Go to step 4.
+Check for open or
+SWITCH.
+short circuit in the
+1) Turn the ignition switch to OFF.
+harness between
+2) Disconnect the pressure switch harness
+fuse and pressure
+connector.
+switch.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between pressure
+switch harness connector terminal and chassis
+ground.
+Connector & terminal
+(B10) No. 2 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN PRESSURE Is the resistance less than 1 Ω? Check the presRepair the harSWITCH AND A/C RELAY, AUTO A/C CONsure switch. <Ref. ness.
+TROL MODULE.
+to AC-49, INSPEC1) Turn the ignition switch to OFF.
+TION, Pressure
+2) Measure the resistance of harness between
+Switch (Triple
+pressure switch connector and A/C relay conPressure Switch).>
+nector.
+3) Measure the resistance of harness between
+pressure switch connector and auto A/C control
+module connector.
+Connector & terminal
+(B10) No. 2 — (F27) No. 17:
+(B10) No. 2 — (i88) No. 11:
+CHECK POWER SUPPLY FOR A/C RELAY. Is the voltage 10 V or more?
+Go to step 6.
+Check open or
+short circuit of harMeasure the voltage between A/C relay conness between fuse
+nector terminal and chassis ground.
+Connector & terminal
+and A/C relay.
+(F27) No. 14 (+) — Chassis ground (–):
+CHECK A/C RELAY.
+Is the A/C relay normal?
+Go to step 7.
+Replace the A/C
+Check the A/C relay. <Ref. to AC-48, INSPECrelay.
+TION, Relay and Fuse.>
+
+AC(diag)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+7
+
+8
+
+9
+
+10
+
+11
+
+Step
+Check
+Yes
+CHECK A/C ON SIGNAL.
+Is the voltage 5.5 V or more?
+Go to step 8.
+1) Turn the ignition switch to OFF.
+2) Connect the A/C relay and all disconnected
+connectors.
+3) Start the engine and turn the A/C switch to
+ON.
+4) Turn the temperature control dial at maximum cool position.
+5) Measure the voltage between auto A/C control module harness connector terminal and
+chassis ground.
+Connector & terminal
+(i88) No. 36 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN AUTO A/C
+Is the resistance less than 1 Ω? Go to step 9.
+CONTROL MODULE AND ECM.
+1) Turn the ignition switch to OFF.
+2) Disconnect the harness connector of auto
+A/C control module and ECM.
+3) Measure the resistance of harness between
+auto A/C control module connector and ECM
+connector.
+Connector & terminal
+(i88) No. 36 — (B136) No. 29:
+CHECK MAGNET CLUTCH ON SIGNAL.
+Is the voltage 10 V or more?
+Go to step 10.
+1) Stop the engine and turn the A/C switch to
+OFF.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between ECM connector terminal and chassis ground.
+Connector & terminal
+(B136) No. 35 (+) — Chassis ground (–):
+CHECK MAGNET CLUTCH ON SIGNAL.
+Is the voltage 0 V?
+Go to step 11.
+1) Start the engine and turn the A/C switch to
+ON.
+2) Turn the temperature control dial at maximum cool position.
+3) Measure the voltage between ECM connector terminal and chassis ground.
+Connector & terminal
+(B136) No. 35 (+) — Chassis ground (–):
+CHECK POWER SUPPLY FOR MAGNET
+Is the voltage 10 V or more?
+CLUTCH.
+1) Stop the engine and turn the A/C switch to
+OFF.
+2) Disconnect the harness connector of magnet clutch.
+3) Start the engine and turn the A/C switch to
+ON.
+4) Turn the temperature control dial at maximum cool position.
+5) Measure the voltage between magnet
+clutch harness connector terminal and chassis
+ground.
+Connector & terminal
+(F24) No. 1 (+) — Chassis ground (–):
+
+AC(diag)-25
+
+Inspect the compressor. <Ref. to
+AC-37, INSPECTION, Compressor.>
+
+No
+Replace the auto
+A/C control module. <Ref. to AC35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+Repair the harness.
+
+Check for open or
+short circuit in the
+harness between
+A/C relay and
+ECM.
+
+Replace the ECM.
+<Ref. to
+FU(H4DO)-101,
+REMOVAL, Engine
+Control Module
+(ECM).> <Ref. to
+FU(H4DOTC)-57,
+REMOVAL, Engine
+Control Module
+(ECM).>
+Check for open or
+short circuit in the
+harness between
+A/C relay and magnet clutch.
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+E: DEFROSTER SWITCH LIGHT IS BLINKING
+TROUBLE SYMPTOM:
+Defroster switch (with left/right independent air conditioning function) or FRESH/RECIRC switch (without left/
+right independent air conditioning function) indicator blinks when the ignition switch is turned from OFF to
+ON.
+NOTE:
+When the ignition switch is turned from OFF to ON immediately after the reconnection of the battery or when
+the battery power supply voltage is low (battery voltage: 9 V or less), the indicator may blink. Throughout this
+blinking period, the system recognizes the specified position of the air mix door actuator and mode door actuator. So, this is not a malfunction. (Number of blinking: 12 at 0.5 second intervals)
+WIRING DIAGRAM:
+
+F/B No. 7
+
+SBF-8
+BATTERY
+
+IGNITION SWITCH
+F/B No. 22
+
+SBF-6
+
+MAIN SBF
+
+ACC
+
+15
+
+32
+i88
+
+AUTO A/C CONTROL MODULE
+
+34
+
+31
+
+F/B No. 31
+
+E
+
+i88
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AC-02426
+
+AC(diag)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+1
+2
+
+3
+
+Step
+Check
+CHECK INDICATOR BLINKING.
+Does the indicator blink?
+Turn the ignition switch to ON.
+CHECK INDICATOR BLINKING.
+Does the indicator blink?
+1) Turn the ignition switch to OFF and wait for 3
+minutes.
+2) Turn the ignition switch to ON again.
+CHECK AUTO A/C CONTROL MODULE
+Is the voltage 9 V or less?
+POWER CIRCUIT.
+1) Turn the ignition switch to OFF.
+2) Disconnect the auto A/C control module
+harness connector.
+3) Measure the voltage between auto A/C control module and chassis ground after turning the
+ignition switch to the ON position.
+Connector & terminal
+(i88) No. 31 (+) — Chassis ground (–):
+
+Yes
+Go to step 2.
+
+No
+System is normal.
+
+Go to step 3.
+
+System is normal.
+
+Check the harness System is normal.
+for open or short
+circuit. Check the
+battery condition.
+
+F: FRESH/RECIRC SWITCH LIGHT IS BLINKING
+Refer to the “Defroster switch indicator blinks” for diagnostic procedure. <Ref. to AC(diag)-26, DEFROSTER
+SWITCH LIGHT IS BLINKING, Diagnostics for A/C System Malfunction.>
+
+AC(diag)-27
+

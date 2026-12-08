@@ -1,0 +1,1070 @@
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+F: MALFUNCTION INDICATOR LIGHT REMAINS BLINKING
+DIAGNOSIS:
+The delivery (test) mode connector circuit is short-circuited to ground.
+TROUBLE SYMPTOM:
+Malfunction indicator light blinks when delivery (test) mode connector is not connected.
+WIRING DIAGRAM:
+IGNITION
+SWITCH
+
+B72
+
+BATTERY
+MAIN SBF
+
+SBF-6
+
+No. 5
+3
+
+2
+
+1
+
+E
+
+*
+
+COMBINATION
+METER
+
+EC
+
+: TERMINAL No. OPTIONAL
+ARRANGEMENT
+
+EC : EXCEPT FOR C6 MODEL
+
+C6
+
+i10
+C6
+
+: C6 MODEL
+
+38
+
+21
+22
+
+DRIVE CIRCUIT
+
+TEST MODE
+SUB CONNECTOR
+
+16
+
+i1
+
+DELIVERY (TEST)
+MODE CONNECTOR
+
+1
+
+B36
+
+E
+
+B364
+
+1
+
+B75
+
+B76
+
+B: B135
+
+C: B136
+
+*
+*
+C4
+
+C34
+
+B33
+
+B363
+
+1
+
+B122
+
+ECM
+
+B75
+B76
+
+B72
+
+B122
+
+1
+2
+
+1 2 3
+4 5 6
+
+1 2 3 4
+5 6 7 8
+
+i1
+B:
+
+B363
+1
+2
+
+i10
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+B135
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+24 25
+20 21 22 23
+26 27
+28 29 30 31
+32 33
+34 35
+
+C:
+
+B136
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+EN-09257
+
+1
+
+Step
+Check
+Yes
+CHECK DELIVERY (TEST) MODE CONNEC- Does the malfunction indicator Go to step 2.
+TOR.
+light blink?
+1) Check the delivery (test) mode connector is
+disconnected.
+2) Turn the ignition switch to ON.
+
+EN(H4DO)(diag)-68
+
+No
+System is normal.
+NOTE:
+Malfunction indicator light blinks at a
+cycle of 3 Hz when
+delivery
+(test)
+mode connector is
+connected.
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Malfunction Indicator Light
+ENGINE (DIAGNOSTICS)
+
+2
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND DE- Is the resistance 1 MΩ or
+LIVERY (TEST) MODE CONNECTOR.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 34 — Chassis ground:
+
+EN(H4DO)(diag)-69
+
+Yes
+Replace the ECM.
+<Ref. to
+FU(H4DO)-101,
+Engine Control
+Module (ECM).>
+
+No
+Repair the short
+circuit to ground in
+harness between
+ECM and delivery
+(test) mode connector.
+
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+17.Diagnostics for Engine Starting Failure
+A: PROCEDURE
+1. Check of the fuel amount
+↓
+2. Inspection of starter motor circuit <Ref. to EN(H4DO)(diag)-71, STARTER MOTOR CIRCUIT, Diagnostics for Engine Starting
+Failure.>
+↓
+3. Inspection of ECM power supply and ground line <Ref. to EN(H4DO)(diag)-75, CHECK POWER SUPPLY AND GROUND LINE
+OF ENGINE CONTROL MODULE (ECM), Diagnostics for Engine Starting Failure.>
+↓
+4. Inspection of ignition control system <Ref. to EN(H4DO)(diag)-77, IGNITION CONTROL SYSTEM, Diagnostics for Engine
+Starting Failure.>
+↓
+5. Inspection of fuel pump circuit <Ref. to EN(H4DO)(diag)-79, FUEL PUMP CIRCUIT, Diagnostics for Engine Starting Failure.>
+↓
+6. Inspection of fuel injector circuit <Ref. to EN(H4DO)(diag)-82, FUEL INJECTOR CIRCUIT, Diagnostics for Engine Starting Failure.>
+
+EN(H4DO)(diag)-70
+
+12FO_US.book
+
+71 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+B: STARTER MOTOR CIRCUIT
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, Inspection Mode.>.
+WIRING DIAGRAM:
+No. 21
+6
+
+BATTERY
+SBF-6
+
+B72
+
+9
+
+11
+
+2
+
+MAIN SBF
+
+3
+IGNITION
+SWITCH
+
+STARTER
+RELAY
+
+10
+
+12
+
+B225
+
+INHIBITOR SWITCH
+AT
+
+P
+
+MT
+
+MT
+
+AT
+
+1
+
+B12
+
+MT
+
+CLUTCH START
+SWITCH
+B106
+
+12
+
+6
+
+11
+
+9
+T3
+
+R
+
+N
+
+D
+
+T7
+
+STARTER MOTOR
+
+MT
+
+2
+
+AT
+
+M
+
+AT
+C16
+
+B26
+B:
+
+B14
+
+E
+
+B135
+ECM
+
+C:
+
+1
+2
+
+B136
+
+B106
+
+B72
+
+1
+2
+
+1 2 3
+4 5 6
+
+T7
+
+B12
+
+1 2 3 4 5
+6 7 8 9
+
+1 2 3 4
+5 6 7 8
+9 10 11 12
+
+B225
+B:
+
+B135
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+C:
+
+B136
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08574
+
+Step
+Check
+CHECK BATTERY.
+Is the voltage 12 V or more?
+Check the battery voltage.
+CHECK OPERATION OF STARTER MOTOR. Does the starter motor operate?
+
+EN(H4DO)(diag)-71
+
+Yes
+Go to step 2.
+Go to step 3.
+
+No
+Charge or replace
+the battery.
+Go to step 4.
+
+12FO_US.book
+
+72 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+Step
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Check
+Yes
+No
+Is DTC displayed? <Ref. to
+Check the appro- The circuit has
+EN(H4DO)(diag)-42, OPERA- priate DTC using returned to a norTION, Read Diagnostic Trouble the “List of Diagmal condition at
+Code (DTC).>
+nostic Trouble
+this time. ReproCode (DTC)”.
+duce the failure,
+<Ref. to
+and then perform
+EN(H4DO)(diag)- the diagnosis
+86, List of Diagnos- again.
+tic Trouble Code
+NOTE:
+(DTC).>
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+CHECK INPUT SIGNAL FOR STARTER MO- Is the voltage 10 V or more?
+Check the starter Go to step 5.
+TOR.
+motor. <Ref. to
+1) Turn the ignition switch to OFF.
+SC(H4DO)-9,
+2) Disconnect the connector from starter
+Starter.>
+motor.
+3) Turn the ignition switch to START.
+4) Measure the voltage between the starter
+motor connector and the engine ground.
+Connector & terminal
+(B14) No. 1 (+) — Engine ground (–):
+NOTE:
+• For AT model, place the select lever in “P”
+range or “N” range.
+• For MT model, depress the clutch pedal.
+CHECK HARNESS BETWEEN BATTERY
+Is the voltage 10 V or more?
+Go to step 6.
+Repair the power
+AND IGNITION SWITCH CONNECTOR.
+supply circuit.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ignition
+switch.
+3) Measure the power supply voltage between
+ignition switch connector and chassis ground.
+Connector & terminal
+(B72) No. 3 (+) — Chassis ground (–):
+CHECK IGNITION SWITCH.
+Is the resistance less than 1 Ω? Go to step 7.
+Replace the igniMeasure the resistance between ignition switch
+tion switch. <Ref.
+terminals after turning the ignition switch to
+to SL-38,
+START position.
+REPLACEMENT,
+Terminals
+Ignition Key Lock.>
+No. 3 — No. 2:
+No. 3 — No. 6:
+CHECK INPUT VOLTAGE OF STARTER RE- Is the voltage 10 V or more?
+Go to step 8.
+Check the followLAY.
+ing item and repair
+1) Turn the ignition switch to OFF.
+if necessary.
+2) Remove the starter relay.
+• Blown out of fuse
+3) Connect the connector to ignition switch.
+• Open or short
+4) Measure the voltage between starter relay
+circuit to ground in
+connector and chassis ground after turning the
+harness between
+ignition switch to START position.
+starter relay and
+Connector & terminal
+ignition switch con(B225) No. 9 (+) — Chassis ground (–):
+nector
+(B225) No. 11 (+) — Chassis ground (–):
+CHECK DTC.
+
+EN(H4DO)(diag)-72
+
+12FO_US.book
+
+73 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+8
+
+9
+10
+
+11
+
+12
+
+13
+
+Step
+Check
+Yes
+CHECK STARTER RELAY.
+Is the resistance less than 1 Ω? Go to step 9.
+1) Connect the battery to starter relay terminals No. 11 and No. 12.
+2) Measure the resistance between starter
+relay terminals.
+Terminals
+No. 9 — No. 10:
+CHECK TRANSMISSION TYPE.
+Is the transmission type AT?
+Go to step 10.
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 11.
+STARTER RELAY CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance of harness between
+ECM and starter relay connector.
+Connector & terminal
+(B135) No. 26 — (B225) No. 12:
+CHECK HARNESS BETWEEN STARTER RE- Is the resistance less than 1 Ω? Go to step 12.
+LAY AND INHIBITOR SWITCH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from inhibitor
+switch.
+3) Measure the resistance of harness between
+starter relay connector and inhibitor relay connector.
+Connector & terminal
+(B225) No. 10 — (T7) No. 6:
+
+No
+Replace the starter
+relay. <Ref. to
+EN(H4DO)(diag)9, Electrical Component Location.>
+
+Go to step 14.
+Repair the open
+circuit of harness
+between ECM and
+starter relay connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+starter relay connector and inhibitor
+switch connector
+• Poor contact of
+coupling connector
+CHECK HARNESS BETWEEN INHIBITOR
+Is the resistance less than 1 Ω? Go to step 13.
+Repair the harness
+SWITCH AND STARTER MOTOR.
+and connector.
+Measure the resistance of harness between the
+NOTE:
+inhibitor switch connector and starter motor.
+In this case, repair
+Connector & terminal
+the following item:
+(T7) No. 9 — (B14) No. 1:
+• Open circuit in
+harness between
+inhibitor
+switch
+connector
+and
+starter motor
+• Poor contact of
+coupling connector
+CHECK INHIBITOR SWITCH.
+Is the resistance less than 1 Ω? Check the engine Replace the inhibi1) Place the select lever in “P” range and “N”
+control module
+tor switch. <Ref. to
+range.
+(ECM) power sup- 4AT-52, Inhibitor
+2) Measure the resistance between inhibitor
+ply and ground
+Switch.>
+switch terminals.
+line. <Ref. to
+Terminals
+EN(H4DO)(diag)No. 6 — No. 9:
+75, CHECK
+POWER SUPPLY
+AND GROUND
+LINE OF ENGINE
+CONTROL MODULE (ECM), Diagnostics for Engine
+Starting Failure.>
+
+EN(H4DO)(diag)-73
+
+12FO_US.book
+
+74 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+14
+
+15
+
+16
+
+17
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN STARTER RE- Is the voltage 10 V or more?
+Go to step 15.
+LAY AND CLUTCH START SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from clutch start
+switch.
+3) Install the starter relay.
+4) Turn the ignition switch to START.
+5) Measure the voltage between the clutch
+start switch connector and chassis ground.
+Connector & terminal
+(B106) No. 1 (+) — Chassis ground (–):
+CHECK CLUTCH START SWITCH.
+Is the resistance less than 1 Ω? Go to step 16.
+Measure the resistance between clutch start
+switch terminals while depressing the clutch
+pedal.
+Terminals
+No. 1 — No. 2:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 17.
+CLUTCH START SWITCH.
+Measure the resistance of harness between
+ECM and clutch start switch connector.
+Connector & terminal
+(B135) No. 26 — (B106) No. 2:
+CHECK HARNESS BETWEEN STARTER RE- Is the resistance less than 1 Ω? Check the engine
+LAY AND STARTER MOTOR.
+control module
+Measure the resistance of harness between
+(ECM) power supply and ground
+starter relay connector and starter motor.
+line. <Ref. to
+Connector & terminal
+EN(H4DO)(diag)(B225) No. 10 — (B14) No. 1:
+75, CHECK
+POWER SUPPLY
+AND GROUND
+LINE OF ENGINE
+CONTROL MODULE (ECM), Diagnostics for Engine
+Starting Failure.>
+
+EN(H4DO)(diag)-74
+
+No
+Repair the open
+circuit in harness
+between starter
+relay connector
+and clutch start
+switch connector.
+
+Replace the clutch
+start switch. <Ref.
+to CL-26, Clutch
+Switch.>
+
+Repair the open
+circuit of harness
+between ECM and
+clutch start switch
+connector.
+Repair the open
+circuit of the harness between
+starter relay connector and starter
+motor.
+
+12FO_US.book
+
+75 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for Engine Starting Failure
+ENGINE (DIAGNOSTICS)
+
+C: CHECK POWER SUPPLY AND GROUND LINE OF ENGINE CONTROL MODULE (ECM)
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+SBF-7
+
+37
+38
+
+4
+
+3
+No. 13
+
+39
+40
+
+B72
+
+IGNITION
+SWITCH
+
+BATTERY
+
+No. 12
+
+B220
+
+SBF-6
+3
+
+C2
+C30
+
+B13
+C1
+D7
+
+1
+
+MAIN SBF
+
+A: B134
+B: B135
+ECM
+C: B136
+
+D3
+
+A6
+
+A4
+40
+
+37
+
+36
+
+A3
+35
+
+34
+
+D1
+
+D: B137
+
+B21
+E2
+
+E
+
+E
+
+E
+
+A: B134
+B21
+B72
+
+1 2 3
+4 5 6
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+B: B135
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+D: B137
+
+B220
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08816
+
+1
+
+Step
+Check
+Yes
+CHECK MAIN RELAY.
+Is the resistance less than 1 Ω? Go to step 2.
+1) Turn the ignition switch to OFF.
+2) Remove the main relay.
+3) Connect the battery to main relay terminals
+No. 39 and No. 40.
+4) Measure the resistance between main relay
+terminals.
+Terminals
+No. 37 — No. 38:
+
+EN(H4DO)(diag)-75
+
+No
+Replace the main
+relay. <Ref. to
+FU(H4DO)-103,
+Main Relay.>
+

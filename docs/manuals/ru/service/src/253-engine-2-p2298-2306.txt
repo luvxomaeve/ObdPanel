@@ -1,0 +1,928 @@
+12FO_US.book
+
+144 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+2. ENABLE CONDITION
+Monitor 1
+Secondary Parameters
+Battery voltage
+Ambient pressure
+Fuel tank pressure
+
+Elapsed time after previous EVAP monitor was
+finished/canceled
+Total time of canister purge operation
+Learning value of EVAP concentration
+Engine speed
+
+Intake manifold vacuum
+(= ambient pressure – intake manifold pressure)
+Vehicle speed
+Closed loop air fuel ratio control
+Fuel temperature
+Intake air temperature
+Fuel level
+
+Enable Conditions
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+≥ –4 kPa (–30 mmHg, –1.2 inHg)
+and
+< 2.7 kPa (20 mmHg, 0.8 inHg)
+≥ 230000 ms
+≥ 120000 ms
+< 0.08
+≥ 1050 rpm
+and
+< 6500 rpm
+≥ 13.3 kPa (100 mmHg, 3.9 inHg)
+
+≥ 32 km/h (19.9 MPH)
+Active
+< 45 °C (113 °F)
+≥ –10 °C (14 °F)
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+and
+< 54.4 2 (14.37 US gal, 11.97 Imp gal)
+
+Monitor 2 (first idle condition)
+Secondary Parameters
+Battery voltage
+Ambient pressure
+Soak time
+Accumulated intake air mass after engine start
+Closed loop air fuel ratio control
+Fuel level
+
+Fuel temperature
+Fuel tank pressure
+
+Adapted fuel tank pressure
+
+Engine speed
+
+Intake manifold vacuum
+(= ambient pressure – intake manifold pressure)
+Vehicle speed
+Idle switch
+Intake air temperature
+
+Enable Conditions
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+≥ 18000 s
+≥ Map 13
+Active
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+and
+< 54.4 2 (14.37 US gal, 11.97 Imp gal)
+< 35 °C (95 °F)
+≥ –0.7 kPa (–5.181 mmHg, –0.2 inHg)
+and
+< 0.7 kPa (5.181 mmHg, 0.2 inHg)
+≥ –0.3 kPa (–2.161 mmHg, –0.1 inHg)
+and
+< 0.3 kPa (2.161 mmHg, 0.1 inHg)
+≥ 1000 rpm
+and
+< 2000 rpm
+≥ 13.3 kPa (100 mmHg, 3.9 inHg)
+
+< 2 km/h (1.2 MPH)
+ON
+≥ –10 °C (14 °F)
+
+GD(H4DOTC)-144
+
+12FO_US.book
+
+145 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Monitor 2 (vehicle running condition)
+Secondary Parameters
+Battery voltage
+Ambient pressure
+Elapsed time after previous EVAP monitor was
+finished/canceled
+Total time of canister purge operation
+Fuel temperature
+Fuel level
+
+Intake air temperature
+Vehicle speed
+All conditions below are satisfied
+• Fuel tank pressure
+
+• Engine speed
+
+• Intake manifold vacuum
+(= ambient pressure – intake manifold pressure)
+• Closed loop air fuel ratio control
+• Short term fuel trim
+• Fuel level with large smoothing coefficient –
+Fuel level with small smoothing coefficient
+• Learning value of EVAP density
+
+Enable Conditions
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+≥ 60000 ms
+≥ 120000 ms
+< 55 °C (131 °F)
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+and
+< 54.4 2 (14.37 US gal, 11.97 Imp gal)
+≥ –10 °C (14 °F)
+≥ 30 km/h (18.6 MPH)
+≥ 5000 ms
+≥ –0.7 kPa (–5 mmHg, –0.2 inHg)
+and
+< 1.4 kPa (10.7 mmHg, 0.4 inHg)
+≥ 1050 rpm
+and
+< 4000 rpm
+≥ 13.3 kPa (100 mmHg, 3.9 inHg)
+
+Active
+> 0.9
+< Map 14
+< 0.08
+
+Map 13 (Accumulated intake air mass after engine start)
+Engine coolant temperature at
+start
+°C (°F)
+
+–10
+(14)
+
+0
+(32)
+
+10
+(50)
+
+20
+(68)
+
+30
+(86)
+
+40
+(104)
+
+50
+(122)
+
+60
+(140)
+
+70
+(158)
+
+Accumulated intake air mass
+after engine start
+g (oz)
+
+420
+(14.81)
+
+380
+(13.4)
+
+350
+(12.34)
+
+320
+(11.29)
+
+300
+(10.58)
+
+280
+(9.88)
+
+260
+(9.17)
+
+210
+(7.41)
+
+150
+(5.29)
+
+Map 14 (Threshold value the fuel slosh detection)
+Fuel Level
+2 (US gal, Imp gal)
+
+0 (0, 0)
+
+10 (2.64,
+2.2)
+
+20 (5.28,
+4.4)
+
+30 (7.93,
+6.6)
+
+40
+(10.57,
+8.8)
+
+45
+(11.89,
+9.9)
+
+50
+(13.21,
+11)
+
+60
+(15.85,
+13.2)
+
+Fuel level change for detection
+of fuel slosh
+2 (US gal, Imp gal)
+
+6.5 (1.72,
+1.43)
+
+6.5 (1.72,
+1.43)
+
+6.5 (1.72,
+1.43)
+
+6.5 (1.72,
+1.43)
+
+6.5 (1.72,
+1.43)
+
+7.5 (1.98,
+1.65)
+
+9 (2.38,
+1.98)
+
+9 (2.38,
+1.98)
+
+GD(H4DOTC)-145
+
+12FO_US.book
+
+146 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. GENERAL DRIVING CYCLE
+Monitor 1
+Perform the diagnosis when the cumulative time of canister purge after engine start becomes 120 seconds
+or more, at a vehicle speed of 32 km/h (20 MPH) or more.
+If judgment cannot be made, repeat the diagnosis after a predetermined interval has passed.
+Monitor 2 (first idle condition)
+Perform the diagnosis only once at the fast idle (the idling before starting to move) after soaking of 5 hours
+or more, in conditions that A/F feedback has been executed and catalytic converter has been warmed up (approx. 25 seconds after engine start).
+If judgment cannot be made, or the diagnosis cannot be performed at fast idle, do not repeat the diagnosis
+in this driving cycle.
+Monitor 2 (vehicle running condition)
+Perform this procedure only when the diagnosis cannot be completed at fast idle.
+Perform the diagnosis when the cumulative time of canister purge after engine start becomes 120 seconds
+or more, at a vehicle speed of 30 km/h (18.6 MPH) or more.
+If judgment cannot be made, repeat the diagnosis after a predetermined interval has passed.
+
+GD(H4DOTC)-146
+
+12FO_US.book
+
+147 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+4. DIAGNOSTIC METHOD
+• Monitor 1
+• CPC valve stuck open
+At the beginning of the Monitor 1, system performs CPC valve stuck open monitor in Mode Z. CPC valve and
+CCV are closed and the fuel tank pressure is monitored. The pressure transition over a calibrated time is then
+used to determine if the CPC valve is stuck open.
+CPC valve stuck open test at Mode Z of Monitor 1
+
+Mode Z
+
+Mode A
+
+(A)
+CPC no r mal
+Fuel tank pressure
+
+Pressure dif ference in Mode Z
+CPC stu c k open
+closed
+CCV
+open
+
+open
+
+closed
+CPC
+EN-09349
+
+(A)
+
+3000 ms
+
+Judgment
+• Pressure difference in Mode Z < 0.9 kPa (6.5 mmHg, 0.3 inHg) → Fail [CPC valve stuck open]: P0457
+• Pressure difference in Mode Z ≥ 0.4 kPa (3 mmHg, 0.1 inHg) → Pass → move to Mode A
+• Fuel cap loose/off and CPC valve stuck close
+Fuel cap loose/off and CPC valve stuck close monitor is performed in Mode B of Monitor 1. The engine lowers the fuel tank pressure using intake manifold vacuum via the operation of the CPC valve. The pressure
+transition over a calibrated time is then used to determine if the Fuel cap loose/off or CPC valve stuck closed.
+
+GD(H4DOTC)-147
+
+12FO_US.book
+
+148 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Fuel cap off or CPC stuck close at Mode B of Monitor 1
+Mode Z
+
+Mode A
+
+Mode B
+
+(A)
+
+(B)
+
+AVE . 7 s
+
+Mode C
+
+Fuel tank
+pressure
+
+(Min . tank pressure in Mode B)
+- (Ini . Tank pressure in Mode B)
+CPC & Fuel cap no r mal
+
+Fuel cap off or CPC stu c k closed
+
+Mode B
+(C)
+
+Target P
+(D)
+closed
+
+CCV
+open
+
+Fuel cap off or CPC stu c k closed
+open
+
+open
+
+closed
+
+CPC
+closed
+CPC & Fuel cap no r mal
+EN-09350
+
+(A)
+(D)
+
+3000 ms
+–1.4 kPa (–10.5 mmHg, –0.4
+inHg)
+
+(B)
+
+10000 ms
+
+(C)
+
+10000 ms
+
+Judgment
+• Elapsed time in Mode B ≥ 10000 ms and (Minimum tank pressure in Mode B) – (Initial tank pressure in
+Mode B) > –0.3 kPa (–2.5 mmHg, –0.1 inHg) → Fail [Fuel cap off or CPC valve stuck close]: P0457
+• Fuel tank pressure ≤ –1.4 kPa (–10.5 mmHg, –0.4 inHg) → Pass → move to Mode C
+Fuel cap loose at Mode B of Monitor 1
+Mode Z
+
+Mode A
+
+Mode B
+
+(A)
+
+(B)
+
+AVE . 7 s
+
+Mode C
+
+Fuel tank
+pressure
+Fuel cap loose
+CPC & Fuel cap no r mal
+
+Target P
+(D)
+
+Mode B
+
+closed
+
+(C)
+
+open
+
+CCV
+
+Fuel cap loose
+open
+
+open
+
+closed
+
+CPC
+closed
+CPC & Fuel cap no r mal
+EN-09351
+
+(A)
+(D)
+
+3000 ms
+–1.4 kPa (–10.5 mmHg, –0.4
+inHg)
+
+(B)
+
+10000 ms
+
+(C)
+
+10000 ms + 25000 ms
+
+Judgment
+• Elapsed time in Mode B ≥ 10000 ms + 25000 ms → Fail [Fuel cap loose]: P0457
+• Fuel tank pressure ≤ –1.4 kPa (–10.5 mmHg, –0.4 inHg) → Pass → move to Mode C
+
+GD(H4DOTC)-148
+
+12FO_US.book
+
+149 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• 0.040 inch leak check
+0.040 inch evaporative leak monitor is executed through Mode A to Mode D of Monitor 1. The engine lowers
+the fuel tank pressure using intake manifold vacuum via the canister purge operation during engine running.
+Once the tank pressure reaches a calibrated target (below atmospheric pressure) the purge valve is closed
+and the fuel tank pressure is monitored. The pressure transition over a calibrated time period is then used to
+determine if the fuel tank system has a leak.
+0.040 inch EVAP monitor test
+Final judgment
+Mode Z
+
+Mode A
+
+Mode B
+
+Mode C
+
+Mode D
+
+(A)
+
+(B)
+
+AVE . 7 s
+
+AVE . 7 s
+
+(C)
+
+Fuel tank
+pressure
+
+Positi ve
+
+evpp1
+
+evpp2 (Leak)
+Negati ve
+evpp2 (No leak)
+
+(E)
+(D)
+closed
+
+open
+
+open
+
+CCV
+
+open
+open
+
+closed
+
+closed
+
+CPC
+EN-09352
+
+(A)
+(D)
+
+3000 ms
+–1.4 kPa (–10.5 mmHg, –0.4
+inHg)
+
+(B)
+(E)
+
+10000 ms
+–1.4 kPa (–10.5 mmHg, –0.4
+inHg)
+
+Judgment
+• evpp2 – 1.5 × evpp1 > Map 1 → Fail [0.040 inch Leak]: P0442
+• evpp2 – 1.5 × evpp1 ≤ Map 1 → Pass [No Leak]
+
+GD(H4DOTC)-149
+
+(C)
+
+10000 ms
+
+12FO_US.book
+
+150 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Monitor 2 (first idle condition)
+0.020 inch leak check at first idle condition
+An intrusive evaporative leak monitor test is run following the first engine start after a calibrated engine off
+soak period. The engine lowers the fuel tank pressure using intake manifold vacuum via the purge valve operation during engine idle. Once the tank pressure reaches a calibrated target (below atmospheric pressure)
+the purge valve is closed and the fuel tank pressure is monitored. The pressure transition over a calibrated
+time period is then used to determine if the fuel tank system has a leak.
+Intrusive EVAP Monitor test at first Idle
+Final judgment
+Engine Sta rt
+
+Positi ve
+Mode A
+
+Mode B
+
+Mode C
+
+Mode D
+
+(A)
+
+AVE . 13 s
+
+(AVE . 10 s or 21 s)
+
+(B)
+
+P1
+Fuel tank
+pressure
+
+Negati ve
+
+Del ay (C)
+
+P2 (Leak)
+P2 (No leak)
+
+Target P
+(D)
+
+closed
+open
+
+open
+CCV
+closed
+
+open
+
+closed
+
+CPC
+EN-09353
+
+(A)
+(D)
+
+128 ms or 10000 ms
+–1.3 kPa (–10 mmHg, –0.4 inHg)
+
+(B)
+
+10000 ms
+
+Judgment
+•
+P2 – P1 > Map 5 or Map 7 → Fail [0.020 inch Leak]: P0456
+•
+P2 – P1 ≤ Map 6 or Map 8 → Pass [No Leak]
+
+GD(H4DOTC)-150
+
+(C)
+
+2000 ms or 10000 ms
+
+12FO_US.book
+
+151 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Monitor 2 (vehicle running condition)
+0.020 inch Monitor during Vehicle Running (moving) Conditions
+While the vehicle is vehicle running, the diagnostic intrusively pulls-down the fuel tank pressure using manifold vacuum via the purge valve. Once the tank pressure reaches a calibrated target (below atmospheric
+pressure) the purge valve is closed and the fuel tank pressure is monitored. The pressure transition over a
+calibrated time period is then used to determine if the fuel tank system has a leak.
+Intrusive EVAP Monitor Test (Vehicle Running)
+
+Mode A-1
+(Ave . 7 s)
+
+Mode A-2
+(A)
+
+Mode B
+(Ave . 22 s)
+
+Mode C
+(Ave . 5 s)
+
+Mode D
+(Ave . 134 s)
+Positi ve
+
+P1
+Fuel tank
+pressure
+
+Negati ve
+ptepap1 (Leak)
+ptepap1 (No Leak)
+
+Target P
+(B)
+ptepap1: fuel tank pressure compensated by “P1 ”
+
+closed
+open
+open
+
+open
+
+CCV
+open
+
+open
+closed
+
+closed
+
+CPC
+
+Leak
+
+No Leak
+
+ptepap1sum
+
+ptepap1sum: the inte gr ated pressure change compensated by “P1 ”
+
+EN-09354
+
+(A)
+
+30000 ms
+
+(B)
+
+–2 kPa (–15 mmHg, –0.6 inHg)
+
+Judgment
+• ptepap1sum > Map 11 → Fail [0.020 inch Leak]: P0456
+• ptepap1sum ≤ Map 12 → Pass [No Leak]
+
+GD(H4DOTC)-151
+
+12FO_US.book
+
+152 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BX:DTC P0447 EVAPORATIVE EMISSION CONTROL SYSTEM VENT CONTROL
+CIRCUIT OPEN
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the drain valve.
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(19)
+
+(14)
+
+(9)
+
+(10)
+
+(15)
+
+(11)
+
+(16)
+
+(12)
+
+(8)
+
+(13)
+
+(17)
+
+(7)
+
+(4)
+
+(5)
+
+(2)
+
+(1)
+
+(19)
+
+(6)
+
+(18)
+
+(3)
+EN-02294
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Bobbin
+Coil
+Diode
+Stator core
+End plate
+Body
+Yoke
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Magnetic plate
+Shaft
+Plate
+Valve
+Housing
+Filter
+Retainer
+
+(15)
+(16)
+(17)
+(18)
+(19)
+
+Diaphragm
+Movable core
+Spring
+Cover
+O-ring
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+≥ 1 second
+Low
+
+Time Needed for Diagnosis: 2500 ms
+
+GD(H4DOTC)-152
+

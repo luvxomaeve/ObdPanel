@@ -1,0 +1,623 @@
+12FO_US.book
+
+111 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Noise
+MECHANICAL
+
+26.Engine Noise
+A: INSPECTION
+Type of sound
+Regular clicking sound
+
+Heavy and dull clank
+
+Condition
+Sound increases as engine
+speed increases.
+Oil pressure is low.
+Oil pressure is normal.
+
+High-pitched clank
+
+Sound is noticeable when
+accelerating with an overload
+condition.
+
+Sound is reduced when the
+Clank when engine speed is
+fuel injector connector of the
+between 1,000 and 2,000 rpms.
+noisy cylinder is disconnected.*
+Sound is reduced when the
+fuel injector connector of the
+Knocking sound when engine is noisy cylinder is disconnected.*
+operating under idling speed
+Sound is not reduced if each
+and engine is warm
+fuel injector connector is disconnected in turn.*
+Squeaky sound
+—
+Rubbing sound
+—
+Gear scream when starting
+—
+engine
+Sound like polishing glass with
+—
+a dry cloth
+Hissing sound
+
+—
+
+Timing belt noise
+
+—
+
+Valve noise
+
+—
+
+Possible cause
+• Valve mechanism is defective.
+• Incorrect valve clearance
+• Worn camshaft
+• Broken valve spring
+• Worn crankshaft main bearing
+• Worn connecting rod bearing (large end)
+• Damaged engine mounting
+• Ignition timing advanced
+• Accumulation of carbon inside combustion chamber
+• Wrong heat range of spark plug
+• Improper octane value gasoline
+• Worn crankshaft main bearing
+• Worn connecting rod bearing (large end)
+• Worn cylinder liner and piston ring
+• Broken or stuck piston ring
+• Worn piston pin and hole at piston end of connecting rod
+• Unusually worn valve lifter
+• Worn cam sprocket
+• Worn camshaft journal bore in cylinder head
+• Insufficient generator lubrication
+• Poor contact of generator brush and rotor
+• Defective ignition starter switch
+• Worn gear and starter pinion
+• Loose V-belt
+• Defective water pump shaft
+• Insufficient compression
+• Air leakage in air intake system, hose, connection or manifold
+• Loose timing belt
+• Timing belt contacting with adjacent part
+• Incorrect valve clearance
+
+* When disconnecting the fuel injector connector, the malfunction indicator light illuminates and DTC is stored in ECM memory.
+Therefore, perform the Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55, OPERATION, Clear Memory Mode.> and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.> after connecting the fuel injector connector.
+
+ME(H4DOTC)-111
+
+12FO_US.book
+
+112 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Noise
+MECHANICAL
+
+ME(H4DOTC)-112
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EXHAUST
+
+EX(H4DOTC)
+1.
+2.
+3.
+4.
+5.
+6.
+
+Page
+General Description ...................................................................................2
+Front Exhaust Pipe .....................................................................................5
+Center Exhaust Pipe ..................................................................................7
+Joint Pipe .................................................................................................11
+Rear Exhaust Pipe ...................................................................................12
+Muffler ......................................................................................................14
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXHAUST
+
+1. General Description
+A: COMPONENT
+1. FRONT EXHAUST PIPE
+
+T3
+
+(12)
+
+T1
+
+T3
+
+T3
+B
+
+T1
+(2)
+
+(1)
+A
+
+T3
+
+(11)
+
+(3)
+B
+
+(13)
+
+(10)
+
+A
+
+T2
+
+(1)
+(8)
+
+T4
+
+T3
+
+(6)
+
+(4)
+
+(7)
+(5)
+(15)
+
+(14)
+
+(9)
+T1
+
+T2
+T1
+
+EX-02726
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Gasket
+Exhaust manifold RH upper cover
+Exhaust manifold RH
+Exhaust manifold RH lower cover
+Gasket
+Front exhaust pipe
+Gasket
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Exhaust manifold LH inner cover
+Exhaust manifold LH outer cover
+Gasket
+Joint pipe
+Gasket
+Front oxygen (A/F) sensor
+Exhaust manifold LH
+
+EX(H4DOTC)-2
+
+(15)
+
+Ground cable
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 19 (1.9, 14.0)
+T2: 40 (4.1, 29.5)
+T3: 42.5 (4.3, 31.3)
+T4: <Ref. to FU(H4DOTC)-53,
+INSTALLATION, Front Oxygen
+(A/F) Sensor.>
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXHAUST
+
+2. CENTER AND REAR EXHAUST PIPE, AND MUFFLER
+(20)
+
+(13)
+
+T1
+(13)
+(19)
+
+(16)
+
+(17)
+
+(17)
+
+(13)
+
+(18)
+
+(20)
+
+T8
+T8
+
+(16)
+T8
+
+(13)
+
+(17)
+
+T1
+(13)
+
+(11)
+
+(15)
+(14)
+
+T8
+(12)
+
+(10)
+
+(8)
+T9
+
+T2
+A
+
+(17)
+
+(6)
+
+T3
+
+T7
+A
+
+(1)
+(4)
+
+T7
+
+T3
+T7
+
+(3)
+
+(9)
+
+(5)
+(7)
+
+T5
+(2)
+T6
+
+T4
+
+(21)
+EX-02766
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+
+Gasket
+Front catalytic converter
+Center exhaust pipe (Front)
+Center exhaust pipe (Rear)
+Gasket
+Center exhaust pipe upper cover
+Clamp
+Rear oxygen sensor
+Rear catalytic converter
+Gasket
+
+(11)
+
+Rear exhaust pipe
+
+(12)
+(13)
+(14)
+(15)
+(16)
+(17)
+(18)
+(19)
+(20)
+(21)
+
+Chamber
+Cushion rubber
+Spring
+Bolt
+Gasket
+Self-locking nut
+Muffler LH
+Muffler RH
+Muffler cutter
+Hanger bracket
+
+EX(H4DOTC)-3
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.8, 5.5)
+T2: 13 (1.3, 9.6)
+T3: 18 (1.8, 13.3)
+T4: 23 (2.3, 17.0)
+T5: 30 (3.1, 22.1)
+T6: 35 (3.6, 25.8)
+T7: 42.5 (4.3, 31.3)
+T8: 48 (4.9, 35.4)
+T9: <Ref. to FU(H4DOTC)-55,
+INSTALLATION, Rear Oxygen
+Sensor.>
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXHAUST
+
+B: CAUTION
+• Wear appropriate work clothing, including a cap,
+protective goggles and protective shoes when performing any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be
+sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and
+nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified
+points.
+• Before disconnecting connectors of sensors or
+units, be sure to disconnect the ground cable from
+the battery.
+• If any fat adheres to the exhaust pipe, wipe it off.
+Otherwise a fire may happen.
+
+EX(H4DOTC)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+2. Front Exhaust Pipe
+A: REMOVAL
+CAUTION:
+Vehicle components are extremely hot after
+driving. Be wary of receiving burns from heated
+parts.
+1) Disconnect the ground cable from battery.
+
+7) While holding the front exhaust pipe with one
+hand, remove the nuts which hold the exhaust
+manifold to the cylinder head exhaust port and remove the front exhaust pipe.
+
+EX-02254
+
+IN-00203
+
+2) Lift up the vehicle.
+3) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+4) Remove the front oxygen (A/F) sensor. <Ref. to
+FU(H4DOTC)-53, REMOVAL, Front Oxygen (A/F)
+Sensor.>
+5) Remove the exhaust manifold RH lower cover
+and exhaust manifold LH cover.
+
+EX-00005
+
+B: INSTALLATION
+1) Install the front exhaust pipe.
+NOTE:
+Use a new gasket.
+Tightening torque:
+40 N·m (4.1 kgf-m, 29.5 ft-lb)
+
+EX-02336
+
+6) Remove the bolts and nuts which hold joint pipe
+onto exhaust manifold RH.
+
+EX-02254
+
+EX-00018
+
+EX-00005
+
+EX(H4DOTC)-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+2) Install the joint pipe to the exhaust manifold RH.
+NOTE:
+Use a new gasket.
+
+2) Remove the exhaust manifold RH and the exhaust manifold LH from the front exhaust pipe.
+
+Tightening torque:
+42.5 N·m (4.3 kgf-m, 31.3 ft-lb)
+
+(B)
+
+(D)
+
+(C)
+
+(A)
+(E)
+
+EX-02729
+
+EX-00018
+
+3) Install the exhaust manifold RH lower cover and
+exhaust manifold LH cover.
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Front exhaust pipe
+Exhaust manifold RH
+Exhaust manifold LH
+Gasket
+Gasket
+
+D: ASSEMBLY
+1) Install the exhaust manifold RH and the exhaust
+manifold LH to the front exhaust pipe.
+NOTE:
+Use a new gasket.
+Tightening torque:
+42.5 N·m (4.3 kgf-m, 31.3 ft-lb)
+
+(B)
+EX-02336
+
+4) Install the front oxygen (A/F) sensor. <Ref. to
+FU(H4DOTC)-53, INSTALLATION, Front Oxygen
+(A/F) Sensor.>
+5) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+6) Lower the vehicle.
+7) Connect the battery ground terminal.
+
+(D)
+
+(C)
+
+(A)
+(E)
+
+EX-02730
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+Front exhaust pipe
+Exhaust manifold RH
+Exhaust manifold LH
+Gasket
+Gasket
+
+2) Install the exhaust manifold RH upper cover.
+Tightening torque:
+19 N·m (1.9 kgf-m, 14.0 ft-lb)
+IN-00203
+
+C: DISASSEMBLY
+1) Remove the exhaust manifold RH upper cover.
+
+E: INSPECTION
+1) Check the connections and welds for exhaust
+leaks.
+2) Make sure there are no holes or rusting.
+
+EX(H4DOTC)-6
+

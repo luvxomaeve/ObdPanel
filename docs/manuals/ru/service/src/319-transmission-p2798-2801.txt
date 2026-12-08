@@ -1,0 +1,359 @@
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Pedal
+CLUTCH SYSTEM
+
+10.Clutch Pedal
+
+C: DISASSEMBLY
+
+A: REMOVAL
+
+1) Remove the clutch switches.
+2) Remove the clip, assist spring, assist rod A, assist rod B, assist bushing, clutch clevis pin and
+bushing.
+
+1) Disconnect the ground cable from battery.
+2) Remove the steering column. <Ref. to PS-16,
+REMOVAL, Steering Column.>
+3) Disconnect the connector from the stop light
+switch and clutch switch.
+4) Remove the snap pins from clevis pins which secure the lever to the push rod and operating rod.
+5) Pull out the clevis pins which secures the lever to
+the push rod and operating rod.
+
+(G)
+(A)
+
+(D)
+(E)
+(B)
+(F)
+
+(A)
+
+CL-00692
+
+(D)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+(D)
+(C)
+
+(C)
+
+(B)
+
+CL-00618
+
+(A)
+(B)
+(C)
+(D)
+
+(C)
+
+Clip
+Assist spring
+Assist rod A
+Assist rod B
+Assist bushing
+
+(F) Clutch clevis pin
+(G) Bushing
+
+Operating rod
+Push rod
+Snap pin
+Clevis pin
+
+3) Remove the spring pin and lever.
+(B)
+
+6) Remove the air intake boot assembly. <Ref. to
+IN(H4DO)-13, REMOVAL, Air Intake Boot.>
+7) Remove the nut which secures the clutch master
+cylinder.
+(A)
+
+CL-00693
+
+(A) Spring pin
+(B) Lever
+
+4) Remove the clutch pedal and pedal bushings.
+(B)
+
+CL-00676
+
+8) Remove the bolts and nuts which secure the
+brake pedal and clutch pedal, and remove the pedal assembly.
+
+(B)
+
+B: INSTALLATION
+1) Install in the reverse order of removal.
+CAUTION:
+Always use a new clevis pin.
+2) Adjust the clutch pedal after installation. <Ref. to
+CL-23, ADJUSTMENT, Clutch Pedal.>
+3) Adjust the clutch switch. <Ref. to CL-28, ADJUSTMENT, Clutch Switch.>
+
+CL-22
+
+(A)
+CL-00694
+
+(A) Clutch pedal
+(B) Pedal bushing
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Pedal
+CLUTCH SYSTEM
+
+5) Remove the stopper and clutch pedal pad from
+the clutch pedal.
+
+(A)
+
+F: ADJUSTMENT
+1) If the full stroke of the clutch pedal is not within
+the specified value, loosen the lock nuts of the
+clutch switch and adjust the full stroke of the clutch
+pedal with the clutch switch.
+CAUTION:
+When adjusting the full stroke of clutch pedal,
+do not turn the clutch switch.
+
+(B)
+
+NOTE:
+If the clutch switch cannot adjust the full stroke of
+clutch pedal to the specified value, adjust it by turning the master cylinder push rod.
+
+CL-00670
+
+(A) Stopper
+(B) Clutch pedal pad
+
+Clutch pedal full stroke A:
+130 — 135 mm (5.12 — 5.31 in)
+
+D: ASSEMBLY
+1) Attach the stopper and pedal pad to the clutch
+pedal.
+2) Install the clutch switch to the pedal bracket.
+3) Clean the pedal bushing holes of the clutch pedal and the brake pedal, apply grease, and install the
+pedal bushings.
+4) Install the clutch pedal, brake pedal and lever to
+the pedal bracket, and fix with a spring pin.
+5) Install the assist rod A, assist rod B, assist bushing and assist spring to the clutch pedal and pedal
+bracket.
+
+E: INSPECTION
+Move the clutch pedal in the lateral direction with a
+force of approximately 10 N (1 kgf, 2 lbf) to check
+that the clutch pedal deflection is within the service
+limit.
+
+Tightening torque:
+T: 8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+T
+
+A
+CL-00679
+
+2) Loosen the push rod lock nuts of the master cylinder.
+
+CAUTION:
+If the deflection exceeds the service limit, replace the clutch pedal assembly with a new
+part.
+
+(A)
+
+Deflection of the clutch pedal:
+Service limit
+4.0 mm (0.157 in) or less
+
+CL-00681
+
+(A) Push rod lock nut
+
+(A)
+
+(B)
+
+CL-00098
+
+(A) Clutch pedal
+(B) Brake pedal
+
+CL-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Pedal
+CLUTCH SYSTEM
+
+3) Rotate the push rod to adjust.
+
+10) Tighten the push rod lock nut of the master cylinder.
+Tightening torque:
+T: 10 N·m (1.0 kgf-m, 7.4 ft-lb)
+
+(A)
+
+T
+(B)
+CL-00682
+
+(A) In the longer direction
+(B) In the shorter direction
+CL-00683
+
+4) Make sure that the clutch pedal contacts the
+clutch pedal bracket stopper when the clutch pedal
+is at the maximum stroke position.
+5) Make sure that the clutch pedal contacts the
+clutch switch side when the pedal is released.
+6) Turn the push rod to shorten until a clearance is
+gained on the clutch switch side.
+
+11) Depress and release the clutch pedal two or
+three times to ensure that the clutch pedal and release lever operate smoothly. If the clutch pedal
+and release lever do not operate smoothly, bleed
+air from the clutch hydraulic system. <Ref. to CL21, Clutch Fluid Air Bleeding.>
+12) Measure the clutch pedal full stroke length
+again to ensure that it is within specifications. If it is
+not within specifications, repeat adjustment procedures again from the beginning.
+Clutch pedal full stroke:
+130 — 135 mm (5.12 — 5.31 in)
+13) Push the release lever until the operating cylinder push rod retracts. Make sure that the clutch fluid level in the reservoir tank increases. If the clutch
+fluid level increases, the hydraulic clutch is properly
+adjusted. If the clutch fluid level does not increase
+or the push rod does not retract, replace the master
+cylinder with a new part. <Ref. to CL-17, Master
+Cylinder.>
+
+(A)
+(B)
+
+CL-00695
+
+(A) Clutch switch
+(B) Stopper
+
+7) Turn the push rod to lengthen until clutch pedal
+contacts the clutch switch.
+8) Turn further in the direction that will shorten the
+push rod by 270°.
+
+(1)
+
+(2)
+
+(A)
+(3)
+
+(1) Push rod
+(2) Release lever
+(3) Operating cylinder
+
+(B)
+CL-00682
+
+(A) In the longer direction
+(B) In the shorter direction
+
+9) Check that the clevis pin moves smoothly by
+moving it in the left and right directions.
+
+CL-24
+
+CL-00227
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clutch Pedal
+CLUTCH SYSTEM
+
+14) Push the release lever until the operating cylinder push rod retracts. Check that the clutch fluid
+level in the reservoir tank increases.
+
+(1)
+
+(3)
+
+(2)
+
+CL-00227
+
+(1) Push rod
+(2) Release lever
+(3) Operating cylinder
+
+15) If the clutch fluid level increases, hydraulic
+clutch play is correct.
+16) If the clutch fluid level does not increase or
+push rod does not retract, readjust the clutch pedal.
+17) Check the clutch fluid level using the scale on
+the outside of the reservoir tank. If the clutch fluid
+level is below “MIN”, fill the clutch fluid up to “MAX”
+level.
+Recommended clutch fluid:
+New FMVSS No. 116 DOT3 or DOT4
+(A)
+
+(C)
+MA X
+MIN
+
+(B)
+
+CL-00567
+
+(A) Reservoir tank
+(B) MIN. level
+(C) MAX. level
+
+CL-25
+

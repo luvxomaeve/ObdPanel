@@ -1,0 +1,437 @@
+12FO_US.book
+
+127 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+13) Install the rear planetary carrier to the low
+clutch drum.
+
+16) Install the thrust needle bearing in the correct
+direction.
+
+(A)
+(A)
+(C)
+
+(D)
+
+(B)
+(B)
+AT-00262
+
+AT-00280
+
+(A) Rear planetary carrier
+(B) Low clutch drum
+
+(A)
+(B)
+(C)
+(D)
+
+14) Install the thrust needle bearing in the correct
+direction.
+
+Thrust needle bearing
+Front planetary carrier
+Rear sun gear side
+Front planetary carrier side
+
+17) Install the front planetary carrier to the low
+clutch drum.
+
+(A)
+(B)
+
+(A)
+
+(B)
+
+AT-02223
+
+(A) Rear sun gear side
+
+AT-00260
+
+(B) Low clutch drum side
+(A) Front planetary carrier
+(B) Low clutch drum
+
+15) Install the rear sun gear in the correct direction.
+(A)
+
+18) Install the snap ring to the low clutch drum.
+
+(A)
+(B)
+(B)
+AT-00261
+
+(A) Rear sun gear
+(B) Rear planetary carrier
+
+AT-00281
+
+(A) Snap ring
+(B) Front planetary carrier
+
+4AT-127
+
+12FO_US.book
+
+128 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+19) Install the needle bearing, and then secure with
+the snap ring.
+(B)
+(A)
+
+3. 2-4 BRAKE
+1) Apply ATF to the D-ring, then install to the 2-4
+brake piston.
+NOTE:
+Use a new D-ring.
+2) Install 2-4 brake piston to 2-4 brake piston retainer.
+NOTE:
+Be careful not to damage the D-ring.
+(A)
+
+(B)
+
+AT-00268
+
+(A) Needle bearing
+(B) Snap ring
+
+20) Install the one-way clutch and one-way clutch
+inner race, then secure with the snap ring.
+21) Set the inner race. Make sure that the clutch
+locks in the clockwise direction and rotates freely in
+the counterclockwise direction.
+
+AT-00288
+
+(A) 2-4 brake piston
+(B) 2-4 brake piston retainer
+
+4. ONE-WAY CLUTCH INNER RACE
+
+(A)
+(B)
+
+1) Install the needle bearing to the inner race using
+the ST and a press.
+ST 398497701
+INSTALLER
+
+AT-00282
+
+(A) Locked
+(B) Rotates freely
+
+ST
+
+AT-00299
+
+4AT-128
+
+12FO_US.book
+
+129 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AT Main Case
+AUTOMATIC TRANSMISSION
+
+2) Install two seal rings to the one-way clutch inner
+race.
+NOTE:
+• Use a new seal ring.
+• Apply vaseline to the groove of inner race and to
+the seal ring.
+(A)
+
+E: INSPECTION
+1. HIGH CLUTCH AND REVERSE CLUTCH
+Check the following items.
+• Drive plate facing for wear or damage
+• Driven plate for discoloration (burned color)
+• Snap ring wear and spring retainer deformation
+• Wear and damage of the lip seal and D-ring
+• Piston and piston check ball operation
+• Check the total end play and adjust it to be within
+specifications. <Ref. to 4AT-94, ADJUSTMENT,
+Oil Pump Housing.>
+
+2. PLANETARY GEAR AND LOW CLUTCH
+
+5. ONE-WAY CLUTCH OUTER RACE
+
+Check the following items.
+• Drive plate facing for wear or damage
+• Driven plate for discoloration (burned color)
+• Snap ring wear and spring retainer deformation
+• Wear and damage of the lip seal and D-ring
+• Check the total end play and adjust it to be within
+specifications. <Ref. to 4AT-94, ADJUSTMENT,
+Oil Pump Housing.>
+
+1) Install the needle bearing, and then secure with
+the snap ring.
+
+3. 2-4 BRAKE
+
+(B)
+
+AT-00298
+
+(A) One-way clutch inner race
+(B) Seal ring
+
+Check the following items.
+• Drive plate facing for wear or damage
+• Driven plate for discoloration (burned color)
+• Snap ring wear, leaf spring setting and breakage, and spring retainer deformation
+• Wear and damage of the lip seal and D-ring
+• Check the total end play and adjust it to be within
+specifications. <Ref. to 4AT-94, ADJUSTMENT,
+Oil Pump Housing.>
+
+(B)
+(A)
+
+4. ONE-WAY CLUTCH
+
+AT-00268
+
+(A) Needle bearing
+(B) Snap ring
+
+2) Install the one-way clutch and one-way clutch inner race, then secure with the snap ring.
+3) Set the inner race. Make sure that the clutch
+locks in the clockwise direction and rotates in the
+counterclockwise direction.
+
+• Snap ring wear and seal ring deformation
+• Check the total end play and adjust it to be within
+specifications. <Ref. to 4AT-94, ADJUSTMENT,
+Oil Pump Housing.>
+
+5. LOW & REVERSE BRAKE
+Check the following items.
+• Drive plate facing for wear or damage
+• Driven plate for discoloration (burned color)
+• Snap ring wear, leaf spring setting and breakage, and spring retainer deformation
+• Lip seal wear and damage
+
+(A)
+(B)
+
+AT-00282
+
+(A) Locked
+(B) Rotates freely
+
+4AT-129
+
+12FO_US.book
+
+130 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Control Device
+AUTOMATIC TRANSMISSION
+
+35.Transmission Control Device
+A: REMOVAL
+1) Remove the transmission assembly from vehicle
+body. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Pull out the torque converter clutch assembly.
+<Ref. to 4AT-72, REMOVAL, Torque Converter
+Clutch Assembly.>
+3) Remove the input shaft.
+4) Lift up the lever on the rear side of transmission
+harness connector, and then remove it from the
+stay.
+5) Disconnect the air breather hose. <Ref. to 4AT70, REMOVAL, Air Breather Hose.>
+6) Remove the inhibitor switch connector from the
+stay.
+7) Wrap vinyl tape around the nipple attached to
+the air breather hose.
+8) Remove the pitching stopper bracket.
+9) Remove the inhibitor switch. <Ref. to 4AT-53,
+REMOVAL, Inhibitor Switch.>
+10) Remove the control valve body assembly.
+<Ref. to 4AT-62, REMOVAL, Control Valve Body.>
+11) Pull out the spring pin of manual plate.
+
+12) Remove the bolts securing select lever, and
+then remove the select lever, manual plate and
+parking rod.
+NOTE:
+Be careful not to damage the lips of press-fitted oil
+seal in the case.
+(A)
+
+(C)
+(D)
+(B)
+
+AT-04845
+
+(A)
+(B)
+(C)
+(D)
+
+Bolt
+Range select lever
+Manual plate
+Parking rod
+
+13) Remove the detent spring.
+
+AT-04846
+AT-04847
+
+B: INSTALLATION
+1) Install the detent spring to the transmission
+case.
+Tightening torque:
+6 N·m (0.6 kgf-m, 4.4 ft-lb)
+
+AT-04846
+
+4AT-130
+
+12FO_US.book
+
+131 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Control Device
+AUTOMATIC TRANSMISSION
+
+2) Insert the range select lever, and tighten the
+bolts.
+Tightening torque:
+6 N·m (0.6 kgf-m, 4.4 ft-lb)
+
+8) Install and adjust the inhibitor switch. <Ref. to
+4AT-52, Inhibitor Switch.>
+9) Insert the inhibitor switch connector and transmission harness connector onto the stay.
+(B)
+
+(A)
+
+AT-01351
+
+AT-04849
+
+3) Insert the manual plate and parking rod.
+
+(A) Transmission harness connectors
+(B) Inhibitor switch connector
+
+(A)
+
+10) Install the air breather hose. <Ref. to 4AT-70,
+INSTALLATION, Air Breather Hose.>
+11) Apply ATF to the O-ring, insert the input shaft
+while rotating the shaft slowly by hand, and check
+the amount of protrusion.
+
+(C)
+(D)
+(B)
+
+NOTE:
+Use new O-rings.
+AT-04845
+
+Normal protrusion A:
+50 — 55 mm (1.97 — 2.17 in)
+
+(A) Bolt
+(B) Range select lever
+(C) Manual plate
+(D) Parking rod
+
+A
+
+4) Drive the spring pin into the manual plate.
+NOTE:
+Use new spring pin.
+AT-02384
+
+12) Install the torque converter clutch assembly.
+<Ref. to 4AT-72, INSTALLATION, Torque Converter Clutch Assembly.>
+13) Install the transmission assembly to the vehicle. <Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+C: INSPECTION
+
+AT-04847
+
+5) Install the oil pan and the control valve assembly. <Ref. to 4AT-63, INSTALLATION, Control
+Valve Body.>
+6) Turn over the transmission case to its original
+position.
+7) Install the pitching stopper bracket.
+
+Make sure that the manual lever and detent spring
+are not worn or otherwise damaged.
+
+Tightening torque:
+41 N·m (4.2 kgf-m, 30.2 ft-lb)
+
+4AT-131
+
+12FO_US.book
+
+132 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Control Device
+AUTOMATIC TRANSMISSION
+
+4AT-132
+

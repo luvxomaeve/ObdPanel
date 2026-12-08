@@ -1,0 +1,253 @@
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cooling System
+PERIODIC MAINTENANCE SERVICES
+
+11.Cooling System
+A: INSPECTION
+1) To check the radiator for leakage, fill it with engine coolant, and attach the radiator cap tester to
+the filler neck, and apply pressure.
+Pressure:
+Non-turbo model
+157 kPa (1.6 kg/cm2, 23 psi)
+Turbo model
+122 kPa (1.2 kg/cm2, 18 psi)
+2) Inspect the items below applying a pressure.
+• Leak from radiator
+• Hose joints and other connections for leakage
+
+3) Check the radiator cap valve open pressure using radiator cap tester.
+Raise the pressure until the needle of gauge stops
+and see if the pressure can be retained for five to
+six seconds. The radiator cap is normal if a pressure above the limit value has been maintained for
+this period. If the valve opened at the service limit
+or less, replace the radiator cap.
+NOTE:
+Rust or dirt on the cap may prevent valve from functioning normally: be sure to clean the cap before
+testing.
+
+CAUTION:
+• For turbo model, inspection must be carried
+out at the side of coolant filler tank, not at the
+side of radiator.
+• Be particularly careful not to deform the filler
+neck of radiator when installing and removing
+the tester and after testing.
+• When performing this check, be sure to keep
+the engine stationary and fill radiator with coolant.
+• Wipe off check points before applying pressure.
+• Be careful not to spill coolant when detaching tester from radiator.
+• Do not remove the radiator cap. (turbo model)
+• Non-turbo model
+
+Non-turbo model radiator side and turbo model
+coolant filler tank side
+Specification:
+93 — 123 kPa (0.95 — 1.25 kg/cm2, 14 — 18
+psi)
+Service limit:
+83 kPa (0.85 kg/cm2, 12 psi)
+Radiator side on turbo models
+Specification:
+122 — 152 kPa (1.24 — 1.55 kg/cm2, 18 —
+22 psi)
+Service limit:
+112 kPa (1.14 kg/cm2, 16 psi)
+
+PM-00023
+
+PM-00568
+(A)
+
+• Turbo model
+
+(A)
+
+(B)
+PM-00089
+
+(A) Check points for deformation
+(B) Check points for deformation, damage, rust
+
+PM-00403
+
+PM-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cooling System
+PERIODIC MAINTENANCE SERVICES
+
+4) Start the engine, and then inspect that it does
+not overheat or it is not cooled excessively. If it
+overheats or it is cooled excessively, check the
+cooling system. <Ref. to CO(H4DO)-18, INSPECTION, Water Pump.> <Ref. to CO(H4DO)-22, INSPECTION, Thermostat.> <Ref. to CO(H4DO)-23,
+Radiator.> <Ref. to CO(H4DO)-33, Radiator Cap.>
+<Ref. to CO(H4DOTC)-19, INSPECTION, Thermostat.> <Ref. to CO(H4DOTC)-20, Radiator.> <Ref.
+to CO(H4DOTC)-24, Radiator Cap.>
+5) Check the radiator fan operates using Subaru
+Select Monitor, when the coolant temperature exceeds the specified value. If it does not operate,
+check the radiator fan system. <Ref. to CO(H4DO)7, Radiator Fan System.> <Ref. to CO(H4DOTC)8, Radiator Fan System.>
+Engine coolant temperature
+Non-turbo model
+<Ref. to CO(H4DO)-7, Radiator Fan System.>
+Turbo model
+<Ref. to CO(H4DOTC)-8, Radiator Fan System.>
+
+PM-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant
+PERIODIC MAINTENANCE SERVICES
+
+12.Engine Coolant
+A: REPLACEMENT
+
+9) Add the engine coolant into the coolant filler tank
+(turbo model) or radiator (non-turbo model) up to
+the filler neck position.
+
+1. REPLACEMENT OF ENGINE COOLANT
+
+Engine coolant:
+
+WARNING:
+The radiator is of the pressurized type. Do not
+attempt to remove the radiator cap immediately
+after the engine has been stopped.
+
+<Ref. to RM-4, ENGINE COOLANT, RECOMMENDED MATERIALS, Recommended Materials.>
+
+CAUTION:
+If engine coolant is spilt onto the exhaust pipe,
+wipe it off with cloth to avoid emission of
+smoke or causing a fire.
+1) Lift up the vehicle.
+2) Remove the under cover.
+3) Place a container under drain pipe.
+4) Remove the drain plug to drain engine coolant
+into container.
+
+<Ref. to SPC-4, CAPACITY, Forester.>
+
+Coolant level:
+Engine coolant concentration:
+<Ref. to CO(H4DO)-14, ADJUSTMENT, Engine
+Coolant.> <Ref. to CO(H4DOTC)-15, ADJUSTMENT, Engine Coolant.>
+NOTE:
+The SUBARU Super Coolant contains anti-freeze
+and anti-rust agents, and is especially made for
+Subaru engines with an aluminum cylinder block.
+Always use SUBARU Super Coolant since other
+engine coolant may cause corrosion.
+10) Fill engine coolant into the reservoir tank up to
+“FULL” level.
+
+CO-02365
+
+FULL
+
+5) For quick draining, remove the radiator cap.
+
+LOW
+
+CAUTION:
+• Be careful not to spill coolant on the floor.
+• For turbo model, always open the radiator
+cap on the filler tank side.
+6) Drain the coolant from reservoir tank.
+7) Tighten the drain cock securely after draining
+coolant.
+8) Pour cooling system conditioner through the filler neck.
+Cooling system protective agent:
+Cooling system conditioner (Part No.
+SOA635071)
+
+CO-02488
+
+11) Close the radiator cap (on non-turbo models) or
+the coolant filler tank cap (on turbo models), start
+the engine and race 5 to 6 times at less than 3,000
+rpm, then stop the engine. (Complete this operation
+within 40 seconds.)
+12) Wait for one minute after the engine stops, then
+open the radiator cap (on non-turbo models) or the
+coolant filler tank cap (on turbo models). If the engine coolant level drops, add engine coolant into
+the radiator filler neck (on non-turbo models) or the
+coolant filler tank filler neck (on turbo models) up to
+the filler neck position.
+13) Perform the procedures 11) and 12) again.
+14) Close the radiator cap (on non-turbo models) or
+the coolant filler tank cap (on turbo models), and
+the reservoir tank cap.
+15) Start the engine and operate the heater at maximum hot position and the blower speed setting to
+“LO”.
+
+PM-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant
+PERIODIC MAINTENANCE SERVICES
+
+16) Run the engine at 2,000 rpm or less until radiator fan starts and stops.
+CAUTION:
+Be careful with the engine coolant temperature
+gauge to prevent overheating.
+NOTE:
+If the radiator hose becomes hardened with the
+pressure of engine coolant, air bleeding operation
+is considered almost completed.
+17) Stop the engine and wait until the engine coolant temperature lowers to 30°C (86°F) or less.
+18) Open the radiator cap (on non-turbo models) or
+the coolant filler tank cap (on turbo models). If the
+engine coolant level drops, add engine coolant into
+the radiator filler neck (on non-turbo models) or the
+coolant filler tank filler neck (on turbo models) up to
+the filler neck position.
+Then, pour the coolant into reservoir tank up to
+“FULL” level.
+19) Close the radiator cap (on non-turbo models) or
+the coolant filler tank cap (on turbo models), and
+the reservoir tank cap.
+20) Set the heater setting to maximum hot position
+and the blower speed setting to “LO” and start the
+engine. Perform racing at 3,000 rpm or less. If the
+flowing sound is heard from heater core, repeat the
+procedures from step 15).
+
+PM-30
+

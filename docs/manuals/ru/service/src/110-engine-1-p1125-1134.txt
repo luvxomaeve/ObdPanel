@@ -1,0 +1,963 @@
+12FO_US.book
+
+253 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DK:DTC P2012 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-198, DTC P2012 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+ECM
+
+TUMBLE GENERATOR
+VALVE ACTUATOR LH
+
+E55
+
+A26
+19
+5
+
+A25
+8
+4
+
+D14
+16
+
+3
+
+E51
+
+2
+
+A23
+29
+
+D: B137
+
+1
+
+A24
+30
+
+5
+
+A19
+
+4
+
+A29
+
+28
+3
+
+D13
+
+6
+2
+
+1
+
+27
+
+A: B134
+
+TUMBLE GENERATOR
+VALVE ACTUATOR RH
+
+B21
+A: B134
+E51
+
+D: B137
+
+E55
+
+1 2 3
+4 5
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08835
+
+EN(H4DO)(diag)-253
+
+12FO_US.book
+
+254 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 5 V or more?
+TUMBLE GENERATOR VALVE ACTUATOR
+LH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 23 (+) — Chassis ground (–):
+(B134) No. 24 (+) — Chassis ground (–):
+
+EN(H4DO)(diag)-254
+
+Yes
+Repair the short
+circuit to power in
+harness between
+ECM and tumble
+generator valve
+actuator LH connector.
+
+No
+Replace the tumble generator valve
+actuator LH. <Ref.
+to FU(H4DO)-91,
+Tumble Generator
+Valve Actuator.>
+
+12FO_US.book
+
+255 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DL:DTC P2088 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+LOW (BANK 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-199, DTC P2088 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+34
+27
+
+17
+16
+
+ECM
+
+B134
+
+21
+22
+
+32
+33
+
+B21
+
+E37
+
+INTAKE
+OIL CONTROL
+SOLENOID LH
+
+1
+2
+
+1
+2
+
+E2
+
+E38
+
+INTAKE
+OIL CONTROL
+SOLENOID RH
+
+B21
+B134
+E37
+
+E38
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08836
+
+EN(H4DO)(diag)-255
+
+12FO_US.book
+
+256 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance less than 1 Ω? Go to step 2.
+CONTROL SOLENOID RH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+oil control solenoid RH.
+3) Measure the resistance of harness between
+ECM and oil control solenoid RH connector.
+Connector & terminal
+(B134) No. 34 — (E38) No. 1:
+(B134) No. 27 — (E38) No. 2:
+
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance 1 MΩ or
+CONTROL SOLENOID RH CONNECTOR.
+more?
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 34 — Chassis ground:
+(B134) No. 27 — Chassis ground:
+CHECK OIL CONTROL SOLENOID.
+Is the resistance 6 — 12 Ω?
+Measure the resistance between oil control
+solenoid terminals.
+Terminals
+No. 1 — No. 2:
+
+EN(H4DO)(diag)-256
+
+Go to step 3.
+
+Repair the poor
+contact of ECM
+and oil control
+solenoid RH connector.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and oil control solenoid RH
+connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and oil control solenoid RH
+connector.
+Replace the oil
+control solenoid
+RH. <Ref. to
+FU(H4DO)-63, Oil
+Control Solenoid.>
+
+12FO_US.book
+
+257 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DM:DTC P2089 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+HIGH (BANK 1)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-200, DTC P2089 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+34
+27
+
+17
+16
+
+ECM
+
+B134
+
+21
+22
+
+32
+33
+
+B21
+
+E37
+
+INTAKE
+OIL CONTROL
+SOLENOID LH
+
+1
+2
+
+1
+2
+
+E2
+
+E38
+
+INTAKE
+OIL CONTROL
+SOLENOID RH
+
+B21
+B134
+E37
+
+E38
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08836
+
+EN(H4DO)(diag)-257
+
+12FO_US.book
+
+258 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND OIL Is the voltage less than 1 V?
+Go to step 2.
+CONTROL SOLENOID RH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+oil control solenoid RH.
+3) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 34 (+) — Chassis ground (–):
+(B134) No. 27 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance less than 1 Ω? Go to step 3.
+CONTROL SOLENOID RH CONNECTOR.
+Measure the resistance of harness between
+ECM and oil control solenoid RH connector.
+Connector & terminal
+(B134) No. 34 — (E38) No. 1:
+(B134) No. 27 — (E38) No. 2:
+
+CHECK OIL CONTROL SOLENOID.
+Measure the resistance between oil control
+solenoid terminals.
+Terminals
+No. 1 — No. 2:
+
+Is the resistance 6 — 12 Ω?
+
+EN(H4DO)(diag)-258
+
+Repair the poor
+contact of ECM
+and oil control
+solenoid RH connector.
+
+No
+Repair the short
+circuit to power
+supply in harness
+between ECM and
+oil control solenoid
+RH connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and oil control solenoid RH
+connector
+• Poor contact of
+coupling connector
+Replace the oil
+control solenoid
+RH. <Ref. to
+FU(H4DO)-63, Oil
+Control Solenoid.>
+
+12FO_US.book
+
+259 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DN:DTC P2092 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+LOW (BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-200, DTC P2092 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+34
+27
+
+17
+16
+
+ECM
+
+B134
+
+21
+22
+
+32
+33
+
+B21
+
+E37
+
+INTAKE
+OIL CONTROL
+SOLENOID LH
+
+1
+2
+
+1
+2
+
+E2
+
+E38
+
+INTAKE
+OIL CONTROL
+SOLENOID RH
+
+B21
+B134
+E37
+
+E38
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08836
+
+EN(H4DO)(diag)-259
+
+12FO_US.book
+
+260 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance less than 1 Ω? Go to step 2.
+CONTROL SOLENOID LH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+oil control solenoid LH.
+3) Measure the resistance of harness between
+ECM and oil control solenoid LH connector.
+Connector & terminal
+(B134) No. 17 — (E37) No. 1:
+(B134) No. 16 — (E37) No. 2:
+
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance 1 MΩ or
+CONTROL SOLENOID LH CONNECTOR.
+more?
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 17 — Chassis ground:
+(B134) No. 16 — Chassis ground:
+CHECK OIL CONTROL SOLENOID.
+Is the resistance 6 — 12 Ω?
+Measure the resistance between oil control
+solenoid terminals.
+Terminals
+No. 1 — No. 2:
+
+EN(H4DO)(diag)-260
+
+Go to step 3.
+
+Repair the poor
+contact of ECM
+and oil control
+solenoid LH connector.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and oil control solenoid LH
+connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and oil control solenoid LH
+connector.
+Replace the oil
+control solenoid
+LH. <Ref. to
+FU(H4DO)-63, Oil
+Control Solenoid.>
+
+12FO_US.book
+
+261 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DO:DTC P2093 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+HIGH (BANK 2)
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-200, DTC P2093 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+34
+27
+
+17
+16
+
+ECM
+
+B134
+
+21
+22
+
+32
+33
+
+B21
+
+E37
+
+INTAKE
+OIL CONTROL
+SOLENOID LH
+
+1
+2
+
+1
+2
+
+E2
+
+E38
+
+INTAKE
+OIL CONTROL
+SOLENOID RH
+
+B21
+B134
+E37
+
+E38
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08836
+
+EN(H4DO)(diag)-261
+
+12FO_US.book
+
+262 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND OIL Is the voltage less than 1 V?
+Go to step 2.
+CONTROL SOLENOID LH CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+oil control solenoid LH.
+3) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 17 (+) — Chassis ground (–):
+(B134) No. 16 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN ECM AND OIL Is the resistance less than 1 Ω? Go to step 3.
+CONTROL SOLENOID LH CONNECTOR.
+Measure the resistance of harness between
+ECM and oil control solenoid LH connector.
+Connector & terminal
+(B134) No. 17 — (E37) No. 1:
+(B134) No. 16 — (E37) No. 2:
+
+CHECK OIL CONTROL SOLENOID.
+Measure the resistance between oil control
+solenoid terminals.
+Terminals
+No. 1 — No. 2:
+
+Is the resistance 6 — 12 Ω?
+
+EN(H4DO)(diag)-262
+
+Repair the poor
+contact of ECM
+and oil control
+solenoid LH connector.
+
+No
+Repair the short
+circuit to power
+supply in harness
+between ECM and
+oil control solenoid
+LH connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and oil control solenoid LH
+connector
+• Poor contact of
+coupling connector
+Replace the oil
+control solenoid
+LH. <Ref. to
+FU(H4DO)-63, Oil
+Control Solenoid.>
+

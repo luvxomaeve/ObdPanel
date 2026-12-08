@@ -1,0 +1,577 @@
+12FO_US.book
+
+374 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+ENGINE (DIAGNOSTICS)
+
+21.General Diagnostic Table
+A: INSPECTION
+1. ENGINE
+NOTE:
+Malfunction of parts other than those listed is also possible. <Ref. to ME(H4DOTC)-105, Engine Trouble in
+General.>
+Symptoms
+
+Faulty parts
+1) Electronic throttle control
+2) Manifold absolute pressure sensor
+3) Mass air flow and intake air temperature sensor
+4) Ignition parts (*1)
+1. Engine stalls during idling.
+5) Engine coolant temperature sensor (*2)
+6) Crankshaft position sensor (*3)
+7) Camshaft position sensor (*3)
+8) Fuel injection parts (*4)
+1) Electronic throttle control
+2) Manifold absolute pressure sensor
+3) Mass air flow and intake air temperature sensor
+4) Engine coolant temperature sensor (*2)
+5) Ignition parts (*1)
+2. Rough idling
+6) Air intake system (*5)
+7) Fuel injection parts (*4)
+8) Crankshaft position sensor (*3)
+9) Camshaft position sensor (*3)
+10) Oxygen sensor
+11) Fuel pump and fuel pump relay
+1) Electronic throttle control
+2) Engine coolant temperature sensor
+3. Engine does not return to idle.
+3) Manifold absolute pressure sensor
+4) Mass air flow and intake air temperature sensor
+5) Accelerator pedal position sensor
+1) Manifold absolute pressure sensor
+2) Mass air flow and intake air temperature sensor
+3) Electronic throttle control
+4) Fuel injection parts (*4)
+5) Fuel pump and fuel pump relay
+6) Engine coolant temperature sensor (*2)
+4. Poor acceleration
+7) Crankshaft position sensor (*3)
+8) Camshaft position sensor (*3)
+9) A/C relay
+10) Engine torque control signal circuit
+11) Ignition parts (*1)
+12) Accelerator pedal position sensor
+1) Manifold absolute pressure sensor
+2) Mass air flow and intake air temperature sensor
+3) Engine coolant temperature sensor (*2)
+4) Crankshaft position sensor (*3)
+5. Engine stalls, hesitates, or sputters at accelera5) Camshaft position sensor (*3)
+tion.
+6) Purge control solenoid valve
+7) Fuel injection parts (*4)
+8) Fuel pump and fuel pump relay
+9) Electronic throttle control
+
+EN(H4DOTC)(diag)-374
+
+12FO_US.book
+
+375 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+ENGINE (DIAGNOSTICS)
+Symptoms
+
+6. Surging
+
+7. Spark knock
+
+8. After burning in exhaust system
+
+Faulty parts
+1) Manifold absolute pressure sensor
+2) Mass air flow and intake air temperature sensor
+3) Engine coolant temperature sensor (*2)
+4) Crankshaft position sensor (*3)
+5) Camshaft position sensor (*3)
+6) Fuel injection parts (*4)
+7) Electronic throttle control
+8) Fuel pump and fuel pump relay
+1) Manifold absolute pressure sensor
+2) Mass air flow and intake air temperature sensor
+3) Engine coolant temperature sensor
+4) Knock sensor
+5) Fuel injection parts (*4)
+6) Fuel pump and fuel pump relay
+1) Manifold absolute pressure sensor
+2) Mass air flow and intake air temperature sensor
+3) Engine coolant temperature sensor (*2)
+4) Fuel injection parts (*4)
+5) Fuel pump and fuel pump relay
+
+*1: Check ignition coil and spark plug.
+*2: Indicate the symptom occurring only in cold temperatures.
+*3: Ensure secure installation.
+*4: Check fuel injector, fuel pressure regulator and fuel filter.
+*5: Inspect for air leak in air intake system.
+
+EN(H4DOTC)(diag)-375
+
+12FO_US.book
+
+376 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+ENGINE (DIAGNOSTICS)
+
+EN(H4DOTC)(diag)-376
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+GENERAL DESCRIPTION
+
+GD(H4DOTC)
+1.
+2.
+
+Page
+List of Diagnostic Trouble Code (DTC) ......................................................2
+Diagnostic Trouble Code (DTC) Detecting Criteria ..................................10
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+
+1. List of Diagnostic Trouble Code (DTC)
+A: LIST
+DTC
+P0011
+
+P0016
+
+P0018
+
+P0021
+
+P0030
+P0031
+
+P0032
+
+P0037
+
+P0038
+
+P0068
+P0101
+
+P0102
+P0103
+P0107
+
+P0108
+
+P0111
+
+P0112
+P0113
+P0117
+P0118
+
+Item
+Intake Camshaft Position - Timing
+Over-Advanced or System Performance (Bank 1)
+Crankshaft Position - Camshaft
+Position Correlation (Bank1)
+
+Index
+<Ref. to GD(H4DOTC)-10, DTC P0011 INTAKE CAMSHAFT POSITION TIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-12, DTC P0016 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK1), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+
+Crankshaft Position - Camshaft
+Position Correlation (Bank2)
+
+<Ref. to GD(H4DOTC)-13, DTC P0018 CRANKSHAFT POSITION - CAMSHAFT POSITION CORRELATION (BANK2), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Intake Camshaft Position - Timing
+<Ref. to GD(H4DOTC)-13, DTC P0021 INTAKE CAMSHAFT POSITION Over-Advanced or System PerforTIMING OVER-ADVANCED OR SYSTEM PERFORMANCE (BANK 2), Diagmance (Bank 2)
+nostic Trouble Code (DTC) Detecting Criteria.>
+HO2S Heater Control Circuit (Bank <Ref. to GD(H4DOTC)-14, DTC P0030 HO2S HEATER CONTROL CIRCUIT
+1 Sensor 1)
+(BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+HO2S Heater Control Circuit Low
+<Ref. to GD(H4DOTC)-16, DTC P0031 HO2S HEATER CONTROL CIRCUIT
+(Bank 1 Sensor 1)
+LOW (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+HO2S Heater Control Circuit High
+<Ref. to GD(H4DOTC)-18, DTC P0032 HO2S HEATER CONTROL CIRCUIT
+(Bank 1 Sensor 1)
+HIGH (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+HO2S Heater Control Circuit Low
+<Ref. to GD(H4DOTC)-20, DTC P0037 HO2S HEATER CONTROL CIRCUIT
+(Bank 1 Sensor 2)
+LOW (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+HO2S Heater Control Circuit High
+<Ref. to GD(H4DOTC)-22, DTC P0038 HO2S HEATER CONTROL CIRCUIT
+(Bank 1 Sensor 2)
+HIGH (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+MAP/MAF - Throttle Position Corre- <Ref. to GD(H4DOTC)-24, DTC P0068 MAP/MAF - THROTTLE POSITION
+lation
+CORRELATION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Mass or Volume Air Flow Circuit
+<Ref. to GD(H4DOTC)-26, DTC P0101 MASS OR VOLUME AIR FLOW CIRRange/Performance
+CUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+Mass or Volume Air Flow Circuit
+<Ref. to GD(H4DOTC)-28, DTC P0102 MASS OR VOLUME AIR FLOW CIRLow Input
+CUIT LOW INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Mass or Volume Air Flow Circuit
+<Ref. to GD(H4DOTC)-30, DTC P0103 MASS OR VOLUME AIR FLOW CIRHigh Input
+CUIT HIGH INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Manifold Absolute Pressure/Baro<Ref. to GD(H4DOTC)-32, DTC P0107 MANIFOLD ABSOLUTE PRESSURE/
+metric Pressure Circuit Low Input
+BAROMETRIC PRESSURE CIRCUIT LOW INPUT, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Manifold Absolute Pressure/Baro<Ref. to GD(H4DOTC)-34, DTC P0108 MANIFOLD ABSOLUTE PRESSURE/
+metric Pressure Circuit High Input
+BAROMETRIC PRESSURE CIRCUIT HIGH INPUT, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Intake Air Temperature Sensor 1
+<Ref. to GD(H4DOTC)-36, DTC P0111 INTAKE AIR TEMPERATURE SENCircuit Range/Performance
+SOR 1 CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Intake Air Temperature Sensor 1
+<Ref. to GD(H4DOTC)-38, DTC P0112 INTAKE AIR TEMPERATURE SENCircuit Low
+SOR 1 CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Intake Air Temperature Sensor 1
+<Ref. to GD(H4DOTC)-40, DTC P0113 INTAKE AIR TEMPERATURE SENCircuit High
+SOR 1 CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Engine Coolant Temperature Circuit <Ref. to GD(H4DOTC)-42, DTC P0117 ENGINE COOLANT TEMPERATURE
+Low
+CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+Engine Coolant Temperature Circuit <Ref. to GD(H4DOTC)-44, DTC P0118 ENGINE COOLANT TEMPERATURE
+High
+CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+P0122
+
+P0123
+
+P0125
+
+P0126
+
+P0128
+
+P0131
+
+P0132
+
+P0133
+
+P0134
+
+P0137
+
+P0138
+
+P013A
+
+P013B
+
+P013E
+
+P013F
+
+P0140
+
+P0141
+P0171
+P0172
+P0181
+
+Item
+
+Index
+
+Throttle/Pedal Position Sensor/
+Switch “A” Circuit Low
+
+<Ref. to GD(H4DOTC)-46, DTC P0122 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A” CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+Throttle/Pedal Position Sensor/
+<Ref. to GD(H4DOTC)-48, DTC P0123 THROTTLE/PEDAL POSITION SENSwitch “A” Circuit High
+SOR/SWITCH “A” CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+Insufficient Coolant Temperature for <Ref. to GD(H4DOTC)-50, DTC P0125 INSUFFICIENT COOLANT TEMPERClosed Loop Fuel Control
+ATURE FOR CLOSED LOOP FUEL CONTROL, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+Insufficient Engine Coolant Temper- <Ref. to GD(H4DOTC)-52, DTC P0126 INSUFFICIENT ENGINE COOLANT
+ature for Stable Operation
+TEMPERATURE FOR STABLE OPERATION, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+Coolant Thermostat (Engine Cool<Ref. to GD(H4DOTC)-54, DTC P0128 COOLANT THERMOSTAT (ENGINE
+ant Temperature Below Thermostat COOLANT TEMPERATURE BELOW THERMOSTAT REGULATING TEMRegulating Temperature)
+PERATURE), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+O2 Sensor Circuit Low Voltage
+<Ref. to GD(H4DOTC)-58, DTC P0131 O2 SENSOR CIRCUIT LOW VOLT(Bank 1 Sensor 1)
+AGE (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+O2 Sensor Circuit High Voltage
+<Ref. to GD(H4DOTC)-60, DTC P0132 O2 SENSOR CIRCUIT HIGH VOLT(Bank 1 Sensor 1)
+AGE (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+O2 Sensor Circuit Slow Response
+<Ref. to GD(H4DOTC)-62, DTC P0133 O2 SENSOR CIRCUIT SLOW
+(Bank 1 Sensor 1)
+RESPONSE (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+O2 Sensor Circuit No Activity
+<Ref. to GD(H4DOTC)-65, DTC P0134 O2 SENSOR CIRCUIT NO ACTIVITY
+Detected (Bank 1 Sensor 1)
+DETECTED (BANK 1 SENSOR 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+O2 Sensor Circuit Low Voltage
+<Ref. to GD(H4DOTC)-67, DTC P0137 O2 SENSOR CIRCUIT LOW VOLT(Bank 1 Sensor 2)
+AGE (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+O2 Sensor Circuit High Voltage
+<Ref. to GD(H4DOTC)-69, DTC P0138 O2 SENSOR CIRCUIT HIGH VOLT(Bank 1 Sensor 2)
+AGE (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+O2 Sensor Slow Response - Rich to <Ref. to GD(H4DOTC)-70, DTC P013A O2 SENSOR SLOW RESPONSE Lean (Bank 1 Sensor 2)
+RICH TO LEAN (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+O2 Sensor Slow Response - Lean
+<Ref. to GD(H4DOTC)-72, DTC P013B O2 SENSOR SLOW RESPONSE to Rich (Bank 1 Sensor 2)
+LEAN TO RICH (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+O2 Sensor Delayed Response <Ref. to GD(H4DOTC)-74, DTC P013E O2 SENSOR DELAYED RESPONSE
+Rich to Lean (Bank 1 Sensor 2)
+- RICH TO LEAN (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+O2 Sensor Delayed Response <Ref. to GD(H4DOTC)-76, DTC P013F O2 SENSOR DELAYED RESPONSE
+Lean to Rich (Bank 1 Sensor 2)
+- LEAN TO RICH (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+O2 Sensor Circuit No Activity
+<Ref. to GD(H4DOTC)-78, DTC P0140 O2 SENSOR CIRCUIT NO ACTIVITY
+Detected (Bank1 Sensor2)
+DETECTED (BANK1 SENSOR2), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+O2 Sensor Heater Circuit (Bank1
+<Ref. to GD(H4DOTC)-80, DTC P0141 O2 SENSOR HEATER CIRCUIT
+Sensor2)
+(BANK1 SENSOR2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+System Too Lean (Bank 1)
+<Ref. to GD(H4DOTC)-82, DTC P0171 SYSTEM TOO LEAN (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+System Too Rich (Bank 1)
+<Ref. to GD(H4DOTC)-83, DTC P0172 SYSTEM TOO RICH (BANK 1), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-84, DTC P0181 FUEL TEMPERATURE SENSOR “A”
+Fuel Temperature Sensor “A” Circuit Range/Performance
+CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+GENERAL DESCRIPTION
+DTC
+P0182
+
+P0201
+
+Item
+Fuel Temperature Sensor “A” Circuit Low Input
+Fuel Temperature Sensor “A” Circuit High Input
+Injector #1
+
+P0202
+
+Injector #2
+
+P0203
+
+Injector #3
+
+P0204
+
+Injector #4
+
+P0222
+
+Throttle/Pedal Position Sensor/
+Switch “B” Circuit Low
+
+P0223
+
+Throttle/Pedal Position Sensor/
+Switch “B” Circuit High
+
+P0230
+
+Fuel Pump Primary Circuit
+
+P0244
+
+Turbo/Super Charger Wastegate
+Solenoid “A” Range/Performance
+
+P0245
+
+Turbo/Super Charger Wastegate
+Solenoid “A” Low
+
+P0246
+
+Turbo/Super Charger Wastegate
+Solenoid “A” High
+
+P0301
+
+Cylinder 1 Misfire Detected
+
+P0302
+
+Cylinder 2 Misfire Detected
+
+P0303
+
+Cylinder 3 Misfire Detected
+
+P0304
+
+Cylinder 4 Misfire Detected
+
+P0327
+
+Knock Sensor 1 Circuit Low (Bank 1
+or Single Sensor)
+
+P0328
+
+Knock Sensor 1 Circuit High (Bank
+1 or Single Sensor)
+
+P0335
+
+Crankshaft Position Sensor “A” Circuit
+Crankshaft Position Sensor “A” Circuit Range/Performance
+
+P0183
+
+P0336
+
+P0340
+
+Camshaft Position Sensor “A” Circuit (Bank 1 or Single Sensor)
+
+P0345
+
+Camshaft Position Sensor “A” Circuit (Bank 2)
+Ignition Coil A Primary/Secondary
+Circuit
+
+P0351
+
+Index
+<Ref. to GD(H4DOTC)-87, DTC P0182 FUEL TEMPERATURE SENSOR “A”
+CIRCUIT LOW INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-89, DTC P0183 FUEL TEMPERATURE SENSOR “A”
+CIRCUIT HIGH INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-91, DTC P0201 INJECTOR #1, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-92, DTC P0202 INJECTOR #2, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-92, DTC P0203 INJECTOR #3, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-92, DTC P0204 INJECTOR #4, Diagnostic Trouble
+Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-93, DTC P0222 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DOTC)-95, DTC P0223 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DOTC)-97, DTC P0230 FUEL PUMP PRIMARY CIRCUIT,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-99, DTC P0244 TURBO/SUPER CHARGER WASTEGATE SOLENOID “A” RANGE/PERFORMANCE, Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-101, DTC P0245 TURBO/SUPER CHARGER
+WASTEGATE SOLENOID “A” LOW, Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DOTC)-102, DTC P0246 TURBO/SUPER CHARGER
+WASTEGATE SOLENOID “A” HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-103, DTC P0301 CYLINDER 1 MISFIRE DETECTED,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-109, DTC P0302 CYLINDER 2 MISFIRE DETECTED,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-109, DTC P0303 CYLINDER 3 MISFIRE DETECTED,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-109, DTC P0304 CYLINDER 4 MISFIRE DETECTED,
+Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-110, DTC P0327 KNOCK SENSOR 1 CIRCUIT LOW
+(BANK 1 OR SINGLE SENSOR), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DOTC)-112, DTC P0328 KNOCK SENSOR 1 CIRCUIT HIGH
+(BANK 1 OR SINGLE SENSOR), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+<Ref. to GD(H4DOTC)-114, DTC P0335 CRANKSHAFT POSITION SENSOR
+“A” CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-116, DTC P0336 CRANKSHAFT POSITION SENSOR
+“A” CIRCUIT RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC)
+Detecting Criteria.>
+<Ref. to GD(H4DOTC)-118, DTC P0340 CAMSHAFT POSITION SENSOR
+“A” CIRCUIT (BANK 1 OR SINGLE SENSOR), Diagnostic Trouble Code
+(DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-119, DTC P0345 CAMSHAFT POSITION SENSOR
+“A” CIRCUIT (BANK 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+<Ref. to GD(H4DOTC)-120, DTC P0351 IGNITION COIL A PRIMARY/SECONDARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-4
+

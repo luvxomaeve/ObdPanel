@@ -1,0 +1,379 @@
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate Opener Button
+SECURITY AND LOCKS
+
+11.Rear Gate Opener Button
+
+C: INSPECTION
+
+A: REMOVAL
+
+1) Disconnect the rear gate opener button harness
+connector.
+2) Check the resistance between rear gate opener
+button connector terminals.
+
+NOTE:
+The rear gate opener button is integrated into the license plate light assembly harness.
+1) Remove the rear gate trim. <Ref. to EI-67, REMOVAL, Rear Gate Trim.>
+2) Remove the rear gate garnish. <Ref. to EI-69,
+REMOVAL, Rear Gate Garnish.>
+3) Remove the screws, and then remove the rear
+gate garnish lower cover.
+
+1 2 3 4 5 6
+SL-00941
+
+Switch
+Open
+
+Terminal No.
+5 and 6
+
+Standard
+Less than 1 Ω
+
+3) Replace the rear gate opener button if the inspection result is not within the standard value.
+SL-00912
+
+4) Hold down the rear gate opener button hook,
+and remove the rear gate opener button.
+
+SL-00913
+
+5) Remove the license plate light. <Ref. to LI-34,
+REMOVAL, License Plate Light.>
+6) Remove the license plate light assembly harness.
+
+B: INSTALLATION
+CAUTION:
+• Install with the band tightened point of switch
+harness facing towards the vehicle.
+• Make sure that the harness grommet is securely installed.
+If not properly installed, this may cause leaks.
+Install each part in the reverse order of removal.
+
+SL-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate Latch and Actuator Assembly
+SECURITY AND LOCKS
+
+12.Rear Gate Latch and Actuator
+Assembly
+
+C: INSPECTION
+
+A: REMOVAL
+
+Check if the rear gate latch operates normally.
+• If latch deformation, abnormal wear, or unsmooth lock operation is observed, replace the rear
+gate latch & actuator assembly.
+
+1) Disconnect the ground cable from battery.
+2) Remove the rear gate trim. <Ref. to EI-67, REMOVAL, Rear Gate Trim.>
+3) Disconnect the harness connector of rear gate
+latch and actuator assembly.
+4) Remove the bolts, and remove the rear gate
+latch & actuator assembly.
+
+1. REAR GATE LATCH
+
+2. CHECK LOCK ACTUATOR
+1) Disconnect the harness connector of rear gate
+latch and actuator assembly.
+2) Connect the battery to the rear gate latch and
+actuator assembly terminals.
+
+4 3 2 1
+SL-00805
+SL-00745
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+Actuator operation
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SL-3, REAR GATE LOCK,
+COMPONENT, General Description.>
+
+Lock → Unlock
+
+Terminals
+No. 1
++
+
+No. 2
+–
+
+3) Replace the rear gate latch and actuator assembly if it is found defective.
+
+SL-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Hood Lock Assembly
+SECURITY AND LOCKS
+
+13.Front Hood Lock Assembly
+
+D: INSPECTION
+
+A: REMOVAL
+
+Check if the front hood lock assembly operates normally.
+• If latch deformation, abnormal wear, or unsmooth lock operation is observed, replace the
+front hood lock assembly.
+
+1) Open the front hood.
+2) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+3) Remove the bolts, and then detach the front
+hood lock assembly.
+4) Remove the release cable from the lock assembly.
+
+SL-00829
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SL-4, FRONT HOOD LOCK
+AND REMOTE OPENERS, COMPONENT,
+General Description.>
+NOTE:
+Apply grease to the movable part.
+2) Adjust the fog light beam. <Ref. to LI-26, FOG
+LIGHT AIMING, ADJUSTMENT, Front Fog Light
+Assembly.>
+
+C: ADJUSTMENT
+1) Loosen the bolt, and adjust the lock assembly
+while moving it up and down.
+
+SL-00830
+
+2) After adjustment, tighten the bolts securely.
+
+SL-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Remote Openers
+SECURITY AND LOCKS
+
+14.Remote Openers
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install each part in the reverse order of removal.
+
+1. FRONT HOOD OPENER
+1) Remove the cable from the front hood lock.
+2) Remove the bolt, and then detach the opener lever.
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to SL-4, FRONT HOOD LOCK
+AND REMOTE OPENERS, COMPONENT,
+General Description.>
+
+C: INSPECTION
+Check if the front hood and fuel flap operate normally.
+
+SL-01438
+
+2. FUEL FILLER LID OPENER
+1) Remove the rear seat. <Ref. to SE-16, REMOVAL, Rear Seat.>
+2) Remove the lower inner trim, rear quarter trim
+and floor mat on the driver’s side. Remove the clip
+holding the cable.
+3) Remove the bolt, and then remove the opener
+pull handle (B).
+4) Remove cable (A) from the opener pull handle
+(B).
+
+SL-00926
+
+5) Rotate the fuel lock inside the quarter panel to
+90° and remove. (Either right or left turn)
+
+SL-00265
+
+SL-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Key Lock
+SECURITY AND LOCKS
+
+15.Ignition Key Lock
+
+B: INSPECTION
+
+A: REPLACEMENT
+
+1) Remove the instrument panel lower cover.
+2) Remove the lower column cover.
+3) Unfasten the fixing clip which secures harness,
+and then disconnect the harness connector of the
+ignition switch from body harness.
+4) Turn the ignition key plate to each position and
+check the resistance between ignition connector
+terminals.
+
+1) Disconnect the ground cable from battery.
+2) Remove the steering column. <Ref. to PS-16,
+REMOVAL, Steering Column.>
+3) Secure the steering column in a vise. Remove
+the bolt with a drill.
+
+3 2 1
+6 5 4
+SL-00024
+
+4) Remove the ignition key lock.
+5) Use new bolts. Tighten the bolt until the bolt
+head is broken (bolt head wrenched off).
+
+SL-00266
+
+Switch position
+LOCK
+ACC
+ON
+ST
+
+Terminal No.
+—
+3 and 5
+3 and 1 and 4
+3 and 5
+3 and 2
+3 and 1 and 6
+
+Standard
+—
+Less than 1 Ω
+Less than 1 Ω
+Less than 1 Ω
+
+5) Replace the ignition switch if the inspection result is not within the standard value.
+SL-00876
+
+SL-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Key Lock Cylinders
+SECURITY AND LOCKS
+
+16.Key Lock Cylinders
+
+2) Remove the stoppers and pull the glove box lid
+assembly forward to remove.
+
+A: REPLACEMENT
+1. FRONT DOOR
+1) Raise the front door glass to the top position.
+2) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+3) Remove the sealing cover. <Ref. to EB-18, REMOVAL, Front Sealing Cover.>
+4) Remove the rod clamp.
+5) Remove the plug to the rear of the door panel.
+6) Loosen TORX® bolt (1).
+
+EI-01831
+
+3) Pull up the lock knob with the key cylinder in UNLOCK.
+(1)
+(1)
+
+SL-00887
+
+7) Remove the key cylinder along with the handle
+cover.
+8) Remove the key cylinder from the cover, and replace the key cylinder.
+
+SL-01251
+
+4) Insert the key while holding the condition of step
+3), and pull out the key in LOCK status.
+
+(3)
+
+(1)
+
+(2)
+SL-01252
+
+SL-00801
+
+5) Remove the key cylinder from lock knob while
+pushing in the metal plate, and replace the key cylinder.
+
+(1) Latch connection rod
+(2) Key cylinder
+(3) Door outer handle cover
+
+2. GLOVE BOX LID
+1) Remove the glove box damper.
+
+SL-01253
+
+EI-01887
+
+SL-39
+

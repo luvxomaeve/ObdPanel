@@ -1,0 +1,388 @@
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+28.Fuel Sub Level Sensor
+
+6) Disconnect the connector from the fuel sub level
+sensor.
+
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+• Be careful not to spill fuel.
+• If the fuel gauge indicates that two thirds or
+more of the fuel is remaining, be sure to drain
+fuel before starting work to avoid the fuel to
+spill.
+1) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+2) Drain fuel. <Ref. to FU(H4DOTC)-65, DRAINING FUEL (WITH SUBARU SELECT MONITOR),
+PROCEDURE, Fuel.>
+3) Disconnect the ground cable from battery.
+
+FU-03364
+
+7) Disconnect the quick connectors of fuel delivery
+tube (A), fuel return tube (B), and jet pump tube (C).
+<Ref. to FU(H4DOTC)-88, REMOVAL, Fuel Delivery, Return and Evaporation Lines.>
+8) Remove the rubber cap (D) from the nut.
+
+(B)
+
+(C)
+
+(D)
+
+IN-00203
+
+4) Remove the rear seat cushion. <Ref. to SE-16,
+REMOVAL, Rear Seat.>
+5) Remove the service hole cover.
+
+(A)
+FU-04239
+
+9) Remove the bolts and nuts which hold fuel sub
+level sensor protector and fuel sub level sensor upper plate to the fuel tank.
+
+FU-01146
+FU-06553
+
+FU-04569
+
+10) Remove the fuel sub level sensor from the fuel
+tank.
+
+FU(H4DOTC)-80
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Sub Level Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+
+C: INSPECTION
+
+Install in the reverse order of removal while being
+careful of the following.
+• Make sure the sealing portion is free from fuel or
+foreign matter before installation.
+• Align protrusion (A) of the gasket to the position
+shown in the figure.
+• Align protrusion (B) of the fuel sub level sensor to
+the cutout in the fuel sub level sensor upper plate.
+• Tighten the nuts and bolts to the specified torque
+in the order as shown in the figure.
+• After tightening, install the rubber cap (C) at the
+position shown in the figure.
+
+1) Check that the fuel sub level sensor has no damage.
+2) Measure the fuel sub level sensor float position.
+
+NOTE:
+• Use a new gasket.
+• Do not forget to install rubber cap (C).
+
+(B)
+
+(2)
+
+(1) FULL
+(2) EMPTY
+(3) Datum points
+
+4
+
+Float position
+Standard
+FULL to Datum point (A)
+5.31±3.5 mm (0.209±0.138 in)
+EMPTY to Datum point (B) 160.6±3.5 mm (6.323±0.138 in)
+
+2
+6
+
+3) Measure the resistance between fuel sub level
+sensor terminals.
+
+5
+1
+
+(1) (3)
+
+FU-04213
+
+Tightening torque:
+4.4 N·m (0.4 kgf-m, 3.2 ft-lb)
+
+(a)
+
+(A)
+
+(B)
+3
+(A)
+
+(A)
+FU-04533
+
+(a) Front side of vehicle
+
+(B)
+
+2 1
+(C)
+
+FU-04242
+
+FU-04214
+
+Float position
+FULL (A)
+EMPTY (B)
+
+FU(H4DOTC)-81
+
+Terminal No.
+1 and 2
+
+Standard
+2.0+0.5 –1.0 Ω
+62.1±1.0 Ω
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+29.Fuel Filter
+
+5) Disconnect two connectors of fuel delivery pipe
+from fuel filter assembly.
+
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the
+working area.
+CAUTION:
+• Be careful not to spill fuel.
+• If the fuel gauge indicates that two thirds or
+more of the fuel is remaining, be sure to drain
+fuel before starting work to avoid the fuel to
+spill.
+• Be careful not to drop or apply any impact to
+the fuel pump during work. This may deteriorate its performance.
+NOTE:
+The fuel filter is built in fuel pump assembly.
+1) Remove the fuel pump assembly. <Ref. to
+FU(H4DOTC)-77, REMOVAL, Fuel Pump.>
+2) Remove the fuel level sensor and fuel temperature sensor. <Ref. to FU(H4DOTC)-79, REMOVAL,
+Fuel Level Sensor.>
+3) Disconnect the pump assembly connector from
+sub tank bracket assembly.
+
+FU-05678
+
+6) Push to compress the fuel filter assembly in the
+direction of the arrow, remove clip (A), and separate the sub tank bracket assembly and the fuel filter assembly.
+CAUTION:
+When separating the sub tank bracket assembly and the fuel filter assembly, be careful not
+to damage the ground wire.
+(A)
+
+FU-03852
+
+7) Disconnect the connector from the pump assembly.
+FU-03849
+
+4) Cut off the tab holders connecting the sub tank
+bracket assembly and the sub tank in four locations, and separate the sub tank bracket assembly
+and the sub tank.
+CAUTION:
+Be careful not to damage the sub tank.
+NOTE:
+If the O-ring is remaining on the sub tank, remove.
+
+FU-03850
+
+FU(H4DOTC)-82
+
+FU-03853
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+8) Lift the two tab holders connecting the pump assembly to the fuel filter using a flat tip screwdriver
+(with a shaft diameter of approx. 3 mm (0.12 in)),
+etc., and separate the fuel filter and pump assembly.
+CAUTION:
+• To prevent damaging the tabs of the pump
+assembly, wrap the tip of flat tip screwdriver
+(A), etc. with tape (B).
+
+B: INSTALLATION
+1) Assemble O-ring (A) and spacer (B) to the pump
+assembly and attach the pump assembly to the fuel
+filter.
+NOTE:
+• Use new O-rings (8 mm (0.31 in) inner diameter).
+• Use a new spacer.
+• Apply gasoline to the O-ring.
+• Insert the pump assembly until a click is heard.
+
+(B)
+(A)
+
+(B)
+FU-03929
+
+• Be careful not to drop or apply any impact to
+the pump assembly.
+
+(A)
+
+NOTE:
+If the spacer and O-ring is remaining on the pump
+assembly, remove these.
+
+FU-03859
+
+2) Connect the connector to the pump assembly.
+
+FU-03927
+
+FU-03853
+
+FU(H4DOTC)-83
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Attach spring (A) to the metal rod of the sub tank
+bracket assembly, and assemble the fuel filter assembly.
+NOTE:
+Use a new spring.
+
+5) Connect the fuel piping connector to the fuel filter assembly.
+NOTE:
+• Use new O-rings.
+• Apply gasoline to the O-ring.
+• The O-rings of the black and white connectors
+are identified by a difference in diameter. Be careful
+not to confuse the two during assembly.
+O-ring inner diameter:
+Black connector O-ring [Approx. 7 mm (0.28
+in)]
+White connector O-ring [Approx. 8 mm (0.31
+in)]
+
+(A)
+(A)
+
+FU-05678
+
+FU-03860
+
+4) Push the fuel filter assembly in the direction of
+the arrow to compress, and attach clip (A).
+NOTE:
+Use a new clip.
+
+6) Attach the O-ring (A) to the fuel filter assembly,
+and attach the sub tank to the sub tank bracket assembly.
+NOTE:
+• Use new O-rings (8 mm (0.31 in) inner diameter).
+• Apply gasoline to the O-ring.
+• Insert the pump assembly until a “pop” is heard.
+
+(A)
+
+FU-03861
+
+(A)
+
+FU-03862
+
+FU(H4DOTC)-84
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Filter
+FUEL INJECTION (FUEL SYSTEMS)
+
+7) Replace the cushion on the rear face of the sub
+tank with a new cushion.
+
+FU-03863
+
+8) Connect the pump assembly connector to the
+sub tank bracket assembly.
+
+FU-03849
+
+9) Install the fuel level sensor and fuel temperature
+sensor. <Ref. to FU(H4DOTC)-79, INSTALLATION, Fuel Level Sensor.>
+10) Inspect the fuel level sensor. <Ref. to
+FU(H4DOTC)-79, INSPECTION, Fuel Level Sensor.>
+11) Install the fuel pump assembly. <Ref. to
+FU(H4DOTC)-78, INSTALLATION, Fuel Pump.>
+
+FU(H4DOTC)-85
+

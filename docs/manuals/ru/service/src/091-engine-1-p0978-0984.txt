@@ -1,0 +1,951 @@
+12FO_US.book
+
+106 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+I:
+
+DTC P0038 HO2S HEATER CONTROL CIRCUIT HIGH (BANK 1 SENSOR 2)
+
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-22, DTC P0038 HO2S HEATER CONTROL CIRCUIT
+HIGH (BANK 1 SENSOR 2), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+FUSE
+B220 (RELAY BLOCK)
+
+BATTERY
+SBF-5
+
+9
+
+2
+
+B83
+
+E22
+
+B22
+
+B138
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+9 10 11 12
+13 14 15 16
+
+1 2 3
+4 5 6
+
+1
+
+A: B134
+
+10
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+11
+12
+B220
+
+REAR OXYGEN
+SENSOR
+
+4
+
+3
+
+1
+2
+
+B: B135
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+E22
+
+C: B136
+15
+
+10
+
+9
+16
+
+E3
+
+*
+*
+*
+*
+C9
+
+B30
+
+C20
+
+B6
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+B83
+
+B22
+
+E
+
+E
+
+D: B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+B138
+
+A: B134
+
+B220
+
+B: B135
+ECM
+
+*
+
+C: B136
+
+: TERMINAL No. OPTIONAL
+ARRANGEMENT
+
+A4
+40
+
+A6
+
+D3
+37
+
+36
+
+A3
+35
+
+34
+
+D1
+
+D: B137
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+B21
+
+E2
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+E
+
+E
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08822
+
+1
+
+Step
+CHECK HARNESS BETWEEN ECM AND
+REAR OXYGEN SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B135) No. 6 (+) — Chassis ground (–):
+
+Check
+Is the voltage 10 V or more?
+
+EN(H4DO)(diag)-106
+
+Yes
+No
+Repair the short
+Go to step 2.
+circuit to power in
+the harness
+between ECM and
+rear oxygen sensor
+connector.
+
+12FO_US.book
+
+107 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+2
+
+Step
+Check
+Yes
+CHECK GROUND CIRCUIT FOR ECM.
+Is the resistance less than 5 Ω? Repair the poor
+1) Disconnect the connector from ECM.
+contact of ECM
+2) Measure the resistance between ECM and
+connector.
+chassis ground.
+Connector & terminal
+(B134) No. 3 — Chassis ground:
+(B134) No. 4 — Chassis ground:
+(B134) No. 6 — Chassis ground:
+(B137) No. 1 — Chassis ground:
+(B137) No. 3 — Chassis ground:
+
+EN(H4DO)(diag)-107
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+108 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+J: DTC P0068 MAP/MAF - THROTTLE POSITION CORRELATION
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-24, DTC P0068 MAP/MAF - THROTTLE POSITION
+CORRELATION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+3
+
+4
+
+Step
+CHECK AIR INTAKE SYSTEM.
+
+Check
+Yes
+No
+Are there holes, loose bolts or Repair the air
+Go to step 2.
+disconnection of hose on air
+intake system.
+intake system?
+CHECK MANIFOLD ABSOLUTE PRESSURE Is the value in «Mani. Absolute Go to step 3.
+Replace the maniSENSOR.
+Pressure» 73.3 — 106.6 kPa
+fold absolute pres1) Start the engine and warm up engine until (550 — 800 mmHg, 21.65 —
+sure sensor. <Ref.
+coolant temperature is higher than 75°C
+31.50 inHg) when the ignition is
+to FU(H4DO)-73,
+(167°F).
+turned ON, and 20.0 — 46.7
+Manifold Absolute
+2) For AT models, set the select lever to “P”
+kPa (150 — 350 mmHg, 5.91 —
+Pressure Sensor.>
+range or “N” range, and for MT models, place 13.78 inHg) during idling?
+the shift lever in the neutral position.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Read the value of «Mani. Absolute Pressure» using the Subaru Select Monitor or a general scan tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+“General Scan Tool Instruction Manual”.
+CHECK THROTTLE OPENING ANGLE.
+Is the value in «Throttle Open- Go to step 4.
+Replace the elecUsing the Subaru Select Monitor or a general ing Angle» with the throttle fully
+tronic throttle conscan tool, read the value in «Throttle Opening closed less than 5%?
+trol. <Ref. to
+Angle».
+FU(H4DO)-17,
+Throttle Body.>
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+“General Scan Tool Instruction Manual”.
+CHECK THROTTLE OPENING ANGLE.
+Is the value in «Throttle Open- Replace the mani- Replace the elecing Angle» with the throttle fully fold absolute pres- tronic throttle consure sensor. <Ref. trol. <Ref. to
+open 85% or more?
+to FU(H4DO)-73, FU(H4DO)-17,
+Manifold Absolute Throttle Body.>
+Pressure Sensor.>
+
+EN(H4DO)(diag)-108
+
+12FO_US.book
+
+109 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+K: DTC P0101 MASS OR VOLUME AIR FLOW CIRCUIT RANGE/PERFORMANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-26, DTC P0101 MASS OR VOLUME AIR FLOW CIRCUIT
+RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Engine stalls.
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+EN(H4DO)(diag)-109
+
+Yes
+No
+Check the appro- Replace the mass
+priate DTC using air flow and intake
+the “List of Diagair temperature
+nostic Trouble
+sensor. <Ref. to
+Code (DTC)”.
+FU(H4DO)-70,
+<Ref. to
+Mass Air Flow and
+EN(H4DO)(diag)- Intake Air Temper86, List of Diagnos- ature Sensor.>
+tic Trouble Code
+(DTC).>
+
+12FO_US.book
+
+110 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+L: DTC P0102 MASS OR VOLUME AIR FLOW CIRCUIT LOW INPUT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-28, DTC P0102 MASS OR VOLUME AIR FLOW CIRCUIT
+LOW INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Engine stalls.
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+B220
+
+2
+
+1
+
+4
+
+5
+
+3
+
+MASS AIR FLOW &
+INTAKE AIR
+TEMPERATURE
+SENSOR
+
+B3
+B83
+
+B30
+
+C31
+
+C11
+
+C22
+
+C10
+
+*
+*
+
+B: B135
+ECM
+C: B136
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+B220
+B3
+B: B135
+
+C: B136
+
+1 2 3 4 5
+
+B83
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2 3
+4 5 6
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08823
+
+EN(H4DO)(diag)-110
+
+12FO_US.book
+
+111 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value of «Air Flow Sensor Go to step 2.
+1) Start the engine.
+Voltage» less than 0.2 V?
+2) Read the value of «Air Flow Sensor Voltage» using Subaru Select Monitor.
+NOTE:
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+main relay and
+mass air flow and
+intake air temperature sensor connector
+• Poor contact of
+main relay connector
+Repair the open
+circuit in harness
+between ECM and
+the mass air flow
+and intake air temperature sensor
+connector.
+
+2
+
+CHECK POWER SUPPLY OF MASS AIR
+Is the voltage 10 V or more?
+FLOW AND INTAKE AIR TEMPERATURE
+SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from the mass
+air flow and intake air temperature sensor.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between mass air flow
+and intake air temperature sensor connector
+and engine ground.
+Connector & terminal
+(B3) No. 3 (+) — Engine ground (–):
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 4.
+MASS AIR FLOW AND INTAKE AIR TEMPERATURE SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance of harness between
+ECM and the mass air flow and intake air temperature sensor connector.
+Connector & terminal
+(B136) No. 22 — (B3) No. 5:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 5.
+Repair the short
+MASS AIR FLOW AND INTAKE AIR TEMmore?
+circuit to ground in
+PERATURE SENSOR CONNECTOR.
+harness between
+Measure the resistance between ECM and
+ECM and mass air
+chassis ground.
+flow and intake air
+Connector & terminal
+temperature sen(B136) No. 22 — Chassis ground:
+sor connector.
+Is there poor contact of ECM or Repair the poor
+CHECK FOR POOR CONTACT.
+Replace the mass
+Check for poor contact of ECM and mass air
+mass air flow and intake air
+contact of ECM or air flow and intake
+flow and intake air temperature sensor connec- temperature sensor connector? mass air flow and air temperature
+tor.
+intake air tempera- sensor. <Ref. to
+ture sensor conFU(H4DO)-70,
+nector.
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+
+4
+
+5
+
+EN(H4DO)(diag)-111
+
+Go to step 3.
+
+12FO_US.book
+
+112 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+M: DTC P0103 MASS OR VOLUME AIR FLOW CIRCUIT HIGH INPUT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-30, DTC P0103 MASS OR VOLUME AIR FLOW CIRCUIT
+HIGH INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Engine stalls.
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+B220
+
+2
+
+1
+
+4
+
+5
+
+3
+
+MASS AIR FLOW &
+INTAKE AIR
+TEMPERATURE
+SENSOR
+
+B3
+B83
+
+B30
+
+C31
+
+C11
+
+C22
+
+C10
+
+*
+*
+
+B: B135
+ECM
+C: B136
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+B220
+B3
+B: B135
+
+C: B136
+
+1 2 3 4 5
+
+B83
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2 3
+4 5 6
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08823
+
+EN(H4DO)(diag)-112
+

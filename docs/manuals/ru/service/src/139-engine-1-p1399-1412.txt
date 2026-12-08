@@ -1,0 +1,900 @@
+12FO_US.book
+
+217 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EF:DTC P2127 THROTTLE/PEDAL POSITION SENSOR/SWITCH “E” CIRCUIT
+LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of accelerator pedal position sensor 2.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-217
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+218 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+< 0.295 V
+
+Time Needed for Diagnosis: 100 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+≥ 0.295 V
+
+Time Needed for Diagnosis: 100 ms
+
+GD(H4DO)-218
+
+12FO_US.book
+
+219 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EG:DTC P2128 THROTTLE/PEDAL POSITION SENSOR/SWITCH “E” CIRCUIT
+HIGH INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of accelerator pedal position sensor 2.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-219
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+220 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+≥ 4.783 V
+
+Time Needed for Diagnosis: 100 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+< 4.783 V
+
+Time Needed for Diagnosis: 100 ms
+
+GD(H4DO)-220
+
+12FO_US.book
+
+221 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EH:DTC P2135 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A”/“B” VOLTAGE CORRELATION
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the signal level of throttle position sensor 1 is different from the throttle position sensor 2.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-221
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+222 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Signal difference between two sensors
+
+Threshold Value
+Within the NG range of
+judgment value detail
+
+Details of Judgment Value
+
+(Y5)
+
+(NG area)
+
+(Y4)
+Sensor output
+difference (˚)
+
+(Y3)
+(Y2)
+(OK area)
+
+(Y1)
+
+0
+0
+(X1) (X2)
+
+(X3)
+
+(X4)
+
+Throttle position sensor 1 opening angle (˚)
+
+EN-08032
+
+(X1)
+(X4)
+
+2.125 °
+31.625 °
+
+(X2)
+
+4.25 °
+
+(X3)
+
+9°
+
+(Y1)
+(Y4)
+
+5.15 °
+10.4 °
+
+(Y2)
+(Y5)
+
+6.15 °
+12.4 °
+
+(Y3)
+
+8.28 °
+
+Time Needed for Diagnosis: 212 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Signal difference between two sensors
+
+Threshold Value
+Within the OK range of
+judgment value detail
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DO)-222
+
+12FO_US.book
+
+223 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EI: DTC P2138 THROTTLE/PEDAL POSITION SENSOR/SWITCH “D”/“E” VOLTAGE CORRELATION
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the signal level of throttle position sensor 1 is different from the throttle position sensor 2.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-223
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+224 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Signal difference between two sensors
+
+Threshold Value
+Within the NG range of
+judgment value detail
+
+Details of Judgment Value
+
+(Y5)
+
+(Y4)
+Sensor output
+difference (˚)
+
+(NG area)
+
+(Y3)
+(Y2)
+(Y1)
+(OK area)
+
+0
+0
+
+(X1)
+
+(X2)
+
+(X3)
+
+(X4)
+
+Accelerator pedal position sensor 1 opening angle (˚)
+EN-08033
+
+(X1)
+(X4)
+
+0.6 °
+4°
+
+(X2)
+
+1.2 °
+
+(X3)
+
+2°
+
+(Y1)
+(Y4)
+
+1.465 °
+2.455 °
+
+(Y2)
+(Y5)
+
+1.597 °
+3.116 °
+
+(Y3)
+
+1.663 °
+
+Time Needed for Diagnosis: 116 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Signal difference between two sensors
+
+Threshold Value
+Within the OK range of
+judgment value detail
+
+Time Needed for Diagnosis: 116 ms
+
+GD(H4DO)-224
+
+12FO_US.book
+
+225 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EJ:DTC P2401 EVAPORATIVE EMISSION SYSTEM LEAK DETECTION PUMP
+CONTROL CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the ELCM vacuum pump.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+(4)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+Pressure sensor
+
+(5)
+(6)
+(7)
+
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+
+Intake manifold
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-225
+
+(9)
+(10)
+
+Fuel tank
+Canister
+
+12FO_US.book
+
+226 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9
+Low
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-226
+
+12FO_US.book
+
+227 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EK:DTC P2402 EVAPORATIVE EMISSION SYSTEM LEAK DETECTION PUMP
+CONTROL CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the ELCM vacuum pump.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+(4)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+Pressure sensor
+
+(5)
+(6)
+(7)
+
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+
+Intake manifold
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-227
+
+(9)
+(10)
+
+Fuel tank
+Canister
+
+12FO_US.book
+
+228 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9
+High
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9
+Low
+
+Time Needed for Diagnosis: Less than 1 second
+
+EL:DTC P2404 EVAPORATIVE EMISSION SYSTEM LEAK DETECTION PUMP
+SENSE CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0455. <Ref. to GD(H4DO)-139, DTC P0455 EVAPORATIVE
+EMISSION SYSTEM LEAK DETECTED (LARGE LEAK), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-228
+
+12FO_US.book
+
+229 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EM:DTC P2419 EVAPORATIVE EMISSION SYSTEM SWITCHING VALVE CONTROL CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the ELCM switching valve.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(2)
+
+(7)
+
+(8)
+
+(10)
+
+(3)
+
+M
+
+(9)
+
+(4)
+
+(5)
+
+(6)
+EN-08957
+
+(1)
+(2)
+(3)
+(4)
+
+ELCM
+Switching valve
+Reference orifice (0.02 inch orifice)
+Pressure sensor
+
+(5)
+(6)
+(7)
+
+Vacuum pump
+Drain filter
+Purge control solenoid valve
+
+(8)
+
+Intake manifold
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-229
+
+(9)
+(10)
+
+Fuel tank
+Canister
+
+12FO_US.book
+
+230 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9
+Low
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-230
+

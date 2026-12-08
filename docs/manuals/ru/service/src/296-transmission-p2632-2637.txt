@@ -1,0 +1,781 @@
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+16.Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+A: DTC P0705 TRANSMISSION RANGE SENSOR CIRCUIT (PRNDL INPUT)
+DTC DETECTING CONDITION:
+• Inhibitor switch is faulty.
+• No range signal is input.
+• Multiple range signals are input at a time.
+TROUBLE SYMPTOM:
+The range position of the select lever and the shift indicator display on the combination meter do not match.
+
+4AT(diag)-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+WIRING DIAGRAM:
+
+B12
+
+TO POWER SUPPLY CIRCUIT
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+2
+
+1 2 3 4
+5 6 7 8
+9 10 11 12
+
+LCD
+SHIFT INDICATOR
+(MANUAL SHIFT)
+
+I/F
+
+T7
+
+COMBINATION
+METER
+
+i10
+
+1 2 3 4 5
+6 7 8 9
+
+MICRO COMPUTER
+
+26
+
+27
+
+CAN TRANSCEIVER & RECEIVER
+
+i84
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+B: B280 BODY INTEGRATED
+UNIT
+
+18
+
+17
+
+B3
+
+B9
+
+A:
+
+A9
+
+A1
+
+i10
+
+A:
+
+i 84
+
+TCM
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+30 31 32 33
+34 35
+24 25
+26 27 28 29
+
+10
+
+11
+
+13
+
+14
+
+B55
+
+8
+
+1
+
+2
+
+3
+
+B12
+T3
+
+4
+
+3
+
+5
+
+2
+
+B: B280
+
+P
+R
+
+INHIBITOR
+SWITCH
+
+N
+
+T7
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+21 22 23 24
+18 19 20
+25 26
+
+1
+
+D
+
+T3
+4
+
+B55
+
+B12
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+E
+
+AT-06543
+
+1
+
+2
+
+Step
+CHECK INDICATOR LIGHT.
+1) Turn the ignition switch to ON.
+2) Shift the select lever to “P” range.
+CHECK INDICATOR LIGHT.
+Set the select lever to “R” range.
+
+Check
+Does the combination meter
+“P” range indicator light illuminate?
+Does the combination meter
+“P” range indicator light illuminate?
+
+4AT(diag)-35
+
+Yes
+Go to step 2.
+
+No
+Go to step 6.
+
+Go to step 20.
+
+Go to step 3.
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+3
+
+Step
+CHECK INDICATOR LIGHT.
+Shift the select lever to “P” range.
+
+4
+
+CHECK INDICATOR LIGHT.
+
+5
+
+CHECK INDICATOR LIGHT.
+
+6
+
+CHECK “P” RANGE SWITCH.
+Read the data of «P Range» using Subaru
+Select Monitor.
+CHECK INDICATOR LIGHT.
+Set the select lever to “R” range.
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+Check
+Does the combination meter
+“R” range indicator light illuminate?
+Does the combination meter
+“N” range indicator light illuminate?
+Does the combination meter
+“D” range indicator light illuminate?
+Is “ON” displayed?
+
+Does the combination meter
+“R” range indicator light illuminate?
+Is “ON” displayed?
+
+CHECK “R” RANGE SWITCH.
+Read the data of «R Range Signal» using Subaru Select Monitor.
+CHECK INDICATOR LIGHT.
+Does the combination meter
+Set the select lever to “N” range.
+“N” range indicator light illuminate?
+CHECK “N” RANGE SWITCH.
+Is “ON” displayed?
+Read the data of «N Range» using Subaru
+Select Monitor.
+CHECK INDICATOR LIGHT.
+Does the combination meter
+Set the select lever to “D” range.
+“D” range indicator light illuminate?
+
+Yes
+Go to step 27.
+
+No
+Go to step 4.
+
+Go to step 34.
+
+Go to step 5.
+
+Go to step 41.
+
+Go to step 7.
+
+Go to step 17.
+
+Go to step 13.
+
+Go to step 9.
+
+Go to step 8.
+
+Go to step 24.
+
+Go to step 21.
+
+Go to step 11.
+
+Go to step 10.
+
+Go to step 31.
+
+Go to step 28.
+
+Go to step 12.
+Check the harnesses or connectors between TCM
+and transmission,
+and repair the
+defective part.
+Go to step 38.
+Go to step 35.
+
+CHECK “D” RANGE SWITCH.
+Is “ON” displayed?
+Read the data of «D Range Signal» using Subaru Select Monitor.
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 14.
+INHIBITOR SWITCH AND CHASSIS
+GROUND.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from inhibitor
+switch.
+3) Measure the resistance of harness between
+inhibitor switch and chassis ground.
+Connector & terminal
+(T7) No. 1 — Chassis ground:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 15.
+TCM AND INHIBITOR SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and
+inhibitor switch.
+3) Measure the resistance of the harness
+between TCM and inhibitor switch connector.
+Connector & terminal
+(B55) No. 14 — (T7) No. 2:
+
+4AT(diag)-36
+
+Repair the open
+circuit of harness
+between inhibitor
+switch and chassis
+ground, and poor
+contact of the connector.
+
+Repair the open
+circuit of harness
+between TCM and
+inhibitor switch
+connector, and
+poor contact of the
+connector.
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+Step
+Check
+Yes
+CHECK INPUT SIGNAL FOR TCM.
+Is the voltage less than 1 V?
+Go to step 16.
+1) Turn the ignition switch to OFF.
+2) Connect the connector to TCM and inhibitor
+switch.
+3) Turn the ignition switch to ON.
+4) Shift the select lever to “P” range.
+5) Measure the voltage between TCM and
+chassis ground.
+Connector & terminal
+(B55) No. 14 (+) — Chassis ground (–):
+CHECK INPUT SIGNAL FOR TCM.
+Is the voltage 8 V or more?
+Go to step 42.
+1) Set the select lever to other than “P” range.
+2) Measure the voltage between TCM and
+chassis ground.
+Connector & terminal
+(B55) No. 14 (+) — Chassis ground (–):
+CHECK BODY INTEGRATED UNIT.
+Is “7” displayed?
+Go to step 18.
+Read the data of «Shift Position» using Subaru
+Select Monitor. <Ref. to LAN(diag)-20, Read
+Current Data.>
+CHECK BODY INTEGRATED UNIT.
+Is DTC of CAN communication Perform the diagCheck DTC of body integrated unit.
+displayed?
+nosis according to
+DTC.
+CHECK COMBINATION METER.
+Is the “P” range indicator light Go to step 42.
+Check the “P” range indicator light. <Ref. to IDI- bulb OK?
+5, INSPECTION, Combination Meter System.>
+
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 42.
+TCM AND INHIBITOR SWITCH.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and
+inhibitor switch.
+3) Measure the resistance of harness between
+TCM connector and chassis ground.
+Connector & terminal
+(B55) No. 14 — Chassis ground:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 22.
+TCM AND INHIBITOR SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and
+inhibitor switch.
+3) Measure the resistance of the harness
+between TCM and inhibitor switch connector.
+Connector & terminal
+(B55) No. 13 — (T7) No. 5:
+CHECK INPUT SIGNAL FOR TCM.
+Is the voltage less than 1 V?
+Go to step 23.
+1) Turn the ignition switch to OFF.
+2) Connect the connector to TCM and inhibitor
+switch.
+3) Turn the ignition switch to ON.
+4) Set the select lever to “R” range.
+5) Measure the voltage between TCM and
+chassis ground.
+Connector & terminal
+(B55) No. 13 (+) — Chassis ground (–):
+
+4AT(diag)-37
+
+No
+Go to step 42.
+
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Check body integrated unit.
+
+Go to step 19.
+
+Replace the combination meter
+assembly. <Ref. to
+IDI-22, Combination Meter.>
+Repair ground
+short circuit in “P”
+range circuit.
+
+Repair the open
+circuit of harness
+between TCM and
+inhibitor switch
+connector, and
+poor contact of the
+connector.
+
+Go to step 42.
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+23
+
+24
+
+25
+
+26
+
+27
+
+28
+
+29
+
+30
+
+31
+
+32
+
+Step
+Check
+Yes
+CHECK INPUT SIGNAL FOR TCM.
+Is the voltage 8 V or more?
+Go to step 42.
+1) Shift the select lever to other than “R” range.
+2) Measure the voltage between TCM and
+chassis ground.
+Connector & terminal
+(B55) No. 13 (+) — Chassis ground (–):
+CHECK BODY INTEGRATED UNIT.
+Is “6” displayed?
+Go to step 25.
+Read the data of «Shift Position» using Subaru
+Select Monitor. <Ref. to LAN(diag)-20, Read
+Current Data.>
+CHECK BODY INTEGRATED UNIT.
+Is DTC of CAN communication Perform the diagCheck DTC of body integrated unit.
+displayed?
+nosis according to
+DTC.
+CHECK COMBINATION METER.
+Is the “R” range indicator light Go to step 42.
+Check the “R” range indicator light. <Ref. to IDI- OK?
+5, INSPECTION, Combination Meter System.>
+
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 42.
+TCM AND INHIBITOR SWITCH.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and
+inhibitor switch.
+3) Measure the resistance of harness between
+TCM connector and chassis ground.
+Connector & terminal
+(B55) No. 13 — Chassis ground:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 29.
+TCM AND INHIBITOR SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and
+inhibitor switch.
+3) Measure the resistance of the harness
+between TCM and inhibitor switch connector.
+Connector & terminal
+(B55) No. 11 — (T7) No. 3:
+CHECK INPUT SIGNAL FOR TCM.
+Is the voltage less than 1 V?
+Go to step 30.
+1) Turn the ignition switch to OFF.
+2) Connect the connector to TCM and inhibitor
+switch.
+3) Turn the ignition switch to ON.
+4) Set the select lever to “N” range.
+5) Measure the voltage between TCM and
+chassis ground.
+Connector & terminal
+(B55) No. 11 (+) — Chassis ground (–):
+CHECK INPUT SIGNAL FOR TCM.
+Is the voltage 8 V or more?
+Go to step 42.
+1) Shift the select lever to other than “N” range.
+2) Measure the voltage between TCM and
+chassis ground.
+Connector & terminal
+(B55) No. 11 (+) — Chassis ground (–):
+Is “5” displayed?
+Go to step 32.
+CHECK BODY INTEGRATED UNIT.
+Read the data of «Shift Position» using Subaru
+Select Monitor. <Ref. to LAN(diag)-20, Read
+Current Data.>
+CHECK BODY INTEGRATED UNIT.
+Is DTC of CAN communication Perform the diagCheck DTC of body integrated unit.
+displayed?
+nosis according to
+DTC.
+
+4AT(diag)-38
+
+No
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Check body integrated unit.
+
+Go to step 26.
+
+Replace the combination meter
+assembly. <Ref. to
+IDI-22, Combination Meter.>
+Repair ground
+short circuit in “R”
+range circuit.
+
+Repair the open
+circuit of harness
+between TCM and
+inhibitor switch
+connector, and
+poor contact of the
+connector.
+
+Go to step 42.
+
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Check body integrated unit.
+
+Go to step 33.
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+AUTOMATIC TRANSMISSION (DIAGNOSTICS)
+
+33
+
+34
+
+35
+
+36
+
+37
+
+38
+
+39
+
+40
+
+Step
+Check
+CHECK COMBINATION METER.
+Is the “N” range indicator light
+Check the “N” range indicator light. <Ref. to IDI- OK?
+5, INSPECTION, Combination Meter System.>
+
+Yes
+Go to step 42.
+
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance 1 MΩ or
+Go to step 42.
+TCM AND INHIBITOR SWITCH.
+more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and
+inhibitor switch.
+3) Measure the resistance of harness between
+TCM connector and chassis ground.
+Connector & terminal
+(B55) No. 11 — Chassis ground:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 36.
+TCM AND INHIBITOR SWITCH.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from TCM and
+inhibitor switch.
+3) Measure the resistance of the harness
+between TCM and inhibitor switch connector.
+Connector & terminal
+(B55) No. 10 — (T7) No. 4:
+CHECK INPUT SIGNAL FOR TCM.
+Is the voltage less than 1 V?
+Go to step 37.
+1) Turn the ignition switch to OFF.
+2) Connect the connector to TCM and inhibitor
+switch.
+3) Turn the ignition switch to ON.
+4) Set the select lever to “D” range.
+5) Measure the voltage between TCM and
+chassis ground.
+Connector & terminal
+(B55) No. 10 (+) — Chassis ground (–):
+CHECK INPUT SIGNAL FOR TCM.
+Is the voltage 8 V or more?
+Go to step 42.
+1) Shift the select lever to other than “D” range.
+2) Measure the voltage between TCM and
+chassis ground.
+Connector & terminal
+(B55) No. 10 (+) — Chassis ground (–):
+CHECK BODY INTEGRATED UNIT.
+Is “4” displayed?
+Go to step 39.
+Read the data of «Shift Position» using Subaru
+Select Monitor. <Ref. to LAN(diag)-20, Read
+Current Data.>
+CHECK BODY INTEGRATED UNIT.
+Is DTC of CAN communication Perform the diagCheck DTC of body integrated unit.
+displayed?
+nosis according to
+DTC.
+Is the “D” range indicator light Go to step 42.
+CHECK COMBINATION METER.
+Check the “D” range indicator light. <Ref. to IDI- OK?
+5, INSPECTION, Combination Meter System.>
+
+4AT(diag)-39
+
+No
+Replace the combination meter
+assembly. <Ref. to
+IDI-22, Combination Meter.>
+Repair the ground
+short circuit in “N”
+range circuit.
+
+Repair the open
+circuit of harness
+between TCM and
+inhibitor switch
+connector, and
+poor contact of the
+connector.
+
+Go to step 42.
+
+Replace the TCM.
+<Ref. to 4AT-66,
+Transmission Control Module
+(TCM).>
+Check body integrated unit.
+
+Go to step 40.
+
+Replace the combination meter
+assembly. <Ref. to
+IDI-22, Combination Meter.>
+

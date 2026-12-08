@@ -1,0 +1,391 @@
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Oil Pressure
+MECHANICAL
+
+6. Engine Oil Pressure
+
+6) Start the engine, and check the oil pressure.
+
+A: INSPECTION
+
+NOTE:
+• Standard value is based on an engine oil temperature of 80°C (176°F).
+• If the oil pressure is out of specification, check oil
+pump, oil filter and lubrication line. <Ref. to
+LU(H4DOTC)-29, INSPECTION, Engine Lubrication System Trouble in General.>
+• If the oil pressure warning light is ON and oil
+pressure is within specification, check the oil pressure switch. <Ref. to LU(H4DOTC)-29, INSPECTION, Engine Lubrication System Trouble in
+General.>
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+IN-00203
+
+3) Remove the oil pressure switch. <Ref. to
+LU(H4DOTC)-20, REMOVAL, Oil Pressure
+Switch.>
+4) Install the oil pressure gauge to cylinder block.
+
+Engine oil pressure:
+Standard
+98 kPa (1.0 kgf/cm2, 14 psi) or more (at 600
+rpm)
+294 kPa (3.0 kgf/cm2, 43 psi) or more (at
+5,000 rpm)
+7) After inspection, install the related parts in the
+reverse order of removal.
+
+ME-03698
+
+5) Connect the battery ground terminal.
+
+IN-00203
+
+ME(H4DOTC)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pressure
+MECHANICAL
+
+7. Fuel Pressure
+
+6) Check the fuel pressure while disconnecting
+pressure regulator vacuum hose from intake manifold.
+
+A: INSPECTION
+CAUTION:
+• Before removing the fuel pressure gauge, release the fuel pressure.
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container
+or cloth.
+1) Remove the collector cover.
+2) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+3) Open the fuel filler lid and remove the fuel filler
+cap.
+4) Disconnect the fuel delivery hose from the fuel
+delivery pipe, and connect the fuel pressure gauge.
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container
+or cloth.
+(1) Attach ST to the fuel delivery pipe and push
+ST in the direction of arrow mark to disconnect
+the quick connector of the fuel delivery hose.
+ST 42099AE000 QUICK CONNECTOR RELEASE
+
+NOTE:
+• The fuel pressure gauge registers 10 to 20 kPa
+(0.1 to 0.2 kgf/cm2, 1 to 3 psi) higher than standard
+values during high-altitude operations.
+• If the fuel pressure is out of specification, check
+or replace the fuel pump, fuel line, pressure regulator and pressure regulator vacuum hose.
+Fuel pressure:
+Standard
+284 — 314 kPa (2.9 — 3.2 kgf/cm2, 41 — 46
+psi)
+7) After connecting the vacuum hose to the pressure regulator, check the fuel pressure again.
+NOTE:
+• The fuel pressure gauge registers 10 to 20 kPa
+(0.1 to 0.2 kgf/cm2, 1 to 3 psi) higher than standard
+values during high-altitude operations.
+• If the fuel pressure is out of specification, check
+or replace the fuel pump, fuel line, pressure regulator and pressure regulator vacuum hose.
+Fuel pressure:
+Standard
+230 — 260 kPa (2.4 — 2.7 kgf/cm2, 33 — 38
+psi)
+8) After inspection, install the related parts in the
+reverse order of removal.
+
+ST
+
+ME-05974
+
+(2) Connect the fuel pressure gauge with ST1
+and ST2.
+NOTE:
+ST1 is a SUBARU genuine part.
+ST1 42075AG690 FUEL HOSE
+ST2 18471AA000 FUEL PIPE ADAPTER
+
+ST2
+
+ST1
+ME-05975
+
+5) Start the engine.
+
+ME(H4DOTC)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Valve Clearance
+MECHANICAL
+
+8. Valve Clearance
+
+(3) Disconnect the PCV hose (A) and PCV hose
+assembly (B) from the rocker cover RH.
+
+A: INSPECTION
+
+NOTE:
+Pinch the clamp of the PCV hose (A) by fitting the
+cut out in the ST with the protrusion on the clamp as
+shown in the figure, and unlock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+1) Disconnect the ground cable from battery.
+
+ST
+
+IN-00203
+
+2) Remove the engine from vehicle. <Ref. to
+ME(H4DOTC)-30, REMOVAL, Engine Assembly.>
+3) Remove the timing belt cover RH. <Ref. to
+ME(H4DOTC)-49, REMOVAL, Timing Belt Cover.>
+4) When inspecting #1 and #3 cylinders
+(1) Remove the clip (A) and the stay (B) which
+hold the engine harness to the rocker cover RH.
+
+(A)
+
+ME-04374
+(B)
+(A)
+
+(B)
+
+ME-05755
+
+ME-04652
+
+(2) Remove the ignition coil. <Ref.
+IG(H4DOTC)-7, REMOVAL, Ignition Coil.>
+
+to
+
+(4) Remove the rocker cover RH.
+5) When inspecting #2 and #4 cylinders
+(1) Remove the secondary air pump. <Ref. to
+EC(H4DOTC)-29, REMOVAL, Secondary Air
+Pump.>
+(2) Remove the air duct B (B) from the rocker
+cover LH and the air duct A (A).
+
+(A)
+
+(B)
+
+ME-04965
+
+(3) Remove the ignition coil. <Ref.
+IG(H4DOTC)-7, REMOVAL, Ignition Coil.>
+
+ME(H4DOTC)-26
+
+to
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Valve Clearance
+MECHANICAL
+
+(4) Disconnect the PCV hose (A) and PCV hose
+assembly (B) from the rocker cover LH.
+NOTE:
+Pinch the clamp of the PCV hose (A) by fitting the
+cut out in the ST with the protrusion on the clamp as
+shown in the figure, and unlock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+6) Turn the crank pulley clockwise until the round
+mark and arrow mark on the cam sprocket are set
+to position shown in the figure.
+NOTE:
+Turn the crank pulley using a socket wrench.
+• Measurement of clearance of #1 cylinder intake
+valve and #3 cylinder exhaust valve
+
+ST
+
+ME-04374
+
+ME-04091
+
+• Measurement of clearance of #2 cylinder exhaust valve and #3 cylinder intake valve
+
+(B)
+(A)
+
+ME-05757
+
+(5) Remove the rocker cover LH.
+ME-03172
+
+• Measurement of clearance of #2 cylinder intake
+valve and #4 cylinder exhaust valve
+
+ME-03173
+
+• Measurement of clearance of #1 cylinder exhaust valve and #4 cylinder intake valve
+
+ME-03174
+
+ME(H4DOTC)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Valve Clearance
+MECHANICAL
+
+7) Measure the clearance of intake valve and exhaust valve using thickness gauge (A).
+
+(A)
+
+NOTE:
+• Insert a thickness gauge in a direction as horizontal as possible with respect to the valve lifter.
+• Lift up the vehicle, and then measure the exhaust valve clearances.
+• If the measured value is not within the inspection
+value, take notes of the value in order to adjust the
+valve clearance later on.
+Valve clearance (inspection value):
+Intake
+0.20+0.04 –0.06 mm (0.0079+0.0016 –0.0024 in)
+Exhaust
+0.35±0.05 mm (0.0138±0.0020 in)
+
+(A)
+
+(A)
+ME-05976
+
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+ME-04958
+
+8) If necessary, adjust the valve clearance. <Ref. to
+ME(H4DOTC)-29, ADJUSTMENT, Valve Clearance.>
+9) After inspection, install the related parts in the
+reverse order of removal.
+NOTE:
+• Refer to “Camshaft” when installing the rocker
+cover. <Ref. to ME(H4DOTC)-63, INSTALLATION,
+Camshaft.>
+• Use a new clamp for the PCV hose (A), fit the cut
+out in the ST with the protrusion on the clamp as
+shown in the figure, and lock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ME-04966
+
+ST
+
+ME-04653
+
+ME-04374
+
+ME(H4DOTC)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Valve Clearance
+MECHANICAL
+
+B: ADJUSTMENT
+1) Measure all the valve clearances. <Ref. to
+ME(H4DOTC)-26, INSPECTION, Valve Clearance.>
+NOTE:
+Record the measured value of each valve clearance.
+
+9) Measure all valves for valve clearance again at
+this time. If the valve clearance is not within the adjustment value, repeat the procedure over again
+from step 2).
+Valve clearance (adjustment value):
+Intake
+0.20+0.01 –0.03 mm (0.0079+0.0004 –0.0012 in)
+Exhaust
+0.35±0.02 mm (0.0138±0.0008 in)
+10) After adjustment, install the related parts in the
+reverse order of removal.
+
+ME-00024
+
+2) Remove the camshaft. <Ref. to ME(H4DOTC)60, REMOVAL, Camshaft.>
+3) Remove the valve lifter.
+4) Measure the thickness of valve lifter using micrometer.
+
+ME-00025
+
+5) Select a valve lifter of suitable thickness using
+the measured valve clearance and valve lifter thickness, and install it.
+NOTE:
+Use a new valve lifter.
+Unit: mm (in)
+Intake valve: S = (V + T) – 0.19 (0.0075)
+Exhaust valve: S = (V + T) – 0.35 (0.0138)
+S: Valve lifter thickness required
+V: Measured valve clearance
+T: Current valve lifter thickness
+
+6) Install the camshaft. <Ref. to ME(H4DOTC)-63,
+INSTALLATION, Camshaft.>
+7) Install the cam sprocket. <Ref. to ME(H4DOTC)58, INSTALLATION, Cam Sprocket.>
+8) Install the timing belt. <Ref. to ME(H4DOTC)-53,
+TIMING BELT, INSTALLATION, Timing Belt.>
+
+ME(H4DOTC)-29
+

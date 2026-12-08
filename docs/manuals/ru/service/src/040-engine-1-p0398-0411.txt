@@ -1,0 +1,550 @@
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pressure
+MECHANICAL
+
+7. Fuel Pressure
+A: INSPECTION
+CAUTION:
+• Before removing the fuel pressure gauge, release the fuel pressure.
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+1) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+2) Open the fuel filler lid and remove the fuel filler cap.
+3) Disconnect the fuel delivery hose from the fuel delivery pipe, and connect the fuel pressure gauge.
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+(1) Attach ST to the fuel delivery pipe and push ST in the direction of arrow mark to disconnect the quick
+connector of the fuel delivery hose.
+ST 42099AE000 QUICK CONNECTOR RELEASE
+
+ST
+
+ME-05070
+
+ME(H4DO)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pressure
+MECHANICAL
+
+(2) Connect the fuel pressure gauge with ST1 and ST2.
+NOTE:
+ST1 is a SUBARU genuine part.
+ST1 42075AG690 FUEL HOSE
+ST2 18471AA000 FUEL PIPE ADAPTER
+
+ST2
+
+ST1
+
+ME-05071
+
+4) Start the engine.
+5) Check the fuel pressure after warming up the engine.
+NOTE:
+• The fuel pressure gauge registers 10 to 20 kPa (0.1 to 0.2 kgf/cm2, 1 to 3 psi) higher than standard values
+during high-altitude operations.
+• Check or replace the fuel pump and fuel delivery line if the fuel pressure is out of the standard.
+Fuel pressure:
+Standard
+340 — 400 kPa (3.5 — 4.1 kgf/cm2, 49 — 58 psi)
+6) After inspection, install the related parts in the reverse order of removal.
+
+ME(H4DO)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+8. Cam Clearance
+A: INSPECTION
+1. WHEN TIMING CHAIN ASSEMBLY IS NOT REMOVED
+CAUTION:
+When working on the vehicle, if engine oil is spilt onto the exhaust pipe, wipe it off with cloth to avoid
+emission of smoke or causing a fire.
+NOTE:
+• Inspection of cam clearance should be performed while engine is cold.
+• If the engine is removed from vehicle, performing the step 1) and 2) is not necessary.
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the air intake duct (rear). <Ref. to IN(H4DO)-14, REMOVAL, Air Intake Duct.>
+
+ME(H4DO)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+3) When inspecting #1 and #3 cylinders
+(1) Remove the rocker cover RH. <Ref. to ME(H4DO)-140, ROCKER COVER RH, REMOVAL, Rocker
+Cover.>
+NOTE:
+When working on the vehicle, place a suitable container under the vehicle.
+(2) Set #1 cylinder piston to top dead center of compression stroke by rotating the crank pulley clockwise
+using the socket wrench.
+NOTE:
+When the timing mark (A) on crank pulley is aligned to the 0° in timing gauge (B) on chain cover as shown
+in the figure, the #1 cylinder piston is located at TDC of compression stroke if the intake camshaft and exhaust camshaft does not depress the #1 cylinder intake side roller rocker arm (intake valve) and exhaust side
+roller rocker arm (exhaust valve). If roller rocker arm (valve) is depressed, turn the crank pulley by 360° in order to make #1 cylinder piston at TDC of compression stroke.
+• When working on the vehicle
+
+(B)
+
+(A)
+
+ME-05957
+
+• When working on the engine unit only
+
+(B)
+
+(A)
+
+ME-05958
+
+ME(H4DO)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+(3) Check the cam clearance for #1 cylinder intake, #1 cylinder exhaust and #3 cylinder exhaust.
+NOTE:
+• Measure the roller surface of cam base circle and roller rocker arm using thickness gauge (A).
+• If the measured value is out of standard, take notes of the value in order to adjust the cam clearance later
+on.
+Cam clearance:
+Intake
+Standard
+0.13±0.03 mm (0.0051±0.0012 in)
+Exhaust
+Standard
+0.24±0.03 mm (0.0094±0.0012 in)
+
+(A)
+
+ME-05078
+
+(4) Turn the crank pulley by 360°.
+• When working on the vehicle
+
+360
+
+ME-05790
+
+ME(H4DO)-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+• When working on the engine unit only
+
+360
+
+ME-05960
+
+(5) Check the clearance of #3 cylinder intake.
+NOTE:
+• Measure the roller surface of cam base circle and roller rocker arm using thickness gauge (A).
+• If the measured value is out of standard, take notes of the value in order to adjust the cam clearance later
+on.
+Cam clearance:
+Standard
+0.13±0.03 mm (0.0051±0.0012 in)
+
+(A)
+
+ME-05080
+
+ME(H4DO)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+4) When inspecting #2 and #4 cylinders
+(1) Remove the rocker cover LH. <Ref. to ME(H4DO)-143, ROCKER COVER LH, REMOVAL, Rocker
+Cover.>
+NOTE:
+When working on the vehicle, place a suitable container under the vehicle.
+(2) Set #2 cylinder piston to top dead center of compression stroke by rotating the crank pulley clockwise
+using the socket wrench.
+NOTE:
+When the timing mark (A) on crank pulley is aligned to the 0° in timing gauge (B) on chain cover as shown
+in the figure, the #2 cylinder piston is located at TDC of compression stroke if the intake camshaft and exhaust camshaft does not depress the #2 cylinder intake side roller rocker arm (intake valve) and exhaust side
+roller rocker arm (exhaust valve). If roller rocker arm (valve) is depressed, turn the crank pulley by 360° in order to make #2 cylinder piston at TDC of compression stroke.
+• When working on the vehicle
+
+(B)
+(A)
+
+ME-05961
+
+• When working on the engine unit only
+
+(B)
+
+(A)
+
+ME-05962
+
+ME(H4DO)-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+(3) Check the cam clearance for #2 cylinder intake, #2 cylinder exhaust and #4 cylinder exhaust.
+NOTE:
+• Measure the roller surface of cam base circle and roller rocker arm using thickness gauge (A).
+• If the measured value is out of standard, take notes of the value in order to adjust the cam clearance later
+on.
+Cam clearance:
+Intake
+Standard
+0.13±0.03 mm (0.0051±0.0012 in)
+Exhaust
+Standard
+0.24±0.03 mm (0.0094±0.0012 in)
+
+(A)
+
+ME-05082
+
+(4) Turn the crank pulley by 360°.
+• When working on the vehicle
+
+360
+
+ME-05790
+
+ME(H4DO)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+• When working on the engine unit only
+
+360
+
+ME-05960
+
+(5) Check the clearance of #4 cylinder intake.
+NOTE:
+• Measure the roller surface of cam base circle and roller rocker arm using thickness gauge (A).
+• If the measured value is out of standard, take notes of the value in order to adjust the cam clearance later
+on.
+Cam clearance:
+Standard
+0.13±0.03 mm (0.0051±0.0012 in)
+
+(A)
+
+ME-05083
+
+5) If necessary, adjust the cam clearance. <Ref. to ME(H4DO)-41, ADJUSTMENT, Cam Clearance.>
+6) After inspection, install the related parts in the reverse order of removal.
+
+ME(H4DO)-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+2. WHEN TIMING CHAIN ASSEMBLY IS REMOVED
+NOTE:
+Inspection of cam clearance should be performed while engine is cold.
+1) When inspecting #1 and #3 cylinders
+(1) Remove the rocker cover RH. <Ref. to ME(H4DO)-140, ROCKER COVER RH, REMOVAL, Rocker
+Cover.>
+NOTE:
+When working on the vehicle, place a suitable container under the vehicle.
+(2) Check the #1 and #3 cylinder cam clearance.
+CAUTION:
+Intake and exhaust camshafts can be independently rotated with the timing chain removed. When the
+intake valve and exhaust valve lift at the same time, the valve heads contact each other and valve
+stem may bend. Do not turn it to the outside of range of zero lift (cam base circle position) (in range
+where it can be turned lightly by hand).
+NOTE:
+• For cam clearance inspection, adjust the cam base circle position so that the thickness gauge (A) can be
+inserted easily by hand turning the camshaft (cam sprocket) to be measured.
+• Measure the roller surface of cam base circle and roller rocker arm using thickness gauge (A).
+• If the measured value is out of standard, take notes of the value in order to adjust the cam clearance later
+on.
+Cam clearance:
+Intake
+Standard
+0.13±0.03 mm (0.0051±0.0012 in)
+Exhaust
+Standard
+0.24±0.03 mm (0.0094±0.0012 in)
+
+(A)
+
+(A)
+
+ME-05405
+
+ME(H4DO)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+2) When inspecting #2 and #4 cylinders
+(1) Remove the rocker cover LH. <Ref. to ME(H4DO)-143, ROCKER COVER LH, REMOVAL, Rocker
+Cover.>
+NOTE:
+When working on the vehicle, place a suitable container under the vehicle.
+(2) Check the #2 and #4 cylinder cam clearance.
+CAUTION:
+Intake and exhaust camshafts can be independently rotated with the timing chain removed. When the
+intake valve and exhaust valve lift at the same time, the valve heads contact each other and valve
+stem may bend. Do not turn it to the outside of range of zero lift (cam base circle position) (in range
+where it can be turned lightly by hand).
+NOTE:
+• For cam clearance inspection, adjust the cam base circle position so that the thickness gauge (A) can be
+inserted easily by hand turning the camshaft (cam sprocket) to be measured.
+• Measure the roller surface of cam base circle and roller rocker arm using thickness gauge (A).
+• If the measured value is out of standard, take notes of the value in order to adjust the cam clearance later
+on.
+Cam clearance:
+Intake
+Standard
+0.13±0.03 mm (0.0051±0.0012 in)
+Exhaust
+Standard
+0.24±0.03 mm (0.0094±0.0012 in)
+
+(A)
+
+(A)
+
+ME-05415
+
+3) If necessary, adjust the cam clearance. <Ref. to ME(H4DO)-41, ADJUSTMENT, Cam Clearance.>
+4) After inspection, install the related parts in the reverse order of removal.
+
+ME(H4DO)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+B: ADJUSTMENT
+1) Remove the engine from the vehicle. <Ref. to ME(H4DO)-44, REMOVAL, Engine Assembly.>
+2) Remove the chain cover. <Ref. to ME(H4DO)-90, REMOVAL, Chain Cover.>
+3) When adjusting #1 and #3 cylinders
+(1) Remove the timing chain RH. <Ref. to ME(H4DO)-107, TIMING CHAIN RH, REMOVAL, Timing
+Chain Assembly.>
+(2) Remove the cam carrier RH. <Ref. to ME(H4DO)-154, CAM CARRIER RH, REMOVAL, Cam Carrier.>
+(3) Measure the thickness of valve shim using micrometer.
+NOTE:
+Measurement should be performed at a temperature of 20°C (68°F).
+
+ME-05085
+
+(4) Select a valve shim of suitable thickness using the measured cam clearance and valve shim thickness.
+NOTE:
+Use a new valve shim.
+Intake side: S = T+1.54 × (V–0.13 mm (0.0051 in))
+Exhaust side: S = T+1.69 × (V–0.24 mm (0.0094 in))
+S: Valve shim thickness required
+V: Measured cam clearance
+T: Current valve shim thickness
+
+(5) Install the cam carrier RH. <Ref. to ME(H4DO)-164, CAM CARRIER RH, INSTALLATION, Cam Carrier.>
+(6) Check all the cam clearance of RH side at this time. If the cam clearance is not within the standard value, repeat the procedure over again from step 2).
+NOTE:
+When the removing/installing of cam carrier RH has been performed, cam clearance may be outside the
+standard value. Checking of all cam clearance of RH side is necessary. Refer to INSPECTION of “Cam
+Clearance” for the cam clearance inspection. <Ref. to ME(H4DO)-39, WHEN TIMING CHAIN ASSEMBLY IS
+REMOVED, INSPECTION, Cam Clearance.>
+
+ME(H4DO)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+Cam clearance:
+Intake
+Standard
+0.13±0.03 mm (0.0051±0.0012 in)
+Exhaust
+Standard
+0.24±0.03 mm (0.0094±0.0012 in)
+4) When adjusting #2 and #4 cylinders
+(1) Remove the timing chain LH. <Ref. to ME(H4DO)-110, TIMING CHAIN LH, REMOVAL, Timing Chain
+Assembly.>
+(2) Remove the cam carrier LH. <Ref. to ME(H4DO)-158, CAM CARRIER LH, REMOVAL, Cam Carrier.>
+(3) Measure the thickness of valve shim using micrometer.
+NOTE:
+Measurement should be performed at a temperature of 20°C (68°F).
+
+ME-05085
+
+(4) Select a valve shim of suitable thickness using the measured cam clearance and valve shim thickness.
+NOTE:
+Use a new valve shim.
+Intake side: S = T+1.54 × (V–0.13 mm (0.0051 in))
+Exhaust side: S = T+1.69 × (V–0.24 mm (0.0094 in))
+S: Valve shim thickness required
+V: Measured cam clearance
+T: Current valve shim thickness
+
+(5) Install the cam carrier LH. <Ref. to ME(H4DO)-174, CAM CARRIER LH, INSTALLATION, Cam Carrier.>
+
+ME(H4DO)-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cam Clearance
+MECHANICAL
+
+(6) Check all the cam clearance of LH side at this time. If the cam clearance is not within the standard value, repeat the procedure over again from step 2).
+NOTE:
+When the removing/installing of cam carrier LH has been performed, cam clearance may be outside the standard value. Checking of all cam clearance of LH side is necessary. Refer to INSPECTION of “Cam Clearance” for the cam clearance inspection. <Ref. to ME(H4DO)-39, WHEN TIMING CHAIN ASSEMBLY IS
+REMOVED, INSPECTION, Cam Clearance.>
+Cam clearance:
+Intake
+Standard
+0.13±0.03 mm (0.0051±0.0012 in)
+Exhaust
+Standard
+0.24±0.03 mm (0.0094±0.0012 in)
+5) After adjustment, install the related parts in the reverse order of removal.
+
+ME(H4DO)-43
+

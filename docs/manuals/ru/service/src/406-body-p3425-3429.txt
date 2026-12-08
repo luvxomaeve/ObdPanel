@@ -1,0 +1,600 @@
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+AIRBAG SYSTEM (DIAGNOSTICS)
+DTC
+62
+
+Item
+Belt Pretensioner LH Failure
+
+Content of diagnosis
+A type
+• Seat belt pretensioner (LH) circuit is open, shorted
+or shorted to ground.
+• Airbag control module is faulty.
+• Pretensioner is faulty.
+• Pretensioner harness is faulty.
+B type
+• Seat belt pretensioner (LH) circuit is shorted to
+ground.
+• Pretensioner (LH) is faulty.
+• Pretensioner harness (LH) is shorted to ground.
+• Airbag control module is faulty.
+• Seat belt pretensioner (RH) circuit is shorted to
+power supply.
+• Pretensioner (RH) is faulty.
+• Pretensioner harness (RH) is shorted to power supply.
+• Airbag control module is faulty.
+
+Reference
+<Ref. to AB(diag)-109,
+DTC 62 BELT PRETENSIONER LH FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+
+65
+
+Belt Pretensioner RH Failure
+
+66
+
+Belt Pretensioner LH Failure
+
+• Seat belt pretensioner (LH) circuit is shorted to
+power supply.
+• Pretensioner (LH) is faulty.
+• Pretensioner harness (LH) is shorted to power supply.
+• Airbag control module is faulty.
+
+<Ref. to AB(diag)-115,
+DTC 66 BELT PRETENSIONER LH FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+
+6A
+
+Belt Pretensioner RH Failure
+
+• Seat belt pretensioner (RH) circuit is shorted.
+• Pretensioner (RH) is faulty.
+• Pretensioner harness (RH) is shorted.
+• Airbag control module is faulty.
+
+6B
+
+Belt Pretensioner LH Failure
+
+• Seat belt pretensioner (LH) circuit is shorted.
+• Pretensioner (LH) is faulty.
+• Pretensioner harness (LH) is shorted.
+• Airbag control module is faulty.
+
+<Ref. to AB(diag)-117,
+DTC 6A BELT PRETENSIONER RH FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+<Ref. to AB(diag)-119,
+DTC 6B BELT PRETENSIONER LH FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+
+6D
+
+Belt Pretensioner RH Failure
+
+• Seat belt pretensioner (RH) circuit is open.
+• Pretensioner (RH) is faulty.
+• Pretensioner harness (RH) is open.
+• Airbag control module is faulty.
+
+6E
+
+Belt Pretensioner LH Failure
+
+• Seat belt pretensioner (LH) circuit is open.
+• Pretensioner harness (LH) is open.
+• Airbag control module is faulty.
+
+AB(diag)-43
+
+<Ref. to AB(diag)-113,
+DTC 65 BELT PRETENSIONER RH FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+
+<Ref. to AB(diag)-121,
+DTC 6D BELT PRETENSIONER RH FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+<Ref. to AB(diag)-123,
+DTC 6E BELT PRETENSIONER LH FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+AIRBAG SYSTEM (DIAGNOSTICS)
+DTC
+71
+
+Item
+Driver’s Airbag Failure
+
+Content of diagnosis
+A type
+• Airbag main harness circuit is open, shorted or
+shorted to ground.
+• Airbag module harness (driver’s side) circuit is
+open, shorted or shorted to ground.
+• Roll connector circuit is open, shorted or shorted to
+ground.
+• Airbag control module is faulty.
+• Driver’s airbag module is faulty.
+B type
+• Airbag main harness circuit is shorted to ground.
+• Airbag module harness (driver’s side) circuit is
+shorted to ground.
+• Roll connector circuit is shorted to ground.
+• Driver’s airbag module is faulty.
+• Airbag control module is faulty.
+
+Reference
+<Ref. to AB(diag)-125,
+DTC 71 DRIVER’S AIRBAG FAILURE, Diagnostic Chart with Trouble
+Code.>
+
+72
+
+Passenger’s Airbag Failure
+
+<Ref. to AB(diag)-131,
+DTC 72 PASSENGER’S
+AIRBAG FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+
+75
+
+Driver’s Airbag Failure
+
+A type
+• Airbag main harness circuit is open, shorted or
+shorted to ground.
+• Airbag module harness (passenger’s side) circuit is
+open, shorted or shorted to ground.
+• Airbag control module is faulty.
+• Passenger’s airbag module is faulty.
+B type
+• Airbag main harness circuit is shorted to ground.
+• Airbag module harness (passenger’s side) circuit is
+shorted to ground.
+• Passenger’s airbag module is faulty.
+• Airbag control module is faulty.
+• Airbag main harness circuit is shorted to power
+supply.
+• Airbag module harness circuit (driver’s side) is
+shorted to power supply.
+• Roll connector circuit is shorted to power supply.
+• Driver’s airbag module is faulty.
+• Airbag control module is faulty.
+
+76
+
+Passenger’s Airbag Failure
+
+• Airbag main harness circuit is shorted to power
+supply.
+• Airbag module harness (passenger’s side) circuit is
+shorted to power supply.
+• Passenger’s airbag module is faulty.
+• Airbag control module is faulty.
+
+<Ref. to AB(diag)-138,
+DTC 76 PASSENGER’S
+AIRBAG FAILURE,
+Diagnostic Chart with
+Trouble Code.>
+
+7A
+
+Driver’s Airbag Failure
+
+<Ref. to AB(diag)-140,
+DTC 7A DRIVER’S AIRBAG FAILURE, Diagnostic Chart with Trouble
+Code.>
+
+7B
+
+Passenger’s Airbag Failure
+
+• Airbag main harness circuit is shorted.
+• Airbag module harness (driver’s side) circuit is
+shorted.
+• Roll connector circuit is shorted to power supply.
+• Driver’s airbag module is faulty.
+• Airbag control module is faulty.
+• Airbag main harness circuit is shorted.
+• Airbag module harness circuit (passenger’s side) is
+shorted.
+• Passenger’s airbag module is faulty.
+• Airbag control module is faulty.
+
+7D
+
+Driver’s Airbag Failure
+
+• Airbag main harness circuit is open.
+• Airbag module harness circuit (driver’s side) is
+open.
+• Roll connector circuit is open.
+• Driver’s airbag module is faulty.
+• Airbag control module is faulty.
+
+AB(diag)-44
+
+<Ref. to AB(diag)-135,
+DTC 75 DRIVER’S AIRBAG FAILURE, Diagnostic Chart with Trouble
+Code.>
+
+<Ref. to AB(diag)-143,
+DTC 7B PASSENGER’S AIRBAG FAILURE, Diagnostic Chart
+with Trouble Code.>
+<Ref. to AB(diag)-145,
+DTC 7D DRIVER’S AIRBAG FAILURE, Diagnostic Chart with Trouble
+Code.>
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+AIRBAG SYSTEM (DIAGNOSTICS)
+DTC
+7E
+
+Item
+Passenger’s Airbag Failure
+
+Content of diagnosis
+• Airbag main harness circuit is open.
+• Airbag module harness circuit (passenger’s side) is
+open.
+• Passenger’s airbag module is faulty.
+• Airbag control module is faulty.
+A type
+• Curtain airbag harness (RH) circuit is open, shorted
+or shorted to ground.
+• Curtain airbag module (RH) is faulty.
+• Airbag control module is faulty.
+B type
+• Curtain airbag harness (RH) circuit is shorted to
+ground.
+• Curtain airbag module (RH) is faulty.
+• Airbag control module is faulty.
+A type
+• Curtain airbag harness (LH) circuit is open, shorted
+or shorted to ground.
+• Curtain airbag module (LH) is faulty.
+• Airbag control module is faulty.
+B type
+• Curtain airbag harness (LH) circuit is shorted to
+ground.
+• Curtain airbag module (LH) is faulty.
+• Airbag control module is faulty.
+• Curtain airbag harness (RH) is shorted to power
+supply.
+• Curtain airbag module (RH) is faulty.
+• Airbag control module is faulty.
+
+91
+
+Curtain Airbag Module RH Failure
+
+92
+
+Curtain Airbag Module LH Failure
+
+95
+
+Curtain Airbag Module RH Failure
+
+96
+
+Curtain Airbag Module LH Failure
+
+• Curtain airbag harness (LH) is shorted to power
+supply.
+• Curtain airbag module (LH) is faulty.
+• Airbag control module is faulty.
+
+9A
+
+Curtain Airbag Module RH Failure
+
+• Curtain airbag harness (RH) circuit is shorted.
+• Curtain airbag module (RH) is faulty.
+• Airbag control module is faulty.
+
+9B
+
+Curtain Airbag Module LH Failure
+
+• Curtain airbag harness (LH) circuit is shorted.
+• Curtain airbag module (LH) is faulty.
+• Airbag control module is faulty.
+
+9D
+
+Curtain Airbag Module RH Failure
+
+• Curtain airbag harness (RH) circuit is open.
+• Curtain airbag module (RH) is faulty.
+• Airbag control module is faulty.
+
+9E
+
+Curtain Airbag Module LH Failure
+
+• Curtain airbag harness (LH) circuit is open.
+• Curtain airbag module (LH) is faulty.
+• Airbag control module is faulty.
+
+AB(diag)-45
+
+Reference
+<Ref. to AB(diag)-148,
+DTC 7E PASSENGER’S AIRBAG FAILURE, Diagnostic Chart
+with Trouble Code.>
+<Ref. to AB(diag)-150,
+DTC 91 CURTAIN AIRBAG MODULE RH FAILURE, Diagnostic Chart
+with Trouble Code.>
+
+<Ref. to AB(diag)-154,
+DTC 92 CURTAIN AIRBAG MODULE LH FAILURE, Diagnostic Chart
+with Trouble Code.>
+
+<Ref. to AB(diag)-158,
+DTC 95 CURTAIN AIRBAG MODULE RH FAILURE, Diagnostic Chart
+with Trouble Code.>
+<Ref. to AB(diag)-160,
+DTC 96 CURTAIN AIRBAG MODULE LH FAILURE, Diagnostic Chart
+with Trouble Code.>
+<Ref. to AB(diag)-162,
+DTC 9A CURTAIN AIRBAG MODULE RH FAILURE, Diagnostic Chart
+with Trouble Code.>
+<Ref. to AB(diag)-164,
+DTC 9B CURTAIN AIRBAG MODULE LH FAILURE, Diagnostic Chart
+with Trouble Code.>
+<Ref. to AB(diag)-166,
+DTC 9D CURTAIN AIRBAG MODULE RH FAILURE, Diagnostic Chart
+with Trouble Code.>
+<Ref. to AB(diag)-168,
+DTC 9E CURTAIN AIRBAG MODULE LH FAILURE, Diagnostic Chart
+with Trouble Code.>
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+AIRBAG SYSTEM (DIAGNOSTICS)
+DTC
+A1
+
+Item
+Front Sensor Bus Communication
+Error
+
+Content of diagnosis
+• Open or short circuit in harness between airbag
+control module and front sub sensor.
+• Front sub sensor is faulty.
+• Airbag control module is faulty.
+
+BB
+
+Roll Over: Firing Output
+
+Curtain airbag module (LH/RH) and seat belt pretensioner (LH/RH) are deployed.
+
+E2
+E3
+E4
+
+Front Sensor Bus RH Communication Error
+
+• Open or short circuit in harness (RH) between airbag control module and front sub sensor.
+• Front sub sensor (RH) is faulty.
+• Airbag control module is faulty.
+
+E6
+E7
+E8
+
+Front Sensor Bus LH Communication Error
+
+• Open or short circuit in harness (LH) between airbag control module and front sub sensor.
+• Front sub sensor (LH) is faulty.
+• Airbag control module is faulty.
+
+AB(diag)-46
+
+Reference
+<Ref. to AB(diag)-170,
+DTC A1 FRONT SENSOR BUS COMMUNICATION ERROR,
+Diagnostic Chart with
+Trouble Code.>
+<Ref. to AB(diag)-173,
+DTC BB ROLL OVER:
+FIRING OUTPUT, Diagnostic Chart with Trouble
+Code.>
+<Ref. to AB(diag)-173,
+DTC E2 FRONT SENSOR BUS RH COMMUNICATION ERROR,
+Diagnostic Chart with
+Trouble Code.> <Ref. to
+AB(diag)-173, DTC E3
+FRONT SENSOR BUS
+RH COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.> <Ref. to
+AB(diag)-174, DTC E4
+FRONT SENSOR BUS
+RH COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.>
+<Ref. to AB(diag)-176,
+DTC E6 FRONT SENSOR BUS LH COMMUNICATION ERROR,
+Diagnostic Chart with
+Trouble Code.> <Ref. to
+AB(diag)-177, DTC E7
+FRONT SENSOR BUS
+LH COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.> <Ref. to
+AB(diag)-179, DTC E8
+FRONT SENSOR BUS
+LH COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.>
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+AIRBAG SYSTEM (DIAGNOSTICS)
+DTC
+E9
+EA
+EB
+EC
+
+Item
+Side Sensor Bus RH Communication Error
+
+Content of diagnosis
+• Open or short circuit in harness (RH) between airbag control module and side sensor.
+• Side airbag sensor (RH) or curtain airbag sensor
+(RH) is faulty.
+• Airbag control module is faulty.
+
+Reference
+<Ref. to AB(diag)-181,
+DTC E9 SIDE SENSOR
+BUS RH COMMUNICATION ERROR, Diagnostic Chart with Trouble
+Code.> <Ref. to
+AB(diag)-181, DTC EA
+SIDE SENSOR BUS RH
+COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.> <Ref. to
+AB(diag)-181, DTC EB
+SIDE SENSOR BUS RH
+COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.> <Ref. to
+AB(diag)-182, DTC EC
+SIDE SENSOR BUS RH
+COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.>
+
+ED
+EE
+
+Side Sensor Bus RH Communication Error
+
+• Open or short circuit in harness (RH) between airbag control module and curtain airbag sensor.
+• Side airbag sensor (RH) is faulty.
+• Curtain airbag sensor (RH) is faulty.
+• Airbag control module is faulty.
+
+<Ref. to AB(diag)-184,
+DTC ED SIDE SENSOR BUS RH COMMUNICATION ERROR,
+Diagnostic Chart with
+Trouble Code.>
+<Ref. to AB(diag)-185,
+DTC EE SIDE SENSOR
+BUS RH COMMUNICATION ERROR, Diagnostic Chart with Trouble
+Code.>
+
+F1
+F2
+F3
+F4
+
+Side Sensor Bus LH Communication Error
+
+• Open or short circuit in harness (LH) between airbag control module and side sensor.
+• Side airbag sensor (LH) or curtain airbag sensor
+(LH) is faulty.
+• Airbag control module is faulty.
+
+<Ref. to AB(diag)-188,
+DTC F1 SIDE SENSOR
+BUS LH COMMUNICATION ERROR, Diagnostic Chart with Trouble
+Code.> <Ref. to
+AB(diag)-188, DTC F2
+SIDE SENSOR BUS LH
+COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.> <Ref. to
+AB(diag)-188, DTC F3
+SIDE SENSOR BUS LH
+COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.> <Ref. to
+AB(diag)-189, DTC F4
+SIDE SENSOR BUS LH
+COMMUNICATION
+ERROR, Diagnostic
+Chart with Trouble
+Code.>
+
+AB(diag)-47
+

@@ -1,0 +1,384 @@
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Heater Core
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+12.Heater Core
+
+6) Remove the heater core.
+
+A: REMOVAL
+1) Remove the heater and cooling unit. <Ref. to
+AC-40, REMOVAL, Heater and Cooling Unit.>
+2) Remove connector lock and screw, and remove
+the heater pipe cover.
+
+AC-01780
+
+B: INSTALLATION
+
+AC-02535
+
+3) Remove the screw and detach the clamp.
+
+CAUTION:
+Replace O-rings and pipe clamps with new
+parts and install securely.
+1) Install each part in the reverse order of removal.
+2) Fill engine coolant.
+• Non-turbo model: <Ref. to CO(H4DO)-13, FILLING OF ENGINE COOLANT, REPLACEMENT,
+Engine Coolant.>
+• Turbo model: <Ref. to CO(H4DOTC)-14, FILLING OF ENGINE COOLANT, REPLACEMENT,
+Engine Coolant.>
+3) Charge refrigerant. <Ref. to AC-24, PROCEDURE, Refrigerant Charging Procedure.>
+
+AC-01732
+
+4) Remove the pipe clamp and pipe.
+
+AC-02536
+
+5) Remove the heater core cover.
+
+AC-01779
+
+AC-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Unit (Manual A/C Model)
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+13.Control Unit (Manual A/C
+Model)
+
+B: INSTALLATION
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the ornament panel. <Ref. to EI-50,
+ORNAMENT PANEL, REMOVAL, Center Console.>
+3) Remove the knee guard panel.
+4) Remove the control wires from both sides of the
+heater and cooling unit.
+
+CAUTION:
+Securely assemble the plate at the end of the
+control wire to the heater case.
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to AC-7, CONTROL MODULE,
+COMPONENT, General Description.>
+
+AC-01736
+
+5) Remove the screws and claws, and remove the
+control module from the ornament panel RH.
+
+AC-01737
+
+AC-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Unit (Auto A/C Model)
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+14.Control Unit (Auto A/C Model)
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the ornament panel. <Ref. to EI-50,
+ORNAMENT PANEL, REMOVAL, Center Console.>
+3) Remove the screws and claws, and remove the
+control module from the ornament panel RH.
+
+AC-01738
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to AC-7, CONTROL MODULE,
+COMPONENT, General Description.>
+
+AC-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Compressor
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+15.Compressor
+
+CAUTION:
+Seal the disconnected hose with a plug or vinyl
+tape to prevent foreign matter from entering.
+
+A: REMOVAL
+1. NON-TURBO MODEL
+1) Perform compressor oil return operation. <Ref.
+to AC-28, PROCEDURE, Compressor Oil.>
+2) Turn the A/C switch to OFF and stop the engine.
+3) Using the refrigerant recovery system, discharge refrigerant. <Ref. to AC-23, PROCEDURE,
+Refrigerant Recovery Procedure.>
+4) Disconnect the ground cable from battery.
+5) Remove the V-belts. <Ref. to ME(H4DO)-70,
+REMOVAL, V-belt.>
+6) Remove the bolts and remove the V-belt cover
+bracket.
+
+AC-02475
+
+10) Loosen the generator bracket bolts.
+11) Remove the bolts and remove the compressor.
+
+AC-02476
+
+AC-02472
+
+7) Disconnect the connector and terminal from
+generator.
+
+AC-02473
+
+8) Disconnect the compressor connector and clip,
+and move the generator harness to the right.
+
+2. TURBO MODEL
+1) Perform compressor oil return operation. <Ref.
+to AC-28, PROCEDURE, Compressor Oil.>
+2) Turn the A/C switch to OFF and stop the engine.
+3) Using the refrigerant recovery system, discharge refrigerant. <Ref. to AC-23, PROCEDURE,
+Refrigerant Recovery Procedure.>
+4) Disconnect the ground cable from battery.
+5) Remove the V-belts. <Ref. to ME(H4DOTC)-39,
+REMOVAL, V-belt.>
+6) Remove the generator. <Ref. to SC(H4DO)-38,
+TURBO MODEL, REMOVAL, Generator.>
+7) Remove the secondary air pump. <Ref. to
+EC(H4DOTC)-29, REMOVAL, Secondary Air
+Pump.>
+8) Disconnect the compressor connector and lock,
+and move the generator harness to the right.
+
+AC-02474
+
+9) Remove the bolt and remove the low-pressure
+hose and high-pressure hose.
+
+AC-36
+
+AC-02477
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Compressor
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+9) Remove the bolt and remove the low-pressure
+hose and high-pressure hose.
+CAUTION:
+Seal the disconnected hose with a plug or vinyl
+tape to prevent foreign matter from entering.
+
+B: INSTALLATION
+CAUTION:
+• Replace the O-rings with new parts, and then
+apply compressor oil.
+• After replacing the compressor, adjust the
+amount of the compressor oil. <Ref. to AC-28,
+PROCEDURE, Compressor Oil.>
+1) Install each part in the reverse order of removal.
+NOTE:
+Tighten the compressor for non-turbo model in the
+numerical order as shown in the figure.
+3
+1
+
+AC-02478
+
+4
+2
+
+10) Remove the bolts and remove the compressor
+bracket.
+
+AC-02501
+
+2) Charge refrigerant. <Ref. to AC-24, PROCEDURE, Refrigerant Charging Procedure.>
+Tightening torque:
+Refer to “COMPONENT” of “General Description”.
+Air conditioning unit: <Ref. to AC-10, AIR
+CONDITIONING UNIT, COMPONENT, General
+Description.>
+Compressor: <Ref. to AC-12, COMPRESSOR,
+COMPONENT, General Description.>
+
+C: INSPECTION
+1. MAGNETIC CLUTCH CLEARANCE
+1) Check the clearance of entire circumference
+around the drive plate and pulley.
+AC-02485
+
+NOTE:
+Since the compressor cannot be removed by itself,
+remove with the compressor bracket as a unit.
+11) Remove the bolts, then remove the bracket
+from the compressor.
+
+Specification:
+0.3 — 0.6 mm (0.0118 — 0.0236 in)
+2) Replace the compressor if the inspection result
+is not within the standard value.
+
+2. MAGNETIC CLUTCH OPERATION
+1) Disconnect the compressor connector.
+2) Connect the battery positive (+) terminal to the
+terminal of the compressor connector.
+3) Check the magnet clutch engagement.
+4) If the magnet clutch does not operate normally,
+replace the compressor.
+
+AC-02484
+
+AC-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Condenser
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+16.Condenser
+A: REMOVAL
+1) Using the refrigerant recovery system, discharge refrigerant. <Ref. to AC-23, PROCEDURE,
+Refrigerant Recovery Procedure.>
+2) Disconnect the ground cable from battery.
+3) Disconnect the high pressure hose and pipe
+from the condenser.
+CAUTION:
+Seal the disconnected hose and pipe with a
+plug or vinyl tape to prevent foreign matter
+from entering.
+
+6) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+7) Remove the bolts, and lift the condenser to pull it
+out through space between the radiator and the radiator panel.
+CAUTION:
+Be careful not to damage the condenser fins. If
+a damaged fin is found, repair it using a thin
+screwdriver.
+
+AC-01743
+
+B: INSTALLATION
+AC-01793
+
+4) Remove the clips and remove the air intake duct
+(rear).
+
+CAUTION:
+• If the condenser has been replaced, add an
+appropriate amount of compressor oil to the
+compressor. <Ref. to AC-28, REPLACEMENT,
+Compressor Oil.>
+• Replace the O-rings on hoses and pipes with
+new parts, and then apply compressor oil.
+• Confirm that lower guide (A) of condenser
+fits into holes on radiator panel.
+
+IN-02446
+
+5) Remove the bolts and remove the radiator upper
+bracket.
+(A)
+AC-00631
+
+1) Install each part in the reverse order of removal.
+
+CO-02451
+
+AC-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Condenser
+HVAC SYSTEM (HEATER, VENTILATOR AND A/C)
+
+2) Charge refrigerant. <Ref. to AC-24, PROCEDURE, Refrigerant Charging Procedure.>
+Tightening torque:
+Refer to “COMPONENT” of “General Description”.
+Air conditioning unit: <Ref. to AC-10, AIR
+CONDITIONING UNIT, COMPONENT, General
+Description.>
+Radiator & radiator fan (non-turbo model):
+<Ref. to CO(H4DO)-4, RADIATOR & RADIATOR FAN, COMPONENT, General Description.>
+Radiator & radiator fan (turbo model): <Ref.
+to CO(H4DOTC)-4, RADIATOR AND RADIATOR FAN, COMPONENT, General Description.>
+3) Adjust the fog light beam. <Ref. to LI-26, FOG
+LIGHT AIMING, ADJUSTMENT, Front Fog Light
+Assembly.>
+
+C: INSPECTION
+1) Check to see that the condenser fins are not
+clogged with debris or insects. Blow with compressed air or flush fins with water as needed.
+2) If any oil leak is found from the condenser, replace the condenser with a new part.
+
+AC-39
+

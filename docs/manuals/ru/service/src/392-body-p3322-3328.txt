@@ -1,0 +1,984 @@
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart for Self-Diagnosis
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+2. SENSOR CHECK TABLE
+• Without left/right independent air conditioning function
+NOTE:
+• When the sunload sensor check is performed indoors or in the shade, it could be diagnosed as having
+an open circuit. Always check the sunload sensor at a location exposed to direct sunlight.
+• Past malfunction will illuminate if four malfunctions or more were detected previously.
+• To cancel the past malfunction, perform either of the following procedure: Disconnect the negative battery terminal or press and hold the FRESH/RECIRC switch for 5 seconds or more while performing selfdiagnosis step 3 — 7.
+Air flow control
+dial position
+
+Fan speed
+control dial
+position
+
+AUTO
+
+1st
+
+Sensor
+
+No trouble
+
+Open circuit
+
+When having malfunctioned in the
+past
+
+FRESH/
+RECIRC
+switch LED
+blinks (Illuminates for 1
+sec. ←→
+turns off for 1
+sec.)
+
+Rear window
+defogger
+switch LED is
+turned off
+
+Rear window
+defogger
+switch LED
+illuminates
+
+FRESH/
+RECIRC
+switch LED
+blinks (Illuminates for 0.2
+sec. ←→
+turns off for
+0.2 sec.)
+
+In-vehicle sensor
+
+Ambient sensor
+
+AUTO
+
+Short circuit
+
+When currently malfunctioning
+
+FRESH/
+RECIRC
+switch LED is
+turned off
+
+FRESH/
+RECIRC
+switch LED
+blinks (Illuminates for 0.2
+sec. ←→
+turns off for
+0.2 sec.)
+FRESH/
+RECIRC
+switch LED
+blinks (Illuminates for 0.2
+sec. ←→
+turns off for
+0.2 sec.)
+
+2nd
+
+Evaporator sensor
+
+3rd
+
+Engine coolant
+temperature
+sensor
+
+—
+
+4th
+
+Sunload sensor
+
+FRESH/
+RECIRC
+switch LED
+blinks (Illuminates for 0.2
+sec. ←→
+turns off for
+0.2 sec.)
+
+5th — 7th
+
+CAN communication
+
+—
+
+AC(diag)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart for Self-Diagnosis
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+• With left/right independent air conditioning function
+NOTE:
+• When the sunload sensor check is performed indoors or in the shade, it could be diagnosed as having
+an open circuit. Always check the sunload sensor at a location exposed to direct sunlight.
+• If there are multiple defective sensors, display occurs two times.
+• Past malfunction will illuminate if four malfunctions or more were detected previously.
+• To cancel the past malfunction, perform either of the following procedure: Disconnect the negative battery terminal or press and hold the FRESH/RECIRC switch for 5 seconds or more while performing selfdiagnosis step 3 — 4.
+Sensor
+
+No trouble
+
+In-vehicle sensor
+Ambient sensor
+Evaporator sensor
+Engine coolant
+temperature sensor
+Sunload sensor
+CAN communication
+
+20
+
+Open circuit
+
+Short circuit
+
+210
+220
+230
+
+215
+225
+235
+
+240
+
+—
+
+250
+
+255
+
+260
+
+—
+
+When currently
+malfunctioning
+
+When having malfunctioned in the
+past
+
+AUTO is turned off
+
+AUTO illuminates
+
+3. OPERATING MODE TABLE
+• Without left/right independent air conditioning function
+Operation
+Blower fan
+FRESH/RECIRC
+door
+Air flow control
+door
+Air mix door
+A/C compressor
+
+Fan speed control dial position
+3rd
+4th
+5.9 V
+7.0 V
+
+AUTO
+4V
+
+1st
+4V
+
+2nd
+4.9 V
+
+5th
+8.3 V
+
+6th
+9.8 V
+
+7th
+14 V
+
+RECIRC
+
+RECIRC
+
+MIX
+
+FRESH
+
+FRESH
+
+FRESH
+
+FRESH
+
+FRESH
+
+FACE
+
+FACE
+
+FACE
+
+B/L
+
+HEAT
+
+HEAT
+
+D/H
+
+DEF
+
+0%
+OFF
+
+0%
+ON
+
+0%
+ON
+
+50%
+ON
+
+50%
+ON
+
+100%
+ON
+
+100%
+ON
+
+100%
+ON
+
+46
+8.3 V
+
+47
+9.8 V
+
+48
+14 V
+
+• With left/right independent air conditioning function
+Operation
+Blower fan
+FRESH/RECIRC
+door
+Air flow control
+door
+Air mix door RH
+Air mix door LH
+A/C compressor
+
+Setting temperature display
+44
+45
+5.9 V
+7.0 V
+
+41
+4V
+
+42
+4V
+
+43
+4.9 V
+
+RECIRC
+
+RECIRC
+
+MIX
+
+FRESH
+
+FRESH
+
+FRESH
+
+FRESH
+
+FRESH
+
+FACE
+
+FACE
+
+FACE
+
+B/L
+
+HEAT
+
+HEAT
+
+D/H
+
+DEF
+
+0%
+0%
+OFF
+
+0%
+0%
+ON
+
+0%
+0%
+ON
+
+50%
+50%
+ON
+
+50%
+50%
+ON
+
+100%
+100%
+ON
+
+100%
+100%
+ON
+
+100%
+100%
+ON
+
+AC(diag)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Chart for Self-Diagnosis
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+4. DRIVE SIGNAL CHECK TABLE
+• Without left/right independent air conditioning function
+NOTE:
+• Past malfunction will illuminate if four malfunctions or more were detected previously.
+• To cancel the past malfunction, perform either of the following procedure: Disconnect the negative battery terminal or press and hold the FRESH/RECIRC switch for 5 seconds or more while performing selfdiagnosis step 3 — 7.
+Fan
+Air flow conspeed
+trol dial posi- control
+tion
+dial position
+
+Drive signal to
+check
+MIX
+#1
+
+AUTO
+
+MIX
+#2
+MIX
+#3
+MIX
+#4
+MODE
+#1
+
+1st
+2nd
+
+FACE
+
+3rd —
+7th
+AUTO
+
+MODE
+#2
+MODE
+#3
+MODE
+#4
+
+1st
+2nd
+3rd —
+7th
+
+A/C
+switch
+LED
+
+Blinking
+(Illuminates for
+0.2 sec.
+←→ turns
+off for 0.2
+sec.)
+
+Blinking
+(Illuminates for
+1 sec.
+←→ turns
+off for 1
+sec.)
+
+No trouble
+
+Short circuit
+
+Open circuit
+
+When currently malfunctioning
+
+FRESH/
+RECIRC
+switch LED is
+turned off
+
+FRESH/
+RECIRC
+switch LED
+blinks (Illuminates for 0.2
+sec. ←→
+turns off for
+0.2 sec.)
+
+FRESH/
+RECIRC
+switch LED
+blinks (Illuminates for 1
+sec. ←→
+turns off for 1
+sec.)
+
+Rear window
+defogger
+switch LED is
+turned off
+
+When having
+malfunctioned in the
+past
+
+Rear window
+defogger
+switch LED
+illuminates
+
+• With left/right independent air conditioning function
+NOTE:
+• If there are multiple defective sensors, display occurs two times.
+• Past malfunction will illuminate if four malfunctions or more were detected previously.
+• To cancel the past malfunction, perform either of the following procedure: Disconnect the negative battery terminal or press and hold the FRESH/RECIRC switch for 5 seconds or more while performing selfdiagnosis step 3 — 4.
+Drive signal to check
+
+Air mix door RH
+
+Air mix door LH
+
+Air flow control
+door
+
+#1
+#2
+#3
+#4
+#1
+#2
+#3
+#4
+#1
+#2
+#3
+#4
+
+No trouble
+
+Short circuit
+
+Open circuit
+
+When currently
+malfunctioning
+
+When having
+malfunctioned in
+the past
+
+30
+
+310
+320
+330
+340
+350
+360
+370
+380
+390
+3A0
+3b0
+3C0
+
+315
+325
+335
+345
+355
+365
+375
+385
+395
+3A5
+3b5
+3C5
+
+AUTO is turned
+off
+
+AUTO illuminates
+
+AC(diag)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+6. Diagnostics for A/C System Malfunction
+A: A/C OR SELF-DIAGNOSIS SYSTEMS DO NOT OPERATE
+TROUBLE SYMPTOM:
+• Set temperature is not indicated on the display, switch LEDs are faulty and switches do not operate.
+• Self-diagnosis system does not operate.
+WIRING DIAGRAM:
+
+F/B No. 7
+
+SBF-8
+BATTERY
+
+IGNITION SWITCH
+F/B No. 22
+
+SBF-6
+
+MAIN SBF
+
+ACC
+
+15
+
+32
+i88
+
+AUTO A/C CONTROL MODULE
+
+34
+
+31
+
+F/B No. 31
+
+E
+
+i88
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AC-02426
+
+AC(diag)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK FUSE.
+Is the fuse blown out?
+Replace the fuse. Go to step 2.
+1) Turn the ignition switch to OFF.
+2) Remove the fuse No. 7, No. 22 and No. 31
+from fuse & relay box.
+3) Check the condition of fuse.
+CHECK A/C CONTROL MODULE POWER
+Is the voltage 10 V or more?
+Go to step 3.
+Check for open or
+CIRCUIT.
+short circuit in the
+1) Remove the A/C control module.
+harness between
+2) Disconnect the A/C control module harness
+A/C control module
+connector.
+and fuse.
+3) Turn the ignition switch to ACC, and measure the voltage between A/C control module
+harness connector terminal and chassis
+ground.
+Connector & terminal
+(i88) No. 15 (+) — Chassis ground (–):
+CHECK A/C CONTROL MODULE POWER
+Is the voltage 10 V or more?
+Go to step 4.
+Check for open or
+CIRCUIT.
+short circuit in the
+Measure the voltage between A/C control modharness between
+ule harness connector terminal and chassis
+A/C control module
+ground after turning the ignition switch to ON.
+and fuse.
+Connector & terminal
+(i88) No. 32 (+) — Chassis ground (–):
+CHECK A/C CONTROL MODULE GROUND Is the resistance less than 1 Ω? Go to step 5.
+Repair the harness
+CIRCUIT.
+for ground line.
+Measure the resistance of harness between A/
+C control module and chassis ground after turning the ignition switch to OFF.
+Connector & terminal
+(i88) No. 34 — Chassis ground:
+CHECK FOR POOR CONTACT.
+Is there poor contact of connec- Repair the connec- Replace the auto
+tor.
+A/C control modCheck poor contact of auto A/C control module tor?
+ule. <Ref. to ACconnector.
+35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+AC(diag)-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+B: BLOWER MOTOR DOES NOT ROTATE
+TROUBLE SYMPTOM:
+• Blower motor does not rotate.
+• Blower motor does not change speeds.
+WIRING DIAGRAM:
+TO POWER SUPPLY CIRCUIT
+FB-46
+F/B FUSE NO. 22
+(IG)
+
+B386
+
+FB-8
+F/B FUSE NO.27 (B)
+F/B FUSE NO.28 (B)
+
+1
+2
+
+3
+
+1
+
+2
+
+4
+
+BLOWER MOTOR RELAY
+B57
+
+1 2
+
+1 2
+3 4
+
+2
+
+i1
+BLOWER
+MOTOR
+
+POWER TRANSISTOR
+
+B87
+1
+
+3
+
+1
+
+2
+
+B57
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+23
+
+B36
+11
+
+B87
+
+4
+4
+
+3
+
+B386
+
+i1
+
+9
+
+40
+
+i88
+i88
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AUTO A/C
+CONTROL MODULE
+
+AC-02508
+
+1
+
+2
+
+3
+
+Step
+Check
+Yes
+CHECK FUSE.
+Is any fuse blown out?
+Replace the fuse.
+1) Remove fuse No. 22, 27 and 28 from fuse &
+relay box.
+2) Check the condition of fuse.
+CHECK POWER SUPPLY OF BLOWER MO- Is the voltage 10 V or more?
+Go to step 3.
+TOR RELAY.
+1) Turn the ignition switch to OFF.
+2) Remove the blower motor relay.
+3) Turn the ignition switch to ON.
+4) Use a tester to measure the voltage
+between the blower motor relay connector and
+chassis ground.
+Connector & terminal
+(B386) No. 2 (+) — Chassis ground (–):
+CHECK BLOWER MOTOR RELAY.
+Is the resistance less than 1 Ω? Go to step 4.
+1) Turn the ignition switch to OFF.
+2) Connect the battery positive terminal to the
+blower motor relay terminal No. 2, and the negative terminal to No. 3.
+3) Using the tester, measure the resistance
+between terminals.
+Connector & terminal
+(Relay) No. 1 — No. 4:
+
+AC(diag)-19
+
+No
+Go to step 2.
+
+Repair the open
+circuit of blower
+motor power supply line harness.
+
+Replace the blower
+motor relay.
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostics for A/C System Malfunction
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Step
+Check
+Yes
+No
+CHECK HARNESS.
+Is the resistance less than 1 Ω? Go to step 5.
+Repair or replace
+1) Remove the auto A/C control module.
+the harness.
+2) Measure the resistance between auto A/C
+control module and relay using a tester.
+Connector & terminal
+(B386) No. 3 — (i88) No. 9:
+CHECK BLOWER MOTOR POWER SUPPLY. Is the voltage 10 V or more?
+Go to step 6.
+Repair or replace
+1) Install the blower motor relay and auto A/C
+the harness
+control module.
+between relay and
+2) Turn the ignition switch to ON.
+the blower motor.
+3) Turn the blower fan switch to ON.
+4) Use a tester to measure the voltage
+between the blower motor and chassis ground.
+Connector & terminal
+(B87) No. 2 (+) — Chassis ground (–):
+CHECK BLOWER MOTOR.
+Does the blower motor run?
+Go to step 7.
+Replace the blower
+1) Turn the ignition switch to OFF.
+motor. <Ref. to AC2) Disconnect the connector from blower
+30, REMOVAL,
+motor.
+Blower Motor.>
+3) Connect the battery positive terminal to the
+blower motor connector terminal No. 2, and the
+negative terminal to No. 1.
+4) Make sure the blower motor runs.
+CHECK HARNESS.
+Is the resistance less than 1 Ω? Go to step 8.
+Repair or replace
+1) Disconnect the power transistor connector.
+the harness.
+2) Disconnect the auto A/C control module
+connector.
+3) Using the tester, measure the resistance
+between terminals of harness.
+Connector & terminal
+(B57) No. 1 — Chassis ground:
+(B57) No. 2 — (i88) No. 40:
+(B57) No. 3 — (B87) No. 1:
+(B57) No. 4 — (B87) No. 2:
+(B57) No. 4 — (B386) No. 4:
+CHECK FAN CONTROL SIGNAL.
+Is the voltage approx. 10 V at Replace the power Go to step 9.
+1) Connect the disconnected connectors.
+1st and approx. 1 V at 7th?
+transistor. <Ref. to
+2) Turn the ignition switch to ON.
+AC-31, REMOVAL,
+3) Set the fan dial or fan switch to 1st — 7th.
+Power Transistor
+4) Measure the voltage between the power
+(Auto A/C Model).>
+transistor and chassis ground using a tester.
+Connector & terminal
+(B57) No. 2 (+) — Chassis ground (–):
+Is there poor contact of connec- Repair the connec- Replace the auto
+CHECK FOR POOR CONTACT.
+Check poor contact of auto A/C control module tor?
+tor.
+A/C control modconnector.
+ule. <Ref. to AC35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+AC(diag)-20
+

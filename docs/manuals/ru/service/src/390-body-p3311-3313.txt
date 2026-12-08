@@ -1,0 +1,406 @@
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+2. General Description
+A: CAUTION
+1) Never connect the battery in reverse polarity.
+• Doing so may immediately damage the auto A/C
+control module.
+2) Do not disconnect the battery terminals while the
+engine is running.
+• A large counter electromotive force will be generated in the generator, and this voltage may damage
+electronic parts such as auto A/C control module
+etc.
+3) Before disconnecting the connectors of sensors
+and the auto A/C control module, be sure to turn off
+the ignition switch.
+• Auto A/C control module may be damaged.
+4) Every A/C-related part is a precision part. Do not
+drop them.
+5) Airbag system wiring harness is routed near the
+auto A/C control module and junction box.
+CAUTION:
+• Do not use electrical test equipment on the
+airbag system wiring harness and connector.
+• Be careful not to damage the airbag system
+wiring harness when servicing the auto A/C
+control module and junction box.
+
+5) Put a strip of paper close to the front side of invehicle sensor suction port (A) located in the instrument panel lower cover, and check that air is being
+sucked into the port by seeing the paper moving towards the port.
+NOTE:
+Be careful not to let the paper get sucked into the
+port.
+
+(A)
+
+AC-01714
+
+6) If the paper does not move at all, remove the instrument panel lower cover <Ref. to EI-47, REMOVAL, Instrument Panel Lower Cover.> and
+check for poor connection of the aspirator hose (A),
+in-vehicle sensor and heater unit, and repair them if
+necessary.
+
+B: INSPECTION
+Before performing the diagnosis, check the following items which may cause problems in the A/C
+system.
+
+(A)
+
+1. BATTERY
+1) Measure the battery voltage and specific gravity
+of the electrolyte.
+Standard voltage:
+12 V
+
+AC-02460
+
+3. A/C LINE
+
+Specific gravity:
+1.260 or more
+2) Check the condition of the fuses for A/C system
+power supply and other fuses.
+3) Check the condition of harness and harness
+connector connections.
+
+Check the connection for A/C line (A) and lower
+side high-pressure pipe.
+
+(A)
+
+2. ASPIRATOR HOSE
+1) Turn the ignition switch to ON, and press the A/
+C switch.
+2) Turn the temperature control dial to maximum
+hot position.
+3) Set the blow vents to the DEF position.
+4) Turn the fan switch to “MAX” position.
+
+AC-01878
+
+4. CONTROL LINKAGE
+1) Check the state of mode door linkage.
+2) Check the state of air mix door linkage.
+3) Check the state of FRESH/RECIRC door linkage.
+
+AC(diag)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+5. CONTROL SWITCHES
+Start the engine and warm up completely.
+1) Inspection using switches
+• Without left/right independent air conditioning function
+No.
+
+Point to check
+
+1
+
+Air flow control dial
+
+2
+
+Fan speed control dial Turn the dial to the right.
+
+3
+
+4
+
+FRESH/RECIRC
+switch
+
+A/C switch
+
+Switch operation
+Turn the dial to the right.
+
+Press the FRESH/RECIRC switch.
+
+Inlet opening switches RECIRC → FRESH →
+RECIRC each time pressing the switch. (LED
+illuminates at RECIRC)
+
+Set both the air flow control dial and fan speed
+control dial to the AUTO position.
+
+The system switches to AUTO.
+
+Turn the A/C switch to ON with the fan speed conThe LED lights and the compressor operates.
+trol dial set to other than OFF position.
+Set both the air flow control dial and fan speed
+The system switches to AUTO.
+control dial to the AUTO position.
+1) Set the following dial to AUTO.
+• Air flow control dial
+• Fan speed control dial
+2) Turn the temperature control dial completely to
+the left, and set to the maximum cool position.
+
+5
+
+Auto function
+Operate in order from
+1).
+
+3) Turn the temperature control dial to the right
+slowly up to the maximum hot position.
+
+4) Turn the temperature control dial fully to the
+right, to the maximum hot position.
+
+6
+
+Defroster Interlock
+Function
+
+7
+
+Rear defogger switch
+
+Judgment standard
+Outlet opening (mode) switches AUTO →
+VENT → BILEVEL → HEAT → DEF/HEAT →
+DEF each time turning the dial.
+Each time the dial is turned, the fan speed
+switches OFF → AUTO → 1st → 2nd → 3rd →
+4th → 5th → 6th → 7th.
+
+• Outlet air temperature: COOL
+• Fan speed: Max.
+• Outlet opening: VENT
+• Inlet opening: RECIRC
+• Compressor: AUTO
+• Outlet air temperature: COOL → HOT
+• Fan speed: AUTO
+• Outlet opening: AUTO
+• Inlet opening: AUTO
+• Compressor: AUTO
+• Outlet air temperature: HOT
+• Fan speed: Max.
+• Outlet opening: HEAT
+• Inlet opening: FRESH
+• Compressor: AUTO
+
+• Outlet air temperature: AUTO
+• Fan speed: AUTO
+Set the air flow control dial to the DEF or the DEF/
+• Outlet opening: DEF or DEF/HEAT
+HEAT position.
+• Inlet opening: FRESH
+• Compressor: ON
+Press the rear defogger switch.
+LED illuminates.
+
+• With left/right independent air conditioning function
+No.
+
+Point to check
+
+Switch operation
+
+1
+
+MODE switch
+
+Press the MODE switch.
+
+2
+
+Fan switch
+
+Press the fan switch (UP).
+
+3
+
+FRESH/RECIRC
+switch
+
+Press the FRESH/RECIRC switch.
+
+4
+
+A/C switch
+
+Turn the A/C switch to ON with the fan switch set
+to other than OFF position.
+Press the AUTO switch. (“FULL AUTO” display)
+
+AC(diag)-4
+
+Judgment standard
+Each time the switch is pressed, the outlet
+opening (mode) switches VENT → BILEVEL
+→ HEAT → DEF/HEAT.
+Each time the switch is pressed, the fan speed
+switches 1st → 2nd → 3rd → 4th → 5th → 6th
+→ 7th.
+Inlet opening switches RECIRC → FRESH →
+RECIRC each time pressing the switch.
+The A/C indicator appears and the compressor operates.
+The system switches to AUTO.
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+No.
+
+Point to check
+
+5
+
+Auto function
+Operate in order from
+1).
+
+Switch operation
+
+Judgment standard
+• Outlet air temperature: COOL
+1) Press the AUTO switch. (“FULL AUTO” display)
+• Fan speed: Max.
+2) Turn the driver’s side temperature control dial
+• Outlet opening: VENT
+to the left fully, and set to 18°C (maximum cool
+• Inlet opening: RECIRC
+position).
+• Compressor: AUTO
+• Outlet air temperature: COOL → HOT
+3) Turn the driver’s side temperature control dial
+• Fan speed: AUTO
+to the right slowly, and change the setting gradu- • Outlet opening: AUTO
+ally from 18°C (maximum cool position) to 32°C.
+• Inlet opening: AUTO
+• Compressor: AUTO
+• Outlet air temperature: HOT
+4) Turn the driver’s side temperature control dial
+• Fan speed: Max.
+to the right fully, and set to 32°C (maximum hot
+• Outlet opening: HEAT
+position).
+• Inlet opening: FRESH
+• Compressor: AUTO
+1) If the dual switch indicator illuminates, turn it off
+by pressing the switch.
+2) Press the fan switch (UP).
+3) Turn the driver’s side temperature control dial
+clockwise and counterclockwise.
+
+6
+
+Temperature control
+dial (driver’s and passenger’s seats) and
+dual switch
+Operate in order from
+1).
+
+4) Turn the passenger’s side temperature control
+dial clockwise and counterclockwise.
+
+5) Turn the driver’s side temperature control dial
+clockwise and counterclockwise.
+
+6) Press the dual switch.
+
+7
+
+Defroster switch
+
+Press the defroster switch.
+
+8
+
+Rear defogger switch
+
+Press the rear defogger switch.
+
+9
+
+OFF switch
+
+Press the OFF switch.
+
+Each setting temperature display becomes
+higher by turning clockwise and lower by turning counterclockwise.
+The dual switch indicator illuminates. Only the
+passenger’s side setting temperature display
+becomes higher by turning clockwise and
+lower by turning counterclockwise.
+The dual switch indicator keeps illuminating.
+Only the driver’s side setting temperature
+reading becomes higher by turning the dial
+clockwise and lower by turning counterclockwise.
+The dual switch indicator turns off. The passenger’s side setting temperature display is
+the same as the driver’s side setting temperature display.
+• Outlet air temperature: AUTO
+• Blower fan: AUTO
+• Outlet opening: DEF
+• Inlet opening: FRESH
+• Compressor: ON
+• LED illuminates.
+LED illuminates.
+All displays are turned off.
+• Blower fan: OFF
+• Compressor: OFF
+
+2) Inspection of compressor operation
+No.
+1
+
+Point to check
+Compressor
+
+Switch operation
+1) Turn the A/C switch to ON.
+2) Set the fan switch between LO and HI.
+
+Judgment standard
+Compressor: ON
+
+3) Inspection of illumination control
+No.
+1
+
+Point to check
+Illumination
+
+Switch operation
+Turn the lighting switch to ON.
+
+AC(diag)-5
+
+Judgment standard
+Illumination comes on.
+If the LED lights, the LED will dim.
+

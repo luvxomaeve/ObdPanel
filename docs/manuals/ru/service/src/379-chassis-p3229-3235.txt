@@ -1,0 +1,480 @@
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+7. Oil Pump
+
+5) Remove the installation bolt of the power steering pump bracket.
+• Non-turbo model
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the V-belts (front side belt).
+• Non-turbo model: <Ref. to ME(H4DO)-70, VBELT, REMOVAL, V-belt.>
+• Turbo model: <Ref. to ME(H4DOTC)-39,
+FRONT SIDE BELT, REMOVAL, V-belt.>
+3) Disconnect the connector from power steering
+pump switch.
+4) Disconnect the pressure hose and suction hose
+from the oil pump.
+CAUTION:
+• Do not allow fluid to come into contact with
+the pulley belt.
+• To prevent foreign matter from entering the
+hose and pipe, cover the open ends with clean
+cloth.
+• Non-turbo model
+(1)
+
+PS-01236
+
+• Turbo model
+(2)
+
+PS-00688
+
+(1) Suction hose
+(2) Pressure hose
+
+• Turbo model
+PS-00188
+
+6) Secure the oil pump bracket in a vise, and remove the bolts from front of the oil pump.
+CAUTION:
+When securing the oil pump bracket in a vice,
+hold the oil pump bracket with the least possible force between two pieces of wood.
+
+(1)
+
+(2)
+PS-00459
+
+(1) Suction hose
+(2) Pressure hose
+
+PS-00128
+
+7) Remove the bolt from the rear side of oil pump.
+
+PS-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+8) Disassemble the oil pump and bracket by inserting a flat tip screwdriver as shown in the figure.
+
+4) Tighten the bolts to the specified torque in the order as shown in the figure.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to PS-6, OIL PUMP, COMPONENT, General Description.>
+• Non-turbo model
+3
+4
+
+PS-00129
+
+B: INSTALLATION
+1) Install the oil pump to bracket.
+2) Tighten the bolts which hold the oil pump to the
+bracket.
+
+1
+2
+
+Tightening torque:
+16 N·m (1.63 kgf-m, 11.8 ft-lb)
+
+PS-01235
+PS-00128
+
+• Turbo model
+
+Tightening torque:
+36 N·m (3.67 kgf-m, 26.6 ft-lb) (non-turbo
+model)
+48 N·m (4.89 kgf-m, 35.4 ft-lb) (turbo model)
+
+PS-00188
+
+PS-00137
+
+3) Attach the installation bolts of the power steering
+pump bracket.
+
+PS-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+5) Connect the pressure hose and suction hose.
+
+10) Fill with the specified power steering fluid.
+<Ref. to PS-51, Power Steering Fluid.>
+
+Tightening torque:
+Eye bolt
+40 N·m (4.08 kgf-m, 29.5 ft-lb)
+CAUTION:
+Be careful when installing; If the hose is twisted
+it may come into contact with other parts.
+• Non-turbo model
+
+CAUTION:
+Never start the engine before filling with fluid;
+otherwise the vane pump may become seized.
+
+(1)
+
+(2)
+
+PS-00688
+
+(1) Suction hose
+(2) Pressure hose
+
+• Turbo model
+
+(1)
+
+(2)
+PS-00459
+
+(1) Suction hose
+(2) Pressure hose
+
+6) Connect the power steering pump switch to the
+connector.
+7) After installing the oil pump, fill the oil pump with
+as much fluid as possible by rotating the pulley by
+hand.
+CAUTION:
+Always fill the oil pump with the fluid to prevent
+abnormal noise and seizure of the oil pump.
+8) Install the V-belts (front side belt).
+• Non-turbo model: <Ref. to ME(H4DO)-73, VBELT, INSTALLATION, V-belt.>
+• Turbo model: <Ref. to ME(H4DOTC)-39,
+FRONT SIDE BELT, INSTALLATION, V-belt.>
+9) Connect the battery ground terminal.
+
+PS-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+C: INSPECTION
+1. BASIC INSPECTION
+Perform the following inspection procedures and replace faulty parts.
+No.
+
+Parts
+
+1
+
+Oil pump (Exterior)
+
+Inspection
+(1) Crack, damage or oil leakage
+(2) Play of pulley shaft
+(1) Damage
+
+2
+
+Pulley
+
+(2) Bend
+
+(1) Faulty or seized of vane pump
+3
+
+Oil pump (Interior)
+(2) Bend in the shaft or damage to
+bearing
+
+4
+5
+
+O-ring
+Bracket
+
+Cracking or deterioration
+Cracks
+
+Corrective action
+Replace the oil pump with a new part.
+Measure the radial play and axial play.
+If any of these exceeds the service limit, replace the
+oil pump with a new part.
+Replace with a new part.
+Measure the V groove deflection.
+If it exceeds the service limit, replace the oil pump with
+a new part.
+Check the rotating resistance of pulley.
+If it exceeds the service limit, replace the oil pump with
+a new part.
+If the a string is wrapped on the pulley and rotated,
+and the oil pump emits a noise that is markedly different in tone and loudness from a sound of a new oil
+pump, replace the oil pump with a new part.
+Replace with a new part.
+Replace with a new part.
+
+2. SERVICE LIMIT
+Make a measurements as follows. If it exceeds the service limit, replace with a new part.
+CAUTION:
+• When securing the oil pump in a vice, hold the oil pump with the least possible force between two
+pieces of wood.
+• Do not set the outside of flow control valve or pulley on a vise; otherwise outside or pulley might
+be deformed. Select properly sized wood pieces.
+1) Play of the pulley shaft
+Condition:
+P: When applying a force of 9.8 N (0.99 kgf, 2.2 lbf)
+Service limit:
+Play in the radial direction (Direction
+0.2 mm (0.008 in) or less
+
+)
+
+(1)
+
+P
+
+PS-00145
+
+(1) Dial gauge
+
+PS-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+Axial play (Direction
+)
+0.9 mm (0.035 in) or less
+
+3) Rotating resistance of pulley
+Service limit:
+Maximum load: 9.22 N (0.94 kgf, 2.07 lbf) or
+less
+
+(1)
+
+NOTE:
+• A rather higher value may be indicated when pulley starts turning.
+• Measure the load during rotation to make a judgment.
+P
+
+PS-00146
+
+(1) Dial gauge
+
+2) Deflection of the pulley groove
+Service limit:
+1.0 mm (0.039 in) or less
+NOTE:
+Read the value on one surface of V groove, set the
+dial gauge on the other surface, and read the value
+of the dial gauge.
+
+PS-00148
+
+(1) Spring scale
+
+3. HYDRAULIC PRESSURE
+
+PS-00147
+
+(1) Dial gauge
+
+NOTE:
+• To measure hydraulic pressure correctly, be
+sure to complete all the items in “INSPECTION”,
+prior to performing the measurement. <Ref. to PS52, INSPECTION, General Diagnostic Table.>
+• Do not leave the valve of pressure gauge closed
+or hold the steering wheel at lock for 5 seconds or
+more in any case, this can damage the oil pump.
+• Before attaching a pressure gauge, place cloth
+at locations where fluid is expected to spill. Wipe off
+any spilt fluid completely after the measurement.
+1) Regular pressure measurement
+(1) Connect the ST1, ST2 and ST3.
+ST1 925711000 PRESSURE GAUGE
+ST2 34099AC020 ADAPTER HOSE B
+ST3 34099AC010 ADAPTER HOSE A
+(2) Remove the air intake duct.
+• Non-turbo model: <Ref. to IN(H4DO)-14, REMOVAL, Air Intake Duct.>
+• Turbo model: <Ref. to IN(H4DOTC)-10, REMOVAL, Air Intake Duct.>
+(3) Disconnect the pressure hose from the
+pump.
+
+PS-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+(4) Using the gasket (Part No. 34621AC021)
+and bolt (Part No. 34620AC010), install the ST2
+to pump instead of pressure hose.
+• Non-turbo model
+
+(8) Measure the regular pressure.
+ST1 925711000 PRESSURE GAUGE
+ST2 34099AC020 ADAPTER HOSE B
+ST3 34099AC010 ADAPTER HOSE A
+
+(1)
+
+(2)
+
+PS-00688
+
+PS-00152
+
+(1) Suction hose
+(2) Pressure hose
+
+(1) Valve
+
+Service limit:
+981 kPa (10 kgf/cm2, 142 psi) or less
+(9) If it is not within the specification, replace the
+faulty part for the following problems. (Pipe or
+hose clogged, leaks from fluid line, and mixture
+of foreign matter in fluid line)
+2) Measure the relief pressure.
+(1) Using the ST, measure the relief pressure.
+(2) Close the valve.
+(3) Measure the relief pressure.
+ST1 925711000 PRESSURE GAUGE
+ST2 34099AC020 ADAPTER HOSE B
+ST3 34099AC010 ADAPTER HOSE A
+
+• Turbo model
+
+(1)
+
+(2)
+PS-00459
+
+(1) Suction hose
+(2) Pressure hose
+
+(5) Attach the ST3 to the end of pressure hose
+which is removed from pump.
+(6) Replenish power steering fluid up to the
+specified level.
+(7) Open the valve, and start the engine.
+PS-00153
+
+(1) Valve
+
+Service limit:
+Non-turbo model:
+7,350 — 8,050 kPa (75 — 82 kgf/cm2, 1,066
+— 1,167 psi)
+Turbo model:
+8,100 — 8,800 kPa (83 — 90 kgf/cm2, 1,174
+— 1,276 psi)
+(4) If the torque is not within specified range, replace the oil pump.
+
+PS-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Oil Pump
+POWER ASSISTED SYSTEM (POWER STEERING)
+
+3) Measure the working pressure.
+(1) Using the ST, measure the working pressure.
+(2) Open the valve.
+(3) Measure the working pressure of control
+valve by turning steering wheel from stop to
+stop.
+ST1 925711000 PRESSURE GAUGE
+ST2 34099AC020 ADAPTER HOSE B
+ST3 34099AC010 ADAPTER HOSE A
+
+PS-00152
+
+(1) Valve
+
+Service limit:
+Non-turbo model:
+7,350 — 8,050 kPa (75 — 82 kgf/cm2, 1,066
+— 1,167 psi)
+Turbo model:
+8,100 — 8,800 kPa (83 — 90 kgf/cm2, 1,174
+— 1,276 psi)
+(4) If it is out of specification, measure the
+steering effort. <Ref. to PS-55, MEASUREMENT OF STEERING EFFORT, INSPECTION, General Diagnostic Table.> If it is not
+within specification, replace the control valve itself or control valve and pinion as a single unit,
+using new parts.
+If it is not within specification, replace the control valve itself or control valve and pinion as a
+single unit, using new parts.
+
+PS-49
+

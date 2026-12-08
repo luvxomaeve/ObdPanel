@@ -1,0 +1,659 @@
+12FO_US.book
+
+300 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(2) Install the oil separator cover to the cylinder block RH, and tighten the oil separator cover bolts in numerical order as shown in the figure.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(7)
+(2)
+
+(4)
+
+(5)
+
+(6)
+(3)
+
+(1)
+
+ME-05359
+
+2) Apply liquid gasket to the threaded portion of the main gallery plug, and install the main gallery plug to the
+cylinder block RH.
+NOTE:
+Before applying liquid gasket, degrease the thread holes of the cylinder block RH and main gallery plug.
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or equivalent
+Tightening torque:
+37 N·m (3.8 kgf-m, 27.3 ft-lb)
+
+ME-05406
+
+ME(H4DO)-300
+
+12FO_US.book
+
+301 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+3) Apply liquid gasket to the threaded portion of the main gallery plug, and install the main gallery plug to the
+cylinder block LH.
+NOTE:
+Before applying liquid gasket, degrease the thread holes of the cylinder block LH and main gallery plug.
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or equivalent
+Tightening torque:
+37 N·m (3.8 kgf-m, 27.3 ft-lb)
+
+ME-05407
+
+ME(H4DO)-301
+
+12FO_US.book
+
+302 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+4) Install the cylinder block plate onto cylinder block LH.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+ME-05350
+
+2. PISTON AND CONNECTING ROD
+
+(6)
+(5)
+(9)
+(8)
+
+(1)
+(7)
+(6)
+
+(2)
+
+(4)
+
+(2)
+(3)
+
+ME-05704
+
+(1)
+(2)
+(3)
+
+Connecting rod
+Connecting rod bearing
+Connecting rod cap
+
+(4)
+(5)
+(6)
+
+Piston
+Piston pin
+Circlip
+
+(7)
+(8)
+(9)
+
+Oil ring
+Second ring
+Top ring
+
+1) Install the connecting rod bearing to the connecting rod and connecting rod cap.
+
+ME(H4DO)-302
+
+12FO_US.book
+
+303 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+2) Install the circlip on one end of the piston using a flat tip screwdriver.
+NOTE:
+• Be careful not damage the piston, by wrapping the tip of flat tip screwdriver with tape.
+• Make sure the circlip is firmly inserted into the circlip groove.
+• After installing the circlip, rotate the circlip so that its end part (a) and the cutout portion of circlip groove (b)
+do not match.
+
+(a)
+(a)
+
+(b)
+
+(b)
+
+ME-05662
+
+3) Set the piston to the connecting rod.
+NOTE:
+Align the front mark of piston and the connecting rod direction correctly as shown in the figure.
+(a)
+
+(c)
+
+(b)
+
+(c)
+
+ME-05825
+
+(a)
+
+RH side (#1 and #3)
+
+(b)
+
+LH side (#2 and #4)
+
+ME(H4DO)-303
+
+(c)
+
+Front mark
+
+12FO_US.book
+
+304 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+4) Apply engine oil to the piston pin, and attach the piston pin.
+5) Install the circlip on the piston using a flat tip screwdriver.
+NOTE:
+• Be careful not damage the piston and piston pin, by wrapping the tip of flat tip screwdriver with tape.
+• Make sure the circlip is firmly inserted into the circlip groove.
+• After installing the circlip, rotate the circlip so that its end part (a) and the cutout portion of circlip groove (b)
+do not match.
+
+( a)
+((a)
+
+(b)
+
+(b)
+
+ME-05665
+
+6) Install the oil ring upper rail, expander and lower rail by hand.
+NOTE:
+Oil ring consists of the upper rail, expander and lower rail.
+(a)
+
+(b)
+
+(c)
+
+(a)
+(b)
+(c)
+ME-05666
+
+(a)
+
+Upper rail
+
+(b)
+
+Expander
+
+7) Install the second ring and top ring using piston ring expander.
+NOTE:
+Install so that the piston ring mark faces the top side of the piston.
+
+ME(H4DO)-304
+
+(c)
+
+Lower rail
+
+12FO_US.book
+
+305 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+E: INSPECTION
+1. CYLINDER BLOCK & PISTON
+1) Visually inspect to make sure that there are no cracks, scratches or other damage.
+2) Use liquid penetrant tester on the important sections to check for fissures.
+3) Check that there are no traces of gas leaking or water leaking on the gasket attachment surface.
+4) Check the oil passages for clogging.
+5) Check for warpage of mating surfaces of the cylinder block that contacts cylinder head using a straight
+edge and thickness gauge. If it exceeds the limit, correct the surface by grinding it with a surface grinder or
+replace the cylinder block.
+NOTE:
+Measurement should be performed at a temperature of 20°C (68°F).
+Cylinder block warpage:
+Limit
+0.025 mm (0.00098 in)
+Grinding limit of cylinder block :
+To 204.9 mm (8.067 in)
+Height of cylinder block:
+Standard
+205.0 mm (8.071 in)
+6) Using a cylinder bore gauge, check the cylindricality and out-of-roundness of cylinder liner. If it is not within
+the standard, perform reboring (including honing), or replace the cylinder block and piston as a set. For reboring and honing procedure, refer to step 8).
+NOTE:
+• Measure the cylinder liner with cylinder blocks separated (into cylinder block RH and cylinder block LH).
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Write down all measurement values as the values are used in the next procedure.
+• Measure the inner diameter of each cylinder liner in both the thrust and piston pin directions at the heights
+as shown in the figure.
+(A)
+
+(B)
+
+H1
+H2
+H3
+H4
+
+ME-05366
+
+(A)
+
+Piston pin direction
+
+(B)
+
+Thrust direction
+
+H1:
+H4:
+
+10 mm (0.3937 in)
+105 mm (4.1339 in)
+
+H2:
+
+45 mm (1.7717 in)
+
+ME(H4DO)-305
+
+H3:
+
+80 mm (3.1496 in)
+
+s12usen163.fm
+
+306 ページ
+
+２０１５年５月２７日
+
+水曜日
+
+午前９時３７分
+
+Cylinder Block
+MECHANICAL
+
+• Calculate the cylindricality of cylinder liner by using the following formula.
+Calculation formula
+C = The larger value between the calculation values C' and C''
+C' = (D (a)–D (b))/2
+C'' = (D (c)–D (d))/2
+C: Cylindricality of cylinder liner
+D (a): The largest value of all the values obtained by measuring the cylinder liner inner diameter in the direction of the piston pin
+D (b): The smallest value of all the values obtained by measuring the cylinder liner inner diameter in the direction of the piston pin
+D (c): The largest value of all the values obtained by measuring the cylinder liner inner diameter in the thrust direction
+D (d): The smallest value of all the values obtained by measuring the cylinder liner inner diameter in the thrust direction
+
+• Calculate the out-of-roundness of cylinder liner at each measurement height by using the following formula.
+Calculation formula
+R = (D(e)–D(f))/2
+R: Out-of-roundness of cylinder liner
+D(e): The larger value between the measurement values in the piston pin direction and in the thrust direction of cylinder liner inner
+diameter
+D(f): The smaller value between the measurement values in the piston pin direction and in the thrust direction of cylinder liner
+inner diameter
+
+Cylindricality of cylinder liner:
+Limit
+0.030 mm (0.0012 in)
+Out-of-roundness of cylinder liner:
+Limit
+0.030 mm (0.0012 in)
+7) Check the clearance between cylinder liner and piston. Check the clearance between cylinder liner and
+piston by measuring the inner diameter of cylinder liner and the outer diameter of piston respectively.
+(1) Measure the inner diameter of cylinder liner. If it is not within the standard, perform reboring (including
+honing), or replace the cylinder block and piston as a set. For reboring and honing procedure, refer to step 8).
+NOTE:
+• Measure the cylinder liner with cylinder blocks separated (into cylinder block RH and cylinder block LH).
+• Measurement should be performed at a temperature of 20°C (68°F).
+• The cylinder bore size mark is stamped on the upper face of the cylinder block.
+(B)
+
+(A)
+
+#5
+#4
+(E)
+#3
+#2
+
+(F)
+
+#1
+
+(D)
+
+(C)
+ME-05365
+
+(A)
+(B)
+
+Main journal size mark
+Cylinder block (RH) – (LH) combination mark
+
+(C)
+(D)
+
+#1 cylinder bore size mark
+#2 cylinder bore size mark
+
+ME(H4DO)-306
+
+(E)
+(F)
+
+#3 cylinder bore size mark
+#4 cylinder bore size mark
+
+12FO_US.book
+
+307 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+• Measure the inner diameter of each cylinder liner in both the thrust and piston pin directions at the heights
+as shown in the figure and read the value of the most worn location.
+(A)
+
+(B)
+
+H1
+H2
+H3
+H4
+
+ME-05366
+
+(A)
+
+Piston pin direction
+
+(B)
+
+Thrust direction
+
+H1:
+H4:
+
+10 mm (0.3937 in)
+105 mm (4.1339 in)
+
+H2:
+
+45 mm (1.7717 in)
+
+Inner diameter of cylinder liner:
+Cylinder bore size mark A
+Standard
+94.005 — 94.015 mm (3.7010 — 3.7014 in)
+Cylinder bore size mark B
+Standard
+93.995 — 94.005 mm (3.7006 — 3.7010 in)
+
+ME(H4DO)-307
+
+H3:
+
+80 mm (3.1496 in)
+
+12FO_US.book
+
+308 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(2) Check the outer diameter of piston with a micrometer. If it is not within the standard, replace the piston.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Measure the outer diameter of each piston in thrust direction at the height as shown in the figure.
+• Standard sized pistons are classified into two grades, “A” and “B”. These grades should be used as guide
+lines in selecting a standard piston.
+• The grade can be judged by the stamp of cylinder bore size mark on the upper face of the cylinder block.
+(B)
+
+(A)
+
+#5
+#4
+(E)
+#3
+#2
+
+(F)
+
+#1
+
+(D)
+
+(C)
+ME-05365
+
+(A)
+(B)
+
+Main journal size mark
+Cylinder block (RH) – (LH) combination mark
+
+(C)
+(D)
+
+#1 cylinder bore size mark
+#2 cylinder bore size mark
+
+ME(H4DO)-308
+
+(E)
+(F)
+
+#3 cylinder bore size mark
+#4 cylinder bore size mark
+
+12FO_US.book
+
+309 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+• If the piston is replaced, check the clearance between cylinder liner and piston in the step (3), and select
+a suitable sized piston.
+Piston grade point H:
+13.3 mm (0.52 in)
+Piston outer diameter:
+Standard size (grade A = cylinder bore size mark A)
+Standard
+93.980 — 93.990 mm (3.7000 — 3.7004 in)
+Standard size (grade B = cylinder bore size mark B)
+Standard
+93.970 — 93.980 mm (3.6996 — 3.7000 in)
+
+H
+
+ME-05669
+
+(3) Calculate the clearance between cylinder liner and piston. If it is not within the standard, perform reboring (including honing), or replace the cylinder block and piston as a set. For reboring and honing procedure, refer to step 8).
+NOTE:
+The clearance between cylinder liner and piston is decided by matching the cylinder block bore size mark
+and the grade of piston outer diameter (grade A or B).
+Clearance between cylinder liner and piston:
+Standard
+0.015 — 0.035 mm (0.00059 — 0.00138 in)
+
+ME(H4DO)-309
+
+12FO_US.book
+
+310 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+8) Reboring and honing
+(1) If any of the cylindricality, out-of-roundness, inner diameter or clearance between cylinder liner and
+piston is out of standard or if there is any damage on the cylinder liner, perform reboring (including honing).
+CAUTION:
+When any of the cylinder liner needs reboring, all other cylinder liners must be rebored at the same
+time, and replaced with proper size pistons.
+Oversize piston outer diameter:
+0.25 mm (0.0098 in) oversize
+Standard
+94.220 — 94.240 mm (3.7094 — 3.7102 in)
+0.50 mm (0.0197 in) oversize
+Standard
+94.470 — 94.490 mm (3.7193 — 3.7201 in)
+(2) If the inner diameter of cylinder liner exceeds the limit after reboring (including honing), replace the
+cylinder block and piston as a set.
+NOTE:
+• Immediately after reboring (including honing), the inner diameter of cylinder liner may differ from its real diameter due to temperature rise. Thus, when measuring the inner diameter of cylinder liner, wait until the temperature has cooled to 20°C (68°F).
+• For the measurement of the inner diameter of cylinder liner, refer to step 7).
+Inner diameter of cylinder liner boring limit (diameter):
+To 94.505 mm (3.7207 in)
+
+2. PISTON AND PISTON PIN
+1) Check the piston and piston pin for wear or crack.
+2) Check the snap ring for distortion or wear.
+3) Check the piston ring groove for damage.
+4) Check the circlip groove (A) for burr.
+NOTE:
+If the burr is found, remove the burr from groove.
+
+(A)
+
+ME-05672
+
+5) Check that the piston pin can be inserted into the piston pin hole with a thumb at 20°C (68°F).
+6) Check the clearance between piston pin hole and piston pin. Check the clearance between piston pin hole
+and piston pin by measuring the inner diameter of piston pin hole and the outer diameter of piston pin respectively.
+
+ME(H4DO)-310
+
+12FO_US.book
+
+311 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cylinder Block
+MECHANICAL
+
+(1) Using a caliper gauge, measure the inner diameter of piston pin hole.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Record the measured value.
+
+ME-05369
+
+(2) Measure the outer diameter of piston pin with a micrometer.
+NOTE:
+• Measurement should be performed at a temperature of 20°C (68°F).
+• Record the measured value.
+
+ME-05370
+
+(3) Calculate the clearance between piston pin hole and piston pin. If it is not within the standard, replace
+the piston and piston pin as a set.
+Clearance between piston pin hole and piston pin:
+Standard
+0.004 — 0.008 mm (0.0002 — 0.0003 in)
+
+ME(H4DO)-311
+

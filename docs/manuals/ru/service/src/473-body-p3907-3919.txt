@@ -1,0 +1,819 @@
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXTERIOR/INTERIOR TRIM
+
+21.LUGGAGE ROOM PARTS
+
+(1)
+
+(2)
+
+(7)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+EI-02117
+
+(1)
+(2)
+(3)
+
+Luggage floor mat CTR
+Luggage floor mat RH
+Luggage floor mat LH
+
+(4)
+(5)
+
+Rear floor spacer side RH
+Rear floor spacer side LH
+
+EI-21
+
+(6)
+(7)
+
+Rear floor spacer front
+Trunk cover
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXTERIOR/INTERIOR TRIM
+
+22.HEAT SHIELD COVER
+
+(4)
+
+(4)
+
+(2)
+
+T1
+
+T2
+
+T2
+
+(1)
+
+T1
+T2
+(3)
+T2
+
+T2
+
+T2
+EI-02446
+
+(1)
+
+Front heat shield cover
+
+(3)
+
+(2)
+
+Center heat shield cover (turbo
+model)
+
+(4)
+
+Center heat shield cover (nonturbo model)
+Rear heat shield cover
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 10 (1.02, 7.4)
+T2: 18 (1.84, 13.3)
+
+EI-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXTERIOR/INTERIOR TRIM
+
+23.TRAILER HITCH
+T2
+
+T3
+T3
+
+T2
+T1
+T2
+T1
+
+T1
+
+T2
+
+T1
+T3
+T3
+T1
+
+T1
+
+T2
+T2
+EI-02159
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 75 (7.65, 55.3)
+T2: 90 (9.18, 66.4)
+T3: 180 (18.35, 132.8)
+
+B: PREPARATION TOOL
+TOOL NAME
+Clip remover
+
+Clip clamp pliers
+
+REMARKS
+Used for removing trim.
+• KTC AP201-10A
+• KTC AP201-N
+• KTC AP203-10A
+• KTC AP20L-10B
+Or equivalent.
+Used for removal of various clips and clamps.
+• KTC CCP-190
+Or equivalent.
+
+EI-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Grille
+EXTERIOR/INTERIOR TRIM
+
+2. Front Grille
+A: REMOVAL
+1) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+2) Remove the screws (A) from the backside of the
+bumper face.
+3) Detach the tabs (B) and remove the front grille
+assembly.
+
+:(A)
+
+:(B)
+
+EI-02058
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+2) Adjust the headlight beam and fog light beam.
+• Adjust the headlight beam. <Ref. to LI-19,
+HEADLIGHT BEAM ADJUSTMENT, ADJUSTMENT, Headlight Assembly.>
+• Adjust the fog light beam. (Model with fog light)
+<Ref. to LI-26, FOG LIGHT AIMING, ADJUSTMENT, Front Fog Light Assembly.>
+
+EI-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Hood Grille
+EXTERIOR/INTERIOR TRIM
+
+3. Front Hood Grille
+A: REMOVAL
+1) Open the front hood.
+2) Remove screws (A) and clips (B), and remove
+the hood duct assembly.
+(B)
+
+(A)
+
+(A)
+
+(A)
+
+(A)
+EI-02060
+
+3) Remove the nuts (A) and clips (B), and remove
+the front hood grille.
+(B)
+
+(A)
+
+(A)
+
+(A)
+
+(A)
+
+EI-02061
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+NOTE:
+Insert the hooks (B) of the front hood duct into holes
+(A) of the front hood.
+(A)
+
+(B)
+EI-00634
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EI-4, FRONT HOOD GRILLE,
+COMPONENT, General Description.>
+
+EI-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Under Cover
+EXTERIOR/INTERIOR TRIM
+
+4. Front Under Cover
+A: REMOVAL
+1) Lift up the vehicle.
+2) Remove clips and bolts in front fender, then remove the front under cover.
+
+EI-03108
+
+EI-03109
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+18 N·m (1.84 kgf-m, 13.3 ft-lb)
+
+EI-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank Protector
+EXTERIOR/INTERIOR TRIM
+
+5. Fuel Tank Protector
+A: REMOVAL
+1) Lift up the vehicle.
+2) Remove the bolts (A) and nuts (B), and then remove the fuel tank protector.
+(A)
+
+(A)
+
+(B)
+
+(B)
+
+(A)
+
+(A)
+
+(B)
+
+(A)
+
+(B)
+(A)
+
+EI-00638
+
+B: INSTALLATION
+CAUTION:
+Do not reuse the nut (self locking nut). Always
+replace with a new part.
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EI-3, UNDER PROTECTOR,
+COMPONENT, General Description.>
+
+EI-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Mud Guard
+EXTERIOR/INTERIOR TRIM
+
+6. Mud Guard
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install each part in the reverse order of removal.
+
+1. FRONT MUD GUARD
+1) Lift up the vehicle.
+2) Remove the front wheels.
+3) Remove the clips, then remove the mud guard.
+
+(2)
+
+(1)
+EI-03074
+
+(1) Air flap
+(2) Front mud guard
+
+2. REAR MUD GUARD
+1) Lift up the vehicle.
+2) Remove the rear wheels.
+3) Loosen the clips and screws (RH side one location) to remove the mud guard.
+
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+EI-02452
+
+(1)
+(2)
+(3)
+(4)
+
+Rear mud guard RH
+Mud guard rear RH
+Rear mud guard LH
+Mud guard rear LH
+
+EI-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Bumper
+EXTERIOR/INTERIOR TRIM
+
+7. Front Bumper
+
+6) Detach the flange section on the bumper face
+side from the front side bracket.
+
+A: REMOVAL
+1. FRONT BUMPER FACE
+1) Disconnect the ground cable from battery.
+2) Remove the clips at the upper side of the
+bumper.
+
+CAUTION:
+Do not pull forcibly. It may damage the flange
+sections of the bumper face.
+NOTE:
+It is easier to detach them from the fender side in
+the order from (1) to (3), while pulling up the
+bumper face to the direction of arrow (upward).
+
+(3)
+(2)
+(1)
+
+EI-02057
+
+3) Remove the clips from the fender.
+
+EI-02146
+
+7) Remove the bumper face from vehicle body.
+8) Remove the front grille from bumper face. <Ref.
+to EI-24, REMOVAL, Front Grille.>
+9) Remove the fog light from bumper face. <Ref. to
+LI-26, REMOVAL, Front Fog Light Assembly.>
+
+EI-02145
+
+4) Remove the clips at the lower side of bumper.
+
+EI-02063
+
+5) Disconnect the fog light connector. (Model with
+fog light)
+
+EI-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Bumper
+EXTERIOR/INTERIOR TRIM
+
+2. FRONT BUMPER BEAM ASSEMBLY
+
+B: INSTALLATION
+
+1) Disconnect the ground cable from the battery.
+2) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+3) Remove the energy absorber foam from the
+bumper beam assembly.
+
+1) Install each part in the reverse order of removal.
+2) Securely attach the bumper tabs (A) to the plastic bracket (B).
+
+(B)
+
+(A)
+EI-01628
+
+EI-02142
+
+4) Remove the bolts, and remove the bumper
+beam assembly from vehicle body.
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EI-5, FRONT BUMPER, COMPONENT, General Description.>
+3) Adjust the headlight beam and fog light beam.
+• Adjust the headlight beam. <Ref. to LI-19,
+HEADLIGHT BEAM ADJUSTMENT, ADJUSTMENT, Headlight Assembly.>
+• Adjust the fog light beam. (Model with fog light)
+<Ref. to LI-26, FOG LIGHT AIMING, ADJUSTMENT, Front Fog Light Assembly.>
+
+EI-02143
+
+NOTE:
+After all bolts are removed, raise the whole bumper
+beam a little to remove it from vehicle body.
+
+EI-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Bumper
+EXTERIOR/INTERIOR TRIM
+
+C: REPAIR
+1. COATING METHOD FOR PP BUMPER
+Process
+No.
+
+Process name
+
+Job contents
+
+(1)
+
+1
+
+Bumper installation
+
+Place the bumper on a paint worktable as
+required. Use the paint worktable conforming to
+inner shape of bumper if possible.
+(2)
+
+2
+
+4
+
+Masking
+Degreasing/cleaning
+Primer paint
+
+5
+
+Drying
+
+6
+
+Top coat paint (I)
+
+7
+
+Drying
+
+8
+
+Top coat paint (II)
+
+9
+
+Drying
+
+10
+
+Inspection
+Removal of masking
+
+3
+
+11
+
+EI-00234
+
+(1) Bumper
+(2) Set bumper section
+Mask specified part (black base) with masking tape. Use masking tape for PP.
+Clean all parts to be painted with white gasoline, normal alcohol, etc. to remove dirt, oil, fat, etc.
+Apply primer to all parts to be painted, using spray gun. Use primer (clear).
+Dry at normal temperature [10 to 15 min. at 20°C (68°F)].
+In half-dried condition, PP primer paint is dissolved by solvent, e.g. thinner, etc.
+Therefore, if dust or dirt must be removed, use ordinary alcohol etc.
+Non-colored
+Metallic paint
+Use section (block) paint for top coat.
+Use section (block) paint for top coat.
+For paint/hardener mixture, observe the specifi- For paint/hardener mixture, observe the specifications recommended by the manufacturers.
+cations recommended by the manufacturers.
+• Viscosity: 10 — 13 sec./20°C (68°F)
+• Viscosity: 10 — 13 sec./20°C (68°F)
+• Film thickness: 15 — 20 µ
+• Film thickness: 35 — 45 µ
+• Spraying pressure: 245 — 343 kPa
+• Spraying pressure: 245 — 343 kPa
+(2.5 — 3.5 kgf/cm2, 36 — 50 psi)
+(2.5 — 3.5 kgf/cm2, 36 — 50 psi)
+Dry at normal temperature [at least 10 min. at
+Not required.
+20°C (68°F)].
+In half-dried condition, avoid dust, dirt.
+Apply a clear coat to parts with top coat paint
+(I), three times at 5 — 7 minute intervals.
+For paint/hardener mixture, observe the specifications recommended by the manufacturers.
+Not required.
+• Viscosity: 14 — 16 sec./20°C (68°F)
+• Film thickness: 25 — 30 µ
+• Spraying pressure: 245 — 343 kPa
+(2.5 — 3.5 kgf/cm2, 36 — 50 psi)
+60°C (140°F), 60 min. or 80°C (176°F), 30 min.
+If the temperature is higher than 80°C (176°F), PP may be deformed. Keep maximum temperature at 80°C (176°F) or less.
+Check paint.
+Remove the masking tape applied in procedure 2.
+
+EI-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Bumper
+EXTERIOR/INTERIOR TRIM
+
+2. REPAIR INSTRUCTIONS FOR COLORED PP BUMPER
+NOTE:
+All PP bumpers are provided with a grained surface, and if the surface is damaged, it cannot normally be restored to its former condition. Damages limited to the shallow scratches that cause only a change in the luster
+of the base material or coating, can be almost fully restored. Before repairing a damaged area, explain this
+point to the customer and obtain an understanding about the matter.
+Repair methods are outlined below, based on a classification of the extent of damage.
+1) Minor damage causing only a change in the luster of the bumper due to a light touch
+Almost restorable.
+Process
+No.
+1
+2
+
+Cleaning
+Sanding
+
+3
+
+Finish
+
+Process name
+
+Job contents
+Clean the area to be repaired using water.
+Grind the repairing area with #500 sand paper in a “feathering” motion.
+Resin section
+Coated section
+Repeatedly apply wax to the affected area
+Perform either the same procedures as for the
+using soft cloth (such as flannel).
+resin section or process No. 18 and subseRecommended wax: Tire wax or equivalent
+quent in section 3), depending on the degree
+Polish the waxed area with clean cloth after 5 — and nature of damage.
+10 minutes.
+
+2) Deep damage caused by scratching with fences etc.
+A dent cannot be repaired but a whitened or swelled part can be removed.
+Process
+No.
+1
+
+Process name
+
+3
+
+Cleaning
+Removal of damaged area
+Sanding
+
+4
+
+Finish
+
+2
+
+Job contents
+Clean the damaged area with water.
+Cut off protruding area, if any, due to collision, using a putty knife.
+Grind the affected area with #100 — #500 sand paper.
+Resin section
+Coated section
+Perform process No. 12 and subsequent operaSame as process No. 3 in section 1).
+tions in section 3).
+
+EI-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Bumper
+EXTERIOR/INTERIOR TRIM
+
+3) Deep damage such as a break or hole that requires filling
+Much of the peripheral grained surface must be sacrificed for repair. The degree of restoration is not really
+worth the expense. (The surface, however, will become almost flush with adjacent areas.)
+Process
+No.
+1
+2
+
+Process name
+Bumper removal
+Removal of parts
+
+Job contents
+Remove the bumper as required.
+Remove the parts built into bumper as required.
+(1)
+
+3
+
+Bumper placement
+
+Place the bumper on a paint worktable as
+required.
+It is recommended to use the paint worktable
+conforming to internal shape of bumper.
+(2)
+
+4
+
+Surface preparation
+
+EI-00234
+
+(1) Bumper
+(2) Set bumper section
+Remove dust, oil, etc. from areas to be repaired and surrounding areas, using a suitable solvent
+(white gasoline or alcohol, etc.).
+(3)
+(1)
+
+5
+
+6
+7
+
+Cutting
+
+Sanding (I)
+Cleaning
+
+If the damage is a crack or a hole, cut a guide
+slit of 20 to 30 mm (0.79 to 1.18 in) in length
+along the crack or hole up to the bumper base
+surface. Next, use a knife or grinder to carve a
+V-shaped groove in the area for repair.
+
+(4)
+
+(2)
+EI-00235
+
+(1) Paint surface
+(2) PP base surface
+(3) 20 — 30 mm (0.79 — 1.18 in)
+(4) 3 mm (0.12 in)
+Grind beveled surface with sand paper (#40 — #60) to smooth finish.
+Clean the sanded surface with the same solvent as used in process No. 4.
+Grind the side just opposite the beveled area with sand paper (#40 — #60) and clean using a solvent.
+Temporarily spot-weld the side, using PP welding rod and heater gun.
+(1)
+
+8
+
+(2)
+
+Temporary welding
+(3)
+
+(1) Welded point (Use heater gun and PP welding rod)
+(2) PP base surface
+(3) Beveled section
+NOTE:
+• Do not melt welding rod until it flows out. This results in reduced strength.
+• Leave the welded spot unattended until it cools completely.
+
+EI-33
+
+EI-00236
+

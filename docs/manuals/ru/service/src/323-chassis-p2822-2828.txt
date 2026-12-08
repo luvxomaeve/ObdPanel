@@ -1,0 +1,450 @@
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Crossmember Support Plate
+FRONT SUSPENSION
+
+3. Front Crossmember Support
+Plate
+A: REMOVAL
+1) Lift up the vehicle
+2) Remove the front under cover. <Ref. to EI-26,
+REMOVAL, Front Under Cover.>
+3) Remove the bolt and remove front crossmember
+support plate.
+• Large type
+
+FS-00104
+
+• Small type
+
+(2)
+(1)
+
+(1)
+FS-00105
+
+(1) Crossmember support plate
+(2) Jack-up plate
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+NOTE:
+Tighten the small type crossmember support plate
+together with stabilizer bracket.
+After attaching the stabilizer bracket to the crossmember, tighten the crossmember support plate together with the bracket.
+Tightening torque:
+Crossmember support plate:
+60 N·m (6.12 kgf-m, 44.3 ft-lb)
+Crossmember support plate (sections tightened together with the stabilizer bracket):
+25 N·m (2.55 kgf-m, 18.4 ft-lb)
+Jack-up plate:
+60 N·m (6.12 kgf-m, 44.3 ft-lb)
+
+FS-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Stabilizer
+FRONT SUSPENSION
+
+4. Front Stabilizer
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+• Use a new flange nut.
+• Ensure the stabilizer bushing and stabilizer
+have the same identification colors.
+• Install the stabilizer bushing (front crossmember side) while aligning it with the paint
+mark on stabilizer.
+• The stabilizer bracket has a set orientation.
+Install it with the arrow mark facing the upper
+side of the vehicle.
+
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Remove the front under cover. <Ref. to EI-26,
+REMOVAL, Front Under Cover.>
+3) Remove the front crossmember support plate.
+<Ref. to FS-14, REMOVAL, Front Crossmember
+Support Plate.>
+4) Remove the stabilizer link.
+
+(1)
+
+FS-00262
+
+FS-00116
+
+5) Remove the stabilizer bracket.
+(1) Front side of vehicle
+
+Install each part in the reverse order of removal.
+Tightening torque:
+Stabilizer link:
+38 N·m (3.87 kgf-m, 28.0 ft-lb)
+Stabilizer bracket:
+25 N·m (2.55 kgf-m, 18.4 ft-lb)
+
+C: INSPECTION
+FS-00114
+
+1) Check the bushing for abnormal cracks, fatigue
+or damages.
+2) Check the stabilizer link for damage.
+
+FS-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Ball Joint
+FRONT SUSPENSION
+
+5. Front Ball Joint
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Insert the ball joint into housing.
+
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Remove the front crossmember support plate.
+<Ref. to FS-14, REMOVAL, Front Crossmember
+Support Plate.>
+3) Remove the both sides of stabilizer bracket.
+
+CAUTION:
+Do not apply grease to the tapered portion of
+ball stud.
+Tightening torque (Bolt):
+50 N·m (5.10 kgf-m, 36.9 ft-lb)
+2) Install the ball joint into front arm.
+Tightening torque (Castle nut):
+39 N·m (3.98 kgf-m, 28.8 ft-lb)
+3) Retighten the castle nut further up to 60° until the
+hole in the ball stud is aligned with a slot in castle
+nut. Then, insert a new cotter pin and bend it
+around the castle nut.
+4) Install the stabilizer bracket.
+
+FS-00114
+
+4) Pull out the pin from ball stud, remove the castle
+nut, and extract the ball stud from front arm.
+5) Remove the bolt installing ball joint to housing.
+
+NOTE:
+The stabilizer bracket has a set orientation. Install it
+with the arrow mark facing the upper side of the vehicle.
+(1)
+
+FS-00116
+
+(1) Front side of vehicle
+
+FS-00115
+
+6) Extract the ball joint from housing.
+
+Tightening torque:
+25 N·m (2.55 kgf-m, 18.4 ft-lb)
+5) Install the front wheels.
+
+FS-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Ball Joint
+FRONT SUSPENSION
+
+C: INSPECTION
+1) Measure the play of the ball joint using the following procedures. Replace with a new part if the
+play exceeds specification.
+(1) With 686 N (70 kgf, 154 lbf) loaded in direction shown in the figure, measure the length
+21.
+
+FS-00035
+
+(2) With 686 N (70 kgf, 154 lbf) loaded in direction shown in the figure, measure the length
+22.
+
+FS-00036
+
+(3) Determine free play using the following formula.
+S = 22 –21
+(4) Replace with a new part if the play exceeds
+specification.
+Front ball joint
+Specification for replacement S:
+Less than 0.3 mm (0.012 in)
+2) If the play is within specification, visually check
+the dust cover.
+3) Remove the ball joint and cover, and check for
+wear, damage or cracks. If any damage is found,
+replace the corresponding part.
+4) If the dust cover is damaged, replace with a new
+ball joint.
+
+FS-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Arm
+FRONT SUSPENSION
+
+6. Front Arm
+
+8) To remove the stud bolt, use the ST.
+
+A: REMOVAL
+
+CAUTION:
+Do not remove the stud bolt unnecessarily. Always replace the parts with new parts when removed.
+ST 20299AG020 STUD BOLT SOCKET
+
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Remove the front crossmember support plate.
+<Ref. to FS-14, REMOVAL, Front Crossmember
+Support Plate.>
+3) Remove the front stabilizer. <Ref. to FS-15, REMOVAL, Front Stabilizer.>
+4) Remove the ball joint of front arm.
+
+(1)
+
+(2)
+
+ST
+FS-00279
+
+(1) Vehicle body
+(2) Stud bolt
+
+B: INSTALLATION
+
+FS-00106
+
+5) Remove the nut securing the front arm to the
+crossmember. (Do not remove the bolt.)
+
+1) Using the ST, install the stud bolt.
+ST 20299AG020 STUD BOLT SOCKET
+Tightening torque:
+110 N·m (11.22 kgf-m, 81.1 ft-lb)
+2) Using new bolts and self-locking nuts, temporarily tighten the front arm to crossmember.
+3) Secure the front arm to body, and then install the
+support plate with new bolts and self-locking nuts.
+Tightening torque:
+Support plate to Front arm:
+110 N·m (11.22 kgf-m, 81.1 ft-lb)
+Support plate to Body:
+150 N·m (15.30 kgf-m, 110.6 ft-lb)
+4) Install the ball joint into housing.
+
+FS-00107
+
+6) Remove the front arm support plate.
+
+Tightening torque:
+50 N·m (5.10 kgf-m, 36.9 ft-lb)
+5) Install the stabilizer. <Ref. to FS-15, INSTALLATION, Front Stabilizer.>
+6) Install the front wheels.
+7) Lower the vehicle from lift, and tighten the bolt
+which secures the front arm to crossmember with
+wheels in full contact with the ground and the vehicle at curb weight.
+
+FS-00108
+
+7) Remove the bolt securing front arm to crossmember and pull the front arm out of the crossmember.
+
+Tightening torque:
+95 N·m (9.69 kgf-m, 70.1 ft-lb)
+8) Connect the battery ground terminal.
+9) Inspect the wheel alignment and adjust if necessary.
+<Ref. to FS-7, INSPECTION, Wheel Alignment.>
+10) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+FS-18
+
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Arm
+FRONT SUSPENSION
+
+C: DISASSEMBLY
+1. FRONT BUSHING
+Using the ST and a press, remove the front bushing.
+ST 927680000
+INSTALLER & REMOVER
+SET
+
+2) Using the ST and a press, remove the rear bushing.
+ST1 20299AG000 REMOVER
+ST2 20299AG010 BASE
+(1)
+ST1
+(2)
+
+ST2
+
+ST
+(3)
+
+FS-00126
+
+(1) Press
+(2) Front arm
+(3) Rear bushing
+
+FS-00110
+
+2. REAR BUSHING
+1) Put an alignment mark on the front arm based on
+the center of rear bushing recess portion.
+CAUTION:
+Always put an alignment mark for aligning the
+position on bushing installation.
+
+D: ASSEMBLY
+1. FRONT BUSHING
+Assemble each part in the reverse order of disassembly.
+
+2. REAR BUSHING
+(1)
+
+1) Install the rear bushing with its longer inner cylinder facing upward and the shorter facing downward and protruding part rearward as shown in the
+figure.
+
+(2)
+
+(1)
+(5)
+(3)
+
+(1)
+FS-00111
+
+(1) Put an alignment mark.
+(2) Recess section
+
+(4)
+(2)
+FS-00113
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+FS-19
+
+Front arm
+Bushing inner cylinder
+Longer
+Shorter
+Protrusion portion
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Arm
+FRONT SUSPENSION
+
+2) Align the center of rear bushing recess portion
+with the aligning mark on the front arm.
+(1)
+
+(2)
+(1)
+FS-00111
+
+(1) Alignment mark
+(2) Recess section
+
+3) Using the ST and a press, install the rear bushing.
+ST1 20299AG000 REMOVER
+ST2 20299AG010 BASE
+(1)
+ST1
+
+(2)
+
+(3)
+
+ST2
+FS-00127
+
+(1) Press
+(2) Front arm
+(3) Rear bushing
+
+E: INSPECTION
+1) Check the front arm for damage or cracks, and
+correct or replace if defective.
+2) Check the bushing for abnormal fatigue or damage.
+
+FS-20
+

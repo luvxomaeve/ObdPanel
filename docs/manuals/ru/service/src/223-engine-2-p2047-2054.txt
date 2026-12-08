@@ -1,0 +1,1194 @@
+12FO_US.book
+
+269 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+CHECK OUTPUT SIGNAL OF ECM.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 15 (+) — Chassis ground (–):
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM connector.
+
+Check
+Is the voltage 10 V or more?
+
+Yes
+Go to step 2.
+
+No
+Go to step 3.
+
+Is there poor contact of ECM
+connector?
+
+Repair the poor
+contact of ECM
+connector.
+
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary open or
+short circuit of harness or temporary
+poor contact of
+connector may be
+the cause.
+Repair the power
+supply circuit.
+
+CHECK POWER SUPPLY TO PURGE CON- Is the voltage 10 V or more?
+Go to step 4.
+TROL SOLENOID VALVE 2.
+Measure the voltage between purge control
+solenoid valve 2 connector and engine ground.
+Connector & terminal
+(E52) No. 1 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 5.
+PURGE CONTROL SOLENOID VALVE 2
+more?
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+purge control solenoid valve 2.
+3) Measure the resistance between the purge
+control solenoid valve 2 connector and engine
+ground.
+Connector & terminal
+(E52) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 6.
+PURGE CONTROL SOLENOID VALVE 2
+CONNECTOR.
+Measure the resistance of harness between
+ECM and purge control solenoid valve 2 connector.
+Connector & terminal
+(B137) No. 15 — (E52) No. 2:
+
+Repair the ground
+short circuit of harness between
+ECM and purge
+control solenoid
+valve 2 connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and purge
+control
+solenoid
+valve 2 connector
+• Poor contact of
+coupling connector
+CHECK PURGE CONTROL SOLENOID
+Is the resistance 10 — 100 Ω? Repair the poor
+Replace the purge
+VALVE 2.
+contact of the
+control solenoid
+1) Remove the purge control solenoid valve 2.
+purge control sole- valve 2. <Ref. to
+2) Measure the resistance between purge connoid valve 2 con- EC(H4DOTC)-11,
+trol solenoid valve 2 terminals.
+nector.
+Purge Control
+Terminals
+Solenoid Valve.>
+No. 1 — No. 2:
+
+EN(H4DOTC)(diag)-269
+
+12FO_US.book
+
+270 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DG:DTC P1459 CANISTER PURGE CONTROL SOLENOID VALVE 2
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-209, DTC P1459 CANISTER PURGE CONTROL SOLENOID VALVE 2, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+FUSE
+B220 (RELAY BLOCK)
+
+MAIN RELAY
+
+BATTERY
+SBF-7
+
+15A
+21
+22
+
+4
+
+3
+
+23
+24
+
+E
+
+ECM
+
+D15
+
+B137
+
+B3
+
+B4
+
+B21
+
+44
+
+R1
+
+11
+
+15
+
+R3
+
+48
+
+R1
+
+D:
+
+B97
+12
+
+B99
+22
+
+B97
+
+B135
+
+D6
+
+B:
+
+B220
+
+E2
+
+10
+
+11
+
+R15
+R57
+
+DRAIN VALVE
+
+B97
+
+R57
+
+R68
+
+E52
+
+B99
+
+1 2
+
+1 2
+
+6 7 8 9 10 11
+1 2 3 4 5
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+D:
+
+B135
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+R86
+1 2
+
+B137
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1
+
+2
+
+E52
+
+2
+
+PURGE CONTROL
+SOLENOID VALVE 1
+
+PRESSURE CONTROL
+SOLENOID VALVE ASSY
+
+E4
+
+B:
+
+R68
+
+1
+
+2
+
+1
+
+2
+
+1
+
+E4
+R86
+
+PURGE CONTROL
+SOLENOID VALVE 2
+
+B220
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+B21
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-09403
+
+EN(H4DOTC)(diag)-270
+
+12FO_US.book
+
+271 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+Yes
+No
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+Repair the short to Go to step 2.
+PURGE CONTROL SOLENOID VALVE 2
+power in the harCONNECTOR.
+ness between
+1) Turn the ignition switch to OFF.
+ECM and purge
+2) Disconnect the connectors from ECM and
+control solenoid
+purge control solenoid valve 2.
+valve 2 connector.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 15 (+) — Chassis ground (–):
+CHECK PURGE CONTROL SOLENOID
+Is the resistance less than 1 Ω? Replace the purge Repair the poor
+VALVE 2.
+control solenoid
+contact of ECM
+1) Turn the ignition switch to OFF.
+valve 2. <Ref. to
+connector.
+2) Measure the resistance between purge conEC(H4DOTC)-11,
+trol solenoid valve 2 terminals.
+Purge Control
+Terminals
+Solenoid Valve.>
+No. 1 — No. 2:
+
+EN(H4DOTC)(diag)-271
+
+12FO_US.book
+
+272 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DH:DTC P1491 POSITIVE CRANKCASE VENTILATION (BLOW-BY) FUNCTION
+PROBLEM
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-210, DTC P1491 POSITIVE CRANKCASE VENTILATION (BLOW-BY) FUNCTION PROBLEM, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+E87
+
+2
+
+LEAK
+DIAGNOSIS
+CONNECTOR
+3
+1
+
+2
+
+1
+
+2
+
+E80
+
+1
+
+LEAK
+DIAGNOSIS
+CONNECTOR
+2
+
+LEAK
+DIAGNOSIS
+CONNECTOR
+1
+
+E88
+
+45
+
+E2
+B21
+
+12
+
+E
+B137
+
+ECM
+
+B21
+E80
+E87
+E88
+1 2
+
+B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-09263
+
+1
+
+Step
+CHECK BLOW-BY HOSE.
+Check the blow-by hose condition.
+
+Check
+Is there any disconnection or
+crack in blow-by hose?
+
+EN(H4DOTC)(diag)-272
+
+Yes
+Repair or replace
+the blow-by hose.
+
+No
+Go to step 2.
+
+12FO_US.book
+
+273 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 3.
+PCV HOSE ASSEMBLY CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from the ECM
+and PCV hose assembly.
+3) Measure the resistance of harness between
+ECM and PCV hose assembly connector.
+Connector & terminal
+(B137) No. 12 — (E80) No. 2:
+
+CHECK HARNESS BETWEEN ECM AND
+PCV HOSE ASSEMBLY CONNECTOR.
+Measure the resistance between PCV hose
+assembly connector and chassis ground.
+Connector & terminal
+(B137) No. 12 — Chassis ground:
+CHECK HARNESS BETWEEN LEAK DIAGNOSIS CONNECTORS.
+Measure the resistance of harness between
+leak diagnosis connectors.
+Connector & terminal
+(E80) No. 1 — (E87) No. 1:
+(E87) No. 2 — (E88) No. 1:
+CHECK GROUND CIRCUIT OF PCV HOSE
+ASSEMBLY.
+Measure the resistance of harness between
+PCV hose assembly connector and engine
+ground.
+Connector & terminal
+(E80) No. 2 — Engine ground:
+CHECK PCV HOSE ASSEMBLY.
+Measure the resistance between terminals of
+each leak diagnosis connector.
+Terminals
+No. 1 — No. 2:
+
+Is the resistance 1 MΩ or
+more?
+
+Go to step 4.
+
+Is the resistance less than 1 Ω? Go to step 5.
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and PCV
+hose
+assembly
+connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and PCV
+hose assembly
+connector.
+Repair the open
+circuit in the wiring
+harness between
+leak diagnosis
+connectors.
+
+Is the resistance less than 5 Ω? Go to step 6.
+
+Repair the open
+circuit in harness
+between PCV hose
+assembly connector and engine
+ground.
+
+Is the resistance less than 1 Ω Repair the poor
+at all measurement?
+contact of ECM
+and PCV hose
+assembly connector.
+
+Replace the PCV
+hose assembly.
+<Ref. to
+EC(H4DOTC)-25,
+PCV Hose Assembly.>
+
+EN(H4DOTC)(diag)-273
+
+12FO_US.book
+
+274 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DI: DTC P1518 STARTER SWITCH CIRCUIT LOW INPUT
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-212, DTC P1518 STARTER SWITCH CIRCUIT LOW
+INPUT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Failure of engine to start
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+IGNITION
+SWITCH
+
+B72
+BATTERY
+MAIN SBF
+
+SBF-6
+3
+2
+6
+
+No. 21
+
+9
+
+11
+
+E
+
+STARTER
+RELAY
+B225
+10
+
+12
+
+T7
+B12
+
+T3
+
+INHIBITOR
+SWITCH
+P
+
+12
+
+6
+
+11
+
+9
+
+R
+
+N
+
+D
+
+STARTER MOTOR
+
+M
+
+C16
+
+C35
+
+B26
+
+B14
+
+ECM
+B: B135
+C: B136
+
+B72
+1 2 3
+4 5 6
+
+T7
+1 2 3 4 5
+6 7 8 9
+
+1 2 3 4
+5 6 7 8
+9 10 11 12
+
+B: B135
+
+B225
+
+B12
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+EN-08888
+
+EN(H4DOTC)(diag)-274
+
+12FO_US.book
+
+275 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check DTC using Go to step 2.
+“List of Diagnostic
+Trouble Code
+(DTC)”. <Ref. to
+EN(H4DOTC)(diag
+)-80, List of Diagnostic Trouble
+Code (DTC).>
+Is the resistance less than 1 Ω? Go to step 3.
+Repair the open
+circuit of harness
+between ECM and
+starter relay connector.
+
+CHECK HARNESS BETWEEN ECM AND
+STARTER RELAY CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+starter motor.
+3) Remove the starter relay.
+4) Measure the resistance of harness between
+ECM and starter relay connector.
+Connector & terminal
+(B136) No. 16 — (B225) No. 10:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+more?
+STARTER RELAY CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 16 — Chassis ground:
+
+EN(H4DOTC)(diag)-275
+
+Repair the poor
+contact of ECM
+connector.
+
+Repair the short
+circuit to ground in
+harness between
+ECM and starter
+relay connector.
+
+12FO_US.book
+
+276 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+DJ:DTC P1560 BACK-UP VOLTAGE CIRCUIT MALFUNCTION
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-213, DTC P1560 BACK-UP VOLTAGE CIRCUIT MALFUNCTION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+15A
+
+SBF-7
+
+4
+
+21
+22
+
+3
+No. 13
+
+23
+24
+
+B72
+
+IGNITION
+SWITCH
+
+BATTERY
+
+No. 12
+
+B220
+
+3
+
+C2
+C30
+
+B13
+D7
+C1
+
+MAIN SBF
+
+SBF-6
+1
+
+A: B134
+B: B135
+
+E
+
+ECM
+C: B136
+
+40
+
+34
+35
+36
+
+D1
+A3
+A6
+D3
+A4
+
+D: B137
+
+B21
+E2
+
+E
+
+B72
+
+B21
+
+1 2 3
+4 5 6
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B220
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+A:
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B134
+
+B:
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+C:
+
+B136
+
+1
+
+Step
+CHECK INPUT SIGNAL OF ECM.
+1) Turn the ignition switch to OFF.
+2) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 2 (+) — Chassis ground (–):
+
+Check
+Is the voltage 10 V or more?
+
+EN(H4DOTC)(diag)-276
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+D:
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+B135
+
+B137
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+Yes
+Repair the poor
+contact of ECM
+connector.
+
+EN-08715
+
+No
+Go to step 2.
+

@@ -1,0 +1,2680 @@
+12FO_US.book
+
+125 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Wiper and Washer System
+WIRING SYSTEM
+
+29.Front Wiper and Washer System
+A: WIRING DIAGRAM
+FB-27
+F/B FUSE NO. 30
+(ACC)
+YB
+
+11 BrW
+
+(ACC)
+Y
+
+FB-49
+
+F/W-01
+
+F/W-01
+
+TO POWER SUPPLY CIRCUIT
+
+Y
+5
+
+LO
+
+MIST SWITCH
+
+FRONT
+WASHER
+SWITCH
+
+INT
+
+OFF
+
+OFF
+
+OFF
+
+ON
+
+HI
+
+FUSE
+(RELAY
+BLOCK)
+
+15A
+
+COMBINATION SWITCH
+
+B70
+FRONT WIPER SWITCH
+
+6
+
+B225
+
+S1
+
+S2
+
+S3
+
+INT1 INT2
+
+ON
+MIST EW
+
+BR
+
+W EW
+
+YB
+
+ACC
+
+2
+
+BL
+BL
+
+B
+
+8
+
+7
+RL
+RL
+
+GY
+C5
+
+B
+
+1
+
+4
+FRONT
+WIPER
+MOTOR
+
+B
+
+YB
+
+GY
+
+2
+
+3
+
+BrW
+
+1
+
+B146
+
+16
+
+YB
+
+17
+
+FRONT
+WASHER
+MOTOR
+
+GY
+
+2
+
+YB
+
+PC BOARD
+
+B8
+C: B281
+
+B
+
+5
+
+BODY
+INTEGRATED
+UNIT
+REF. TO GND
+[GND-01 · 03]
+
+B146 (DARK GRAY)
+1 2
+
+B8
+1 2 3
+4 5
+
+1 2
+10 11
+
+3 4 5 6 7
+12 13 14 15 16
+
+B225 (BLACK)
+
+C: B281
+
+B70
+
+(LIGHT GRAY)
+
+8 9
+17 18
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+RELAY BLOCK
+
+WI-25188
+
+WI-125
+
+12FO_US.book
+
+126 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiper and Washer System
+WIRING SYSTEM
+
+30.Rear Wiper and Washer System
+A: WIRING DIAGRAM
+FB-29
+F/B FUSE NO. 31
+(ACC)
+
+YR
+B7
+
+D9
+
+D8
+
+LW
+
+Lg
+
+BY A28
+
+B9
+
+BrY B18
+
+B3
+
+L
+
+BODY INTEGRATED UNIT
+
+R
+
+BY D27
+
+C20
+
+C: B281 D: B279
+
+B
+
+B: B280
+
+Br C27
+
+BrW
+
+GR C18
+
+BrW C28
+
+1
+BrW
+
+i84
+
+B17
+
+A:
+
+B147
+
+B
+
+REAR WASHER
+MOTOR
+
+B6
+
+2
+
+D21 YG
+
+WL
+
+YG
+
+YG
+
+R/W-01
+
+FB-18
+F/B FUSE NO. 7
+(B)
+WL
+
+FB-24
+F/B FUSE NO. 23
+(ACC)
+
+YR
+
+R/W-01
+
+TO POWER SUPPLY CIRCUIT
+
+B444
+
+4
+
+WR +IR CIR EW
+REAR WIPER & WASH
+WASHER
+SWITCH OFF
+B70
+
+INT
+
+REF. TO BACK-UP LIGHT SYSTEM
+[BACK/L-01]
+
+Br
+13
+
+REF. TO CAN COMMUNICATION
+SYSTEM [CAN-02]
+
+GR
+
+12 BrW
+
+10
+
+B445
+
+BrW
+
+B443
+
+B R/W-02
+
+4
+
+BrW
+
+MT
+
+4
+
+A R/W-02
+
+MULTI
+JOINT
+CONNECTOR
+
+BY
+
+BY
+
+REF. TO GND
+[GND-02]
+
+REF. TO GND
+[GND-06]
+
+B
+
+2
+
+B
+
+B
+
+ON
+
+REF. TO GND
+[GND-01·03]
+
+B147 (GREEN)
+
+B443 (RED)
+
+1 2
+
+B444 (LIGHT GREEN)
+B445 (VIOLET)
+
+B: B280 (DARK GRAY)
+
+B70
+1 2
+10 11
+
+3 4 5 6 7
+12 13 14 15 16
+
+8 9
+17 18
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+C: B281
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21
+22 23
+24 25 26
+27 28
+
+1 2 3 4 5
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+A:
+
+i84
+
+(DARK GRAY)
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+WI-126
+
+WI-35315
+
+12FO_US.book
+
+127 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Wiper and Washer System
+WIRING SYSTEM
+
+R/W-02
+
+R/W-02
+
+TO POWER SUPPLY
+CIRCUIT
+
+BrB
+
+FB-23
+F/B FUSE NO. 23
+(ACC)
+
+R/W-01 B
+
+LW
+
+Lg
+
+R/W-01 A
+
+LW
+LW
+
+7
+
+Lg
+Lg
+
+BrB
+
+8
+
+B97
+R1
+
+9
+
+8
+
+10
+
+R39
+
+LY
+4
+LW
+
+BrR
+
+LgB
+
+3
+
+5
+Lg
+
+D80
+D81
+
+B
+
+BrB
+
+D80
+
+B
+
+6
+
+D81
+
+B
+
+D35
+
+BrB
+
+Lg
+
+LW
+
+1
+
+2
+
+B
+
+R38
+
+3
+
+1
+
+D34
+
+B
+
+REAR
+WIPER
+MOTOR
+
+4
+
+D43
+
+D43
+1 2
+3 4
+
+D34
+1
+2 3
+4 5 6 7 8
+
+B
+
+REF. TO GND
+[GND-04]
+
+D80
+
+D35
+
+B97
+
+3 4 5
+1 2
+6 7 8 9 10 11 12
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14
+
+6 7 8 9 10 11
+1 2 3 4 5
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+WI-19584
+
+WI-127
+
+12FO_US.book
+
+128 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wiper Deicer System
+WIRING SYSTEM
+
+31.Wiper Deicer System
+
+5
+
+1
+
+GY
+
+LB
+
+GY
+
+33
+
+35
+
+B440
+
+W/D-01
+
+FB-18
+F/B FUSE NO. 7
+(B)
+WL
+
+MULTI JOINT CONNECTOR
+
+FB-38
+F/B FUSE NO. 12
+(IG)
+GR
+
+FB-32
+F/B FUSE NO. 4
+(IG)
+GY
+
+TO POWER SUPPLY CIRCUIT
+FB-4
+F/B FUSE NO. 9
+(B)
+LB
+
+W/D-01
+
+A: WIRING DIAGRAM
+
+GY
+
+B439
+
+WIPER
+DEICER
+RELAY
+
+WL
+
+MA : MANUAL A/C
+
+B6
+
+AA : AUTO A/C
+
+1
+
+B1
+
+D15
+
+RY
+
+L
+
+GR
+
+36
+
+34
+
+B225
+
+A9
+
+A1
+
+B3
+
+B9
+
+R
+
+L
+
+B: B280 D: B279
+
+L
+
+2
+
+B177
+
+i84
+
+P
+
+A:
+
+BODY INTEGRATED UNIT
+BrL A16
+
+WIPER
+DEICER
+
+A/C CONTROL PANEL
+(WIPER DEICER &
+REAR DEFOGGER SWITCH)
+
+B
+
+i16
+7
+
+BrL
+
+REF. TO GND
+[GND-01]
+
+B177
+2 1
+
+i16
+
+B439 (GREEN)
+B440 (ORANGE)
+1 2 3 4 5
+
+A:
+
+i84
+
+1 2
+3 4
+5 6
+7 8
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+24 25
+26 27 28 29
+30 31 32 33
+34 35
+
+A/C CONTROL PANEL
+(WIPER DEICER &
+REAR DEFOGGER SWITCH)
+
+i88
+BrL
+
+B: B280 (DARK GRAY)
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+(DARK GRAY)
+
+REF. TO CAN
+COMMUNICATION
+SYSTEM [CAN-02]
+
+REF. TO CAN
+COMMUNICATION
+SYSTEM [CAN-01]
+
+B
+
+AA
+
+MA
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+18 19 20
+21 22 23 24
+25 26
+
+39
+
+D: B279
+1 2 3
+4 5
+6 7
+8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22
+23 24 25
+26 27
+28 29 30
+
+i88
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+B225 (BLACK)
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+RELAY BLOCK
+
+WI-31103
+
+WI-128
+
+12FO_US.book
+
+129 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+WIRING SYSTEM
+
+32.Audio System
+A: WIRING DIAGRAM
+1. WITHOUT AUDIO
+FB-10
+M/B FUSE NO. 8
+(B)
+LR
+
+AUDIO-01
+
+FB-25
+F/B FUSE NO. 24
+(ACC)
+YR
+
+AUDIO-01
+
+TO POWER SUPPLY CIRCUIT
+
+WT : WITH TWEETER
+
+ANTENNA
+
+REAR
+DOOR
+SPEAKER
+LH
+
+REAR
+DOOR
+SPEAKER
+RH
+
+FRONT
+DOOR
+TWEETER
+LH
+
+FRONT
+DOOR
+SPEAKER
+LH
+
+FRONT
+DOOR
+SPEAKER
+RH
+
+FRONT
+DOOR
+TWEETER
+RH
+
+D23
+
+D29
+
+D14
+
+D12
+
+D2
+
+D4
+
+AUDIO
+BRACKET
+GROUND
+i29
+
+D4
+
+(BLACK)
+
+R10
+
+D12
+
+D29
+
+D14
+
+(BLACK)
+
+R13
+
+1 2
+
+D83
+1 2
+3 4
+5 6 7 8 9
+10 11 12 13 14 15
+16 17
+18 19
+20 21 22 23 24 25
+
+2
+1
+BrW
+G
+
+1
+2
+BrW
+G
+
+Br
+BrW
+A:
+
+i53
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+1
+2 3
+4 5 6 7 8
+
+B
+
+A:
+
+i85
+
+REF. TO GND
+[GND-06]
+
+i85
+
+i102
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+D84
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+WI-129
+
+AUDIO
+CONNECTOR
+
+A10
+
+A18 LW
+A17 LY
+
+P
+A12
+
+A8 Br
+A7 BrW
+
+L
+A11
+
+B
+
+Gr
+GrR
+A16 Gr
+A15 GrR
+
+WB
+RY
+
+D23
+
+1
+2
+
+i53
+
+A6 WB
+A5 RY
+
+YB
+YB
+A9
+
+A20 LR
+
+YR
+A3
+
+A2 BW
+
+V
+A1
+D2
+
+i76
+
+6
+7
+
+6
+7
+
+16
+i102
+
+1
+2
+
+1
+2
+
+D83
+
+LW
+LY
+
+2
+1
+LOr
+WB
+D84
+
+BrW
+G
+
+WT
+
+Gr
+GrR
+
+WB
+RY
+
+YB
+
+R98
+
+1
+2
+
+WT
+
+WT
+
+LOr
+WB
+
+WT
+
+i101
+
+R167
+
+LOr
+WB
+
+1
+2
+GrG
+RW
+GrG
+RW
+
+R13
+
+Gr
+GrR
+
+WB
+RY
+
+R10
+
+5
+6
+
+D28
+5
+6
+
+D22
+
+REF. TO CAN COMMUNICATION
+SYSTEM [CAN-01]
+
+1
+2
+WR
+RB
+WR
+RB
+
+REF. TO CLEARANCE LIGHT &
+ILLUMINATION LIGHT SYSTEM
+[ILLUMI-04]
+
+YB
+
+B
+
+R97
+
+WI-34125
+
+12FO_US.book
+
+130 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+WIRING SYSTEM
+
+V
+A1
+
+B
+
+A9
+YB
+
+A10
+
+AUDIO
+RY A5
+WB A6
+
+LY A17
+LW A18
+
+BrW A7
+Br A8
+
+i85
+
+GrR A15
+Gr A16
+
+A:
+
+AUDIO(OM)-01
+WT : WITH TWEETER
+
+AUDIO
+BRACKET
+GROUND
+i29
+B
+
+LR
+
+A3
+
+A20 LR
+
+YR
+
+FB-10
+M/B FUSE NO. 8
+(B)
+
+YR
+
+TO POWER SUPPLY CIRCUIT
+FB-25
+F/B FUSE NO. 24
+(ACC)
+
+A2 BW
+
+REF. TO CLEARANCE
+LIGHT & ILLUMINATION
+LIGHT SYSTEM
+[ILLUMI-04]
+
+AUDIO(OM)-01
+
+2. WITHOUT HANDSFREE MICROPHONE
+
+16
+
+7
+6
+
+YB
+
+6
+5
+
+R10
+
+D28
+
+D22
+
+YB
+
+RB
+WR
+D29
+
+1
+2
+
+2
+1
+
+2
+1
+
+FRONT DOOR
+TWEETER LH
+
+FRONT DOOR
+SPEAKER LH
+
+FRONT DOOR
+SPEAKER RH
+
+FRONT DOOR
+TWEETER RH
+
+REAR DOOR
+SPEAKER RH
+
+REAR DOOR
+SPEAKER LH
+
+D2
+
+D23
+
+D4
+
+(BLACK)
+
+R10
+
+i53
+
+D12
+
+D29
+
+D14
+
+(BLACK)
+
+R13
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+1
+2
+
+1 2
+
+A:
+
+R97
+
+D23
+
+2
+1
+
+D4
+
+2
+1
+
+D2
+
+1
+2
+
+D12
+
+RW
+GrG
+
+D14
+
+G
+BrW
+
+G
+BrW
+
+WB
+LOr
+
+WB
+LOr
+
+B
+
+WT
+
+R167
+
+RY
+WB
+
+R13
+
+RB
+WR
+
+WT
+
+WT
+
+RW
+GrG
+
+WT
+
+i102
+
+RY
+WB
+
+R98
+
+6
+5
+
+GrR
+Gr
+
+GrR
+Gr
+
+D83
+
+YB
+
+RY
+WB
+i53
+
+7
+6
+
+2
+1
+D84
+
+G
+BrW
+
+WB
+LOr
+
+GrR
+Gr
+
+LY
+LW
+i76
+
+i101
+
+2
+1
+
+BrW
+Br
+
+A AUDIO(OM)-02
+
+ANTENNA
+
+REF. TO GND
+[GND-06]
+
+i85
+
+i102
+
+D83
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+1 2
+3 4
+5 6 7 8 9
+10 11 12 13 14 15
+16 17
+18 19
+20 21 22 23 24 25
+
+1
+2 3
+4 5 6 7 8
+
+D84
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+WI-34126
+
+WI-130
+
+12FO_US.book
+
+131 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+
+AUX INPUT TERMINAL
+
+4
+
+1
+
+BOr
+BOr
+
+2
+
+SB
+SB
+
+6
+
+R
+
+BW
+
+R
+
+V
+
+8
+
+B
+1
+
+B
+
+W
+
+Gr
+
+2
+
+B
+
+1
+
+W
+
+5
+
+R284
+
+ROLL
+CONNECTOR
+
+SATELLITE SWITCH
+
+AUDIO(OM)-02
+
+REF. TO CLEARANCE
+LIGHT & ILLUMINATION
+LIGHT SYSTEM
+[ILLUMI-01]
+
+AUDIO(OM)-02
+
+WIRING SYSTEM
+
+MUTE
+
+VOL +
+
+4
+
+R
+
+3
+
+LgR
+
+5
+
+Sb
+
+9
+
+Y
+
+ST1
+
+ST3
+
+B68
+
+R99
+
+7
+BOr
+B6 BOr
+
+6
+SB
+SB
+
+2
+R
+
+B
+
+i3
+
+1
+
+3
+
+B38
+
+W
+
+Y
+26
+Y
+SEEK
+
+LgR 25
+
+MODE
+
+LgR
+
+VOL–
+
+i54
+
+SEEK
+
+AUDIO
+
+1 2 3 4 5 6
+
+B5
+
+B2
+
+B:
+
+i86
+
+AUDIO
+
+AUDIO(OM)-01 A
+
+R284
+
+R
+
+W
+B1
+
+Y
+A14
+
+i85
+
+A4 LgR
+
+A12
+
+A:
+
+L
+
+P
+
+A11
+
+REF. TO CAN
+COMMUNICATION
+SYSTEM
+[CAN-01]
+
+i86
+
+ST3
+
+i54
+
+B68
+
+1 2 3 4
+5 6 7 8
+
+1 2 3 4 5 6 7 8
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14
+
+B:
+
+A:
+
+i85
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+i3
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+WI-34127
+
+WI-131
+
+12FO_US.book
+
+132 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+WIRING SYSTEM
+
+5
+
+AUDIO(M)-01
+
+3
+
+D1
+
+*
+
+A1
+
+1
+
+V
+
+1
+
+D3
+
+*1
+
+4
+
+D4
+
+B
+
+A10
+
+GrR A15
+Gr A16
+
+RY A5
+WB A6
+
+D: AD13 AUDIO
+A9
+
+LR
+A20 LR
+A11
+
+A12
+
+L
+
+P
+
+LY A17
+LW A18
+
+i85
+
+YB
+
+YR
+YR
+A3
+
+AD11
+
+A2 BW
+
+AUX INPUT
+TERMINAL (USB)
+
+FB-10
+M/B FUSE NO. 8
+(B)
+
+A:
+BrW A7
+Br A8
+
+REF. TO CLEARANCE
+LIGHT & ILLUMINATION
+LIGHT SYSTEM
+[ILLUMI-04]
+
+TO POWER SUPPLY CIRCUIT
+FB-25
+F/B FUSE NO. 24
+(ACC)
+
+D2
+
+AUDIO(M)-01
+
+3. WITH HANDSFREE MICROPHONE
+
+AUDIO
+BRACKET
+GROUND
+
+7
+6
+
+YB
+
+R98
+
+GrR
+Gr
+
+R13
+
+6
+5
+
+6
+5
+D22
+
+D28
+
+B AUDIO(M)-02
+
+1
+2
+
+2
+1
+
+FRONT DOOR
+TWEETER LH
+
+FRONT DOOR
+SPEAKER LH
+
+FRONT DOOR
+SPEAKER RH
+
+FRONT DOOR
+TWEETER RH
+
+REAR DOOR
+SPEAKER LH
+
+D: AD13
+
+D2
+
+D23
+
+D4
+
+(BLACK)
+
+D12
+
+D29
+
+D14
+
+(BLACK)
+
+1
+2
+
+1 2
+
+AD11
+
+1 2 3
+4 5
+6 7 8
+
+1 2
+3 4
+
+i85
+
+i102
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+A:
+
+R97
+
+D29
+
+2
+1
+
+2
+1
+
+D23
+
+RW
+GrG
+
+YB
+
+RB
+WR
+D4
+
+2
+1
+
+D2
+
+1
+2
+
+D12
+
+G
+BrW
+
+D14
+
+G
+BrW
+
+WB
+LOr
+
+WB
+LOr
+
+B
+
+RW
+GrG
+
+WT
+
+i53
+
+* 1 : SHIELD CONNECTOR
+
+RB
+WR
+
+WT
+
+WT
+
+A AUDIO(M)-02
+
+WT : WITH TWEETER
+
+R10
+WT
+
+GrR
+Gr
+
+16
+
+7
+6
+RY
+WB
+
+R167
+
+RY
+WB
+
+REF. TO CAN
+COMMUNICATION
+SYSTEM
+[CAN-01]
+
+D83
+
+i102
+
+GrR
+Gr
+
+YB
+
+RY
+WB
+
+LY
+LW
+2
+1
+D84
+
+G
+BrW
+
+WB
+LOr
+
+i76
+
+i101
+
+2
+1
+
+BrW
+Br
+
+B
+
+i29
+
+ANTENNA
+
+REAR DOOR
+SPEAKER RH
+
+REF. TO GND
+[GND-06]
+
+R10
+
+i53
+
+D83
+
+R13
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+1 2
+3 4
+5 6 7 8 9
+10 11 12 13 14 15
+16 17
+18 19
+20 21 22 23 24 25
+
+1
+2 3
+4 5 6 7 8
+
+D84
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+WI-34108
+
+WI-132
+
+12FO_US.book
+
+133 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+AUDIO(M)-02
+
+AUDIO(M)-02
+
+WIRING SYSTEM
+TO POWER
+SUPPLY CIRCUIT
+DP : WITH DISPLAY
+
+MB-3
+M/B FUSE NO. 5
+(B)
+
+1
+
+SB
+SB
+
+SW
+
+BY
+
+BY
+BY
+
+4
+
+Lg
+Lg
+
+6
+
+GW
+GW
+11
+
+5
+
+2
+L
+
+3
+
+4
+
+1
+
+BOr
+BOr
+7
+
+2
+
+SB
+SB
+
+6
+
+R
+R
+
+5
+B
+
+W
+
+3
+GrW
+GrW
+
+R312
+SUB WOOFER
+
+B
+
+2
+
+R284
+AUX INPUT
+TERMINAL
+
+W
+
+1
+W
+
+VR
+
+W
+
+R310
+
+VR
+
+L
+
+SPOT MAP LIGHT
+(HANDSFREE MICROPHONE)
+
+SW
+
+SW : WITH SUB WOOFER
+
+9
+
+10
+
+8
+Lg
+
+BY
+SW
+
+Lg
+
+B14 BY
+
+SB
+
+GW
+
+SW
+
+B5 GW
+
+i54
+
+SW
+
+BOr
+B12 BOr
+
+6
+SB
+B11 SB
+
+2
+R
+R
+
+1
+
+B4
+
+B
+
+W
+W
+
+GrW
+
+R99
+
+B36
+
+1
+
+W
+3
+
+VR
+
+3
+
+B90
+
+B3
+
+6
+
+R50
+
+7
+GrW
+
+VR
+
+W
+
+i1
+YR
+
+R167
+
+W
+
+REF. TO
+BACK-UP LIGHT SYSTEM
+[BACK/L-01]
+
+VR
+VR
+
+2
+
+i102
+
+15
+
+R3
+
+15
+
+B99
+
+L
+
+8
+
+R
+
+L
+
+AUDIO(M)-01 A
+
+YR
+B2
+i86
+
+BY
+B13 SB
+
+R
+B9
+B:
+
+B6
+
+W
+
+DP
+B16 BrY
+
+B1
+
+DP
+B
+B10
+
+R4
+PARKING
+BRAKE
+SWITCH
+
+B15 VR
+
+VR
+
+AUDIO(M)-01 B
+
+AUDIO
+
+REF. TO GND
+[GND-05]
+
+R284
+
+R312
+
+R310
+
+i54
+
+1 2 3 4 5 6
+
+1
+2
+3 4 5 6
+
+1 2
+3
+4 5 6 7 8
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+B:
+
+i86
+
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+i1
+
+R50
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16
+
+i102
+
+B99
+
+1 2 3 4
+5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+WI-133
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+WI-31107
+
+12FO_US.book
+
+134 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio System
+
+AUDIO(M)-03
+
+AUDIO(M)-03
+
+WIRING SYSTEM
+
+ROLL
+CONNECTOR
+
+SATELLITE SWITCH
+
+1
+
+Gr
+
+1
+
+V
+
+2
+
+B
+
+8
+
+BW
+
+4
+
+R
+
+3
+
+LgR
+
+5
+
+Sb
+
+9
+
+Y
+
+REF. TO CLEARANCE LIGHT &
+ILLUMINATION LIGHT
+SYSTEM
+[ILLUMI-01]
+
+SEEK
+
+SEEK
+
+ST3
+VOL +
+
+VOL–
+
+Y
+
+LgR
+
+B38
+
+LgR 25
+
+26
+
+20
+R
+
+Y
+
+LW
+
+MODE
+
+i3
+
+STEERING SWITCH
+5
+
+L
+
+13
+
+V
+
+4
+
+Or
+
+5
+
+BW
+
+6
+
+G
+
+6
+
+LW
+
+ON HOOK
+
+3
+
+OFF HOOK
+
+ST4
+
+ST1
+
+B68
+
+Y
+
+A:
+
+i85
+
+A4 LgR
+
+R
+
+A14
+
+ST5
+
+TALK
+
+A13
+
+2
+
+AUDIO
+
+ST5
+
+ST4
+
+ST3
+
+B68
+
+1 2 3 4 5
+
+1 2 3 4 5 6
+
+1 2 3 4 5 6 7 8
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14
+
+A:
+
+i85
+
+1 2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+i3
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+WI-35412
+
+WI-134
+

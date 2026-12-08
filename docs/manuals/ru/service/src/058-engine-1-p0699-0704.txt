@@ -1,0 +1,446 @@
+12FO_US.book
+
+331 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Noise
+MECHANICAL
+
+28.Engine Noise
+A: INSPECTION
+Type of sound
+
+Regular clicking sound
+
+Condition
+Sound increases as engine
+speed increases.
+
+Oil pressure is low.
+Heavy and dull clank
+Oil pressure is normal.
+
+High-pitched clank
+
+Clank when engine speed is
+between 1,000 and 2,000
+rpms.
+
+Knocking sound when engine
+is operating under idling speed
+and engine is warm
+
+Squeaky sound
+Rubbing sound
+Gear scream when starting
+engine
+
+Sound is noticeable when
+accelerating with an overload
+condition.
+Sound is reduced when the
+fuel injector connector of the
+noisy cylinder is disconnected.*
+Sound is reduced when the
+fuel injector connector of the
+noisy cylinder is disconnected.*
+Sound is not reduced if each
+fuel injector connector is disconnected in turn.*
+—
+—
+—
+
+Sound like polishing glass with
+a dry cloth
+
+—
+
+Hissing sound
+
+—
+
+Timing chain noise
+
+—
+
+Valve noise
+
+—
+
+Possible cause
+• Valve mechanism is defective.
+• Incorrect cam clearance
+• Worn camshaft
+• Broken valve spring
+• Defective valve shim
+• Worn crankshaft bearing
+• Worn connecting rod bearing and connecting rod cap bearing
+at connecting rod large end
+• Loosened flywheel mounting bolt
+• Damaged engine mounting
+• Ignition timing advanced
+• Accumulation of carbon inside combustion chamber
+• Wrong heat range of spark plug
+• Improper octane value gasoline
+• Worn crankshaft bearing
+• Worn connecting rod bearing and connecting rod cap bearing
+at connecting rod large end
+• Worn cylinder liner and piston ring
+• Broken or stuck piston ring
+• Worn piston pin and piton pin hole of piston
+• Unusually worn valve rocker
+• Unusually worn valve shim
+• Worn cam sprocket
+• Worn camshaft journal of cam carrier and camshaft cap
+• Insufficient generator lubrication
+• Poor contact of generator brush and rotor
+• Defective ignition starter switch
+• Worn gear and starter pinion
+• Defective automatic belt tensioner adjuster assembly (Loose
+V-belt)
+• Defective water pump shaft
+• Insufficient compression
+• Air leakage in air intake system, hose, connection or manifold
+• Loose timing chain
+• Timing chain contacting with adjacent part
+• Incorrect cam clearance
+
+* When disconnecting the fuel injector connector, the malfunction indicator light illuminates and DTC is stored in ECM memory.
+
+Therefore, perform the Clear Memory Mode <Ref. to EN(H4DO)(diag)-55, OPERATION, Clear Memory Mode.> and Inspection
+Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE, Inspection Mode.> after connecting the fuel injector connector.
+
+ME(H4DO)-331
+
+12FO_US.book
+
+332 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Noise
+MECHANICAL
+
+ME(H4DO)-332
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+EXHAUST
+
+EX(H4DO)
+1.
+2.
+3.
+4.
+5.
+
+Page
+General Description ...................................................................................2
+Front Exhaust Pipe .....................................................................................5
+Center Exhaust Pipe ................................................................................12
+Rear Exhaust Pipe ...................................................................................13
+Muffler ......................................................................................................16
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXHAUST
+
+1. General Description
+A: COMPONENT
+1. FRONT EXHAUST PIPE AND CENTER EXHAUST PIPE
+
+T1
+T7
+
+(6)
+
+(22)
+(13)
+
+T2
+
+(11)
+(21)
+T1
+
+T2
+T6
+
+(5)
+
+(12)
+
+(4)
+
+(3)
+(7)
+(8)
+T5
+(7)
+
+T1
+
+T4
+(2)
+(20)
+
+(18)
+
+T3
+
+T4
+(19)
+
+(9)
+
+(1)
+
+(14)
+T5
+
+(17)
+
+(10)
+
+T3
+
+(15)
+T1
+T1
+
+(16)
+
+T1
+
+EX-02806
+
+EX(H4DO)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXHAUST
+(1)
+
+Front exhaust pipe
+
+(12)
+
+(2)
+
+Front catalytic converter
+
+(13)
+
+(3)
+
+Center exhaust pipe
+
+(14)
+
+(4)
+
+Rear catalytic converter
+
+(15)
+
+(5)
+(6)
+
+Front oxygen (A/F) sensor
+Rear oxygen sensor
+
+(16)
+(17)
+
+(7)
+
+Gasket
+
+(18)
+
+(8)
+
+Gasket
+
+(19)
+
+(9)
+
+Hanger bracket (MT model)
+
+(20)
+
+(10)
+
+Hanger bracket (AT model)
+
+(21)
+
+(11)
+
+Front exhaust pipe upper cover
+
+Front catalytic converter upper
+cover LH
+Front catalytic converter upper
+cover RH
+Front catalytic converter lower
+cover RH
+Front catalytic converter lower
+cover LH
+Front exhaust pipe lower cover
+Front exhaust pipe side cover LH
+(front)
+Front exhaust pipe side cover LH
+(rear)
+Front exhaust pipe side cover RH
+(front)
+Front exhaust pipe side cover RH
+(rear)
+Center exhaust pipe upper cover
+
+EX(H4DO)-3
+
+(22)
+
+Band
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.8, 5.5)
+T2: 18 (1.8, 13.3)
+T3: 23 (2.3, 17.0)
+T4: 30 (3.1, 22.1)
+T5: 35 (3.6, 25.8)
+T6: <Ref. to FU(H4DO)-94, INSTALLATION, Front Oxygen (A/F)
+Sensor.>
+T7: <Ref. to FU(H4DO)-98, INSTALLATION, Rear Oxygen Sensor.>
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+EXHAUST
+
+2. REAR EXHAUST PIPE AND MUFFLER
+(8) (10)
+
+(5)
+
+T1
+
+(5)
+
+(9)
+
+(10)
+T1
+
+(7)
+(5)
+
+(7)
+
+T2
+(5)
+
+(6)
+(5)
+
+(2)
+
+(6)
+
+(1)
+(4)
+
+T2
+
+(3)
+
+EX-02765
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Gasket
+Spring
+Chamber
+Rear exhaust pipe
+Cushion rubber
+
+(6)
+(7)
+(8)
+(9)
+(10)
+
+Self-locking nut
+Gasket
+Muffler RH
+Muffler LH
+Muffler cutter (Models with muffler
+cutter)
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.8, 5.5)
+T2: 48 (4.9, 35.4)
+
+B: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+• If any fat adheres to the exhaust pipe, wipe it off. Otherwise a fire may happen.
+
+EX(H4DO)-4
+

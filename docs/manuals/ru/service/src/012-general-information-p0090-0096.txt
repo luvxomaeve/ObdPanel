@@ -1,0 +1,410 @@
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Spark Plug
+PERIODIC MAINTENANCE SERVICES
+
+5. Spark Plug
+A: REPLACEMENT
+1. NON-TURBO MODEL
+Recommended spark plug:
+<Ref. to SPC-2, ELECTRICAL, Forester.>
+• RH SIDE
+1) Disconnect the ground cable from battery.
+2) Remove the air cleaner case. <Ref. to IN(H4DO)-7, REMOVAL, Air Cleaner Case.>
+3) Disconnect the connector from ignition coil.
+4) Remove the ignition coil.
+
+IG-02132
+
+5) Remove the spark plug with a spark plug socket.
+6) Install in the reverse order of removal.
+CAUTION:
+Degrease the installing portion and mounting bolt of the ignition coil.
+Tightening torque (Spark plug):
+17 N·m (1.7 kgf-m, 12.5 ft-lb)
+Tightening torque (Ignition coil):
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+PM-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Spark Plug
+PERIODIC MAINTENANCE SERVICES
+
+• LH SIDE
+1) Remove the battery. <Ref. to SC(H4DO)-61, REMOVAL, Battery.>
+2) Disconnect the connector from ignition coil.
+3) Remove the ignition coil.
+
+IG-02133
+
+4) Remove the spark plug with a spark plug socket.
+5) Install in the reverse order of removal.
+CAUTION:
+Degrease the installing portion and mounting bolt of the ignition coil.
+Tightening torque (Spark plug):
+17 N·m (1.7 kgf-m, 12.5 ft-lb)
+Tightening torque (Ignition coil):
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+PM-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Spark Plug
+PERIODIC MAINTENANCE SERVICES
+
+2. TURBO MODEL
+
+LH SIDE
+
+Recommended spark plug:
+<Ref. to SPC-2, ELECTRICAL, Forester.>
+
+1) Remove the collector cover.
+2) Remove the battery and battery carrier.
+3) Disconnect the air duct from the secondary air
+pump.
+
+RH SIDE
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+IN-00203
+
+3) Remove the air cleaner case. <Ref. to
+IN(H4DOTC)-8, REMOVAL, Air Cleaner Case.>
+4) Disconnect the connector from ignition coil.
+5) Remove the ignition coil.
+NOTE:
+Turn #3 ignition coil by 180° to remove it.
+IG-02067
+
+4) Remove the bolts that attach the air pump duct
+to the rocker cover LH, and raise the air pump duct.
+5) Disconnect the connector from ignition coil.
+(1) Install in the reverse order of removal.
+6) Remove the ignition coil.
+NOTE:
+Turn #4 ignition coil by 180° to remove it.
+
+IG-00092
+
+6) Remove the spark plug with a spark plug socket.
+7) Install in the reverse order of removal.
+Tightening torque (Spark plug):
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+Tightening torque (Ignition coil):
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+
+IG-02089
+
+7) Remove the spark plug with a spark plug socket.
+8) Install in the reverse order of removal.
+Tightening torque (Spark plug):
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+Tightening torque (Ignition coil):
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+Tightening torque (Air duct):
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+PM-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+PERIODIC MAINTENANCE SERVICES
+
+6. V-belt
+
+When pressing with belt tension 98 N (10 kgf, 22
+lbf)
+When replacing: 7 — 9 mm (0.276 — 0.354 in)
+When reusing: 9 — 11 mm (0.354 — 0.433 in)
+
+A: INSPECTION
+1. NON-TURBO MODEL
+1) Replace the belts if cracks, fraying or wear are
+found.
+2) Make sure that the belt tension adjuster assembly is not stuck.
+
+(B)
+
+(A)
+
+A/C
+
+GEN
+
+P/S
+
+(C)
+
+2. TURBO MODEL
+CAUTION:
+Check and adjust the front side belt tension so
+that it is within the specified range. Using the
+belt with a tension out of the specified range
+may result in a fault such as the following:
+• If the front side belt tension is higher, unexpected force is generated at the power steering
+oil pump, generator and crankshaft bearing,
+causing abnormal noise due to abnormal wear
+of the bearing.
+• If the front side belt tension is lower, the front
+side belt and crank pulley slip, causing abnormally high temperature on the crank pulley due
+to frictional heat. If this condition repeatedly
+occurs, the front side belt may abnormally
+wear, causing abnormal noise, front side belt
+damage or crank pulley damage.
+NOTE:
+Since the rear belt is a stretch type belt, it does not
+require tension check and adjustment.
+• Procedure (without belt tension gauge)
+1) Replace the belts if cracks, fraying or wear are
+found.
+2) Check the V-belt tension and adjust it if necessary by changing the generator installing position
+or idler pulley installing position. <Ref. to PM-16,
+REPLACEMENT, V-belt.>
+
+C/P
+ME-03314
+
+(A)
+(B)
+(C)
+C/P
+GEN
+P/S
+A/C
+
+Front side belt
+Rear side belt
+98 N (10 kgf, 22 lbf)
+Crank pulley
+Generator pulley
+Power steering oil pump pulley
+A/C compressor pulley
+
+• Procedure (with belt tension gauge)
+1) Replace the belts if cracks, fraying or wear are
+found.
+2) Remove the V-belt covers and radiator reservoir
+tank.
+3) Check the belt tension, using the belt tension
+gauge. Adjust the tension, if necessary by changing the generator installing position or idler pulley
+installing position.
+Belt tension
+When installing new parts:
+640 — 780 N (65 — 80 kgf, 144 — 175 lbf)
+At inspection:
+490 — 640 N (50 — 65 kgf, 110 — 144 lbf)
+(A)
+P/S
+
+(B)
+
+GEN
+
+A/C
+
+C/P
+ME-03313
+
+(A)
+(B)
+C/P
+GEN
+P/S
+A/C
+
+PM-15
+
+Front side belt
+Rear side belt
+Crank pulley
+Generator pulley
+Power steering oil pump pulley
+A/C compressor pulley
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+PERIODIC MAINTENANCE SERVICES
+
+B: REPLACEMENT
+1. NON-TURBO MODEL
+1) Remove the V-belt covers.
+2) Remove the air intake duct (Rear). <Ref. to IN(H4DO)-14, REMOVAL, Air Intake Duct.>
+3) Install the tool to belt tension adjuster assembly installation bolt.
+4) Rotate the tool clockwise and loosen the V-belt to remove.
+
+ME-05115
+
+5) Install in the reverse order of removal.
+CAUTION:
+• Be sure the V-belt is free from oil, grease and coolant.
+• Wipe off any dust, oil or water on the groove of each pulley with cloth.
+Tightening torque:
+V-belt cover
+13 N·m (1.3 kgf-m, 1.6 ft-lb)
+
+PM-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+PERIODIC MAINTENANCE SERVICES
+
+2. TURBO MODEL
+
+9) Tighten the slider bolt (B).
+
+• FRONT SIDE BELT (FOR POWER STEERING
+OIL PUMP AND GENERATOR)
+
+Tightening torque:
+Bolt (A)
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+Slider bolt (B)
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+CAUTION:
+• Do not use the front side belt if there is any
+oil, grease or coolant on the belt.
+• Be careful not to rub the belt end surface with
+bare hands; exposed core may cause injury.
+1) Remove the collector cover.
+2) Remove the air intake duct (Rear). <Ref. to
+IN(H4DOTC)-10, REMOVAL, Air Intake Duct.>
+3) Remove the collector cover bracket.
+
+(B)
+(C)
+
+(A)
+ME-00059
+
+10) Install the collector cover bracket.
+Tightening torque:
+T1: 8.5 N·m (0.9 kgf-m, 6.3 ft-lb)
+T2: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+ME-03705
+
+4) Loosen the bolt (A).
+5) Loosen the slider bolt (B).
+6) Remove the front side belt (C).
+
+T1
+
+(B)
+T2
+(C)
+ME-03903
+
+(A)
+ME-00059
+
+7) Install the front side belt (C), and adjust the slider
+bolt (B) so as to obtain the specified belt tension.
+<Ref. to ME(H4DOTC)-45, INSPECTION, V-belt.>
+8) Tighten the bolt (A).
+
+11) Install the air intake duct (rear). <Ref. to
+IN(H4DOTC)-10, INSTALLATION, Air Intake
+Duct.>
+12) Install the collector cover.
+13) Start and run the engine for approximately five
+minutes to allow the V-belt to become fitted. (When
+using the gauge)
+14) Stop the engine, check the belt tension and adjust as necessary. (When using the gauge)
+15) Start and run the engine for approximately one
+minute to allow the V-belt to become fitted. (When
+using the gauge)
+16) Stop the engine and check that the belt tension
+is within the specification. (When using the gauge)
+17) Adjust until the specified belt tension is obtained. (When using the gauge)
+
+PM-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+PERIODIC MAINTENANCE SERVICES
+
+• REAR SIDE BELT (FOR A/C)
+CAUTION:
+• Do not re-use the rear side belt.
+• Be careful not to let oil, grease or coolant
+contact a new rear side belt.
+• Be careful not to rub the belt end surface with
+bare hands; exposed core may cause injury.
+• To install the rear side belt, always use the
+provided tools (belt stopper, belt guide, belt
+guide holder, and bolt).
+1) Remove the front side belts.
+2) Cut the rear side belt.
+3) Install a new belt using an installation jig. <Ref.
+to ME(H4DOTC)-39, INSTALLATION, V-belt.>
+4) Install the front side belt.
+<Ref. to ME(H4DOTC)-39, FRONT SIDE BELT,
+INSTALLATION, V-belt.>
+
+PM-18
+

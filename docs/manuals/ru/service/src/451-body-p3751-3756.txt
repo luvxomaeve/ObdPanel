@@ -1,0 +1,619 @@
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Regulator and Motor Assembly
+GLASS/WINDOWS/MIRRORS
+
+12.Rear Regulator and Motor Assembly
+A: REMOVAL
+1) Remove the rear door glass. <Ref. to GW-18,
+REMOVAL, Rear Door Glass.>
+2) Disconnect the motor connector.
+3) Remove the bolts, and then remove the rear regulator and regulator assembly.
+
+GW-00644
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to GW-4, REAR DOOR GLASS,
+COMPONENT, General Description.>
+
+C: INSPECTION
+1) Disconnect the motor connector.
+2) Apply battery voltage between the motor connector terminals and check the motor operation.
+Check to ensure that the motor rotates in reverse
+direction when the terminal to which battery voltage
+is applied is changed.
+3) If the inspection results in improper operation,
+replace the rear regulator and motor assembly.
+
+GW-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Windshield Glass
+GLASS/WINDOWS/MIRRORS
+
+13.Windshield Glass
+
+NOTE:
+• Do not twist the windshield glass knife.
+• Cutting of adhesive part shall be started with wider gap between windshield glass and body.
+
+A: REMOVAL
+1. WHEN USING WINDSHIELD GLASS
+KNIFE
+
+(1)
+(3)
+
+CAUTION:
+Apply protective tape, etc, and be careful that
+the inner and outer components of the vehicle
+are not damaged.
+1) Disconnect the ground cable from battery. (Models with wiper deicer)
+2) Remove the front pillar upper trim. <Ref. to EI58, REMOVAL, Upper Inner Trim.>
+3) Disconnect the wiper deicer connector. (Models
+with wiper deicer)
+4) Remove the cowl panel. <Ref. to EI-38, REMOVAL, Cowl Panel.>
+5) Remove the glass molding.
+6) Tape the body side of the circumference of windshield glass for protection.
+7) Apply sufficient amount of soapy water to the adhesive part.
+8) Make a slit using a cutter knife to make it easier
+to insert the windshield glass knife.
+9) Insert the windshield glass knife into adhesive
+part.
+10) While holding the knife edge and windshield
+glass edge at a right angle, move the windshield
+glass knife in parallel to the windshield glass edge
+along the surface and edge of windshield glass to
+cut the adhesive part.
+
+(3)
+
+(3)
+
+A-A
+(1)
+A
+
+(4)
+
+(2)
+A
+(2)
+
+GW-00661
+
+(1)
+(2)
+(3)
+(4)
+
+Tape for protection
+Locating pin
+Cutter knife
+Windshield glass knife
+
+• The locating pins are bonded to the corners of
+glass. Use piano wire to disconnect the pins.
+(2)
+(1)
+
+A
+
+(3)
+
+A
+
+A-A
+GW-00070
+
+(1) Locating pin
+(2) Body panel
+(3) Windshield glass
+
+GW-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Windshield Glass
+GLASS/WINDOWS/MIRRORS
+
+2. WHEN USING PIANO WIRE
+CAUTION:
+• Do not tightly pull the piano wire against the
+windshield glass edge.
+• Apply protective tape, etc., and be careful not
+to damage interior and exterior parts.
+• Do not cross piano wires. Otherwise they
+may be cut.
+1) Disconnect the ground cable from battery. (Models with wiper deicer)
+2) Remove the front pillar upper trim. <Ref. to EI58, REMOVAL, Upper Inner Trim.>
+3) Disconnect the wiper deicer connector. (Models
+with wiper deicer)
+4) Remove the cowl panel. <Ref. to EI-38, REMOVAL, Cowl Panel.>
+5) Remove the glass molding.
+6) Tape the body side of the circumference of windshield glass for protection.
+7) Using a drill or razor blade, make a hole in the
+adhesive part.
+8) Pass the piano wire through the hole, and attach
+both the wire ends securely to pieces of wood.
+
+3) Remove the adhesive layer on the body using
+cutter knife to obtain smooth face of 2 mm (0.08 in)
+thick.
+CAUTION:
+Be careful not to damage the body and paint
+surface.
+(1)
+
+(3)
+
+(2)
+(4)
+GW-00071
+
+(1)
+(2)
+(3)
+(4)
+
+Adhesive
+2 mm (0.08 in)
+Dam rubber
+Glass
+
+4) Clean the body with alcohol or white gasoline to
+eliminate cutting powder, dust and dirt completely
+from body.
+5) Install the dam rubber.
+(1)
+
+GW-00039
+
+9) Pull the wire ends alternately to cut off the adhesive part.
+
+(3)
+(3)
+
+B: INSTALLATION
+
+(2)
+
+1) Cut the cartridge nozzle tip as shown in the figure, and set the adhesive in the sealant gun.
+(1)
+
+60
+
+(2)
+
+(4)
+
+(2)
+
+GW-00700
+
+(1)
+(2)
+(3)
+(4)
+
+GW-00494
+
+(1) 10 mm (0.39 in)
+(2) 8 mm (0.31 in)
+
+2) Clean the external circumference of windshield
+glass with alcohol or white gasoline.
+
+GW-21
+
+Locating pin
+Dam rubber
+11 mm (0.43 in)
+13.5 mm (0.53 in)
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Windshield Glass
+GLASS/WINDOWS/MIRRORS
+
+6) Attach the molding to the glass.
+
+7) Apply the seal to the molding.
+
+(2)
+
+(2)
+
+(3)
+
+(1)
+
+(4)
+(5)
+
+(1)
+
+A
+
+(3)
+
+(3)
+(1)
+(2)
+
+A
+(2)
+(A)
+(C)
+(B)
+
+(A)
+(7)
+
+(6)
+
+(4)
+(2)
+A-A
+
+(C)
+GW-00566
+
+GW-00742
+
+(1) Align the molding (A) to the upper ends of
+the windshield glass (C).
+(2) Attach the molding from the upper corners
+towards the center.
+(3) Attach the molding from the upper corners
+downward.
+(4) Firmly apply the double sided tape (B) of the
+molding evenly to the end face of the glass.
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Locating pin
+Dam rubber
+Seal
+Molding
+10 mm (0.39 in)
+1.5 mm (0.06 in)
+Adhesive
+
+NOTE:
+Apply so that the sticker does not overlap out to the
+adhesive side (6).
+
+GW-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Windshield Glass
+GLASS/WINDOWS/MIRRORS
+
+8) Using a sponge, apply primer to the glass side
+and body side adhesive surfaces.
+
+9) Apply adhesive to the glass end surface as
+shown in the figure.
+
+Glass primer:
+Dow Automotive
+• ESSEX U-401, U-402 or equivalent
+
+Adhesive:
+Dow Automotive
+• ESSEX U-400HV or equivalent
+
+Painted surface primer:
+Dow Automotive
+• ESSEX U-413 or equivalent
+
+(1)
+
+(5)
+
+A
+
+NOTE:
+• Primer once attached to the painted surface of
+the body and internal trim is hard to wipe off. Mask
+the circumference of such area.
+• Let primer dry for about ten minutes before installing the glass.
+• Do not touch the surface coated with primer.
+
+A
+
+(2)
+(3)
+
+(3)
+
+C
+
+C
+
+(4)
+
+(1)
+(3)
+
+(5)
+(4)
+
+(1)
+
+B
+(2)
+
+B
+
+(3)
+GW-00793
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Application of primer
+Glass side
+Body side
+Molding
+Dam rubber
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+GW-23
+
+Molding
+Locating pin
+Dam rubber
+Adhesive
+Seal
+
+:(3)
+:(4)
+:(5)
+
+GW-00701
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Windshield Glass
+GLASS/WINDOWS/MIRRORS
+A-A
+7m
+
+8
+(0.2
+
+m
+
+10) Using suction rubber cups, fit the locator pins
+into the body side, and attach the windshield glass.
+
+in)
+
+(2)
+in)
+
+3
+(0.4
+
+11
+
+)
+mm
+1 in
+(0.3
+m
+8m
+
+(
+mm
+
+9
+
+2
+
+(1)
+
+(
+mm
+
+0.0
+
+0.3
+
+5 in
+
+8 in
+
+)
+
+)
+
+(3)
+
+(4)
+
+GW-00702
+B-B
+
+8m
+in)
+.89 in)
+(0
+73
+mm (0.
+.5
+m
+2
+m
+2
+.5
+18
+(5)
+
+m
+
+(
+
+9
+2m
+
+(1)
+
+mm
+m
+
+GW-00045
+
+in)
+
+1
+0.3
+
+(0
+
+(0
+
+.35
+
+.08
+
+in)
+
+in)
+
+(4) (3)
+GW-00735
+
+C-C
+
+7 m m (0
+11 mm
+
+.2 8 in )
+
+(0 .4 3 in
+
+8 m m (0
+
+)
+
+.3 1 in )
+
+(2)
+
+(1)
+9 m m (0
+
+(4)
+(3)
+
+2 m m (0
+
+.3 5 in )
+
+.0 8 in )
+
+GW-00736
+
+A-A Upper end area
+B-B Lower end area
+C-C Side area
+(1) Glass
+(2) Molding
+(3) Adhesive
+
+11) Lightly press the windshield glass for tight fit.
+12) Make flush the adhesive surface jutted out using spatula.
+13) After completion of all work, allow the vehicle to
+stand for about 24 hours.
+NOTE:
+• When door is opened/closed after glass is bonded, always lower the door glass first, and then
+open/close it carefully.
+• Move the vehicle slowly.
+• For minimum drying time and vehicle standing
+time before driving after bonding, follow instructions or instruction manual from the adhesive manufacturer.
+14) After curing of adhesive, pour the water on external surface of vehicle to check that there are no
+water leaks.
+NOTE:
+When a vehicle is returned to the user, tell him or
+her that the vehicle should not be subjected to
+heavy impact for at least three days.
+15) Install the cowl panel. <Ref. to EI-38, INSTALLATION, Cowl Panel.>
+16) Connect the wiper deicer connector. (Models
+with wiper deicer)
+17) Install the front pillar upper trim. <Ref. to EI-59,
+INSTALLATION, Upper Inner Trim.>
+
+(4) Dam rubber
+(5) Cowl panel
+
+GW-24
+

@@ -1,0 +1,753 @@
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+9. Engine Assembly
+A: REMOVAL
+1) Change the bolt installation position from (A) to (B), then open the front hood completely.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+(A)
+
+(B)
+
+(A)
+
+(B)
+
+ME-05087
+
+2) Remove the V-belt covers.
+
+SC-02480
+
+3) Collect the refrigerant from A/C system. <Ref. to AC-23, Refrigerant Recovery Procedure.>
+4) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+5) Remove the battery. <Ref. to SC(H4DO)-61, REMOVAL, Battery.>
+
+ME(H4DO)-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+6) Remove the air intake duct (rear). <Ref. to IN(H4DO)-14, REMOVAL, Air Intake Duct.>
+7) Remove the air intake boot. <Ref. to IN(H4DO)-13, REMOVAL, Air Intake Boot.>
+8) Disconnect the connector (A) from the mass air flow and intake air temperature sensor, and remove the
+clip (B) which holds the mass air flow and intake air temperature sensor harness.
+9) Remove the suction hose (C) from the air cleaner case (rear).
+
+(A)
+
+(B)
+
+(C)
+ME-05084
+
+10) Remove the air cleaner case (rear).
+
+ME-05088
+
+11) Remove the radiator. <Ref. to CO(H4DO)-23, REMOVAL, Radiator.>
+
+ME(H4DO)-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+12) Disconnect the engine harness connector.
+(1) Remove the bolt securing the bulkhead harness connector bracket.
+
+ME-05089
+
+(2) Disconnect the bulkhead harness connector from the engine harness connector (black) and engine
+harness connector (brown).
+
+ME-05090
+
+ME(H4DO)-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+13) Remove the bolts which secure the generator cord stay to the chain cover.
+
+ME-05414
+
+14) Disconnect connector (A) and terminal (B) from the generator, and disconnect connector (C) from A/C
+compressor.
+15) Remove the generator cord from the clip (D) and move the generator cord to the left side wheel apron.
+
+(B)
+(A)
+
+(D)
+
+(C)
+
+ME(H4DO)-47
+
+ME-05092
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+16) Disconnect the following hoses.
+(1) A/C pressure hose <Ref. to AC-47, REMOVAL, Hose and Pipe.>
+(2) Brake booster vacuum hose
+
+ME-05998
+
+(3) Heater inlet hose and heater outlet hose
+
+ME-05094
+
+ME(H4DO)-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+17) Remove the power steering pump.
+(1) Remove the V-belts. <Ref. to ME(H4DO)-70, REMOVAL, V-belt.>
+(2) Remove the generator. <Ref. to SC(H4DO)-35, REMOVAL, Generator.>
+(3) Disconnect the connector from power steering pump switch.
+
+ME-05096
+
+(4) Remove the power steering pump from the engine.
+
+ME-05812
+
+(5) Place the power steering pump on the right side wheel apron.
+18) Lift up the vehicle.
+19) Remove the front exhaust pipe. <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+
+ME(H4DO)-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+20) Disconnect the ground cable on the engine side.
+
+ME-05095
+
+21) Remove the bolts and nuts which hold the lower side of transmission to the engine.
+• AT model
+
+ME-05098
+
+ME(H4DO)-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+• MT model
+
+ME-05099
+
+22) Remove the nuts which secure the engine mounting to the front crossmember.
+
+ME-05727
+
+ME(H4DO)-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+23) Separate the torque converter clutch from the drive plate. (AT model)
+(1) Lower the vehicle.
+(2) Remove the service hole plug.
+(3) Insert the wrench into the crank pulley bolt and rotate the crank pulley to remove the bolts which hold
+torque converter clutch to drive plate.
+
+ME-05855
+
+24) Remove the pitching stopper.
+
+ME-05102
+
+ME(H4DO)-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+25) Disconnect the fuel delivery hose and evaporation hose.
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container or cloth.
+(1) Attach ST to the fuel delivery pipe and push ST in the direction of arrow mark to disconnect the quick
+connector of the fuel delivery hose.
+ST 42099AE000 QUICK CONNECTOR RELEASE
+
+ST
+
+ME-05103
+
+(2) Remove the clip and disconnect the evaporation hose from the evaporation pipe.
+
+ME-05104
+
+ME(H4DO)-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+26) Support the engine with a lifting device and wire ropes.
+
+ME-05105
+
+27) Support the transmission with a garage jack.
+CAUTION:
+Be sure to perform this procedure to prevent the transmission from lowering by its own weight.
+
+(A)
+
+(B)
+
+ME-05106
+
+(A)
+
+Transmission
+
+(B)
+
+Garage jack
+
+ME(H4DO)-54
+
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+28) Separate the engine and transmission.
+CAUTION:
+Before removing the engine away from transmission, check to be sure no work has been overlooked.
+(1) Remove the starter. <Ref. to SC(H4DO)-9, REMOVAL, Starter.>
+(2) Attach the ST to the torque converter clutch case. (AT model)
+ST 498277200
+STOPPER SET
+
+ST
+
+ME-05107
+
+(3) Remove the bolts which hold the upper side of the transmission to the engine.
+• AT model
+
+ME-05108
+
+ME(H4DO)-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+• MT model
+
+ME-05109
+
+29) Remove the engine from the vehicle.
+NOTE:
+Be careful not to damage adjacent parts or body panels with crank pulley, oil level gauge, etc.
+(1) Slightly raise the engine.
+(2) Raise the transmission with garage jack.
+(3) Move the engine horizontally until main shaft is withdrawn from clutch cover. (MT model)
+(4) Slowly move the engine away from engine compartment.
+30) Remove the engine mounting from the engine.
+
+ME(H4DO)-56
+
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+B: INSTALLATION
+1) Install the engine mounting onto the engine.
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+2) Apply a small amount of grease to splines of main shaft. (MT model)
+Grease:
+NICHIMOLY N-130 or equivalent
+3) Position the engine in engine compartment and align it with transmission.
+NOTE:
+Be careful not to damage adjacent parts or body panels with crank pulley, oil level gauge, etc.
+4) Tighten the bolts which hold upper side of transmission to engine.
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+• AT model
+
+ME-05108
+
+• MT model
+
+ME-05109
+
+ME(H4DO)-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+5) Remove the lifting device and wire ropes.
+
+ME-05105
+
+6) Remove the garage jack.
+7) Install the pitching stopper.
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 58 N·m (5.9 kgf-m, 42.8 ft-lb)
+
+T2
+
+T1
+
+ME-05110
+
+ME(H4DO)-58
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+8) Remove the ST from torque converter clutch case. (AT model)
+NOTE:
+Be careful not to drop the ST into the torque converter clutch case when removing the ST.
+ST 498277200
+STOPPER SET
+
+ST
+
+ME-05107
+
+9) Install the starter. <Ref. to SC(H4DO)-11, INSTALLATION, Starter.>
+10) Install the torque converter clutch to drive plate. (AT model)
+(1) Insert the wrench into the crank pulley bolt and rotate the crank pulley to install the bolts which hold
+torque converter clutch to drive plate.
+NOTE:
+Be careful not to drop bolts into the torque converter clutch case.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+ME-05855
+
+(2) Fit the plug to service hole.
+
+ME(H4DO)-59
+
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+11) Install the power steering pump.
+(1) Set the power steering pump to the engine, and tighten the bolts in numerical order as shown in the
+figure.
+Tightening torque:
+36 N·m (3.7 kgf-m, 26.6 ft-lb)
+
+(4)
+(3)
+(1)
+
+(2)
+
+ME-05813
+
+(2) Connect the connector to the power steering pump switch.
+
+ME-05096
+
+(3) Install the generator. <Ref. to SC(H4DO)-40, INSTALLATION, Generator.>
+(4) Install the V-belts. <Ref. to ME(H4DO)-73, INSTALLATION, V-belt.>
+12) Lift up the vehicle.
+
+ME(H4DO)-60
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+13) Install the bolts and nuts which hold lower side of the transmission to engine.
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+• AT model
+
+ME-05098
+
+• MT model
+
+ME-05099
+
+ME(H4DO)-61
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+14) Install the nuts which hold the engine mounting to the crossmember.
+Tightening torque:
+85 N·m (8.7 kgf-m, 62.7 ft-lb)
+
+ME-05727
+
+15) Connect the ground cable.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+ME-05095
+
+16) Install the front exhaust pipe. <Ref. to EX(H4DO)-8, INSTALLATION, Front Exhaust Pipe.>
+17) Lower the vehicle.
+18) Connect the following hoses.
+(1) Fuel delivery hose and evaporation hose
+(2) Heater inlet hose and heater outlet hose
+(3) Brake booster vacuum hose
+(4) A/C pressure hose <Ref. to AC-47, INSTALLATION, Hose and Pipe.>
+19) Place the generator code and install the generator cord to the clip (D).
+
+ME(H4DO)-62
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+20) Connect connector (A) and terminal (B) to the generator, and connect connector (C) to A/C compressor.
+Tightening torque:
+15 N·m (1.5 kgf-m, 11.1 ft-lb)
+
+(B)
+(A)
+
+(D)
+
+(C)
+
+ME-05092
+
+21) Install the generator cord stay to the chain cover.
+NOTE:
+Install the generator cord stay so that the folded end (A) touches at the chain cover boss.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(A)
+
+ME-05138
+
+ME(H4DO)-63
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+22) Connect the engine harness connector.
+(1) Connect the bulkhead harness connector to the engine harness connector (black) and engine harness connector (brown).
+
+ME-05090
+
+(2) Install the bolt which secures the bulkhead harness connector bracket.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+ME-05089
+
+23) Install the radiator. <Ref. to CO(H4DO)-27, INSTALLATION, Radiator.>
+
+ME(H4DO)-64
+
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+24) Install the air intake case (rear).
+
+ME-05088
+
+25) Install the clip (B) which secures the air flow and intake air temperature sensor harness, and connect the
+connector (A) to the air flow and intake air temperature sensor.
+26) Install the suction hose (C) to the air cleaner case (rear).
+
+(A)
+
+(B)
+
+(C)
+ME-05084
+
+27) Install the air intake boot. <Ref. to IN(H4DO)-13, INSTALLATION, Air Intake Boot.>
+28) Install the air intake duct (rear). <Ref. to IN(H4DO)-14, INSTALLATION, Air Intake Duct.>
+29) Install the battery. <Ref. to SC(H4DO)-61, INSTALLATION, Battery.>
+30) Fill engine coolant. <Ref. to CO(H4DO)-13, FILLING OF ENGINE COOLANT, REPLACEMENT, Engine
+Coolant.>
+31) Check the ATF level and replenish it if necessary. (AT model) <Ref. to 4AT-27, INSPECTION, Automatic
+Transmission Fluid.>
+32) Charge the A/C system with refrigerant. <Ref. to AC-24, PROCEDURE, Refrigerant Charging Procedure.>
+
+ME(H4DO)-65
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+33) Install the V-belt cover.
+Tightening torque:
+13 N·m (1.3 kgf-m, 9.6 ft-lb)
+
+SC-02480
+
+34) Change the bolt installation position from (B) to (A), then close the front hood.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+(A)
+
+(B)
+
+(A)
+
+(B)
+
+ME-05087
+
+ME(H4DO)-66
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+C: INSPECTION
+1) Check that pipes, hoses, connectors and clamps are installed firmly.
+2) Check the engine coolant is at specified level.
+3) Check that the ATF is at specified level. (AT model)
+4) Start the engine and check for exhaust gas, engine coolant, leaks of fuel, etc. Also check for noise and vibrations.
+
+ME(H4DO)-67
+

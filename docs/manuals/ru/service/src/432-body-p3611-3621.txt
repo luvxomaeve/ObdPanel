@@ -1,0 +1,698 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+SEAT BELT SYSTEM
+
+SB
+1.
+2.
+3.
+4.
+5.
+6.
+
+Page
+General Description ...................................................................................2
+Pretensioner Connector ...........................................................................11
+Inspection Locations after a Collision .......................................................12
+Seat Belt Warning System .......................................................................13
+Front Seat Belt .........................................................................................17
+Rear Seat Belt ..........................................................................................19
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+1. General Description
+A: COMPONENT
+1. FRONT SEAT BELT
+
+T4
+
+T2
+
+(1)
+
+(2)
+T4
+
+(3)
+
+(5)
+
+T1
+
+T2
+(4)
+T2
+T3
+
+T2
+SB-00363
+
+(1)
+(2)
+
+Adjustable anchor ASSY
+Anchor cover
+
+(3)
+
+Outer belt ASSY
+
+(4)
+(5)
+
+Inner seat belt ASSY
+Belt tension sensor (passenger
+seat only)
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.76, 5.5)
+T2: 30 (3.06, 22.1)
+T3: 38 (3.87, 28.0)
+T4: 53 (5.40, 39.1)
+
+SB-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+2. REAR SEAT BELT
+
+T1
+
+(1)
+
+(2)
+
+T2
+
+T2
+
+(3)
+
+(4)
+
+(5)
+
+T1
+
+T1
+SB-00381
+
+(1)
+(2)
+(3)
+
+Outer seat belt ASSY RH
+Outer seat belt center ASSY
+Outer seat belt ASSY LH
+
+(4)
+(5)
+
+Center seat belt ASSY RH
+Center seat belt ASSY LH
+
+SB-3
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 30 (3.06, 22.1)
+T2: 53 (5.40, 39.1)
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+B: CAUTION
+• Before starting the work, turn the ignition switch to OFF, disconnect the battery ground cable and wait for
+60 seconds or more.
+• The pretensioner system has a back-up power supply. Be aware that the pretensioner might deploy if you
+do not wait for 60 seconds or more before starting work.
+• Do not drop or apply any impact to the pretensioner.
+• If oil, grease or water gets on the pretensioner, wipe it off immediately with a dry cloth.
+• Do not expose the pretensioner to high temperature or flame.
+• Do not allow current to flow through or voltage to reach the pretensioner. Do not use a circuit tester to
+check resistance of the pretensioner.
+• Do not disassemble or attempt to repair the pretensioner. If it is dented, cracked or deformed, replace it
+with a new part.
+• Do not use the airbag or pretensioner parts from other vehicles. Always replace parts with new parts.
+• When handling a seat belt with deployed pretensioner, wear gloves and goggles. Wash your hands afterwards.
+• Do not reuse a seat belt with deployed pretensioner.
+
+C: PREPARATION TOOL
+1. SPECIAL TOOL
+• Subaru Select Monitor
+ILLUSTRATION
+
+TOOL NUMBER
+1B022XU0
+
+DESCRIPTION
+SUBARU SELECT
+MONITOR III KIT
+
+ST1B022XU0
+
+SB-4
+
+REMARKS
+Used for setting of each function and troubleshooting for electrical system.
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+• TEST HARNESS AB
+ILLUSTRATION
+
+TOOL NUMBER
+98299XA000
+
+DESCRIPTION
+TEST HARNESS
+AB
+
+REMARKS
+Used when measuring voltage and resistance of
+occupant detection system.
+
+ST98299XA000
+
+1AB
+
+2AB
+
+6
+
+6
+
+5
+
+5
+
+4
+
+4
+
+3
+
+3
+
+2
+
+2
+
+1
+
+1
+
+3
+
+2
+
+1
+
+1
+
+2
+
+3
+
+6
+
+5
+
+4
+
+4
+
+5
+
+6
+
+OD-00029
+
+SB-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+• TEST HARNESS AE
+ILLUSTRATION
+
+TOOL NUMBER
+98299XA030
+
+DESCRIPTION
+TEST HARNESS
+AE
+
+REMARKS
+• Used for diagnosing seat belt tension sensor.
+• Used together with test harness Y.
+
+ST98299XA030
+
+1
+
+2
+
+2
+
+1
+
+1
+
+1AE
+
+2AE
+
+1
+
+2
+
+2
+
+OD-00026
+
+SB-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+• TEST HARNESS AG
+ILLUSTRATION
+
+TOOL NUMBER
+98299AG070
+
+DESCRIPTION
+TEST HARNESS
+AG
+
+REMARKS
+Used when measuring voltage and resistance of
+airbag control module.
+
+ST98299AG070
+
+1AG
+
+62 61 60 59 58 57 56 55
+70 69 68 67 66 65 64 63
+78 77 76 75 74 73 72 71
+
+34 33 32 31 30 29 28 27 26 25
+44 43 42 41 40 39 38 37 36 35
+54 53 52 51 50 49 48 47 46 45
+
+8 7 6 5 4 3 2 1
+16 15 14 13 12 11 10 9
+24 23 22 21 20 19 18 17
+
+2AG
+
+4AG
+
+1 2
+3 4
+5 6 7 8 9 10
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14
+
+6AG
+
+5AG
+
+3AG
+
+8AG
+
+7AG
+
+1 2 3 4
+5 6 7 8
+9 10 11 12 13 14 15 16 17 18
+
+1 2 3 4
+5 6 7
+8 9 10 11 12 13 14 15 16
+
+1 2 3 4 5
+6 7 8 9
+10 11 12 13 14 15 16 17 18 19 20
+
+2
+1
+6 5 4 3
+
+1
+2
+3 4 5 6
+
+AB-01781
+
+SB-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+2AG
+
+1AG
+
+1 2 3 4 5 6 7 8 9 10
+
+3AG
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+
+4AG
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14
+
+45
+46
+49
+50
+35
+48
+42
+47
+41
+39
+29
+32
+30
+31
+44
+26
+27
+25
+28
+59
+62
+60
+61
+34
+43
+33
+2
+3
+1
+4
+40
+37
+76
+36
+19
+38
+54
+70
+52
+69
+10
+51
+9
+53
+55
+67
+56
+68
+7
+12
+8
+78
+74
+77
+75
+11
+20
+18
+21
+17
+64
+15
+72
+23
+22
+73
+71
+24
+63
+16
+5
+13
+6
+14
+65
+57
+66
+58
+
+5AG
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+7AG
+
+2 3 4 5
+
+2 3 4 5
+
+6AG
+
+8AG
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+
+AB-01902
+
+SB-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+• TEST HARNESS Y
+ILLUSTRATION
+
+1Y
+
+TOOL NUMBER
+98299AG040
+
+DESCRIPTION
+TEST HARNESS Y
+
+REMARKS
+Used for troubleshooting seat belt buckle switch.
+
+2Y
+
+ST98299AG040
+
+1Y
+
+1
+
+2
+
+1
+
+2
+2Y
+1Y
+
+2
+
+2Y
+
+1
+
+2
+
+1
+
+AB-01069
+
+SB-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+SEAT BELT SYSTEM
+
+• AIRBAG RESISTOR
+ILLUSTRATION
+
+TOOL NUMBER
+98299PA040
+
+DESCRIPTION
+REMARKS
+AIRBAG RESISTOR Used in replacement of airbag module for which
+resistance value is same as airbag module.
+Two STs are required for diagnosis of two-stage
+inflator type airbag module.
+
+ST98299PA040
+
+3
+3
+
+2
+
+4
+
+1
+
+2
+1
+6 5 4 3
+
+1
+2
+
+AB-00433
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance and voltage.
+
+SB-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Pretensioner Connector
+SEAT BELT SYSTEM
+
+2. Pretensioner Connector
+A: PROCEDURE
+Refer to “Airbag Connector” of Airbag section for
+the connectors of the seat belt pretensioners and
+buckle switch RH. <Ref. to AB-10, PROCEDURE,
+Airbag Connector.>
+
+SB-11
+

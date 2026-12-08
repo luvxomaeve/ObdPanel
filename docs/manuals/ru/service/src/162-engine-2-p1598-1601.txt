@@ -1,0 +1,241 @@
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Compression
+MECHANICAL
+
+2. Compression
+
+12) Crank the engine by starter motor and read the
+value when the needle of the compression gauge
+becomes stable.
+
+A: INSPECTION
+CAUTION:
+After warming-up, engine becomes very hot. Be
+careful not to burn yourself during measurement.
+1) Remove the collector cover.
+2) After warming-up the engine, turn the ignition
+switch to OFF.
+3) Make sure that the battery is fully charged.
+4) Remove the fuse of fuel pump from main fuse
+box.
+
+NOTE:
+• Perform at least two measurements per cylinder,
+and make sure that the values are correct.
+• If the compression pressure is out of standard,
+check or adjust the pistons, valves and cylinders.
+Compression (fully open throttle):
+Standard
+981 — 1,177 kPa (10 — 12 kgf/cm2, 142 —
+171 psi)
+Difference between cylinders
+49 kPa (0.5 kgf/cm2, 7 psi) or less
+13) After inspection, install the related parts in the
+reverse order of removal.
+
+FU-01122
+
+5) Start the engine and run it until it stalls.
+6) After the engine stalls, crank it for five more seconds.
+7) Turn the ignition switch to OFF.
+8) Remove all spark plugs. <Ref. to IG(H4DOTC)4, REMOVAL, Spark Plug.>
+9) Fully open the throttle valve.
+10) Check the starter motor for satisfactory performance and operation.
+11) Install the compression gauge to the spark plug
+hole.
+NOTE:
+When using a screw-in type compression gauge,
+the screw should be less than 18 mm (0.71 in) long.
+
+ME-03009
+
+ME(H4DOTC)-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Idle Speed
+MECHANICAL
+
+3. Idle Speed
+A: INSPECTION
+1) Before checking the idle speed, check the following item:
+(1) Check the air cleaner element is free from
+clogging, ignition timing is correct, spark plugs
+are in good condition, and hoses are connected
+properly.
+(2) Check the malfunction indicator light does
+not illuminate.
+2) Warm up the engine.
+3) Read the engine idle speed using Subaru Select
+Monitor. <Ref. to EN(H4DOTC)(diag)-36, READ
+CURRENT DATA FOR ENGINE (NORMAL
+MODE), OPERATION, Subaru Select Monitor.>
+NOTE:
+• Idle speed cannot be adjusted manually, because the idle speed is automatically adjusted.
+• If idle speed is out of standard, refer to the General Diagnosis Table under “Engine Control System”. <Ref. to EN(H4DOTC)(diag)-2, Basic
+Diagnostic Procedure.>
+(1) Check the idle speed when no-loaded.
+(Headlight, heater fan, rear defroster, radiator
+fan, A/C and etc. are OFF)
+Idle rpm (no load and select lever in “P” or “N”
+range):
+Standard
+700±100 rpm
+(2) Check the idle speed when loaded. (Turn
+the A/C switch to “ON” and operate the compressor for at least one minute before measurement.)
+Idle speed (A/C ON and select lever in “P” or
+“N” range):
+Standard
+825±100 rpm
+
+ME(H4DOTC)-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Timing
+MECHANICAL
+
+4. Ignition Timing
+A: INSPECTION
+CAUTION:
+After warming-up, engine becomes very hot. Be
+careful not to burn yourself at measurement.
+
+1. METHOD WITH SUBARU SELECT MONITOR
+1) Before checking the ignition timing, check the
+following item:
+(1) Check the air cleaner element is free from
+clogging, spark plugs are in good condition, and
+hoses are connected properly.
+(2) Check the malfunction indicator light does
+not illuminate.
+2) Warm up the engine.
+3) Read the ignition timing using Subaru Select
+Monitor. <Ref. to EN(H4DOTC)(diag)-36, READ
+CURRENT DATA FOR ENGINE (NORMAL
+MODE), OPERATION, Subaru Select Monitor.>
+NOTE:
+If ignition timing is out of standard, check the ignition control system. Refer to “Engine Control System”. <Ref. to EN(H4DOTC)(diag)-2, Basic
+Diagnostic Procedure.>
+Ignition timing [BTDC/rpm]:
+Standard
+17°±10°/700
+
+2. METHOD WITH TIMING LIGHT
+1) Before checking the ignition timing, check the
+following item:
+(1) Check the air cleaner element is free from
+clogging, spark plugs are in good condition, and
+hoses are connected properly.
+(2) Check the malfunction indicator light does
+not illuminate.
+2) Warm up the engine.
+3) Stop the engine, and turn the ignition switch to
+OFF.
+4) Remove the collector cover.
+5) Disconnect the ground cable from battery.
+
+6) Remove the air intake duct (Rear). <Ref. to
+IN(H4DOTC)-10, REMOVAL, Air Intake Duct.>
+7) Remove the air cleaner case. <Ref. to
+IN(H4DOTC)-8, REMOVAL, Air Cleaner Case.>
+8) Connect the timing light to the power wire of #1
+ignition coil.
+9) Install the air cleaner case. <Ref. to
+IN(H4DOTC)-8, INSTALLATION, Air Cleaner
+Case.>
+10) Connect the battery ground terminal.
+
+IN-00203
+
+11) Start the engine, turn the timing light to the
+crank pulley, and check the ignition timing through
+the timing belt cover gauge.
+NOTE:
+If ignition timing is out of standard, check the ignition control system. Refer to “Engine Control System”. <Ref. to EN(H4DOTC)(diag)-2, Basic
+Diagnostic Procedure.>
+Ignition timing [BTDC/rpm]:
+Standard
+17°±10°/700
+12) After inspection, install the related parts in the
+reverse order of removal.
+
+IN-00203
+
+ME(H4DOTC)-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold Vacuum
+MECHANICAL
+
+5. Intake Manifold Vacuum
+A: INSPECTION
+1) Warm up the engine.
+2) Remove the collector cover.
+3) Remove the intercooler. <Ref. to IN(H4DOTC)-13, REMOVAL, Intercooler.>
+4) Disconnect the brake booster vacuum hose from the intake manifold, and attach the vacuum gauge.
+
+ME-03897
+
+5) Install the intercooler. <Ref. to IN(H4DOTC)-14, INSTALLATION, Intercooler.>
+6) Keep the engine at idle speed and read the vacuum gauge indication.
+NOTE:
+Condition of engine inside can be diagnosed by observing the behavior of the vacuum gauge needle as described in table below.
+Intake manifold vacuum (at idling, A/C OFF):
+Standard
+–68.0 kPa (–510 mmHg, –20.08 inHg) or more
+7) After inspection, install the related parts in the reverse order of removal.
+Diagnosis of engine condition by inspection of intake manifold vacuum
+Vacuum gauge needle behavior
+Possible engine condition
+1. Needle is steady but lower than standard value. This tenLeakage around intake manifold gasket, disconnection or damdency becomes more evident as engine temperature rises.
+age of vacuum hose
+2. Needle intermittently drops to position lower than standard
+Leakage around cylinder
+value.
+3. Needle drops suddenly and intermittently from standard
+Sticky valve
+value.
+4. When engine speed is gradually increased, needle begins to Weak or broken valve springs
+vibrate rapidly at certain speed, and then vibration increases as
+engine speed increases.
+5. Needle vibrates above and below standard value in narrow
+Defective ignition system
+range.
+
+ME(H4DOTC)-23
+

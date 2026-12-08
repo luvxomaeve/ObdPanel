@@ -1,0 +1,980 @@
+12FO_US.book
+
+107 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+4. DIAGNOSTIC METHOD
+When a misfire occurs, the engine speed will decrease and the crankshaft position speed will change. Calculate the interval difference value (diagnostic value) from crankshaft position speed by the following formula, and judge whether a misfire is occurring or not comparing the calculated result with judgment value. Count
+the number of misfires, if the misfire ratio is higher during 1000 revs. or 200 revs., judge corresponding cylinders as NG.
+Diagnostic value calculation
+(Calculate from angle speed) →
+
+Misfire detection every single
+ignition
+(Compare diagnostic value with
+judgment value) →
+• 180° Interval Difference
+Method
+• 360° Interval Difference
+Method
+• 720° Interval Difference
+Method
+
+NG judgment (Misfire occurrence judgment
+required by the law) (Compare number of
+misfire with judgment value)
+• FTP 1.5 times misfire NG judgment
+• Catalyst damage misfire NG judgment
+
+As shown in the following figure, pick a cylinder as the standard and name it omg 0. And the former crankshaft position speed is named omg 1, the second former crankshaft position speed is named omg 2, the third
+is named omg 3, etc.
+
+(A)
+
+(B)
+
+#3
+
+#2
+
+#4
+
+#1
+
+#3
+
+#2
+
+#4
+
+#1
+
+#3
+
+omg7
+
+omg6
+
+omg5
+
+omg4
+
+omg3
+
+omg2
+
+omg1
+
+omg0
+
+#2
+
+EN-01774
+
+(A)
+
+Ignition order
+
+(B)
+
+Crankshaft position speed
+
+GD(H4DO)-107
+
+12FO_US.book
+
+108 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+180° Interval Difference Method
+Diagnostic value
+domg 180 = (omg 1 – omg 0) – (omg 5 – omg 1)/4
+Judge as a misfire in the following cases.
+• domg 180 > judgment value of positive side
+• domg 180 ≤ judgment value of negative side
+(Diagnostic value before 180° CA)
+
+domg180
+Threshold valve (positive number)
+
+domg180
+
+Threshold valve (negative number)
+
+Judged as misfire.
+
+EN-02877
+
+360° Interval Difference Method
+Diagnostic value
+Misfire judgment
+
+domg 360 = (omg 1 – omg 0) – (omg 3 – omg 2)
+domg 360 > Judgment value → Judge as misfire
+
+domg360
+Threshold valve
+
+domg360
+
+Judged as misfire.
+
+EN-03273
+
+GD(H4DO)-108
+
+12FO_US.book
+
+109 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+720° Interval Difference Method
+Diagnostic value
+Misfire judgment
+
+domg 720 = (omg 1 – omg 0) – (omg 5 – omg 4)
+domg 720 > Judgment value → Judge as misfire
+
+domg720
+
+Threshold valve
+
+domg720
+
+Judged as misfire.
+
+EN-03274
+
+• FTP 1.5 times misfire (Misfire occurrence level which influences exhaust gas)
+• Abnormality Judgment
+Judgment Value (Judge that malfunction occurs when the misfire ratio is high in 1000 engine revs.)
+Malfunction Criteria
+FTP emission diagnostic value
+
+Threshold Value
+≥ 17 × 100/2000% in 1000 revs.
+
+Time Needed for Diagnosis: 1000 engine revs.
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judgment Value
+Malfunction Criteria
+FTP emission diagnostic value
+
+Threshold Value
+< 17 × 100/2000% in 1000 revs.
+
+Time Needed for Diagnosis: 1000 engine revs.
+
+GD(H4DO)-109
+
+12FO_US.book
+
+110 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Catalyst damage misfire (Misfire occurrence level damaging catalyst)
+• Abnormality Judgment
+Judgment Value
+Malfunction Criteria
+Catalyst damage misfire diagnostic
+value
+
+Threshold Value
+≥ Value from Map 3
+
+Map 3
+
+Engine
+speed
+(rpm)
+
+650
+1000
+1500
+2000
+2500
+3000
+3500
+4000
+4500
+5000
+5500
+6000
+6400
+
+0.2
+(0.01)
+100
+100
+100
+80
+68
+57
+55
+55
+50
+50
+40
+40
+40
+
+0.3
+(0.01)
+100
+100
+100
+80
+68
+57
+46
+36
+28
+20
+20
+20
+20
+
+0.4
+(0.01)
+100
+100
+80
+80
+68
+57
+42
+26
+20
+20
+20
+20
+20
+
+Intake air (g(oz)/rev)
+0.5
+0.6
+(0.02)
+(0.02)
+100
+100
+80
+80
+80
+80
+80
+80
+58
+58
+36
+36
+30
+28
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
+0.8
+(0.03)
+80
+80
+57
+44
+35
+26
+20
+20
+20
+20
+20
+20
+20
+
+0.9
+(0.03)
+64
+52
+36
+26
+26
+26
+20
+20
+20
+20
+20
+20
+20
+
+1.1
+(0.04)
+48
+24
+26
+26
+26
+26
+20
+20
+20
+20
+20
+20
+20
+
+Time Needed for Diagnosis: 200 engine revs.
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judgment Value
+Malfunction Criteria
+Catalyst damage misfire diagnostic
+value
+
+Threshold Value
+< Value of Map 3
+
+Time Needed for Diagnosis: 200 engine revs.
+
+GD(H4DO)-110
+
+12FO_US.book
+
+111 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BB:DTC P0302 CYLINDER 2 MISFIRE DETECTED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0301. <Ref. to GD(H4DO)-102, DTC P0301 CYLINDER 1 MISFIRE DETECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+BC:DTC P0303 CYLINDER 3 MISFIRE DETECTED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0301. <Ref. to GD(H4DO)-102, DTC P0301 CYLINDER 1 MISFIRE DETECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+BD:DTC P0304 CYLINDER 4 MISFIRE DETECTED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0301. <Ref. to GD(H4DO)-102, DTC P0301 CYLINDER 1 MISFIRE DETECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-111
+
+12FO_US.book
+
+112 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BE:DTC P0327 KNOCK SENSOR 1 CIRCUIT LOW (BANK 1 OR SINGLE SENSOR)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of knock sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(4)
+
+(5)
+
+(A)
+(2)
+
+(3)
+
+EN-08987
+
+(A)
+
+To knock sensor harness
+
+(1)
+(2)
+
+Case
+Weight
+
+(3)
+(4)
+
+Piezoelectric element
+Nut
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-112
+
+(5)
+
+Resistance
+
+12FO_US.book
+
+113 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 0.243 V
+
+Time Needed for Diagnosis: 1000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 0.243 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-113
+
+12FO_US.book
+
+114 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BF:DTC P0328 KNOCK SENSOR 1 CIRCUIT HIGH (BANK 1 OR SINGLE SENSOR)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of knock sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(4)
+
+(5)
+
+(A)
+(2)
+
+(3)
+
+EN-08987
+
+(A)
+
+To knock sensor harness
+
+(1)
+(2)
+
+Case
+Weight
+
+(3)
+(4)
+
+Piezoelectric element
+Nut
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-114
+
+(5)
+
+Resistance
+
+12FO_US.book
+
+115 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.709 V
+
+Time Needed for Diagnosis: 1000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.709 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-115
+
+12FO_US.book
+
+116 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BG:DTC P0335 CRANKSHAFT POSITION SENSOR “A” CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the crankshaft position sensor.
+Judge as NG when the crank signal is not input even though the starter was rotated.
+
+2. COMPONENT DESCRIPTION
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+#4BTDC10 CA
+
+#1BTDC10 CA
+
+(A)
+
+50 CA
+(B)
+#3BTDC10 CA
+
+#1BTDC10 CA
+
+#2BTDC10 CA
+
+(C)
+
+10 C
+
+30 C 30 C
+
+EN-03269
+
+(A)
+
+Camshaft signal (RH)
+
+(B)
+
+Camshaft signal (LH)
+
+(C)
+
+Crankshaft signal
+
+(1)
+
+(3)
+
+(2)
+EN-08958
+
+(1)
+
+Crankshaft position sensor
+
+(2)
+
+Crankshaft position sensor plate
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-116
+
+(3)
+
+Crankshaft half-turn
+
+12FO_US.book
+
+117 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Starter switch
+Crankshaft position sensor signal
+Battery voltage
+
+Threshold Value
+ON
+Not detected
+≥8V
+
+Time Needed for Diagnosis: 3000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Crankshaft position sensor signal
+Battery voltage
+
+Threshold Value
+Input exists
+≥8V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-117
+
+12FO_US.book
+
+118 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BH:DTC P0336 CRANKSHAFT POSITION SENSOR “A” CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect for faults in crankshaft position sensor output properties.
+Judge as NG when there is a problem in the number of crankshaft signals for every revolution of crankshaft.
+
+2. COMPONENT DESCRIPTION
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+#4BTDC10 CA
+
+#1BTDC10 CA
+
+(A)
+
+50 CA
+(B)
+#3BTDC10 CA
+
+#1BTDC10 CA
+
+#2BTDC10 CA
+
+(C)
+
+10 C
+
+30 C 30 C
+
+EN-03269
+
+(A)
+
+Camshaft signal (RH)
+
+(B)
+
+Camshaft signal (LH)
+
+(C)
+
+Crankshaft signal
+
+(1)
+
+(3)
+
+(2)
+EN-08958
+
+(1)
+
+Crankshaft position sensor
+
+(2)
+
+Crank sprocket
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Engine speed
+
+Enable Conditions
+≥8V
+< 4000 rpm
+
+GD(H4DO)-118
+
+(3)
+
+Crankshaft half-turn
+
+12FO_US.book
+
+119 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously under 3000 rpm engine speed.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Cylinder number identification
+Amount of crank sensor signal during 1 rev of
+crankshaft.
+
+Threshold Value
+Completed
+Not = 30
+
+Time Needed for Diagnosis: 10 engine revs. engine revs.
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Cylinder number identification
+Amount of crank sensor signal during 1 rev of
+crankshaft.
+
+Threshold Value
+Completed
+= 30
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-119
+
+12FO_US.book
+
+120 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BI: DTC P0340 CAMSHAFT POSITION SENSOR “A” CIRCUIT (BANK 1 OR SINGLE SENSOR)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the camshaft position sensor.
+Judge as NG when the number of camshaft signals remains abnormal.
+
+2. COMPONENT DESCRIPTION
+
+(D)
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+#4BTDC10 CA
+
+#1BTDC10 CA
+
+(A)
+
+50 CA
+(B)
+#1BTDC10 CA
+
+#3BTDC10 CA
+
+#2BTDC10 CA
+
+(C)
+
+10 C
+
+30 C 30 C
+EN-01853
+
+(A)
+(D)
+
+Camshaft signal (RH)
+Number of camshaft position signals = When normal, there will be
+3 cam signals for every 2 crankshaft revolutions.
+
+(B)
+
+Camshaft signal (LH)
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥8V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-120
+
+(C)
+
+Crankshaft signal
+

@@ -1,0 +1,435 @@
+12FO_US.book
+
+19 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Brake Pad
+BRAKE
+
+5. Rear Brake Pad
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Apply a thin coat of Molykote M7439 (Part No.
+K0770YA000) or grease contained in the pad kit to
+the pad clip.
+
+1) Lift up the vehicle, and then remove the rear
+wheels.
+2) Remove the brake hose bracket.
+
+BR-00599
+
+2) Apply a thin coat of Molykote AS880N (Part No.
+K0777YA010) or grease contained in the pad kit to
+the contact surface between the pad and shim.
+
+RS-00264
+
+3) Remove the caliper bolt.
+
+BR-00660
+
+BR-00875
+
+4) Raise the caliper body and support it.
+NOTE:
+Do not disconnect the brake hose from the caliper
+body.
+5) Remove the pads.
+
+3) Apply a thin coat of Molykote AS880N (Part No.
+K0777YA010) or grease contained in the pad kit to
+both surfaces of the pad inner shim.
+
+BR-00876
+
+BR-00032
+
+4) Install the pad to support.
+5) Install the caliper body to the support.
+Tightening torque:
+27 N·m (2.75 kgf-m, 19.9 ft-lb)
+6) Install the brake hose bracket.
+Tightening torque:
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+
+BR-19
+
+12FO_US.book
+
+20 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Brake Pad
+BRAKE
+
+C: INSPECTION
+Check the pad thickness A.
+
+A
+
+BR-00889
+
+Standard
+Pad thickness A
+mm (in) Wear limit
+
+9.0 (0.354)
+1.5 (0.059)
+
+NOTE:
+• Always replace the pads of both wheels and both
+sides as a set.
+• Replace pad clips if they are twisted or worn.
+• A wear indicator is installed on the inner disc
+brake pad.
+If the pad is worn to the limit, the end of wear indicator contacts disc rotor, and a squeaking sound is
+heard as the wheel rotates. If the sound is heard,
+replace the pad.
+• Replace the pad if there is oil or grease on it.
+
+BR-20
+
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Disc Rotor
+BRAKE
+
+6. Rear Disc Rotor
+
+(2) If it is difficult to remove the disc rotor from
+the hub, drive an 8 mm bolt into the threads B of
+the rotor, then remove the rotor.
+
+A: REMOVAL
+1) Lift up the vehicle, and then remove the rear
+wheels.
+2) Release the parking brake.
+3) Remove the brake hose bracket.
+
+B
+A
+BR-00036
+
+B: INSTALLATION
+1) Install each part in the reverse order of removal.
+RS-00264
+
+4) Remove the caliper body assembly from housing, and suspend it from the strut using a wire.
+CAUTION:
+Be careful not to stretch the brake hose.
+
+Tightening torque:
+Brake hose bracket
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+Caliper body assembly
+66 N·m (6.73 kgf-m, 48.7 ft-lb)
+2) Adjust the parking brake. <Ref. to PB-8, ADJUSTMENT, Parking Brake Assembly (Rear Disc
+Brake).>
+
+BR-00743
+
+5) Remove the disc rotor.
+NOTE:
+If it is difficult to remove the disc rotor, perform the
+following two methods in order.
+(1) Turn the adjusting screw using a flat tip
+screwdriver until the brake shoe is far enough
+away to allow removal of the disc rotor.
+
+(2)
+(1)
+
+(3)
+BR-00734
+
+(1) Adjusting screw
+(2) Flat tip screwdriver
+(3) Disc rotor
+
+BR-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Disc Rotor
+BRAKE
+
+C: INSPECTION
+1) Check the rear wheel bearing play and axle hub
+runout before inspecting the disc rotor runout.
+<Ref. to DS-25, INSPECTION, Rear Hub Unit
+Bearing.>
+2) Secure the disc rotor by tightening the five wheel
+nuts.
+3) Set a dial gauge 10 mm (0.39 in) inward from the
+disc rotor outer circumference. Rotate the disc rotor
+to check runout. If the disc rotor runout exceeds the
+limit, resurface the disc rotor. After grinding, check
+the thickness of the disc rotor according to the procedure in step 4).
+
+BR-00037
+
+Disc rotor runout limit:
+0.05 mm (0.0020 in)
+4) Set a micrometer 10 mm (0.39 in) inward from
+the disc rotor outer perimeter, and then measure
+the disc rotor thickness. If the thickness A of the
+disc rotor exceeds the service limit, replace with a
+new disc rotor.
+
+B
+A
+BR-00036
+
+Disc rotor thickness A
+mm (in)
+
+Standard
+
+Limit
+
+Disc rotor
+diameter
+
+10 (0.39)
+
+8.5 (0.335)
+
+286 (11.26)
+
+BR-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Disc Brake Assembly
+BRAKE
+
+7. Rear Disc Brake Assembly
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Apply a thin coat of Molykote M7439 (Part No.
+K0770YA000) or grease contained in the pad kit to
+the support.
+
+CAUTION:
+Do not allow brake fluid to come in contact with
+vehicle body. If it does, wash off with water and
+wipe away completely.
+1) Lift up the vehicle, and then remove the rear
+wheels.
+2) Remove the brake hose bracket.
+3) Disconnect the brake hose.
+
+BR-00597
+
+2) Install the support to the housing.
+Tightening torque:
+66 N·m (6.73 kgf-m, 48.7 ft-lb)
+3) Apply a thin coat of Molykote M7439 (Part No.
+K0770YA000) or grease contained in the pad kit to
+the pad clip.
+
+BR-00662
+
+4) Remove the caliper bolt.
+
+BR-00599
+BR-00660
+
+5) Raise the caliper body, and then move it toward
+vehicle center to separate it from the support.
+6) Remove the brake pad, and then remove the
+support from the housing.
+
+4) Apply a thin coat of Molykote AS880N (Part No.
+K0777YA010) or grease contained in the pad kit to
+the contact surface between the pad and shim.
+
+NOTE:
+Remove the support only when replacing the rotor
+or support. It is not necessary to remove it when
+servicing the caliper body.
+7) Remove mud and foreign matter from the caliper
+body and the support.
+CAUTION:
+Be careful not to allow foreign matter to enter
+the brake hose connector.
+
+BR-23
+
+BR-00875
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Disc Brake Assembly
+BRAKE
+
+5) Apply a thin coat of Molykote AS880N (Part No.
+K0777YA010) or grease contained in the pad kit to
+both surfaces of the pad inner shim.
+
+C: DISASSEMBLY
+1) Remove the piston boot.
+
+BR-00041
+
+BR-00876
+
+2) Place a wooden block in the caliper body as
+shown in the figure to prevent the piston from jumping out and being damaged.
+3) Gradually apply compressed air via the brake
+hose installation hole to push the piston out.
+
+6) Install the pad to support.
+7) Install the caliper body to the support.
+Tightening torque:
+27 N·m (2.75 kgf-m, 19.9 ft-lb)
+8) Install the brake hose bracket.
+Tightening torque:
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+9) Connect the brake hose using a new brake hose
+gasket.
+Tightening torque:
+18 N·m (1.84 kgf-m, 13.3 ft-lb)
+10) Bleed air from the brake system. <Ref. to BR33, PROCEDURE, Air Bleeding.>
+
+(1)
+BR-00042
+
+(1) Place a wooden block of 30 mm (1.18 in) width.
+
+4) Remove the piston seal from caliper body cylinder.
+CAUTION:
+Do not damage the cylinder and piston seal
+groove.
+
+BR-00043
+
+5) Remove the pin boot.
+
+BR-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Disc Brake Assembly
+BRAKE
+
+D: ASSEMBLY
+1) Clean the inside of the caliper body using brake
+fluid.
+2) Apply a coat of brake fluid to piston seal and install the piston seal to the caliper body groove.
+3) Apply a coat of brake fluid to the inner surface of
+cylinder and the entire outer surface of the piston.
+4) Apply NIGLUBE RX-2 (Part No. 000041000) or
+grease contained in the piston kit to the boot, and
+install it to the groove at the end of the cylinder.
+5) Insert the piston into the cylinder.
+CAUTION:
+Do not force the piston into cylinder.
+6) Position the boot in the grooves on piston and
+cylinder.
+
+9) Install the pin boot to the support, and then insert
+the pin into the specified position.
+CAUTION:
+Insert pin into position, and make sure that it
+slides and seats properly.
+
+E: INSPECTION
+1) Repair or replace the faulty parts.
+2) Check the caliper body and piston for uneven
+wear, damage or rust.
+3) Check the rubber parts for damage or deterioration.
+
+(3)
+(4)
+(2)
+(1)
+
+BR-00243
+
+(1)
+(2)
+(3)
+(4)
+
+Piston
+Piston boot
+Caliper body
+Piston seal
+
+7) Apply NIGLUBE RX-2 (Part No. 000041000) or
+grease contained in the piston kit to cylinder inner
+surface, pin, bushing outer surface, and boot
+grooves.
+: (3)
+(1)
+
+(2)
+
+BR-00362
+
+(1) Pin boot
+(2) Lock pin or guide pin
+(3) Grease applied area
+
+8) Insert the pin boot into the support.
+
+BR-25
+

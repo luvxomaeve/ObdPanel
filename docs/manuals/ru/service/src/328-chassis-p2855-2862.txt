@@ -1,0 +1,419 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+WHEEL AND TIRE SYSTEM
+
+WT
+1.
+2.
+3.
+4.
+5.
+6.
+
+Page
+General Description ...................................................................................2
+Tire and Wheel ...........................................................................................4
+“T-type” Tire ...............................................................................................7
+Full Wheel Cap ...........................................................................................8
+Tire Pressure Monitoring System ...............................................................9
+General Diagnostic Table .........................................................................11
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+WHEEL AND TIRE SYSTEM
+
+1. General Description
+A: SPECIFICATION
+
+WT-00001
+
+(1) Offset
+(2) P.C.D.
+Tire size
+
+Wheel size
+
+P215/65R16 96H
+
+16 × 61/2J
+16 × 61/2JJ
+
+P225/55R17 95H
+
+17 × 7J
+17 × 7JJ
+
+Spare tire size
+
+Wheel size
+
+T155/70D17 110M
+P215/65R16 96H
+(C4 only)
+P225/55R17 95H
+(C4 only)
+
+17 × 4T
+16 × 61/2J
+16 × 61/2JJ
+17 × 7J
+17 × 7JJ
+
+Offset
+mm (in)
+
+P.C.D.
+mm (in)
+
+Tire inflation pressure kPa (kgf/cm2, psi)
+
+48 (1.89)
+
+100 (3.94)
+
+*1
+
+Offset
+mm (in)
+
+P.C.D.
+mm (in)
+
+Tire inflation pressure kPa (kgf/cm2, psi)
+Front wheel
+Rear wheel
+
+100 (3.94)
+
+*1
+
+Front wheel
+
+Rear wheel
+
+40 (1.57)
+
+48 (1.89)
+
+*1: Size and inflation pressure of the standard equipment tire, spare tire for emergency and appropriate tire for equipment are de-
+
+scribed on the “Tire inflation pressure” label attached to the body side of the driver’s door.
+
+NOTE:
+• T-type tire is prepared for temporary use as a spare tire.
+• Depending on the model destination, the equipped spare tire will differ.
+
+1. SERVICE DATA
+Part
+Steel wheel
+Aluminum wheel
+
+Axial runout
+Radial runout
+1.5 mm (0.059 in)
+1.0 mm (0.039 in)
+
+WT-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+WHEEL AND TIRE SYSTEM
+
+B: COMPONENT
+
+(1)
+T1
+T2
+
+(3)
+(2)
+(4)
+
+WT-00168
+
+(1)
+(2)
+
+TPMS & keyless entry control
+module
+Screw
+
+(3)
+
+Transmitter (Snap in type)
+
+(4)
+
+Valve
+
+T1: 1.4 (0.14, 1.0)
+T2: 13 (1.33, 9.6)
+
+C: PREPARATION TOOL
+1. GENERAL TOOL
+TOOL NAME
+Air pressure gauge
+Dial gauge
+Wheel balancer
+
+Tightening torque:N·m (kgf-m, ft-lb)
+
+REMARKS
+Used for measuring tire air pressure.
+Used for measuring wheel runout.
+Used for adjusting wheel balance.
+
+WT-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire and Wheel
+WHEEL AND TIRE SYSTEM
+
+2. Tire and Wheel
+A: REMOVAL
+1) Remove the hubcap. (model with hubcap) <Ref. to WT-8, REMOVAL, Full Wheel Cap.>
+2) Lift up the vehicle.
+3) Remove the wheel nut.
+4) Remove the wheels.
+NOTE:
+When removing the wheels, be careful not to damage the hub bolts.
+
+B: INSTALLATION
+1) Install the wheels to vehicle.
+2) Tighten the wheel nuts to the specified torque.
+Tightening torque:
+100 N·m (10.20 kgf-m, 73.8 ft-lb)
+
+C: INSPECTION
+1. TIRES
+CAUTION:
+When replacing a tire, make sure to use only tires of the same size, construction and load range as
+originally installed.
+1) Tire size and tire inflation pressure check <Ref. to WT-2, SPECIFICATION, General Description.>
+2) Cracks, damage and wear check
+3) Tire runout check
+(1) Lift up the vehicle.
+(2) Slowly rotate the wheel to check rim “runout” using a dial gauge.
+
+WT-00004
+
+• Aluminum wheel
+Axial runout limit
+Radial runout limit
+1.0 mm (0.039 in)
+
+• Steel wheel
+Axial runout limit
+Radial runout limit
+1.5 mm (0.059 in)
+
+(3) If the rim runout exceeds service limit, replace the wheel.
+
+WT-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire and Wheel
+WHEEL AND TIRE SYSTEM
+
+2. TIRE ROTATION
+NOTE:
+Rotate tires periodically (12,500 km/7,500 miles) in order to prolong life and to prevent uneven wear.
+Rotate tires as shown in the figure depending on whether or not the direction of the tire rotation is specified.
+• When the direction of tire rotation is not specified
+
+1
+
+WT-00113
+
+(1) Front side of vehicle
+
+• When the direction of tire rotation is specified
+
+1
+
+WT-00115
+
+(1) Front side of vehicle
+
+WT-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire and Wheel
+WHEEL AND TIRE SYSTEM
+
+3. WHEEL BALANCING
+1) Using the wheel balancer, measure wheel balance.
+2) Adjust the wheel balancing.
+NOTE:
+• Unbalance after adjusting the wheel balancing should be 5 g (0.18 oz) or less.
+• When using the adhesive type weight, degrease the surface where the adhesive type weight will be applied securely.
+• After applying the adhesive type weight, apply a force to the weight and attain full adhesion.
+• Using the knock-on type weight, check the size of the knock-on part.
+A
+
+A
+
+(1)
+
+(2)
+
+WT-00107
+
+(1) Knock-on type weight for aluminum wheel
+(2) Knock-on type weight for steel wheel
+
+Service limit A:
+Knock-on type weight for steel wheel:
+2.0 mm (0.079 in)
+Knock-on type weight for aluminum wheel:
+5.0 mm (0.197 in)
+
+WT-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+“T-type” Tire
+WHEEL AND TIRE SYSTEM
+
+3. “T-type” Tire
+A: NOTE
+CAUTION:
+• The “T-type” tire is only for temporary use.
+Replace with a conventional tire as soon as
+possible.
+• Do not use tire chains for “T-type Tire”. Because tire size is small, tire chains can not be
+installed and will damage the vehicle and tires.
+• Do not drive at a speed greater than 80 km/h
+(50 MPH).
+• Drive the vehicle as slowly as possible and
+avoid bumps on the road.
+“T-type” tire for temporary use is prepared as a
+spare tire.
+
+B: REPLACEMENT
+CAUTION:
+The “T-type” tire is only for temporary use. Replace with a conventional tire as soon as possible.
+Refer to “Tire & Wheel” for removal and installation
+of the “T-type” tire. <Ref. to WT-4, Tire and
+Wheel.>
+
+C: INSPECTION
+Refer to “Tire & Wheel” for inspection of the “Ttype” tire. <Ref. to WT-4, TIRES, INSPECTION,
+Tire and Wheel.>
+
+WT-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Full Wheel Cap
+WHEEL AND TIRE SYSTEM
+
+4. Full Wheel Cap
+A: REMOVAL
+Insert a remover into the notch located diagonally
+to the valve hole, and remove the cap by prying the
+remover to the tire side.
+
+(1)
+
+(2)
+WT-00133
+
+(1) Cutout portion
+(2) Valve hole
+
+B: INSTALLATION
+1) Align the valve with the valve hole in the hubcap.
+2) Install the hubcap by tapping it in the order from
+(1) to (3) described in the figure.
+(3)
+
+(3)
+
+(2)
+
+(2)
+
+(1)
+
+(1)
+(A)
+
+WT-00134
+
+(A) Valve hole
+
+C: INSPECTION
+Check the hubcap for damage.
+
+WT-8
+

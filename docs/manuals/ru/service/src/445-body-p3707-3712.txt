@@ -1,0 +1,351 @@
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Navigation System
+ENTERTAINMENT
+
+3. Navigation System
+
+3) Check the connection status for each item listed
+in “Connectivity Check” displayed on the left of the
+screen.
+
+A: WIRING DIAGRAM
+Refer to “Navigation System” in the wiring diagram.
+<Ref. to WI-137, WIRING DIAGRAM, Navigation
+System.>
+
+Line Diag
+Connectivity Check
+
+GPS
+MIC
+Rr_CAM
+AUX
+USB
+SAT
+
+B: INSPECTION
+NOTE:
+If no problems are found in “CHECK NAVIGATION
+OPERATION”, “CHECK CONNECTION” and
+“CHECK EACH VEHICLE SIGNAL” as described
+below, check the navigation system circuit. <Ref. to
+WI-137, WIRING DIAGRAM, Navigation System.>
+
+1. CHECK THE OPERATION OF THE NAVIGATION
+Start the engine, and then inspect that the opening
+screen is displayed.
+Standard value: The opening screen should be displayed.
+OK: Normal
+NG: When not displayed, check the connecting
+lines for the power supply connector at the back
+side of the audio unit. If there are no problems in
+the connecting lines or the lines were repaired,
+check that the opening screen is displayed.
+At this point, if the display is not viewable, the unit is
+defective.
+
+Vehicle Signal Check
+
+OK
+OK
+OK
+OK
+OK
+OK
+
+ILL +
+
+SPD
+PKB
+REV
+
+OFF
+OFF
+ON
+OFF
+
+Audio Check
+
+Camera Setting
+
+ET-00673
+
+OK: Each connection device is connected properly.
+NG: No connection or abnormal connection is detected.
+4) Check the connection status of the connector. If
+there are no problems, the connection device or
+unit could be faulty.
+
+3. CHECK EACH VEHICLE SIGNAL
+1) With the main power OFF, press and hold the
+button (c) for 3 seconds or more while pressing the
+buttons (a) and (b) simultaneously.
+
+(a)
+
+2. CHECK EACH CONNECTION
+
+(b)
+
+1) With the main power OFF, press and hold the
+button (c) for 3 seconds or more while pressing the
+buttons (a) and (b) simultaneously.
+
+(c)
+
+ET-00672
+
+NOTE:
+Pressing the button (a) for 3 seconds or more, or
+turning the ignition switch from ACC OFF to ON position can exit the diagnostic mode.
+2) Line Diag screen is displayed.
+3) Check the connection status for each item listed
+in “Vehicle Signal Check” displayed on the right of
+the screen.
+
+(a)
+(b)
+(c)
+
+ET-00672
+
+Line Diag
+
+NOTE:
+Pressing the button (a) for 3 seconds or more, or
+turning the ignition switch from ACC OFF to ON position can exit the diagnostic mode.
+2) Line Diag screen is displayed.
+
+Connectivity Check
+
+GPS
+MIC
+Rr_CAM
+AUX
+USB
+SAT
+
+Vehicle Signal Check
+
+OK
+OK
+OK
+OK
+OK
+OK
+
+Camera Setting
+
+ILL +
+
+SPD
+PKB
+REV
+
+OFF
+OFF
+ON
+OFF
+
+Audio Check
+ET-00673
+
+OK: Each connection device is connected properly.
+
+ET-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Navigation System
+ENTERTAINMENT
+
+• CHECK ILLUMINATION
+NOTE:
+Before starting inspections, turn the ignition switch
+to ON.
+1) Turn the lighting switch to level 1.
+Make sure that the bright switch is not turned ON at
+this time.
+2) Make sure that “ON” lights in ILL+ and then the
+screen becomes dim.
+ON: Normal.
+OFF: Abnormal. Check the signal line connector. If
+there are no problems, the unit could be faulty.
+• CHECK SPEED SENSOR
+NOTE:
+• Before starting inspections, check the safety
+around the vehicle.
+• Lift up the vehicle as necessary.
+• When the diagnostic trouble code is input in the
+VDCCM, perform the Clear Memory operation.
+1) Drive the vehicle at 9 km/h (6 mph) or more.
+2) Check that “ON” is displayed in SPD.
+ON: Normal.
+OFF: Vehicle speed is less than 7 km/h (4 mph), or
+malfunction is detected in the signal line. Check the
+signal line connector. If there are no problems, the
+unit could be faulty.
+• CHECK PARKING BRAKE SIGNAL
+1) Pull parking brake lever.
+2) Check that “ON” is displayed in PKB.
+ON: Normal.
+OFF: Abnormal. Check the signal line connector. If
+there are no problems, the unit could be faulty.
+• CHECK BACK SENSOR
+NOTE:
+Before starting inspections, check the safety
+around the rear end of the vehicle and then turn the
+ignition switch to ON.
+1) Pull the parking brake and depress the brake,
+then put the gear in reverse.
+2) Make sure that “ON” is displayed in REV.
+ON: Normal.
+OFF: Abnormal. Check the signal line connector. If
+there are no problems, the unit could be faulty.
+
+C: NOTE
+For procedure of each component in the navigation
+system, refer to the respective section.
+• Navigation unit: <Ref. to ET-17, Navigation
+Body.>
+• GPS antenna: <Ref. to ET-18, GPS Antenna.>
+• Rearview camera: <Ref. to ET-19, Rearview
+Camera System.>
+
+ET-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Audio
+ENTERTAINMENT
+
+4. Audio
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the center panel. <Ref. to EI-50, CENTER PANEL, REMOVAL, Center Console.>
+3) Remove the fitting screws, and slightly pull the
+audio out from the center console.
+
+ET-00478
+
+4) Disconnect the harness connectors and antenna
+feeder cord.
+5) Remove the audio.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+ET-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Speaker
+ENTERTAINMENT
+
+5. Front Speaker
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+3) Remove the mounting screw of the front speaker.
+
+ET-00281
+
+4) Disconnect the harness connector and remove
+the front speaker.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+ET-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tweeter
+ENTERTAINMENT
+
+6. Tweeter
+A: REMOVAL
+1) Disconnect the ground cable from the battery.
+2) Disconnect the harness connector and remove
+the front door gusset cover.
+3) Remove the claws and detach the tweeter.
+
+ET-00311
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+ET-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Speaker
+ENTERTAINMENT
+
+7. Rear Speaker
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the rear door trim. <Ref. to EI-44,
+REAR DOOR, REMOVAL, Door Trim.>
+3) Remove the mounting screw of the rear speaker.
+
+ET-00288
+
+4) Disconnect the harness connector and remove
+the rear speaker.
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+ET-12
+

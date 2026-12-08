@@ -1,0 +1,315 @@
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Curtain Airbag Sensor
+AIRBAG SYSTEM
+
+11.Curtain Airbag Sensor
+A: REMOVAL
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the rear seat cushion assembly and
+seatback shoulder. <Ref. to SE-16, REMOVAL,
+Rear Seat.>
+4) Remove the nuts and then remove the curtain
+airbag sensor.
+
+AB-01754
+
+5) Disconnect the airbag connector.
+
+B: INSTALLATION
+CAUTION:
+• Do not reuse the bolt and nut.
+Always replace with the specified new bolts
+and nuts.
+• When installing the sensor, insert the set pin
+on the backside of the sensor into the hole on
+the body side securely.
+Install each part in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+C: INSPECTION
+Check for the following, and replace the damaged
+parts with new parts.
+• Curtain airbag sensor or connector is damaged.
+• Curtain airbag has been activated.
+
+AB-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Satellite Safing Sensor
+AIRBAG SYSTEM
+
+12.Satellite Safing Sensor
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+• Do not reuse the bolt and nut.
+Always replace with the specified new bolts
+and nuts.
+• When installing the satellite safing sensor
+cover, push the cover securely until it contacts
+the floor panel.
+• When the installation of the satellite safing
+sensor cover becomes loose and it can be removed easily, replace the cover with a new part.
+• After installing the satellite safing sensor
+cover, make sure that the sensor harness does
+not get caught.
+Install each part in the reverse order of removal.
+
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the rear seat cushion. <Ref. to SE-16,
+REMOVAL, Rear Seat.>
+4) Remove the satellite safing sensor cover. (model without rear seat center table)
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+C: INSPECTION
+AB-01847
+
+5) Remove the nut, and remove the satellite safing
+sensor.
+CAUTION:
+• Do not separate the satellite safing sensor
+and bracket. It cause the airbag system malfunction.
+• If the sensor is removed from the bracket, be
+sure to replace with a new part.
+
+Check for the following, and replace the damaged
+parts with new parts.
+• Mounting bracket or connector of satellite safing
+sensor is damaged.
+• The satellite safing sensor cover is damaged
+• Side airbag or curtain airbag has been activated.
+
+AB-01846
+
+6) Disconnect the airbag connector.
+
+AB-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roll Connector
+AIRBAG SYSTEM
+
+13.Roll Connector
+
+C: INSPECTION
+
+A: REMOVAL
+
+1. VISUAL INSPECTION
+
+1) Turn the ignition switch to OFF.
+2) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+3) Remove the driver’s airbag module. <Ref. to AB18, Driver’s Airbag Module.>
+4) Remove the steering wheel. <Ref. to PS-13, REMOVAL, Steering Wheel.>
+5) Remove the steering column cover.
+6) Remove the screws, and then remove the roll
+connector.
+
+Check for the following, and replace the damaged
+parts with new parts.
+• Combination switch is cracked or deformed.
+• Roll connector is cracked or deformed.
+
+2. UNIT INSPECTION OF ROLL CONNECTOR
+CAUTION:
+• Do not rotate the roll connector to more than
+the specified number of turns. Otherwise, the
+roll connector internal wire may be broken.
+• When determining the end stop, rotate the
+connector slowly without applying excessive
+force. Applying excessive force at the end stop
+may break the internal wire.
+1) Adjust the roll connector. <Ref. to AB-31, ADJUSTMENT, Roll Connector.>
+2) Set the roll connector to the central position.
+3) Connect the test harness to the airbag module
+connectors (black) and (orange).
+
+AB-02077
+
+B: INSTALLATION
+1) Before attaching a new roll connector, apply a
+thin coat of grease contained in the connector onto
+the areas shown by the arrows.
+
+AB-02723
+
+2) Install each part in the reverse order of removal.
+3) Before installing steering wheel, be sure to adjust the direction of roll connector with steering.
+<Ref. to AB-31, ADJUSTMENT, Roll Connector.>
+
+PREPARATION TOOL:
+Test harness N (98299SA000)
+Test harness Q (98299SA040)
+Airbag module connector (black) — Test harness
+(1N)
+Airbag module connector (orange) — Test harness
+(1Q)
+4) With the following conditions, check the resistance between the test harness connector terminals.
+• Perform the check with the roll connector centered (front wheels direct straightforward).
+• Rotate the roll connector counterclockwise from
+the center (front wheels direct straightforward) to
+an end stop. Then, perform the check while rotating
+it clockwise to approximately 3.25 turns.
+Preparation tool: Circuit tester
+Terminal No.
+(2N) No. 1
+and
+(2N) No. 2
+(2Q) No. 1
+and
+(2Q) No. 2
+
+Inspection conditions
+
+Standard
+
+Always
+
+Less than 1 Ω
+
+Always
+
+Less than 1 Ω
+
+NOTE:
+Terminals are designed to be shorted as the connection between airbag main harness and roll connector is disconnected.
+5) Replace the roll connector with a new part if the
+inspection result is not within the standard value.
+
+AB-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roll Connector
+AIRBAG SYSTEM
+
+D: ADJUSTMENT
+CAUTION:
+• Do not rotate the roll connector to more than
+the specified number of turns. Otherwise, the
+roll connector internal wire may be broken.
+• When determining the end stop, rotate the
+connector slowly without applying excessive
+force. Applying excessive force at the end stop
+may break the internal wire.
+1) Check that front wheels are positioned in straight
+ahead direction.
+2) Turn the roll connector pin (A) clockwise until it
+stops.
+3) Turn the roll connector pins (A) approx. 3.25
+turns until “ ” marks are aligned.
+
+(A)
+AB-02078
+
+AB-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Roll Connector
+AIRBAG SYSTEM
+
+AB-32
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+AIRBAG SYSTEM (DIAGNOSTICS)
+
+AB(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+Check List for Interview ..............................................................................3
+Identification ...............................................................................................4
+General Description ...................................................................................5
+Electrical Component Location ................................................................20
+Airbag Connector .....................................................................................22
+Airbag Control Module I/O Signal .............................................................23
+Subaru Select Monitor ..............................................................................25
+Read Diagnostic Trouble Code (DTC) .....................................................29
+Inspection Mode .......................................................................................30
+Clear Memory Mode .................................................................................31
+Display of Status Information ...................................................................32
+Airbag Warning Light Illumination Pattern ................................................33
+Airbag Warning Light Failure ....................................................................34
+List of Diagnostic Trouble Code (DTC) ....................................................38
+Diagnostic Chart with Trouble Code ........................................................49
+

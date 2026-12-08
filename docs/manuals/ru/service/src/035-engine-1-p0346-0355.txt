@@ -1,0 +1,388 @@
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drain Separator
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+12.Drain Separator
+A: REMOVAL
+1) Lift up the vehicle.
+2) Disconnect the drain hose from the connector.
+
+EC-02806
+
+3) Remove the drain separator from the vehicle.
+
+EC-02807
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+EC(H4DO)-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drain Separator
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+C: DISASSEMBLY
+1) Remove the drain hose from the drain separator.
+
+EC-02808
+
+2) Lift up the claw (A) of the drain separator and slide the drain separator in the direction of the arrow to remove the drain separator.
+
+(A)
+
+EC-03056
+
+D: ASSEMBLY
+Assemble in the reverse order of disassembly.
+
+E: INSPECTION
+1) Check that the drain separator and drain separator bracket have no deformation, crack, or other damage.
+2) Check that the drain hose has no crack, damage, or looseness.
+3) Check that no foreign substances are clogged in the drain separator.
+
+EC(H4DO)-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Hose Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+13.PCV Hose Assembly
+A: REMOVAL
+CAUTION:
+Do not remove except when the PCV hose is broken.
+1) Remove the intake manifold. <Ref. to FU(H4DO)-23, REMOVAL, Intake Manifold.>
+2) Remove the tumble generator valve assembly. <Ref. to FU(H4DO)-84, REMOVAL, Tumble Generator
+Valve Assembly.>
+3) Remove the PCV hose assembly from the cylinder block RH and cylinder block LH.
+NOTE:
+Pinch the clamp of the PCV hose assembly by fitting the cut out in the ST with the protrusion on the clamp
+as shown in the figure, and unlock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ST
+
+ST
+
+EC-02960
+
+4) Remove the PCV hose assembly from the PCV connector.
+
+EC-02961
+
+EC(H4DO)-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Hose Assembly
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+B: INSTALLATION
+1) Attach the PCV hose assembly to the PCV connector.
+
+EC-02961
+
+2) Install the PCV hose assembly onto the cylinder block RH and cylinder block LH.
+NOTE:
+Use a new clamp for the PCV hose assembly, fit the cut out in the ST with the protrusion on the clamp as
+shown in the figure, and lock the clamp.
+ST 18353AA000 CLAMP PLIERS
+
+ST
+
+ST
+
+EC-02960
+
+3) Install the tumble generator valve assembly. <Ref. to FU(H4DO)-86, INSTALLATION, Tumble Generator
+Valve Assembly.>
+4) Install the intake manifold. <Ref. to FU(H4DO)-32, INSTALLATION, Intake Manifold.>
+
+C: INSPECTION
+Check the PCV hose assembly for cracks, damage or looseness.
+
+EC(H4DO)-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+14.PCV Valve
+A: REMOVAL
+CAUTION:
+Do not remove unless the PCV valve is broken.
+1) Disconnect the vacuum hose from the intake manifold and the PCV valve.
+
+EC-02954
+
+2) Remove the PCV valve from the cylinder block RH.
+
+EC-02815
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Apply liquid gasket to the bolt threads of PCV valve.
+Liquid gasket:
+THREE BOND 1324 (Part No. 004403042) or equivalent
+Tightening torque:
+23 N·m (2.3 kgf-m, 17.0 ft-lb)
+
+EC(H4DO)-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+C: INSPECTION
+1. PCV VALVE
+1) Check that the PCV valve has no deformation, cracks or other damages.
+2) Check that air is discharged from (B) when air is blown into (A).
+
+(A)
+
+(B)
+
+EC-02816
+
+3) Check that air does not come out from (B) when air is blown into (A).
+
+(B)
+
+(A)
+
+EC-02817
+
+2. OTHER INSPECTIONS
+Check the vacuum hose for cracks, damage or looseness.
+
+EC(H4DO)-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+PCV Valve
+EMISSION CONTROL (AUX. EMISSION CONTROL DEVICES)
+
+EC(H4DO)-52
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+INTAKE (INDUCTION)
+
+IN(H4DO)
+1.
+2.
+3.
+4.
+5.
+6.
+
+Page
+General Description ...................................................................................2
+Air Cleaner Element ...................................................................................4
+Air Cleaner Case ........................................................................................7
+Air Intake Boot ..........................................................................................13
+Air Intake Duct ..........................................................................................14
+Resonator Chamber .................................................................................15
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+INTAKE (INDUCTION)
+
+1. General Description
+A: COMPONENT
+(13)
+T1
+(12)
+(14)
+
+(11)
+T4
+(8)
+(7)
+
+(6)
+
+T3
+
+(9)
+(10)
+(3)
+
+(2)
+
+(4)
+
+(5)
+(17)
+
+(15)
+(18)
+
+T2
+
+(16)
+(1)
+
+T2
+
+IN-02978
+
+IN(H4DO)-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+INTAKE (INDUCTION)
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+Air intake duct (front)
+Clip
+Air intake duct (rear)
+Clip
+Cushion
+Resonator chamber
+
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+(7)
+(8)
+
+Cushion
+Air cleaner case (front)
+
+(15)
+(16)
+
+Spacer
+Cushion
+Air cleaner element
+Air cleaner case (rear)
+Clip
+Mass air flow and intake air temperature sensor
+Clamp
+Clamp
+
+(17)
+(18)
+
+Clip
+Air intake boot
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 1 (0.1, 0.7)
+T2: 3 (0.3, 2.2)
+T3: 6 (0.6, 4.4)
+T4: 7.5 (0.8, 5.5)
+
+B: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+
+IN(H4DO)-3
+

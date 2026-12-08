@@ -1,0 +1,691 @@
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AM:DTC P0172 SYSTEM TOO RICH (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect fuel system malfunction by the amount of main feedback control.
+Diagnostic method
+Fuel system is diagnosed by comparing the target air fuel ratio calculated by ECM with the actual air fuel ratio
+measured by sensor.
+
+2. ENABLE CONDITION
+Secondary Parameters
+A/F main learning system
+Engine coolant temperature
+Engine load change
+Learning value of EVAP conc.
+Cumulative time of canister purge after engine start
+Continuous period after canister purge starting
+Engine load
+
+Enable Conditions
+In operation
+≥ 70 °C (158 °F)
+≤ 0.02 g/rev (0 oz/rev)
+< 0.2
+≥ 20 s
+≥ 5000 ms
+≥ Value of Map 1
+
+MAP 1
+Engine speed (rpm)
+
+Idling
+
+Measured value (g(oz)/rev)
+
+na
+
+800
+0.228
+(0.01)
+
+1200
+0.22
+(0.01)
+
+1600
+0.22
+(0.01)
+
+2000
+0.22
+(0.01)
+
+2400
+0.228
+(0.01)
+
+2800
+0.23
+(0.01)
+
+3200
+0.234
+(0.01)
+
+3600
+0.242
+(0.01)
+
+4000
+0.25
+(0.01)
+
+4400
+0.25
+(0.01)
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously at idling or at a constant speed after warming up the engine.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Compare the diagnostic value (fsobd) with the threshold value, and if a condition meeting the malfunction criteria below continues for 10 s × 5 time(s) or more, judge that there is a fault in the fuel system.
+Judgment Value
+Malfunction Criteria
+fsobd = (sglmd – tglmda) + faf + flaf
+In this case: sglmd = measured lambda
+tglmda = target lambda
+faf = main feedback compensation coefficient (every 64 milliseconds)
+flaf = main feedback learning compensation coefficient
+
+Threshold Value
+< Value of Map 2
+
+Map 2
+Amount of air (g (oz)/s)
+fsobdL1 (%)
+
+0
+(0)
+0.6
+
+2.34375
+(0.08)
+0.6
+
+4.6875
+(0.17)
+0.63137
+
+7.03125
+(0.25)
+0.68082
+
+9.375
+(0.33)
+0.71025
+
+11.71875
+(0.41)
+0.72525
+
+14.0625
+(0.5)
+0.73025
+
+Time Needed for Diagnosis: 10 s × 5 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK if the status that the criteria below are met continues for 10 seconds.
+Judgment Value
+Malfunction Criteria
+fsobd = (sglmd – tglmda) + faf + flaf
+
+Threshold Value
+≥ 0.85
+
+Time Needed for Diagnosis: 10 s
+
+GD(H4DOTC)-83
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AN:DTC P0181 FUEL TEMPERATURE SENSOR “A” CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect faults in the fuel temperature sensor output properties.
+Diagnosis is performed in two methods (drift diagnosis and stuck diagnosis). If either is NG, judge as NG. If
+both are OK, Judge as OK and clear the NG.
+DRIFT DIAGNOSIS
+Normally fuel temperature is lower than engine coolant temperature. When the fuel temperature becomes
+higher than the engine coolant temperature, the range is considered to be shifted, and judged as NG.
+STUCK DIAGNOSIS
+As the engine warms up (cumulative amount of intake air after starting is large), if the fuel temperature which
+should rise does not, determine as being stuck and NG.
+
+2. COMPONENT DESCRIPTION
+
+(A)
+
+(B)
+
+EN-01700
+
+(A)
+
+Resistance value (Ω)
+
+(B)
+
+Fuel temperature °C (°F)
+
+3. ENABLE CONDITION
+DRIFT DIAGNOSIS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-84
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Fuel level
+Elapsed time after starting the engine
+Engine coolant temperature – Engine
+coolant temperature at engine start
+Fuel temperature – Engine coolant temperature
+Battery voltage
+
+Threshold Value
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+≥ 20 s
+> 10 °C (18°F)
+≥ 10 °C (18°F)
+≥ 10.9 V
+
+Time Needed for Diagnosis: 120 s
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Fuel level
+Elapsed time after starting the engine
+Engine coolant temperature – Engine
+coolant temperature at engine start
+Fuel temperature – Engine coolant temperature
+Battery voltage
+Engine coolant temperature
+
+Threshold Value
+≥ 9.6 2 (2.54 US gal, 2.11 Imp gal)
+≥ 20 s
+> 10 °C (18°F)
+< 10 °C (18°F)
+≥ 10.9 V
+< 70 °C (158 °F)
+
+Time Needed for Diagnosis: Less than 1 second
+
+6. ENABLE CONDITION
+STUCK DIAGNOSIS
+Secondary Parameters
+Elapsed time after starting the engine
+Battery voltage
+
+Enable Conditions
+≥ 20000 ms
+≥ 10.9 V
+
+7. GENERAL DRIVING CYCLE
+Always perform diagnosis after 20 seconds have passed since the engine started.
+
+GD(H4DOTC)-85
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+8. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Accumulated amount of intake air
+Fuel temperature difference between
+Max. and Min.
+
+Threshold Value
+≥ 551043 g (19435.29 oz)
+< 2 °C (3.6°F)
+
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Fuel temperature difference between
+Max. and Min.
+
+Threshold Value
+≥ 2 °C (3.6°F)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-86
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AO:DTC P0182 FUEL TEMPERATURE SENSOR “A” CIRCUIT LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of fuel temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(A)
+
+(B)
+
+EN-01700
+
+(A)
+
+Resistance value (Ω)
+
+(B)
+
+Fuel temperature °C (°F)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-87
+
+12FO_US.book
+
+88 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+Battery voltage
+
+Threshold Value
+< 0.344 V
+≥ 10.9 V
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+Battery voltage
+
+Threshold Value
+≥ 0.344 V
+≥ 10.9 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-88
+
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AP:DTC P0183 FUEL TEMPERATURE SENSOR “A” CIRCUIT HIGH INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of fuel temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(A)
+
+(B)
+
+EN-01700
+
+(A)
+
+Resistance value (Ω)
+
+(B)
+
+Fuel temperature °C (°F)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-89
+
+12FO_US.book
+
+90 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+Battery voltage
+
+Threshold Value
+≥ 4.714 V
+≥ 10.9 V
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+Battery voltage
+
+Threshold Value
+< 4.714 V
+≥ 10.9 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-90
+
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AQ:DTC P0201 INJECTOR #1
+1. OUTLINE OF DIAGNOSIS
+Based on the self-diagnostic result of the injector driving IC, judge the injector driving circuit as normal or abnormal.
+Injector driving IC detects the status of “fuel remains injected” or “fuel is not injected” as a malfunction.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+Battery voltage
+Elapsed time after starting the engine
+Engine speed
+Injection time
+
+Injection status
+
+Enable Conditions
+≥ 10.9 V
+>1s
+> 500 rpm
+≥ 1000 µs
+and
+< 120000000/engine speed – 1000 µs
+Not during fuel cut
+and
+Not during asynchronous injection controlled by crankshaft position
+sensor
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Injector driving IC information
+
+Threshold Value
+Malfunction
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Injector driving IC information
+
+Threshold Value
+Normal
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-91
+
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AR:DTC P0202 INJECTOR #2
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0201. <Ref. to GD(H4DOTC)-91, DTC P0201 INJECTOR #1, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+AS:DTC P0203 INJECTOR #3
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0201. <Ref. to GD(H4DOTC)-91, DTC P0201 INJECTOR #1, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+AT:DTC P0204 INJECTOR #4
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0201. <Ref. to GD(H4DOTC)-91, DTC P0201 INJECTOR #1, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-92
+
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+AU:DTC P0222 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT
+LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of throttle position sensor 2.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-93
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+≤ 1.07 V
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+> 1.07 V
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DOTC)-94
+

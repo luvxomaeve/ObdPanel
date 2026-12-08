@@ -1,0 +1,344 @@
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Strut
+FRONT SUSPENSION
+
+7. Front Strut
+
+6) Remove the three nuts securing strut mount to
+body.
+
+A: REMOVAL
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Place an alignment mark on the camber adjusting bolt and strut.
+3) Remove the bolt securing the brake hose from
+the strut.
+
+FS-00037
+
+4) Remove the bolt securing the ABS wheel speed
+sensor harness.
+FS-00039
+
+B: INSTALLATION
+1) Install the strut mount at the upper side of strut to
+body, and tighten it with new self-locking nuts.
+
+FS-00038
+
+5) Remove the two bolts securing the housing to
+the strut.
+NOTE:
+While holding the head of the adjusting bolt, loosen
+the flange nut.
+
+Tightening torque:
+20 N·m (2.04 kgf-m, 14.8 ft-lb)
+2) Align alignment marks on the camber adjusting
+bolt and strut.
+Using new flange nuts, install the strut to the housing.
+NOTE:
+While holding the head of adjusting bolt, tighten the
+flange nut.
+Tightening torque:
+155 N·m (15.81 kgf-m, 114.3 ft-lb)
+3) Secure the ABS wheel speed sensor harness to
+the strut.
+Tightening torque:
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+4) Install the bolts which secure the brake hose to
+the strut.
+Tightening torque:
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+5) Install the front wheels.
+6) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+
+FS-21
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Strut
+FRONT SUSPENSION
+
+7) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+C: DISASSEMBLY
+1) Using a coil spring compressor, compress the
+coil spring.
+
+D: ASSEMBLY
+1) Using a coil spring compressor, compress the
+coil spring.
+NOTE:
+Make sure that the vertical install direction of the
+coil spring is as shown in the figure.
+(1)
+(2)
+
+(3)
+
+FS-00042
+
+FS-00040
+
+(1) Diameter is small (Upper part)
+(2) Identification paint
+(3) Diameter is large (Bottom part)
+
+2) Using the ST, remove the self-locking nut.
+ST 20399AG000 STRUT MOUNT SOCKET
+
+2) Set the coil spring correctly so that its end face
+seats well in the spring seat as shown in the figure.
+
+ST
+
+FS-00041
+
+3) Remove the strut mount and upper spring seat
+from strut.
+4) Gradually decrease the compression force of
+compressor, and remove the coil spring.
+5) Remove the dust cover and helper.
+
+(1)
+FS-00043
+
+(1) Coil spring end face
+
+3) Install the helper and dust cover to the piston
+rod.
+
+FS-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Strut
+FRONT SUSPENSION
+
+4) Pull the piston rod fully upward, and install the
+spring seat.
+NOTE:
+Position the upper spring seat as shown in the figure.
+
+E: INSPECTION
+Check the removed part for wear, damage and
+cracks, and then repair or replace it if defective.
+
+1. STRUT
+1) Check for oil leaks.
+2) Move the piston rod up and down to check that it
+operates smoothly without any hitch.
+3) Piston rod play
+• Measure the play as follows:
+Fix the outer shell in place and fully extend the rod.
+Set a dial gauge at the end of rod L [10 mm (0.39
+in)], and then read the dial gauge indication P1
+while applying a force of W [20 N (2 kgf, 4 lbf)] to
+the threaded portion. Apply a force of 20 N (2 kgf, 4
+lbf) from the opposite direction of “W”, and then
+read the dial gauge indication P2.
+
+(1)
+FS-00128
+
+(1) Outside of body
+
+5) Install the strut mount to piston rod, and temporarily attach and tighten a new self locking nut.
+6) Using a hexagon wrench to prevent strut rod
+from turning, tighten the new self-locking nut with
+ST.
+ST 20399AG000 STRUT MOUNT SOCKET
+
+W
+
+L
+
+Tightening torque:
+55 N·m (5.61 kgf-m, 40.6 ft-lb)
+FS-00046
+
+Play limit (P1 + P2):
+0.8 mm (0.031 in)
+If the play exceeds limit, replace the strut.
+
+ST
+
+2. STRUT MOUNT
+Check the rubber part for deformation, cracks or
+deterioration, and then replace it with a new part if
+defective.
+FS-00041
+
+7) Loosen the coil spring compressor carefully.
+
+3. DUST COVER
+If cracks or damage are found, replace it with a new
+part.
+
+4. COIL SPRING
+If a permanent strain is found, replace it with a new
+part.
+
+5. HELPER
+If major cracks or damage are found, replace it with
+a new part.
+
+FS-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Strut
+FRONT SUSPENSION
+
+F: DISPOSAL
+CAUTION:
+• Before handling struts, be sure to wear goggles to protect eyes from gas, oil and cutting
+powder.
+• Do not disassemble the strut or throw into
+flames.
+• When discarding gas filled struts, drill holes
+in them to purge the gas.
+1) Place the strut on a level surface with the piston
+rod fully expanded.
+2) Using a 2 — 3 mm (0.08 — 0.12 in) dia. drill,
+make holes in areas shown in the figure.
+
+(1)
+FS-00047
+
+(1) 40 mm (1.57 in)
+
+FS-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Crossmember
+FRONT SUSPENSION
+
+8. Front Crossmember
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Install each part in the reverse order of removal.
+
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Remove the front exhaust pipe.
+3) Remove the front crossmember support plate.
+<Ref. to FS-14, REMOVAL, Front Crossmember
+Support Plate.>
+4) Remove the front stabilizer. <Ref. to FS-15, REMOVAL, Front Stabilizer.>
+5) Disconnect the tie-rod end from housing.
+6) Remove the front arm. <Ref. to FS-18, REMOVAL, Front Arm.>
+7) Remove the nuts attaching the engine mounting
+cushion rubber to crossmember.
+
+CAUTION:
+• Use a new bolt and self-locking nut. For parts
+which are not reusable, refer to “COMPONENT”. <Ref. to FS-3, COMPONENT, General
+Description.>
+• Always tighten the bushing in the state where
+the vehicle is at curb weight and the wheels are
+in full contact with the ground.
+
+FS-00118
+
+8) Remove the steering universal joint.
+9) Disconnect the power steering hose from steering gearbox.
+10) Lift the engine approx. 10 mm (0.39 in) using a
+chain block.
+11) Support the crossmember with a jack, remove
+the bolts securing crossmember to body, and then
+gradually lower the crossmember with steering
+gearbox as a unit.
+CAUTION:
+When removing the crossmember downward,
+be careful that the tie-rod end does not interfere
+with drive shaft boot.
+
+Tightening torque:
+Crossmember to Body:
+95 N·m (9.69 kgf-m, 70.1 ft-lb)
+Engine mounting to Crossmember:
+85 N·m (8.67 kgf-m, 62.7 ft-lb)
+Front arm to Crossmember:
+95 N·m (9.69 kgf-m, 70.1 ft-lb)
+Front arm to Support plate:
+110 N·m (11.22 kgf-m, 81.1 ft-lb)
+Support plate to Body:
+150 N·m (15.30 kgf-m, 110.6 ft-lb)
+Tie-rod end to Housing:
+27 N·m (2.75 kgf-m, 19.9 ft-lb)
+After tightening to the specified torque, tighten the
+castle nut further but within 60° until the hole in the
+ball stud is aligned with a slot in castle nut
+Tightening torque:
+Universal joint:
+24 N·m (2.45 kgf-m, 17.7 ft-lb)
+Stabilizer bracket:
+25 N·m (2.55 kgf-m, 18.4 ft-lb)
+Stabilizer link:
+45 N·m (4.59 kgf-m, 33.2 ft-lb)
+Power steering hose to Steering gearbox:
+15 N·m (1.53 kgf-m, 11.1 ft-lb)
+2) Purge air from the power steering system.
+3) Inspect the wheel alignment and adjust if necessary. <Ref. to FS-7, INSPECTION, Wheel Alignment.>
+4) Perform reinitialization of the auto headlight
+beam leveler system. (model with auto headlight
+beam leveler) <Ref. to LI-16, PROCEDURE, Auto
+Headlight Beam Leveler System.>
+
+C: INSPECTION
+Check the crossmember for damage or cracks, and
+correct or replace if defective.
+FS-00119
+
+FS-25
+

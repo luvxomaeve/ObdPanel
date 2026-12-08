@@ -1,0 +1,338 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+CRUISE CONTROL SYSTEM
+
+CC
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+Page
+General Description ...................................................................................2
+Cruise Control System ...............................................................................4
+Cruise Control Module ...............................................................................5
+Cruise Control Command Switch ...............................................................6
+Combination Meter .....................................................................................8
+Stop Light & Brake Switch ..........................................................................9
+Clutch Switch ...........................................................................................10
+Transmission Control Module (TCM) .......................................................11
+Inhibitor Switch .........................................................................................12
+Neutral Position Switch ............................................................................13
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+CRUISE CONTROL SYSTEM
+
+1. General Description
+A: COMPONENT
+(6)
+
+(7)
+
+(4)
+
+(2)
+(1)
+
+(5)
+
+(3)
+
+(8)
+
+CC-00886
+
+(1)
+
+Engine control module (ECM)
+
+(4)
+
+(2)
+
+Cruise control command switch
+
+(5)
+
+(3)
+
+Stop light and brake switch
+
+(6)
+
+Cruise indicator light and cruise
+set indicator light
+Transmission control module
+(TCM) (AT model)
+Inhibitor switch (AT model)
+
+(7)
+(8)
+
+Neutral position switch (MT
+model)
+Clutch switch (MT model)
+
+B: CAUTION
+• Before disassembling or reassembling parts, always disconnect the battery ground cable from battery.
+When replacing the audio, control module and other parts provided with memory functions, record the memory contents before disconnecting the battery ground cable. Otherwise, the memory is cleared.
+• Reassemble the parts in the reverse order of disassembly procedure unless otherwise indicated.
+• Adjust parts to the given specifications.
+• Connect the connectors securely during reassembly.
+• After reassembly, make sure that the functional parts operate normally.
+
+CC-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+CRUISE CONTROL SYSTEM
+
+C: PREPARATION TOOL
+TOOL NAME
+Circuit tester
+TORX® bit T30
+
+REMARKS
+Used for measuring resistance and voltage.
+Used for removing/installing driver’s airbag module.
+
+CC-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control System
+CRUISE CONTROL SYSTEM
+
+2. Cruise Control System
+A: WIRING DIAGRAM
+Refer to “Cruise Control System” in the wiring diagram. <Ref. to WI-185, WIRING DIAGRAM, Cruise Control
+System.>
+
+B: INSPECTION
+Refer to “Basic Diagnostic Procedure” of “CRUISE CONTROL SYSTEM (DIAGNOSTICS)”. <Ref. to CC(diag)-2, Basic Diagnostic Procedure.>
+
+C: NOTE
+For operation procedures of each component of the cruise control system, refer to the respective section.
+• Cruise control unit: <Ref. to CC-5, Cruise Control Module.>
+• Cruise control command switch: <Ref. to CC-6, Cruise Control Command Switch.>
+• Combination meter: <Ref. to CC-8, Combination Meter.>
+• Stop light and brake switch: <Ref. to CC-9, Stop Light & Brake Switch.>
+• Clutch switch: <Ref. to CC-10, Clutch Switch.>
+• Inhibitor switch: <Ref. to CC-12, Inhibitor Switch.>
+• Transmission control module (TCM): <Ref. to CC-11, Transmission Control Module (TCM).>
+• Neutral position switch: <Ref. to CC-13, Neutral Position Switch.>
+
+CC-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control Module
+CRUISE CONTROL SYSTEM
+
+3. Cruise Control Module
+A: NOTE
+The control of cruise control system is carried out in
+engine control module (ECM).
+
+B: REMOVAL
+For removal procedures of the control module, refer to “FUEL INJECTION (FUEL SYSTEM)”.
+• Non-turbo model: <Ref. to FU(H4DO)-101, REMOVAL, Engine Control Module (ECM).>
+• Turbo model: <Ref. to FU(H4DOTC)-57, REMOVAL, Engine Control Module (ECM).>
+
+C: INSTALLATION
+For installation procedures of the control module,
+refer to “FUEL INJECTION (FUEL SYSTEM)”.
+• Non-turbo model: <Ref. to FU(H4DO)-102, INSTALLATION, Engine Control Module (ECM).>
+• Turbo model: <Ref. to FU(H4DOTC)-57, INSTALLATION, Engine Control Module (ECM).>
+
+CC-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control Command Switch
+CRUISE CONTROL SYSTEM
+
+4. Cruise Control Command
+Switch
+
+8) Remove the screws to remove the lower cover
+from steering wheel.
+
+A: REMOVAL
+CAUTION:
+Before handling the airbag module, refer to
+“CAUTION” of “General Description” in “AIRBAG SYSTEM”. <Ref. to AB-5, CAUTION, General Description.>
+1) Set the front wheels in straight ahead position.
+2) Turn the ignition switch to OFF.
+3) Disconnect the ground cable from battery and
+wait for at least 60 seconds before starting work.
+4) Using TORX® bit T30 (1), loosen two TORX®
+bolts on the side of the steering wheel.
+
+CC-00650
+
+9) Remove the screws on the backside of the steering wheel to remove the cruise control command
+switch.
+
+(1)
+
+CC-00516
+
+CC-00018
+
+5) Disconnect the horn harness.
+6) Disconnect the airbag module connector on the
+back of airbag module, and then remove the airbag
+module. <Ref. to AB-10, PROCEDURE, Airbag
+Connector.>
+
+B: INSTALLATION
+CAUTION:
+• Before handling the airbag module, refer to
+“CAUTION” of “General Description” in “AIRBAG SYSTEM”. <Ref. to AB-5, CAUTION, General Description.>
+• Do not allow harness and connectors to interfere or get tangled up with other parts.
+Install each part in the reverse order of removal.
+Tightening torque:
+Airbag module: 10 N·m (1.02 kgf-m, 7.4 ft-lb)
+
+AB-00622
+
+7) Remove the steering wheel. <Ref. to PS-13, REMOVAL, Steering Wheel.>
+
+CC-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Cruise Control Command Switch
+CRUISE CONTROL SYSTEM
+
+C: INSPECTION
+1) Disconnect the cruise control command switch
+connector.
+2) Check the resistance between cruise control
+command switch terminals.
+
+1 2 3 4 5 6 7 8
+
+CC-00487
+
+Switch
+CANCEL
+SET/COAST
+RESUME/
+ACCEL
+
+Position
+
+Terminal No.
+
+Standard
+
+All OFF
+
+7 and 6
+
+Approx. 4 kΩ
+
+CANCEL
+SET/COAST
+RESUME/
+ACCEL
+
+ON
+ON
+
+7 and 6
+7 and 6
+
+Less than 1 Ω
+Approx. 250 Ω
+
+ON
+
+7 and 6
+
+Approx. 1500 Ω
+
+MAIN
+(CRUISE)
+
+OFF
+ON
+
+8 and 6
+8 and 6
+
+1 MΩ or more
+Less than 1 Ω
+
+3) Replace the cruise control command switch if
+the inspection result is not within the standard value.
+
+CC-7
+

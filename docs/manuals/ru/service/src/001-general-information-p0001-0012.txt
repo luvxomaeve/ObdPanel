@@ -1,0 +1,831 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+2012 FORESTER SERVICE MANUAL
+
+QUICK REFERENCE INDEX
+
+GENERAL INFORMATION
+SECTION
+
+This service manual has been prepared
+to provide SUBARU service personnel
+with the necessary information and data
+for the correct maintenance and repair
+of SUBARU vehicles.
+This manual includes the procedures
+for maintenance, disassembling, reassembling, inspection and adjustment of
+components and diagnostics for guidance of experienced mechanics.
+Please peruse and utilize this manual
+fully to ensure complete repair work for
+satisfying our customers by keeping
+their vehicle in optimum condition.
+When replacement of parts during
+repair work is needed, be sure to use
+SUBARU genuine parts.
+
+FOREWORD
+
+FW
+
+HOW TO USE THIS MANUALS
+
+HU
+
+SPECIFICATIONS
+
+SPC
+
+PRECAUTION
+
+PC
+
+NOTE
+
+NT
+
+IDENTIFICATION
+
+ID
+
+RECOMMENDED MATERIALS
+
+RM
+
+PRE-DELIVERY INSPECTION
+
+PI
+
+PERIODIC MAINTENANCE SERVICES
+
+PM
+
+All information, illustration and specifications contained in this manual are
+based on the latest product information
+available at the time of publication
+approval.
+FUJI HEAVY INDUSTRIES LTD.
+
+G8170BE1
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+FOREWORD
+
+FW
+1.
+
+Page
+Foreword ....................................................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Foreword
+FOREWORD
+
+1. Foreword
+A: FOREWORD
+These manuals are used when performing maintenance, repair or diagnosis of Subaru Forester.
+Applicable model: 2012 MY SH*****
+The manuals contain the latest information at the
+time of publication. Changes in the specifications,
+methods, etc. may be made without notice.
+
+FW-2
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+HOW TO USE THIS MANUALS
+
+HU
+1.
+
+Page
+How to Use This Manuals ..........................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+How to Use This Manuals
+HOW TO USE THIS MANUALS
+
+1. How to Use This Manuals
+A: HOW TO USE THIS MANUALS
+1. STRUCTURE
+Each section consists of SCT that are broken down
+into SC that are divided into sections for each component. The specification, maintenance and other
+information for the components are included, and
+the diagnostic information has also been added
+where necessary.
+
+2. CONTENTS
+The first page has an index with tabs.
+
+HU-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+How to Use This Manuals
+HOW TO USE THIS MANUALS
+
+3. COMPONENT
+Illustrations are provided for each component. The information necessary for repair work (tightening torque,
+grease up points, etc.) is described on these illustrations. Information is described using symbol.
+To order parts, refer to parts catalogue.
+Example:
+
+(7)
+
+(5)
+
+(20)
+(21)
+
+T2
+
+(5)
+
+T6
+
+(8)
+
+(1)
+
+T1
+
+T3
+
+(4)
+
+(2)
+T8
+
+T2
+
+(3) (6)
+
+T3
+
+T10
+(1)
+
+T5
+
+T3
+
+T2
+T3
+
+(2)
+(9)
+
+(11)
+
+(10)
+(11)
+
+T4
+(4)
+
+(4)
+
+(3)
+
+(12) (22)
+(23)
+(16)
+(14)
+
+(6)
+
+(10)
+
+(9)
+
+T3
+
+(18)
+T1
+
+(13)
+(15)
+
+T2
+
+(17)
+(19)
+
+T6
+(4)
+
+(3)
+(7)
+
+T4
+
+(10)
+(4)
+
+(15)
+
+T2
+T11
+
+T5
+
+(22)
+
+T6
+
+(3)
+
+(12)
+
+(35)
+
+T4
+
+(8)
+(10)
+
+T3
+
+(26)
+(23)
+
+(14)
+
+T2
+
+T5
+
+(27)
+
+T2
+
+(34)
+
+(24)
+(25)
+
+T7
+(24)
+
+(36)
+
+(25)
+
+(13)
+
+(31)
+(30)
+
+T2
+
+T5
+(29)
+
+(10)
+(17)
+
+(16)
+
+(37)
+(32)
+
+(28)
+
+(18)
+T3
+
+(33)
+
+T4
+T1
+
+: Selective part
+: Replacement part
+
+T1
+(21)
+
+: Sealing point
+: Should be lubricated with oil.
+
+(20)
+T9
+
+: Should be lubricated with grease.
+
+(19)
+T1
+
+,
+
+T2
+
+.... : Tightening torque
+HU-00017
+
+HU-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+How to Use This Manuals
+HOW TO USE THIS MANUALS
+
+4. DEFINITIONS OF “NOTE”, “CAUTION” AND “WARNING”
+• NOTE:
+Describes additional information to make works easier.
+• CAUTION:
+Describes prohibited matters to prevent vehicle or parts damage, or matters that requires special attention
+during work.
+• WARNING:
+Describes matters that may cause serious damage to the operator or other person, or that may cause damage or accident.
+
+5. SPECIFICATION
+If necessary, specifications are also included.
+
+6. INSPECTION
+Inspections to be carried out before and after maintenance are included.
+
+HU-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+How to Use This Manuals
+HOW TO USE THIS MANUALS
+
+7. MAINTENANCE
+• Maintenance instructions for serviceable parts describe work area and detailed step with illustration. It also
+describes the use of special tool, tightening torque, caution for each procedure.
+• If many serviceable parts are included in one service procedure, appropriate reference is provided for each
+parts.
+Example:
+
+15.Main Shaft
+
+(A)
+
+A: REMOVAL
+
+(B)
+
+1) Remove the manual transmission assembly
+from vehicle. <Ref. to MT-33, REMOVAL, Manual
+Transmission Assembly.>
+(C)
+
+11) Tighten the lock nuts to the specified torque using ST1 and ST2.
+NOTE:
+Secure the lock nuts in two places after tightening.
+ST1 498937000
+TRANSMISSION HOLDER
+ST2 499987003
+SOCKET WRENCH (35)
+(E)
+
+(D)
+
+(F)
+
+Tightening torque:
+118 N m (12.0 kgf-m, 86.8 ft-lb)
+
+(G)
+
+(H)
+
+ST2
+
+ST1
+
+HU-00020
+
+(A)
+(B)
+(C)
+
+Component
+Process
+Reference
+
+(D)
+(E)
+(F)
+
+Cautions
+Tool number of special tool
+Name of special tool
+
+HU-5
+
+(G)
+(H)
+
+Tightening torque
+Illustration
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+How to Use This Manuals
+HOW TO USE THIS MANUALS
+
+8. DIAGNOSIS
+Tables showing a step-by-step process make it easy to conduct diagnosis.
+
+9. SI UNITS
+Measurements in these manuals are according to the SI units. Metric and yard/pound measurements are
+also included.
+Example:
+Tightening torque:
+44 N·m (4.5 kgf-m, 33 ft-lb)
+List of SI unit
+Item
+Force
+Mass (Weight)
+Capacity
+Torque
+Rotating speed
+
+SI units
+N (Newton)
+kg, g
+2, m2 or cm3
+N·m
+rpm
+
+Pressure
+
+kPa (Kilopascal)
+
+Power
+Calorie
+Fuel consumption rate
+
+W
+W·h
+g/kW·h
+
+Conventional unit
+kgf
+kg, g
+2 or cc
+kgf-m, kgf-cm
+rpm
+kgf/cm2
+mmHg
+PS
+cal
+g/PS·h
+
+Remarks
+1 kgf = 9.807 N
+1 cc = 1 cm3 = 1 m2
+1 kgf-m = 9.807 N·m
+1 kgf/cm2 = 98.07 kPa
+1 mmHg = 0.1333 kPa
+1 PS = 0.7355 kW
+1 kcal = 1.163 W·h
+1 g/PS·h = 1.3596 g/kW·h
+
+The figure used in these manuals are described in the SI units and conventional units are described in (
+
+HU-6
+
+).
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+How to Use This Manuals
+HOW TO USE THIS MANUALS
+
+10.EXPLANATION OF TERMINOLOGY
+List
+2ndr
+AAI
+AAR
+A/B
+ABS
+A/C
+AC
+ACC
+A/F
+ALT
+APS
+ASSY
+AT
+ATF
+AUX
+AVCS
+AWD
+BATT
+BCM
+BJ
+CAN
+CD
+CD-R/RW
+COMPL
+CPU
+DCCD
+DOHC
+DOJ
+DTC
+DVD
+EBD
+EBJ
+ECM
+EDJ
+E/G
+EGI
+EGR
+ELR
+
+Secondary
+Air Assist Injection
+Angular Adjusted Roller
+Airbag
+Anti-lock Brake System
+Air Conditioner
+Angular Contact
+Accessory
+Air Fuel Ratio
+Generator
+Accessory Power Supply Socket
+Assembly
+Automatic Transmission
+Automatic Transmission Fluid
+Auxiliary Storage Unit (External storage)
+Active Valve Control System
+All Wheel Drive
+Battery
+Brake Control Module
+Bell Joint
+Controller Area Network
+Compact Disc
+CD Recordable/Rewritable
+Complete
+Central Processing Unit
+Driver’s Control Center Differential
+Double Overhead Camshaft
+Double Offset Joint
+Diagnosis Trouble Code
+Digital Versatile Disc or Digital Video Disc
+Electronic Brake Distribution
+High-efficiency Compact Ball Fixed Joint
+Engine Control Module
+High-efficiency Compact Double Offset
+Joint
+Engine
+Electronic Gasoline Injection
+Exhaust Gas Recirculation
+Emergency Locking Retractor
+
+ETC
+EX
+F/B
+FL
+Ft
+FWD
+GPS
+HI
+HID
+H/L
+
+Electronic Throttle Control
+Exhaust
+Fuse & Joint Box
+Fusible Link
+Front
+Front Wheel Drive
+Global Positioning System
+High
+High-Intensity Discharge
+Headlight
+
+H/U
+HVAC
+I/F
+IG
+IN
+INT
+I/O
+ISC
+LAN
+LCD
+LED
+LH
+LSD
+M/B
+MD
+MID
+MFI
+MP-T
+MT
+NA
+NC
+NO
+OBD
+OP
+PC
+PCD
+PCV
+PID
+Pr
+P/S
+PTJ
+P/W
+RAM
+RH
+ROM
+rpm
+Rr
+SDI
+SI
+SOHC
+SRS
+SSM
+ST
+STD
+SW
+T/B
+TCS
+TCM
+TGV
+
+HU-7
+
+Hydraulic Unit
+Heater, Ventilator and Air Conditioner
+Interface
+Ignition
+Intake
+Intermittent
+Input/Output
+Idle Speed Control
+Local Area Network
+Liquid Crystal Display
+Light Emitting Diode
+LH (Left Hand)
+Limited Slip Differential
+Main Fuse & Relay Box
+Mini Disc
+Multi Information Display
+Multi-Point Fuel Injection
+Multi-Plate Transfer
+Manual Transmission
+Natural Aspiration
+Normal Close (Relay)
+Normal Open (Relay)
+On-Board Diagnosis
+Option Parts
+Personal Computer
+Pitch Circle Diameter
+Positive Crankcase Ventilation
+Parameter Identification
+Primary
+Power Steering
+Pillow Tripod Joint
+Power Window
+Random Access Memory
+RH (Right Hand)
+Read Only Memory
+Revolution Per Minute
+Rear
+Subaru Diagnostic Interface
+Subaru Intelligent
+Single Overhead Camshaft
+Supplemental Restraint System
+Subaru Select Monitor
+Special Tool
+Standard
+Switch
+Turbocharger
+Traction Control System
+Transmission Control Module
+Tumble Generator Valve
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+How to Use This Manuals
+HOW TO USE THIS MANUALS
+T/M
+TPMS
+UJ
+UV
+VDC
+V.I.N.
+ViS-C
+VSV
+VTD
+W/H
+
+Transmission
+Tire Pressure Monitoring System
+Universal Joint
+Ultraviolet
+Vehicle Dynamics Control
+Vehicle Identification Number
+Viscous Coupling
+Vacuum Switching Valve
+Variable Torque Distribution
+Wiring Harness
+
+HU-8
+

@@ -1,0 +1,632 @@
+12FO_US.book
+
+193 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DN:DTC P2004 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of tumble generator valve motor function.
+Judge open fixing malfunction when the opening degree is large even after finishing the tumble generator
+valve closing driving.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥ 10.9 V
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening switch
+Tumble generator valve “close” signal
+output time
+
+Threshold Value
+= High
+≥ 1600 ms
+
+Time Needed for Diagnosis: 4600 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening switch
+Tumble generator valve “close” signal
+output time
+
+Threshold Value
+= Low
+≥ 1600 ms
+
+Time Needed for Diagnosis: 1600 ms
+
+GD(H4DO)-193
+
+12FO_US.book
+
+194 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DO:DTC P2005 INTAKE MANIFOLD RUNNER CONTROL STUCK OPEN (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of tumble generator valve motor function.
+Judge open fixing malfunction when the opening degree is large even after finishing the tumble generator
+valve closing driving.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥ 10.9 V
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening switch
+Tumble generator valve “close” signal
+output time
+
+Threshold Value
+= High
+≥ 1600 ms
+
+Time Needed for Diagnosis: 4600 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening switch
+Tumble generator valve “close” signal
+output time
+
+Threshold Value
+= Low
+≥ 1600 ms
+
+Time Needed for Diagnosis: 1600 ms
+
+GD(H4DO)-194
+
+12FO_US.book
+
+195 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DP:DTC P2006 INTAKE MANIFOLD RUNNER CONTROL STUCK CLOSED
+(BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of tumble generator valve motor function.
+Judge close fixing malfunction when the opening degree is small even after finishing the tumble generator
+valve open driving.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥ 10.9 V
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening switch
+Tumble generator valve “open” signal
+output time
+
+Threshold Value
+= Low
+≥ 1600 ms
+
+Time Needed for Diagnosis: 4600 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening switch
+
+Threshold Value
+= High
+
+Tumble generator valve “open” signal
+output time
+
+≥ 1600 ms
+
+Time Needed for Diagnosis: 1600 ms
+
+GD(H4DO)-195
+
+12FO_US.book
+
+196 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DQ:DTC P2007 INTAKE MANIFOLD RUNNER CONTROL STUCK CLOSED
+(BANK 2)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of tumble generator valve motor function.
+Judge close fixing malfunction when the opening degree is small even after finishing the tumble generator
+valve open driving.
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥ 10.9 V
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening switch
+Tumble generator valve “open” signal
+output time
+
+Threshold Value
+= Low
+≥ 1600 ms
+
+Time Needed for Diagnosis: 4600 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Tumble generator valve opening switch
+
+Threshold Value
+= High
+
+Tumble generator valve “open” signal
+output time
+
+≥ 1600 ms
+
+Time Needed for Diagnosis: 1600 ms
+
+GD(H4DO)-196
+
+12FO_US.book
+
+197 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DR:DTC P2009 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of tumble generator valve motor.
+Judge as NG when the overcurrent signal is sent from IC after tumble generator valve driving IC diagnosis.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(3)
+
+M
+
+(2)
+
+E
+
+E
+EN-08959
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Tumble generator valve
+
+(3)
+
+Battery
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥ 10.9 V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+At the main IC, check the sent signal at each timing which occurs just before the tumble generator valve output is set to ON → OFF, and judge open NG when the open NG signal is sent 96 ms × 10 time(s) in a row.
+Judgment Value
+Malfunction Criteria
+Overcurrent NG signal input
+
+Threshold Value
+Low
+
+Time Needed for Diagnosis: 96 ms × 10 time(s)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG when the OK signal is sent.
+Judgment Value
+Malfunction Criteria
+Overcurrent NG signal input
+
+Threshold Value
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-197
+
+12FO_US.book
+
+198 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DS:DTC P2012 INTAKE MANIFOLD RUNNER CONTROL CIRCUIT LOW (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of tumble generator valve motor.
+Judge as NG when the overcurrent signal is sent from IC after tumble generator valve driving IC diagnosis.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(3)
+
+M
+
+(2)
+
+E
+
+E
+EN-08959
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Tumble generator valve
+
+(3)
+
+Battery
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+
+Enable Conditions
+≥ 10.9 V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+At the main IC, check the sent signal at each timing which occurs just before the tumble generator valve output is set to ON → OFF, and judge open NG when the open NG signal is sent 96 ms × 10 time(s) in a row.
+Judgment Value
+Malfunction Criteria
+Overcurrent NG signal input
+
+Threshold Value
+Low
+
+Time Needed for Diagnosis: 96 ms × 10 time(s)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG when the OK signal is sent.
+Judgment Value
+Malfunction Criteria
+Overcurrent NG signal input
+
+Threshold Value
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-198
+
+12FO_US.book
+
+199 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DT:DTC P2088 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+LOW (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the oil control solenoid.
+Judge as NG when the current is small even though the duty signal is large.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Oil control solenoid control duty
+Oil control solenoid control present current
+
+Threshold Value
+≥ 10.9 V
+≥ 99.61 %
+< 0.306 A
+
+Time Needed for Diagnosis: 2000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Target current value of the oil control solenoid
+|Target current value of the oil control solenoid –
+oil control solenoid control current value|
+
+Threshold Value
+≥ 10.9 V
+≥ 0.14 A
+< 0.08 A
+
+Time Needed for Diagnosis: 2000 ms
+
+GD(H4DO)-199
+
+12FO_US.book
+
+200 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DU:DTC P2089 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+HIGH (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of oil control solenoid.
+Judge as NG when the current is large even though the duty signal is small.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Oil control solenoid control duty
+Oil control solenoid control present current
+
+Threshold Value
+≥ 10.9 V
+<8%
+≥ 0.306 A
+
+Time Needed for Diagnosis: 2000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+|Target current value of the oil control solenoid –
+oil control solenoid control current value|
+
+Threshold Value
+≥ 10.9 V
+< 0.08 A
+
+Time Needed for Diagnosis: 2000 ms
+
+DV:DTC P2092 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT
+LOW (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P2088. <Ref. to GD(H4DO)-199, DTC P2088 INTAKE CAMSHAFT
+POSITION ACTUATOR CONTROL CIRCUIT LOW (BANK 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+
+DW:DTC P2093 INTAKE CAMSHAFT POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 2)
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P2089. <Ref. to GD(H4DO)-200, DTC P2089 INTAKE CAMSHAFT
+POSITION ACTUATOR CONTROL CIRCUIT HIGH (BANK 1), Diagnostic Trouble Code (DTC) Detecting
+Criteria.>
+
+GD(H4DO)-200
+
+12FO_US.book
+
+201 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DX:DTC P2096 POST CATALYST FUEL TRIM SYSTEM TOO LEAN (BANK 1)
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of fuel system from the size of the sub feedback learning value.
+Control the sub feedback learning and judge as NG when the learning value is in the lean zone.
+
+2. COMPONENT DESCRIPTION
+
+(E)
+(3)
+V
+
+(1)
+
+(F)
+
+(A)
+
+(2)
+
+(2)
+
+(C)
+
+(B)
+
+(D)
+
+EN-01696
+
+(A)
+(D)
+
+Electromotive force
+Lean
+
+(B)
+(E)
+
+Air fuel ratio
+Theoretical air fuel ratio
+
+(C)
+(F)
+
+Rich
+Comparative voltage
+
+(1)
+
+Atmosphere
+
+(2)
+
+Exhaust gas
+
+(3)
+
+Electromotive force
+
+3. ENABLE CONDITION
+Secondary Parameters
+Conditions for carrying out the sub feedback learning
+Continuous time when all conditions are established.
+
+Enable Conditions
+Complete
+≥1s
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously when the vehicle is idling or running at a constant speed of 80 km/h (50
+MPH) or more.
+
+GD(H4DO)-201
+

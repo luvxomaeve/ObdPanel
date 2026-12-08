@@ -1,0 +1,596 @@
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Diagnostic Table
+FRONT SUSPENSION
+
+9. General Diagnostic Table
+A: INSPECTION
+1. IMPROPER VEHICLE POSTURE OR IMPROPER WHEEL ARCH HEIGHT
+Possible cause
+(1) Permanent distortion or damage of the coil spring
+(2) Rough operation of strut or shock absorber
+(3) Improper installation of strut or shock absorber
+(4) Installation of the wrong coil spring
+
+Corrective action
+Replace.
+Replace.
+Replace with appropriate parts.
+Replace with appropriate parts.
+
+2. POOR RIDE COMFORT
+1) Large rebound shock
+2) Rocking of the vehicle continues too long after running over bump and hump
+3) Excessive shock in bumping
+Possible cause
+
+Corrective action
+
+(1) Damaged coil spring
+(2) Overinflation of tires
+(3) Improper wheel arch height
+(4) Fault in operation of strut or shock absorber
+(5) Damage or deformation of strut mount or shock absorber mount
+(6) Unsuitable length (maximum or minimum) of strut or shock absorber
+(7) Abnormal deformation or loss of bushing
+(8) Deformation or damage of helper in strut assembly or shock absorber
+(9) Oil leakage from the strut or shock absorber
+
+Replace.
+Adjust.
+Replace the coil springs with new parts.
+Replace.
+Replace.
+Replace with appropriate parts.
+Replace.
+Replace.
+Replace.
+
+3. NOISE
+Possible cause
+(1) Wear or damage of strut or shock absorber component parts
+(2) Loosening of the suspension link installing bolt
+
+Replace.
+Tighten to the specified torque.
+
+(3) Deformation or loss of bushing
+(4) Unsuitable length (maximum or minimum) of strut or shock absorber
+(5) Damaged coil spring
+(6) Wear or damage of the ball joint
+(7) Deformation of the stabilizer clamp
+
+Replace.
+Replace with appropriate parts.
+Replace.
+Replace.
+Replace.
+
+FS-26
+
+Corrective action
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+REAR SUSPENSION
+
+RS
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+Page
+General Description ...................................................................................2
+Wheel Alignment ........................................................................................8
+Rear Stabilizer ............................................................................................9
+Rear Trailing Link .....................................................................................10
+Upper Arm ................................................................................................13
+Rear Shock Absorber ...............................................................................14
+Front Lateral Link .....................................................................................15
+Rear Lateral Link ......................................................................................16
+Rear Sub Frame .......................................................................................17
+General Diagnostic Table .........................................................................19
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+REAR SUSPENSION
+
+1. General Description
+A: SPECIFICATION
+Refer to “Front Suspension” section for rear suspension specifications. <Ref. to FS-2, SPECIFICATION, General Description.>
+NOTE:
+• Front and rear toe-in and front camber can be
+adjusted. Adjust if the toe-in or camber tolerance
+exceeds specifications.
+• Other items indicated in the specifications is not
+equipped with adjustment mechanisms. If other
+items exceed specifications, check the suspension
+parts and connections for deformation. If defective,
+replace with new parts.
+
+B
+
+(1)
+
+A
+FS-00269
+
+(1) Front
+A – B = Positive: Toe-in, Negative: Toe-out
+α = Individual toe angles
+
+RS-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+REAR SUSPENSION
+
+B: COMPONENT
+1. REAR SUSPENSION
+T1
+
+(2)
+
+(22)
+T2
+
+T1
+
+(17)
+
+(1)
+T6
+(3)
+
+(23)
+
+(2)
+
+(25)
+
+(17)
+
+(16)
+
+T2
+(5)
+
+T9
+
+(4)
+T9
+
+(21)
+T3
+(6)
+
+(25)
+T7
+
+(2)
+
+(23)
+
+T6
+
+(20)
+
+T3
+
+(2)
+
+T8
+
+(21)
+
+(13)
+(2)
+(21)
+(14)
+
+(15)
+
+(2)
+
+(19)
+
+(7)
+
+T7
+(9)
+
+(18)
+
+(2)
+
+T7
+
+T4
+
+T6
+
+(12)
+
+(24)
+
+(11)
+
+T6
+
+(10)
+
+(2)
+
+(8)
+
+(25)
+(25)
+
+T9
+T5
+T7
+(25)
+
+(2)
+
+RS-00380
+
+RS-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+REAR SUSPENSION
+(1)
+(2)
+(3)
+(4)
+
+Shock absorber
+Self-locking nut
+Rear stabilizer
+Stabilizer bushing
+
+(14)
+(15)
+(16)
+(17)
+
+(5)
+(6)
+(7)
+(8)
+(9)
+
+Stabilizer clamp
+Stabilizer link
+Rear lateral link
+Rear housing
+Upper arm
+
+(18)
+(19)
+(20)
+(21)
+(22)
+
+(10)
+
+Trailing link
+
+(23)
+
+(11)
+(12)
+(13)
+
+Trailing link bushing
+Front lateral link
+Front lateral link bushing
+
+(24)
+(25)
+
+Snap pin
+Front sub frame support plate
+Rear sub frame
+Rear sub frame stopper plate
+(lower)
+Adjusting bolt
+Adjusting washer
+Rear lateral link bushing
+Flange nut
+Rear vehicle height sensor (models with auto headlight beam leveler only)
+Rear sub frame stopper plate
+(upper)
+Rear housing bushing
+Bolt
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 7.5 (0.76, 5.5)
+T2: 30 (3.06, 22.1)
+T3: 38 (3.87, 28.0)
+T4:
+T5:
+T6:
+T7:
+T8:
+
+60 (6.12, 44.3)
+70 (7.14, 51.6)
+80 (8.16, 59.0)
+90 (9.18, 66.4)
+100 (10.20, 73.8)
+
+T9: 145 (14.79, 106.9)
+
+2. SHOCK ABSORBER
+
+(4)
+(6)
+
+T
+(1)
+
+(2)
+
+(3)
+(5)
+
+(7)
+
+RS-00286
+
+(1)
+(2)
+(3)
+(4)
+
+Mount
+Upper rubber sheet
+Dust cover
+Coil spring
+
+(5)
+(6)
+(7)
+
+Shock absorber
+Self-locking nut
+Helper
+
+RS-4
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T: 25 (2.55, 18.4)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+REAR SUSPENSION
+
+C: CAUTION
+Please clearly understand and adhere to the following general precautions. They must be strictly followed to
+avoid minor or serious injury to the person doing the work or people in the area.
+
+1. CAUTIONS
+• Wear appropriate work clothing, including a helmet, protective goggles and protective shoes when performing any work.
+• Before disposing of shock absorbers, be sure to bleed the gas out completely. Also, do not expose to
+flames or fire.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Use SUBARU genuine grease etc. or equivalent. Do not mix grease etc. of different grades or manufacturers.
+• Before securing a part on a vise, place cushioning material such as wood blocks, aluminum plate, or cloth
+between the part and the vise.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+
+2. OIL
+When handling oil, adhere to the following to prevent unexpected accident.
+• Prepare container and waste cloths when performing work which oil could possibly spill. If oil spills, wipe
+it off immediately to prevent from penetrating into floor or flowing outside, for environmental protection.
+• Follow all government regulations concerning disposal of refuse when disposing.
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+20099AE000
+
+DESCRIPTION
+INSTALLER &
+REMOVER
+
+REMARKS
+Used for replacing the front lateral link bushing.
+
+PRESS
+
+Used for replacing the rear trailing link bushing.
+
+ST20099AE000
+
+499755602
+
+ST-499755602
+
+RS-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+REAR SUSPENSION
+ILLUSTRATION
+
+TOOL NUMBER
+20099AE010
+
+DESCRIPTION
+INSTALLER &
+REMOVER
+
+REMARKS
+Used for replacing the rear lateral link bushing.
+
+20299AG010
+
+BASE
+
+Used for replacing the rear trailing link bushing.
+
+899874100
+
+INSTALLER
+
+Used for replacing the rear trailing link bushing.
+
+20399FG000
+
+STRUT MOUNT
+SOCKET
+
+• Used for removing and installing shock mount.
+• Used for checking torque of shock mount center nut.
+
+28099PA090
+
+OIL SEAL PROTEC- • Used for installing the rear drive shaft to the
+TOR
+rear differential.
+• For oil seal protection
+
+ST20099AE010
+
+ST20299AG010
+
+ST-899874100
+
+ST20399FG000
+
+ST28099PA090
+
+RS-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+REAR SUSPENSION
+ILLUSTRATION
+
+TOOL NUMBER
+20099PA010
+
+DESCRIPTION
+INSTALLER &
+REMOVER
+
+REMARKS
+• Used for replacing the bushing of the rear
+housing.
+• Used together with BUSHING REMOVER
+(20099FG000).
+
+BUSHING
+REMOVER
+
+• Used for replacing the bushing of the rear
+housing.
+• Used together with base part of INSTALLER &
+REMOVER (20099PA010).
+
+ST20099PA010
+
+20099FG000
+
+ST20099FG000
+
+2. GENERAL TOOL
+TOOL NAME
+Alignment tester
+Toe-in gauge
+Jack
+Bearing puller
+Coil spring compressor
+
+REMARKS
+Used for measuring wheel alignment.
+Used for toe-in measurement.
+Used for removing and installing suspension.
+Used for removing bushings.
+Used for disassembling and assembling shock absorber.
+
+RS-7
+

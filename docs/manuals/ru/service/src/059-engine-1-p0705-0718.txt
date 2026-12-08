@@ -1,0 +1,411 @@
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+2. Front Exhaust Pipe
+A: REMOVAL
+CAUTION:
+Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Lift up the vehicle.
+3) Remove the under cover RH. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+4) Disconnect the front oxygen (A/F) sensor connector (A) and rear oxygen sensor connector (B) and remove
+the clip (C) fastening the harness.
+
+(B)
+
+(A)
+
+EX(H4DO)-5
+
+(C)
+EX-02749
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+5) Remove the rear exhaust pipe from center exhaust pipe.
+
+EX-02752
+
+6) Remove the nuts which hold front exhaust pipe onto cylinder heads.
+CAUTION:
+Be careful not to drop the front exhaust pipe and center exhaust pipe assembly.
+
+EX-02750
+
+EX(H4DO)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+7) Remove the bolt which holds center exhaust pipe to hanger bracket.
+
+EX-02753
+
+8) Remove the front exhaust pipe and center exhaust pipe from vehicle as a unit.
+CAUTION:
+• The front exhaust pipe and center exhaust pipe assembly are very heavy. Be careful not to drop the
+exhaust pipes when removing.
+• After removing the front exhaust pipe and center exhaust pipe assembly, do not pull the rear exhaust pipe with excessive force.
+9) Remove the center exhaust pipe from the front exhaust pipe.
+
+EX-02763
+
+10) Remove the front oxygen (A/F) sensor and rear oxygen sensor from front exhaust pipe. <Ref. to
+FU(H4DO)-93, REMOVAL, Front Oxygen (A/F) Sensor.> <Ref. to FU(H4DO)-97, REMOVAL, Rear Oxygen
+Sensor.>
+
+EX(H4DO)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+B: INSTALLATION
+1) Install the front oxygen (A/F) sensor and rear oxygen sensor to the front exhaust pipe. <Ref. to FU(H4DO)94, INSTALLATION, Front Oxygen (A/F) Sensor.> <Ref. to FU(H4DO)-98, INSTALLATION, Rear Oxygen
+Sensor.>
+2) Install the center exhaust pipe to front exhaust pipe.
+NOTE:
+Use a new gasket.
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+
+EX-02763
+
+3) Install the front exhaust pipe and center exhaust pipe as a unit to the vehicle.
+NOTE:
+Use a new gasket.
+4) Temporarily tighten the nuts which hold front exhaust pipe to cylinder heads.
+
+EX-02750
+
+EX(H4DO)-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+5) Install the rear exhaust pipe to center exhaust pipe.
+NOTE:
+Use a new gasket.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+EX-02752
+
+6) Tighten the bolts which secure the center exhaust pipe to the hanger bracket.
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+
+EX-02753
+
+EX(H4DO)-9
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+7) Tighten the nuts which hold front exhaust pipe to cylinder heads.
+Tightening torque:
+30 N·m (3.1 kgf-m, 22.1 ft-lb)
+
+EX-02750
+
+8) Connect the front oxygen (A/F) sensor connector (A) and rear oxygen sensor connector (B), and fasten
+the harness with the clip (C).
+
+(B)
+
+(A)
+
+(C)
+
+9) Install the under cover RH. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+10) Lower the vehicle.
+
+EX(H4DO)-10
+
+EX-02749
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Exhaust Pipe
+EXHAUST
+
+11) Connect the battery ground terminal.
+
+SC-02510
+
+C: INSPECTION
+1) Check the connections and welded parts for exhaust leaks.
+2) Make sure there are no holes or rusting.
+
+EX(H4DO)-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Center Exhaust Pipe
+EXHAUST
+
+3. Center Exhaust Pipe
+A: REMOVAL
+After removing the center exhaust pipe and front exhaust pipe as a unit, separate them. Refer to “Front Exhaust Pipe” for the removal procedure. <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+
+B: INSTALLATION
+Install the center exhaust pipe and front exhaust pipe as one unit. Refer to “Front Exhaust Pipe” for the installation procedure. <Ref. to EX(H4DO)-8, INSTALLATION, Front Exhaust Pipe.>
+
+C: INSPECTION
+1) Check the connections and welded parts for exhaust leaks.
+2) Make sure there are no holes or rusting.
+
+EX(H4DO)-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Exhaust Pipe
+EXHAUST
+
+4. Rear Exhaust Pipe
+A: REMOVAL
+CAUTION:
+Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+1) Lift up the vehicle.
+2) Remove the center exhaust pipe from rear exhaust pipe.
+
+EX-02752
+
+3) Remove the muffler from rear exhaust pipe.
+CAUTION:
+Be careful not to drop the rear exhaust pipe.
+
+EX-02754
+
+4) Apply a coat of spray type lubricant to the mating area of cushion rubber.
+
+EX(H4DO)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Exhaust Pipe
+EXHAUST
+
+5) Remove the rear exhaust pipe from the cushion rubber.
+CAUTION:
+Be careful not to let the muffler contact the rear bumper.
+
+EX-02802
+
+B: INSTALLATION
+1) Apply a coat of spray type lubricant to the mating area of cushion rubber.
+2) Install the rear exhaust pipe to cushion rubber.
+NOTE:
+After assembling, degrease the lubricant which was applied to the cushion rubber while removing/installing.
+
+EX-02802
+
+EX(H4DO)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Exhaust Pipe
+EXHAUST
+
+3) Install the rear exhaust pipe to the muffler.
+NOTE:
+Use a new gasket and self-locking nut.
+Tightening torque:
+48 N·m (4.9 kgf-m, 35.4 ft-lb)
+
+EX-02754
+
+4) Install the center exhaust pipe to rear exhaust pipe.
+NOTE:
+Use a new gasket.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+EX-02752
+
+5) Lower the vehicle.
+
+C: INSPECTION
+1) Check the connections and welded parts for exhaust leaks.
+2) Make sure there are no holes or rusting.
+3) Check the cushion rubber for wear or crack.
+
+EX(H4DO)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Muffler
+EXHAUST
+
+5. Muffler
+A: REMOVAL
+CAUTION:
+Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+1) Lift up the vehicle.
+2) Remove the rear exhaust pipe from the muffler.
+
+EX-02754
+
+3) Apply a coat of spray type lubricant to the mating area of cushion rubber.
+4) Remove the muffler from the cushion rubber.
+CAUTION:
+Be careful not to drop the muffler during removal.
+
+EX-02803
+
+EX(H4DO)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Muffler
+EXHAUST
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+• Use a new gasket and self-locking nut.
+• After assembling, degrease the lubricant which was applied to the cushion rubber while removing/installing.
+Tightening torque:
+48 N·m (4.9 kgf-m, 35.4 ft-lb)
+
+C: INSPECTION
+1) Check the connections and welded parts for exhaust leaks.
+2) Make sure there are no holes or rusting.
+3) Check the cushion rubber for wear or crack.
+
+EX(H4DO)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Muffler
+EXHAUST
+
+EX(H4DO)-18
+

@@ -1,0 +1,625 @@
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Hub Unit Bearing
+DRIVE SHAFT SYSTEM
+
+6. Rear Hub Unit Bearing
+
+8) Remove the rear hub unit bearing.
+
+A: REMOVAL
+
+CAUTION:
+• Be careful not to damage the magnetic encoder.
+• Do not get closer the tool which charged
+magnetism to magnetic encoder.
+
+1) Disconnect the ground cable from battery.
+2) Lift up the vehicle, and then remove the rear
+wheels.
+3) Lift the crimped section of axle nut.
+
+(2)
+(1)
+
+DS-00251
+DS-00038
+
+(1) Magnetic encoder
+(2) Rear hub unit bearing
+
+4) Remove the axle nut using a socket wrench
+while depressing the brake pedal.
+CAUTION:
+Remove the wheel before loosening the axle
+nut. Failure to follow this rule may damage the
+wheel bearings.
+5) Remove the disc brake caliper from the rear
+housing, and suspend it from vehicle using a string.
+
+DS-00360
+
+FU-03358
+
+NOTE:
+If it is hard to remove, use the ST.
+ST1 926470000 AXLE SHAFT PULLER
+ST2 28099PA110 AXLE SHAFT PULLER
+PLATE
+
+6) Remove the rear disc rotor.
+7) Remove the four bolts from the rear housing.
+ST1
+
+ST2
+
+DS-00122
+
+DS-00414
+
+DS-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Hub Unit Bearing
+DRIVE SHAFT SYSTEM
+
+B: INSTALLATION
+1) Aligning with the mounting hole of the rear brake
+back plate, temporarily tighten the rear hub unit
+bearing to the rear housing.
+CAUTION:
+• Be careful not to damage the magnetic encoder.
+• Do not get closer the tool which charged
+magnetism to magnetic encoder.
+(2)
+
+7) While pressing the brake pedal, tighten the new
+axle nuts to the specified torque.
+CAUTION:
+• Do not install wheel and let it touch the
+ground before tightening the axle nut. Failure to
+follow this rule may damage the axle bearing.
+• Do not overtighten the nuts as this may damage the axle bearing.
+Tightening torque:
+190 N·m (19.37 kgf-m, 140.1 ft-lb)
+8) After tightening the axle nut, lock it securely.
+
+(1)
+
+DS-00251
+
+(1) Magnetic encoder
+(2) Rear hub unit bearing
+
+DS-00048
+
+9) Install the rear wheels.
+
+2) Tighten the four bolts of the rear housing.
+
+Tightening torque:
+100 N·m (10.20 kgf-m, 73.8 ft-lb)
+
+C: DISASSEMBLY
+Using the ST and a hydraulic press, push out the
+hub bolts.
+CAUTION:
+• Be careful not to hammer the hub bolts. This
+may deform the hub.
+• Do not reuse the hub bolt.
+ST 28399AG000 HUB STAND
+
+DS-00414
+
+NOTE:
+Since the hub unit bearing can not be disassembled, only hub bolts can be removed.
+
+Tightening torque:
+65 N·m (6.63 kgf-m, 47.9 ft-lb)
+3) Tighten the new axle nut temporarily.
+CAUTION:
+Use new axle nuts.
+4) Install the rear disc rotor.
+5) Install the disc brake caliper on the rear housing.
+
+(1)
+
+Tightening torque:
+66 N·m (6.73 kgf-m, 48.7 ft-lb)
+6) Install the brake hose bracket and rear ABS
+wheel speed sensor.
+Tightening torque:
+Brake hose bracket
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+Rear ABS wheel speed sensor
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+ST
+
+DS-00254
+
+(1) Rear hub unit bearing
+
+DS-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Hub Unit Bearing
+DRIVE SHAFT SYSTEM
+
+D: ASSEMBLY
+1) Attach the hub to the ST securely.
+ST 927080000
+HUB STAND
+(1)
+
+ST
+DS-00255
+
+(1) Rear hub unit bearing
+
+2) Using a press, press the new hub bolts until their
+seating surfaces contact the hub.
+NOTE:
+Use the 12 mm (0.47 in) dia. holes in the HUB
+STAND to prevent bolts from tilting.
+
+E: INSPECTION
+1) Moving the rear tire up and down by hand, check
+there is no backlash in bearing, and check the
+wheel rotates smoothly.
+
+DS-00183
+
+2) Inspect the lean of axis direction using a dial
+gauge. Replace the hub bearing if the play exceeds
+the limit value.
+Service limit:
+Maximum: 0.05 mm (0.0020 in)
+
+DS-00062
+
+DS-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Drive Shaft
+DRIVE SHAFT SYSTEM
+
+7. Front Drive Shaft
+
+9) Using a bar, remove the front drive shaft from
+transmission.
+
+A: REMOVAL
+1) Lift up the vehicle, and then remove the front
+wheels.
+2) Lift the crimped section of axle nut.
+
+CAUTION:
+Be careful not to allow the bar to damage holder
+area.
+
+B: INSTALLATION
+1) Replace the differential side retainer oil seal with
+a new part.
+NOTE:
+After pulling out the drive shaft, be sure to replace
+with a new oil seal.
+
+DS-00038
+
+3) Remove the axle nut using a socket wrench
+while depressing the brake pedal.
+CAUTION:
+Remove the wheel before loosening the axle
+nut. Failure to follow this rule may damage the
+wheel bearings.
+4) Drain gear oil from the transmission. (MT model)
+5) Drain differential gear oil from the transmission.
+(AT model)
+6) Remove the stabilizer link from front arm.
+7) Disconnect the front arm ball joint from the housing.
+
+4AT model: <Ref. to 4AT-51, REPLACEMENT,
+Differential Side Retainer Oil Seal.>
+5MT model: <Ref. to 5MT-33, REPLACEMENT,
+Differential Side Retainer Oil Seal.>
+2) Insert the EBJ into the hub spline.
+3) Draw the drive shaft into specified position.
+CAUTION:
+Do not hammer drive shaft when installing it.
+4) Tighten the axle nut temporarily.
+5) Using the ST, install the front drive shaft to transmission.
+ST 28399SA010 OIL SEAL PROTECTOR
+
+ST
+AT-00110
+
+6) Connect the front arm ball joint to the housing.
+FS-00106
+
+8) Remove the front drive shaft assembly. If it is
+hard to remove, use ST1 and ST2.
+ST1 926470000 AXLE SHAFT PULLER
+ST2 28099PA110 AXLE SHAFT PULLER
+PLATE
+
+Tightening torque:
+50 N·m (5.10 kgf-m, 36.9 ft-lb)
+7) Install the stabilizer link.
+CAUTION:
+Be sure to use a new self-locking nut.
+Tightening torque:
+38 N·m (3.87 kgf-m, 28.0 ft-lb)
+
+ST1
+
+ST2
+DS-00145
+
+DS-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Drive Shaft
+DRIVE SHAFT SYSTEM
+
+8) While pressing the brake pedal, tighten the new
+axle nuts to the specified torque.
+
+3) Remove the snap ring from PTJ outer race.
+
+CAUTION:
+• Do not install wheel and let it touch the
+ground before tightening the axle nut. Failure to
+follow this rule may damage the axle bearing.
+• Do not overtighten the nuts as this may damage the axle bearing.
+Tightening torque:
+220 N·m (22.43 kgf-m, 162.3 ft-lb)
+9) After tightening axle nut, lock it securely.
+10) Fill the transmission with gear oil. (MT model)
+11) Fill the transmission with differential gear oil.
+(AT model)
+12) Install the front wheels.
+Tightening torque:
+100 N·m (10.20 kgf-m, 73.8 ft-lb)
+
+C: DISASSEMBLY
+
+DS-00108
+
+4) Remove the PTJ outer race from shaft assembly.
+5) Wipe off grease.
+CAUTION:
+The grease is a special type of grease. Do not
+mix with other grease.
+6) Place alignment marks on the roller kit and trunnion.
+
+1) Place alignment marks on the shaft and outer
+race.
+
+DS-00106
+
+2) Remove the PTJ boot band and boot.
+CAUTION:
+Be careful not to damage the boot.
+
+DS-00109
+
+7) Remove the roller kit from trunnion.
+CAUTION:
+Be careful with the roller kit position.
+DS-00107
+
+DS-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Drive Shaft
+DRIVE SHAFT SYSTEM
+
+8) Place alignment marks on the trunnion and
+shaft.
+
+DS-00110
+
+9) Remove the snap ring and trunnion.
+CAUTION:
+Be sure to wrap shaft splines with vinyl tape to
+protect the boot from scratches.
+
+D: ASSEMBLY
+1) Roll up a thick piece of paper to a size where the
+shaft can pass through, and affix with tape to form
+a cylinder.
+2) Attach a new O-ring on this cylinder.
+CAUTION:
+• Always use a new O-ring.
+• Be careful that the O-ring does not become
+scratched and that there are no foreign objects
+attached to it.
+• Make sure to install the O-ring so that it does
+not twist as much as possible.
+• Do not stretch the O-ring to 30 mm (1.18 in)
+inner diameter or more.
+
+(1)
+
+(2)
+
+DS-00451
+
+(1) O-ring
+(2) Cylinder made with thick paper, etc.
+
+DS-00111
+
+10) Remove the PTJ boot.
+11) Remove the O-ring from the groove of the
+shaft.
+
+3) Pass the cylinder material onto the shaft, and
+slide in the direction of the shaft axis.
+
+NOTE:
+The EBJ is a non-disassembly part, so the axle disassembly stops here.
+(1)
+(2)
+(3)
+DS-00452
+
+(1) Cylinder material
+(2) O-ring
+(3) Shaft
+
+4) Clean the shaft boot groove, and wipe off the
+grease.
+
+DS-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Drive Shaft
+DRIVE SHAFT SYSTEM
+
+5) Slide the cylinder material near the shaft boot
+groove, and move the O-ring from the cylinder material onto the shaft boot groove.
+CAUTION:
+• Attach the O-ring to the shaft boot groove
+center.
+• Be careful that the O-ring does not become
+scratched and that there are no foreign objects
+attached to it.
+• Make sure to install the O-ring so that it does
+not twist as much as possible.
+• With the O-ring attached, do not wash with
+kerosene, gasoline, etc.
+(1)
+
+(2)
+
+(3)
+
+DS-00110
+
+10) Attach the snap ring to the shaft.
+CAUTION:
+Confirm that the snap ring is completely fitted
+in the shaft groove.
+11) Fill 100 to 110 g (3.53 to 3.88 oz) of specified
+grease into the interior of the PTJ outer race.
+
+(1)
+
+Grease:
+NKG302
+12) Apply a thin coat of specified grease to the roller kit and trunnion.
+13) Match the alignment marks of the roller kit and
+trunnion, and attach the roller kit.
+
+(4)
+DS-00453
+
+(1)
+(2)
+(3)
+(4)
+
+9) Match the alignment marks, and attach the trunnion onto the shaft.
+
+Shaft
+Cylinder material
+O-ring
+Boot groove
+
+CAUTION:
+Be careful with the roller kit position.
+
+6) Pass the PTJ small diameter boot band through
+the shaft.
+7) Wrap vinyl tape around the splines of the shaft.
+CAUTION:
+To prevent damage to the boots, make sure to
+always wrap with vinyl tape for protection.
+8) Install a new PTJ boot.
+CAUTION:
+Make sure to fit securely on the boot groove of
+the shaft.
+(1)
+
+(2)
+
+DS-00109
+(3)
+
+DS-00454
+
+(1) PTJ boot
+(2) O-ring
+(3) Boot groove
+
+DS-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Drive Shaft
+DRIVE SHAFT SYSTEM
+
+ST
+
+28099AC000 BOOT BAND PLIER
+Y
+ONL
+
+14) Match the alignment marks of the shaft and
+outer race, and attach the outer race.
+
+(C)
+
+(B)
+
+(A)
+
+(D)
+
+ST
+
+(E)
+DS-00120
+
+DS-00106
+
+(A)
+(B)
+(C)
+(D)
+(E)
+
+15) Install the snap ring in the groove of the PTJ
+outer race.
+CAUTION:
+Pull the shaft lightly and make sure that the
+snap ring is completely fitted in the groove.
+16) Apply an even coat of the specified grease 30
+to 40 g (1.06 to 1.41 oz) to the entire inner surface
+of boot.
+17) Attach the PTJ boot taking care not to twist it.
+CAUTION:
+• Clean the large end of PTJ boot and the boot
+groove well, and remove the grease and other
+substances.
+• When installing the PTJ boot, position the
+outer race of the PTJ at center of the stroke.
+18) Set the new boot band at the specified position.
+19) Tighten the boot bands using ST, torque
+wrench and socket flex handle.
+CAUTION:
+The large boot band is to be tightened so that
+the omega shaped part is at the position indicated in the figure below.
+(1)
+(2)
+
+Large boot band
+Boot
+Torque wrench
+Socket flex handle
+Outer race
+
+Tightening torque:
+Large boot band
+178 N·m (18.15 kgf-m, 131.3 ft-lb)
+Small boot band
+145 N·m (14.79 kgf-m, 106.9 ft-lb)
+20) Extend and retract the PTJ repeatedly so that
+grease is spread evenly.
+
+E: INSPECTION
+Check the removed parts for damage, wear, corrosion etc. If faulty, repair or replace.
+• PTJ (pillow tripod joint)
+Check for seizure, corrosion, damage, wear and
+excessive play.
+• EBJ (high-efficiency compact ball fixed joint)
+Check for seizure, corrosion, damage and excessive play.
+• Shaft
+Check for excessive bending, twisting, damage
+and wear.
+• Boot
+Check for wear, warping, breakage and scratches.
+• Grease
+Check for discoloration and fluidity.
+
+(3)
+DS-00456
+
+(1) Omega shaped part
+(2) Boot band
+(3) Outer race
+
+DS-30
+

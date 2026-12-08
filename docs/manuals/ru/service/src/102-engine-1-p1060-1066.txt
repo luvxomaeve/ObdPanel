@@ -1,0 +1,879 @@
+12FO_US.book
+
+188 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+3
+
+Step
+Check
+CHECK WAVEFORM DATA ON THE SUBA- Is a normal waveform disRU SELECT MONITOR (WHILE IDLING).
+played?
+1) Run the engine at idle.
+2) In the condition of step 1), use the Subaru
+Select Monitor to read the waveform data.
+• At normal condition
+
+Yes
+Go to step 4.
+
+1
+
+No
+• The waveform is
+displayed at abnormal condition 1: Go
+to step 4.
+• The waveform is
+displayed at abnormal condition 2: Go
+to step 5.
+
+REAR OXYGEN
+SENSOR VOLTAGE
+(V)
+
+0
+10 sec/div
+
+EN-06668
+
+• At abnormal condition 1 (numerous inversion)
+1
+
+REAR OXYGEN
+SENSOR VOLTAGE
+(V)
+
+0
+10 sec/div
+
+EN-06669
+
+• At abnormal condition 2 (noise input)
+1
+
+REAR OXYGEN
+SENSOR VOLTAGE
+(V)
+
+0
+10 sec/div
+
+4
+
+5
+
+EN-06670
+
+CHECK CATALYTIC CONVERTER.
+
+Is the catalytic converter dam- Replace the cataaged?
+lytic converter.
+<Ref. to
+EC(H4DO)-7,
+Front Catalytic
+Converter.>
+CHECK REAR OXYGEN SENSOR CONNEC- Has water entered the connec- Completely
+TOR AND COUPLING CONNECTOR.
+tor?
+remove any water
+inside.
+
+EN(H4DO)(diag)-188
+
+Go to step 5.
+
+Go to step 6.
+
+12FO_US.book
+
+189 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+6
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 7.
+REAR OXYGEN SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM and
+rear oxygen sensor.
+3) Measure the resistance of harness between
+ECM and rear oxygen sensor connector.
+Connector & terminal
+(B136) No. 20 — (E22) No. 3:
+(B135) No. 30 — (E22) No. 4:
+
+7
+
+CHECK HARNESS BETWEEN ECM AND
+REAR OXYGEN SENSOR CONNECTOR.
+1) Connect the connector to ECM.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between rear oxygen
+sensor connector and chassis ground.
+Connector & terminal
+(E22) No. 3 (+) — Chassis ground (–):
+
+Is the voltage 0.2 — 0.5 V?
+
+8
+
+CHECK REAR OXYGEN SENSOR SHIELD.
+1) Turn the ignition switch to OFF.
+2) Expose the rear oxygen sensor connector
+body side harness sensor shield.
+3) Measure the resistance between sensor
+shield and chassis ground.
+
+Is the resistance less than 1 Ω? Replace the rear
+oxygen sensor.
+<Ref. to
+FU(H4DO)-97,
+Rear Oxygen Sensor.>
+
+EN(H4DO)(diag)-189
+
+Go to step 8.
+
+No
+Repair the harness
+and connector.
+NOTE:
+Repair the following locations.
+• Open circuit in
+harness between
+ECM and rear oxygen sensor connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+Repair the following locations.
+• Open circuit in
+harness between
+ECM and rear oxygen sensor connector
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Repair the open
+circuit of rear oxygen sensor harness.
+
+12FO_US.book
+
+190 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BQ:DTC P0441 EVAPORATIVE EMISSION CONT. SYS. INCORRECT PURGE
+FLOW
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-130, DTC P0441 EVAPORATIVE EMISSION CONT.
+SYS. INCORRECT PURGE FLOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+3
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DO)(diag)86, List of Diagnostic Trouble Code
+(DTC).>
+Go to step 3.
+Replace the purge
+control solenoid
+valve. <Ref. to
+EC(H4DO)-21,
+Purge Control
+Solenoid Valve.>
+
+CHECK PURGE CONTROL SOLENOID
+Does the purge control soleVALVE.
+noid valve operate?
+Operate the purge control solenoid valve using
+the Subaru Select Monitor.
+NOTE:
+Refer to “Compulsory Valve Operation Check
+Mode” for more operation procedures. <Ref. to
+EN(H4DO)(diag)-56, Compulsory Valve Operation Check Mode.>
+CHECK EVAPORATIVE EMISSION CONAre there holes, cracks, clog- Repair or replace Repair the poor
+TROL SYSTEM LINE.
+ging, or disconnection, miscon- the hoses or pipes. contact of ECM
+1) Turn the ignition switch to OFF.
+nection of hoses or pipes in
+connector.
+2) Check the delivery (test) mode connector is evaporative emission control
+disconnected.
+system?
+
+EN(H4DO)(diag)-190
+
+s12usen068.fm
+
+191 ページ
+
+２０１５年１１月１７日
+
+火曜日
+
+午後７時５４分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BR:DTC P0451 EVAPORATIVE EMISSION SYSTEM PRESSURE SENSOR/
+SWITCH RANGE/PERFORMANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-133, DTC P0451 EVAPORATIVE EMISSION SYSTEM
+PRESSURE SENSOR/SWITCH RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DO)(diag)86, List of Diagnostic Trouble Code
+(DTC).>
+CHECK CURRENT DATA.
+Is the difference with the actual Replace the part
+Even if DTC is
+1) Turn the ignition switch to ON (engine OFF). atmospheric pressure 2.1 kPa that showed larger detected, the cir2) Using the Subaru Select Monitor or general (15.8 mmHg, 0.6 inHg) or
+deviation from the cuit has returned to
+scan tool, read the value in «Atmosphere Pres- more?
+actual atmospheric a normal condition
+sure» and «Mani. Absolute Pressure», and
+pressure than the at this time. Reprocompare them with the actual atmospheric
+other.
+duce the failure,
+pressure.
+• If deviations in
+and then perform
+value for «Atmothe diagnosis
+NOTE:
+sphere Pressure» again.
+• Subaru Select Monitor
+is larger: Replace NOTE:
+For detailed operation procedures, refer to
+the leak check
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+In this case, temvalve assembly.
+to EN(H4DO)(diag)-35, Subaru Select Moniporary poor con<Ref. to
+tor.>
+tact of connector,
+EC(H4DO)-40,
+• General scan tool
+temporary open or
+Leak Check Valve short circuit of harFor detailed operation procedures, refer to the
+Assembly.>
+general scan tool operation manual.
+ness may be the
+• If deviations in
+• To read the actual atmospheric pressure,
+cause.
+value for «Mani.
+connect the Subaru Select Monitor or general
+Absolute Presscan tool to the other known good vehicle.
+sure» is larger:
+Replace the manifold absolute pressure sensor. <Ref.
+to FU(H4DO)-73,
+Manifold Absolute
+Pressure Sensor.>
+
+EN(H4DO)(diag)-191
+
+12FO_US.book
+
+192 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BS:DTC P0452 EVAPORATIVE EMISSION SYSTEM PRESSURE SENSOR/
+SWITCH LOW
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-135, DTC P0452 EVAPORATIVE EMISSION SYSTEM
+PRESSURE SENSOR/SWITCH LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+
+D: B137
+
+B22
+
+C21
+
+C: B136
+
+B4
+
+D27
+
+B: B135
+
+B30
+
+ECM
+
+B220
+
+B83
+
+*
+*
+20
+
+23
+
+19
+
+22
+
+21
+
+18
+
+B99
+R3
+
+VACUUM
+PUMP
+
+SWITCHING
+VALVE
+
+8
+
+7
+
+6
+
+5
+
+1
+
+4
+
+R400
+
+3
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+PRESSURE
+SENSOR
+
+LEAK CHECK VALVE ASSY
+
+B: B135
+B83
+1 2 3
+4 5 6
+
+B220
+
+B99
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+C: B136
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+D: B137
+
+R400
+1 2 3 4
+5 6 7 8
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08831
+
+EN(H4DO)(diag)-192
+
+12FO_US.book
+
+193 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value in «Atmosphere
+Go to step 2.
+1) Turn the ignition switch to ON.
+Pressure» 34 kPa (255 mmHg,
+2) Read the value of «Atmosphere Pressure» 10 inHg) or less?
+using the Subaru Select Monitor or a general
+scan tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+2
+
+CHECK POWER SUPPLY OF LEAK CHECK Is the voltage 4.5 V or more?
+VALVE ASSEMBLY.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the leak
+check valve assembly.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between the leak
+check valve assembly connector and chassis
+ground.
+Connector & terminal
+(R400) No. 6 (+) — Chassis ground (–):
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 4.
+LEAK CHECK VALVE ASSEMBLY CONNEC- more?
+TOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 21 — Chassis ground:
+Is there poor contact in the leak Repair the poor
+CHECK FOR POOR CONTACT.
+check valve assembly connec- contact in the leak
+Check for poor contact of leak check valve
+check valve
+tor?
+assembly connector.
+assembly connector.
+
+4
+
+EN(H4DO)(diag)-193
+
+Go to step 3.
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and the leak
+check valve assembly connector
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+ECM and leak
+check valve
+assembly connector.
+
+Replace the leak
+check valve
+assembly. <Ref. to
+EC(H4DO)-40,
+Leak Check Valve
+Assembly.>
+
+12FO_US.book
+
+194 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BT:DTC P0453 EVAPORATIVE EMISSION SYSTEM PRESSURE SENSOR/
+SWITCH HIGH
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-137, DTC P0453 EVAPORATIVE EMISSION SYSTEM
+PRESSURE SENSOR/SWITCH HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+
+D: B137
+
+B22
+
+C21
+
+C: B136
+
+B4
+
+D27
+
+B: B135
+
+B30
+
+ECM
+
+B220
+
+B83
+
+*
+*
+20
+
+23
+
+19
+
+22
+
+21
+
+18
+
+B99
+R3
+
+VACUUM
+PUMP
+
+SWITCHING
+VALVE
+
+8
+
+7
+
+6
+
+5
+
+1
+
+4
+
+R400
+
+3
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+
+PRESSURE
+SENSOR
+
+LEAK CHECK VALVE ASSY
+
+B: B135
+B83
+1 2 3
+4 5 6
+
+B220
+
+B99
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+C: B136
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+D: B137
+
+R400
+1 2 3 4
+5 6 7 8
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+EN-08831
+
+EN(H4DO)(diag)-194
+

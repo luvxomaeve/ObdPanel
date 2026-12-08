@@ -1,0 +1,1660 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+SPECIFICATIONS
+
+SPC
+1.
+
+Page
+Forester ......................................................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Forester
+SPECIFICATIONS
+
+1. Forester
+A: DIMENSION
+2.5 L
+AWD
+
+Model
+Non-turbo
+Overall length
+Overall width
+
+mm (in)
+mm (in)
+
+Total height (at C.W.)
+
+mm (in)
+
+Front
+
+mm (in)
+
+Rear
+
+mm (in)
+
+Front
+Rear
+Front
+Rear
+
+mm (in)
+mm (in)
+mm (in)
+mm (in)
+mm (in)
+mm (in)
+mm (in)
+mm (in)
+
+Head-room
+Compartment
+Leg room
+Shoulder room
+Wheelbase
+Front
+Rear
+
+Tread
+Minimum road clearance
+
+Turbo
+
+4,560 (179.5)
+1,780 (70.1)
+Models without roof rail:
+1,675 (65.9)
+1,700 (66.9)
+Models with roof rail:
+1,700 (66.9)
+1,012 (39.8)
+992 (39.0)*1
+998 (39.3)
+938 (36.9)*1
+1,108 (43.6)
+856 (33.7)
+1,356 (53.4)
+1,361 (53.6)
+2,615 (103.0)
+1,530 (60.2)
+1,530 (60.2)
+220 (8.7)
+225 (8.9)
+
+*1: Model with sunroof
+
+B: ENGINE
+Model
+
+2.5 L non-turbo
+2.5 L turbo
+Horizontally opposed, liquid cooled, 4-cylinder,
+4-stroke gasoline engine
+
+Engine type
+Valve system mechanism
+
+Method
+Number of valves
+
+DOHC
+Intake 2/Exhaust 2
+
+Bore × stroke
+
+mm (in)
+
+Displacement
+
+cm3 (cu in)
+
+Compression ratio
+Ignition order
+Idling speed [at neutral position on
+MT, or “P” or “N” position on AT]
+Maximum output
+Maximum torque
+
+DOHC
+
+rpm
+kW (HP)/rpm
+N·m (kgf-m, ft-lb)/rpm
+
+94.0 × 90.0
+(3.70 × 3.54)
+
+99.5 × 79
+(3.92 × 3.11)
+
+2,498 (152.43)
+10.0
+
+2,457 (149.93)
+8.4
+
+1—3—2—4
+AT: 675±100
+700±100
+MT: 650±100
+126 (170)/5,800
+167 (224)/5,200
+235 (24.0, 174)/4,100
+307 (31.3, 226)/2,800
+
+C: ELECTRICAL
+Model
+Ignition timing/Idle speed
+Spark plug
+Generator
+
+BTDC/rpm
+
+Type and capacity (5HR)
+Battery
+CCA
+
+2.5 L non-turbo
+2.5 L turbo
+AT: 16°±10/675, MT: 16°±10/650
+17°±10/700
+NGK: SILZKAR7B11
+NGK: SILFR6A
+12 V — 110 A
+12 V — 110 A
+MT: 12 V — 48 AH (55D23L)
+AT: 12 V — 52 AH (65D23L)
+390 A (55D23L)
+430 A (65D23L)
+
+SPC-2
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Forester
+SPECIFICATIONS
+
+D: TRANSMISSION
+1. MT
+Model
+Transmission
+Clutch type
+1st
+2nd
+3rd
+4th
+5th
+Rev.
+Type
+Gear ratio
+Type
+Gear ratio
+Type
+Gear ratio
+
+Gear ratio
+
+Reduction gear (Front)
+
+2.5 L non-turbo
+5MT
+DSPD
+3.454
+2.062
+1.448
+1.088
+0.780
+3.333
+Hypoid
+4.111
+Helical
+1.000
+Hypoid
+4.111
+
+Final deceleration
+Transfer reduction
+
+Reduction gear (Rear)
+Final deceleration
+5MT: 5-forward speeds and 1-reverse with synchromesh
+DSPD: Dry Single Plate Diaphragm
+
+2. AT
+Model
+Transmission
+Clutch type
+
+Gear ratio
+
+First deceleration
+Reduction gear (Front)
+Final deceleration
+Reduction gear (Rear)
+
+Final deceleration
+
+1st
+2nd
+3rd
+4th
+Rev.
+Type
+Gear ratio
+Type
+Gear ratio
+Type
+Gear ratio
+
+4AT: Electronically controlled fully-automatic, 4-forward speeds and 1-reverse
+TCC: Torque Converter Clutch
+
+SPC-3
+
+2.5 L non-turbo
+4AT
+TCC
+2.785
+1.545
+1.000
+0.694
+2.272
+
+2.5 L turbo
+4AT
+TCC
+2.785
+1.545
+1.000
+0.694
+2.272
+Helical
+
+1.000
+
+1.000
+Hypoid
+
+4.444
+
+4.111
+Hypoid
+
+4.444
+
+4.111
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Forester
+SPECIFICATIONS
+
+E: STEERING
+Type
+Turns, lock to lock
+Minimum turning diameter
+
+m (ft)
+
+Rack and Pinion, Integral
+3.2
+10.6 (34.8)
+11.4 (37.4)
+
+Curb to curb
+Wall to wall
+
+F: SUSPENSION
+Front
+Rear
+
+Macpherson strut type independent suspension
+Double-wishbone type independent suspension
+
+G: BRAKE
+Service brake system
+Front
+Rear
+Parking brake
+
+Dual circuit hydraulic with vacuum suspended power unit
+Ventilated disc brake
+Disc brake
+Mechanical on rear brakes
+
+H: TIRE
+2.5X, 2.5X Plus, 2.5X PREMIUM,
+2.5XT, 2.5XT LIMITED,
+2.5X LIMITED, 2.5X LIMITED Plus
+2.5XT LIMITED Plus
+1/ JJ
+16 × 6 2
+17 × 7JJ
+16 × 61/2J
+17 × 7JJ
+17 × 7J
+17 × 7J
+P215/65R16 96H
+P225/55R17 95H
+P225/55R17 95H
+Steel belted radial, tubeless
+
+Model
+
+Wheel size
+
+Tire size
+Type
+
+I:
+
+CAPACITY
+
+Model
+Transmission
+Fuel tank
+
+2 (US gal, Imp gal)
+Total capacity (at overhaul)
+
+2.5 L non-turbo
+5MT
+4AT
+64 (16.9, 14.1)
+6.1 (6.4, 5.4)
+
+2.5 L turbo
+4AT
+5.0 (5.3, 4.4)
+
+When replacing
+engine oil and oil
+filter
+
+5.2
+(5.5, 4.6)
+
+4.2
+(4.4, 3.7)
+
+2 (US qt, Imp qt)
+
+When replacing
+engine oil only
+
+5.0 (5.3, 4.4)
+
+4.0 (4.2, 3.5)
+
+Transmission oil
+
+2 (US qt, Imp qt)
+
+3.5
+(3.7, 3.1)
+
+ATF
+
+2 (US qt, Imp qt)
+
+—
+
+Front differential gear oil
+
+2 (US qt, Imp qt)
+
+—
+
+Rear differential gear oil
+Power steering fluid
+
+2 (US qt, Imp qt)
+2 (US qt, Imp qt)
+
+Engine coolant
+
+2 (US qt, Imp qt)
+
+Engine oil
+Filling amount of engine oil
+
+SPC-4
+
+7.1
+(7.5, 6.2)
+
+—
+9.3 — 9.6
+(9.8 — 10.1, 8.2 — 8.4)
+1.1 — 1.3
+(1.2 — 1.4, 1.0 — 1.1)
+0.8 (0.8, 0.7)
+0.7 (0.7, 0.6)
+7.0
+8.0
+(7.4, 6.2)
+(8.5, 7.0)
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Forester
+SPECIFICATIONS
+
+J: WEIGHT
+1. NON-TURBO MODEL
+Option code*1
+Engine type
+Grade
+Transmission
+Vehicle weight
+(C.W.)
+
+4X
+X
+
+Front axle
+
+Total
+Front axle
+Rear axle
+
+Gross vehicle weight (G.V.W.)
+Option
+
+IO
+
+3X
+
+OX
+DF
+2.5 L non-turbo
+
+BS
+
+X Plus
+
+UF
+
+UI
+
+61
+
+X PREMIUM
+5MT
+
+Rear axle
+
+Total axle
+weight
+(G.A.W.)
+
+3O
+
+810
+810
+810
+810
+810
+820
+815
+820
+820
+820
+(1,785) (1,785) (1,785) (1,785) (1,785) (1,810) (1,795) (1,810) (1,810) (1,810)
+665
+670
+665
+670
+665
+675
+675
+675
+675
+675
+kg (lb)
+(1,465) (1,475) (1,465) (1,475) (1,465) (1,490) (1,490) (1,490) (1,490) (1,490)
+1,475 1,480 1,475 1,480 1,475 1,495
+1490
+1,495 1,495 1,495
+kg (lb)
+(3,250) (3,260) (3,250) (3,260) (3,250) (3,300) (3,285) (3,300) (3,300) (3,300)
+
+kg (lb)
+
+1,050 1,050 1,050 1,050 1,050 1,050 1,050 1,050 1,050 1,050
+(2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310)
+1,095 1,095 1,095 1,095 1,095 1,095 1,095 1,095 1,095 1,095
+kg (lb)
+(2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410)
+2,035 2,035 2,035 2,035 2,035 2,035 2,035 2,035 2,035 2,035
+kg (lb)
+(4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480)
+
+kg (lb)
+
+Aluminum wheel
+(16-inch)
+Aluminum wheel
+(17-inch)
+Leather seats and
+leather door trim
+center decoration
+Power seat
+Cruise control
+Front fog light
+HID headlight
+Dark colored glass
+Sunroof
+High grade audio
+High grade audio
+display
+Navigation system
+Seat heater
+Front wiper deicer
+Heated mirror
+Side airbag
+Curtain airbag
+Special edition
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+—
+
+—
+
+—
+—
+
+—
+—
+—
+
+—
+
+—
+
+—
+—
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+
+—
+
+—
+—
+—
+
+—
+
+—
+—
+
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+*1: For option codes, refer to the ID section. <Ref. to ID-4, MODEL NUMBER PLATE, IDENTIFICATION, Identification.>
+
+SPC-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Forester
+SPECIFICATIONS
+Option code*1
+Engine type
+Grade
+Transmission
+Vehicle weight
+(C.W.)
+
+4X
+
+3X
+
+X
+
+Front axle
+Rear axle
+Total
+
+Total axle
+weight
+(G.A.W.)
+
+3O
+
+IO
+
+64
+OX
+DF
+2.5 L non-turbo
+
+BS
+
+X Plus
+
+UF
+
+UI
+
+61
+
+X PREMIUM
+
+4AT
+820
+820
+820
+820
+820
+820
+830
+825
+830
+830
+830
+kg (lb)
+(1,810) (1,810) (1,810) (1,810) (1,810) (1,810) (1,830) (1,820) (1,830) (1,830) (1,830)
+675
+680
+680
+675
+675
+675
+685
+685
+685
+685
+685
+kg (lb)
+(1,490) (1,500) (1,500) (1,490) (1,490) (1,490) (1,510) (1,510) (1,510) (1,510) (1,510)
+1,495 1,500 1,500 1,495 1,495 1,495 1,515 1,510 1,515 1,515 1,515
+kg (lb)
+(3,300) (3,310) (3,310) (3,300) (3,300) (3,285) (3,340) (3,330) (3,340) (3,340) (3,340)
+
+1,050 1,050 1,050 1,050 1,050 1,050 1,050 1,050 1,050 1,050 1,050
+(2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310) (2,310)
+1,095 1,095 1,095 1,095 1,095 1,095 1,095 1,095 1,095 1,095 1,095
+Rear axle
+kg (lb)
+(2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410) (2,410)
+Gross vehicle weight (G.V.W.)
+2,035 2,035 2,035 2,035 2,035 2,035 2,035 2,035 2,035 2,035 2,035
+kg (lb)
+(4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480) (4,480)
+Option
+Aluminum wheel
+—
+—
+—
+—
+—
+—
+—
+(16-inch)
+Aluminum wheel
+—
+—
+—
+—
+—
+—
+—
+(17-inch)
+Leather seats and
+leather door trim
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+center decoration
+Power seat
+—
+—
+—
+—
+—
+Front axle
+
+kg (lb)
+
+Cruise control
+Front fog light
+HID headlight
+Dark colored glass
+Sunroof
+High grade audio
+High grade audio
+display
+Navigation system
+Seat heater
+Front wiper deicer
+Heated mirror
+Side airbag
+Curtain airbag
+Special edition
+
+—
+—
+—
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+
+—
+
+—
+
+—
+—
+—
+
+—
+
+—
+—
+—
+
+—
+
+—
+
+—
+
+—
+—
+
+—
+—
+—
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+
+—
+—
+
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+
+—
+
+—
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+*1: For option codes, refer to the ID section. <Ref. to ID-4, MODEL NUMBER PLATE, IDENTIFICATION, Identification.>
+
+SPC-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Forester
+SPECIFICATIONS
+Option code*1
+Engine type
+Grade
+Transmission
+Vehicle weight
+(C.W.)
+
+Total axle
+weight
+(G.A.W.)
+
+MD
+
+MF
+
+NB
+
+ND
+NT
+2.5 L non-turbo
+
+MF
+
+X LIMITED
+
+Front axle
+
+kg (lb)
+
+Rear axle
+
+kg (lb)
+
+Total
+
+kg (lb)
+
+Front axle
+
+kg (lb)
+
+Rear axle
+
+kg (lb)
+
+Gross vehicle weight (G.V.W.)
+Option
+
+62
+
+kg (lb)
+
+Aluminum wheel
+(16-inch)
+Aluminum wheel
+(17-inch)
+Leather seats and
+leather door trim
+center decoration
+Power seat
+Cruise control
+Front fog light
+HID headlight
+Dark colored glass
+Sunroof
+High grade audio
+High grade audio
+display
+Navigation system
+Seat heater
+Front wiper deicer
+Heated mirror
+Side airbag
+Curtain airbag
+Special edition
+
+MD
+
+MT
+
+X LIMITED Plus
+
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+4AT
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+835
+(1,840)
+690
+(1,520)
+1,525
+(3,360)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,035
+(4,480)
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+*1: For option codes, refer to the ID section. <Ref. to ID-4, MODEL NUMBER PLATE, IDENTIFICATION, Identification.>
+
+SPC-7
+
+—
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Forester
+SPECIFICATIONS
+
+2. TURBO MODEL
+Option code*1
+Engine type
+Grade
+Transmission
+Vehicle weight
+(C.W.)
+
+UI
+
+Front axle
+
+Total
+Front axle
+Rear axle
+
+Gross vehicle weight (G.V.W.)
+Option
+
+62
+
+XT
+
+Rear axle
+
+Total axle
+weight
+(G.A.W.)
+
+MD
+
+MF
+2.5 L turbo
+
+NB
+
+MD
+
+MT
+
+XT LIMITED
+Plus
+
+XT LIMITED
+
+855
+(1,885)
+710
+kg (lb)
+(1,565)
+1,565
+kg (lb)
+(3,450)
+
+860
+(1,895)
+710
+(1,565)
+1,570
+(3,460)
+
+860
+(1,895)
+710
+(1,565)
+1,570
+(3,460)
+
+4AT
+860
+(1,895)
+710
+(1,565)
+1,570
+(3,460)
+
+1,050
+(2,310)
+1,095
+kg (lb)
+(2,410)
+2,055
+kg (lb)
+(4,525)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,055
+(4,525)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,055
+(4,525)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,055
+(4,525)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,055
+(4,525)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,055
+(4,525)
+
+1,050
+(2,310)
+1,095
+(2,410)
+2,055
+(4,525)
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+kg (lb)
+
+kg (lb)
+
+Aluminum wheel
+(16-inch)
+Aluminum wheel
+(17-inch)
+Leather seats and
+leather door trim
+center decoration
+Power seat
+Cruise control
+Front fog light
+HID headlight
+Dark colored glass
+Sunroof
+High grade audio
+High grade audio
+display
+Navigation system
+Seat heater
+Front wiper deicer
+Heated mirror
+Side airbag
+Curtain airbag
+Special edition
+
+—
+
+860
+(1,895)
+710
+(1,565)
+1,570
+(3,460)
+
+860
+(1,895)
+710
+(1,565)
+1,570
+(3,460)
+
+860
+(1,895)
+710
+(1,565)
+1,570
+(3,460)
+
+—
+
+—
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+
+—
+—
+—
+—
+
+—
+
+—
+
+—
+—
+
+—
+
+—
+
+*1: For option codes, refer to the ID section. <Ref. to ID-4, MODEL NUMBER PLATE, IDENTIFICATION, Identification.>
+
+SPC-8
+

@@ -1,0 +1,1043 @@
+12FO_US.book
+
+105 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• Idling ignition
+
+700
+1000
+1500
+2000
+2500
+3000
+
+Engine
+speed
+(rpm)
+
+3500
+4000
+4500
+5000
+5500
+6000
+6500
+6700
+
+66.7
+(500, 19.7)
+23.7
+(177.9 , 7)
+23.6
+(176.9 , 7)
+22.4
+(168.1 , 6.6)
+23.3
+(175.1 , 6.9)
+22.6
+(169.5 , 6.7)
+22.3
+(167.0 , 6.6)
+31.9
+(239.3 , 9.4)
+33
+(247.7 , 9.8)
+31.5
+(236.4 , 9.3)
+36.6
+(274.3 , 10.8)
+39.7
+(298.1 , 11.7)
+42.2
+(316.8 , 12.5)
+48.2
+(361.2 , 14.2)
+
+76.6
+(575 , 22.6)
+23.7
+(177.9 , 7)
+23.6
+(176.9 , 7)
+22.4
+(168.1 , 6.6)
+23.3
+(175.1 , 6.9)
+22.6
+(169.5 , 6.7)
+22.3
+(167.0 , 6.6)
+31.9
+(239.3 , 9.4)
+33
+(247.7 , 9.8)
+31.5
+(236.4 , 9.3)
+36.6
+(274.3 , 10.8)
+39.7
+(298.1 , 11.7)
+42.2
+(316.8 , 12.5)
+48.2
+(361.2 , 14.2)
+
+Barometric pressure (kPa (mmHg, inHg))
+80
+84
+86.6
+(600 , 23.6)
+(630 , 24.8)
+(650 , 25.6)
+24.2
+25.8
+25.9
+(181.4 , 7.1)
+(193.6 , 7.6)
+(194.5 , 7.7)
+24.1
+25.4
+25.3
+(180.8 , 7.1)
+(190.6 , 7.5)
+(189.9 , 7.5)
+23.3
+24.1
+25
+(175.2 , 6.9)
+(181.0 , 7.1)
+(187.8 , 7.4)
+24.2
+25.3
+25.2
+(181.4 , 7.1)
+(189.8 , 7.5)
+(189.1 , 7.4)
+23.4
+24.9
+24.7
+(175.8 , 6.9)
+(186.8 , 7.4)
+(185.3 , 7.3)
+29.2
+27.3
+23.5
+(219.2 , 8.6)
+(204.9 , 8.1)
+(176.5 , 6.9)
+32.9
+33.7
+34.1
+(247.0 , 9.7)
+(252.5 , 9.9) (256.0 , 10.1)
+33.6
+34.3
+35.4
+(252.0 , 9.9) (257.3 , 10.1) (265.9 , 10.5)
+31.3
+32
+32.5
+(234.5 , 9.2)
+(240.0 , 9.4)
+(243.7 , 9.6)
+36.1
+37.8
+37.5
+(270.6 , 10.7) (283.9 , 11.2) (281.6 , 11.1)
+40.6
+41.8
+42.3
+(304.9 , 12) (313.5 , 12.3) (317.4 , 12.5)
+43
+44.1
+44.7
+(322.7 , 12.7)
+(330.9 , 13) (335.2 , 13.2)
+47.2
+49
+50.4
+(354.1 , 13.9) (367.4 , 14.5) (378.1 , 14.9)
+
+48.9
+(366.7 , 14.4)
+
+48.9
+(366.7 , 14.4)
+
+47.9
+(359.5 , 14.2)
+
+49.7
+(372.8 , 14.7)
+
+51.1
+(383.5 , 15.1)
+
+92
+100.2
+(690 , 27.2)
+(752 , 29.6)
+27.2
+29.2
+(203.9 , 8)
+(219.1 , 8.6)
+27.2
+27.9
+(203.8 , 8)
+(209.4 , 8.2)
+26.3
+27.1
+(196.9 , 7.8)
+(203.6 , 8)
+25.8
+27.7
+(193.4 , 7.6)
+(207.5 , 8.2)
+25.6
+26.3
+(192.1 , 7.6)
+(197.6 , 7.8)
+29.3
+26.2
+(219.7 , 8.6)
+(196.4 , 7.7)
+35
+36.3
+(262.6 , 10.3) (272.0 , 10.7)
+36.6
+36.6
+(274.7 , 10.8) (274.8 , 10.8)
+35.1
+33.8
+(263.3 , 10.4)
+(253.3 , 10)
+38.4
+39.6
+(287.9 , 11.3) (297.0 , 11.7)
+43.2
+44.4
+(324.0 , 12.8) (332.8 , 13.1)
+46.6
+46
+(349.6 , 13.8) (344.8 , 13.6)
+49.9
+50.4
+(374.2 , 14.7) (378.2 , 14.9)
+50.6
+51.1
+(379.623,
+(383.599,
+14.9)
+15.1)
+kPa (mmHg, inHg)
+
+3. GENERAL DRIVING CYCLE
+• If conditions are met, it is possible to detect the misfires from idling to high engine speed. However, in case
+any engine load or breakage occurs, perform with the engine at idle.
+• Perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+When a misfire occurs, the engine speed will decrease and the crankshaft position speed will change. Calculate the interval difference value (diagnostic value) from crankshaft position speed by the following formula, and judge whether a misfire is occurring or not comparing the calculated result with judgment value. Count
+the number of misfires, if the misfire ratio is higher during 1000 revs. or 200 revs., judge corresponding cylinders as NG.
+Diagnostic value calculation
+(Calculate from angle speed) →
+
+Misfire detection every single ignition
+(Compare diagnostic value with judgment value) →
+• 180° Interval Difference Method
+• 360° Interval Difference Method
+• 720° Interval Difference Method
+
+GD(H4DOTC)-105
+
+NG judgment (Misfire occurrence judgment required by the law) (Compare
+number of misfire with judgment value)
+• FTP 1.5 times misfire NG judgment
+• Catalyst damage misfire NG judgment
+
+12FO_US.book
+
+106 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+As shown in the following figure, pick a cylinder as the standard and name it omg 0. And the former crankshaft position speed is named omg 1, the second former crankshaft position speed is named omg 2, the third
+is named omg 3, etc.
+
+(A)
+
+#3
+
+(B)
+
+#2
+
+#4
+
+#1
+
+#3
+
+#2
+
+#4
+
+#1
+
+#3
+
+omg7
+
+omg6
+
+omg5
+
+omg4
+
+omg3
+
+omg2
+
+omg1
+
+omg0
+
+#2
+
+EN-01774
+
+(A)
+
+Ignition order
+
+(B)
+
+Crankshaft position speed
+
+180° Interval Difference Method
+Diagnostic
+domg 180 = (omg 1 – omg 0) – (omg 5 – omg 1)/4
+value
+Judge as a misfire in the following cases.
+• domg 180 > judgment value of positive side
+• domg 180 ≤ judgment value of negative side
+(Diagnostic value before 180° CA)
+
+domg180
+Threshold valve (positive number)
+
+domg180
+
+Threshold valve (negative number)
+
+Judged as misfire.
+
+EN-02877
+
+GD(H4DOTC)-106
+
+12FO_US.book
+
+107 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+360° Interval Difference Method
+Diagnostic value
+Misfire judgment
+
+domg 360 = (omg 1 – omg 0) – (omg 3 – omg 2)
+domg 360 > Judgment value → Judge as misfire
+
+domg360
+Threshold valve
+
+domg360
+
+Judged as misfire.
+
+EN-03273
+
+720° Interval Difference Method
+Diagnostic value
+Misfire judgment
+
+domg 720 = (omg 1 – omg 0) – (omg 5 – omg 4)
+domg 720 > Judgment value → Judge as misfire
+
+domg720
+
+Threshold valve
+
+domg720
+
+Judged as misfire.
+
+EN-03274
+
+GD(H4DOTC)-107
+
+12FO_US.book
+
+108 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+• FTP 1.5 times misfire (Misfire occurrence level which influences exhaust gas)
+• Abnormality Judgment
+Judgment Value (Judge that malfunction occurs when the misfire ratio is high in 1000 engine revs.)
+Malfunction Criteria
+FTP emission diagnostic value
+
+Threshold Value
+≥ 17 × 100/2000% in 1000 revs.
+
+Time Needed for Diagnosis: 1000 engine revs.
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judgment Value
+Malfunction Criteria
+FTP emission diagnostic value
+
+Threshold Value
+< 17 × 100/2000% in 1000 revs.
+
+Time Needed for Diagnosis: 1000 engine revs.
+• Catalyst damage misfire (Misfire occurrence level damaging catalyst)
+• Abnormality Judgment
+Judgment Value
+Malfunction Criteria
+Catalyst damage misfire diagnostic
+value
+
+Threshold Value
+≥ Value from Map 3
+
+Map 3
+
+Engine
+speed
+(rpm)
+
+700
+1000
+1500
+2000
+2500
+3000
+3500
+4000
+4500
+5000
+5500
+6000
+6500
+6700
+
+0.2
+(0.01)
+
+0.4
+(0.01)
+
+0.6
+(0.02)
+
+0.8
+(0.03)
+
+100
+100
+100
+100
+100
+100
+98
+69
+60
+55
+54
+52
+50
+50
+
+100
+100
+100
+90
+87
+87
+74
+61
+55
+55
+54
+52
+50
+50
+
+100
+100
+100
+90
+57
+58
+43
+40
+34
+34
+33
+32
+30
+30
+
+100
+100
+90
+73
+45
+39
+27
+27
+25
+23
+22
+21
+20
+20
+
+Intake air (g(oz)/rev)
+1
+1.2
+(0.04)
+(0.04)
+100
+92
+85
+58
+39
+36
+23
+22
+20
+20
+20
+20
+20
+20
+
+90
+85
+85
+43
+36
+36
+22
+20
+20
+20
+20
+20
+20
+20
+
+1.4
+(0.05)
+
+1.6
+(0.06)
+
+1.8
+(0.06)
+
+2
+(0.07)
+
+90
+85
+85
+40
+34
+32
+20
+20
+20
+20
+20
+20
+20
+20
+
+90
+85
+72
+36
+32
+30
+20
+20
+20
+20
+20
+20
+20
+20
+
+90
+85
+72
+32
+30
+28
+20
+20
+20
+20
+20
+20
+20
+20
+
+90
+85
+72
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
+Time Needed for Diagnosis: 200 engine revs.
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judgment Value
+Malfunction Criteria
+Catalyst damage misfire diagnostic
+value
+
+Threshold Value
+< Value of Map 3
+
+Time Needed for Diagnosis: 200 engine revs.
+
+GD(H4DOTC)-108
+
+12FO_US.book
+
+109 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BB:DTC P0302 CYLINDER 2 MISFIRE DETECTED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0301. <Ref. to GD(H4DOTC)-103, DTC P0301 CYLINDER 1 MISFIRE DETECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+BC:DTC P0303 CYLINDER 3 MISFIRE DETECTED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0301. <Ref. to GD(H4DOTC)-103, DTC P0301 CYLINDER 1 MISFIRE DETECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+BD:DTC P0304 CYLINDER 4 MISFIRE DETECTED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC P0301. <Ref. to GD(H4DOTC)-103, DTC P0301 CYLINDER 1 MISFIRE DETECTED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DOTC)-109
+
+12FO_US.book
+
+110 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BE:DTC P0327 KNOCK SENSOR 1 CIRCUIT LOW (BANK 1 OR SINGLE SENSOR)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of knock sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(4)
+
+(5)
+
+(2)
+
+(A)
+
+(3)
+
+EN-01707
+
+(A)
+
+To knock sensor harness
+
+(1)
+(2)
+
+Case
+Weight
+
+(3)
+(4)
+
+Piezoelectric element
+Nut
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-110
+
+(5)
+
+Resistance
+
+12FO_US.book
+
+111 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 0.243 V
+
+Time Needed for Diagnosis: 1000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 0.243 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-111
+
+12FO_US.book
+
+112 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BF:DTC P0328 KNOCK SENSOR 1 CIRCUIT HIGH (BANK 1 OR SINGLE SENSOR)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of knock sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(4)
+
+(5)
+
+(2)
+
+(A)
+
+(3)
+
+EN-01707
+
+(A)
+
+To knock sensor harness
+
+(1)
+(2)
+
+Case
+Weight
+
+(3)
+(4)
+
+Piezoelectric element
+Nut
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-112
+
+(5)
+
+Resistance
+
+12FO_US.book
+
+113 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.709 V
+
+Time Needed for Diagnosis: 1000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.709 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-113
+
+12FO_US.book
+
+114 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+BG:DTC P0335 CRANKSHAFT POSITION SENSOR “A” CIRCUIT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the crankshaft position sensor.
+Judge as NG when the crank signal is not input even though the starter was rotated.
+
+2. COMPONENT DESCRIPTION
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+50 CA
+
+#4BTDC10 CA
+
+#1BTDC10 CA
+
+(A)
+
+50 CA
+(B)
+#3BTDC10 CA
+
+#1BTDC10 CA
+
+#2BTDC10 CA
+
+(C)
+
+30
+
+10
+
+30
+
+EN-06283
+
+(A)
+
+Camshaft signal (RH)
+
+(B)
+
+Camshaft signal (LH)
+
+(C)
+
+Crankshaft signal
+
+(1)
+
+(3)
+
+(2)
+
+(1)
+
+Crankshaft position sensor
+
+EN-05539
+
+(2)
+
+Crank sprocket
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-114
+
+(3)
+
+Crankshaft half-turn
+
+12FO_US.book
+
+115 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Starter switch
+Crankshaft position sensor signal
+Battery voltage
+
+Threshold Value
+ON
+Not detected
+≥8V
+
+Time Needed for Diagnosis: 3000 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Crankshaft position sensor signal
+Battery voltage
+
+Threshold Value
+Input exists
+≥8V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-115
+

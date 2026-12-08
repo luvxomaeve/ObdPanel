@@ -1,0 +1,713 @@
+12FO_US.book
+
+195 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Time needed for all secondary parameters to be in enable
+conditions
+Battery voltage
+Atmospheric pressure
+Rear oxygen sensor sub feedback
+Rear oxygen sensor output voltage – Feedback target voltage
+or
+Rear oxygen sensor sub feedback compensation coefficient
+or
+Rear oxygen sensor sub feedback compensation coefficient
+Elapsed time after starting the engine
+Engine coolant temperature
+Vehicle speed
+Amount of intake air
+Load change at 180°CA
+Front oxygen (A/F) sensor impedance
+Learning value of evaporation gas density
+Total time of operating canister purge
+Targeted lambda value load compensation coefficient
+
+Enable Conditions
+≥ 4096 ms
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+Execution
+– 0.2 V — 0.1 V
+On Min.
+On Max.
+≥ 60000 ms
+≥ 70 °C (158 °F)
+≥ 20 km/h (12.4 MPH)
+≥ 6 g/s (0.21 oz/s)
+< 0.02 g/rev (0 oz/rev)
+0 Ω — 50 Ω
+< 0.2
+≥ 19.9 s
+–1 — 1
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis continuously at a constant speed of 20 km/h (12.4 MPH) or more after 60000 ms have
+passed since the engine started.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+λ value
+
+Threshold Value
+< 0.85
+
+Time Needed for Diagnosis: 10000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+λ value
+
+Threshold Value
+≥ 0.85
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-195
+
+12FO_US.book
+
+196 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CZ:DTC P1153 O2 SENSOR CIRCUIT RANGE/PERFORMANCE (HIGH) (BANK1
+SENSOR1)
+1. OUTLINE OF DIAGNOSIS
+Detect that λ value remains high.
+Judge as NG when lambda value is abnormal in accordance with λ value of front oxygen (A/F) sensor and
+running conditions such as vehicle speed, amount of intake air, engine coolant temperature, sub feedback
+control, etc.
+λ value = Actual air fuel ratio/Theoretical
+air fuel ratio
+λ > 1: Lean
+λ < 1: Rich
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(A)
+
+(1)
+
+(C)
+
+(2)
+
+(B)
+
+(D)
+
+EN-09361
+
+(A)
+(D)
+
+Electromotive force
+Rich
+
+(B)
+
+Air fuel ratio
+
+(1)
+
+Exhaust gas
+
+(2)
+
+ZrO2
+
+GD(H4DOTC)-196
+
+(C)
+
+Lean
+
+12FO_US.book
+
+197 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Time needed for all secondary parameters to be in enable
+conditions
+Battery voltage
+Atmospheric pressure
+Rear oxygen sensor sub feedback
+Rear oxygen sensor output voltage – Feedback target voltage
+or
+Rear oxygen sensor sub feedback compensation coefficient
+or
+Rear oxygen sensor sub feedback compensation coefficient
+Elapsed time after starting the engine
+Engine coolant temperature
+Vehicle speed
+Amount of intake air
+Load change at 180°CA
+Front oxygen (A/F) sensor impedance
+Learning value of evaporation gas density
+Total time of operating canister purge
+Targeted lambda value load compensation coefficient
+
+Enable Conditions
+≥ 4096 ms
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+Execution
+– 0.2 V — 0.1 V
+On Min.
+On Max.
+≥ 60000 ms
+≥ 70 °C (158 °F)
+≥ 20 km/h (12.4 MPH)
+≥ 6 g/s (0.21 oz/s)
+< 0.02 g/rev (0 oz/rev)
+0 Ω — 50 Ω
+< 0.2
+≥ 19.9 s
+–1 — 1
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis continuously at a constant speed of 20 km/h (12.4 MPH) or more after 60000 ms have
+passed since the engine started.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+λ value
+
+Threshold Value
+> 1.15
+
+Time Needed for Diagnosis: 10000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+λ value
+
+Threshold Value
+≤ 1.15
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-197
+
+12FO_US.book
+
+198 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DA:DTC P1160 RETURN SPRING FAILURE
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the valve is opened more than the default opening angle, but does not move to the close
+direction with the motor power stopped.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(8)
+
+(3)
+
+(2)
+
+S S
+(7)
+(6)
+(4)
+
+(5)
+
+EN-04463
+
+(1)
+(2)
+
+Opener spring
+Return spring
+
+(4)
+(5)
+
+Full closed stopper
+Throttle valve
+
+(3)
+
+Intermediate stopper
+
+(6)
+
+Gear
+
+3. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Throttle position sensor
+
+Enable Conditions
+≥6V
+Normal
+
+4. GENERAL DRIVING CYCLE
+• Ignition switch ON → OFF
+• Ignition switch OFF → ON (Only after clearing memory)
+
+GD(H4DOTC)-198
+
+(7)
+(8)
+
+DC motor
+Main and sub throttle position sensor
+
+12FO_US.book
+
+199 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Opening variation after continuity is set
+to OFF
+
+Threshold Value
+<2°
+
+Time Needed for Diagnosis: 24 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Opening variation after continuity is set
+to OFF
+
+Threshold Value
+≥2°
+
+Time Needed for Diagnosis: 3400 ms
+
+GD(H4DOTC)-199
+
+12FO_US.book
+
+200 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DB:DTC P1400 FUEL TANK PRESSURE CONTROL SOLENOID VALVE CIRCUIT
+LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open/short circuit of pressure control solenoid valve.
+Judge as NG when ECM output level is different from actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+(2)
+(3)
+(4)
+
+(B)
+
+(C)
+
+(5)
+EN-01759
+
+(A)
+
+Barometric pressure
+
+(B)
+
+Shut-off valve
+
+(C)
+
+To fuel tank
+
+(1)
+(2)
+
+Filter
+Coil
+
+(3)
+(4)
+
+Connector terminal
+Diaphragm
+
+(5)
+
+Valve
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis after starting the engine.
+
+GD(H4DOTC)-200
+
+12FO_US.book
+
+201 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+≥1s
+Low
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs OFF signal
+
+Threshold Value
+≥ 10.9 V
+≥1s
+High
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-201
+
+12FO_US.book
+
+202 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DC:DTC P1410 SECONDARY AIR INJECTION SYSTEM SWITCHING VALVE
+STUCK OPEN
+1. OUTLINE OF DIAGNOSIS
+Always detect abnormality that both combination valve electromagnetic valve and the reed valve are open
+failure.
+Calculate the integrated value of Max./Min. value and output voltage deviation of the secondary air delivery
+pipe pressure sensor output voltage in a given time after engine start. Judge as NG if the integrated value
+and the difference between Max. and Min. values are large.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+≥ 500 rpm
+and
+< 10000 rpm
+≥ 9000 ms
+≥ 9000 ms
+≥ 2 g/s (0.07 oz/s)
+and
+< 400 g/s (14.11 oz/s)
+≥ 10.9 V
+> 0 g/rev
+≥ 1000 ms
+
+Engine speed
+
+Elapsed time after starting the engine
+After secondary air system stops
+Amount of intake air
+
+Battery voltage
+Engine load
+After fuel cut
+
+3. GENERAL DRIVING CYCLE
+Perform continuous diagnosis when air flow amount is large during the secondary air pump stop after engine
+start.
+
+4. DIAGNOSTIC METHOD
+When both combination valve electromagnetic valve and the reed valve are open failure, the failure appears
+as pulses in the secondary air delivery pipe pressure sensor output. Detect abnormality by capturing these
+pulses using the following method.
+• Abnormality Judgment
+Calculate Max./Min. value of the secondary air delivery pipe pressure sensor output voltage and the sum of
+the output voltage deviation for the given time. Compare the difference between Max. and Min. values with
+threshold value and also compare the sum value with the threshold value. If both values exceed the threshold
+value, count up NG counter and then judge as NG if the counter reaches the given times.
+Judgment Value
+Malfunction Criteria
+Pipe inner pressure difference between Max. and Min.
+Sum of the pipe inner pressure variation value every 4 ms
+Barometric pressure variation value
+
+Threshold Value
+> 0.05 V
+>5V
+< 26.7 kPa (200 mmHg, 7.9 inHg)
+
+Time Needed for Diagnosis: 2000 ms × 20 time(s)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear NG if neither exceeds the threshold value, or if either of the two exceeds the threshold value.
+Judgment Value
+Malfunction Criteria
+Pipe inner pressure difference between Max. and Min.
+Sum of the pipe inner pressure variation value every 4 ms
+
+Threshold Value
+≤ 0.05 V
+≤5V
+
+Time Needed for Diagnosis: 2000 ms
+
+GD(H4DOTC)-202
+
+12FO_US.book
+
+203 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DD:DTC P1418 SECONDARY AIR INJECTION SYSTEM CONTROL “A” CIRCUIT
+SHORTED
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the ECM output level differs from the actual terminal level.
+
+2. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+3. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Ignition
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+ON
+HIGH
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Ignition
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+ON
+LOW
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DOTC)-203
+
+12FO_US.book
+
+204 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+DE:DTC P1420 FUEL TANK PRESSURE CONTROL SOL. VALVE CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect the open/short circuit of pressure control solenoid valve.
+Judge as NG when ECM output level is different from actual terminal level.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+(2)
+(3)
+(4)
+
+(B)
+
+(C)
+
+(5)
+EN-01759
+
+(A)
+
+Barometric pressure
+
+(B)
+
+Shut-off valve
+
+(C)
+
+To fuel tank
+
+(1)
+(2)
+
+Filter
+Coil
+
+(3)
+(4)
+
+Connector terminal
+Diaphragm
+
+(5)
+
+Valve
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis after starting the engine.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Elapsed time after starting the engine
+Terminal output voltage when ECM outputs ON signal
+
+Threshold Value
+≥ 10.9 V
+≥1s
+High
+
+Time Needed for Diagnosis: 2500 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+
+GD(H4DOTC)-204
+

@@ -1,0 +1,456 @@
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+LUBRICATION
+
+LU(H4DO)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+Page
+General Description ...................................................................................2
+Oil Pressure System ..................................................................................8
+Engine Oil .................................................................................................10
+Oil Pump ..................................................................................................13
+Oil Pan and Strainer .................................................................................14
+Oil Pressure Switch ..................................................................................22
+Engine Oil Filter ........................................................................................27
+Engine Lubrication System Trouble in General ........................................29
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+1. General Description
+A: SPECIFICATION
+Lubrication method
+Pump type
+Inner rotor
+Outer rotor
+Outer rotor diameter × thickness
+Number of teeth
+
+Oil pump
+
+Performance
+(Oil temperature
+120°C (248°F))
+
+Relief valve working
+pressure (2-step
+relief)
+Filter type
+Filtration area
+Oil filter
+
+Oil pressure
+switch
+
+Engine oil
+
+mm (in)
+
+Discharge
+pressure
+600 rpm
+Discharge
+rate
+Discharge
+pressure
+6,000 rpm
+Discharge
+rate
+1st opening pressure
+
+kPa (kgf/cm2, psi)
+2 (US qt, Imp qt)/min.
+kPa (kgf/cm2, psi)
+2 (US qt, Imp qt)/min.
+
+Main opening pressure
+
+Forced lubrication
+Trochoid type
+11
+12
+77 × 12 (3.03 × 0.47)
+40 (0.4, 5.8)
+5.8 (6.1, 5.1) or more
+323 (3.3, 46.8)
+55 (58.1, 48.4) or more
+
+kPa (kgf/cm2, psi)
+
+150 (1.5, 21.7)
+
+kPa (kgf/cm2, psi)
+
+570 (5.8, 82.6)
+Full-flow filter type
+
+cm2 (sq in)
+
+By-pass valve opening pressure
+Outer diameter × width
+Installation screw specifications
+Type
+Operating voltage
+Warning light operating pressure
+Proof pressure
+Total capacity (at overhaul)
+When replacing engine oil and oil filter
+When replacing engine oil only
+
+LU(H4DO)-2
+
+kPa (kgf/cm2, psi)
+mm (in)
+
+kPa (kgf/cm2, psi)
+kPa (kgf/cm2, psi)
+2 (US qt, Imp qt)
+2 (US qt, Imp qt)
+2 (US qt, Imp qt)
+
+1,100 (171)
+160 (1.6, 23.2)
+68 × 85 (2.68 × 3.35)
+M 20 × 1.5
+Immersed contact point type
+12 V
+14.7 (0.1, 2.1)
+981 (10, 142.2) or more
+6.1 (6.4, 5.4)
+5.2 (5.5, 4.6)
+5.0 (5.3, 4.4)
+
+12FO_US.book
+
+3 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+Recommended oil:
+CAUTION:
+• Use 0W-20 (synthetic oil).
+• It is acceptable to fill an engine with oil of another brand when replacing the oil, but make sure to
+use the following engine oil specified by Subaru.
+Engine oil standard
+
+SAE viscosity No.
+0W-20 (synthetic oil)
+TR OLEUM
+
+AM ER I CA
+
+C
+RM-00076
+
+Those with the API standard SM
+“Energy Conserving” or SN
+“Resource Conserving” logo.
+
+ER
+
+T I F IE
+
+TUTE
+
+FOR
+GASOLINE
+ENGINES
+
+ST I
+
+or
+
+IN
+
+N
+
+PE
+
+D
+RM-00002
+
+Those with the ILSAC standard GF-4
+or GF-5 “starburst mark” displayed on
+top of the container.
+
+NOTE:
+The proper viscosity oil helps the engine maintain its ideal temperature, and cranking speed increased by reducing viscosity friction in hot condition.
+
+LU(H4DO)-3
+
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+B: COMPONENT
+1. OIL PAN AND STRAINER
+
+T2
+T1
+
+(3)
+(2)
+
+(1)
+
+(4)
+(5)
+(7)
+
+T1
+
+T5
+
+(8)
+
+(6)
+
+T5
+(9)
+
+T3
+
+T4
+LU-02732
+
+LU(H4DO)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Oil pan upper
+O-ring
+Baffle plate
+O-ring
+Oil strainer
+
+(6)
+
+Oil pan
+
+(7)
+(8)
+(9)
+
+Oil pan seal ring
+Drain plug gasket
+Drain plug
+
+LU(H4DO)-5
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 6.4 (0.7, 4.7)
+T2: 18 (1.8, 13.3)
+T3: 41.7 (4.3, 30.8)
+T4: <Ref. to LU(H4DO)-17, OIL PAN,
+INSTALLATION, Oil Pan and
+Strainer.>
+T5: <Ref. to LU(H4DO)-19, OIL PAN
+UPPER, INSTALLATION, Oil
+Pan and Strainer.>
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+2. OIL FILTER AND OIL LEVEL GAUGE
+
+(1)
+T2
+(4)
+
+(3)
+T4
+
+(13)
+
+(2)
+
+(6)
+(7)
+
+(8)
+
+(5)
+T2
+
+(10)
+
+(14)
+
+(9)
+(12)
+
+(11)
+T1
+T3
+LU-02834
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Oil filter
+Oil pump union
+Generator cord stay
+Oil filler cap
+Chain cover
+Oil level gauge
+O-ring
+
+(8)
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+
+Oil level gauge guide
+Front oil seal
+Oil pressure switch
+Engine oil temperature sensor
+O-ring
+Gasket
+Gasket
+
+LU(H4DO)-6
+
+Tightening torque:N·m (kgf-m, ft-lb)
+T1: 1.5 (0.2, 1.1)
+T2: 6.4 (0.7, 4.7)
+T3: 18 (1.8, 13.3)
+T4: 45 (4.6, 33.2)
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+LUBRICATION
+
+C: CAUTION
+• Wear appropriate work clothing, including a cap, protective goggles and protective shoes when performing
+any work.
+• Remove contamination including dirt and corrosion before removal, installation or disassembly.
+• Keep the disassembled parts in order and protect them from dust and dirt.
+• Before removal, installation or disassembly, be sure to clarify the failure. Avoid unnecessary removal, installation, disassembly and replacement.
+• Vehicle components are extremely hot after driving. Be wary of receiving burns from heated parts.
+• Be sure to tighten fasteners including bolts and nuts to the specified torque.
+• Place shop jacks or rigid racks at the specified points.
+• Before disconnecting connectors of sensors or units, be sure to disconnect the ground cable from battery.
+• If the engine oil is spilt over exhaust pipe or the under cover, wipe it off with cloth to avoid emitting smoke
+or causing a fire.
+• Prepare a container and cloth when performing work which oil possibly spills. If oil spills, wipe it off immediately to prevent from penetrating into floor or flowing out for environmental protection.
+• Follow all government and local regulations concerning disposal of refuse when disposing of oil.
+
+D: PREPARATION TOOL
+1. SPECIAL TOOL
+ILLUSTRATION
+
+TOOL NUMBER
+18332AA000
+
+DESCRIPTION
+OIL FILTER
+WRENCH
+
+REMARKS
+Used for removing and installing oil filter.
+
+OIL SEAL
+INSTALLER
+
+Used for installing the front oil seal.
+
+ST18332AA000
+
+398437700
+
+ST-398437700
+
+2. GENERAL TOOL
+TOOL NAME
+Circuit tester
+
+REMARKS
+Used for measuring resistance and voltage.
+
+LU(H4DO)-7
+

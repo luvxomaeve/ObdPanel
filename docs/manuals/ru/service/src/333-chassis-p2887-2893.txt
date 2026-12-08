@@ -1,0 +1,680 @@
+12FO_US.book
+
+21 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+13.List of Diagnostic Trouble Code (DTC)
+A: LIST
+DTC
+
+Contents
+
+Contents of diagnosis
+
+11
+
+Tire 1 Air Pressure Decrease
+
+Tire pressure of tire 1 is reduced.
+
+12
+
+Tire 2 Air Pressure Decrease
+
+Tire pressure of tire 2 is reduced.
+
+13
+
+Tire 3 Air Pressure Decrease
+
+Tire pressure of tire 3 is reduced.
+
+14
+
+Tire 4 Air Pressure Decrease
+
+Tire pressure of tire 4 is reduced.
+
+21
+
+Transmitter 1 No Data
+
+Data cannot be received from
+transmitter 1.
+
+22
+
+Transmitter 2 No Data
+
+Data cannot be received from
+transmitter 2.
+
+23
+
+Transmitter 3 No Data
+
+Data cannot be received from
+transmitter 3.
+
+24
+
+Transmitter 4 No Data
+
+Data cannot be received from
+transmitter 4.
+
+31
+
+Transmitter 1 Pressure Data
+Abnormal
+
+Transmitter 1 data contents are
+abnormal.
+
+32
+
+Transmitter 2 Pressure Data
+Abnormal
+
+Transmitter 2 data contents are
+abnormal.
+
+33
+
+Transmitter 3 Pressure Data
+Abnormal
+
+Transmitter 3 data contents are
+abnormal.
+
+34
+
+Transmitter 4 Pressure Data
+Abnormal
+
+Transmitter 4 data contents are
+abnormal.
+
+41
+
+Transmitter 1 Function Code
+Abnormal
+
+Function code has error.
+
+42
+
+Transmitter 2 Function Code
+Abnormal
+
+Function code has error.
+
+43
+
+Transmitter 3 Function Code
+Abnormal
+
+Function code has error.
+
+TPM(diag)-21
+
+Remarks
+<Ref. to TPM(diag)-23, DTC 11 TIRE 1 AIR
+PRESSURE DECREASE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to TPM(diag)-23, DTC 12 TIRE 2 AIR
+PRESSURE DECREASE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to TPM(diag)-23, DTC 13 TIRE 3 AIR
+PRESSURE DECREASE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to TPM(diag)-24, DTC 14 TIRE 4 AIR
+PRESSURE DECREASE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to TPM(diag)-24, DTC 21 TRANSMITTER
+1 NO DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to TPM(diag)-24, DTC 22 TRANSMITTER
+2 NO DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to TPM(diag)-24, DTC 23 TRANSMITTER
+3 NO DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to TPM(diag)-25, DTC 24 TRANSMITTER
+4 NO DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+<Ref. to TPM(diag)-26, DTC 31 TRANSMITTER
+1 PRESSURE DATA ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-26, DTC 32 TRANSMITTER
+2 PRESSURE DATA ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-26, DTC 33 TRANSMITTER
+3 PRESSURE DATA ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-27, DTC 34 TRANSMITTER
+4 PRESSURE DATA ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-28, DTC 41 TRANSMITTER
+1 FUNCTION CODE ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-28, DTC 42 TRANSMITTER
+2 FUNCTION CODE ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-28, DTC 43 TRANSMITTER
+3 FUNCTION CODE ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+List of Diagnostic Trouble Code (DTC)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+DTC
+
+Contents
+
+Contents of diagnosis
+
+44
+
+Transmitter 4 Function Code
+Abnormal
+
+Function code has error.
+
+51
+
+Transmitter 1 Battery Voltage
+Decrease
+
+Transmitter battery voltage is low.
+
+52
+
+Transmitter 2 Battery Voltage
+Decrease
+
+Transmitter battery voltage is low.
+
+53
+
+Transmitter 3 Battery Voltage
+Decrease
+
+Transmitter battery voltage is low.
+
+54
+
+Transmitter 4 Battery Voltage
+Decrease
+
+Transmitter battery voltage is low.
+
+Vehicle Speed is Abnormal
+
+Vehicle speed signal is not input
+to the control module when the
+vehicle speed is 6 km/h (3.7
+MPH) or more.
+
+61
+
+TPM(diag)-22
+
+Remarks
+<Ref. to TPM(diag)-29, DTC 44 TRANSMITTER
+4 FUNCTION CODE ABNORMAL, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-30, DTC 51 TRANSMITTER
+1 BATTERY VOLTAGE DECREASE, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-30, DTC 52 TRANSMITTER
+2 BATTERY VOLTAGE DECREASE, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-30, DTC 53 TRANSMITTER
+3 BATTERY VOLTAGE DECREASE, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-31, DTC 54 TRANSMITTER
+4 BATTERY VOLTAGE DECREASE, Diagnostic
+Procedure with Diagnostic Trouble Code
+(DTC).>
+<Ref. to TPM(diag)-32, DTC 61 VEHICLE
+SPEED IS ABNORMAL, Diagnostic Procedure
+with Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+14.Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+A: DTC 11 TIRE 1 AIR PRESSURE DECREASE
+NOTE:
+Refer to DTC 14 for diagnostic procedure. <Ref. to TPM(diag)-24, DTC 14 TIRE 4 AIR PRESSURE DECREASE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+B: DTC 12 TIRE 2 AIR PRESSURE DECREASE
+NOTE:
+Refer to DTC 14 for diagnostic procedure. <Ref. to TPM(diag)-24, DTC 14 TIRE 4 AIR PRESSURE DECREASE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+C: DTC 13 TIRE 3 AIR PRESSURE DECREASE
+NOTE:
+Refer to DTC 14 for diagnostic procedure. <Ref. to TPM(diag)-24, DTC 14 TIRE 4 AIR PRESSURE DECREASE, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+TPM(diag)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+D: DTC 14 TIRE 4 AIR PRESSURE DECREASE
+DTC DETECTING CONDITION:
+Inflation pressure of tires dropped below the specified value.
+NOTE:
+For the specifications, refer to “CURRENT DATA”. <Ref. to TPM(diag)-12, LIST, Read Current Data.>
+TROUBLE SYMPTOM:
+Tire pressure warning light illuminates.
+1
+
+2
+3
+
+4
+
+Step
+Check
+Yes
+No
+CHECK TIRES.
+Are there cracks or damage? Replace the tire.
+Go to step 2.
+Lift up the vehicle and check for damage in the
+<Ref. to WT-4, Tire
+tires.
+and Wheel.>
+CHECK TIRES.
+Is the tire pressure in the speci- Go to step 3.
+Adjust the air presCheck the tire air pressure.
+fications?
+sure.
+CHECK TRANSMITTER.
+Is there a transmitter with differ- Replace the trans- Go to step 4.
+Drive the vehicle at 40 km/h (25 MPH) or faster ent data?
+mitter (tire presand compare the data from the transmitter on
+sure sensor). <Ref.
+the four wheels.
+to WT-9, Tire Pressure Monitoring
+System.>
+PERFORM DRIVING TEST.
+Is DTC displayed?
+Inspect by referring Finish the diagno1) Perform the Clear Memory Mode. <Ref. to
+to “Diagnostic Pro- sis.
+TPM(diag)-11, Clear Memory Mode.>
+cedure with Diag2) Perform a driving test. <Ref. to TPM(diag)nostic Trouble
+15, PROCEDURE, Inspection Mode.>
+Code (DTC)”.
+3) Read the DTC. <Ref. to TPM(diag)-10,
+<Ref. to
+Read Diagnostic Trouble Code (DTC).>
+TPM(diag)-23,
+Diagnostic Procedure with Diagnostic Trouble Code
+(DTC).>
+
+CAUTION:
+When driving vehicle to perform driving test, there should be always 2 persons (driver and checker)
+to check.
+
+E: DTC 21 TRANSMITTER 1 NO DATA
+NOTE:
+Refer to DTC 24 for diagnostic procedure. <Ref. to TPM(diag)-25, DTC 24 TRANSMITTER 4 NO DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+F: DTC 22 TRANSMITTER 2 NO DATA
+NOTE:
+Refer to DTC 24 for diagnostic procedure. <Ref. to TPM(diag)-25, DTC 24 TRANSMITTER 4 NO DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+G: DTC 23 TRANSMITTER 3 NO DATA
+NOTE:
+Refer to DTC 24 for diagnostic procedure. <Ref. to TPM(diag)-25, DTC 24 TRANSMITTER 4 NO DATA, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+TPM(diag)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+H: DTC 24 TRANSMITTER 4 NO DATA
+DTC DETECTING CONDITION:
+Data from each transmitter is not received for 8 minutes.
+TROUBLE SYMPTOM:
+Tire pressure warning light blinks 25 times and then illuminates.
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+
+Step
+Check
+START FL TRANSMITTER.
+Is “Latest reception ID”
+1) Connect the Subaru Select Monitor and
+updated?
+then turn the ignition switch to ON.
+2) Select “Transmitter ID”. <Ref. to TPM(diag)14, Display Transmitter (ID).>
+3) Use the transmitter registration tool and
+transmit the ID from the FL transmitter to check
+“Latest reception ID”.
+CHECK FL TRANSMITTER ID.
+Are the two IDs same?
+Check the ID displayed in the updated ID display and the tire 1 registered ID.
+START FR TRANSMITTER.
+Is “Latest reception ID”
+Use the transmitter registration tool and trans- updated?
+mit the ID from the FR transmitter to check “Latest reception ID”.
+CHECK FR TRANSMITTER ID.
+Are the two IDs same?
+Check the ID displayed in the updated ID display and the tire 2 registered ID.
+START RR TRANSMITTER.
+Is “Latest reception ID”
+Use the transmitter registration tool and trans- updated?
+mit the ID from the RR transmitter to check “Latest reception ID”.
+CHECK RR TRANSMITTER ID.
+Are the two IDs same?
+Check the ID displayed in the updated ID display and the tire 3 registered ID.
+Is “Latest reception ID”
+START RL TRANSMITTER.
+Use the transmitter registration tool and trans- updated?
+mit the ID from the RL transmitter to check “Latest reception ID”.
+Are the two IDs same?
+CHECK RL TRANSMITTER ID.
+Check the ID displayed in the updated ID display and the tire 4 registered ID.
+CHECK MALFUNCTION TRANSMITTER.
+
+Is ID recorded by this procedure?
+CHECK MALFUNCTION TRANSMITTER.
+Is there checked ID in the
+Check the registered ID of the transmitter indi- record?
+cated by DTC.
+
+Yes
+Go to step 2.
+
+No
+Replace front left
+transmitter.
+
+Go to step 3.
+
+Record the
+received ID update
+as the FL transmitter. Go to step 3.
+Replace the front
+right transmitter.
+
+Go to step 4.
+
+Go to step 5.
+
+Go to step 6.
+
+Go to step 7.
+
+Go to step 8.
+
+Go to step 9.
+
+Go to step 10.
+
+Record the
+received ID update
+as the FR transmitter. Go to step 5.
+Replace the RR
+transmitter.
+
+Record the
+received ID update
+as the RR transmitter. Go to step 7.
+Replace the RL
+transmitter.
+
+Record the
+received ID update
+as the RL transmitter. Go to step 9.
+Go to step 1.
+
+Replace the trans- Replace the transmitter of the
+mitter showing the
+recorded position. latest ID that is not
+included in the registered IDs.
+
+CAUTION:
+When driving vehicle to perform driving test, there should be always 2 persons (driver and checker)
+to check.
+
+TPM(diag)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+I:
+
+DTC 31 TRANSMITTER 1 PRESSURE DATA ABNORMAL
+
+NOTE:
+Refer to DTC 34 for diagnostic procedure. <Ref. to TPM(diag)-27, DTC 34 TRANSMITTER 4 PRESSURE
+DATA ABNORMAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+J: DTC 32 TRANSMITTER 2 PRESSURE DATA ABNORMAL
+NOTE:
+Refer to DTC 34 for diagnostic procedure. <Ref. to TPM(diag)-27, DTC 34 TRANSMITTER 4 PRESSURE
+DATA ABNORMAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+K: DTC 33 TRANSMITTER 3 PRESSURE DATA ABNORMAL
+NOTE:
+Refer to DTC 34 for diagnostic procedure. <Ref. to TPM(diag)-27, DTC 34 TRANSMITTER 4 PRESSURE
+DATA ABNORMAL, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+TPM(diag)-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+TIRE PRESSURE MONITORING SYSTEM (DIAGNOSTICS)
+
+L: DTC 34 TRANSMITTER 4 PRESSURE DATA ABNORMAL
+DTC DETECTING CONDITION:
+• When comparing the data from each transmitter to the previous data, the change is large.
+• The pressure exceeds what the transmitter can measure. (Excessive pressure)
+TROUBLE SYMPTOM:
+Tire pressure warning light blinks 25 times and then illuminates.
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+
+Step
+Check
+START FL TRANSMITTER.
+Is “Latest reception ID”
+1) Connect the Subaru Select Monitor and
+updated?
+then turn the ignition switch to ON.
+2) Select “Transmitter ID display”. <Ref. to
+TPM(diag)-14, Display Transmitter (ID).>
+3) Use the transmitter registration tool and
+transmit the ID from the FL transmitter to check
+“Latest reception ID”.
+CHECK FL TRANSMITTER ID.
+Are the two IDs same?
+Check the ID displayed in the updated ID display and the tire 1 registered ID.
+START FR TRANSMITTER.
+Is “Latest reception ID”
+Use the transmitter registration tool and trans- updated?
+mit the ID from the FR transmitter to check “Latest reception ID”.
+CHECK FR TRANSMITTER ID.
+Are the two IDs same?
+Check the ID displayed in the updated ID display and the tire 2 registered ID.
+START RR TRANSMITTER.
+Is “Latest reception ID”
+Use the transmitter registration tool and trans- updated?
+mit the ID from the RR transmitter to check “Latest reception ID”.
+CHECK RR TRANSMITTER ID.
+Are the two IDs same?
+Check the ID displayed in the updated ID display and the tire 3 registered ID.
+START RL TRANSMITTER.
+Is “Latest reception ID”
+Use the transmitter registration tool and trans- updated?
+mit the ID from the RL transmitter to check “Latest reception ID”.
+Are the two IDs same?
+CHECK RL TRANSMITTER ID.
+Check the ID displayed in the updated ID display and the tire 4 registered ID.
+CHECK MALFUNCTION TRANSMITTER.
+
+Is ID recorded by this procedure?
+Is there checked ID in the
+CHECK MALFUNCTION TRANSMITTER.
+Check the registered ID of the transmitter indi- record?
+cated by DTC.
+
+TPM(diag)-27
+
+Yes
+Go to step 2.
+
+No
+Replace front left
+transmitter.
+
+Go to step 3.
+
+Record the
+received ID update
+as the FL transmitter. Go to step 3.
+Replace the front
+right transmitter.
+
+Go to step 4.
+
+Go to step 5.
+
+Go to step 6.
+
+Go to step 7.
+
+Go to step 8.
+
+Go to step 9.
+
+Go to step 10.
+
+Record the
+received ID update
+as the FR transmitter. Go to step 5.
+Replace the RR
+transmitter.
+
+Record the
+received ID update
+as the RR transmitter. Go to step 7.
+Replace the RL
+transmitter.
+
+Record the
+received ID update
+as the RL transmitter. Go to step 9.
+Go to step 1.
+
+Replace the trans- Replace the transmitter of the
+mitter showing the
+recorded position. latest ID that is not
+included in the registered IDs.
+

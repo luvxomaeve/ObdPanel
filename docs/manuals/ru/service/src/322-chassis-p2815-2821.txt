@@ -1,0 +1,535 @@
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Alignment
+FRONT SUSPENSION
+
+2. Wheel Alignment
+A: INSPECTION
+Check the following items before performing the wheel alignment measurement.
+• Tire inflation pressure
+• Uneven wear of RH and LH tires, or difference of sizes
+• Tire runout
+• Excessive play and wear of ball joint
+• Excessive play and wear of tie-rod end
+• Excessive play of wheel bearing
+• Right and left wheel base imbalance
+• Deformation and excessive play of steering link
+• Deformation and excessive play of suspension parts
+Check, adjust and measure the wheel alignment in accordance with the procedures indicated in the figure.
+Wheel arch height (front and rear wheels)
+<Ref. to FS-8, WHEEL ARCH HEIGHT, INSPECTION, Wheel Alignment.>
+↓
+Camber (front and rear wheels)
+<Ref. to FS-9, CAMBER, INSPECTION, Wheel Alignment.>
+↓
+Caster (front wheel)
+<Ref. to FS-10, CASTER, INSPECTION, Wheel Alignment.>
+↓
+Steering angle
+<Ref. to FS-11, STEERING ANGLE, INSPECTION, Wheel Alignment.>
+↓
+Front wheel toe-in
+<Ref. to FS-11, FRONT WHEEL TOE-IN, INSPECTION, Wheel Alignment.>
+↓
+Rear wheel toe-in
+<Ref. to FS-12, REAR WHEEL TOE-IN, INSPECTION, Wheel Alignment.>
+↓
+Thrust angle
+<Ref. to FS-13, THRUST ANGLE, INSPECTION, Wheel Alignment.>
+
+FS-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Alignment
+FRONT SUSPENSION
+
+1. WHEEL ARCH HEIGHT
+1) Park the vehicle on a level surface.
+2) Empty the vehicle so that it is at “curb weight”. (Empty the luggage compartment, load the spare tire, jack
+and service tools, and fill up the fuel tank.)
+3) Set the steering wheel in a straight-ahead position, and stabilize the suspension by moving the vehicle in
+a straight line for 5 m (16 ft) or more.
+4) Suspend a thread from the wheel arch (point “A” in the figure below) and affix at a position directly above
+the center of wheel.
+5) Measure the distance between the point “A” and the center of wheel.
+
+(1)
+
+(2)
+
+A
+(3)
+(4)
+
+A
+
+A
+
+(5)
+
+(6)
+
+(3)
+
+(4)
+
+(3) (4)
+
+(7)
+FS-00451
+
+(1)
+(2)
+(3)
+
+Front fender
+Rear quarter
+Front wheel arch height
+
+(4)
+(5)
+(6)
+
+Rear wheel arch height
+Flange bend line
+Point of measurement
+
+(7)
+
+End of spindle
+
+Wheel arch height specification mm (in) (Tolerance: +12 mm –24 mm (+0.47 in –0.94 in))
+Model
+Front
+Rear
+
+All models
+445 (17.5)
+448 (17.6)
+
+FS-8
+
+12FO_US.book
+
+9 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Alignment
+FRONT SUSPENSION
+
+2. CAMBER
+
+3) Turn the camber adjusting bolt so that the camber is set at specification.
+
+• INSPECTION
+1) Place the front wheel on the turning radius
+gauge. Make sure the ground contact surfaces of
+the front and rear wheels are at the same height.
+2) Set the adapter into the center of wheel, and
+then set the wheel alignment gauge.
+
+NOTE:
+Moving the adjusting bolt by one scale changes the
+camber by approximately 0°15′.
+(1)
+
+(3)
+
+(4)
+
+(6)
+
+(5)
+
+(7)
+
+(1)
+
+(2)
+FS-00213
+
+(1) Alignment gauge
+(2) Turning radius gauge
+(3) Adapter
+
+3) Measure the camber angle in accordance with
+the operation manual for wheel alignment gauge.
+Model
+All models
+
+Camber (Difference between RH and LH
+45′ or less)
+0°00′±0°45′
+
+(3)
+FS-00008
+
+• FRONT CAMBER ADJUSTMENT
+1) When adjusting the camber, adjust it to the following value.
+Model
+All models
+
+(2)
+
+Camber (Difference between RH and LH
+45′ or less)
+0°00′±0°30′
+
+2) Loosen the two flange nuts located at the front
+lower section of the strut.
+NOTE:
+When the adjusting bolt needs to be loosened or
+tightened, hold its head with a wrench and turn the
+flange nut.
+
+FS-9
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Strut
+Adjusting bolt
+Housing
+Outer
+Inner
+Camber is increased.
+Camber is decreased.
+
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Alignment
+FRONT SUSPENSION
+
+3. CASTER
+
+• To increase camber.
+Rotate the left side counterclockwise.
+
+• INSPECTION
+1) Place the front wheel on the turning radius
+gauge. Make sure the ground contact surfaces of
+the front and rear wheels are at the same height.
+2) Set the adapter into the center of wheel, and
+then set the wheel alignment gauge.
+(3)
+
+(1)
+
+FS-00009
+
+Rotate the right side clockwise.
+
+(2)
+FS-00213
+
+(1) Alignment gauge
+(2) Turning radius gauge
+(3) Adapter
+
+FS-00010
+
+3) Measure the caster angle in accordance with the
+operation manual for wheel alignment gauge.
+Model
+All models
+
+• To decrease camber.
+Rotate the left side clockwise.
+
+FS-00010
+
+Rotate the right side counterclockwise.
+
+FS-00009
+
+4) Tighten two new flange nuts.
+Tightening torque:
+155 N·m (15.81 kgf-m, 114.3 ft-lb)
+
+FS-10
+
+Caster
+5°25′
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Alignment
+FRONT SUSPENSION
+
+4. STEERING ANGLE
+
+A – B = Toe-in
+
+• INSPECTION
+1) Place the vehicle on turning radius gauge.
+2) While depressing the brake pedal, turn the steering wheel fully to the left and right. With the steering
+wheel held at each fully turned position, measure
+both the inner and outer wheel steering angles.
+Model
+All models
+
+Inner wheel
+38.3°±1.5°
+
+A
+
+B
+
+Outer wheel
+33.8°±1.5°
+FS-00015
+
+• ADJUSTMENT
+1) Turn the tie-rod to adjust the steering angle of
+both inner and outer wheels.
+2) Check the toe-in.
+
+• ADJUSTMENT
+When adjusting the toe-in, adjust it to the following
+value.
+Toe-in:
+0±2 mm (0±0.08 in)
+1) Check that the left and right wheel steering angles are within specification.
+2) Loosen the left and right side steering tie-rod
+lock nuts.
+3) Turn the left and right tie-rods by equal amounts
+until the toe-in is at the specification.
+Both the left and right tie-rods are right-hand
+threaded. To increase toe-in, turn both tie-rods
+clockwise by equal amount (viewing from the inside
+of vehicle).
+
+NOTE:
+Correct the boot if it is twisted.
+
+(1)
+
+FS-00014
+
+(1) Lock nut
+
+5. FRONT WHEEL TOE-IN
+• INSPECTION
+Toe-in:
+0±3 mm (0±0.12 in)
+1) Set the toe-in gauge in the position at wheel axis
+center height behind the right and left front tires.
+2) Place a mark at the center of both left and right
+tires, and measure distance “A” between the
+marks.
+3) Move the vehicle forward to rotate the tires 180°.
+NOTE:
+Be sure to rotate the tires in the forward direction.
+4) Measure the distance “B” between the left and
+right marks. Find toe-in using the following calculation:
+
+(1)
+
+FS-00014
+
+(1) Lock nut
+
+4) Tighten the tie-rod lock nut.
+Tightening torque:
+85 N·m (8.67 kgf-m, 62.7 ft-lb)
+NOTE:
+Check and correct the tie-rod boot if twisted.
+
+FS-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Alignment
+FRONT SUSPENSION
+
+6. REAR WHEEL TOE-IN
+
+• To increase toe-in.
+
+• INSPECTION
+
+Rotate the left side clockwise.
+
+Toe-in:
+0±3 mm (0±0.12 in)
+Refer to FRONT WHEEL TOE-IN for rear toe-in inspection procedures. <Ref. to FS-11, FRONT
+WHEEL TOE-IN, INSPECTION, Wheel Alignment.>
+• ADJUSTMENT
+When adjusting, adjust it to the following value.
+Toe-in:
+0±2 mm (0±0.08 in)
+1) Loosen the self-locking nut on the inner side of
+front lateral ink.
+
+FS-00018
+
+Rotate the right side counterclockwise.
+
+NOTE:
+When loosening or tightening the adjusting bolt,
+hold the bolt head and turn the self-locking nut.
+(1)
+(2)
+FS-00019
+
+• To decrease toe-in.
+Rotate the left side counterclockwise.
+FS-00261
+
+(1) Adjusting bolt
+(2) Lateral link
+
+2) Turn the adjusting bolt until toe-in is within the
+specification.
+NOTE:
+When the left and right wheels are adjusted for toein at the same time, the movement of one scale
+graduation changes toe-in by approx. 1.3 mm (0.05
+in).
+
+FS-00019
+
+Rotate the right side clockwise.
+
+FS-00018
+
+3) Attach and tighten a new self-locking nut.
+Tightening torque:
+100 N·m (10.20 kgf-m, 73.8 ft-lb)
+
+FS-12
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Alignment
+FRONT SUSPENSION
+
+7. THRUST ANGLE
+
+3) When the left and right adjusting bolts are turned
+by one graduation, the thrust angle will change approx. 15′. (“L” is approx. 11 mm (0.43 in)).
+
+• INSPECTION
+1) Park the vehicle on a level surface.
+2) Move the vehicle 3 to 4 meters (10 to 13 feet)
+straight forward.
+3) Draw the center of loci for both the front and rear
+axles.
+4) Measure distance “L” between the center lines of
+the axle loci.
+
+NOTE:
+Thrust angle is a mean value of left and right wheel
+toe angles in relation to the vehicle body center
+line. Vehicle is driven straight in the thrust angle direction while slanting in the oblique direction depending on the degree of the mean thrust angle.
+(1)
+
+Thrust angle
+0°±30′
+Less than 30′ when “L” is 23 mm (0.9 in) or
+less
+
+(3)
+
+(2)
+
+(1)
+
+FS-00024
+
+(1) Front
+(2) Thrust angle
+(3) Body center line
+
+(2)
+
+Thrust angle: γ = (α – β)/2
+α: Rear RH wheel toe-in angle
+β: Rear LH wheel toe-in angle
+Substitute only the positive toe-in values from each
+wheel into α and β in the calculation.
+(1)
+
+(2)
+
+L
+FS-00022
+
+(1) Center line of loci (front axle)
+(2) Center line of loci (rear axle)
+FS-00976
+
+• ADJUSTMENT
+(1) Front
+(2) Body center line
+
+When adjusting, adjust it to the following value.
+Thrust angle
+0°±20′
+Less than 20′ when “L” is 15 mm (0.6 in) or
+less
+1) Make thrust angle adjustments by turning the
+toe-in adjusting bolts of the rear suspension equally
+in the same direction.
+2) When one rear wheel is adjusted in a toe-in direction, adjust the other rear wheel equally in toeout direction, in order to make the thrust angle adjustment.
+
+FS-13
+

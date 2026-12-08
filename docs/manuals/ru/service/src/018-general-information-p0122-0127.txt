@@ -1,0 +1,399 @@
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wheel Bearing
+PERIODIC MAINTENANCE SERVICES
+
+22.Wheel Bearing
+
+6) While supporting the rear drive shaft horizontally
+with one hand, turn the hub with the other hand to
+check for noise or dragging/catching.
+Replace the front hub unit if there is any abnormal
+noise from the hub or dragging/catching.
+
+A: INSPECTION
+1. FRONT HUB UNIT
+1) Jack-up the front of the vehicle.
+2) While holding the front wheel by hand, swing it in
+and out to check if there is any bearing free play.
+3) Loosen the wheel nuts, and remove the front
+wheel.
+4) If the bearing free play exists in step 2) above,
+attach a dial gauge to hub and measure the looseness in the axial direction.
+Service limit:
+From the straight-ahead position: Max. of
+0.05 mm (0.0020 in)
+5) Remove the bolts and self-locking nuts, and extract transverse link from the front crossmember.
+6) Remove the PTJ of the front drive shaft from the
+transmission. <Ref. to DS-13, Front Axle.>
+7) While supporting the front drive shaft horizontally with one hand, turn the hub with the other hand to
+check for noise or binding.
+Replace the front hub unit if there is any abnormal
+noise from the hub or if it drags.
+
+PM-00408
+
+2. REAR HUB UNIT
+1) Jack-up the rear of the vehicle.
+2) While holding the rear wheel by hand, swing it in
+and out to check if there is any bearing free play.
+3) Loosen the wheel nuts, and remove the rear
+wheel.
+4) If the bearing free play exists in step 2) above,
+attach a dial gauge to hub and measure the looseness in the axial direction.
+Service limit:
+From the straight-ahead position: Max. of
+0.05 mm (0.0020 in)
+5) Remove the DOJ of the rear drive shaft from the
+rear differential. <Ref. to DS-31, Rear Drive Shaft.>
+
+PM-44
+
+PM-00408
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Axle Boots & Joints
+PERIODIC MAINTENANCE SERVICES
+
+23.Axle Boots & Joints
+A: INSPECTION
+1. FRONT AND REAR AXLE BOOTS
+Inspect the front axle boots (A) and rear axle boots
+(B) for deformation, damage or failure. If faulty, replace with new part. <Ref. to DS-26, Front Drive
+Shaft.> <Ref. to DS-31, Rear Drive Shaft.>
+(A)
+
+PM-00390
+
+(B)
+
+PM-00391
+
+2. PROPELLER SHAFT
+Inspect the propeller shaft for damage or failure. If
+faulty, replace with new part. <Ref. to DS-10, Propeller Shaft.>
+
+PM-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Tire Rotation
+PERIODIC MAINTENANCE SERVICES
+
+24.Tire Rotation
+A: INSPECTION
+1) When the tread has worn down to less than 1.6
+mm (0.063 in) or the wear indicator appears across
+the tread, replace the tire. (Replace the right and
+left tire as a set.)
+(A)
+
+(B)
+(C)
+
+PM-00080
+
+(A) New tread
+(B) Damaged tread
+(C) Tread wear indicator
+
+2) If the tire appears to be worn unevenly, adjust
+the wheel alignment.
+3) Next, make a tire rotation between front and rear
+as shown in the figure, make sure tires are worn
+evenly.
+• When the direction of tire rotation is not specified
+
+1
+
+WT-00113
+
+(1) Front
+
+• When the direction of tire rotation is specified
+
+1
+
+WT-00115
+
+(1) Front
+
+PM-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering System (Power Steering)
+PERIODIC MAINTENANCE SERVICES
+
+25.Steering System (Power
+Steering)
+
+2. STEERING SHAFT JOINT
+
+A: INSPECTION
+1. STEERING WHEEL
+1) Set the steering wheel in a straight-ahead position, and check the wheel spokes to make sure
+they are correctly set in their specified positions.
+2) Lightly turn the steering wheel to the left and
+right to determine the point where front wheels start
+to move.
+Measure the distance of the movement of steering
+wheel (outer periphery).
+
+When the steering wheel free play is excessive,
+disconnect the universal joint of steering shaft and
+check it for any play and yawing torque (at the point
+of the crossing direction). Also inspect for any damage to sealing or worn serrations. If the joint is
+loose, retighten the mounting bolts to the specified
+torque.
+Tightening torque:
+24 N·m (2.4 kgf-m, 17.4 ft-lb)
+
+Steering wheel free play:
+0 — 17 mm (0 — 0.67 in)
+(1)
+
+PM-00493
+
+3. GEARBOX
+1) Set the steering wheel in the straight position,
+then rotate it 90° in both the left and right directions.
+While steering wheel is being rotated, check the
+looseness of the gearbox.
+
+PS-00450
+
+Tightening torque:
+60 N·m (6.1 kgf-m, 44.3 ft-lb)
+
+(1) Steering wheel free play
+
+Move the steering wheel vertically toward the shaft
+to check if there is play in the direction.
+Limit of play:
+0.5 mm (0.020 in)
+3) Drive the vehicle and check the following items.
+(1) Steering force:
+The effort required for steering should be
+smooth and even at all points, and should not
+vary.
+(2) Pulled to one side:
+Steering wheel should not be pulled to either
+side while driving on a level surface.
+(3) Wheel runout:
+Steering wheel should not show any sign of
+runout.
+(4) Return shape:
+The steering wheel should return to its original
+position after it has been turned by hand and
+then released.
+
+PM-00496
+
+PM-00497
+
+2) Check the boot for damage, cracks or deterioration.
+
+PM-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering System (Power Steering)
+PERIODIC MAINTENANCE SERVICES
+
+3) With the vehicle stopped on a level surface,
+quickly turn the steering wheel to the left and right.
+While steering wheel is being rotated, check the
+gear backlash. If any noise is noticed, adjust the
+gear backlash in the following manner.
+(1) Apply liquid gasket to at least 1/3 of entire
+perimeter of adjusting screw thread.
+Liquid gasket:
+THREE BOND 1102 or equivalent
+
+2) Check the connections of the knuckle ball joints
+for play, inspect for damage on dust seals, and
+check that there is no free play in the ball studs. If
+castle nut is loose, retighten it to the specified
+torque, then tighten further up to a maximum of 60°
+until the cotter pin hole is aligned.
+Tightening torque:
+27 N·m (2.75 kgf-m, 19.9 ft-lb)
+3) Check the lock nut on the tie-rod end for tightness. If it is loose, retighten it to the specified value.
+Tightening torque:
+85 N·m (8.7 kgf-m, 62.7 ft-lb)
+
+(A)
+
+5. POWER STEERING FLUID LEVEL
+CAUTION:
+If any power steering fluid is spilt over the exhaust pipe, wipe it off with a cloth to avoid emitting smoke or causing a fire.
+
+PM-00068
+
+(A) Apply liquid gasket to at least 1/3 of entire
+thread.
+
+(2) Tighten the adjusting screw to 9.8 N·m (0.99
+kgf-m, 7.2 ft-lb) and then loosen.
+(3) Tighten the adjusting screw to 4.9 N·m (0.49
+kgf-m, 3.6 ft-lb) and then loosen.
+(4) Tighten the adjusting screw to 4.9 N·m (0.49
+kgf-m, 3.6 ft-lb) and then loosen approx. 30°.
+(5) Install the lock nut. While holding the adjusting screw with a wrench, tighten the lock nut using ST.
+ST 926230000
+SPANNER
+
+NOTE:
+• Check at power steering fluid temperature 20°C
+(68°F); read the fluid level on the “COLD” side.
+• Check at power steering fluid temperature 80°C
+(176°F); read the fluid level on the “HOT” side.
+1) Stop the engine to park the vehicle on a level
+surface.
+2) Check the fluid level using the scale on the outside of the reservoir tank. If the level is below “MIN”,
+fill fluid up to “MAX” level.
+
+Tightening torque (lock nut):
+40 N·m (4.1 kgf-m, 29.5 ft-lb)
+Hold the adjusting screw with a wrench to prevent it from turning while tightening the lock nut.
+
+HOT MAX
+COLD MAX
+HOT MIN
+COLD MIN
+
+4. TIE-ROD
+
+PS-00463
+
+1) Check the tie-rod and tie-rod ends for bends,
+scratches or other damage.
+
+NOTE:
+If fluid level is at “MAX” level or above, drain fluid to
+keep the level in the specified range of indicator by
+using a syringe or the like.
+Recommended fluid:
+<Ref. to RM-4, FLUID, RECOMMENDED MATERIALS, Recommended Materials.>
+Fluid capacity:
+<Ref. to SPC-4, CAPACITY, Forester.>
+
+(A)
+(B)
+
+PM-00069
+
+(A) Tie-rod end
+(B) Knuckle arm
+
+PM-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Steering System (Power Steering)
+PERIODIC MAINTENANCE SERVICES
+
+6. POWER STEERING FLUID FOR LEAKS
+
+10.FITTING BOLTS AND NUTS
+
+CAUTION:
+• Wipe the leaked fluid off after correcting fluid
+leaks.
+• Also pay attention to interference between
+hoses or pipes and other parts when inspecting
+fluid leaks.
+• If any power steering fluid is spilt over the exhaust pipe, wipe it off with a cloth to avoid emitting smoke or causing a fire.
+Check the underside of oil pump, gearbox of power
+steering system, hoses, pipes and their couplings
+for fluid leaks.
+If fluid leakage is found, tighten the mounting bolt
+(or nut) again or replace with a new part.
+
+Inspect the installation bolts and nuts of the oil
+pump and bracket for looseness, and retighten
+them if necessary.
+NOTE:
+Inspect and/or retighten the bolts and nuts when
+the engine is cold.
+
+7. HOSES OF OIL PUMP FOR DAMAGES
+Check the pressure hose and return hose of oil
+pump for crack, swell or damage. Replace the hose
+with a new part if necessary.
+CAUTION:
+When installing the hose, do not twist or bend.
+
+8. POWER STEERING PIPES FOR DAMAGES
+Check the power steering pipes for corrosion and
+damage.
+Replace the pipes with new parts if necessary.
+
+9. GEARBOX BOOTS
+Inspect the gearbox boot as follows, and correct
+the defects.
+1) The (A) and (B) positions of the gearbox boot are
+fitted in (A) and (C) grooves of gearbox and the rod.
+2) Clips are fitted to positions (A) and (B) of boot.
+3) Make sure that there is no cracks or holes in the
+boot.
+NOTE:
+Rotate (B) position of gearbox boot against the torsion produced by the adjustment of toe-in etc. Apply grease to the groove (C).
+(C)
+
+(B)
+(A)
+PM-00090
+
+PM-49
+

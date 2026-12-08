@@ -1,0 +1,138 @@
+12FO_US.book
+
+243 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+ER:DTC U0122 CAN (VDC) DATA NOT LOADED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC U0101. <Ref. to GD(H4DO)-242, DTC U0101 CAN (TCU) DATA
+NOT LOADED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+ES:DTC U0140 CAN (BCU) DATA NOT LOADED
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC U0101. <Ref. to GD(H4DO)-242, DTC U0101 CAN (TCU) DATA
+NOT LOADED, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-243
+
+12FO_US.book
+
+244 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+ET:DTC U0402 CAN (TCU) DATA ABNORMAL
+1. OUTLINE OF DIAGNOSIS
+Detect malfunction of CAN communication.
+Judge as NG when data received from TCM, VDC CM and body integrated unit is not normal.
+
+2. COMPONENT DESCRIPTION
+(Common Specifications)
+CAN Protocol 2.0 B (Active)
+Frame Format: 11 Bit ID Frame (Standard Frame)
+Conforms to ISO11898
+Communication Speed: 500 kbps
+
+3. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously after starting the engine.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Battery voltage
+Starter switch
+Engine
+Data updated from control module connected to CAN
+
+Threshold Value
+> 10.9 V
+OFF
+run
+None during 2000 milliseconds
+
+Time Needed for Diagnosis: 2 seconds
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Engine
+Data updated from control module connected to CAN
+
+Threshold Value
+run
+Yes
+
+Time Needed for Diagnosis: 1000 ms
+
+GD(H4DO)-244
+
+12FO_US.book
+
+245 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EU:DTC U0416 CAN (VDC) DATA ABNORMAL
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC U0402. <Ref. to GD(H4DO)-244, DTC U0402 CAN (TCU) DATA
+ABNORMAL, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+EV:DTC U0422 CAN (BCU) DATA ABNORMAL
+1. OUTLINE OF DIAGNOSIS
+NOTE:
+For the detection standard, refer to DTC U0402. <Ref. to GD(H4DO)-244, DTC U0402 CAN (TCU) DATA
+ABNORMAL, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+
+GD(H4DO)-245
+
+12FO_US.book
+
+246 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+GD(H4DO)-246
+

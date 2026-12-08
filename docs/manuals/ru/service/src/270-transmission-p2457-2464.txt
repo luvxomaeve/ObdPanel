@@ -1,0 +1,576 @@
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Body Integrated Unit
+CONTROL SYSTEMS
+
+6. Body Integrated Unit
+A: NOTE
+Refer to “Body Integrated Unit” for removal and installation procedures. <Ref. to SL-44, Body Integrated Unit.>
+
+CS-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MT Gear Shift Lever
+CONTROL SYSTEMS
+
+7. MT Gear Shift Lever
+
+8) Remove the plate COMPL from the vehicle
+body.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the gear shift knob.
+3) Remove the console box. <Ref. to EI-49, REMOVAL, Console Box.>
+4) Remove the console side panel and console
+front panel. <Ref. to EI-50, CONSOLE FRONT
+PANEL, REMOVAL, Center Console.>
+5) Remove the clamp.
+
+CS-00888
+
+9) Lift up the vehicle.
+10) Remove the rear exhaust pipe. <Ref. to
+EX(H4DO)-13, REMOVAL, Rear Exhaust Pipe.>
+11) Remove the heat shield cover.
+
+CS-00898
+
+6) Remove the boot and insulator assembly.
+
+MT-01660
+
+12) Remove the stay from transmission bracket.
+
+CS-00899
+
+(A)
+
+7) Remove the harness clamp from the plate COMPL.
+(B)
+MT-02037
+
+(A) Stay
+(B) Transmission bracket
+
+CS-00313
+
+CS-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MT Gear Shift Lever
+CONTROL SYSTEMS
+
+13) Remove the rod from joint.
+
+17) Remove the gear shift lever.
+
+(A)
+(B)
+
+CS-00051
+
+CS-00884
+
+B: INSTALLATION
+
+(A) Stay
+(B) Rod
+
+14) Remove the cushion rubber from the vehicle
+body.
+
+1) Install the joint to the transmission and secure
+with a spring pin.
+(A)
+
+(A)
+
+(B)
+(B)
+CS-00053
+
+(A) Joint
+(B) Spring pin
+
+CS-00052
+
+(A) Stay
+(B) Cushion rubber
+
+2) Insert the gear shift lever from the room side.
+
+15) Extract the spring pin and remove the joint.
+(A)
+
+NOTE:
+Insert the rod and the stay, and then temporarily set
+them onto the transmission mount.
+
+(B)
+
+CS-00053
+
+(A) Joint
+(B) Spring pin
+
+CS-00884
+
+3) Lift up the vehicle.
+
+16) Lower the vehicle.
+
+CS-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MT Gear Shift Lever
+CONTROL SYSTEMS
+
+4) Mount the cushion rubber on the vehicle body.
+
+7) Install the heat shield cover. <Ref. to EI-70, INSTALLATION, Heat Shield Cover.>
+8) Install the rear exhaust pipe and muffler. <Ref. to
+EX(H4DO)-14, INSTALLATION, Rear Exhaust
+Pipe.>
+9) Lower the vehicle.
+10) Install the plate COMPL to the body.
+
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+(A)
+
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+(1) Set the plate COMPL to the vehicle.
+(2) Temporarily tighten the bolt (A).
+(3) Tighten the bolt (B).
+(4) Tighten the bolt (A).
+(5) Tighten the bolts (C) and (D).
+
+(B)
+
+CS-00052
+
+(A) Stay
+(B) Cushion rubber
+
+(C)
+
+(B)
+
+(D)
+
+(A)
+
+5) Using new self-locking nuts, connect the rod to
+the joint.
+Tightening torque:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+CS-00737
+
+(A)
+
+11) Install the harness clamp to the plate.
+12) Install the boot and insulator assembly, and secure with a clamp.
+
+(B)
+
+CS-00051
+
+(A) Stay
+(B) Rod
+
+6) Using new self-locking nuts, connect the stay to
+the transmission bracket.
+CS-00899
+
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+13) Install the console box. <Ref. to EI-49, INSTALLATION, Console Box.>
+14) Install the console side panel and console front
+panel. <Ref. to EI-52, INSTALLATION, Center
+Console.>
+15) Install the gear shift knob.
+16) Make sure the gears can be shifted accurately
+into each gear.
+17) Connect the battery ground terminal.
+
+(A)
+
+(B)
+MT-02037
+
+(A) Stay
+(B) Transmission bracket
+
+CS-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MT Gear Shift Lever
+CONTROL SYSTEMS
+
+C: DISASSEMBLY
+
+5) Separate the gear shift lever and the stay.
+
+1) Remove the lock wires.
+
+(A)
+CS-01413
+CS-00316
+
+6) Remove the O-ring and bushing from the gear
+shift lever.
+
+(A) Lock wire
+
+2) Remove the rod from lever.
+
+(A)
+
+(B)
+
+(A)
+
+(B)
+(A)
+
+CS-01417
+
+(C)
+
+(A) O-ring
+(B) Bushing
+
+CS-00317
+
+(A) Rod
+(B) Lever
+
+7) Remove the spring pin, and then remove the
+bushing and snap ring.
+
+(C) Stay
+(A)
+
+3) Separate the rod and inner boot.
+4) Remove the snap ring from the stay.
+(B)
+(C)
+
+CS-01416
+
+(A)
+
+(A) Spring pin
+(B) Bushing
+(C) Snap ring
+
+CS-00318
+
+(A) Snap ring
+
+CS-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MT Gear Shift Lever
+CONTROL SYSTEMS
+
+D: ASSEMBLY
+
+8) Remove the boss from the joint.
+
+NOTE:
+• Clean all the parts before assembly.
+• Apply grease to each part. <Ref. to CS-4, 5MT
+GEAR SHIFT LEVER, COMPONENT, General Description.>
+Grease:
+NIGTIGHT LYW No. 2 grease or equivalent
+1) Mount the bushing and cushion rubber to the
+stay.
+
+CS-00322
+
+9) Remove the bushing and spacer from the boss.
+
+(A)
+
+(A)
+(B)
+
+(B)
+
+CS-00061
+(A)
+
+(A) Bushing
+(B) Cushion rubber
+
+CS-00238
+
+(A) Bushing
+(B) Spacer
+
+2) Install the bushing and spacer to boss.
+
+10) Remove the bushing and cushion rubber from
+the stay.
+
+(A)
+(B)
+
+(A)
+(B)
+
+(C)
+(A)
+
+(A) Bushing
+(B) Spacer
+
+CS-00058
+
+(A) Bushing B
+(B) Stay
+(C) Cushion rubber
+
+CS-00238
+
+3) Using new self-locking nuts, install the boss to
+the joint.
+Tightening torque:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+CS-00322
+
+CS-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MT Gear Shift Lever
+CONTROL SYSTEMS
+
+4) Install the snap ring to gear shift lever and install
+the bushing.
+
+7) Install the snap ring.
+
+NOTE:
+Apply grease to the bushing.
+(A)
+(A)
+(B)
+(C)
+CS-00318
+
+(A) Snap ring
+
+8) Insert the gear shift lever and rod into boot hole.
+9) Install the rod.
+
+CS-01416
+
+(A) Spring pin
+(B) Bushing
+(C) Snap ring
+
+Tightening torque:
+12 N·m (1.2 kgf-m, 8.9 ft-lb)
+
+5) Apply grease to the bushing and O-ring, and
+then install to gear shift lever.
+(B)
+(A)
+(A)
+
+(B)
+
+(A)
+
+(C)
+
+(A) Rod
+(B) Lever
+(C) Stay
+
+CS-01417
+
+(A) O-ring
+(B) Bushing
+
+6) Apply sufficient grease into boss, and then install
+the gear shift lever to the stay.
+
+CS-01413
+
+CS-37
+
+CS-00317
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+MT Gear Shift Lever
+CONTROL SYSTEMS
+
+E: INSPECTION
+
+10) Install a new lock wire.
+
+1) Check the parts (bushing, cushion rubber, spacer, boot, stay and rod, etc.) for deformation, damage and wear. If necessary, correct or replace
+faulty parts. Compare the removed parts with new
+parts to judge if there are damages or not.
+
+(A)
+
+(C)
+
+CS-00316
+
+(F)
+
+(A)
+
+(A) Lock wire
+
+NOTE:
+• Install the lock wire to the stay groove.
+• Bend the extra wire to the same direction of lock
+wire winding.
+
+(A)
+
+(C)
+(A)
+(C)
+(D)
+
+(A)
+
+(A)
+B
+
+B
+
+(B)
+
+(B)
+
+(B)
+(E)
+
+CS-01045
+
+(C)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+Bushing
+Cushion rubber
+Spacer
+Boot
+Stay
+Rod
+
+(B)
+
+2) Check the swing torque of rod linked with the
+gear shift lever. If the torque exceeds the specifications, replace the bushing or retighten nuts.
+
+B-B
+CS-00240
+
+(A) Inner boot
+(B) Lock wire
+(C) Stay
+
+Swing torque:
+3.7 N (0.38 kgf, 0.83 lbf) or less
+
+(B)
+
+(A)
+
+CS-00116
+
+(A) Pivot
+(B) Swing torque
+
+CS-38
+

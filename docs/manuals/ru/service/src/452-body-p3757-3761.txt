@@ -1,0 +1,567 @@
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate Glass
+GLASS/WINDOWS/MIRRORS
+
+14.Rear Gate Glass
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the roof spoiler. <Ref. to EI-39, REMOVAL, Roof Spoiler.>
+3) Remove the rear wiper motor. <Ref. to WW-23,
+REMOVAL, Rear Wiper Motor.>
+4) Disconnect the connectors from rear defogger
+terminal.
+5) Remove the glass in the same procedure as for
+windshield glass. <Ref. to GW-20, REMOVAL,
+Windshield Glass.>
+
+4) Install the molding.
+(1) Align the molding and glass corners, and
+adhere together.
+(2) Because the lower end of the molding can
+become removed easily, affix the contact surfaces of the glass and molding with an adhesive
+agent.
+Adhesive:
+Cemedine
+• Cemedine 3000 (jelly type) or equivalent
+
+B: INSTALLATION
+1) Fabricate the cartridge nozzle tip as shown and
+set the sealant gun with the adhesive.
+
+(1)
+
+(2)
+(1)
+
+60
+
+(2)
+
+(2)
+
+(2)
+
+(1)
+
+GW-00494
+
+(1) 10 mm (0.39 in)
+(2) 8 mm (0.31 in)
+
+(3)
+
+2) Prepare and clean the adhesion surfaces of the
+glass and body using the same procedures as for
+the windshield glass. <Ref. to GW-21, INSTALLATION, Windshield Glass.>
+3) Install the dam rubber.
+
+GW-00748
+
+(1) Rear gate glass
+(2) Molding
+(3) Adhesive application area
+
+5) Apply the primer to the glass and body sides in
+the same procedure as for windshield glass. <Ref.
+to GW-21, INSTALLATION, Windshield Glass.>
+
+(1)
+
+(3)
+(4)
+(2)
+GW-00747
+
+(1)
+(2)
+(3)
+(4)
+
+Locating pin
+Dam rubber
+16 mm (0.63 in)
+45 mm (1.77 in)
+
+GW-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate Glass
+GLASS/WINDOWS/MIRRORS
+
+6) Apply adhesive in the same procedure as for
+windshield glass. <Ref. to GW-21, INSTALLATION, Windshield Glass.>
+
+C-C
+12
+
+m
+
+(0.
+m
+
+in)
+47
+(1)
+(3)
+
+in)
+39
+(0.
+in)
+10
+16
+(0.
+in)
+m
+31
+4m
+(0.
+m
+8m
+mm
+
+A
+
+(2)
+
+A
+
+GW-00754
+
+(1)
+
+C
+
+m )
+m 3 in
+1
+.
+2 08
+(
+
+D-D
+
+(6)
+
+(2)
+
+10
+
+C
+
+m
+m
+
+(3)
+
+(4)
+
+(0
+
+(4)
+
+.3
+
+(5)
+
+9
+in
+)
+
+D
+
+B
+
+D
+
+(5)
+
+B
+:(4)
+:(6)
+GW-00703
+
+Locating pin
+Dam rubber
+Fastener
+Adhesive
+Rubber spacer
+Molding
+
+12
+(2)
+
+mm
+
+(0.
+
+47
+in)
+(1)
+
+10
+
+mm
+(0.
+39
+8 m m (0
+in)
+.16
+m
+i
+n)
+(0.
+31
+in)
+4m
+
+in)
+16 in)
+(0.
+m 0.31
+(
+4m
+m
+8m
+
+(1)
+
+(2)
+
+10
+
+mm
+
+(0.
+
+11
+
+39
+
+mm
+
+A-A
+B-B
+C-C
+D-D
+
+Upper end
+Lower end
+Side end
+Lower end area
+
+(1)
+(2)
+(3)
+(4)
+(5)
+
+Glass
+Adhesive
+Dam rubber
+Fastener
+Molding
+
+7) Attach the fastener to the rear gate panel.
+8) Insert the glass locating pin into the hole on rear
+gate panel and push on the area around the locating pin to secure it.
+9) Push lightly on the area around the fastener and
+spacer to seal.
+10) After completion of all work, allow the vehicle to
+stand for about 24 hours.
+
+A-A
+
+B-B
+
+)
+in )
+16 1 in
+.
+(0 .3
+m (0
+m m
+4 m
+8
+(2)
+
+GW-00755
+
+:(2)
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+
+(1)
+
+GW-00752
+
+(0.
+
+43
+
+in)
+
+in)
+
+NOTE:
+• When door is opened/closed after glass is bonded, always lower the door glass first, and then
+open/close it carefully.
+• Move the vehicle slowly.
+• For minimum drying time and vehicle standing
+time before driving after bonding, follow instructions or instruction manual from the adhesive manufacturer.
+
+GW-00804
+
+GW-26
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Gate Glass
+GLASS/WINDOWS/MIRRORS
+
+11) Connect the rear defogger terminals.
+12) Install the rear wiper motor. <Ref. to WW-23,
+INSTALLATION, Rear Wiper Motor.>
+13) Install the roof spoiler. <Ref. to EI-39, INSTALLATION, Roof Spoiler.>
+14) Connect the battery ground terminal.
+15) After curing of adhesive, pour the water on external surface of vehicle to check that there are no
+water leaks.
+NOTE:
+When a vehicle is returned to the user, tell him or
+her that the vehicle should not be subjected to
+heavy impact for at least three days.
+
+GW-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Window Defogger System
+GLASS/WINDOWS/MIRRORS
+
+15.Rear Window Defogger System
+A: WIRING DIAGRAM
+Refer to “Rear Defogger System” in the wiring diagram. <Ref. to WI-158, WIRING DIAGRAM, Rear
+Defogger System.>
+
+B: INSPECTION
+1. SYSTEM INSPECTION
+Symptoms
+Rear window defogger does
+not operate.
+
+3. HEAT WIRE INSPECTION
+
+Repair order
+1. Check the fuse.
+2. Check the rear defogger
+relay.
+3. Check the rear defogger
+switch.
+4. Check the heat wire.
+5. Check the wiring harness.
+6. Check body integrated
+unit.
+
+NOTE:
+Rear window defogger system can be customized
+on the Subaru Select Monitor, when the body integrated unit customize setting {A/C ECM setting} is
+“support”. (Auto A/C model)
+System name
+
+Initial setting
+
+Rr defogger op.
+mode
+
+OFF after 15 min.
+
+2) Check the operation with rear window defogger
+switch ON.
+• When customize setting is set as “Continuous”, it
+is normal if the 15-minute operation and 2-minute
+stop repeats.
+• When customize setting is “Normal”, it is normal
+if the operation lasts for 15 minutes and then turns
+OFF.
+3) When the operation in 2) above fails, replace the
+body integrated unit.
+CAUTION:
+When wiping off the stain on glass with cloth,
+use a dry and soft cloth and move it in the direction of the heat wire extension to avoid damage
+to the heat wire.
+1) Prepare the following checking items.
+• Liquid crystal thermograph sheet (Approximate
+Size: 300 × 300 mm (11.8 × 11.8 in) and thermal
+temperature: 35 — 40°C (95 — 104°F))
+• Aluminum foil
+2) Turn the ignition switch to ON.
+3) Turn the defogger switch to ON.
+4) Push the liquid crystal thermograph sheet from
+the outside of the rear glass.
+(A)
+
+Customize setting
+Repeat 15 min.
+operation and 2
+min. stop.
+
+2. CHECK WITH SUBARU SELECT MONITOR
+CAUTION:
+Check whether the “Rr defogger op. mode” setting is in initial setting or customize setting before performing inspection.
+1) Check the input signal when the rear window defogger switch is operated using Subaru Select
+Monitor.
+(1) Prepare the Subaru Select Monitor. <Ref. to
+GW-6, PREPARATION TOOL, General Description.>
+(2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+(3) On «System Selection Menu» display, select {Integ. unit mode}.
+(4) Select the {Rr defogger output} on {Current
+Data Display & Save}.
+(5) Check the displayed data (ON/OFF) by operating the rear window defogger switch.
+
+(B)
+
+GW-00756
+
+(A) Liquid crystal thermograph sheet
+(B) Separate line
+
+NOTE:
+Use the liquid crystal thermograph sheet every
+range it is separated with the separate line.
+5) Determine the faulty heat wire by checking the
+color of the liquid crystal thermograph sheet.
+Liquid crystal thermograph
+sheet
+Change occurred (red →
+blue)
+No change (black)
+
+Criteria
+Normal
+Open
+
+NOTE:
+• Check from the inside of the glass if the liquid
+crystal thermograph sheet does not change.
+• The time for the color change may differ depends
+on the surface temperature of the glass.
+
+GW-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Window Defogger System
+GLASS/WINDOWS/MIRRORS
+
+6) Wrap a piece of aluminum foil around the tip of
+tester probe and press it against the heat wire with
+your finger.
+(A)
+
+C: REPAIR
+1) Clean the broken portion with alcohol or white
+gasoline.
+2) Cover both sides of the heat wire with masking
+tapes.
+3) Apply conductive silver composition to the damaged point.
+Conductive silver composition:
+Permatex
+• QUICK GRID
+
+(C)
+
+(B)
+
+(1)
+ET-00007
+
+(A) Tester probe
+(B) Aluminum foil
+(C) Heat wire
+
+(3)
+
+(2)
+
+7) To both ends of the section that has been found
+to include an open in the step 5), apply the tester
+positive (+) probe and the negative (–) probe.
+8) Move the tester probe on the negative (–) side
+slowly along the heat wire. If voltage changes from
+zero while moving the tester probe, heat wire is
+open at the voltage change point.
+
+(4)
+GW-00078
+
+(1)
+(2)
+(3)
+(4)
+
+Broken portion
+Masking tape
+Broken wire
+Conductive silver composition
+
+4) After applying conductive silver composition, dry
+it using a drier.
+5) After repair, check the wire.
+
+ET-00333
+
+9) Repair the heat wire that determines the place of
+the open circuit. <Ref. to GW-29, REPAIR, Rear
+Window Defogger System.>
+
+GW-29
+

@@ -1,0 +1,1226 @@
+12FO_US.book
+
+339 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+6
+
+Step
+Check
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM connectors.
+Connector & terminal
+(B134) No. 19 — (B134) No. 18:
+(B134) No. 19 — (B134) No. 28:
+
+EN(H4DOTC)(diag)-339
+
+Yes
+Repair the poor
+contact of electronic throttle control connector.
+Replace the electronic throttle control if defective.
+<Ref. to
+FU(H4DOTC)-15,
+Throttle Body.>
+
+No
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+
+12FO_US.book
+
+340 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EL:DTC P2138 THROTTLE/PEDAL POSITION SENSOR/SWITCH “D”/“E” VOLTAGE CORRELATION
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-248, DTC P2138 THROTTLE/PEDAL POSITION
+SENSOR/SWITCH “D”/“E” VOLTAGE CORRELATION, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+B315
+
+1 2 3 4 5 6
+
+ACCELERATOR PEDAL
+POSITION SENSOR
+
+2
+
+3
+
+1
+
+5
+
+6
+
+4
+
+B83
+B122
+
+B315
+
+1 2 3 4
+5 6 7 8
+
+B21
+
+*
+*
+B83
+
+B30
+
+B31
+
+B22
+
+B29
+
+B23
+
+B21
+
+*
+*
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+A: B134
+A:
+
+B134
+
+B: B135
+ECM
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+C: B136
+
+A6
+
+A3
+
+D1
+
+A4
+
+B: B135
+
+B21
+
+C: B136
+
+E2
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+36
+
+35
+
+34
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+40
+
+D3
+
+D: B137
+C4
+
+B122
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+D: B137
+
+E
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+EN-08903
+
+EN(H4DOTC)(diag)-340
+
+12FO_US.book
+
+341 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+Step
+Check
+CHECK ACCELERATOR PEDAL POSITION Is the difference in measured
+SENSOR OUTPUT.
+values for the main accelerator
+1) Turn the ignition switch to ON.
+pedal position sensor signal
+2) Measure the voltage between ECM and
+and the sub accelerator pedal
+chassis ground.
+position sensor signal 0 V?
+Connector & terminal
+Main accelerator pedal position sensor
+signal
+(B135) No. 23 (+) — Chassis ground (–):
+Sub accelerator pedal position sensor
+signal
+(B135) No. 31 (+) — Chassis ground (–):
+CHECK ACCELERATOR PEDAL POSITION Is the difference in measured
+SENSOR OUTPUT.
+values for the main accelerator
+1) Measure the voltage between accelerator pedal position sensor signal
+pedal position sensor connector and chassis
+and the sub accelerator pedal
+ground.
+position sensor signal 0 V?
+Connector & terminal
+(B315) No. 6 (+) — Chassis ground (–):
+(B315) No. 3 (+) — Chassis ground (–):
+
+Yes
+Go to step 3.
+
+No
+Go to step 2.
+
+Replace the accel- Repair the harness
+erator pedal. <Ref. and connector.
+to SP(H4DO)-4,
+NOTE:
+Accelerator
+In this case, repair
+Pedal.>
+the following item:
+• Open circuit in
+harness between
+ECM and accelerator pedal position
+sensor connector
+• Short circuit to
+ground in harness
+between ECM and
+accelerator pedal
+position
+sensor
+connector
+• Poor contact of
+joint connector
+CHECK HARNESS BETWEEN ECM AND AC- Is the resistance less than 5 Ω? Repair the poor
+Repair the harness
+CELERATOR PEDAL POSITION SENSOR
+and connector.
+contact of ECM
+CONNECTOR.
+connector.
+NOTE:
+Measure the resistance of harness between
+In this case, repair
+accelerator pedal position sensor connector
+the following item:
+and chassis ground.
+• Open circuit in
+Connector & terminal
+harness between
+(B315) No. 5 — Chassis ground:
+ECM and acceler(B315) No. 2 — Chassis ground:
+ator pedal position
+sensor connector
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+
+EN(H4DOTC)(diag)-341
+
+12FO_US.book
+
+342 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+EM:DTC P219A BANK 1 AIR-FUEL RATIO IMBALANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-250, DTC P219A BANK 1 AIR-FUEL RATIO IMBALANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Engine stalls.
+• Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+2
+
+42
+
+11
+12
+
+SBF-5
+1
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+B220
+
+4
+
+E
+FRONT OXYGEN
+(A/F) SENSOR
+E23
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B21
+
+3
+1
+
+2
+
+B138
+
+B21
+E2
+
+B220
+
+E23
+BATTERY
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+26
+15
+
+43
+
+E2
+B21
+
+*
+*
+
+E
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+C18
+C19
+
+C5
+C6
+
+B138
+
+A: B134
+C: B136
+
+C:
+
+B136
+
+ECM
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D1
+A3
+A6
+D3
+A4
+
+D: B137
+
+D:
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+40
+
+B21
+34
+35
+36
+
+B137
+
+E2
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+E
+EN-08891
+
+EN(H4DOTC)(diag)-342
+
+12FO_US.book
+
+343 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+A/F, OXYGEN
+SENSOR RELAY
+
+B220
+
+FUSE
+(RELAY BLOCK)
+15A
+
+9
+10
+
+B83
+
+T6
+
+B138
+
+1 2
+3 4
+
+1 2 3 4
+5 6 7 8
+
+2
+
+B220
+
+2
+
+T5
+
+E
+
+REAR OXYGEN
+SENSOR
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+4
+
+3
+
+1
+
+T6
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+4
+
+3
+
+1
+
+T5
+B19
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B83
+
+*
+*
+*
+*
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+28 29 30 31 32
+33 34
+
+C9
+
+B30
+
+B6
+
+C20
+
+B138
+
+B: B135
+
+A: B134
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+B: B135
+ECM
+C: B136
+D: B137
+
+C: B136
+
+D1
+A3
+A6
+D3
+A4
+B21
+40
+
+B220
+
+B19
+
+1
+
+B19
+
+34
+35
+36
+
+11
+12
+
+2
+
+BATTERY
+SBF-5
+
+E2
+
+TERMINAL No. OPTIONAL
+* :ARRANGEMENT
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+D: B137
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+E
+
+EN-08892
+
+EN(H4DOTC)(diag)-343
+
+12FO_US.book
+
+344 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+
+BATTERY
+
+15A
+
+SBF-7
+
+4
+
+21
+22
+
+3
+
+23
+24
+
+E
+
+13
+
+12
+52
+
+11
+
+ECM
+
+53
+
+54
+
+48
+
+10
+
+B134
+
+51
+
+B220
+
+B21
+E2
+
+#2
+
+#1
+
+#3
+
+2
+
+1
+
+E17
+
+2
+
+E6
+1
+
+2
+
+E16
+1
+
+2
+
+1
+
+E5
+
+#4
+
+FUEL INJECTOR
+
+E5
+
+E6
+
+E16
+
+E17
+
+1 2
+
+B21
+
+B134
+
+B220
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+EN-08889
+
+1
+
+2
+
+Step
+Check
+Yes
+CHECK FRONT OXYGEN (A/F) SENSOR
+Has water entered the connec- Completely
+CONNECTOR AND COUPLING CONNECtor?
+remove any water
+TOR.
+inside.
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 3.
+FRONT OXYGEN (A/F) SENSOR CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+front oxygen (A/F) sensor.
+3) Measure the resistance of harness between
+ECM and front oxygen (A/F) sensor connector.
+Connector & terminal
+(B136) No. 19 — (E23) No. 1:
+(B136) No. 18 — (E23) No. 3:
+
+EN(H4DOTC)(diag)-344
+
+No
+Go to step 2.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and front oxygen (A/F) sensor
+connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+345 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+8
+
+9
+
+Step
+CHECK HARNESS BETWEEN ECM AND
+FRONT OXYGEN (A/F) SENSOR CONNECTOR.
+Measure the resistance between ECM and
+chassis ground.
+Connector & terminal
+(B136) No. 19 — Chassis ground:
+(B136) No. 18 — Chassis ground:
+CHECK OUTPUT SIGNAL FOR ECM.
+1) Connect the connector to ECM.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between front oxygen
+(A/F) sensor connector and chassis ground.
+Connector & terminal
+(E23) No. 1 (+) — Chassis ground (–):
+CHECK OUTPUT SIGNAL FOR ECM.
+Measure the voltage between front oxygen (A/
+F) sensor connector and chassis ground.
+Connector & terminal
+(E23) No. 3 (+) — Chassis ground (–):
+CHECK OUTPUT SIGNAL FOR ECM.
+Measure the voltage between front oxygen (A/
+F) sensor connector and chassis ground.
+Connector & terminal
+(E23) No. 3 (+) — Chassis ground (–):
+(E23) No. 1 (+) — Chassis ground (–):
+
+Check
+Is the resistance 1 MΩ or
+more?
+
+Yes
+Go to step 4.
+
+No
+Repair the ground
+short circuit of harness between
+ECM and front oxygen (A/F) sensor
+connector.
+
+Is the voltage 4.5 V or more?
+
+Go to step 6.
+
+Go to step 5.
+
+Is the voltage 4.95 V or more? Go to step 6.
+
+Go to step 7.
+
+Is the voltage 8 V or more?
+
+CHECK EXHAUST SYSTEM.
+
+Repair the short
+Repair the poor
+circuit to power in contact of ECM
+the harness
+connector.
+between ECM and
+front oxygen (A/F)
+sensor connector.
+After repair,
+replace the ECM.
+<Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+Repair the exhaust Go to step 8.
+system.
+Repair the air
+Go to step 9.
+intake system.
+
+Are there holes or loose bolts
+on exhaust system?
+CHECK AIR INTAKE SYSTEM.
+Are there holes, loose bolts or
+disconnection of hose on air
+intake system?
+Is the measured value 284 — Go to step 10.
+CHECK FUEL PRESSURE.
+314 kPa (2.9 — 3.2 kg/cm2, 41
+WARNING:
+Place “NO OPEN FLAMES” signs near the — 46 psi)?
+working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Connect the front oxygen (A/F) sensor connector.
+2) Measure the fuel pressure while disconnecting pressure regulator vacuum hose from
+intake manifold. <Ref. to ME(H4DOTC)-25,
+INSPECTION, Fuel Pressure.>
+CAUTION:
+Release fuel pressure before removing the
+fuel pressure gauge.
+NOTE:
+If fuel pressure does not increase, squeeze the
+fuel return hose 2 to 3 times, then measure fuel
+pressure again.
+
+EN(H4DOTC)(diag)-345
+
+Repair the following item.
+Fuel pressure is
+too high:
+• Clogged fuel line
+or bent hose
+Fuel pressure is
+too low:
+• Improper fuel
+pump discharge
+• Clogged fuel
+supply line
+
+12FO_US.book
+
+346 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+10
+
+11
+
+12
+
+Step
+Check
+Yes
+CHECK FUEL PRESSURE.
+Is the measured value 230 — Go to step 11.
+After connecting the pressure regulator vacuum 260 kPa (2.35 — 2.65 kg/cm2,
+hose, measure fuel pressure. <Ref. to
+33 — 38 psi)?
+ME(H4DOTC)-25, INSPECTION, Fuel Pressure.>
+CAUTION:
+Release fuel pressure before removing the
+fuel pressure gauge.
+NOTE:
+• If fuel pressure does not increase, squeeze
+fuel return hose 2 to 3 times, then measure fuel
+pressure again.
+• If the measured value at this step is out of
+specification, check or replace pressure regulator vacuum hose.
+
+CHECK ENGINE COOLANT TEMPERATURE Is the value of «Coolant Temp.» Go to step 12.
+SENSOR.
+75°C (167°F) or more?
+1) Start the engine and warm up completely.
+2) Read the value of «Coolant Temp.» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+CHECK MASS AIR FLOW AND INTAKE AIR Is the value of «Mass Air Flow» Go to step 13.
+TEMPERATURE SENSOR.
+2.0 — 5.0 g/s (0.26 — 0.66 lb/m)?
+1) Start the engine and warm up engine until
+coolant temperature is higher than 75°C
+(167°F).
+2) Place the select lever in “P” range or “N”
+range.
+3) Turn the A/C switch to OFF.
+4) Turn all the accessory switches to OFF.
+5) Read the value of «Mass Air Flow» using
+the Subaru Select Monitor or a general scan
+tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DOTC)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+EN(H4DOTC)(diag)-346
+
+No
+Repair the following item.
+Fuel pressure is
+too high:
+• Faulty pressure
+regulator
+• Clogged fuel
+return line or bent
+hose
+Fuel pressure is
+too low:
+• Faulty pressure
+regulator
+• Improper fuel
+pump discharge
+• Clogged fuel
+supply line
+Replace the
+engine coolant
+temperature sensor. <Ref. to
+FU(H4DOTC)-34,
+Engine Coolant
+Temperature Sensor.>
+
+Replace the mass
+air flow and intake
+air temperature
+sensor. <Ref. to
+FU(H4DOTC)-42,
+Mass Air Flow and
+Intake Air Temperature Sensor.>
+

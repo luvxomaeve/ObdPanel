@@ -1,0 +1,623 @@
+12FO_US.book
+
+172 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CN:DTC P0851 PARK/NEUTRAL SWITCH INPUT CIRCUIT LOW (AT MODEL)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of neutral SW.
+Judge as NG when the ECM neutral terminal input differs from the reception data from TCM.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+≥ 10.9 V
+OFF
+
+Battery voltage
+Starter relay
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously in 2 seconds after starting the engine.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Neutral switch signal in ECM when “P”/“N” range in TCM are “OFF”
+and when the other switches are “ON”
+
+Threshold Value
+LOW (ON)
+
+Time Needed for Diagnosis: 100 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Neutral switch signal in ECM when “P”/“N” range in TCM are “OFF”
+and when the other switches are “ON”
+
+Threshold Value
+HIGH (OFF)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-172
+
+12FO_US.book
+
+173 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CO:DTC P0851 NEUTRAL SWITCH INPUT CIRCUIT LOW (MT MODEL)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of neutral SW.
+Judge as NG when there is no change in the neutral SW even if the driving shift was applied. (There is neutral
+SW ON/OFF inversion from the vehicle speed and engine speed.)
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Starter relay
+
+Enable Conditions
+≥ 10.9 V
+OFF
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously in 2 seconds after starting the engine.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge NG when the malfunction criteria below are completed determined times or more after the neutral SW
+change.
+Judgment Value
+Malfunction Criteria
+Neutral switch signal (while changing from a to b below)
+Driving condition change
+a) Engine speed 550 rpm — 900 rpm & Vehicle speed = 0 km/h (0 MPH)
+b) Engine speed 1600 rpm — 2550 rpm & Vehicle speed ≥ 64 km/h (39.8 MPH)
+
+Threshold Value
+LOW (ON) continues.
+From a) to b)
+
+Time Needed for Diagnosis: 3 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear NG when there is change in the neutral SW.
+Judgment Value
+Malfunction Criteria
+Neutral switch signal (while changing from a to b below)
+Driving condition change
+a) Engine speed 550 rpm — 900 rpm & Vehicle speed = 0 km/h (0 MPH)
+b) Engine speed 1600 rpm — 2550 rpm & Vehicle speed ≥ 64 km/h (39.8 MPH)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-173
+
+Threshold Value
+Changes to HIGH (OFF).
+From a) to b)
+
+12FO_US.book
+
+174 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CP:DTC P0852 PARK/NEUTRAL SWITCH INPUT CIRCUIT HIGH (AT MODEL)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of neutral SW.
+Judge as NG when the ECM neutral terminal input differs from the reception data from TCM.
+
+2. ENABLE CONDITIONS
+Secondary Parameters
+
+Enable Conditions
+≥ 10.9 V
+OFF
+
+Battery voltage
+Starter relay
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously in 2 seconds after starting the engine.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Neutral switch signal in ECM when “P”/“N” range in
+TCM are “ON” and when the other switches are “OFF”
+
+Threshold Value
+HIGH (OFF)
+
+Time Needed for Diagnosis: 100 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Neutral switch signal in ECM when “P”/“N” range in
+TCM are “ON” and when the other switches are “OFF”
+
+Threshold Value
+LOW (ON)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-174
+
+12FO_US.book
+
+175 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CQ:DTC P0852 NEUTRAL SWITCH INPUT CIRCUIT HIGH (MT MODEL)
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of neutral SW.
+Judge as NG when there is no change in the neutral SW even if the driving shift was applied. (There is neutral
+SW ON/OFF inversion from the vehicle speed and engine speed.)
+
+2. ENABLE CONDITION
+Secondary Parameters
+Battery voltage
+Starter relay
+
+Enable Conditions
+≥ 10.9 V
+OFF
+
+3. GENERAL DRIVING CYCLE
+Perform the diagnosis continuously in 2 seconds after starting the engine.
+
+4. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge NG when the malfunction criteria below are completed determined times or more after the neutral SW
+change.
+Judgment Value
+Malfunction Criteria
+Neutral switch signal (while changing from a to b below)
+Driving condition change
+a) Engine speed 550 rpm — 900 rpm & Vehicle speed = 0 km/h (0 MPH)
+b) Engine speed 1600 rpm — 2550 rpm & Vehicle speed ≥ 64 km/h (39.8 MPH)
+
+Threshold Value
+HIGH (OFF) continues.
+From a) to b)
+
+Time Needed for Diagnosis: 3 time(s)
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear NG when there is change in the neutral SW.
+Judgment Value
+Malfunction Criteria
+Neutral switch signal (while changing from a to b below)
+Driving condition change
+a) Engine speed 550 rpm — 900 rpm & Vehicle speed = 0 km/h (0 MPH)
+b) Engine speed 1600 rpm — 2550 rpm & Vehicle speed ≥ 64 km/h (39.8 MPH)
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-175
+
+Threshold Value
+Changes to LOW (ON).
+From a) to b)
+
+12FO_US.book
+
+176 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CR:DTC P1152 O2 SENSOR CIRCUIT RANGE/PERFORMANCE (LOW) (BANK1
+SENSOR1)
+1. OUTLINE OF DIAGNOSIS
+Detect that λ value remains low.
+Judge as NG when lambda value is abnormal in accordance with λ value of front oxygen (A/F) sensor and
+running conditions such as vehicle speed, amount of intake air, engine coolant temperature, sub feedback
+control, etc.
+λ value = Actual air fuel ratio/Theoretical
+air fuel ratio
+λ > 1: Lean
+λ < 1: Rich
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(A)
+
+(1)
+
+(C)
+
+(2)
+
+(B)
+
+(D)
+
+EN-09361
+
+(A)
+(D)
+
+Electromotive force
+Rich
+
+(B)
+
+Air fuel ratio
+
+(1)
+
+Exhaust gas
+
+(2)
+
+ZrO2
+
+GD(H4DO)-176
+
+(C)
+
+Lean
+
+12FO_US.book
+
+177 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Time needed for all secondary parameters to be in enable
+conditions
+Battery voltage
+Atmospheric pressure
+Rear oxygen sensor sub feedback
+Rear oxygen sensor output voltage – Feedback target voltage
+or rear oxygen sensor sub feedback compensation coefficient
+or rear oxygen sensor sub feedback compensation coefficient
+Elapsed time after starting the engine
+Engine coolant temperature
+Vehicle speed
+Amount of intake air
+Load change at 180°CA
+Front oxygen (A/F) sensor impedance
+Learning value of evaporation gas density
+Total time of operating canister purge
+Targeted lambda value load compensation coefficient
+
+Enable Conditions
+≥ 4096 ms
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+Execution
+– 0.2 V — 0.1 V
+On Min.
+On Max.
+≥ 60000 ms
+≥ 70 °C (158 °F)
+≥ 20 km/h (12.4 MPH)
+≥ 6 g/s (0.21 oz/s)
+< 0.02 g/rev (0 oz/rev)
+0 Ω — 50 Ω
+< 0.2
+≥ 19.9 s
+–0.03 — 0.000
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis continuously at a constant speed of 20 km/h (12.4 MPH) or more after 60000 ms have
+passed since the engine started.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+λ value
+
+Threshold Value
+< 0.85
+
+Time Needed for Diagnosis: 10000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+λ value
+
+Threshold Value
+≥ 0.85
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-177
+
+12FO_US.book
+
+178 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CS:DTC P1153 O2 SENSOR CIRCUIT RANGE/PERFORMANCE (HIGH) (BANK1
+SENSOR1)
+1. OUTLINE OF DIAGNOSIS
+Detect that λ value remains high.
+Judge as NG when lambda value is abnormal in accordance with λ value of front oxygen (A/F) sensor and
+running conditions such as vehicle speed, amount of intake air, engine coolant temperature, sub feedback
+control, etc.
+λ value = Actual air fuel ratio/Theoretical
+air fuel ratio
+λ > 1: Lean
+λ < 1: Rich
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(A)
+
+(1)
+
+(C)
+
+(2)
+
+(B)
+
+(D)
+
+EN-09361
+
+(A)
+(D)
+
+Electromotive force
+Rich
+
+(B)
+
+Air fuel ratio
+
+(1)
+
+Exhaust gas
+
+(2)
+
+ZrO2
+
+GD(H4DO)-178
+
+(C)
+
+Lean
+
+12FO_US.book
+
+179 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Time needed for all secondary parameters to be in enable
+conditions
+Battery voltage
+Atmospheric pressure
+Rear oxygen sensor sub feedback
+Rear oxygen sensor output voltage – Feedback target voltage
+or rear oxygen sensor sub feedback compensation coefficient
+or rear oxygen sensor sub feedback compensation coefficient
+Elapsed time after starting the engine
+Engine coolant temperature
+Vehicle speed
+Amount of intake air
+Load change at 180°CA
+Front oxygen (A/F) sensor impedance
+Learning value of evaporation gas density
+Total time of operating canister purge
+Targeted lambda value load compensation coefficient
+
+Enable Conditions
+≥ 4096 ms
+≥ 10.9 V
+≥ 75 kPa (563 mmHg, 22.2 inHg)
+Execution
+– 0.2 V — 0.1 V
+On Min.
+On Max.
+≥ 60000 ms
+≥ 70 °C (158 °F)
+≥ 20 km/h (12.4 MPH)
+≥ 6 g/s (0.21 oz/s)
+< 0.02 g/rev (0 oz/rev)
+0 Ω — 50 Ω
+< 0.2
+≥ 19.9 s
+–0.03 — 0.000
+
+4. GENERAL DRIVING CYCLE
+Perform diagnosis continuously at a constant speed of 20 km/h (12.4 MPH) or more after 60000 ms have
+passed since the engine started.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+λ value
+
+Threshold Value
+> 1.15
+
+Time Needed for Diagnosis: 10000 ms
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+λ value
+
+Threshold Value
+≤ 1.15
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-179
+
+12FO_US.book
+
+180 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+CT:DTC P1160 RETURN SPRING FAILURE
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the valve is opened more than the default opening angle, but does not move to the close
+direction with the motor power stopped.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(8)
+
+(3)
+
+(2)
+
+S S
+(7)
+(6)
+(4)
+
+(5)
+
+EN-04463
+
+(1)
+(2)
+
+Opener spring
+Return spring
+
+(4)
+(5)
+
+Full closed stopper
+Throttle valve
+
+(3)
+
+Intermediate stopper
+
+(6)
+
+Gear
+
+(7)
+(8)
+
+DC motor
+Main and sub throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+≥6V
+Normal
+
+Battery voltage
+Throttle position sensor
+
+4. GENERAL DRIVING CYCLE
+• Ignition switch ON → OFF
+• Ignition switch OFF → ON (Only after clearing memory)
+
+GD(H4DO)-180
+

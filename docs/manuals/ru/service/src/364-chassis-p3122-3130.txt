@@ -1,0 +1,840 @@
+12FO_US.book
+
+98 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AY:DTC C0073 EXCESSIVE LATERAL G SENSOR SIGNAL
+DTC DETECTING CONDITION:
+Defective lateral G sensor
+TROUBLE SYMPTOM:
+VDC does not operate.
+WIRING DIAGRAM:
+BATTERY
+
+25
+
+SBF-6
+
+VDCCM & H/U
+
+10
+
+35
+
+B310
+
+MAIN SBF
+
+TWISTED
+PAIR LINE
+
+E
+
+4
+
+1
+
+2
+
+2
+
+YAW RATE &
+G SENSOR
+
+B231
+STEERING
+ANGLE
+SENSOR
+
+E
+
+B230
+
+4
+
+3
+
+3
+
+1
+
+TWISTED
+PAIR LINE
+
+TWISTED PAIR LINE
+
+No.33
+
+IGNITION
+SWITCH
+
+E
+
+B231
+
+B230
+
+B310
+
+1 2 3 4
+
+22
+
+1
+
+23
+
+24
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+25
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+2
+3
+4
+
+VDC00735
+
+1
+
+2
+
+Step
+CHECK YAW RATE & G SENSOR INSTALLATION.
+CHECK OUTPUT OF LATERAL G SENSOR
+WITH SUBARU SELECT MONITOR.
+1) Park the vehicle on a level surface.
+2) Select {Current Data Display & Save} in
+Subaru Select Monitor.
+3) Read the lateral G sensor output displayed
+on screen.
+
+Check
+Yes
+Is the yaw rate & G sensor
+Go to step 2.
+installation bolt tightened to 7.5
+N·m (0.76 kgf-m, 5.5 ft-lb)?
+Is the indicated reading on the Go to step 3.
+monitor display –1.5 — 1.5 m/
+s2?
+
+VDC(diag)-98
+
+No
+Tighten the yaw
+rate & G sensor
+attachment bolt.
+Replace the yaw
+rate & G sensor.
+<Ref. to VDC-19,
+Yaw Rate and G
+Sensor.>
+
+12FO_US.book
+
+99 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Step
+Check
+Yes
+CHECK OUTPUT OF LATERAL G SENSOR When the yaw rate & G sensor Go to step 4.
+WITH SUBARU SELECT MONITOR.
+is inclined 90° to the right, is the
+1) Turn the ignition switch to OFF.
+indicated value 6.8 — 12.8 m/
+2) Remove the yaw rate & G sensor from vehi- s2?
+cle.
+3) Turn the ignition switch to ON, and select the
+{Current Data Display & Save} in Subaru Select
+Monitor.
+4) Read the lateral G sensor output displayed
+on screen.
+CHECK LATERAL G SENSOR WITH SUBA- When the yaw rate & G sensor Go to step 5.
+RU SELECT MONITOR.
+is inclined 90° to the left, is the
+Read the lateral G sensor output displayed on indicated value –6.8 — –12.8
+screen.
+m/s2?
+CHECK POOR CONTACT OF CONNECTORS.
+Turn the ignition switch to OFF.
+CHECK VDCCM&H/U.
+1) Connect all connectors.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+3) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+4) Read the DTC.
+CHECK OTHER DTC DETECTION.
+
+No
+Replace the yaw
+rate & G sensor.
+<Ref. to VDC-19,
+Yaw Rate and G
+Sensor.>
+
+Replace the yaw
+rate & G sensor.
+<Ref. to VDC-19,
+Yaw Rate and G
+Sensor.>
+Is there poor contact of connec- Repair the connec- Go to step 6.
+tor between VDCCM&H/U and tor.
+yaw rate & G sensor?
+Is the same DTC displayed?
+Replace the
+Go to step 7.
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-99
+
+12FO_US.book
+
+100 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+AZ:DTC C0074 PRESSURE SENSOR
+DTC DETECTING CONDITION:
+Defective pressure sensor
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+1
+
+Step
+CHECK STOP LIGHT SWITCH CIRCUIT.
+Check stop light switch open circuit.
+
+Check
+Is the stop light switch circuit
+OK?
+
+Yes
+Go to step 2.
+
+2
+
+CHECK OUTPUT OF PRESSURE SENSOR When the brake pedal is
+Go to step 3.
+WITH SUBARU SELECT MONITOR.
+released, is the displayed value
+1) Select {Current Data Display & Save} in
+–40 — 40 bar?
+Subaru Select Monitor.
+2) Read the pressure sensor output displayed
+on display.
+
+3
+
+CHECK OUTPUT OF PRESSURE SENSOR When the brake pedal is oper- Go to step 4.
+WITH SUBARU SELECT MONITOR.
+ated, does the pressure sensor
+1) Select {Current Data Display & Save} in
+output value displayed on the
+Subaru Select Monitor.
+screen change in accordance
+2) Read the pressure sensor output displayed with the brake pedal?
+on display.
+
+4
+
+CHECK PRESSURE SENSOR.
+1) Clear the memory. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+2) Perform the Inspection Mode. <Ref. to
+VDC(diag)-24, Inspection Mode.>
+3) Read the DTC.
+
+Is the same DTC displayed?
+
+5
+
+CHECK OTHER DTC DETECTION.
+
+Is any other DTC displayed?
+
+VDC(diag)-100
+
+No
+Repair the stop
+light switch circuit.
+NOTE:
+If there is malfunction in the stop light
+circuit, DTC may
+be recorded in the
+memory.
+Replace the
+VDCCM&H/U.
+<Ref. to VDC-7,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Replace the
+VDCCM&H/U.
+<Ref. to VDC-7,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Go to step 5.
+
+Replace the
+VDCCM&H/U.
+<Ref. to VDC-7,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Perform the diag- It results from a
+nosis according to temporary noise
+DTC. <Ref. to
+interference.
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+101 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+BA:DTC C0075 REVERSE SIGNAL
+DTC DETECTING CONDITION:
+Abnormal reverse signal
+TROUBLE SYMPTOM:
+Hill start assist does not operate.
+WIRING DIAGRAM:
+
+MAIN SBF
+
+BATTERY
+
+SBF-8
+
+E
+
+No. 18
+
+IG2 RELAY
+
+BACK-UP LIGHT
+SWITCH
+
+B: B280
+
+B24
+
+B434
+
+1 2
+
+1 2 3 4 5
+
+B436
+
+T1
+
+5
+
+5
+
+B436
+
+B434
+
+BODY INTEGRATED UNIT
+
+B310
+22
+
+23
+
+24
+
+25
+
+B24
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+B310
+
+35
+
+T1
+
+B9
+
+B3
+
+B18
+
+B24
+
+1
+
+10
+
+2
+
+VDCCM & H/U
+
+B: B280
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14 15 16 17
+21 22 23 24
+25 26
+18 19 20
+
+VDC00631
+
+VDC(diag)-101
+
+12FO_US.book
+
+102 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+CHECK LAN SYSTEM.
+Is there any fault in LAN sysPerform the diagnosis for LAN system. <Ref. to tem?
+LAN(diag)-18, OPERATION, Read Diagnostic
+Trouble Code (DTC).>
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC for LAN system. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+CHECK REVERSE SIGNAL USING SUBARU Is OFF displayed when the shift Go to step 5.
+Go to step 3.
+SELECT MONITOR.
+lever is placed in any position
+1) Select “Current Data Display & Save” on the other than reverse, and is ON
+Subaru Select Monitor.
+displayed in reverse position?
+2) Read the indication of reverse signal.
+CHECK BACK-UP LIGHT ILLUMINATION.
+Does the back-up light illumi- Go to step 4.
+Repair the back-up
+1) Turn the ignition switch to ON.
+nate?
+light circuit.
+2) Place the shift lever in reverse position.
+CHECK HARNESS BETWEEN BODY INTE- Is the resistance less than 1 Ω? Replace the back- Repair the harness
+GRATED UNIT AND BACK-UP LIGHT
+up light switch.
+between body inteSWITCH.
+<Ref. to 5MT-34, grated unit and
+1) Turn the ignition switch to OFF.
+Switches and Har- back-up light
+2) Disconnect the connectors from body inteness.>
+switch connector.
+grated unit and back-up light switch.
+3) Measure the resistance of harness between
+body integrated unit and back-up light switch
+connector.
+Connector & terminal
+(B280) No. 18 — (B24) No. 1:
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+Replace the
+Go to step 6.
+1) Connect all connectors.
+VDCCM only.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+<Ref. to VDC-11,
+Clear Memory Mode.>
+REPLACEMENT,
+3) Perform the Inspection Mode. <Ref. to
+VDC Control ModVDC(diag)-24, Inspection Mode.>
+ule and Hydraulic
+4) Read the DTC.
+Control Unit
+(VDCCM&H/U).>
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-102
+
+12FO_US.book
+
+103 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+BB:DTC C0076 CLUTCH SIGNAL
+DTC DETECTING CONDITION:
+Abnormal clutch signal
+TROUBLE SYMPTOM:
+Hill start assist does not operate.
+NOTE:
+Depending on the user clutch operation patterns, the hill start assist warning light may illuminate for a while,
+and then go off.
+Illumination condition:
+While the condition such vehicle speed 10 km/h or more, clutch switch signal ON (depressed) lasts for 5 minutes or more, if the vehicle speed drops below 10 km/h or less, the module judges this condition as abnormal
+(clutch switch stuck ON), then illuminates the warning light.
+Turning off condition:
+If the clutch switch signal OFF (foot released) condition continues one second, the module turns off the warning light.
+The hill start assist function does not operate, while the warning light illuminates.
+
+VDC(diag)-103
+
+12FO_US.book
+
+104 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+WIRING DIAGRAM:
+
+MAIN SBF
+
+BATTERY
+
+SBF-8
+
+E
+
+1
+
+B440
+
+1
+
+No. 4
+
+IG 2
+RELAY
+
+B441
+
+CLUTCH SWITCH
+1
+2
+
+B: B135
+
+B107
+1 2
+
+B440
+
+B441
+
+C: C136
+
+22
+
+23
+
+24
+
+25
+
+B310
+
+ECM
+
+35
+
+VDCCM & H/U
+
+B: B135
+
+B310
+
+1 2 3 4 5
+
+10
+
+C28
+
+B9
+
+C17
+
+B107
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+26 27
+24 25
+34 35
+32 33
+28 29 30 31
+
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+VDC00899
+
+1
+
+Step
+Check
+Is there any fault in LAN sysCHECK LAN SYSTEM.
+Perform the diagnosis for LAN system. <Ref. to tem?
+LAN(diag)-18, OPERATION, Read Diagnostic
+Trouble Code (DTC).>
+
+VDC(diag)-104
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC for LAN system. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+
+12FO_US.book
+
+105 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+No
+CHECK CLUTCH SIGNAL USING SUBARU Is OFF displayed when the
+Go to step 5.
+Go to step 3.
+SELECT MONITOR.
+clutch pedal is not depressed,
+1) Select “Current Data Display & Save” on the and is ON displayed when
+Subaru Select Monitor.
+depressed?
+2) Read the indication of clutch switch signal.
+CHECK CLUTCH SIGNAL OF ECM USING
+Is OFF displayed when the
+Go to step 5.
+Go to step 4.
+SUBARU SELECT MONITOR.
+clutch pedal is not depressed,
+1) Select “Current Data Display & Save” on
+and is ON displayed when
+Subaru Select Monitor.
+depressed?
+2) Read the indication of clutch switch signal.
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Repair the power Repair the harness
+CLUTCH SWITCH.
+supply circuit of
+between ECM and
+1) Turn the ignition switch to OFF.
+clutch switch. Or
+clutch switch con2) Disconnect the connectors from ECM and
+replace the clutch nector.
+clutch switch.
+switch. <Ref. to
+3) Measure the resistance of harness between
+CL-26, Clutch
+ECM and clutch switch connector.
+Switch.>
+Connector & terminal
+(B136) No. 25 — (B107) No. 2:
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+Replace the
+Go to step 6.
+1) Connect all connectors.
+VDCCM only.
+2) Clear the memory. <Ref. to VDC(diag)-25,
+<Ref. to VDC-11,
+Clear Memory Mode.>
+REPLACEMENT,
+3) Perform the Inspection Mode. <Ref. to
+VDC Control ModVDC(diag)-24, Inspection Mode.>
+ule and Hydraulic
+4) Read the DTC.
+Control Unit
+(VDCCM&H/U).>
+CHECK OTHER DTC DETECTION.
+Is any other DTC displayed?
+Perform the diag- Temporary poor
+nosis according to contact occurs.
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+
+VDC(diag)-105
+
+12FO_US.book
+
+106 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+BC:DTC C0081 SYSTEM FAILURE
+DTC DETECTING CONDITION:
+VDC long time sequential control
+TROUBLE SYMPTOM:
+• ABS does not operate.
+• VDC does not operate.
+1
+
+2
+
+Step
+Check
+Yes
+No
+CHECK POOR CONTACT OF CONNECTOR. Is there poor contact of the
+Repair the connec- Go to step 2.
+VDCCM&H/U and yaw rate & G tor.
+sensor connector?
+CHECK VDCCM&H/U.
+Is the same DTC displayed?
+Replace the
+Malfunction is
+1) Replace the yaw rate & G sensor. <Ref. to
+VDCCM&H/U.
+found in original
+VDC-19, Yaw Rate and G Sensor.>
+<Ref. to VDC-7,
+yaw rate & G sen2) Connect all connectors.
+VDC Control Mod- sor.
+3) Clear the memory. <Ref. to VDC(diag)-25,
+ule and Hydraulic
+Clear Memory Mode.>
+Control Unit
+4) Perform the Inspection Mode. <Ref. to
+(VDCCM&H/U).>
+VDC(diag)-24, Inspection Mode.>
+5) Read the DTC.
+
+VDC(diag)-106
+

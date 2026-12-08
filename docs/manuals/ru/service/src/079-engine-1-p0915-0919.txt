@@ -1,0 +1,525 @@
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+ENGINE (DIAGNOSTICS)
+
+11.Inspection Mode
+A: PROCEDURE
+Perform the diagnosis shown in the following DTC table.
+When performing the diagnosis not listed in “List of Diagnostic Trouble Code (DTC)”, refer to the item on the
+drive cycle. <Ref. to EN(H4DO)(diag)-48, Drive Cycle.>
+DTC
+P0011
+P0016
+P0018
+P0021
+P0031
+P0032
+P0037
+P0038
+P0102
+P0103
+P0107
+P0108
+P0112
+P0113
+P0117
+P0118
+P0122
+P0123
+P0131
+P0132
+P0137
+P0138
+P0140
+P0197
+P0198
+P0201
+P0202
+P0203
+P0204
+P0222
+P0223
+P0327
+P0328
+P0335
+P0336
+P0340
+P0345
+P0351
+P0352
+P0353
+P0354
+P0451
+P0452
+P0453
+P0458
+
+Item
+Intake Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)
+Crankshaft Position - Camshaft Position Correlation (Bank1)
+Crankshaft Position - Camshaft Position Correlation (Bank2)
+Intake Camshaft Position - Timing Over-Advanced or System Performance (Bank 2)
+HO2S Heater Control Circuit Low (Bank 1 Sensor 1)
+HO2S Heater Control Circuit High (Bank 1 Sensor 1)
+HO2S Heater Control Circuit Low (Bank 1 Sensor 2)
+HO2S Heater Control Circuit High (Bank 1 Sensor 2)
+Mass or Volume Air Flow Circuit Low Input
+Mass or Volume Air Flow Circuit High Input
+Manifold Absolute Pressure/Barometric Pressure Circuit Low Input
+Manifold Absolute Pressure/Barometric Pressure Circuit High Input
+Intake Air Temperature Sensor 1 Circuit Low
+Intake Air Temperature Sensor 1 Circuit High
+Engine Coolant Temperature Circuit Low
+Engine Coolant Temperature Circuit High
+Throttle/Pedal Position Sensor/Switch “A” Circuit Low
+Throttle/Pedal Position Sensor/Switch “A” Circuit High
+O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)
+O2 Sensor Circuit High Voltage (Bank 1 Sensor 1)
+O2 Sensor Circuit Low Voltage (Bank 1 Sensor 2)
+O2 Sensor Circuit High Voltage (Bank 1 Sensor 2)
+O2 Sensor Circuit No Activity Detected (Bank1 Sensor2)
+Engine Oil Temperature Sensor Low
+Engine Oil Temperature Sensor High
+Injector #1
+Injector #2
+Injector #3
+Injector #4
+Throttle/Pedal Position Sensor/Switch “B” Circuit Low
+Throttle/Pedal Position Sensor/Switch “B” Circuit High
+Knock Sensor 1 Circuit Low (Bank 1 or Single Sensor)
+Knock Sensor 1 Circuit High (Bank 1 or Single Sensor)
+Crankshaft Position Sensor “A” Circuit
+Crankshaft Position Sensor “A” Circuit Range/Performance
+Camshaft Position Sensor “A” Circuit (Bank 1 or Single Sensor)
+Camshaft Position Sensor “A” Circuit (Bank 2)
+Ignition Coil A Primary/Secondary Circuit
+Ignition Coil B Primary/Secondary Circuit
+Ignition Coil C Primary/Secondary Circuit
+Ignition Coil D Primary/Secondary Circuit
+Evaporative Emission System Pressure Sensor/Switch Range/Performance
+Evaporative Emission System Pressure Sensor/Switch Low
+Evaporative Emission System Pressure Sensor/Switch High
+Evaporative Emission System Purge Control Valve Circuit Low
+
+EN(H4DO)(diag)-43
+
+Condition
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+ENGINE (DIAGNOSTICS)
+DTC
+P0462
+P0463
+P0500
+P0512
+P0513
+P0604
+P0605
+P0607
+P0638
+P0700
+P0851
+P0852
+P1152
+P1153
+P1160
+P1518
+P1560
+P1570
+P1571
+P1572
+P1574
+P1576
+P1577
+P1578
+P2006
+P2007
+P2009
+P2012
+P2088
+P2089
+P2092
+P2093
+P2101
+P2102
+P2103
+P2109
+P2122
+P2123
+P2127
+P2128
+P2135
+P2138
+P2401
+P2419
+U0073
+U0101
+U0122
+U0140
+U0402
+U0416
+U0422
+
+Item
+Fuel Level Sensor “A” Circuit Low
+Fuel Level Sensor “A” Circuit High
+Vehicle Speed Sensor “A”
+Starter Request Circuit
+Incorrect Immobilizer Key
+Internal Control Module Random Access Memory (RAM) Error
+Internal Control Module Read Only Memory (ROM) Error
+Throttle Control System Circuit Range/Performance
+Throttle Actuator Control Range/Performance (Bank 1)
+Transmission Control System (MIL Request)
+Park/Neutral Switch Input Circuit Low
+Park/Neutral Switch Input Circuit High
+O2 Sensor Circuit Range/Performance (Low) (Bank1 Sensor1)
+O2 Sensor Circuit Range/Performance (High) (Bank1 Sensor1)
+Return Spring Failure
+Starter Switch Circuit Low Input
+Back-Up Voltage Circuit Malfunction
+Antenna
+Reference Code Incompatibility
+IMM Circuit Failure (Except Antenna Circuit)
+Key Communication Failure
+EGI Control Module EEPROM
+IMM Control Module EEPROM
+Meter Failure
+Intake Manifold Runner Control Stuck Closed (Bank 1)
+Intake Manifold Runner Control Stuck Closed (Bank 2)
+Intake Manifold Runner Control Circuit Low (Bank 1)
+Intake Manifold Runner Control Circuit Low (Bank 2)
+Intake Camshaft Position Actuator Control Circuit Low (Bank 1)
+Intake Camshaft Position Actuator Control Circuit High (Bank 1)
+Intake Camshaft Position Actuator Control Circuit Low (Bank 2)
+Intake Camshaft Position Actuator Control Circuit High (Bank 2)
+Throttle Actuator Control Motor Circuit Range/Performance
+Throttle Actuator Control Motor Circuit Low
+Throttle Actuator Control Motor Circuit High
+Throttle/Pedal Position Sensor “A” Minimum Stop Performance
+Throttle/Pedal Position Sensor/Switch “D” Circuit Low Input
+Throttle/Pedal Position Sensor/Switch “D” Circuit High Input
+Throttle/Pedal Position Sensor/Switch “E” Circuit Low Input
+Throttle/Pedal Position Sensor/Switch “E” Circuit High Input
+Throttle/Pedal Position Sensor/Switch “A”/“B” Voltage Correlation
+Throttle/Pedal Position Sensor/Switch “D”/“E” Voltage Correlation
+Evaporative Emission System Leak Detection Pump Control Circuit Low
+Evaporative Emission System Switching Valve Control Circuit Low
+CAN Failure, Bus ‘Off’ Detection
+CAN (TCU) Data Not Loaded
+CAN (VDC) Data Not Loaded
+CAN (BCU) Data Not Loaded
+CAN (TCU) Data Abnormal
+CAN (VDC) Data Abnormal
+CAN (BCU) Data Abnormal
+
+EN(H4DO)(diag)-44
+
+Condition
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+ENGINE (DIAGNOSTICS)
+
+1. PREPARATION FOR THE INSPECTION
+MODE
+1) Check that the battery voltage is 12 V or more
+and fuel remains approx. half [20 — 40 2 (5.3 —
+10.6 US gal, 4.4 — 8.8 Imp gal)].
+2) Lift up the vehicle using a garage jack and place
+it on rigid racks, or drive the vehicle onto free rollers.
+WARNING:
+• Before lifting up the vehicle, ensure parking
+brake is applied.
+• Do not use a pantograph jack in place of a rigid rack.
+• Secure a rope or wire to the front or rear towing hooks to prevent the lateral runout of front
+wheels.
+• Before rotating the wheels, make sure that
+there is no one in front of the vehicle. Besides
+while the wheels are rotating, make sure that no
+one approaches the vehicle front side.
+• Make sure that there is nothing around the
+wheels. For AWD model, pay attention to all
+four wheels.
+• While servicing, do not depress or release
+the clutch pedal or accelerator pedal quickly regardless of the engine speed. Quick operation
+may cause the vehicle to drop off the free roller.
+• To prevent the vehicle from slipping due to
+vibration, do not place anything between rigid
+rack and the vehicle.
+
+2. SUBARU SELECT MONITOR
+1) Check that no DTC remains after clearing memory. <Ref. to EN(H4DO)(diag)-55, Clear Memory
+Mode.>
+2) Warm up the engine.
+3) Prepare the Subaru Select Monitor kit. <Ref. to
+EN(H4DO)(diag)-8, PREPARATION TOOL, General Description.>
+
+EN-05692
+
+4) Prepare PC with Subaru Select Monitor installed.
+5) Connect the USB cable to SDI (Subaru Diagnosis Interface) and USB port on the personal computer (dedicated port for the Subaru Select
+Monitor).
+NOTE:
+The dedicated port for the Subaru Select Monitor
+means the USB port which was used to install the
+Subaru Select Monitor.
+6) Connect the diagnosis cable to SDI.
+7) Connect the delivery (test) mode connector (A)
+located under the glove box.
+
+(A)
+(A)
+
+(B)
+
+EN-00041
+
+(A) Rigid rack
+(B) Free roller
+
+EN(H4DO)(diag)-45
+
+EN-06146
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+ENGINE (DIAGNOSTICS)
+
+8) Connect SDI to data link connector located in the
+lower portion of the instrument panel (on the driver’s side).
+CAUTION:
+Do not connect the scan tools except for Subaru Select Monitor and general scan tool.
+
+3. GENERAL SCAN TOOL
+1) Check that no DTC remains after clearing memory. <Ref. to EN(H4DO)(diag)-55, Clear Memory
+Mode.>
+2) Warm up the engine.
+3) Connect the delivery (test) mode connector (A)
+located under the glove box.
+
+EN-06148
+
+9) Start the PC.
+10) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select Monitor”.
+11) On «Main Menu» display, select {Each System
+Check}.
+12) On «System Selection Menu» display, select
+{Engine Control System}.
+13) Click the [OK] button after the information of
+engine type has been displayed.
+14) On «Engine Diagnosis» display, select {Dealer
+Check Mode Procedure}.
+15) When the “Perform Inspection (Dealer Check)
+Mode ?” is shown on the screen, click the [Next]
+button.
+16) Perform subsequent procedures as instructed
+on the display screen.
+• If trouble still remains in the memory, the corresponding DTC appears on the display screen.
+NOTE:
+• For detailed operation procedures, refer to
+“PC application help for Subaru Select Monitor”.
+• For details concerning DTC, refer to “List of Diagnostic Trouble Code (DTC)”.
+<Ref. to EN(H4DO)(diag)-86, List of Diagnostic
+Trouble Code (DTC).>
+• Release the parking brake.
+• The speed difference between front and rear
+wheels may illuminate the ABS warning light, but
+this does not indicate a malfunction. When engine control system diagnosis is finished, perform the VDC memory clearance procedure of
+self-diagnosis function. <Ref. to VDC(diag)-25,
+Clear Memory Mode.>
+
+(A)
+
+EN-06146
+
+4) Connect the general scan tool to data link connector located in the lower portion of the instrument
+panel (on the driver’s side).
+CAUTION:
+Do not connect the scan tools except for Subaru Select Monitor and general scan tool.
+
+EN-06148
+
+5) Start the engine.
+NOTE:
+• Ensure the selector lever is placed in the “P”
+range before starting. (AT model)
+• Depress the clutch pedal when starting engine.
+(MT model)
+6) Turn the neutral position switch to ON using select lever or shift lever.
+7) Depress the brake pedal to turn the brake switch
+ON. (AT model)
+8) Keep the engine speed in 2,500 — 3,000 rpm
+range for 40 seconds.
+
+EN(H4DO)(diag)-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+ENGINE (DIAGNOSTICS)
+
+9) Place the select lever or shift lever in “D” position
+(AT model) or 1st gear (MT model) and drive the
+vehicle at 5 to 10 km/h (3 to 6 MPH).
+NOTE:
+• For AWD model, release the parking brake.
+• The speed difference between front and rear
+wheels may illuminate the ABS warning light, but
+this does not indicate a malfunction. When engine
+control system diagnosis is finished, perform the
+VDC memory clearance procedure of self-diagnosis function. <Ref. to VDC(diag)-25, Clear Memory
+Mode.>
+10) Using the general scan tool, check for DTC and
+record the result(s).
+NOTE:
+• For detailed operation procedures, refer to the
+general scan tool operation manual.
+• For details concerning DTC, refer to “List of Diagnostic Trouble Code (DTC)”.
+<Ref. to EN(H4DO)(diag)-86, List of Diagnostic
+Trouble Code (DTC).>
+
+EN(H4DO)(diag)-47
+

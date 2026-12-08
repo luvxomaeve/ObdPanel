@@ -1,0 +1,368 @@
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Hood
+EXTERIOR BODY PANELS
+
+2. Front Hood
+
+2) Remove the mounting bolt of front hood damper
+stay.
+
+A: REMOVAL
+1. FRONT HOOD INSULATOR
+CAUTION:
+Do not reuse any clips damaged during removal. Always replace with new clips.
+Release the clips to remove the front hood insulator.
+
+EB-00384
+
+4. FRONT HOOD HINGE
+CAUTION:
+The front hood panel is very heavy. Always
+work with two persons when removing/installing the damper stay and hood hinges.
+1) Remove the front hood damper.
+2) Remove the bolts and front hood panel.
+
+EB-00439
+
+2. FRONT HOOD SEAL
+Remove the seal.
+
+EB-00436
+
+3) Detach the tabs and remove the cowl side panel
+front.
+
+EB-00435
+
+3. FRONT HOOD DAMPER
+
+(A)
+
+CAUTION:
+• Do not damage piston rods and oil seals.
+• Never disassemble cylinders: They contain
+gas.
+• The front hood panel is heavy. When removing or installing the damper stay and hood
+hinge, be sure to work in a group of two or
+more.
+1) Remove mounting bolt, and remove the damper
+stay.
+
+EB-00383
+
+EB-12
+
+(B)
+(C)
+
+(D)
+(E)
+
+EI-02367
+
+(1) Detach tabs (A), (B), and (C) from the vehicle exterior.
+(2) Detach tabs (D) and (E).
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Hood
+EXTERIOR BODY PANELS
+
+C: ADJUSTMENT
+
+4) Remove the front hood hinge bolts.
+
+1) Adjust the clearance between front hood panel
+and front fender panel. Clearance must be equal at
+both sides. For the dimension of clearance, refer to
+“SPECIFICATION” in “General Description”. <Ref.
+to EB-2, SPECIFICATION, General Description.>
+2) Use the hinge mounting bolts to align the front
+hood longitudinal and lateral position.
+
+EB-00437
+
+5. FRONT HOOD PANEL
+CAUTION:
+The front hood panel is heavy. Always work
+with two persons when removing/installing the
+damper stay and hood hinges.
+1) Remove the front hood insulator.
+2) Remove the front hood seal.
+3) Remove the window washer hose and nozzle.
+<Ref. to WW-20, REMOVAL, Front Washer Nozzle.>
+4) Remove the front hood damper.
+5) Remove the bolt, and remove the front hood
+panel from the front hood hinge.
+
+EB-00436
+
+3) Adjust the height at the front end of hood. <Ref.
+to SL-36, ADJUSTMENT, Front Hood Lock Assembly.>
+4) Rotate the hood buffer to adjust lateral height.
+
+EB-00258
+
+D: DISPOSAL
+EB-00436
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+NOTE:
+• Be careful not to catch the window washer hose
+between insulators etc.
+• Install while paying attention to make a uniform
+clearance around the front hood panel. For the dimension of clearance, refer to “SPECIFICATION”
+in “General Description”. <Ref. to EB-2, SPECIFICATION, General Description.>
+
+For the disposal procedures of front hood damper
+stay, refer to “Disposal Procedures of Rear Gate
+Damper Stay”. <Ref. to EB-31, REAR GATE
+DAMPER STAY, DISPOSAL, Rear Gate.>
+
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EB-6, FRONT HOOD, COMPONENT, General Description.>
+
+EB-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Fender
+EXTERIOR BODY PANELS
+
+3. Front Fender
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+• Always use new double sided tape.
+• After the installation of front fender panel, be
+sure to perform headlight beam adjustment.
+1) Install each part in the reverse order of removal.
+
+1. FRONT FENDER PANEL
+1) Disconnect the ground cable from battery.
+2) Remove the side sill spoilers. <Ref. to EI-40, REMOVAL, Side Sill Spoiler.>
+3) Remove the front bumper face. <Ref. to EI-29,
+FRONT BUMPER FACE, REMOVAL, Front
+Bumper.>
+4) Remove the headlight assembly. <Ref. to LI-18,
+REMOVAL, Headlight Assembly.>
+5) Remove the mud guard. <Ref. to EI-28, REMOVAL, Mud Guard.>
+6) Detach the tabs and remove the cowl panel,
+side.
+(A)
+
+(B)
+(C)
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+NOTE:
+Install while paying attention to make a uniform
+clearance around the front fender panel. For the dimension of clearance, refer to “SPECIFICATION”
+in “General Description”. <Ref. to EB-2, SPECIFICATION, General Description.>
+2) Adjust the headlight beam and fog light beam.
+• Adjust the headlight beam. <Ref. to LI-19,
+HEADLIGHT BEAM ADJUSTMENT, ADJUSTMENT, Headlight Assembly.>
+• Adjust the fog light beam. (Model with fog light)
+<Ref. to LI-26, FOG LIGHT AIMING, ADJUSTMENT, Front Fog Light Assembly.>
+
+(D)
+(E)
+
+EI-02367
+
+(1) Detach tabs (A), (B), and (C) from the vehicle exterior.
+(2) Detach tabs (D) and (E).
+7) Remove the bolt, and remove the front fender
+panel.
+
+EB-00438
+
+2. COWL SIDE STAY
+For operation procedures of cowl side stay, refer to
+“Front Performance Stay” items. <Ref. to EB-15,
+REMOVAL, Front Performance Stay.>
+
+EB-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Performance Stay
+EXTERIOR BODY PANELS
+
+4. Front Performance Stay
+A: REMOVAL
+1) Remove the front fender. <Ref. to EB-14, REMOVAL, Front Fender.>
+2) Remove the bolts and harness clip, and remove
+the front performance stay.
+
+EB-00445
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+Tightening torque:
+70 N·m (7.14 kgf-m, 51.6 ft-lb)
+
+EB-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Door
+EXTERIOR BODY PANELS
+
+5. Front Door
+
+13) Disconnect the connector of door harness from
+body harness.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the front door trim. <Ref. to EI-43,
+FRONT DOOR, REMOVAL, Door Trim.>
+3) Remove the outer mirror assembly. <Ref. to
+GW-15, REMOVAL, Outer Mirror Assembly.>
+4) Remove the front door speaker. <Ref. to ET-10,
+REMOVAL, Front Speaker.>
+5) Remove the sealing cover. <Ref. to EB-18, REMOVAL, Front Sealing Cover.>
+6) Remove the front door glass. <Ref. to GW-11,
+REMOVAL, Front Door Glass.>
+7) Remove the front door regulator and motor.
+<Ref. to GW-12, REMOVAL, Front Regulator and
+Motor Assembly.>
+8) Remove the front door latch assembly. <Ref. to
+SL-30, REMOVAL, Front Door Latch and Door
+Lock Actuator Assembly.>
+9) Remove the front outer handle. <Ref. to SL-29,
+REMOVAL, Front Outer Handle.>
+10) Remove the front door weather strip.
+NOTE:
+If the weather strip clip is removed with excessive
+force, the weather strip may be damaged. Be sure
+to use clip remover to remove.
+
+EB-00151
+
+14) Put a wooden block on jack and place jack under the front door. Support the door with a jack to
+protect it from damage.
+
+EB-00013
+
+15) Remove the door-side bolts for upper and lower hinges to remove front door panel.
+
+EB-00141
+
+11) Remove the bolts and nuts to remove the door
+checker.
+
+EB-00015
+
+16) Remove the door hinge from vehicle.
+
+EB-00388
+
+12) Remove the front pillar lower trim. <Ref. to EI56, REMOVAL, Lower Inner Trim.>
+
+EB-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front Door
+EXTERIOR BODY PANELS
+
+B: INSTALLATION
+1) Put a wooden block on jack and place the front
+door on that.
+
+2) Loosen the screw (A), and tap the striker (B) using a plastic hammer to adjust the gap between
+rear end surface of front door panel and front end
+surface of rear door.
+CAUTION:
+Do not use an impact wrench. Welding area on
+the striker nut plate is easily broken.
+
+(A)
+
+(B)
+
+EB-00013
+
+2) Apply grease to the sliding area of door hinges,
+and install the door hinge to vehicle.
+3) Install the front door to upper hinge and lower
+hinge adjusting by jack.
+4) Tighten bolt of door checker.
+5) Connect door harness connector, and install the
+instrument panel lower cover.
+6) Install the front pillar lower trim.
+Tightening torque:
+Refer to “COMPONENT” of “General Description”. <Ref. to EB-9, REAR DOOR, COMPONENT, General Description.>
+7) Install while paying attention to make a uniform
+clearance around the front door panel. For the dimension of clearance, refer to “SPECIFICATION”
+in “General Description”. <Ref. to EB-2, SPECIFICATION, General Description.>
+
+C: ADJUSTMENT
+1) Using the ST, loosen the body-side bolts of the
+upper and lower hinges to align the position for vertical and horizontal direction of the front door panel.
+Preparation tool: WRENCH (925610000)
+
+ST
+
+EB-00016
+
+EB-17
+
+EB-00017
+

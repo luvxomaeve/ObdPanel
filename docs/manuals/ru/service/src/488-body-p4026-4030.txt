@@ -1,0 +1,281 @@
+12FO_US.book
+
+22 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+F: 16
+Detected when ignition switch is turned to OFF or malfunction related to the ignition switch occurs.
+TROUBLE SYMPTOM:
+Cruise control cannot be set.
+WIRING DIAGRAM:
+
+BATTERY
+MAIN SBF
+
+SBF-6
+
+IGNITION
+SWITCH
+
+F/B No. 12
+
+B136
+
+30
+
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 2 9 3 0
+3 1 32 3 3 3 4 3 5
+
+ECM
+B136
+
+CC-00840
+
+1
+
+Step
+Check
+CHECK IGNITION SWITCH CIRCUIT
+Is the voltage 10 V or more?
+1) Turn the ignition switch to OFF.
+2) Disconnect the ECM harness connector.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between harness connector terminal and chassis ground.
+Connector & terminal
+(B136) No. 30 (+) — Chassis ground (–):
+
+Yes
+Check for poor
+contact of ECM
+connector.
+
+No
+• Check fuse No.
+12 (in fuse & relay
+box).
+• Check the harness for open or
+short circuit
+between ignition
+switch and ECM.
+
+G: 21
+Cruise control command switch malfunction is detected.
+TROUBLE SYMPTOM:
+• Cruise control cannot be set. (Cancelled immediately.)
+• Cruise control cannot be released.
+Refer to 11 for diagnostic procedure. <Ref. to CC(diag)-14, 11, Diagnostic Procedure with Cancel Code.>
+
+CC(diag)-22
+
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+H: 22
+Malfunction related to vehicle speed sensor is detected.
+DIAGNOSIS:
+Open or shorted circuit in vehicle speed sensor system.
+TROUBLE SYMPTOM:
+Cruise control cannot be set. (Cancelled immediately.)
+Step
+Check
+Yes
+No
+CHECK ABS OR VDC WARNING LIGHT.
+Does the warning light continue Check the
+Go to step 2.
+1) Turn the ignition switch to ON.
+to illuminate?
+VDCCM. <Ref. to
+2) After the initial operation of the combination
+VDC(diag)-2,
+meter is completed, check whether the VDC
+Basic Diagnostic
+warning light continues to illuminate.
+Procedure.>
+CHECK DTC OF LAN COMMUNICATION
+Is DTC of low-speed CAN dis- Check the LAN
+Replace the ECM.
+CIRCUIT.
+played?
+communication cir- <Ref. to
+Read the DTC of body integrated unit using
+cuit.
+FU(H4DO)-101,
+Subaru Select Monitor.
+Engine Control
+Module (ECM).>
+<Ref. to
+FU(H4DOTC)-57,
+Engine Control
+Module (ECM).>
+
+1
+
+2
+
+I:
+
+24
+
+Malfunction in cruise control-related switch is detected.
+TROUBLE SYMPTOM:
+• Cruise control cannot be set. (Cancelled immediately.)
+• Cruise control cannot be released.
+Refer to 11 for diagnostic procedure.
+<Ref. to CC(diag)-14, 11, Diagnostic Procedure with Cancel Code.>
+
+J: 25
+Malfunction of brake input circuit in ECM is detected.
+Refer to the Engine Diagnostic Procedure for diagnostic procedure. <Ref. to EN(H4DO)(diag)-2, PROCEDURE, Basic Diagnostic Procedure.> <Ref. to EN(H4DOTC)(diag)-2, PROCEDURE, Basic Diagnostic Procedure.>
+
+K: 31
+Engine speed signal malfunction is detected.
+Abnormal increase of engine speed is detected.
+Gear is placed in 1st or Reverse position.
+After driving at the 2nd gear position or higher, perform the cruise setting again. If a cancel code is not detected, it is normal.
+
+L: 32
+Detected when the vehicle speed is out of the system controllable range.
+Increase vehicle speed high enough to allow the cruise control to function, and then perform setting operation
+again.
+If the cancel code is detected after performing the setting operation again, perform diagnosis of 22.
+Refer to 22 for diagnostic procedure.
+<Ref. to CC(diag)-23, 22, Diagnostic Procedure with Cancel Code.>
+
+CC(diag)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+M: 34
+The vehicle has been driven at a speed higher than set speed for a long time (approximately 10 minutes) during cruise driving.
+This cancel code is detected when driving for a long period of time at a speed higher than appropriate for
+cruise control setting by operating the accelerator pedal.
+Perform the cruise control setting operation again. If the cancel code is not detected, it is normal.
+
+N: 35
+Detected when it is impossible to perform the vehicle speed feedback.
+Set vehicle speed cannot be kept for some reasons (steep uphill, unreleased parking brake, etc.) during
+cruise driving.
+Cancel code is detected when driving condition is not suitable for cruise control.
+Perform cruise set operation again after clearing the possible cause.
+
+O: 41
+VDC/TCS has operated.
+Vehicle dynamics control (VDC) or TCS is operated during cruise driving or cruise setting.
+<Ref. to VDC(diag)-2, PROCEDURE, Basic Diagnostic Procedure.>
+
+P: 43
+ABS/VDC malfunction is detected.
+VDC malfunction is detected during cruise driving or cruise setting.
+<Ref. to VDC(diag)-2, PROCEDURE, Basic Diagnostic Procedure.>
+
+Q: 44
+Body integrated unit malfunction is detected.
+Body integrated unit system malfunction is detected during cruise driving or cruise setting. <Ref. to LAN(diag)-2, PROCEDURE, Basic Diagnostic Procedure.>
+
+R: 45
+Combination meter malfunction is detected.
+Combination meter malfunction is detected during cruise driving or cruise setting. <Ref. to LAN(diag)-2,
+PROCEDURE, Basic Diagnostic Procedure.>
+
+S: 61
+Malfunction in the stop light & brake switch is detected.
+TROUBLE SYMPTOM:
+• Cruise control cannot be set.
+• Cruise control cannot be released.
+Refer to 12 for diagnostic procedure. <Ref. to CC(diag)-16, 12, Diagnostic Procedure with Cancel Code.>
+
+T: 62
+Neutral position switch malfunction is detected.
+TROUBLE SYMPTOM:
+Cruise control cannot be set.
+Refer to 14 for diagnostic procedure. <Ref. to CC(diag)-20, 14, Diagnostic Procedure with Cancel Code.>
+
+U: 63
+Malfunction of vehicle speed signal variation is detected.
+TROUBLE SYMPTOM:
+Cruise control cannot be set. (Cancelled immediately.)
+Refer to 22 for diagnostic procedure. <Ref. to CC(diag)-23, 22, Diagnostic Procedure with Cancel Code.>
+
+CC(diag)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+V: 64
+Malfunction related to engine is detected.
+Refer to the Engine Diagnostic Procedure for diagnostic procedure. <Ref. to EN(H4DO)(diag)-2, PROCEDURE, Basic Diagnostic Procedure.> <Ref. to EN(H4DOTC)(diag)-2, PROCEDURE, Basic Diagnostic Procedure.>
+
+W: 65
+Cruise control command switch malfunction is detected.
+While the command switch is pressed ON for a long time (approximately two minutes), stuck ON condition
+is detected.
+TROUBLE SYMPTOM:
+• Cruise control cannot be set. (Cancelled immediately.)
+• Cruise control cannot be released.
+Refer to 11 for diagnostic procedure. <Ref. to CC(diag)-14, 11, Diagnostic Procedure with Cancel Code.>
+
+X: 66
+Cruise control calculation malfunction is detected.
+Refer to the Engine Diagnostic Procedure for diagnostic procedure. <Ref. to EN(H4DO)(diag)-2, PROCEDURE, Basic Diagnostic Procedure.> <Ref. to EN(H4DOTC)(diag)-2, PROCEDURE, Basic Diagnostic Procedure.>
+
+CC(diag)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Cancel Code
+CRUISE CONTROL SYSTEM (DIAGNOSTICS)
+
+CC(diag)-26
+

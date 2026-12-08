@@ -1,0 +1,247 @@
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rearview Mirror
+GLASS/WINDOWS/MIRRORS
+
+17.Rearview Mirror
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install each part in the reverse order of removal.
+
+CAUTION:
+• Never reuse the spring. When the rearview
+mirror assembly is removed from the mirror
+base, fixed force will decline and the rearview
+mirror assembly may come off.
+• Be careful not to damage the mirror surface
+and windshield glass.
+
+NOTE:
+If the mirror base is removed, install it in the following procedure.
+1. Clean the old adhesive completely.
+2. Align the mirror base with the mark on the windshield glass to install it.
+3. Make sure the mirror base is securely attached
+and then install the spring to it.
+
+NOTE:
+Never reuse the spring. Prepare a new spring before removal.
+1) Turn the mirror base 90° clockwise or counterclockwise to remove it.
+
+Adhesive:
+• REPAIR KIT IN MR (Part No. 65029FC000) or
+equivalent
+
+C: INSPECTION
+Check the mirror, mirror base and spring for damage, and replace if defective.
+
+GW-00046
+
+2) Remove the spring from the mirror base.
+
+GW-00047
+
+3) When the mirror base is damaged, use a piano
+wire, spatula, etc. to remove.
+
+GW-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Wiper Deicer System
+GLASS/WINDOWS/MIRRORS
+
+18.Wiper Deicer System
+
+2. CHECK WITH SUBARU SELECT MONITOR
+
+A: WIRING DIAGRAM
+Refer to “Wiper Deicer System” in the wiring diagram. <Ref. to WI-128, WIRING DIAGRAM, Wiper
+Deicer System.>
+
+B: INSPECTION
+1. SYSTEM INSPECTION
+NOTE:
+• The wiper deicer does not operate when the ambient temperature becomes 5°C (41°F) or more.
+• The wiper deicer operates with the rear window
+defogger at the same time.
+• It is possible to perform a forced operation if you
+keep holding the rear window defogger switch for 3
+seconds or more.
+Symptoms
+Wiper deicer does not
+operate.
+
+Inspection order
+1. Check the fuse.
+2. Check the wiper deicer relay.
+3. Check the rear defogger
+switch.
+4. Check the heat wire.
+5. Check the wiring harness.
+6. Check body integrated unit.
+
+NOTE:
+• Wiper deicer system can be customized using
+the Subaru Select Monitor, when the customize
+setting {A/C ECM setting} of the body integrated
+unit is set to With. (auto A/C model)
+• Set the system using the Rr Defogger op. mode,
+and setting will be the same as rear defogger system setting.
+System name
+Rear defogger
+operation mode
+
+CAUTION:
+Before performing the inspection, check the
+following settings.
+• Wiper deicer setting → “support”. If “no support”, set to “support” using customize setting.
+• Rr Defogger op. mode setting → Initial setting
+or customize setting.
+1) Check the input signal when the rear window defogger switch is operated using Subaru Select
+Monitor.
+(1) Prepare the Subaru Select Monitor. <Ref. to
+GW-6, PREPARATION TOOL, General Description.>
+(2) Turn the ignition switch to ON (engine OFF)
+and run the “PC application for Subaru Select
+Monitor”.
+(3) On «System Selection Menu» display, select {Integ. unit mode}.
+(4) Select the {wiper deicer output} on {Current
+Data Display & Save}.
+(5) Check the displayed data (ON/OFF) by operating the rear window defogger switch.
+2) Check the operation with rear window defogger
+switch ON.
+• When customize setting is “Continuous”, it is normal if the operation lasts without any termination
+conditions.
+• When customize setting is “Normal”, it is normal
+if the operation lasts for 15 minutes and then turns
+OFF.
+3) When the operation in 2) above fails, replace the
+body integrated unit.
+
+Initial setting
+
+Customize setting
+
+3. HEAT WIRE INSPECTION
+
+OFF after 15 min.
+
+Continuous operation*
+
+For operation procedures, refer to “HEAT WIRE INSPECTION” of “Rear Window Defogger System”.
+<Ref. to GW-28, HEAT WIRE INSPECTION, INSPECTION, Rear Window Defogger System.>
+
+*: When one of the following conditions occurs, continuous
+operation is suspended and turned off after 15 minutes.
+• Ambient temperature at 5°C (41°F) or more continues for
+10 seconds.
+• Malfunction occurs on ambient sensor.
+• Vehicle speed of 15 km/h (9 MPH) or less continues 15
+minutes (OFF when conditions are met)
+• Malfunction occurs in CAN communication.
+• Battery voltage remains at 10 V or less for 30 seconds.
+
+NOTE:
+Heat wire inspection needs removing/installing procedure of instrument panel assembly.
+
+C: REPAIR
+For operation procedures, refer to “REPAIR” of
+“Rear Window Defogger System”. <Ref. to GW-29,
+REPAIR, Rear Window Defogger System.>
+NOTE:
+Heat wire repair needs removing/installing procedure of instrument panel assembly.
+
+GW-36
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+BODY STRUCTURE
+
+BS
+1.
+
+Page
+General Description ...................................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+BODY STRUCTURE
+
+1. General Description
+A: SPECIFICATION
+Refer to “Body Repair Manual” for general description of body structure, reference points and reference dimensions.
+
+BS-2
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+INSTRUMENTATION/DRIVER INFO
+
+IDI
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+Page
+General Description ...................................................................................2
+Combination Meter System ........................................................................5
+Clock System ...........................................................................................19
+Combination Meter ...................................................................................22
+Speedometer ............................................................................................23
+Tachometer ..............................................................................................24
+Fuel Gauge ..............................................................................................25
+Engine Coolant Temperature Gauge .......................................................26
+ECO Gauge ..............................................................................................27
+Clock ........................................................................................................28
+

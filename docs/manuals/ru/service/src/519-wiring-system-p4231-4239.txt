@@ -1,0 +1,1784 @@
+12FO_US.book
+
+91 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Power Seat System
+WIRING SYSTEM
+
+15.Power Seat System
+
+Y
+
+2
+
+L
+
+1
+
+P/SEAT-01
+
+TO POWER
+SUPPLY CIRCUIT
+
+LUMBER MOTOR
+
+MB-30
+SBF-4
+(B)
+
+L
+
+Y
+
+R198
+
+BW
+
+P/SEAT-01
+
+A: WIRING DIAGRAM
+
+2
+W
+
+R196
+
+LUMBER SWITCH LH
+
+R195
+3
+
+L
+
+4
+
+FR
+
+1
+
+R
+
+RR
+
+2
+
+B
+
+POWER
+WINDOW
+CIRCUIT
+BREAKER
+B41
+
+WG
+
+1
+
+W
+
+R195
+
+2
+
+1
+L
+
+R197
+
+RECLINING
+SWITCH
+
+RECLINING
+MOTOR
+
+FORWARD
+2
+
+B
+
+3
+
+1
+
+R
+
+4
+
+BACKWARD
+
+WG
+
+SLIDE
+SWITCH
+
+SLIDE
+MOTOR
+
+FORWARD
+1
+
+LW
+
+14
+
+2
+
+L
+
+13
+
+B99
+
+10
+
+WG
+
+R201
+
+R3
+
+BACKWARD
+R202
+7
+
+R
+
+R
+
+2
+
+WG
+
+8
+
+B
+
+B
+
+1
+
+BY
+
+TILT
+SWITCH
+
+TILT
+MOTOR
+
+UP
+2
+
+YL
+
+2
+
+3
+
+LR
+
+1
+
+DOWN
+R203
+
+LIFTER
+SWITCH
+
+LIFTER
+MOTOR
+
+R200
+
+R205
+
+R110
+
+4
+
+Y
+
+5
+
+3
+
+LW
+
+6
+
+BY
+
+UP
+
+DOWN
+R200
+
+R204
+
+POWER SEAT SWITCH LH
+REF. TO GND
+[GND-05]
+
+POWER SEAT LH
+
+B41
+1
+2
+
+R110 (BLACK)
+
+R201
+
+R196
+
+R202
+
+R198
+
+1 2
+
+R195
+
+R203
+
+R200
+
+B99
+
+1 2 3 4
+
+R204
+
+1 2 3
+4 5 6
+7 8 9 10 11 12 13 14
+
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+1 2 3 4 5
+
+1 2
+
+WI-31174
+
+WI-91
+
+12FO_US.book
+
+92 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag System
+WIRING SYSTEM
+
+16.Airbag System
+A: WIRING DIAGRAM
+• Vehicle identification number: 400018 or later
+
+GY
+
+BrW
+B440
+2
+
+5
+
+GY
+4
+BrG
+17
+
+16
+
+i3
+
+YL
+
+GY
+
+B38
+
+WR
+
+RW C26
+RW
+
+2
+VR
+
+B443
+NON-TURBO MODEL : BW
+* 1 : TURBO
+MODEL : BY
+
+C: B281
+
+VR
+
+MULTI
+JOINT
+CONNECTOR
+
+PASSENGER'S
+AIRBAG OFF
+INDICATOR
+DRIVE
+CIRCUIT
+
+2
+
+B440
+
+DRIVE
+CIRCUIT
+3
+
+DATA LINK
+CONNECTOR
+
+i59
+
+W
+
+VR
+
+B40
+
+BODY
+INTEGRATED
+UNIT
+
+PASSENGER'S
+AIRBAG ON
+INDICATOR
+
+VR
+
+LgY 36
+
+*1
+
+7
+
+CLOCK
+
+LgY
+
+B
+
+4
+
+18
+
+5
+
+REF. TO
+ENGINE
+ELECTRICAL
+SYSTEM
+[E/G(NA)-04]
+[E/G(TB)-05]
+
+Lg
+
+GY
+
+AIRBAG
+WARNING
+LIGHT
+
+GY
+8
+
+i10
+
+REVERSE
+CIRCUIT
+
+B438
+W
+
+FB-41
+F/B FUSE NO. 25
+(IG)
+
+8
+
+1
+
+COMBINATION
+METER
+
+MULTI
+JOINT
+CONNECTOR
+
+16
+
+FB-33
+F/B FUSE NO. 11
+(IG)
+
+A/B-01
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+OrG
+
+FB-32
+F/B FUSE NO. 4
+(IG)
+
+W
+
+A/B-01
+
+TO POWER SUPPLY CIRCUIT
+MB-27
+M/B FUSE NO. 13
+(B)
+
+1
+
+6
+
+4
+
+5
+
+2
+
+3
+
+B31
+
+B438 (GRAY)
+B440 (ORANGE)
+B443 (RED)
+1 2 3 4 5
+
+i59
+
+1
+2
+3 4 5 6
+
+1 2 3 4 5
+6 7 8 9 10
+
+GY
+21
+
+YL
+17
+
+Lg
+11
+
+B31
+
+WR
+
+RW
+15
+
+AB6
+
+23
+
+VR
+16
+
+AB1
+
+AIRBAG CM
+
+C: B281
+
+B40 (BLACK)
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+22 23
+24 25 26
+20 21
+27 28
+
+i3
+AB6 (YELLOW)
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30
+
+i10
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+WI-31080
+
+WI-92
+
+12FO_US.book
+
+93 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag System
+
+2
+1
+
+A/B-02
+
+FRONT SUB SENSOR RH
+
+A/B-02
+
+FRONT SUB SENSOR LH
+
+2
+1
+
+WIRING SYSTEM
+
+AB16
+
+29
+27
+
+30
+28
+
+G
+W
+
+Br
+L
+
+G
+W
+
+Br
+L
+
+AB13
+
+26
+BW
+
+25
+B
+
+8
+7
+YG
+YW
+YG
+YW
+
+5
+6
+YL
+YB
+
+1
+2
+YG
+YW
+
+AIRBAG CM
+
+YL
+YB
+
+4
+3
+YL
+YB
+
+AB6
+
+2
+1
+
+4
+3
+
+AB2
+
+YL
+YR
+
+Y
+YB
+
+AB7
+
+DRIVER'S AIRBAG MODULE
+
+AB13 (YELLOW)
+
+AB37 (ORANGE)
+
+AB38 (BLACK)
+
+AB2 (YELLOW)
+
+AB16 (YELLOW)
+
+1 2
+
+1 2
+
+AB9 (YELLOW)
+
+1 2
+
+1 2 3 4
+
+BW
+
+PASSENGER'S AIRBAG MODULE
+
+2
+1
+
+AB38
+2
+1
+
+AB37
+
+B
+
+2
+1
+
+4
+3
+
+AB9
+
+YL
+YR
+
+Y
+YB
+
+YG
+YW
+
+YL
+YB
+
+ROLL
+CONNECTOR
+
+GAB-1
+
+GAB-2
+
+AB6 (YELLOW)
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30
+
+WI-19555
+
+WI-93
+
+12FO_US.book
+
+94 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag System
+
+AB31 (BLACK)
+1 2
+
+AB41 (YELLOW)
+
+A/B-03
+
+1 2 3 4
+
+20
+
+21
+R
+
+G
+
+R
+
+G
+
+VW
+
+3
+
+RW
+
+4
+
+AB23 (YELLOW)
+AB32 (YELLOW)
+
+1 2
+
+VW
+
+CURTAIN AIRBAG
+MODULE LH
+
+2
+
+2
+
+1
+
+1
+
+24
+BW
+BW
+4
+
+3
+
+2
+
+1
+
+4
+
+3
+
+AB19 (YELLOW)
+
+SIDE AIRBAG
+SENSOR LH
+
+AB41
+
+AB31
+
+AB23
+
+AB32
+
+CURTAIN AIRBAG
+SENSOR LH
+
+RW
+
+23
+Br
+Br
+
+AIRBAG CM
+
+R
+
+R
+
+2
+Y
+Y
+3
+
+SIDE AIRBAG
+MODULE LH
+
+PRETENSIONER
+LH
+
+AB21 (BLACK)
+
+AB19
+2
+
+2
+
+1
+
+AB21
+
+G
+
+1
+YB
+YB
+
+5
+
+YV
+
+YR
+
+YV
+
+YR
+
+6
+
+AB17
+
+G
+
+A/B-03
+
+WIRING SYSTEM
+
+SATELLITE
+SAFING SENSOR
+
+AB17 (YELLOW)
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+1 2 3 4
+17 18 19 20 21 22 23 24
+
+WI-35785
+
+WI-94
+
+12FO_US.book
+
+95 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag System
+
+1 2
+
+SIDE AIRBAG
+MODULE RH
+
+AB24 (YELLOW)
+
+AB33 (BLACK)
+
+16
+
+24
+
+B
+
+Lg
+
+G
+
+R
+
+R
+
+AB33
+
+CURTAIN AIRBAG
+SENSOR RH
+AB28 (YELLOW)
+AB34 (YELLOW)
+
+1 2 3 4
+
+4
+
+3
+
+2
+
+1
+
+4
+
+AB28
+3
+
+2
+
+3
+
+1
+
+2
+
+PRETENSIONER RH
+
+AB26 (BLACK)
+
+AB34
+
+AB24
+
+AB26
+
+G
+
+REF. TO OCCUPANT DETECTION SYSTEM
+[ODS-01]
+
+A/B-04
+
+6
+OrG
+OrG
+
+5
+LgW
+LgW
+
+2
+
+Or
+Or
+
+1
+
+BP
+BP
+
+18
+
+AIRBAG CM
+
+8
+
+7
+Y
+
+YB
+
+Y
+
+3
+YV
+YV
+
+YB
+
+4
+YR
+YR
+
+AB18
+
+17
+
+A/B-04
+
+WIRING SYSTEM
+
+SIDE AIRBAG
+SENSOR RH
+
+CURTAIN AIRBAG
+MODULE RH
+
+AB18 (YELLOW)
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+1 2 3 4
+17 18 19 20 21 22 23 24
+
+WI-19557
+
+WI-95
+
+12FO_US.book
+
+96 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag System
+WIRING SYSTEM
+
+• Vehicle identification number: 400017 or older
+
+GY
+
+BrW
+B440
+2
+
+5
+
+GY
+4
+BrG
+17
+
+16
+
+i3
+
+YL
+
+GY
+
+B38
+
+WR
+
+RW C26
+RW
+
+2
+VR
+
+B443
+NON-TURBO MODEL : BW
+* 1 : TURBO
+MODEL : BY
+
+C: B281
+
+VR
+
+MULTI
+JOINT
+CONNECTOR
+
+PASSENGER'S
+AIRBAG OFF
+INDICATOR
+DRIVE
+CIRCUIT
+
+2
+
+B440
+
+DRIVE
+CIRCUIT
+3
+
+DATA LINK
+CONNECTOR
+
+i59
+
+W
+
+VR
+
+B40
+
+BODY
+INTEGRATED
+UNIT
+
+PASSENGER'S
+AIRBAG ON
+INDICATOR
+
+VR
+
+LgY 36
+
+*1
+
+7
+
+CLOCK
+
+LgY
+
+B
+
+4
+
+18
+
+5
+
+REF. TO
+ENGINE
+ELECTRICAL
+SYSTEM
+[E/G(NA)-04]
+[E/G(TB)-05]
+
+Lg
+
+GY
+
+AIRBAG
+WARNING
+LIGHT
+
+GY
+8
+
+i10
+
+REVERSE
+CIRCUIT
+
+B438
+W
+
+FB-41
+F/B FUSE NO. 25
+(IG)
+
+8
+
+1
+
+COMBINATION
+METER
+
+MULTI
+JOINT
+CONNECTOR
+
+16
+
+FB-33
+F/B FUSE NO. 11
+(IG)
+
+A/B-01
+
+FB-36
+F/B FUSE NO. 5
+(IG)
+
+OrG
+
+FB-32
+F/B FUSE NO. 4
+(IG)
+
+W
+
+A/B-01
+
+TO POWER SUPPLY CIRCUIT
+MB-27
+M/B FUSE NO. 13
+(B)
+
+1
+
+6
+
+4
+
+5
+
+2
+
+3
+
+B31
+
+B438 (GRAY)
+B440 (ORANGE)
+B443 (RED)
+1 2 3 4 5
+
+i59
+
+1
+2
+3 4 5 6
+
+1 2 3 4 5
+6 7 8 9 10
+
+GY
+21
+
+YL
+17
+
+Lg
+11
+
+B31
+
+WR
+
+RW
+15
+
+AB6
+
+23
+
+VR
+16
+
+AB1
+
+AIRBAG CM
+
+C: B281
+
+B40 (BLACK)
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+1 2 3
+4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+22 23
+24 25 26
+20 21
+27 28
+
+i3
+AB6 (YELLOW)
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30
+
+i10
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+WI-31080
+
+WI-96
+
+12FO_US.book
+
+97 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag System
+
+2
+1
+
+A/B-02
+
+FRONT SUB SENSOR RH
+
+A/B-02
+
+FRONT SUB SENSOR LH
+
+2
+1
+
+WIRING SYSTEM
+
+AB16
+
+29
+27
+
+30
+28
+
+G
+W
+
+Br
+L
+
+G
+W
+
+Br
+L
+
+AB13
+
+26
+BW
+
+25
+B
+
+8
+7
+YG
+YW
+YG
+YW
+
+5
+6
+YL
+YB
+
+1
+2
+YG
+YW
+
+AIRBAG CM
+
+YL
+YB
+
+4
+3
+YL
+YB
+
+AB6
+
+2
+1
+
+4
+3
+
+AB2
+
+YL
+YR
+
+Y
+YB
+
+AB7
+
+DRIVER'S AIRBAG MODULE
+
+AB13 (YELLOW)
+
+AB37 (ORANGE)
+
+AB38 (BLACK)
+
+AB2 (YELLOW)
+
+AB16 (YELLOW)
+
+1 2
+
+1 2
+
+AB9 (YELLOW)
+
+1 2
+
+1 2 3 4
+
+BW
+
+PASSENGER'S AIRBAG MODULE
+
+2
+1
+
+AB38
+2
+1
+
+AB37
+
+B
+
+2
+1
+
+4
+3
+
+AB9
+
+YL
+YR
+
+Y
+YB
+
+YG
+YW
+
+YL
+YB
+
+ROLL
+CONNECTOR
+
+GAB-1
+
+GAB-2
+
+AB6 (YELLOW)
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30
+
+WI-19555
+
+WI-97
+
+12FO_US.book
+
+98 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag System
+
+PRETENSIONER LH
+
+AB21 (BLACK)
+AB31 (BLACK)
+1 2
+
+SIDE AIRBAG
+MODULE LH
+
+AB41 (YELLOW)
+
+A/B-03
+
+1 2 3 4
+
+20
+
+19
+R
+
+G
+
+R
+
+G
+
+VW
+
+3
+
+RW
+
+4
+
+AB23 (YELLOW)
+AB32 (YELLOW)
+
+1 2
+
+VW
+
+CURTAIN AIRBAG
+MODULE LH
+
+2
+
+2
+
+1
+
+1
+
+24
+BW
+BW
+4
+
+3
+
+2
+
+1
+
+4
+
+3
+
+AB19 (YELLOW)
+
+SIDE AIRBAG
+SENSOR LH
+
+AB41
+
+AB31
+
+AB23
+
+AB32
+
+CURTAIN AIRBAG
+SENSOR LH
+
+RW
+
+23
+Br
+Br
+
+AIRBAG CM
+
+R
+
+R
+
+2
+Y
+Y
+3
+
+AB19
+2
+
+2
+
+1
+
+AB21
+
+G
+
+1
+YB
+YB
+
+5
+
+YV
+
+YR
+
+YV
+
+YR
+
+6
+
+AB17
+
+G
+
+A/B-03
+
+WIRING SYSTEM
+
+SATELLITE
+SAFING SENSOR
+
+AB17 (YELLOW)
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+1 2 3 4
+17 18 19 20 21 22 23 24
+
+WI-31081
+
+WI-98
+
+12FO_US.book
+
+99 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Airbag System
+
+1 2
+
+SIDE AIRBAG
+MODULE RH
+
+AB24 (YELLOW)
+
+AB33 (BLACK)
+
+16
+
+24
+
+B
+
+Lg
+
+G
+
+R
+
+R
+
+AB33
+
+CURTAIN AIRBAG
+SENSOR RH
+AB28 (YELLOW)
+AB34 (YELLOW)
+
+1 2 3 4
+
+4
+
+3
+
+2
+
+1
+
+4
+
+AB28
+3
+
+2
+
+3
+
+1
+
+2
+
+PRETENSIONER RH
+
+AB26 (BLACK)
+
+AB34
+
+AB24
+
+AB26
+
+G
+
+REF. TO OCCUPANT DETECTION SYSTEM
+[ODS-01]
+
+A/B-04
+
+6
+OrG
+OrG
+
+5
+LgW
+LgW
+
+2
+
+Or
+Or
+
+1
+
+BP
+BP
+
+18
+
+AIRBAG CM
+
+8
+
+7
+Y
+
+YB
+
+Y
+
+3
+YV
+YV
+
+YB
+
+4
+YR
+YR
+
+AB18
+
+17
+
+A/B-04
+
+WIRING SYSTEM
+
+SIDE AIRBAG
+SENSOR RH
+
+CURTAIN AIRBAG
+MODULE RH
+
+AB18 (YELLOW)
+1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15 16
+
+1 2 3 4
+17 18 19 20 21 22 23 24
+
+WI-19557
+
+WI-99
+

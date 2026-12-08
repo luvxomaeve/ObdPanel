@@ -1,0 +1,310 @@
+12FO_US.book
+
+4 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Spark Plug
+IGNITION
+
+2. Spark Plug
+
+2. LH SIDE
+
+A: REMOVAL
+Spark plug:
+Refer to “SPECIFICATION” for the spark
+plug. <Ref. to IG(H4DOTC)-2, SPECIFICATION, General Description.>
+
+1. RH SIDE
+
+1) Remove the collector cover.
+2) Remove the battery. <Ref. to SC(H4DO)-61,
+REMOVAL, Battery.>
+3) Disconnect the air duct from the secondary air
+pump.
+4) Remove the bolts that secure the air duct to the
+rocker cover LH, and lift the air duct.
+
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+IN-00203
+
+3) Remove the air cleaner case. <Ref. to
+IN(H4DOTC)-8, REMOVAL, Air Cleaner Case.>
+4) Disconnect the connector from ignition coil.
+5) Remove the ignition coil.
+NOTE:
+Turn #3 ignition coil by 180° to remove it.
+IG-02151
+
+5) Disconnect the connector from ignition coil.
+6) Remove the ignition coil.
+NOTE:
+Turn #4 ignition coil by 180° to remove it.
+
+IG-02150
+
+6) Remove the spark plug with a spark plug socket.
+
+IG-02123
+
+7) Remove the spark plug with a spark plug socket.
+
+IG(H4DOTC)-4
+
+12FO_US.book
+
+5 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Spark Plug
+IGNITION
+
+B: INSTALLATION
+
+(2) Carbon fouled:
+Dry fluffy carbon deposits on insulator and electrode are mostly caused by slow speed driving
+in the city, weak ignition, too rich fuel mixture,
+etc.
+
+1. RH SIDE
+Install in the reverse order of removal.
+Tightening torque (Spark plug):
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+Tightening torque (Ignition coil):
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+
+2. LH SIDE
+Install in the reverse order of removal.
+Tightening torque (Spark plug):
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+IG-00012
+
+Tightening torque (Ignition coil):
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+
+(3) Oil fouled:
+Wet black deposits show oil entrance into combustion chamber through worn piston rings or
+increased clearance between valve guides and
+valve stems.
+
+Tightening torque (Air duct):
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+C: INSPECTION
+1) Check the spark plug for abnormalities. If defective, replace the spark plug.
+(C)
+
+IG-00013
+
+(A)
+
+(B)
+
+IG-02094
+
+(A) Terminal damage
+(B) Crack or damage in insulator
+(C) Damaged gasket
+
+(4) Overheating:
+A white or light gray insulator with black or
+brown spots and bluish burnt electrodes indicate engine overheating, wrong selection of fuel, or loose spark plugs.
+
+2) Check the spark plug electrode and condition of
+the insulator. If abnormal, check and repair the
+cause and replace the spark plug.
+(1) Normal:
+Brown to grayish-tan deposits and slight electrode wear indicate correct spark plug heat
+range.
+IG-00014
+
+IG-00011
+
+IG(H4DOTC)-5
+
+12FO_US.book
+
+6 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Spark Plug
+IGNITION
+
+3) Using a nylon brush, etc., clean and remove the
+carbon or oxide deposits from the spark plug. If deposits are too stubborn, replace the spark plugs.
+After cleaning the spark plugs, check the spark
+plug gap “L” using a gap gauge. If it is not within the
+standard, replace the spark plug.
+NOTE:
+• Never use a plug cleaner.
+• Do not use a metal brush as it may damage the
+electrode area.
+Spark plug gap L:
+Standard
+0.7 — 0.8 mm (0.028 — 0.031 in)
+
+L
+
+IG-02095
+
+IG(H4DOTC)-6
+
+12FO_US.book
+
+7 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Coil
+IGNITION
+
+3. Ignition Coil
+A: REMOVAL
+Direct ignition type is adopted. Refer to “Spark
+Plug” for removal procedure. <Ref. to
+IG(H4DOTC)-4, REMOVAL, Spark Plug.>
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+
+C: INSPECTION
+For inspection procedure, refer to “Diagnostics for
+Engine Starting Failure”. <Ref. to EN(H4DOTC)(diag)-73, IGNITION CONTROL SYSTEM, Diagnostics for Engine Starting Failure.>
+
+IG(H4DOTC)-7
+
+12FO_US.book
+
+8 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Ignition Coil
+IGNITION
+
+IG(H4DOTC)-8
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+STARTING/CHARGING SYSTEMS
+
+SC(H4DOTC)
+1.
+
+Page
+General Description ...................................................................................2
+
+12FO_US.book
+
+2 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+General Description
+STARTING/CHARGING SYSTEMS
+
+1. General Description
+A: SPECIFICATION
+Specifications for the turbo model are included in
+the SC(H4DO) section. <Ref. to SC(H4DO)-2,
+General Description.>
+
+SC(H4DOTC)-2
+
+12FO_US.book
+
+1 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+ENGINE (DIAGNOSTICS)
+
+EN(H4DOTC)(diag)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+
+Page
+Basic Diagnostic Procedure .......................................................................2
+Check List for Interview ..............................................................................4
+General Description ...................................................................................6
+Electrical Component Location ..................................................................9
+Engine Control Module (ECM) I/O Signal ................................................19
+Engine Condition Data .............................................................................28
+Data Link Connector ................................................................................29
+General Scan Tool ...................................................................................30
+Subaru Select Monitor ..............................................................................35
+Read Diagnostic Trouble Code (DTC) .....................................................42
+Inspection Mode .......................................................................................43
+Drive Cycle ...............................................................................................49
+Clear Memory Mode .................................................................................55
+Compulsory Valve Operation Check Mode ..............................................56
+System Operation Check Mode ...............................................................57
+Malfunction Indicator Light .......................................................................60
+Diagnostics for Engine Starting Failure ....................................................67
+Diagnostic Procedure for Subaru Select Monitor Communication ...........78
+List of Diagnostic Trouble Code (DTC) ....................................................80
+Diagnostic Procedure with Diagnostic Trouble Code (DTC) ....................89
+General Diagnostic Table .......................................................................374
+

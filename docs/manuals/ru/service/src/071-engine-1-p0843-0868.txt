@@ -1,0 +1,861 @@
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+3. Generator
+A: REMOVAL
+1. NON-TURBO MODEL
+1) Remove the V-belt covers.
+
+SC-02480
+
+2) Disconnect the ground cable from battery.
+
+SC-02510
+
+3) Remove the V-belts. <Ref. to ME(H4DO)-70, REMOVAL, V-belt.>
+
+SC(H4DO)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+4) Remove the V-belt cover bracket.
+
+SC-02479
+
+5) Disconnect the connector (A) and terminal (B) from the generator.
+
+(A)
+(B)
+
+SC-02481
+
+SC(H4DO)-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+6) Remove the idler pulley from the chain cover.
+
+SC-02524
+
+7) Remove the generator from the bracket.
+
+SC-02482
+
+SC(H4DO)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+8) Remove the generator bracket from the generator.
+
+SC-02483
+
+2. TURBO MODEL
+1) Remove the collector cover.
+2) Disconnect the ground cable from battery.
+
+SC-02510
+
+SC(H4DO)-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+3) Remove the collector cover bracket.
+
+SC-02517
+
+4) Disconnect connector (A) and terminal (B) from generator.
+(B)
+
+(A)
+
+SC-02526
+
+5) Remove the front side belts. <Ref. to ME(H4DOTC)-39, FRONT SIDE BELT, REMOVAL, V-belt.>
+
+SC(H4DO)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+6) Remove the generator from the bracket.
+
+SC-02518
+
+B: INSTALLATION
+1. NON-TURBO MODEL
+1) Temporarily install the generator bracket to the generator.
+
+SC-02483
+
+SC(H4DO)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+2) Temporarily install the generator to the engine.
+
+SC-02482
+
+3) Tighten the generator and generator bracket in the numerical order.
+Tightening torque:
+T1: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+T2: 36 N·m (3.7 kgf-m, 26.6 ft-lb)
+3
+
+T1
+4
+
+2
+T2
+
+T2
+1
+
+SC(H4DO)-41
+
+SC-02528
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+4) Install the V-belt cover bracket and tighten the bolts in the numerical order.
+Tightening torque:
+T1: 8.5 N·m (0.9 kgf-m, 6.3 ft-lb)
+T2: 36 N·m (3.7 kgf-m, 26.6 ft-lb)
+
+T2
+
+2
+1
+T1
+
+SC-02527
+
+5) Install the idler pulley to the chain cover.
+Tightening torque:
+36 N·m (3.7 kgf-m, 26.6 ft-lb)
+
+SC-02529
+
+SC(H4DO)-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+6) Connect the connector (A) and terminal (B) to the generator.
+Tightening torque:
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+
+(A)
+(B)
+
+SC-02481
+
+7) Install the V-belts. <Ref. to ME(H4DO)-73, INSTALLATION, V-belt.>
+8) Connect the battery ground terminal.
+
+SC-02510
+
+SC(H4DO)-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+9) Install the V-belt cover.
+Tightening torque:
+13 N·m (1.3 kgf-m, 9.6 ft-lb)
+
+SC-02480
+
+2. TURBO MODEL
+CAUTION:
+Check and adjust the front side belt tension. <Ref. to ME(H4DOTC)-45, FRONT SIDE BELT, INSPECTION, V-belt.>
+1) Install the generator to the bracket.
+Tightening torque:
+T1: 22 N·m (2.2 kgf-m, 16.2 ft-lb)
+T2: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+T2
+T1
+
+SC-02522
+
+2) Install the front side belt. <Ref. to ME(H4DOTC)-39, FRONT SIDE BELT, INSTALLATION, V-belt.>
+
+SC(H4DO)-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+3) Connect the connector (A) and terminal (B) to the generator.
+Tightening torque:
+16 N·m (1.6 kgf-m, 11.8 ft-lb)
+(B)
+
+(A)
+
+SC-02526
+
+4) Install the collector cover bracket.
+Tightening torque:
+T1: 8.5 N·m (0.9 kgf-m, 6.3 ft-lb)
+T2: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+T1
+
+T2
+
+SC-02519
+
+SC(H4DO)-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+5) Connect the battery ground terminal.
+
+SC-02510
+
+6) Install the collector cover.
+
+C: DISASSEMBLY
+1) Remove the four through bolts.
+
+SC-02484
+
+SC(H4DO)-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+2) Use a drier to heat the rear cover (A) portion to 50 — 60°C (122 — 140°F).
+
+(A)
+
+SC-02485
+
+3) Insert the flat tip screwdriver into the gap between stator core and front cover to disassemble.
+
+(A)
+(A)
+
+SC-02486
+
+(A)
+
+Flat tip screwdriver
+
+SC(H4DO)-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+4) Using a vise, support the rotor and remove the pulley nut, then remove the rotor from the front cover.
+CAUTION:
+When holding the rotor with a vise, place aluminum plates or wooden pieces on the vise jaws to prevent rotor from damage.
+
+SC-02487
+
+(B)
+
+(A)
+
+(C)
+
+SC-02488
+
+(A)
+
+Pulley
+
+(B)
+
+Front cover
+
+SC(H4DO)-48
+
+(C)
+
+Rotor
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+5) Use the following procedures to remove the ball bearings.
+(1) Remove the bolt, and then detach the bearing retainer.
+
+SC-02489
+
+(2) Firmly attach an appropriate tool (such as a correct size socket wrench) to the bearing inner race.
+
+SC-02490
+
+(3) Use the press to push the ball bearings out from the front cover.
+
+SC(H4DO)-49
+
+12FO_US.book
+
+50 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+6) Using the bearing puller, remove the bearings from the rotor.
+
+SC-02491
+
+7) Remove six bolts which connect the rectifier and stator coil, then remove the stator coil.
+
+SC-02492
+
+SC(H4DO)-50
+
+12FO_US.book
+
+51 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+8) Remove four screws which secure the IC regulator to the rear cover, then remove the IC regulator.
+
+SC-02493
+
+9) Use the following procedures to remove the brush.
+(1) Remove the cover A.
+
+(A)
+
+SC-02494
+
+(A)
+
+Cover A
+
+SC(H4DO)-51
+
+12FO_US.book
+
+52 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+(2) Remove the cover B.
+
+(A)
+
+SC-02495
+
+(A)
+
+Cover B
+
+(3) Disconnect the connection and remove the brush.
+
+SC-02496
+
+SC(H4DO)-52
+
+12FO_US.book
+
+53 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+10) Remove the rectifier as follows.
+(1) Remove the cover on terminal B.
+
+SC-02497
+
+(2) Remove the nut on terminal B.
+
+SC-02498
+
+SC(H4DO)-53
+
+12FO_US.book
+
+54 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+(3) Remove the bolts which secure the rectifier, and remove the rectifier.
+
+SC-02499
+
+D: ASSEMBLY
+Assemble in the reverse order of disassembly.
+NOTE:
+• Refer to component for tightening torque of each part. <Ref. to SC(H4DO)-5, GENERATOR, COMPONENT, General Description.>
+• After assembling, manually turn the pulley to check that the rotor rotates smoothly.
+1) Assembling the rear cover and rectifier
+Remove old silicone grease on the mating surface of rear cover and rectifier and apply new silicone grease.
+CAUTION:
+Do not apply silicone grease to the attachment threads of rectifier.
+
+SC(H4DO)-54
+
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+2) Push of the brush
+Before assembling the front and rear parts, press the brush down into the brush holder, then fix the brush in
+that position by inserting a [1 mm (0.0394 in) dia., 40 — 50 mm (1.5748 — 1.9685 in) long] wire through the
+hole as shown in the figure.
+CAUTION:
+After assembling, remove the wire.
+
+(A)
+
+SC-02500
+
+(A)
+
+Wire
+
+3) Install the ball bearings.
+(1) Set the ball bearings in the front cover, then securely install an appropriate tool (such as a socket
+wrench of proper size) to the bearing outer race.
+(2) Using a press to press the ball bearings into the specified location.
+(3) Install the bearing retainer.
+4) Install the bearings.
+CAUTION:
+Do not apply grease to the bearings. If there is any oil on the bearing box, remove it completely.
+(1) Use a press to install the bearings to the rotor shaft.
+(2) Heat the bearing box in rear cover at 50 to 60°C (122 to 140°F), and then press the bearing into rear
+cover.
+
+SC(H4DO)-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+E: INSPECTION
+1. DIODE
+CAUTION:
+There is the possibility of damaging the diodes if a mega-tester (used to measure high voltages) or
+a similar measuring instrument is used. Never use a mega tester or equivalent for this test.
+1) Check for continuity between the diode lead and terminal E or B. If continuity is not as shown in the table,
+replace the rectifier.
+• At analog type tester
+Tester lead
+–lead
+E
+B
+
++lead
+P1, P2, P3, P4, P5, P6
+E
+B
+
+P1, P2, P3, P4, P5, P6
+
+Continuity
+Yes
+No
+No
+Yes
+
+• At digital type tester
+Tester lead
+–lead
+E
+B
+
++lead
+P1, P2, P3, P4, P5, P6
+E
+B
+
+P1, P2, P3, P4, P5, P6
+
+P5
+
+P4
+
+Continuity
+No
+Yes
+Yes
+No
+
+P6
+
+P3
+
+P2
+
+P1
+E
+B
+
+SC-02508
+
+2. ROTOR
+1) Slip ring surface
+Inspect the slip rings for contamination or any roughness on the sliding surface. Repair the slip ring surface
+using a lathe or sand paper.
+
+SC(H4DO)-56
+
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+2) Slip ring outer diameter
+Measure the slip ring outer diameter. Replace the rotor if the slip ring is worn.
+Slip ring outer diameter:
+Standard
+22.7 mm (0.894 in)
+Limit
+22.1 mm (0.870 in)
+3) Continuity test
+Using a circuit tester, check the resistance between slip rings. If the resistance is not within the standard, replace the rotor.
+Standard:
+Approx. 2.0 — 2.4 Ω
+
+SC-02501
+
+4) Insulation test
+Check the continuity between slip ring and rotor core or shaft. If there is continuity, replace the rotor because
+the rotor coil is grounded.
+
+SC-02502
+
+5) Bearing
+Check the bearings. If there is any noise, or the rotor does not rotate smoothly, replace the bearings.
+
+SC(H4DO)-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+3. STATOR COIL
+1) Continuity test
+Inspect the continuity between the stator coil terminals. If continuity is not as shown in the table, replace the
+stator coil.
+
+(A)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+SC-02503
+
+(A)
+
+Terminals
+
+2
+
+3
+
+1
+4
+
+5
+
+6
+
+SC-02504
+
+SC(H4DO)-58
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+2) Insulation test
+Inspect the continuity between the stator coil stator core and lead wire terminals. If there is continuity, replace
+the stator coil because the stator coil is grounded.
+
+SC-02505
+
+4. BRUSH
+1) Measure the length of each brush. Replace the brush if wear exceeds service limits. There is a service limit
+mark (A) on each brush.
+Brush length:
+Standard (1)
+18.5 mm (0.728 in)
+Limit (2)
+5.0 mm (0.197 in)
+
+(2)
+(A)
+
+(1)
+
+SC-02506
+
+SC(H4DO)-59
+
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Generator
+STARTING/CHARGING SYSTEMS
+
+2) Check that there is appropriate pressure on the brush spring. Using a spring pressure indicator, push the
+brush into the brush holder until its tip protrudes 2 mm (0.0787 in). Then measure the pressure of brush
+spring. If the pressure is 1.7 N (173 gf, 6.11 ozf) or less, replace the brush spring. 4.1 — 5.3 N (418 — 540
+gf, 14.75 — 19.06 ozf) pressure is required on the new spring.
+
+SC-02507
+
+5. BALL BEARING
+Check the ball bearings. Replace the ball bearings if there is resistance in the rotation, or if there is any abnormal noise.
+
+SC(H4DO)-60
+

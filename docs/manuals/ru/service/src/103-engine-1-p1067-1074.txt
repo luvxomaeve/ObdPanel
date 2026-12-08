@@ -1,0 +1,851 @@
+12FO_US.book
+
+195 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK CURRENT DATA.
+Is the value in «Atmosphere
+Go to step 2.
+1) Turn the ignition switch to ON.
+Pressure» 125 kPa (938 mmHg,
+2) Read the value of «Atmosphere Pressure» 36.9 inHg) or more?
+using the Subaru Select Monitor or a general
+scan tool.
+NOTE:
+• Subaru Select Monitor
+For detailed operation procedures, refer to
+“READ CURRENT DATA FOR ENGINE”. <Ref.
+to EN(H4DO)(diag)-35, Subaru Select Monitor.>
+• General scan tool
+For detailed operation procedures, refer to the
+general scan tool operation manual.
+
+No
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary poor contact of connector,
+temporary open or
+short circuit of harness may be the
+cause.
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and the leak
+check valve assembly connector
+• Poor contact of
+coupling connector
+• Poor contact of
+joint connector
+Go to step 4.
+
+2
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 3.
+LEAK CHECK VALVE ASSEMBLY CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM and
+the leak check valve assembly.
+3) Measure the resistance of harness between
+ECM and the leak check valve assembly connector.
+Connector & terminal
+(B136) No. 21 — (R400) No. 7:
+(B135) No. 30 — (R400) No. 8:
+
+3
+
+Repair the poor
+contact of ECM
+and the leak check
+valve assembly
+connector.
+Repair the short
+CHECK LEAK CHECK VALVE ASSEMBLY. Is the pressure sensor of the
+Replace the leak
+leak check valve assembly OK? circuit to power in check valve
+Check the pressure sensor of the leak check
+harness between assembly. <Ref. to
+valve assembly. <Ref. to EC(H4DO)-44,
+CHECK PRESSURE SENSOR, INSPECTION,
+ECM and leak
+EC(H4DO)-40,
+check valve
+Leak Check Valve Assembly.>
+Leak Check Valve
+assembly connec- Assembly.>
+tor.
+
+4
+
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM and the leak
+check valve assembly connector.
+
+Is there poor contact in ECM
+and the leak check valve
+assembly connector?
+
+EN(H4DO)(diag)-195
+
+12FO_US.book
+
+196 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BU:DTC P0455 EVAPORATIVE EMISSION SYSTEM LEAK DETECTED (LARGE
+LEAK)
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-139, DTC P0455 EVAPORATIVE EMISSION SYSTEM
+LEAK DETECTED (LARGE LEAK), Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Fuel odor
+• There is a hole of more than 1.0 mm (0.04 in) dia. in evaporation system or fuel tank.
+• Fuel filler cap loose or lost
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+
+2
+
+Step
+Check
+CHECK FUEL FILLER CAP.
+Is the fuel filler cap tightened
+1) Turn the ignition switch to OFF.
+securely?
+2) Check the fuel filler cap.
+NOTE:
+The DTC is stored in memory if fuel filler cap is
+or was loose or if the cap chain has caught while
+tightening.
+CHECK FUEL FILLER CAP.
+Is the fuel filler cap genuine?
+
+3
+
+CHECK FUEL FILLER PIPE GASKET.
+
+4
+
+CHECK PURGE CONTROL SOLENOID
+VALVE.
+Check air-tightness of the purge control solenoid valve. <Ref. to EC(H4DO)-24, INSPECTION, Purge Control Solenoid Valve.>
+
+5
+
+CHECK EVAPORATIVE EMISSION CONTROL SYSTEM LINE.
+
+6
+
+CHECK CANISTER.
+
+7
+
+CHECK LEAK CHECK VALVE ASSEMBLY.
+
+1
+
+Yes
+Go to step 2.
+
+No
+Tighten fuel filler
+cap securely.
+
+Go to step 3.
+
+Replace with a
+genuine fuel filler
+cap.
+Go to step 4.
+
+Is there any damage to the seal Repair or replace
+between fuel filler cap and fuel the fuel filler cap
+filler pipe?
+and fuel filler pipe.
+<Ref. to
+FU(H4DO)-133,
+Fuel Filler Pipe.>
+Is the purge control solenoid
+Go to step 5.
+Replace the purge
+valve OK?
+control solenoid
+valve. <Ref. to
+EC(H4DO)-21,
+Purge Control
+Solenoid Valve.>
+Are there holes on the evapora- Repair or replace Go to step 6.
+tion line?
+the evaporation
+line. <Ref. to
+FU(H4DO)-158,
+Fuel Delivery and
+Evaporation
+Lines.>
+Are there holes on the canisReplace the canis- Go to step 7.
+ter?
+ter. <Ref. to
+EC(H4DO)-9, Canister.>
+Are there damage or holes on Replace the leak Go to step 8.
+the leak check valve assembly? check valve
+assembly. <Ref. to
+EC(H4DO)-40,
+Leak Check Valve
+Assembly.>
+
+EN(H4DO)(diag)-196
+
+12FO_US.book
+
+197 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+8
+
+9
+
+Step
+Check
+CHECK FUEL TANK.
+Are there damage or holes on
+Remove the fuel tank. <Ref. to FU(H4DO)-112, the fuel tank?
+Fuel Tank.>
+CHECK ANY OTHER MECHANICAL TROUBLE IN EVAPORATIVE EMISSION CONTROL SYSTEM.
+
+Yes
+No
+Repair or replace Go to step 9.
+the fuel tank. <Ref.
+to FU(H4DO)-112,
+Fuel Tank.>
+Are there holes, cracks, clog- Repair or replace Repair the poor
+ging, or disconnection, miscon- the hoses or pipes. contact of ECM
+nection of hoses or pipes in
+connector.
+evaporative emission control
+system?
+
+BV:DTC P0456 EVAPORATIVE EMISSION CONTROL SYSTEM LEAK DETECTED (VERY SMALL LEAK)
+NOTE:
+For the diagnostic procedure, refer to DTC P0455. <Ref. to EN(H4DO)(diag)-196, DTC P0455 EVAPORATIVE EMISSION SYSTEM LEAK DETECTED (LARGE LEAK), Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-197
+
+12FO_US.book
+
+198 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BW:DTC P0458 EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE
+CIRCUIT LOW
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-146, DTC P0458 EVAPORATIVE EMISSION SYSTEM
+PURGE CONTROL VALVE CIRCUIT LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+FUSE
+B220 (RELAY BLOCK)
+
+MAIN RELAY
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+ECM
+B220
+6
+
+B137
+
+48
+11
+
+B21
+E2
+
+1
+2
+
+E4
+
+PURGE
+CONTROL
+SOLENOID
+VALVE
+
+E
+
+B21
+
+B220
+B137
+E4
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08832
+
+EN(H4DO)(diag)-198
+
+12FO_US.book
+
+199 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Step
+CHECK OUTPUT SIGNAL OF ECM.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 6 (+) — Chassis ground (–):
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM connector.
+
+Check
+Is the voltage 10 V or more?
+
+Yes
+Go to step 2.
+
+No
+Go to step 3.
+
+Is there poor contact of ECM
+connector?
+
+Repair the poor
+contact of ECM
+connector.
+
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary open or
+short circuit of harness or temporary
+poor contact of
+connector may be
+the cause.
+Repair the power
+supply circuit.
+
+CHECK POWER SUPPLY TO PURGE CON- Is the voltage 10 V or more?
+Go to step 4.
+TROL SOLENOID VALVE.
+Measure the voltage between purge control
+solenoid valve connector and engine ground.
+Connector & terminal
+(E4) No. 1 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 5.
+PURGE CONTROL SOLENOID VALVE CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+purge control solenoid valve.
+3) Measure the resistance between the purge
+control solenoid valve connector and engine
+ground.
+Connector & terminal
+(E4) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 6.
+PURGE CONTROL SOLENOID VALVE CONNECTOR.
+Measure the resistance of harness between
+ECM and purge control solenoid valve.
+Connector & terminal
+(B137) No. 6 — (E4) No. 2:
+
+CHECK PURGE CONTROL SOLENOID
+Is the resistance 10 — 100 Ω?
+VALVE.
+1) Remove the purge control solenoid valve.
+2) Measure the resistance between purge control solenoid valve terminals.
+Terminals
+No. 1 — No. 2:
+
+EN(H4DO)(diag)-199
+
+Repair the poor
+contact of purge
+control solenoid
+valve connector.
+
+Repair the ground
+short circuit of harness between
+ECM and purge
+control solenoid
+valve connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and purge
+control
+solenoid
+valve connector
+• Poor contact of
+coupling connector
+Replace the purge
+control solenoid
+valve. <Ref. to
+EC(H4DO)-21,
+Purge Control
+Solenoid Valve.>
+
+12FO_US.book
+
+200 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BX:DTC P0459 EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE
+CIRCUIT HIGH
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-148, DTC P0459 EVAPORATIVE EMISSION SYSTEM
+PURGE CONTROL VALVE CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Improper idling
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+WIRING DIAGRAM:
+FUSE
+B220 (RELAY BLOCK)
+
+MAIN RELAY
+
+BATTERY
+SBF-7
+
+4
+
+37
+38
+
+3
+
+39
+40
+ECM
+B220
+6
+
+B137
+
+48
+11
+
+B21
+E2
+
+1
+2
+
+E4
+
+PURGE
+CONTROL
+SOLENOID
+VALVE
+
+E
+
+B21
+
+B220
+B137
+E4
+1 2
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+28 29
+30 31
+26 27
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+34
+42
+
+35
+43
+48
+
+36
+49
+
+37
+44
+50
+
+38
+45
+51
+
+39
+52
+
+40
+46
+53
+
+41
+47
+54
+
+EN-08832
+
+EN(H4DO)(diag)-200
+
+12FO_US.book
+
+201 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+Step
+Check
+Yes
+No
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 10 V or more?
+Repair the short
+Go to step 2.
+PURGE CONTROL SOLENOID VALVE CONcircuit to power in
+NECTOR.
+the harness
+1) Turn the ignition switch to OFF.
+between ECM and
+2) Disconnect the connectors from ECM and
+purge control solepurge control solenoid valve.
+noid valve connec3) Turn the ignition switch to ON.
+tor.
+4) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B137) No. 6 (+) — Chassis ground (–):
+CHECK PURGE CONTROL SOLENOID
+Is the resistance less than 1 Ω? Replace the purge Repair the poor
+VALVE.
+control solenoid
+contact of ECM
+1) Turn the ignition switch to OFF.
+valve. <Ref. to
+connector.
+2) Measure the resistance between purge conEC(H4DO)-21,
+trol solenoid valve terminals.
+Purge Control
+Terminals
+Solenoid Valve.>
+No. 1 — No. 2:
+
+EN(H4DO)(diag)-201
+
+12FO_US.book
+
+202 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+BY:DTC P0461 FUEL LEVEL SENSOR “A” CIRCUIT RANGE/PERFORMANCE
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DO)-150, DTC P0461 FUEL LEVEL SENSOR “A” CIRCUIT
+RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DO)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DO)(diag)-43, PROCEDURE,
+Inspection Mode.>.
+1
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+Yes
+No
+Check the appro- Replace the fuel
+priate DTC using level sensor and
+the “List of Diagfuel sub level sennostic Trouble
+sor. <Ref. to
+Code (DTC)”.
+FU(H4DO)-143,
+<Ref. to
+Fuel Level SenEN(H4DO)(diag)- sor.> <Ref. to
+86, List of Diagnos- FU(H4DO)-147,
+tic Trouble Code
+Fuel Sub Level
+(DTC).>
+Sensor.>
+
+BZ:DTC P0462 FUEL LEVEL SENSOR “A” CIRCUIT LOW
+NOTE:
+For the diagnostic procedure, refer to DTC P0463. <Ref. to EN(H4DO)(diag)-203, DTC P0463 FUEL LEVEL
+SENSOR “A” CIRCUIT HIGH, Diagnostic Procedure with Diagnostic Trouble Code (DTC).>
+
+EN(H4DO)(diag)-202
+

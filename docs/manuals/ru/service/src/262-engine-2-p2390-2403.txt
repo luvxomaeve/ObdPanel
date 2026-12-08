@@ -1,0 +1,868 @@
+12FO_US.book
+
+236 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EM:DTC P2103 THROTTLE ACTUATOR CONTROL MOTOR CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the electronic throttle control power is supplied even when ECM sets the electronic throttle control relay to OFF.
+
+2. COMPONENT DESCRIPTION
+12V
+
+12V
+
+(1)
+
+(4)
+
+(2)
+
+(5)
+
+(3)
+
+EN-01868
+
+(1)
+(2)
+
+Engine control module (ECM)
+Voltage detection circuit
+
+(3)
+(4)
+
+Drive circuit
+Electronic throttle control relay
+
+(5) Motor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Electronic throttle control relay output
+
+Enable Conditions
+OFF
+
+4. GENERAL DRIVING CYCLE
+• When ignition switch ON → OFF
+• Ignition switch OFF → ON (Only after clearing memory)
+
+5. DIAGNOSTIC METHOD
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+Motor power voltage
+
+Threshold Value
+≤5V
+
+Time Needed for Diagnosis:
+• 600 milliseconds (For NG)
+• 400 milliseconds (For OK)
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+
+GD(H4DOTC)-236
+
+12FO_US.book
+
+237 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EN:DTC P2109 THROTTLE/PEDAL POSITION SENSOR “A” MINIMUM STOP
+PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when full close point learning cannot conducted or abnormal value is detected.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+
+(4)
+
+EN-01869
+
+(1)
+(2)
+
+Engine control module (ECM)
+Drive circuit
+
+(3)
+
+Motor
+
+(4)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Ignition switch (only after clear memory)
+
+Enable Conditions
+ON → OFF
+OFF → ON
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis at full closed point learning.
+
+5. DIAGNOSTIC METHOD
+Judge as OK and clear the NG when the malfunction criteria below are met.
+Judgment Value
+Malfunction Criteria
+Throttle sensor opening angle at full
+close point learning
+Throttle opening angle when the ignition
+switch is ON – Throttle minimum stop
+position
+
+Threshold Value
+10.127° or more,
+19.872° or less
+≥ 1.683°
+
+Time Needed for Diagnosis: 8 — 80 milliseconds
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+
+GD(H4DOTC)-237
+
+12FO_US.book
+
+238 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EO:DTC P2122 THROTTLE/PEDAL POSITION SENSOR/SWITCH “D” CIRCUIT
+LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of accelerator pedal position sensor 1.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-238
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+239 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+< 0.295 V
+
+Time Needed for Diagnosis: 100 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+≥ 0.295 V
+
+Time Needed for Diagnosis: 100 ms
+
+GD(H4DOTC)-239
+
+12FO_US.book
+
+240 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EP:DTC P2123 THROTTLE/PEDAL POSITION SENSOR/SWITCH “D” CIRCUIT
+HIGH INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of accelerator pedal position sensor 1.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-240
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+241 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+≥ 4.783 V
+
+Time Needed for Diagnosis: 32 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 1 input voltage
+
+Threshold Value
+< 4.783 V
+
+Time Needed for Diagnosis: 32 ms
+
+GD(H4DOTC)-241
+
+12FO_US.book
+
+242 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+EQ:DTC P2127 THROTTLE/PEDAL POSITION SENSOR/SWITCH “E” CIRCUIT
+LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of accelerator pedal position sensor 2.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-242
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+243 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+< 0.295 V
+
+Time Needed for Diagnosis: 100 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+≥ 0.295 V
+
+Time Needed for Diagnosis: 100 ms
+
+GD(H4DOTC)-243
+
+12FO_US.book
+
+244 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+ER:DTC P2128 THROTTLE/PEDAL POSITION SENSOR/SWITCH “E” CIRCUIT
+HIGH INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of accelerator pedal position sensor 2.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-244
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+245 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+≥ 4.783 V
+
+Time Needed for Diagnosis: 100 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Sensor 2 input voltage
+
+Threshold Value
+< 4.783 V
+
+Time Needed for Diagnosis: 100 ms
+
+GD(H4DOTC)-245
+
+12FO_US.book
+
+246 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+ES:DTC P2135 THROTTLE/PEDAL POSITION SENSOR/SWITCH “A”/“B” VOLTAGE CORRELATION
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the signal level of throttle position sensor 1 is different from the throttle position sensor 2.
+
+2. COMPONENT DESCRIPTION
+(3)
+(4)
+
+(1)
+
+(2)
+
+EN-01859
+
+(1)
+(2)
+
+Throttle position sensor 1 signal
+Throttle position sensor 2 signal
+
+(3)
+
+Throttle position sensor
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-246
+
+(4)
+
+Engine control module (ECM)
+
+12FO_US.book
+
+247 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Signal difference between two sensors
+
+Threshold Value
+Within NG range of
+Details of Judgment
+value
+
+Details of Judgment Value
+
+(Y5)
+
+(NG area)
+
+(Y4)
+Sensor output
+difference (˚)
+
+(Y3)
+(Y2)
+(OK area)
+
+(Y1)
+
+0
+0
+(X1) (X2)
+
+(X3)
+
+(X4)
+
+Throttle position sensor 1 opening angle (˚)
+
+EN-08032
+
+(X1)
+(X4)
+
+2.125 °
+31.625 °
+
+(X2)
+
+4.25 °
+
+(X3)
+
+9°
+
+(Y1)
+(Y4)
+
+5.15 °
+10.4 °
+
+(Y2)
+(Y5)
+
+6.15 °
+12.4 °
+
+(Y3)
+
+8.28 °
+
+Time Needed for Diagnosis: 212 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Signal difference between two sensors
+
+Threshold Value
+Within OK range of
+Details of Judgment
+value
+
+Time Needed for Diagnosis: 24 ms
+
+GD(H4DOTC)-247
+
+12FO_US.book
+
+248 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+ET:DTC P2138 THROTTLE/PEDAL POSITION SENSOR/SWITCH “D”/“E” VOLTAGE CORRELATION
+1. OUTLINE OF DIAGNOSIS
+Judge as NG when the signal level of throttle position sensor 1 is different from the throttle position sensor 2.
+
+2. COMPONENT DESCRIPTION
+(4)
+(1)
+
+(2)
+
+(3)
+
+EN-01861
+
+(1)
+
+Engine control module (ECM)
+
+(2)
+
+Accelerator pedal position sensor
+1 signal
+
+(3)
+
+Accelerator pedal position sensor
+2 signal
+
+3. ENABLE CONDITION
+Secondary Parameters
+Ignition switch
+Battery voltage
+
+Enable Conditions
+ON
+≥6V
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DOTC)-248
+
+(4)
+
+Accelerator pedal position sensor
+
+12FO_US.book
+
+249 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Signal difference between two sensors
+
+Threshold Value
+Within NG range of
+Details of Judgment
+value
+
+Details of Judgment Value
+
+(Y5)
+
+(Y4)
+Sensor output
+difference (˚)
+
+(NG area)
+
+(Y3)
+(Y2)
+(Y1)
+(OK area)
+
+0
+0
+
+(X1)
+
+(X2)
+
+(X3)
+
+(X4)
+
+Accelerator pedal position sensor 1 opening angle (˚)
+EN-08033
+
+(X1)
+(X4)
+
+0.6 °
+4°
+
+(X2)
+
+1.2 °
+
+(X3)
+
+2°
+
+(Y1)
+(Y4)
+
+1.465 °
+2.455 °
+
+(Y2)
+(Y5)
+
+1.597 °
+3.116 °
+
+(Y3)
+
+1.663 °
+
+Time Needed for Diagnosis: 116 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Signal difference between two sensors
+
+Threshold Value
+Within OK range of
+Details of Judgment
+value
+
+Time Needed for Diagnosis: 116 ms
+
+GD(H4DOTC)-249
+

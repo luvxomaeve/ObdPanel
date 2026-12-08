@@ -1,0 +1,435 @@
+12FO_US.book
+
+96 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+AUTOMATIC TRANSMISSION
+
+32.Drive Pinion Shaft Assembly
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1) Assemble the drive pinion shaft assembly to the
+oil pump housing.
+
+1) Remove the transmission assembly from the vehicle. <Ref. to 4AT-35, REMOVAL, Automatic
+Transmission Assembly.>
+2) Pull out the torque converter clutch assembly.
+<Ref. to 4AT-72, REMOVAL, Torque Converter
+Clutch Assembly.>
+3) Remove the input shaft.
+
+NOTE:
+• Be careful not to bend the shim.
+• Be careful not to press-fit the pinion into housing
+bore.
+Tightening torque:
+40 N·m (4.0 kgf-m, 29.5 ft-lb)
+
+AT-00114
+
+AT-01252
+
+4) Lift up the lever on the rear side of transmission
+harness connector, and then disconnect it from the
+stay.
+5) Disconnect the inhibitor switch connector from
+the stay.
+6) Disconnect the air breather hose. <Ref. to 4AT70, REMOVAL, Air Breather Hose.>
+7) Remove the oil charge pipe. <Ref. to 4AT-71,
+REMOVAL, Oil Charge Pipe.>
+8) Remove the ATF cooler inlet pipe and outlet
+pipe. <Ref. to 4AT-67, REMOVAL, ATF Cooler
+Pipe and Hose.>
+9) Separate the converter case and transmission
+case. <Ref. to 4AT-87, REMOVAL, Converter
+Case.>
+10) Separate the transmission case and extension
+case section. <Ref. to 4AT-75, REMOVAL, Extension Case.>
+11) Remove the reduction drive gear. <Ref. to 4AT84, REMOVAL, Reduction Drive Gear.>
+12) Remove the reduction driven gear. <Ref. to
+4AT-82, REMOVAL, Reduction Driven Gear.>
+13) Remove the drive pinion shaft mounting bolt
+and remove the drive shaft assembly from oil pump
+housing.
+
+2) Join the converter case with the transmission
+case. <Ref. to 4AT-87, INSTALLATION, Converter
+Case.>
+3) Install the reduction driven gear. <Ref. to 4AT82, INSTALLATION, Reduction Driven Gear.>
+4) Install the reduction drive gear. <Ref. to 4AT-84,
+INSTALLATION, Reduction Drive Gear.>
+5) Connect the transmission case with the extension case. <Ref. to 4AT-75, INSTALLATION, Extension Case.>
+6) Insert the inhibitor switch connector and transmission harness connector onto the stay.
+7) Install the air breather hose. <Ref. to 4AT-70, INSTALLATION, Air Breather Hose.>
+8) Install the ATF cooler inlet and outlet pipes.
+<Ref. to 4AT-68, INSTALLATION, ATF Cooler Pipe
+and Hose.>
+9) Install the oil charge pipe with O-ring. <Ref. to
+4AT-71, INSTALLATION, Oil Charge Pipe.>
+
+AT-01252
+
+4AT-96
+
+12FO_US.book
+
+97 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+AUTOMATIC TRANSMISSION
+
+10) Apply ATF to the O-ring, insert the input shaft
+while rotating the shaft slowly by hand, and check
+the amount of protrusion.
+
+3) Separate the rear roller bearing and outer race
+from the drive pinion shaft using a press.
+
+NOTE:
+Use new O-rings.
+(A)
+
+Normal protrusion A:
+50 — 55 mm (1.97 — 2.17 in)
+
+A
+AT-00198
+
+(A) Outer race
+
+4) Separate the front roller bearing from the drive
+pinion shaft using a press and the ST.
+ST 498517000
+REPLACER
+
+AT-02384
+
+11) Install the torque converter clutch assembly.
+<Ref. to 4AT-72, INSTALLATION, Torque Converter Clutch Assembly.>
+12) Install the transmission assembly to the vehicle. <Ref. to 4AT-41, INSTALLATION, Automatic
+Transmission Assembly.>
+
+(A)
+ST
+
+C: DISASSEMBLY
+1) Flatten the lock nut tab, and then remove the
+lock nut while holding the rear spline part of the
+drive pinion shaft using ST1, ST2 and ST3. Pull out
+the drive pinion collar.
+ST1 498937110 HOLDER
+ST2 499787700 WRENCH
+ST3 499787500 ADAPTER
+
+ST3
+
+ST2
+ST1
+
+AT-00197
+
+2) Remove the O-ring from the drive pinion shaft.
+
+4AT-97
+
+AT-00199
+
+(A) Front roller bearing
+
+12FO_US.book
+
+98 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+AUTOMATIC TRANSMISSION
+
+D: ASSEMBLY
+1) Measure the dimension “A” of drive pinion shaft.
+ST 398643600
+GAUGE
+
+NOTE:
+• Use a new lock nut.
+• Attach ST2 to torque wrench as straight as possible.
+ST1 498937110 HOLDER
+ST2 499787700 WRENCH
+ST3 499787500 ADAPTER
+ST3
+
+ST2
+
+A
+
+L1 [m (in)]
+
+AT-00200
+
+2) Using a press, press-fit the roller bearing to the
+drive pinion shaft.
+NOTE:
+• Use a new roller bearing.
+• If excessive force is applied to roller bearing, the
+roller bearing will not turn easily.
+
+L2 [m (in)]
+ST1
+AT-00202
+
+5) Measure the starting torque of the bearing. Make
+sure the starting torque is within the specified
+range. If the torque is not within specified range, replace the roller bearing.
+Starting torque:
+7.6 — 38.1 N (0.77 — 3.88 kgf, 1.7 — 8.6 lb)
+
+(A)
+
+(B)
+
+AT-00201
+
+(A) Drive pinion shaft
+(B) Roller bearing
+AT-00203
+
+3) After applying ATF to the O-ring and attaching it
+to the drive pinion shaft, attach the drive pinion collar to the drive pinion shaft.
+NOTE:
+Use new O-rings.
+4) Using the ST, tighten the lock nut.
+Calculate the tightening torque using following formula.
+T2 = L2/(L1 + L2) × T1
+T1: 116 N·m (11.8 kgf-m, 85.6 ft-lb)
+[Required torque setting]
+T2: Tightening torque
+L1: ST2 length 0.072 m (2.83 in)
+L2: Torque wrench length
+Example:
+Torque wrench length
+m (in)
+
+Tightening torque
+N·m (kgf-m, ft-lb)
+
+0.4 (15.75)
+0.45 (17.72)
+0.5 (19.69)
+0.55 (21.65)
+
+98 (10.0, 72.3)
+100 (10.2, 73.8)
+101 (10.3, 74.5)
+102 (10.4, 75.2)
+
+6) Crimp the locknut in 2 locations.
+7) Measure the dimension “B” of the drive pinion
+shaft.
+ST 398643600
+GAUGE
+
+B
+AT-00204
+
+8) Calculate the thickness “t” mm (in) of the drive
+pinion shim.
+t = 6.5 (0.256)±0.0625 (0.0025) – (B – A)
+
+4AT-98
+
+12FO_US.book
+
+99 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+AUTOMATIC TRANSMISSION
+
+9) Select three or less shims from following table.
+Drive pinion shim
+Part No.
+Thickness mm (in)
+31451AA050
+0.150 (0.0059)
+31451AA060
+0.175 (0.0069)
+31451AA070
+0.200 (0.0079)
+31451AA080
+0.225 (0.0089)
+31451AA090
+0.250 (0.0098)
+31451AA100
+0.275 (0.0108)
+
+E: INSPECTION
+• Make sure that all component parts are free of
+scratches, holes and other faults.
+• Adjust the tooth alignment. <Ref. to 4AT-99, ADJUSTMENT, Drive Pinion Shaft Assembly.>
+
+4) Adjust the drive pinion and hypoid driven gear
+backlash. <Ref. to 4AT-106, ADJUSTMENT, Front
+Differential Assembly.>
+5) Apply lead-free red dye evenly on the surface of
+three to four teeth of the hypoid driven gear. Rotate
+the drive pinion back and forward several times.
+Remove the oil pump housing, and check the teeth
+contact pattern.
+If the teeth contact is inappropriate, adjust the
+backlash and thickness of the drive pinion shim.
+<Ref. to 4AT-106, ADJUSTMENT, Front Differential Assembly.>
+• Correct tooth contact
+Check item: Tooth contact surface is slightly
+shifted toward the toe side under a no-load condition. (When driving, it moves towards the heel
+side.)
+
+F: ADJUSTMENT
+1) Remove the liquid gasket from the mating surface completely.
+2) Install the oil pump housing assembly to the converter case, and secure them by tightening the four
+bolts evenly.
+
+(A)
+
+NOTE:
+Use an old gasket or aluminum washer to prevent
+damaging the mating surface of the housing.
+
+(B)
+
+MT-01401
+
+Tightening torque:
+41 N·m (4.2 kgf-m, 30.2 ft-lb)
+
+(A) Toe side
+(B) Heel side
+
+AT-00205
+
+3) Rotate the drive pinion a few times using ST1
+and ST2.
+ST1 498937110 HOLDER
+ST2 499787700 WRENCH
+ST2
+
+ST1
+
+AT-00206
+
+4AT-99
+
+12FO_US.book
+
+100 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+AUTOMATIC TRANSMISSION
+
+• Face contact
+Check item: Backlash is too large.
+Contact pattern
+
+• Toe contact (inside contact)
+Check item: Teeth contact area is too small.
+Contact pattern
+
+AT-00208
+
+AT-00210
+
+Corrective action: Increase thickness of drive pinion shim according to the procedures for moving
+the drive pinion shaft close to hypoid driven gear.
+
+Corrective action: Reduce the thickness of the
+drive pinion shim according to the procedures for
+moving the drive pinion shaft away from the hypoid
+driven gear side.
+
+AT-00212
+AT-00213
+
+• Flank contact
+Check item: Backlash is too small.
+Contact pattern
+
+• Heel contact (outside end contact)
+Check item: Teeth contact area is too small.
+Contact pattern
+
+AT-00209
+
+Corrective action: Reduce the thickness of the
+drive pinion shim according to the procedures for
+moving the drive pinion shaft away from the hypoid
+driven gear.
+
+AT-00211
+
+Corrective action: Increase thickness of drive pinion shim according to the procedures for moving
+the drive pinion shaft close to hypoid driven gear.
+
+AT-00213
+
+AT-00212
+
+4AT-100
+
+12FO_US.book
+
+101 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Drive Pinion Shaft Assembly
+AUTOMATIC TRANSMISSION
+
+6) If tooth contact is correct, mark the differential
+side retainer position and loosen. After fitting the Oring and oil seal, screw in the differential side retainer to the marked position. Install the lock plate,
+and tighten the bolts to the specified torque.
+NOTE:
+• Use new O-rings and oil seals.
+• Apply gear oil to the O-ring and oil seal lip.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+(A)
+
+AT-00214
+
+(A) Lock plate
+
+4AT-101
+

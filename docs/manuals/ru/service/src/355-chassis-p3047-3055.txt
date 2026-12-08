@@ -1,0 +1,622 @@
+12FO_US.book
+
+23 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Diagnostic Trouble Code (DTC)
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+7. Read Diagnostic Trouble
+Code (DTC)
+A: OPERATION
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Brake Control System}.
+3) Click the [OK] button after the {VDC} is displayed.
+4) On «Brake Control Diagnosis» display, select
+{Diagnostic Code(s) Display}.
+5) Record the DTC and data.
+NOTE:
+• For detailed operation procedures, refer to “PC
+application help for Subaru Select Monitor”.
+• For details concerning DTCs, refer to “List of Diagnostic Trouble Code (DTC)”. <Ref. to VDC(diag)-34, List of Diagnostic Trouble Code (DTC).>
+• Up to 3 DTCs are displayed in the order of detection.
+• If a particular DTC is not stored in memory properly at the occurrence of problem (due to a drop in
+VDCCM&H/U power supply etc.), the DTC suffixed
+with a question mark “?” is displayed on Subaru Select Monitor display screen. This shows it may be
+an unreliable reading.
+Display
+(Current)
+(Old)
+
+(Older)
+
+(Before 3)
+
+Contents to be displayed
+The current DTC is displayed on Subaru
+Select Monitor display screen.
+The latest DTC from the history of previous problems is displayed on Subaru
+Select Monitor display screen.
+The second latest DTC from the history
+of previous problems is displayed on the
+Subaru Select Monitor display screen.
+The third latest DTC from the history of
+previous problems is displayed on Subaru Select Monitor display screen.
+
+VDC(diag)-23
+
+12FO_US.book
+
+24 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Inspection Mode
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+8. Inspection Mode
+A: PROCEDURE
+Reproduce the malfunction occurrence condition
+as much as possible.
+Drive the vehicle at least ten minutes.
+NOTE:
+Make sure the vehicle is not dragged to one side
+under usual driving condition.
+
+VDC(diag)-24
+
+12FO_US.book
+
+25 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Clear Memory Mode
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+9. Clear Memory Mode
+A: OPERATION
+1) On «Main Menu» display, select {Each System
+Check}.
+2) On «System Selection Menu» display, select
+{Brake Control System}.
+3) When {VDC} is displayed, select the [OK] button.
+4) On «Brake Control Diagnosis» display, select
+{Clear Memory}.
+5) When the «Clear Memory ?» is shown on the
+screen, click the [YES] button.
+6) When «Done» and «Turn off the ignition switch.»
+are shown on the screen, turn the ignition switch to
+OFF.
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+VDC(diag)-25
+
+12FO_US.book
+
+26 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Warning Light Illumination Pattern
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+10.Warning Light Illumination Pattern
+A: INSPECTION
+(4)
+(3)
+(1)
+
+(3)
+
+(2)
+
+(7)
+(5)
+
+(15)
+
+(6)
+
+(8)
+
+(6)
+
+(7)
+(9)
+
+(6)
+
+(6)
+
+(7)
+(10)
+
+(6)
+
+(6)
+(11)
+(7)
+(6)
+
+(12)
+(13)
+
+(14)
+VDC00606
+
+(1)
+
+Ignition switch
+
+(6)
+
+Light OFF
+
+(11)
+
+(2)
+
+OFF
+
+(7)
+
+Light ON
+
+(12)
+
+(3)
+(4)
+(5)
+
+ON
+Engine start
+ABS warning light
+
+(8)
+(9)
+(10)
+
+2 seconds
+VDC OFF indicator light
+VDC warning light & VDC indicator light
+
+(13)
+(14)
+(15)
+
+VDC(diag)-26
+
+Several seconds (depending on
+engine coolant temperature)
+Brake warning light (EBD warning
+light)
+Parking brake
+Released
+Hill start assist warning light (MT
+model only)
+
+12FO_US.book
+
+27 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Warning Light Illumination Pattern
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+1) When warning lights or indicator lights do not illuminate in accordance with this illumination pattern, there must be an electrical malfunction.
+2) When warning lights or indicator lights remain
+constantly OFF, check the combination meter circuit or CAN communication circuit. <Ref. to
+VDC(diag)-28, ABS WARNING LIGHT, VDC OFF
+INDICATOR LIGHT, VDC WARNING LIGHT AND
+VDC INDICATOR LIGHT DO NOT COME ON,
+Warning Light Illumination Pattern.> <Ref. to
+VDC(diag)-28, HILL START ASSIST WARNING
+LIGHT DOES NOT COME ON, Warning Light Illumination Pattern.>
+3) When the ABS warning light, VDC OFF indicator
+light, VDC warning light & VDC indicator light, and
+hill start assist warning light do not go off, check the
+combination meter circuit and CAN communication
+circuit. <Ref. to VDC(diag)-29, ABS WARNING
+LIGHT DOES NOT GO OFF, Warning Light Illumination Pattern.> <Ref. to VDC(diag)-31, VDC OFF
+INDICATOR LIGHT DOES NOT GO OFF, Warning
+Light Illumination Pattern.> <Ref. to VDC(diag)-30,
+VDC WARNING LIGHT AND VDC INDICATOR
+LIGHT DO NOT GO OFF, Warning Light Illumination Pattern.> <Ref. to VDC(diag)-29, HILL START
+ASSIST WARNING LIGHT DOES NOT GO OFF,
+Warning Light Illumination Pattern.>
+NOTE:
+• Even though the ABS warning light does not go
+off after 2 seconds from ABS warning light illumination, the ABS system operates normally when the
+warning light goes off while driving at approximately 12 km/h (7 MPH). However, the ABS system
+does not work while the ABS warning light is illuminated.
+• It may take several minutes before the VDC
+warning light & VDC indicator light goes off, if the
+vehicle is parked under low temperature for a specified time. This is not defective because it is resulted from low engine coolant temperature.
+• With the vehicle jack-up/lift-up or set on free rollers, when the wheels lock or spin after starting the
+engine, ABS warning light, and VDC warning light
+& VDC indicator light may illuminate because VDCCM&H/U detects the abnormal conditions from
+ABS wheel speed sensors. In this case, this is not a
+malfunction. Perform the Clear Memory Mode.
+<Ref. to VDC(diag)-25, Clear Memory Mode.>
+
+VDC(diag)-27
+
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Warning Light Illumination Pattern
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+B: ABS WARNING LIGHT, VDC OFF INDICATOR LIGHT, VDC WARNING LIGHT
+AND VDC INDICATOR LIGHT DO NOT COME ON
+DETECTING CONDITION:
+• Defective combination meter
+• Defective CAN communication
+TROUBLE SYMPTOM:
+When the ignition switch is turned to ON (engine OFF), ABS warning light, VDC OFF indicator light, and VDC
+warning light & VDC indicator light do not illuminate.
+NOTE:
+When pressing the VDC OFF switch for 10 seconds or more, the VDC OFF indicator light goes off and cannot
+operate any more. When turning the ignition switch from OFF to ON, the OFF operation enabled status is restored.
+1
+
+Step
+CHECK OTHER INDICATOR LIGHT.
+Turn the ignition switch to ON.
+
+Check
+Yes
+Does other indicator light illumi- Go to step 2.
+nate soon after “ON”?
+
+2
+
+CHECK VDCCM.
+Is the «EBD Warning Light»
+When the engine does not start, display the cur- output ON?
+rent data of VDCCM using Subaru Select Monitor.
+
+Go to step 3.
+
+3
+
+CHECK VDCCM.
+Connect the Subaru Select Monitor, and start
+the engine. Press the VDC OFF switch to display the current data of VDCCM.
+
+Go to step 4.
+
+4
+
+CHECK LAN SYSTEM.
+Is there any fault in LAN sysPerform the diagnosis for LAN system. <Ref. to tem?
+LAN(diag)-18, OPERATION, Read Diagnostic
+Trouble Code (DTC).>
+
+5
+
+CHECK COMBINATION METER.
+Check the combination meter. <Ref. to IDI-5,
+INSPECTION, Combination Meter System.>
+
+Is “OFF Lamp” output set to
+ON?
+
+Is combination meter OK?
+
+No
+Perform the selfdiagnosis of combination meter.
+<Ref. to IDI-5,
+INSPECTION,
+Combination Meter
+System.>
+Replace the
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Replace the
+VDCCM only.
+<Ref. to VDC-11,
+REPLACEMENT,
+VDC Control Module and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+Go to step 5.
+
+Perform the diagnosis according to
+DTC for LAN system. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+Replace the
+Replace the comVDCCM&H/U.
+bination meter.
+<Ref. to VDC-7,
+<Ref. to IDI-22,
+VDC Control Mod- REMOVAL, Comule and Hydraulic bination Meter.>
+Control Unit
+(VDCCM&H/U).>
+
+C: HILL START ASSIST WARNING LIGHT DOES NOT COME ON
+For the diagnostic procedure, refer to "ABS WARNING LIGHT, VDC OFF INDICATOR LIGHT, VDC WARNING LIGHT AND VDC INDICATOR LIGHT DO NOT COME ON". <Ref. to VDC(diag)-28, ABS WARNING
+LIGHT, VDC OFF INDICATOR LIGHT, VDC WARNING LIGHT AND VDC INDICATOR LIGHT DO NOT
+COME ON, Warning Light Illumination Pattern.>
+
+VDC(diag)-28
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Warning Light Illumination Pattern
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+D: ABS WARNING LIGHT DOES NOT GO OFF
+DETECTING CONDITION:
+• Defective combination meter
+• Defective CAN communication
+TROUBLE SYMPTOM:
+When starting the engine, the ABS warning light and hill start assist warning light are kept ON.
+1
+
+Step
+READ DTC.
+Read the DTC. <Ref. to VDC(diag)-23, Read
+Diagnostic Trouble Code (DTC).>
+
+Check
+Is DTC displayed?
+
+2
+
+CHECK LAN SYSTEM.
+Is there any fault in LAN sysPerform the diagnosis for LAN system. <Ref. to tem?
+LAN(diag)-18, OPERATION, Read Diagnostic
+Trouble Code (DTC).>
+
+3
+
+CHECK COMBINATION METER.
+Check the combination meter. <Ref. to IDI-5,
+INSPECTION, Combination Meter System.>
+
+Is combination meter OK?
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+Perform the diag- Go to step 3.
+nosis according to
+DTC for LAN system. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+Replace the
+Replace the comVDCCM only.
+bination meter.
+<Ref. to VDC-11, <Ref. to IDI-22,
+REPLACEMENT, Combination
+VDC Control Mod- Meter.>
+ule and Hydraulic
+Control Unit
+(VDCCM&H/U).>
+
+E: HILL START ASSIST WARNING LIGHT DOES NOT GO OFF
+Refer to “ABS warning light does not go off” for diagnostic procedure. <Ref. to VDC(diag)-29, ABS WARNING LIGHT DOES NOT GO OFF, Warning Light Illumination Pattern.>
+
+VDC(diag)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Warning Light Illumination Pattern
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+F: VDC WARNING LIGHT AND VDC INDICATOR LIGHT DO NOT GO OFF
+DETECTING CONDITION:
+• Defective combination meter
+• Defective engine
+• Defective CAN communication
+TROUBLE SYMPTOM:
+When starting the engine, the VDC warning light & VDC indicator light remains lit.
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+READ DTC.
+Read the DTC. <Ref. to VDC(diag)-23, Read
+Diagnostic Trouble Code (DTC).>
+
+Check
+Is DTC displayed?
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+CHECK ENGINE.
+Does the malfunction indicator Repair the engine. Go to step 3.
+light illuminate?
+<Ref. to
+EN(H4DO)(diag)42, Read Diagnostic Trouble Code
+(DTC).> <Ref. to
+EN(H4DOTC)(diag
+)-42, Read Diagnostic Trouble
+Code (DTC).>
+CHECK ENGINE COOLANT TEMPERAWhen the engine coolant tem- Normal If DTC is Go to step 4.
+TURE.
+perature is too low, the VDC
+recorded, clear the
+Warm up the engine, and check if the VDC
+warning light & VDC indicator memory. <Ref. to
+warning light & VDC indicator light illumination light illuminates. Do the lights VDC(diag)-25,
+condition changes.
+go off when the engine is
+Clear Memory
+warmed up?
+Mode.>
+CHECK LAN SYSTEM.
+Is there any fault in LAN sysPerform the diag- Go to step 5.
+nosis according to
+Perform the diagnosis for LAN system. <Ref. to tem?
+LAN(diag)-18, OPERATION, Read Diagnostic
+DTC for LAN sysTrouble Code (DTC).>
+tem. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+CHECK COMBINATION METER.
+Is combination meter OK?
+Replace the
+Replace the comCheck the combination meter. <Ref. to IDI-5,
+VDCCM&H/U.
+bination meter.
+INSPECTION, Combination Meter System.>
+<Ref. to VDC-7,
+<Ref. to IDI-22,
+VDC Control Mod- REMOVAL, Comule and Hydraulic bination Meter.>
+Control Unit
+(VDCCM&H/U).>
+
+VDC(diag)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Warning Light Illumination Pattern
+VEHICLE DYNAMICS CONTROL (VDC) (DIAGNOSTICS)
+
+G: VDC OFF INDICATOR LIGHT DOES NOT GO OFF
+DETECTING CONDITION:
+• Defective combination meter
+• Defective CAN communication
+• VDC OFF switch is shorted.
+TROUBLE SYMPTOM:
+When starting the engine, VDC OFF indicator light is kept ON.
+NOTE:
+When pressing the VDC OFF switch for 10 seconds or more, the VDC OFF indicator light goes off and cannot
+operate any more. When turning the ignition switch from OFF to ON, the OFF operation enabled status is restored.
+1
+
+2
+
+3
+
+4
+
+Step
+READ DTC.
+Read the DTC. <Ref. to VDC(diag)-23, Read
+Diagnostic Trouble Code (DTC).>
+
+Check
+Is DTC displayed?
+
+Yes
+No
+Perform the diag- Go to step 2.
+nosis according to
+DTC. <Ref. to
+VDC(diag)-34, List
+of Diagnostic Trouble Code (DTC).>
+Is the VDC OFF switch normal? Go to step 3.
+Replace the VDC
+OFF switch.
+
+CHECK VDC OFF SWITCH.
+Remove and check VDC OFF switch. <Ref. to
+VDC-28, VDC OFF Switch.>
+CHECK LAN SYSTEM.
+Is there any fault in LAN sysPerform the diagnosis for LAN system. <Ref. to tem?
+LAN(diag)-18, OPERATION, Read Diagnostic
+Trouble Code (DTC).>
+
+CHECK COMBINATION METER.
+Check the combination meter. <Ref. to IDI-5,
+INSPECTION, Combination Meter System.>
+
+Is combination meter OK?
+
+VDC(diag)-31
+
+Perform the diag- Go to step 4.
+nosis according to
+DTC for LAN system. <Ref. to
+LAN(diag)-31, List
+of Diagnostic Trouble Code (DTC).>
+Replace the
+Replace the comVDCCM&H/U.
+bination meter.
+<Ref. to VDC-7,
+<Ref. to IDI-22,
+VDC Control Mod- REMOVAL, Comule and Hydraulic bination Meter.>
+Control Unit
+(VDCCM&H/U).>
+

@@ -1,0 +1,434 @@
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+7) Install the intake manifold protector RH.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-05984
+
+8) Install the air intake case (rear).
+
+ME-05088
+
+9) Install the clip (B) which secures the air flow and intake air temperature sensor harness, and connect the
+connector (A) to the air flow and intake air temperature sensor.
+
+FU(H4DO)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+10) Install the suction hose (C) to the air cleaner case (rear).
+
+(A)
+
+(B)
+
+(C)
+ME-05084
+
+11) Connect the brake booster vacuum hose to the intake manifold.
+
+ME-05093
+
+12) Connect the vacuum hose (A) to the intake manifold.
+13) Connect the connector (B) to the manifold absolute pressure sensor.
+
+FU(H4DO)-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+14) Connect the connector (C) to the throttle position sensor.
+
+(B)
+
+(A)
+(C)
+
+FU-06473
+
+15) Connect the connector (A) to the purge control solenoid valve.
+16) Hold the PCV hose assembly with clip (B).
+17) Tighten the nut (C) and bolt (D) which hold EGR pipe to the water pipe assembly.
+NOTE:
+• Use a new gasket.
+• Always tighten the EGR pipe at (C) first, and then (D).
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+(A)
+
+(B)
+
+(D)
+
+(C)
+
+FU-05982
+
+FU(H4DO)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+18) Install the preheater hose.
+
+FU-05981
+
+19) Install the air intake boot. <Ref. to IN(H4DO)-13, INSTALLATION, Air Intake Boot.>
+20) Lift up the vehicle.
+21) Install the under cover RH. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+22) Lower the vehicle.
+23) Connect the battery ground terminal.
+
+SC-02510
+
+24) Fill engine coolant. <Ref. to CO(H4DO)-13, FILLING OF ENGINE COOLANT, REPLACEMENT, Engine
+Coolant.>
+
+FU(H4DO)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: DISASSEMBLY
+1) Remove the throttle body. <Ref. to FU(H4DO)-17, REMOVAL, Throttle Body.>
+2) Remove the purge control solenoid valve. <Ref. to EC(H4DO)-21, REMOVAL, Purge Control Solenoid
+Valve.>
+3) Remove the manifold absolute pressure sensor. <Ref. to FU(H4DO)-73, REMOVAL, Manifold Absolute
+Pressure Sensor.>
+4) Remove the EGR pipe from intake manifold.
+
+FU-06514
+
+FU(H4DO)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Remove the fuel delivery pipe from intake manifold.
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+FU-06059
+
+(a)
+
+Slider
+
+FU-06515
+
+FU(H4DO)-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Remove the fuel pipe and cap from the intake manifold.
+
+FU-06516
+
+D: ASSEMBLY
+1) Install the fuel pipe and cap to the intake manifold.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+FU-06517
+
+FU(H4DO)-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+2) Install the fuel delivery pipe to the intake manifold.
+CAUTION:
+• Check that there is no damage or dust on the quick connector. If necessary, clean the seal surface
+of the pipe.
+• When connecting the quick connector, make sure to insert the pipe all the way in before locking the
+slider.
+• When it is difficult to lock the slider, check that the pipe is fully inserted.
+• Make sure that the quick connector is securely connected.
+NOTE:
+Connect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+
+FU-06060
+
+(a)
+
+Slider
+
+FU-06515
+
+FU(H4DO)-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Intake Manifold
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Temporarily install the EGR pipe to the intake manifold.
+NOTE:
+• Use a new gasket.
+• Tighten the EGR pipe when installing the intake manifold.
+
+FU-06514
+
+4) Install the manifold absolute pressure sensor. <Ref. to FU(H4DO)-73, INSTALLATION, Manifold Absolute
+Pressure Sensor.>
+5) Install the purge control solenoid valve. <Ref. to EC(H4DO)-23, INSTALLATION, Purge Control Solenoid
+Valve.>
+6) Install the throttle body. <Ref. to FU(H4DO)-19, INSTALLATION, Throttle Body.>
+
+E: INSPECTION
+1) Check that the intake manifold and fuel pipe have no deformation, cracks and other damages.
+2) Check that the hose has no cracks, damage or loose part.
+
+FU(H4DO)-45
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+4. Engine Coolant Temperature Sensor
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Drain engine coolant. <Ref. to CO(H4DO)-13, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+3) Remove the clip (A) from the air intake boot.
+4) Loosen the clamp (B) connecting the air intake boot and air cleaner case (rear).
+5) Loosen the clamp (C) which connects the air intake boot and throttle body.
+
+(C)
+(A)
+
+(B)
+
+IN-02979
+
+FU(H4DO)-46
+
+12FO_US.book
+
+47 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Remove the air intake boot from the throttle body, and move it to the left side wheel apron.
+
+FU-06482
+
+7) Disconnect the connector (A) from the engine coolant temperature sensor, and remove the engine coolant
+temperature sensor.
+
+(A)
+
+FU-06668
+
+FU(H4DO)-47
+
+12FO_US.book
+
+48 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+Install in the reverse order of removal.
+NOTE:
+Use a new gasket.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+FU-06669
+
+Tightening torque:
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+IN-03134
+
+FU(H4DO)-48
+
+12FO_US.book
+
+49 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant Temperature Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+C: INSPECTION
+1) Check that the engine coolant temperature sensor has no deformation, cracks or other damages.
+2) Immerse the engine coolant temperature sensor and a thermometer in water.
+CAUTION:
+Take care not to allow water to get into the engine coolant temperature sensor connector. Completely
+remove any water inside.
+
+(A)
+
+(B)
+
+(C)
+
+FU-05949
+
+(A)
+
+Thermometer
+
+(B)
+
+Engine coolant temperature sensor
+
+(C)
+
+Hexagonal part height: To
+approx.1/3
+
+3) Raise water temperature gradually, measure the resistance between the engine coolant temperature sensor terminals when the temperature is 20°C (68°F) and 80°C (176°F).
+NOTE:
+Agitate the water for even temperature distribution.
+
+2 1
+
+FU-05950
+
+Water temperature
+20°C (68°F)
+80°C (176°F)
+
+Terminal No.
+1 and 2
+
+FU(H4DO)-49
+
+Standard
+Approx. 2.45±0.2 kΩ
+Approx. 0.318±0.013 kΩ
+

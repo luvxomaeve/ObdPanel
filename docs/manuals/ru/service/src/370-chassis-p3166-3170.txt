@@ -1,0 +1,346 @@
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Fluid
+BRAKE
+
+10.Brake Fluid
+A: INSPECTION
+1) Check that the brake fluid level is between “MIN”
+and “MAX”. If out of the specified range, refill or
+drain fluid. If the fluid level is close to “MIN”, check
+the brake pad for wear and refill the fluid.
+2) Check the fluid for discoloration. If the fluid color
+has changed excessively, drain the fluid and refill
+with new fluid.
+
+B: REPLACEMENT
+CAUTION:
+• Do not let brake fluid come into contact with
+the painted surface of the vehicle body. Wash
+away with water immediately and wipe off if it is
+spilled by accident.
+• Avoid mixing brake fluid of different brands
+to prevent fluid performance from degrading.
+• Be careful not to allow dirt or dust to enter the
+reservoir tank.
+NOTE:
+• During the operation, keep the reservoir tank
+filled with brake fluid to prevent entry of air.
+• Operate the brake pedal slowly.
+• For convenience and safety, perform the work
+with 2 people.
+• The required amount of brake fluid is approximately 500 m2 (16.9 US fl oz, 17.6 Imp fl oz) for
+the entire brake system.
+1) Lift up the vehicle and set rigid racks at the specified locations, or keep the vehicle lifted.
+2) Remove both the front and rear wheels.
+3) Drain brake fluid from the reservoir tank.
+4) Refill the reservoir tank with recommended
+brake fluid.
+Recommended brake fluid:
+Refer to the “Specifications” in “General Description”. <Ref. to BR-2, SPECIFICATION,
+General Description.>
+Perform the same procedure as for bleeding the
+brake line, until new brake fluid comes out from vinyl tube. <Ref. to BR-33, PROCEDURE, Air Bleeding.>
+
+BR-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Bleeding
+BRAKE
+
+11.Air Bleeding
+
+5) Plug the outlet plug with your finger, and then release the brake pedal.
+
+A: PROCEDURE
+CAUTION:
+• Do not let brake fluid come into contact with
+the painted surface of the vehicle body. Wash
+away with water immediately and wipe off if it is
+spilled by accident.
+• Avoid mixing brake fluid of different brands
+to prevent fluid performance from degrading.
+• Be careful not to allow dirt or dust to enter the
+reservoir tank.
+
+1. MASTER CYLINDER
+NOTE:
+• When the master cylinder is disassembled or the
+reservoir tank is empty, bleed the master cylinder.
+• If bleeding of the master cylinder is not necessary, omit the following procedures, and perform
+bleeding of the brake line. <Ref. to BR-33, BRAKE
+LINE, PROCEDURE, Air Bleeding.>
+1) Fill the reservoir tank of the master cylinder with
+brake fluid.
+NOTE:
+While bleeding air, keep the reservoir tank filled
+with brake fluid to prevent entry of air.
+2) Disconnect the brake line at primary and secondary sides.
+3) Wrap the master cylinder with a plastic bag.
+4) Depress the brake pedal slowly and hold it.
+
+BR-00091
+
+6) Repeat the step 4) and 5) several times.
+7) Remove the plastic bag.
+8) Install the brake pipe to the master cylinder.
+Tightening torque:
+19 N·m (1.94 kgf-m, 14.0 ft-lb)
+9) Bleed air from the brake line. <Ref. to BR-33,
+BRAKE LINE, PROCEDURE, Air Bleeding.>
+
+2. BRAKE LINE
+1) When the master cylinder is disassembled or the
+reservoir tank is empty, bleed the master cylinder
+before bleeding the brake line. <Ref. to BR-33,
+MASTER CYLINDER, PROCEDURE, Air Bleeding.>
+2) Fill the reservoir tank of the master cylinder with
+brake fluid.
+NOTE:
+While bleeding air, keep the reservoir tank filled
+with brake fluid to prevent entry of air.
+3) Attach one end of the vinyl tube to the air bleeder
+and the other end to the brake fluid container.
+
+BR-00090
+
+NOTE:
+On the model with brake assist mechanism, the following phenomena occur when the brake pedal is
+depressed. However, those are not malfunction but
+the phenomena that occur when the brake assist
+mechanism functions properly.
+• Brake feel is soft when brake pedal is depressed
+hard or quicker than usual.
+• ABS operating sound is heard when brake pedal
+is depressed hard or quicker than usual.
+
+BR-00087
+
+4) Depress the brake pedal several times, and hold
+it.
+5) Loosen the air bleeder screw to drain brake fluid.
+Tighten the air bleeder quickly, and release the
+brake pedal.
+NOTE:
+Perform air bleed starting in the order from the farthest wheel cylinder from the master cylinder.
+6) Repeat the steps 4) to 5) until there are no more
+air bubbles in the vinyl tube.
+
+BR-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Bleeding
+BRAKE
+
+7) Repeat the steps from 2) to 6) above to bleed air
+from each wheel.
+8) Securely tighten the air bleeder screws.
+Tightening torque:
+8 N·m (0.82 kgf-m, 5.9 ft-lb)
+9) Check that there are no brake fluid leaks in the
+entire system.
+10) Check the pedal stroke.
+Run the engine at idle after warming up the engine,
+and depress the brake pedal with a force of 500 N
+(51 kgf, 112 lbf). Measure the distance between the
+brake pedal and steering wheel. Release the pedal,
+and measure the distance between pedal and
+steering wheel again.
+(1)
+
+1
+2
+1
+
+2
+
+(2)
+BR-00094
+
+(1) Steering wheel
+(2) Toe board
+
+Specification of pedal stroke:
+When depressing the pedal with a force of
+500 N (51 kgf, 112 lbf).
+95 mm (3.74 in) or less
+11) If the distance is more than specification, there
+is a possibility of air being caught in the brake line.
+Bleed the brake line of all air until the pedal stroke
+meets the specification.
+12) Operate the hydraulic control unit in the sequence control mode. <Ref. to VDC-13, ABS Sequence Control.>
+13) Check the pedal stroke again.
+14) If the distance is more than specification, there
+is a possibility of air being caught in the hydraulic
+unit. Repeat above steps 2) to 9) until the pedal
+stroke meets the specification.
+15) Fill the reservoir tank with brake fluid up to the
+“MAX” level.
+16) Test run the vehicle and ensure that the brakes
+operate normally.
+
+BR-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Hose
+BRAKE
+
+12.Brake Hose
+
+3) Remove the clamp, and then remove the brake
+hose.
+
+A: REMOVAL
+
+(1)
+
+1. FRONT BRAKE HOSE
+(2)
+
+1) Separate the brake pipe from brake hose using a
+flare nut wrench.
+2) Remove the clamp, the strut mount bolts, and
+union bolt.
+(1)
+
+(3)
+BR-00670
+(2)
+
+(1) Brake pipe
+(2) Brake hose clamp
+(3) Brake hose
+
+B: INSTALLATION
+BR-00095
+
+1. FRONT BRAKE HOSE
+
+(1) Brake hose
+(2) Brake pipe
+
+1) Secure the brake hose to strut mount.
+
+2. REAR BRAKE HOSE
+1) Remove union bolt and brake hose bracket bolt.
+
+Tightening torque:
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+2) Install the brake hose to the caliper body using a
+new gasket.
+Tightening torque (union bolt):
+18 N·m (1.84 kgf-m, 13.3 ft-lb)
+
+BR-00021
+
+3) Position the disc in straight position and route
+the brake hose through the hole in the bracket on
+the wheel apron side.
+
+BR-00744
+
+2) Separate the brake pipe from brake hose using a
+flare nut wrench.
+
+CAUTION:
+Do not twist the brake hose.
+4) Temporarily tighten the flare nut which connects
+brake pipe and hose.
+5) Secure the brake hose to wheel apron bracket
+with clamp.
+6) Tighten the flare nut to the specified torque.
+Tightening torque (brake pipe flare nut):
+15 N·m (1.53 kgf-m, 11.1 ft-lb)
+7) Bleed air from the brake system. <Ref. to BR-33,
+PROCEDURE, Air Bleeding.>
+
+BR-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Hose
+BRAKE
+
+2. REAR BRAKE HOSE
+
+C: INSPECTION
+
+1) Route the brake hose through the hole of bracket, and lightly tighten the flare nut to connect brake
+pipe.
+2) Insert the clamp to secure brake hose.
+
+Make sure there are no cracks, breakage or damage on hoses. Check the joint for fluid leakage. If
+any cracks, breakage, damage or fluid leakage is
+found, repair or replace the hose.
+
+(1)
+(2)
+
+(3)
+BR-00670
+
+(1) Brake pipe
+(2) Brake hose clamp
+(3) Brake hose
+
+3) Install the brake hose bracket.
+Tightening torque:
+33 N·m (3.36 kgf-m, 24.3 ft-lb)
+4) Install the brake hose to the caliper body using a
+new gasket.
+Tightening torque (union bolt):
+18 N·m (1.84 kgf-m, 13.3 ft-lb)
+
+BR-00744
+
+5) Tighten the flare nut to the specified torque.
+Tightening torque (brake pipe flare nut):
+15 N·m (1.53 kgf-m, 11.1 ft-lb)
+6) Bleed air from the brake system. <Ref. to BR-33,
+PROCEDURE, Air Bleeding.>
+
+BR-36
+

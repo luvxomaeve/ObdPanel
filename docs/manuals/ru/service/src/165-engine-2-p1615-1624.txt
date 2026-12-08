@@ -1,0 +1,576 @@
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Mounting
+MECHANICAL
+
+10.Engine Mounting
+A: REMOVAL
+1) Remove the engine from the vehicle. <Ref. to
+ME(H4DOTC)-30, REMOVAL, Engine Assembly.>
+2) Remove the engine mounting from the engine.
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+
+C: INSPECTION
+Make sure that no crack or other damages do not
+exist.
+
+ME(H4DOTC)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Preparation for Overhaul
+MECHANICAL
+
+11.Preparation for Overhaul
+A: PROCEDURE
+1) After removing the engine from vehicle body, attach the ST to the engine as shown in the figure.
+ST1 498457000 ENGINE STAND ADAPTER
+RH
+ST2 498457100 ENGINE STAND ADAPTER
+LH
+ST3 499817100 ENGINE STAND
+
+ST2
+ST1
+ST3
+
+ME-00057
+
+2) In this section the procedures described under
+each index are all connected and stated in order.
+The procedure for overhauling of the engine will be
+completed when you go through all steps in the
+process.
+Therefore, in this section, to conduct the particular
+procedure within the flow of a section, you need to
+go back and conduct the procedure described previously in order to do that particular procedure.
+
+ME(H4DOTC)-38
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+12.V-belt
+
+B: INSTALLATION
+
+A: REMOVAL
+
+1. FRONT SIDE BELT
+
+NOTE:
+When replacing a single part, perform the work with
+the engine assembly installed to body.
+
+CAUTION:
+• When reusing the front side belt, wipe off
+dust and water with cloth.
+• Do not use the front side belt if there is any
+oil, grease or coolant on the belt.
+• Be careful not to rub the belt end surface with
+bare hands; exposed core may cause injury.
+1) Wipe off any dust, oil and water on the groove of
+each pulley with cloth.
+2) Install the front side belt (C), and adjust the slider
+bolt (B) so as to obtain the specified belt tension.
+<Ref. to ME(H4DOTC)-45, INSPECTION, V-belt.>
+3) Tighten the bolt (A).
+4) Tighten the slider bolt (B).
+
+1. FRONT SIDE BELT
+1) Remove the collector cover.
+2) Remove the air intake duct (Rear). <Ref. to
+IN(H4DOTC)-10, REMOVAL, Air Intake Duct.>
+3) Remove the collector cover bracket.
+
+ME-03705
+
+4) Loosen the bolt (A).
+5) Loosen the slider bolt (B).
+6) Remove the front side belt (C).
+
+Tightening torque:
+Bolt (A)
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+Slider bolt (B)
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+(B)
+(C)
+
+(B)
+(C)
+
+(A)
+ME-04973
+
+5) Install the collector cover bracket.
+
+(A)
+ME-04973
+
+2. REAR SIDE BELT
+
+Tightening torque:
+T1: 8.5 N·m (0.9 kgf-m, 6.3 ft-lb)
+T2: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+1) Remove the front side belts. <Ref. to
+ME(H4DOTC)-39, FRONT SIDE BELT, REMOVAL, V-belt.>
+2) Cut the rear side belt with a wire cutter, etc., and
+discard.
+
+T1
+
+T2
+
+ME-03903
+
+6) Install the air intake duct (rear). <Ref. to
+IN(H4DOTC)-10, INSTALLATION, Air Intake
+Duct.>
+7) Install the collector cover.
+ME-03706
+
+ME(H4DOTC)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+2. REAR SIDE BELT
+CAUTION:
+• Do not re-use the rear side belt.
+• Be careful not to let oil, grease or coolant contact a new rear side belt.
+• Be careful not to rub the belt end surface with bare hands; exposed core may cause injury.
+• To install the rear side belt, always use the provided tools (belt stopper, belt guide, belt guide holder, and bolt).
+
+(A)
+
+(B)
+
+(E)
+
+(D)
+
+(C)
+
+ME-04287
+
+(A)
+(B)
+
+Rear side belt
+Belt stopper
+
+(C)
+(D)
+
+Belt guide
+Belt guide holder
+
+(E)
+
+Bolt
+
+1) Wipe off any dust, oil and water on the groove of each pulley with cloth.
+2) Wipe off any oil, water, dirt, and rust on the front of the crank pulley with cloth.
+3) Slowly turn the crank pulley clockwise so that the service hole of the crank pulley comes around the top.
+CAUTION:
+Do not turn the crank pulley counterclockwise.
+
+ME-03500
+
+ME(H4DOTC)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+4) Hook a new rear side belt on the A/C compressor pulley.
+
+7) Insert the belt guide holder into the service hole
+of the crank pulley so that the belt guide comes in
+between.
+NOTE:
+Place the belt guide holder with the longer side up.
+
+ME-03707
+
+5) As shown in the figure, insert the claw of the belt
+stopper (A) to the lower hole (B) of the compressor
+bracket, then attach with bolt (C).
+
+(A)
+
+(C)
+
+(B)
+ME-04288
+
+6) Place the belt guide while aligning it with the belt
+line of the crank pulley on the front side belt side.
+
+ME-03504
+
+8) Slowly turn the crank pulley clockwise until the
+belt guide comes to approximately 45°.
+45
+
+ME-04289
+ME-03505
+
+ME(H4DOTC)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+9) Place the rib surface of the rear side belt into the
+crank pulley groove, so that the rear side belt
+comes in between the belt guide holder.
+CAUTION:
+When it is difficult to place the rear side belt to
+the crank pulley groove, pull out the belt guide
+holder half way, then place the rear side belt
+into the groove so that it comes in between the
+belt guide holder.
+
+11) While checking the following, slowly turn the
+crank pulley approximately 90° clockwise so that
+the belt guide comes to the position shown in the
+figure.
+CAUTION:
+When turning the crank pulley, always make
+sure that the belt guide is not off from the crank
+pulley groove.
+(1)
+
+(3)
+
+ME-04518
+
+10) Place the tool through the loop of the rear side
+belt, and set on the crank pulley bolt.
+90
+
+(2)
+(4)
+ME-04974
+
+(1) The rib of the rear side belt is securely
+placed on the groove of the A/C compressor
+pulley.
+
+ME-04682
+
+ME(H4DOTC)-42
+
+ME-04678
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+(2) The rib of the rear side belt is securely
+placed on the groove of the crank pulley.
+
+12) While checking the following, slowly turn the
+crank pulley approximately 90° clockwise so that
+the belt guide comes to the position shown in the
+figure.
+
+(2)
+
+(4)
+
+ME-04679
+
+(3) The surface of the rear side belt is held by
+the belt stopper.
+(1)
+
+(5)
+
+(3)
+
+90
+ME-04975
+
+(1) The rear side belt is not twisted.
+
+ME-04292
+
+(4) The rear side belt is securely placed on the
+belt guide.
+
+ME-04519
+
+(2) The rib of the rear side belt is securely
+placed on the groove of the A/C compressor
+pulley.
+
+ME-04139
+ME-04678
+
+ME(H4DOTC)-43
+
+12FO_US.book
+
+44 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+(3) The rib of the rear side belt is securely
+placed on the groove of the crank pulley.
+
+13) Slowly turn the crank pulley clockwise, and install the rear side belt.
+CAUTION:
+Be careful that the total of procedures 8), 11),
+12) and 13) does not exceed 330°; failure to do
+so may cause damage to the rear side belt and
+fall of the belt guide holder.
+
+ME-04679
+
+(4) The surface of the rear side belt is held by
+the belt stopper.
+
+330
+ME-03510
+
+14) Remove the belt guide and belt guide holder
+from the crank pulley.
+
+ME-04292
+
+(5) The rear side belt is securely placed on the
+belt guide.
+
+ME-03526
+
+ME-03530
+
+ME(H4DOTC)-44
+
+12FO_US.book
+
+45 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+15) Remove the belt stopper from the compressor
+bracket.
+CAUTION:
+Always remove the belt stopper; failure to do so
+may cause smoke, fire, or belt cutting.
+
+1) Replace the front side belt, if crack, fraying or
+wear is found.
+2) Check the front side belt tension and adjust it if
+necessary by changing the generator installing position.
+Front side belt tension (with belt tension
+gauge):
+When installing new parts
+640 — 780 N (65 — 80 kgf, 144 — 175 lbf)
+At inspection
+490 — 640 N (50 — 65 kgf, 110 — 144 lbf)
+(A)
+P/S
+
+A/C
+
+(B)
+
+GEN
+
+ME-04296
+
+16) Make sure that the belt rib is securely installed
+on the groove of each pulley, then turn the crank
+pulley slowly, twice in the clockwise direction, to
+seat the rear side belt properly.
+C/P
+ME-03313
+
+(A)
+(B)
+C/P
+GEN
+P/S
+A/C
+
+360 x2
+ME-03716
+
+17) Discard the provided tools (belt stopper, belt
+guide, belt guide holder, and bolt) that are used.
+18) Install the front side belt. <Ref. to
+ME(H4DOTC)-39, FRONT SIDE BELT, INSTALLATION, V-belt.>
+
+Front side belt
+Rear side belt
+Crank pulley
+Generator pulley
+Power steering oil pump pulley
+A/C compressor pulley
+
+Front side belt tension (without belt tension
+gauge):
+When installing new parts
+7 — 9 mm (0.276 — 0.354 in)
+At inspection
+9 — 11 mm (0.354 — 0.433 in)
+
+C: INSPECTION
+(B)
+
+(A)
+
+1. FRONT SIDE BELT
+
+P/S
+
+CAUTION:
+Check and adjust the front side belt tension so
+that it is within the specified range. Using the
+belt with a tension out of the specified range
+may result in a fault such as the following:
+• If the front side belt tension is higher, unexpected force is generated at the power steering
+oil pump, generator and crankshaft bearing,
+causing abnormal noise due to abnormal wear
+of the bearing.
+• If the front side belt tension is lower, the front
+side belt and crank pulley slip, causing abnormally high temperature on the crank pulley due
+to frictional heat. If this condition repeatedly
+occurs, the front side belt may abnormally
+wear, causing abnormal noise, front side belt
+damage or crank pulley damage.
+
+GEN
+
+A/C
+
+(C)
+
+C/P
+ME-03314
+
+(A)
+(B)
+(C)
+C/P
+GEN
+P/S
+A/C
+
+ME(H4DOTC)-45
+
+Front side belt
+Rear side belt
+98 N (10 kgf, 22 lbf)
+Crank pulley
+Generator pulley
+Power steering oil pump pulley
+A/C compressor pulley
+
+12FO_US.book
+
+46 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+2. REAR SIDE BELT
+If cracks, fraying or wear is found, and when abnormal noise is produced, replace the rear side belt.
+NOTE:
+Because the rear side belt is a stretch type belt, it is
+not necessary to check deflection and tension.
+
+ME(H4DOTC)-46
+

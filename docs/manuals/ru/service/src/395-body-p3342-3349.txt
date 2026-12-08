@@ -1,0 +1,741 @@
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Sensors
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+8. Diagnostic Procedure for Sensors
+A: AMBIENT SENSOR
+TROUBLE SYMPTOM:
+• Fan speed is not switched when the fan speed control dial is in AUTO position.
+• Failure related to the ambient sensor is indicated in self-diagnosis.
+WIRING DIAGRAM:
+AMBIENT SENSOR
+F78
+
+1
+
+COMBINATION
+METER
+
+2
+
+1 2
+i10
+
+F78
+
+I/F
+
+10
+
+i3
+B361
+
+23
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+2
+
+B38
+1
+
+24
+
+27
+
+*1
+
+JOINT
+CONNECTOR
+
+*1
+
+26
+
+*1
+*1
+
+JOINT
+CONNECTOR
+i107
+
+F108
+JOINT
+CONNECTOR
+
+11
+
+CAN TRANSCEIVER
+& RECEIVER
+
+13
+
+MICRO COMPUTER
+
+14
+
+F108
+5 6 7 8
+1 2 3 4
+9 10 11 12 13 14 15 16 17 18
+
+i3
+
+i106
+
+i106
+
+i107
+
+i88
+
+20
+
+19
+
+1 2 3 4
+
+TERMINAL No. OPTIONAL
+* 1 :ARRANGEMENT
+
+AUTO A/C
+CONTROL
+MODULE
+
+i10
+i88
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AC-02459
+
+1
+
+2
+
+Step
+Check
+Yes
+Is the ambient sensor operating Go to step 2.
+CHECK AMBIENT SENSOR.
+Perform the inspection of ambient sensor unit. properly?
+<Ref. to AC-51, INSPECTION, Ambient Sensor
+(Auto A/C Model).>
+
+CHECK INPUT SIGNAL FOR AMBIENT SEN- Is the voltage approx. 5 V?
+SOR.
+1) Turn the ignition to ON.
+2) Measure the voltage between connector
+(F78) terminals.
+Connector & terminal
+(F78) No. 2 (+) — No. 1 (–):
+
+AC(diag)-34
+
+Go to step 6.
+
+No
+Replace the ambient sensor. <Ref.
+to AC-50,
+REMOVAL, Ambient Sensor (Auto
+A/C Model).>
+Go to step 3.
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Sensors
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+CHECK COMBINATION METER OUTPUT
+Is the voltage approx. 5 V?
+Go to step 4.
+SIGNAL.
+1) Turn the ignition switch to OFF.
+2) Pull out the combination meter.
+3) Disconnect the connector from ambient
+sensor.
+4) Turn the ignition switch to ON.
+5) Measure the voltage between the combination meter connector terminals.
+Connector & terminal
+(i10) No. 24 (+) — No. 23 (–):
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 5.
+COMBINATION METER AND AMBIENT SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the combination meter.
+3) Measure the resistance of harness between
+combination meter and ambient sensor.
+Connector & terminal
+(F78) No. 1 — (i10) No. 23:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Replace the comCOMBINATION METER AND AMBIENT SENbination meter.
+SOR.
+<Ref. to IDI-22,
+Measure the resistance of harness between
+REMOVAL, Comcombination meter and ambient sensor.
+bination Meter.>
+Connector & terminal
+(F78) No. 2 — (i10) No. 24:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 7.
+COMBINATION METER AND AUTO A/C
+CONTROL MODULE.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the combination meter.
+3) Disconnect the auto A/C control module
+connector.
+4) Measure the resistance of harness between
+the combination meter and auto A/C control
+module.
+Connector & terminal
+(i88) No. 19 — (i10) No. 26:
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 8.
+COMBINATION METER AND AUTO A/C
+CONTROL MODULE.
+Measure the resistance of harness between the
+combination meter and auto A/C control module.
+Connector & terminal
+(i88) No. 20 — (i10) No. 27:
+
+No
+Replace the combination meter.
+<Ref. to IDI-22,
+REMOVAL, Combination Meter.>
+
+Repair the open
+circuit of the harness between the
+combination meter
+and ambient sensor.
+
+Repair the open
+circuit of the harness between the
+combination meter
+and ambient sensor.
+Repair the open
+circuit in the harness between the
+combination meter
+and auto A/C control module. <Ref.
+to LAN(diag)-6,
+LAN SYSTEM,
+CAUTION, General Description.>
+
+Repair the open
+circuit in the harness between the
+combination meter
+and auto A/C control module. <Ref.
+to LAN(diag)-6,
+LAN SYSTEM,
+CAUTION, General Description.>
+CHECK FOR POOR CONTACT.
+Is there poor contact of connec- Repair the connec- Replace the auto
+Check poor contact of auto A/C control module tor?
+tor.
+A/C control modconnector.
+ule. <Ref. to AC35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+AC(diag)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Sensors
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+B: IN-VEHICLE SENSOR
+TROUBLE SYMPTOM:
+• Blower fan speed, air flow outlet and FRESH/RECIRC do not change after turning the AUTO switch to ON.
+• Failure related to the in-vehicle sensor is indicated in self-diagnosis.
+WIRING DIAGRAM:
+
+IN-VEHICLE
+SENSOR
+
+2
+
+1
+
+i55
+
+i55
+1 2
+
+i88
+
+17
+
+14
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+i88
+
+AUTO A/C
+CONTROL
+MODULE
+
+AC-01700
+
+1
+
+2
+
+3
+
+Step
+Check
+CHECK IN-VEHICLE SENSOR.
+Is the in-vehicle sensor norPerform the inspection of in-vehicle sensor unit. mal?
+<Ref. to AC-54, INSPECTION, In-Vehicle Sensor (Auto A/C Model).>
+
+Yes
+Go to step 2.
+
+CHECK INPUT SIGNAL FOR IN-VEHICLE
+SENSOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between in-vehicle
+sensor harness connector terminals.
+Connector & terminal
+(i55) No. 2 (+) — No. 1 (–):
+CHECK AUTO A/C CONTROL MODULE
+OUTPUT SIGNAL.
+1) Turn the ignition switch to OFF.
+2) Remove the auto A/C control module.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between connector
+terminals of auto A/C control module.
+Connector & terminal
+(i88) No. 17 (+) — (i88) No. 14 (–):
+
+Is the voltage approx. 5 V?
+
+Go to step 6.
+
+No
+Replace the invehicle sensor.
+<Ref. to AC-53,
+REMOVAL, InVehicle Sensor
+(Auto A/C Model).>
+Go to step 3.
+
+Is the voltage approx. 5 V?
+
+Go to step 4.
+
+Go to step 6.
+
+AC(diag)-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Sensors
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+No
+CHECK HARNESS BETWEEN AUTO A/C
+Is the resistance less than 1 Ω? Go to step 5.
+Repair the harness
+CONTROL MODULE AND IN-VEHICLE SENbetween auto A/C
+SOR.
+control module and
+1) Turn the ignition switch to OFF.
+in-vehicle sensor.
+2) Disconnect the connector from the auto A/C
+control module.
+3) Measure the resistance of harness between
+auto A/C control module and in-vehicle sensor.
+Connector & terminal
+(i55) No. 2 — (i88) No. 17:
+CHECK HARNESS BETWEEN AUTO A/C
+Is the resistance less than 1 Ω? Go to step 6.
+Repair the harness
+CONTROL MODULE AND IN-VEHICLE SENbetween auto A/C
+SOR.
+control module and
+Measure the resistance of harness between
+in-vehicle sensor.
+auto A/C control module and in-vehicle sensor.
+Connector & terminal
+(i55) No. 1 — (i88) No. 14:
+CHECK FOR POOR CONTACT.
+Is there poor contact of connec- Repair the connec- Replace the auto
+Check poor contact of auto A/C control module tor?
+tor.
+A/C control modconnector.
+ule. <Ref. to AC35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+AC(diag)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Sensors
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+C: EVAPORATOR SENSOR
+WIRING DIAGRAM:
+EVAPORATOR SENSOR
+B88
+
+B88
+2
+
+1
+
+1 2
+
+i1
+
+1 2
+3 4
+5 6 7 8 9 10
+11 12 13
+14 15 16
+17 18 19 20 21 22
+23 24 25 26 27 28
+
+9
+
+10
+
+B36
+
+18
+
+14
+
+i1
+
+i88
+
+i88
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+AUTO A/C
+CONTROL MODULE
+
+AC-02431
+
+1
+
+2
+
+3
+
+4
+
+Step
+Check
+Yes
+CHECK EVAPORATOR SENSOR.
+Is the evaporator sensor norGo to step 2.
+Perform the inspection of evaporator sensor
+mal?
+unit. <Ref. to AC-43, INSPECTION, Evaporator.>
+CHECK INPUT SIGNAL FOR EVAPORATOR Is the voltage approx. 5 V?
+Go to step 6.
+SENSOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between connector
+(B88) terminals.
+Connector & terminal
+(B88) No. 2 (+) — No. 1 (–):
+CHECK AUTO A/C CONTROL MODULE
+Is the voltage approx. 5 V?
+Go to step 4.
+OUTPUT SIGNAL.
+1) Turn the ignition switch to OFF.
+2) Remove the auto A/C control module.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between connector
+terminals of auto A/C control module.
+Connector & terminal
+(i88) No. 18 (+) — (i88) No. 14 (–):
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 5.
+AUTO A/C CONTROL MODULE AND EVAPORATOR SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the auto A/C
+control module.
+3) Measure the resistance of harness between
+auto A/C control module and evaporator sensor.
+Connector & terminal
+(B88) No. 2 — (i88) No. 18:
+
+AC(diag)-38
+
+No
+Replace the evaporator sensor.
+
+Go to step 3.
+
+Go to step 6.
+
+Repair the open
+circuit of harness
+between auto A/C
+control module and
+evaporator sensor.
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Sensors
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+5
+
+6
+
+Step
+Check
+Yes
+No
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 6.
+Repair the open
+AUTO A/C CONTROL MODULE AND EVAPcircuit of harness
+ORATOR SENSOR.
+between auto A/C
+Measure the resistance of harness between
+control module and
+auto A/C control module and evaporator sensor.
+evaporator sensor.
+Connector & terminal
+(B88) No. 1 — (i88) No. 14:
+CHECK FOR POOR CONTACT.
+Is there poor contact of connec- Repair the connec- Replace the auto
+Check poor contact of auto A/C control module tor?
+tor.
+A/C control modconnector.
+ule. <Ref. to AC35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+AC(diag)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Sensors
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+D: SUNLOAD SENSOR
+TROUBLE SYMPTOM:
+• Sensor identifies that sunlight is at maximum. Then, A/C system is controlled to COOL side.
+• Sensor identifies that sunlight is at minimum. Then, A/C system is controlled to HOT side.
+NOTE:
+When the sunload sensor check is performed indoors or in the shade, it could be diagnosed as having an
+open circuit. Always check the sunload sensor with the sun shining on it.
+WIRING DIAGRAM:
+
+SUNLOAD
+SENSOR
+
+2
+
+1
+
+i51
+
+i51
+1 2
+
+i88
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+16
+
+14
+
+i88
+
+AUTO A/C
+CONTROL
+MODULE
+
+AC-01702
+
+1
+
+2
+
+Step
+Check
+Yes
+CHECK POWER SUPPLY VOLTAGE FOR
+Is the voltage approx. 5 V?
+Go to step 4.
+SUNLOAD SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from sunload
+sensor.
+3) Turn the ignition switch to ON.
+4) Measure the power supply voltage for sunload sensor.
+Connector & terminal
+(i51) No. 2 (+) — No. 1 (–):
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 3.
+AUTO A/C CONTROL MODULE AND SUNLOAD SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from the auto A/C
+control module.
+3) Measure the resistance of the harness
+between the auto A/C control module and sunload sensor.
+Connector & terminal
+(i51) No. 2 — (i88) No. 16:
+
+AC(diag)-40
+
+No
+Go to step 2.
+
+Repair the harness
+between auto A/C
+control module and
+sunload sensor.
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure for Sensors
+HVAC SYSTEM (AUTO A/C) (DIAGNOSTICS)
+
+3
+
+4
+
+5
+
+Step
+Check
+Yes
+No
+CHECK HARNESS CONNECTOR BETWEEN Is the resistance less than 1 Ω? Go to step 4.
+Repair the harness
+AUTO A/C CONTROL MODULE AND SUNbetween auto A/C
+LOAD SENSOR.
+control module and
+Measure the resistance of the harness between
+sunload sensor.
+the auto A/C control module and sunload sensor.
+Connector & terminal
+(i51) No. 1 — (i88) No. 14:
+CHECK INPUT VOLTAGE FOR AUTO A/C
+Is the voltage within approxiGo to step 5.
+Replace the sunCONTROL MODULE.
+mately 1.0 — 4.0 V?
+load sensor. <Ref.
+1) Connect the connectors of sunload sensor
+to AC-52,
+and auto A/C control module.
+REMOVAL, Sun2) Turn the ignition switch to ON.
+load Sensor (Auto
+3) Measure the voltage between connector
+A/C Model).>
+terminals of auto A/C control module.
+Connector & terminal
+(i88) No. 16 (+) — (i88) No. 14 (–):
+CHECK FOR POOR CONTACT.
+Is there poor contact of connec- Repair the connec- Replace the auto
+Check poor contact of auto A/C control module tor?
+tor.
+A/C control modconnector.
+ule. <Ref. to AC35, REMOVAL,
+Control Unit (Auto
+A/C Model).>
+
+AC(diag)-41
+

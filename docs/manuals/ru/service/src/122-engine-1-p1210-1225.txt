@@ -1,0 +1,877 @@
+12FO_US.book
+
+28 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+L: DTC P0102 MASS OR VOLUME AIR FLOW CIRCUIT LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuits of the air flow sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+(A)
+
+(4)
+
+EN-01766
+
+(A)
+
+Air
+
+(1)
+(2)
+
+Air flow sensor
+Intake air temperature sensor
+
+(3)
+
+Voltage (V)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-28
+
+(4)
+
+Amount of intake air (kg (lb)/s)
+
+12FO_US.book
+
+29 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≤ 0.22 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+> 0.22 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-29
+
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+M: DTC P0103 MASS OR VOLUME AIR FLOW CIRCUIT HIGH INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuits of the air flow sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+(A)
+
+(4)
+
+EN-01766
+
+(A)
+
+Air
+
+(1)
+(2)
+
+Air flow sensor
+Intake air temperature sensor
+
+(3)
+
+Voltage (V)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-30
+
+(4)
+
+Amount of intake air (kg (lb)/s)
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.071 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.071 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+N: DTC P0107 MANIFOLD ABSOLUTE PRESSURE/BAROMETRIC PRESSURE
+CIRCUIT LOW INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of intake manifold pressure sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(2)
+(1)
+(A)
+
+(B)
+(3)
+
+EN-08984
+
+(A)
+
+Output voltage
+
+(B)
+
+Absolute pressure
+
+(1)
+
+Connector
+
+(2)
+
+Terminals
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-32
+
+(3)
+
+O-ring
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≤ 0.606 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+> 0.606 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+O: DTC P0108 MANIFOLD ABSOLUTE PRESSURE/BAROMETRIC PRESSURE
+CIRCUIT HIGH INPUT
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of intake manifold pressure sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(2)
+(1)
+(A)
+
+(B)
+(3)
+
+EN-08984
+
+(A)
+
+Output voltage
+
+(B)
+
+Absolute pressure
+
+(1)
+
+Connector
+
+(2)
+
+Terminals
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-34
+
+(3)
+
+O-ring
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 3.906 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 3.906 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+P: DTC P0111 INTAKE AIR TEMPERATURE SENSOR 1 CIRCUIT RANGE/PERFORMANCE
+1. OUTLINE OF DIAGNOSIS
+Detect the malfunction of intake air temperature sensor output property.
+Judge as NG when the intake air temperature is not varied whereas it seemed to be varied from the viewpoint
+of engine condition.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+(A)
+(4)
+
+EN-01767
+
+(A)
+
+Air
+
+(1)
+(2)
+
+Air flow sensor
+Intake air temperature sensor
+
+(3)
+
+Resistance value (Ω)
+
+GD(H4DO)-36
+
+(4)
+
+Intake air temperature °C (°F)
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+3. ENABLE CONDITION
+Secondary Parameters
+Engine coolant temperature at engine starting
+Battery voltage
+Continuous time when the vehicle speed is less than 140 km/h (87
+MPH)
+Engine coolant temperature
+Intake air amount sum value
+
+Enable Conditions
+< 35 °C (95 °F)
+≥ 10.9 V
+≥ 600 s
+
+Number of experiences under conditions below
+• Continuous time when vehicle speed is less than 4 km/h (2.5 MPH)
+• Continuous time when vehicle speed is 40 km/h (24.9 MPH) or more
+and
+Establishing time of 1, 2
+1. Intake air amount
+2. Vehicle speed
+
+≥ 3 time(s)
+≥ Value from Map 2
+≥ 15 s
+
+≥ 70 °C (158 °F)
+≥ Value of Map 1
+
+≥ 15 s
+≥ 10 g/s (0.35 oz/s)
+≥ 4 km/h (2.5 MPH)
+
+Map 1
+Engine coolant temperature
+°C (°F)
+Intake air amount sum value (g (oz))
+
+–20
+(–4)
+50000
+(1763.5)
+
+–10
+(14)
+9239
+(325.86)
+
+0
+(32)
+8176
+(288.37)
+
+10
+(50)
+6973
+(245.94)
+
+–30
+(–22)
+
+0
+(32)
+
+10
+(50)
+
+20
+(68)
+
+250
+
+40
+
+32
+
+24
+
+20
+(68)
+5856
+(206.54)
+
+Map 2
+Engine coolant temperature
+°C (°F)
+Continuous time (s) when vehicle speed is less
+than 4 km/h (2.5 MPH)
+
+4. GENERAL DRIVING CYCLE
+Perform the diagnosis when the vehicle speed condition is met after warming up from a cold condition.
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+Judge as NG when the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Output voltage difference between Max. and Min.
+
+Threshold Value
+< 0.02 V(Equivalent to approximately
+0.5°C (0.9°F) near 25°C)
+
+Time Needed for Diagnosis: Less than 1 second
+Malfunction Indicator Light Illumination: Illuminates when malfunction occurs in 2 continuous driving cycles.
+• Normality Judgment
+Judge as OK and clear the NG if the following conditions are established.
+Judgment Value
+Malfunction Criteria
+Output voltage difference between Max. and Min.
+
+Threshold Value
+≥ 0.02 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+Q: DTC P0112 INTAKE AIR TEMPERATURE SENSOR 1 CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the intake air temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+(A)
+(4)
+
+EN-01767
+
+(A)
+
+Air
+
+(1)
+(2)
+
+Air flow sensor
+Intake air temperature sensor
+
+(3)
+
+Resistance value (Ω)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-38
+
+(4)
+
+Intake air temperature °C (°F)
+
+12FO_US.book
+
+39 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 0.395 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 0.395 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-39
+
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+R: DTC P0113 INTAKE AIR TEMPERATURE SENSOR 1 CIRCUIT HIGH
+1. OUTLINE OF DIAGNOSIS
+Detect open or short circuit of the intake air temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+
+(1)
+
+(3)
+
+(2)
+(A)
+(4)
+
+EN-01767
+
+(A)
+
+Air
+
+(1)
+(2)
+
+Air flow sensor
+Intake air temperature sensor
+
+(3)
+
+Resistance value (Ω)
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-40
+
+(4)
+
+Intake air temperature °C (°F)
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 4.712 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 4.712 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+S: DTC P0117 ENGINE COOLANT TEMPERATURE CIRCUIT LOW
+1. OUTLINE OF DIAGNOSIS
+Detect the open or short circuit of the engine coolant temperature sensor.
+Judge as NG if out of specification.
+
+2. COMPONENT DESCRIPTION
+(1)
+
+(A)
+
+(B)
+
+(2)
+EN-02917
+
+(A)
+
+Resistance value (kΩ)
+
+(B)
+
+Temperature °C (°F)
+
+(1)
+
+Connector
+
+(2)
+
+Thermistor element
+
+3. ENABLE CONDITION
+Secondary Parameters
+
+Enable Conditions
+
+None
+
+4. GENERAL DRIVING CYCLE
+Always perform the diagnosis continuously.
+
+GD(H4DO)-42
+
+12FO_US.book
+
+43 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Trouble Code (DTC) Detecting Criteria
+GENERAL DESCRIPTION
+
+5. DIAGNOSTIC METHOD
+• Abnormality Judgment
+If the duration of time while the following conditions are met is longer than the time indicated, judge as NG.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+< 0.464 V
+
+Time Needed for Diagnosis: 500 ms
+Malfunction Indicator Light Illumination: Illuminates as soon as a malfunction occurs.
+• Normality Judgment
+Judge as OK and clear the NG if the continuous time while the following conditions are established is more
+than the predetermined time.
+Judgment Value
+Malfunction Criteria
+Output voltage
+
+Threshold Value
+≥ 0.464 V
+
+Time Needed for Diagnosis: Less than 1 second
+
+GD(H4DO)-43
+

@@ -1,0 +1,339 @@
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Torque Converter Turbine Speed Sensor
+AUTOMATIC TRANSMISSION
+
+15.Torque Converter Turbine
+Speed Sensor
+A: REMOVAL
+When removing the torque converter turbine speed
+sensor, refer to “Front Vehicle Speed Sensor”.
+<Ref. to 4AT-56, REMOVAL, Front Vehicle Speed
+Sensor.>
+
+B: INSTALLATION
+When installing the torque converter turbine speed
+sensor, refer to “Front Vehicle Speed Sensor”.
+<Ref. to 4AT-57, INSTALLATION, Front Vehicle
+Speed Sensor.>
+
+4AT-59
+
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Valve Strainer
+AUTOMATIC TRANSMISSION
+
+16.Control Valve Strainer
+
+11) Remove the control valve strainer tightening
+bolt, and remove control valve strainer from the
+control valve body.
+
+A: REMOVAL
+1) Set the vehicle on a lift.
+2) Disconnect the ground cable from battery.
+3) Lift up the vehicle.
+4) Clean the transmission exterior.
+5) Remove the drain plug (ATF) to drain ATF.
+CAUTION:
+Directly after the vehicle has been running or
+the engine has been long idle running, the ATF
+is hot. Be careful not to burn yourself.
+
+AT-05071
+
+B: INSTALLATION
+1) Check the control valve body for dust and other
+foreign matter.
+2) Attach the control valve strainer to the control
+valve body.
+NOTE:
+Use a new control valve strainer.
+(1) Apply ATF to the entire perimeter of the Oring on the control valve strainer.
+
+AT-03117
+
+6) Tighten the drain plug (ATF).
+
+CAUTION:
+When applying ATF, avoid adhesion of dust
+and foreign matter on the O-ring.
+(2) Install the control valve strainer to the control valve body from the O-ring side.
+
+NOTE:
+Use a new gasket.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+7) Remove the oil pan.
+CAUTION:
+Be careful not to allow foreign matter such as
+dust or dirt to enter the oil pan.
+
+CAUTION:
+If the control valve strainer is pushed in at an
+angle, the O-ring may be damaged. Be sure to
+push in the control valve strainer straight to install.
+(3) Tighten the three bolts.
+Tightening torque:
+4.6 N·m (0.5 kgf-m, 3.4 ft-lb)
+
+AT-03118
+
+8) Remove the magnet.
+9) Clean the magnet.
+10) Completely remove the remaining liquid gasket
+on the transmission case and oil pan.
+
+4AT-60
+
+AT-05071
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Valve Strainer
+AUTOMATIC TRANSMISSION
+
+3) Attach the magnet at the specified position of the
+oil pan.
+
+11) Check the ATF level. <Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+
+C: INSPECTION
+Check the control valve strainer for holes, damages
+or adhesion of dust and other foreign particles.
+
+AT-02743
+
+4) Apply proper amount of liquid gasket to the entire oil pan mating surface.
+Liquid gasket:
+THREE BOND 1217B (Part No. K0877YA020)
+or equivalent
+
+AT-02742
+
+5) Fill the three holes aside from the bolt holes in
+the transmission case, with liquid gasket.
+Liquid gasket:
+THREE BOND 1217B (Part No. K0877YA020)
+or equivalent
+
+AT-05070
+
+6) Install the oil pan by equally tightening the bolts.
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+7) Lower the vehicle.
+8) Connect the ground cable to battery.
+9) Fill ATF from the oil charge pipe. <Ref. to 4AT27, Automatic Transmission Fluid.>
+10) Bleed the air of control valve. <Ref. to 4AT-65,
+PROCEDURE, Air Bleeding of Control Valve.>
+
+4AT-61
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Valve Body
+AUTOMATIC TRANSMISSION
+
+17.Control Valve Body
+
+11) Disconnect the control valve connector.
+
+A: REMOVAL
+1) Set the vehicle on a lift.
+2) Disconnect the ground cable from battery.
+3) Lift up the vehicle.
+4) Clean the transmission exterior.
+5) Remove the drain plug (ATF) to drain ATF.
+CAUTION:
+Directly after the vehicle has been running or
+the engine has been long idle running, the ATF
+is hot. Be careful not to burn yourself.
+
+AT-04838
+
+12) Remove the oil cooler pipe.
+
+AT-03117
+
+AT-00059
+
+6) Tighten the drain plug (ATF).
+
+13) Remove the control valve body.
+
+NOTE:
+Use a new gasket.
+
+NOTE:
+The control valve body is replaced as an assembly
+only, because it is a non-disassembly part.
+
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+7) Remove the oil pan.
+CAUTION:
+Be careful not to allow foreign matter such as
+dust or dirt to enter the oil pan.
+
+AT-05072
+
+AT-03118
+
+8) Remove the magnet.
+9) Clean the magnet.
+10) Completely remove the remaining liquid gasket
+on the transmission case and oil pan.
+
+4AT-62
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Valve Body
+AUTOMATIC TRANSMISSION
+
+B: INSTALLATION
+1) Check the control valve body for dust and other
+foreign matter.
+2) Temporarily attach the control valve body to the
+transmission.
+3) Install the oil cooler pipe.
+
+6) Attach the magnet at the specified position of the
+oil pan.
+
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+
+AT-02743
+
+7) Apply proper amount of liquid gasket to the entire oil pan mating surface.
+Liquid gasket:
+THREE BOND 1217B (Part No. K0877YA020)
+or equivalent
+AT-00059
+
+4) Tighten the bolts equally.
+Tightening torque:
+8 N·m (0.8 kgf-m, 5.9 ft-lb)
+(A) (2)
+
+(2)
+
+(2)
+
+(2)
+(2)
+
+(2)
+
+(2)
+
+(2)
+
+(1)
+
+(2)
+
+(1)
+
+(2)
+
+AT-02742
+
+8) Fill the three holes aside from the bolt holes in
+the transmission case, with liquid gasket.
+
+(2)
+AT-05073
+
+Liquid gasket:
+THREE BOND 1217B (Part No. K0877YA020)
+or equivalent
+
+(A) Transmission ground
+Bolt length mm (in)
+(1) 35 (1.38)
+(2) 30 (1.18)
+
+5) Connect the control valve connector.
+
+AT-05070
+
+9) Install the oil pan by equally tightening the bolts.
+
+AT-04838
+
+Tightening torque:
+5 N·m (0.5 kgf-m, 3.7 ft-lb)
+10) Lower the vehicle.
+11) Connect the ground cable to battery.
+12) Fill ATF from the oil charge pipe. <Ref. to 4AT27, Automatic Transmission Fluid.>
+13) Bleed the air of control valve. <Ref. to 4AT-65,
+PROCEDURE, Air Bleeding of Control Valve.>
+
+4AT-63
+
+12FO_US.book
+
+64 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Control Valve Body
+AUTOMATIC TRANSMISSION
+
+14) Check the ATF level. <Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+15) Perform the diagnosis again. <Ref. to 4AT(diag)-20, PROCEDURE, Learning Control.>
+
+C: INSPECTION
+Check parts for holes, damages or adhesion of
+dust and other foreign particles
+
+4AT-64
+

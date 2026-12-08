@@ -1,0 +1,673 @@
+12FO_US.book
+
+112 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+25.Fuel Tank
+A: REMOVAL
+WARNING:
+Place “NO OPEN FLAMES” signs near the working area.
+CAUTION:
+Be careful not to spill fuel.
+1) Release the fuel pressure. <Ref. to FU(H4DO)-109, RELEASING OF FUEL PRESSURE, PROCEDURE,
+Fuel.>
+2) Drain fuel. <Ref. to FU(H4DO)-109, DRAINING FUEL (WITH SUBARU SELECT MONITOR), PROCEDURE, Fuel.>
+3) Disconnect the ground cable from battery.
+
+SC-02510
+
+4) Remove the rear seat cushion. <Ref. to SE-16, REMOVAL, Rear Seat.>
+5) Remove the service hole cover of fuel pump.
+(1) Disconnect fuel pump connector (A), and remove clip (B).
+(2) Remove the screw (C).
+(3) Push the grommet (D) down and remove the service hole cover.
+
+(B)
+(A)
+(D)
+(C)
+
+(C)
+
+FU-06479
+
+FU(H4DO)-112
+
+12FO_US.book
+
+113 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Remove the service hole cover of fuel sub level sensor.
+
+FU-06478
+
+7) Disconnect the quick connector on the fuel delivery tube. <Ref. to FU(H4DO)-158, REMOVAL, Fuel Delivery and Evaporation Lines.>
+
+FU-06023
+
+8) Remove the rear wheels.
+9) Lift up the vehicle.
+
+FU(H4DO)-113
+
+12FO_US.book
+
+114 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+10) Remove the rear ABS wheel speed sensor from the rear housing.
+LH
+
+RH
+
+FU-06024
+
+11) Remove the rear brake hose bracket from rear housing.
+LH
+
+RH
+
+FU-06025
+
+FU(H4DO)-114
+
+12FO_US.book
+
+115 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+12) Remove the rear disc brake assembly and tie it to the body side of the vehicle.
+LH
+
+RH
+
+FU-06026
+
+13) Remove the parking brake cable from parking brake assembly. <Ref. to PB-6, REMOVAL, Parking Brake
+Assembly (Rear Disc Brake).>
+14) Remove the rear exhaust pipe and muffler. <Ref. to EX(H4DO)-13, REMOVAL, Rear Exhaust Pipe.>
+<Ref. to EX(H4DO)-16, REMOVAL, Muffler.>
+15) Remove the propeller shaft. <Ref. to DS-10, REMOVAL, Propeller Shaft.>
+
+FU(H4DO)-115
+
+12FO_US.book
+
+116 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+16) Remove the heat shield cover and fuel tank protector.
+
+FU-06678
+
+17) Disconnect the connector from the rear ABS wheel speed sensor.
+
+FU-06028
+
+FU(H4DO)-116
+
+12FO_US.book
+
+117 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+18) Remove the rear suspension assembly.
+WARNING:
+A helper is required to perform this work.
+(1) Support the rear suspension assembly with a transmission jack.
+(2) Remove the bolt and nut which secures rear shock absorber to rear suspension arm.
+LH
+
+RH
+
+FU-06030
+
+(3) Remove the bolts which secure the rear suspension assembly to the body.
+
+FU-06031
+
+(4) Remove the rear suspension assembly.
+
+FU(H4DO)-117
+
+12FO_US.book
+
+118 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+19) Remove the parking brake cable clamp from the body.
+
+FU-06032
+
+20) Disconnect the evaporation hose from the fuel tank.
+
+FU-06033
+
+FU(H4DO)-118
+
+12FO_US.book
+
+119 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+21) Disconnect the fuel filler hose from the fuel filler pipe assembly.
+
+FU-06034
+
+FU(H4DO)-119
+
+12FO_US.book
+
+120 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+22) Disconnect the quick connector of the evaporation hose from the evaporation pipe.
+NOTE:
+Disconnect the quick connector as shown in the figure.
+
+(a)
+
+(a)
+(a)
+
+EC-02771
+
+(a)
+
+Retainer
+
+FU-06035
+
+FU(H4DO)-120
+
+12FO_US.book
+
+121 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+23) Support the fuel tank with a transmission jack, remove the fuel tank band, and remove the fuel tank from
+the vehicle.
+WARNING:
+• A helper is required to perform this work.
+• Fuel may remain in the fuel tank. This will cause the left and right sides to be unbalanced. Be careful not to drop the fuel tank.
+
+FU-06675
+
+FU(H4DO)-121
+
+12FO_US.book
+
+122 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+B: INSTALLATION
+1) Support the fuel tank with a transmission jack, set the fuel tank and the fuel tank band in place, and temporarily tighten the bolts of the fuel tank band.
+WARNING:
+A helper is required to perform this work.
+
+FU-06675
+
+FU(H4DO)-122
+
+12FO_US.book
+
+123 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+2) Connect the quick connector of the evaporation hose to the evaporation pipe.
+CAUTION:
+• Check that there is no damage or dust on the quick connector. If necessary, clean the seal surface
+of the pipe.
+• When connecting the quick connector, securely insert the pipe all the way before locking the retainer.
+• When it is difficult to lock the retainer, make sure that the pipe is securely inserted.
+• Make sure that the quick connector is securely connected.
+
+(a)
+(a)
+
+(a)
+
+EC-02779
+
+(a)
+
+Retainer
+
+FU-06035
+
+FU(H4DO)-123
+
+12FO_US.book
+
+124 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Securely insert the fuel filler hose to the spool, and then install a clamp or clip as shown.
+Tightening torque:
+2.5 N·m (0.3 kgf-m, 1.8 ft-lb)
+
+FU-06034
+
+(2)
+
+(4)
+
+(3)
+
+(1)
+
+L/2
+
+L
+FU-06185
+
+(1)
+(2)
+
+Hose
+Clamp or clip
+
+(3)
+
+Spool
+
+FU(H4DO)-124
+
+(4)
+
+Pipe
+
+12FO_US.book
+
+125 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+4) Connect the evaporation hose to fuel tank.
+
+FU-06033
+
+5) Tighten the bolts of the fuel tank band in the order shown in the figure.
+Tightening torque:
+33 N·m (3.4 kgf-m, 24.3 ft-lb)
+
+2
+
+1
+
+4
+3
+
+FU-06676
+
+FU(H4DO)-125
+
+12FO_US.book
+
+126 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+6) Install the parking brake cable clamp to the body.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+FU-06032
+
+7) Install the rear suspension assembly.
+WARNING:
+A helper is required to perform this work.
+(1) Support the rear suspension assembly with a transmission jack.
+(2) Support the rear suspension assembly and install the rear suspension assembly to the body.
+Tightening torque:
+T1: 70 N·m (7.1 kgf-m, 51.6 ft-lb)
+T2: 145 N·m (14.8 kgf-m, 106.9 ft-lb)
+T1
+T2
+
+T1
+T2
+
+T2
+
+T2
+
+FU-06039
+
+FU(H4DO)-126
+
+12FO_US.book
+
+127 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+(3) Install the rear shock absorber to the rear suspension arm.
+NOTE:
+Use a new self-locking nut.
+Tightening torque:
+120 N·m (12.2 kgf-m, 88.5 ft-lb)
+LH
+
+RH
+
+FU-06030
+
+8) Connect the connector to the rear ABS wheel speed sensor.
+
+FU-06028
+
+FU(H4DO)-127
+
+12FO_US.book
+
+128 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+9) Install the heat shield cover.
+Tightening torque:
+18 N·m (1.8 kgf-m, 13.3 ft-lb)
+10) Install the fuel tank protector.
+NOTE:
+Use a new self-locking nut.
+Tightening torque:
+Nut: 9 N·m (0.9 kgf-m, 6.6 ft-lb)
+Bolt: 18 N·m (1.8 kgf-m, 13.3 ft-lb)
+
+(A)
+
+)A(
+
+(A)
+
+)A(
+
+FU-06677
+
+(A)
+
+Self-locking nut
+
+11) Install the propeller shaft. <Ref. to DS-11, INSTALLATION, Propeller Shaft.>
+12) Install the rear exhaust pipe and muffler. <Ref. to EX(H4DO)-14, INSTALLATION, Rear Exhaust Pipe.>
+<Ref. to EX(H4DO)-17, INSTALLATION, Muffler.>
+13) Lower the vehicle.
+14) Connect the parking brake cable to the parking brake assembly. <Ref. to PB-7, INSTALLATION, Parking
+Brake Assembly (Rear Disc Brake).>
+
+FU(H4DO)-128
+
+12FO_US.book
+
+129 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+15) Install the rear disc brake assembly.
+Tightening torque:
+66 N·m (6.7 kgf-m, 48.7 ft-lb)
+LH
+
+RH
+
+FU-06068
+
+16) Install the rear brake hose bracket to the rear housing.
+Tightening torque:
+33 N·m (3.4 kgf-m, 24.3 ft-lb)
+LH
+
+RH
+
+FU-06025
+
+FU(H4DO)-129
+
+12FO_US.book
+
+130 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+17) Attach the rear ABS wheel speed sensor to the rear housing.
+NOTE:
+Prevent the harness identification (line) from being twisted when installing. (RH: Aqua line, LH: Brown line)
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+LH
+
+RH
+
+FU-06024
+
+18) Install the rear wheels.
+Tightening torque:
+100 N·m (10.2 kgf-m, 73.8 ft-lb)
+19) Connect the quick connector of the fuel delivery tube. <Ref. to FU(H4DO)-165, INSTALLATION, Fuel
+Delivery and Evaporation Lines.>
+
+FU-06023
+
+FU(H4DO)-130
+
+12FO_US.book
+
+131 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+20) Install the service hole cover of fuel sub level sensor.
+
+FU-06478
+
+21) Attach the service hole cover of the fuel pump, and attach the connector and clip.
+
+(B)
+(A)
+(D)
+(C)
+
+(C)
+
+FU-06479
+
+(A)
+
+Connector
+
+(B)
+
+Clip
+
+(C)
+
+Screw
+
+(D)
+
+Grommet
+
+22) Install the rear seat cushion. <Ref. to SE-18, INSTALLATION, Rear Seat.>
+
+FU(H4DO)-131
+
+12FO_US.book
+
+132 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Tank
+FUEL INJECTION (FUEL SYSTEMS)
+
+23) Connect the battery ground terminal.
+
+SC-02510
+
+24) Inspect the wheel alignment and adjust if necessary.
+
+C: INSPECTION
+1) Check that the fuel tank and fuel pipe have no deformation, cracks and other damages.
+2) Check that the fuel hose has no cracks, damage or loose part.
+
+FU(H4DO)-132
+

@@ -1,0 +1,241 @@
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant
+COOLING
+
+3. Engine Coolant
+A: REPLACEMENT
+1. DRAINING OF ENGINE COOLANT
+1) Lift up the vehicle.
+2) Remove the under cover RH. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+3) Remove the drain plug to drain engine coolant into container.
+NOTE:
+Remove the radiator cap so that engine coolant will drain faster.
+
+CO-02787
+
+4) Install the drain plug.
+5) Install the under cover RH. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+
+2. FILLING OF ENGINE COOLANT
+1) Pour cooling system conditioner through the filler neck.
+Cooling system protective agent:
+Refer to “SPECIFICATION” for cooling system protective agent. <Ref. to CO(H4DO)-2, SPECIFICATION, General Description.>
+2) Pour engine coolant into the radiator up to the filler neck position.
+Recommended engine coolant:
+Refer to “SPECIFICATION” for recommended engine coolant. <Ref. to CO(H4DO)-2, SPECIFICATION, General Description.>
+Engine coolant level:
+Refer to “SPECIFICATION” for engine coolant level. <Ref. to CO(H4DO)-2, SPECIFICATION, General Description.>
+Engine coolant concentration:
+Refer to “ADJUSTMENT” for the recommended engine coolant concentration. <Ref. to CO(H4DO)14, ADJUSTMENT, Engine Coolant.>
+NOTE:
+The SUBARU Super Coolant contains anti-freeze and anti-rust agents, and is especially made for Subaru
+engines with an aluminum cylinder block. Be sure to use SUBARU Super Coolant, since other coolant may
+cause corrosion.
+
+CO(H4DO)-13
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Coolant
+COOLING
+
+3) Fill engine coolant into the reservoir tank up to “FULL” level.
+
+FULL
+FULL
+
+LOW
+LOW
+
+CO-02799
+
+4) Close the radiator cap and start the engine. Race 5 to 6 times at 3,000 rpm or less, then stop the engine.
+(Complete this operation within 40 seconds.)
+5) Wait for one minute after the engine stops, and open the radiator cap. If the engine coolant level drops,
+add engine coolant into radiator up to the filler neck position.
+6) Perform the procedures 4) and 5) again.
+7) Attach the radiator cap and reservoir tank cap properly.
+8) Start the engine and operate the heater at maximum hot position and the blower speed setting to “LO”.
+9) Run the engine at 2,000 rpm or less until radiator fan starts and stops.
+NOTE:
+Be careful with the engine coolant temperature to prevent overheating.
+10) Stop the engine and wait until the engine coolant temperature lowers to 30°C (86°F) or less.
+11) Open the radiator cap. If the engine coolant level drops, add engine coolant into the radiator up to the filler neck position and the reservoir tank to “FULL” level.
+12) Attach the radiator cap correctly.
+13) Set the heater setting to maximum hot position and the blower speed setting to “LO” and start the engine.
+Perform racing at 3,000 rpm or less. If the flowing sound is heard from heater core at this time, perform the
+procedures from 9) again.
+
+B: ADJUSTMENT
+1. PROCEDURE TO ADJUST THE SUBARU SUPER COOLANT CONCENTRATION
+CAUTION:
+Use the SUBARU Super Coolant with a 50 — 60% concentration in order to obtain maximum antifreeze and anti-rust performance.
+To adjust the concentration of SUBARU Super Coolant according to temperature, find the proper SUBARU
+Super Coolant concentration in the table, and add dilution water to the SUBARU Super Coolant (concentrated type) until it reaches the proper dilution.
+Relationship of SUBARU Super Coolant concentration and freezing temperature
+SUBARU Super Coolant concentration
+50%
+55%
+Freezing temperature
+–36°C (–33°F)
+–41°C (–42°F)
+
+60%
+–50°C (–58°F)
+
+Engine coolant and diluting water:
+Refer to “SPECIFICATION” for recommended engine coolant and diluting water. <Ref. to
+CO(H4DO)-2, SPECIFICATION, General Description.>
+
+CO(H4DO)-14
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Water Pump
+COOLING
+
+4. Water Pump
+A: REMOVAL
+1. WATER PUMP PULLEY
+1) Disconnect the ground cable from battery.
+
+SC-02510
+
+2) Remove the V-belts. <Ref. to ME(H4DO)-70, REMOVAL, V-belt.>
+3) Remove the main fan motor assembly. <Ref. to CO(H4DO)-34, REMOVAL, Radiator Main Fan and Fan
+Motor.>
+4) Lift up the vehicle.
+5) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+6) Remove the water pump pulley using the ST.
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA030 PULLEY WRENCH PIN SET
+ST2
+
+ST1
+
+CO-02800
+
+CO(H4DO)-15
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Water Pump
+COOLING
+
+2. WATER PUMP
+1) Drain engine coolant. <Ref. to CO(H4DO)-13, DRAINING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+2) Remove the water pump pulley. <Ref. to CO(H4DO)-15, WATER PUMP PULLEY, REMOVAL, Water
+Pump.>
+3) Remove the front exhaust pipe. <Ref. to EX(H4DO)-5, REMOVAL, Front Exhaust Pipe.>
+4) Remove the water pump from the oil pan upper.
+
+CO-02893
+
+B: INSTALLATION
+1. WATER PUMP PULLEY
+1) Using the ST, install the water pump pulley.
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA030 PULLEY WRENCH PIN SET
+Tightening torque:
+14 N·m (1.4 kgf-m, 10.3 ft-lb)
+ST2
+
+ST1
+
+CO-02800
+
+2) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+3) Lower the vehicle.
+
+CO(H4DO)-16
+
+12FO_US.book
+
+17 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Water Pump
+COOLING
+
+4) Install the main fan motor assembly. <Ref. to CO(H4DO)-35, INSTALLATION, Radiator Main Fan and Fan
+Motor.>
+5) Install the V-belts. <Ref. to ME(H4DO)-73, INSTALLATION, V-belt.>
+6) Connect the battery ground terminal.
+
+SC-02510
+
+2. WATER PUMP
+1) Install the water pump to oil pan upper.
+NOTE:
+Use a new gasket.
+Tightening torque:
+6.4 N·m (0.7 kgf-m, 4.7 ft-lb)
+
+CO-02893
+
+2) Install the front exhaust pipe. <Ref. to EX(H4DO)-8, INSTALLATION, Front Exhaust Pipe.>
+3) Install the water pump pulley. <Ref. to CO(H4DO)-16, WATER PUMP PULLEY, INSTALLATION, Water
+Pump.>
+4) Fill engine coolant. <Ref. to CO(H4DO)-13, FILLING OF ENGINE COOLANT, REPLACEMENT, Engine
+Coolant.>
+
+CO(H4DO)-17
+
+12FO_US.book
+
+18 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Water Pump
+COOLING
+
+C: INSPECTION
+1) Check the water pump bearing for smooth rotation.
+2) Check the water pump pulley for abnormalities.
+3) Make sure the impeller is not abnormally deformed or damaged.
+
+CO(H4DO)-18
+

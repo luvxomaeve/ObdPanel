@@ -1,0 +1,1055 @@
+12FO_US.book
+
+156 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AV:DTC P0223 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT
+HIGH
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-95, DTC P0223 THROTTLE/PEDAL POSITION SENSOR/SWITCH “B” CIRCUIT HIGH, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+• Improper idling
+• Poor driving performance
+• Engine stalls.
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+BATTERY
+SBF-7
+ELECTRONIC THROTTLE
+CONTROL RELAY
+
+FUSE
+B220 (RELAY BLOCK)
+
+B220
+
+15A
+
+29
+31
+32
+30
+
+22
+
+21
+
+4
+
+3
+
+MAIN RELAY
+
+B17
+
+B7
+
+B220
+
+E
+
+ECM
+D: B137
+
+A28
+
+D3
+A4
+D1
+A3
+A6
+
+C4
+
+C: B136
+
+A18
+
+B: B135
+
+A19
+A1
+A2
+A29
+
+A: B134
+
+25
+
+24
+
+40
+34
+35
+36
+
+28
+39
+38
+6
+
+B122
+
+*
+*
+
+B21
+E2
+
+6
+
+4
+
+5
+1
+2
+3
+
+* : TERMINAL No. OPTIONAL ARRANGEMENT
+E
+ELECTRONIC THROTTLE
+CONTROL
+
+E
+
+E57
+
+E57
+
+B122
+
+1 2 3 4 5 6
+
+1 2 3 4
+5 6 7 8
+
+A: B134
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+B135
+
+B21
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+B:
+
+C:
+
+B220
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+B136
+
+1
+2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+D:
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+B137
+
+1 2 3 4
+5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23
+24 25
+26 27
+28 29
+30 31
+
+EN-08727
+
+EN(H4DOTC)(diag)-156
+
+12FO_US.book
+
+157 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+Step
+Check
+Yes
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 2.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+electronic throttle control.
+3) Measure the resistance of harness between
+ECM and electronic throttle control connector.
+Connector & terminal
+(B134) No. 28 — (E57) No. 4:
+(B134) No. 29 — (E57) No. 3:
+
+2
+
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 5 Ω? Go to step 3.
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Connect the connector to ECM.
+2) Measure the resistance between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 3 — Engine ground:
+
+3
+
+CHECK HARNESS BETWEEN ECM AND
+Is the voltage 5 V or more?
+ELECTRONIC THROTTLE CONTROL CONNECTOR.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between electronic
+throttle control connector and engine ground.
+Connector & terminal
+(E57) No. 4 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+ELECTRONIC THROTTLE CONTROL CON- more?
+NECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from ECM.
+3) Measure the resistance between ECM connectors.
+Connector & terminal
+(B134) No. 19 — (B134) No. 28:
+
+4
+
+EN(H4DOTC)(diag)-157
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+
+Repair the poor
+contact of electronic throttle control connector.
+Replace the electronic throttle control if defective.
+<Ref. to
+FU(H4DOTC)-15,
+Throttle Body.>
+
+No
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and electronic throttle control
+connector
+• Poor contact of
+coupling connector
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and engine
+ground
+• Poor contact of
+ECM connector
+• Poor contact of
+coupling connector
+Go to step 4.
+
+Repair the short
+circuit to power in
+harness between
+ECM and electronic throttle control connector.
+
+12FO_US.book
+
+158 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AW:DTC P0230 FUEL PUMP PRIMARY CIRCUIT
+DTC DETECTING CONDITION:
+• Detected when two consecutive driving cycles with fault occur.
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-97, DTC P0230 FUEL PUMP PRIMARY CIRCUIT, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+BATTERY
+No. 11
+14
+
+13
+FUEL PUMP
+RELAY B220
+
+4
+
+B97
+
+10
+
+R1
+
+E
+FUEL PUMP
+CONTROL UNIT
+
+1
+
+5
+
+R1
+6
+5
+
+R15
+
+B97
+
+6
+
+B10
+C33
+
+R57
+
+5
+
+5
+
+9
+8
+
+6
+
+7
+
+R122
+
+FUEL
+PUMP
+
+ECM
+
+R58
+
+B: B135
+
+M
+
+E
+
+C: B136
+
+B220
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+R58
+
+R122
+
+1 2
+3 4
+5 6
+
+1 2
+3 4
+5 6 7 8 9 10
+
+B:
+
+B135
+
+1 2
+3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17 18 19
+20 21 22 23
+24 25
+26 27
+32 33
+34 35
+28 29 30 31
+
+R57
+
+B97
+
+1 2
+3 4 5
+6 7 8 9 10 11 12
+
+1 2 3 4 5
+6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22 23 24
+
+EN(H4DOTC)(diag)-158
+
+C: B136
+1 2 3 4
+5 6
+7 8 9 10 11 12 13 14 15 16
+17 18 19 20 21 22 23 24 25 26 27
+28 29 30
+31 32 33 34 35
+
+EN-08896
+
+12FO_US.book
+
+159 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+Check
+CHECK POWER SUPPLY CIRCUIT TO FUEL Is the voltage 10 V or more?
+PUMP CONTROL UNIT.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connector from fuel pump
+control unit.
+3) Turn the ignition switch to ON.
+4) Measure the voltage between fuel pump
+control unit and chassis ground.
+Connector & terminal
+(R122) No. 10 (+) — Chassis ground (–):
+
+Yes
+Go to step 2.
+
+CHECK GROUND CIRCUIT OF FUEL PUMP Is the resistance less than 5 Ω? Go to step 3.
+CONTROL UNIT.
+1) Turn the ignition switch to OFF.
+2) Measure the resistance of harness between
+fuel pump control unit connector and chassis
+ground.
+Connector & terminal
+(R122) No. 5 — Chassis ground:
+CHECK HARNESS BETWEEN FUEL PUMP Is the resistance less than 1 Ω? Go to step 4.
+CONTROL UNIT AND FUEL PUMP CONNECTOR.
+1) Disconnect the connector from fuel pump.
+2) Measure the resistance of harness between
+fuel pump control unit and fuel pump connector.
+Connector & terminal
+(R122) No. 7 — (R58) No. 5:
+(R122) No. 6 — (R58) No. 6:
+
+CHECK HARNESS BETWEEN FUEL PUMP Is the resistance 1 MΩ or
+Go to step 5.
+CONTROL UNIT AND FUEL PUMP CONNEC- more?
+TOR.
+Measure the resistance between fuel pump
+control unit connector and chassis ground.
+Connector & terminal
+(R122) No. 7 — Chassis ground:
+(R122) No. 6 — Chassis ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 6.
+FUEL PUMP CONTROL UNIT CONNECTOR.
+1) Disconnect the connector from ECM.
+2) Measure the resistance of harness between
+ECM and fuel pump control unit connector.
+Connector & terminal
+(B135) No. 10 — (R122) No. 9:
+(B136) No. 33 — (R122) No. 8:
+
+EN(H4DOTC)(diag)-159
+
+No
+Repair the power
+supply circuit.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit or
+short circuit to
+ground in harness
+between fuel pump
+relay
+connector
+and fuel pump control unit connector
+• Poor contact of
+fuel pump relay
+connector
+• Poor contact of
+coupling connector
+Repair the open
+circuit in harness
+between fuel pump
+control unit connector and chassis
+ground.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+fuel pump control
+unit connector and
+fuel pump connector
+• Poor contact of
+coupling connector
+Repair the short
+circuit to ground in
+harness between
+fuel pump control
+unit connector and
+fuel pump connector.
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit in
+harness between
+ECM and fuel
+pump control unit
+connector
+• Poor contact of
+coupling connector
+
+12FO_US.book
+
+160 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+6
+
+7
+
+8
+
+Step
+Check
+Yes
+No
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 7.
+Repair the short
+FUEL PUMP CONTROL UNIT CONNECTOR. more?
+circuit to ground in
+Measure the resistance between fuel pump
+harness between
+control unit connector and chassis ground.
+ECM and fuel
+Connector & terminal
+pump control unit
+(R122) No. 9 — Chassis ground:
+connector.
+(R122) No. 8 — Chassis ground:
+CHECK FOR POOR CONTACT.
+Is there poor contact of ECM or Repair the poor
+Go to step 8.
+Check for poor contact of ECM and fuel pump fuel pump control unit connec- contact of ECM or
+control unit connector.
+tor?
+fuel pump control
+unit connector.
+CHECK EXPERIENCE OF RUNNING OUT OF Has the vehicle experienced
+Finish the diagno- Replace the fuel
+pump control unit.
+FUEL.
+running out of fuel?
+sis.
+<Ref. to
+NOTE:
+DTC may be re- FU(H4DOTC)-64,
+corded as a result Fuel Pump Control
+of fuel pump idling Unit.>
+while running out
+of fuel.
+
+EN(H4DOTC)(diag)-160
+
+12FO_US.book
+
+161 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AX:DTC P0244 TURBO/SUPER CHARGER WASTEGATE SOLENOID “A”
+RANGE/PERFORMANCE
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-99, DTC P0244 TURBO/SUPER CHARGER WASTEGATE SOLENOID “A” RANGE/PERFORMANCE, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+1
+
+2
+
+Step
+Check
+CHECK FOR ANY OTHER DTC ON DISPLAY. Is any other DTC displayed?
+
+CHECK WASTEGATE ACTUATOR PIPING
+AND WASTEGATE CONTROL SOLENOID
+VALVE PIPING.
+
+Are there any damage or disconnection of hose in wastegate actuator piping or
+wastegate control solenoid
+valve piping?
+
+EN(H4DOTC)(diag)-161
+
+Yes
+No
+Check the appro- Go to step 2.
+priate DTC using
+the “List of Diagnostic Trouble
+Code (DTC)”.
+<Ref. to
+EN(H4DOTC)(diag
+)-80, List of Diagnostic Trouble
+Code (DTC).>
+Connect the
+Replace the wastewastegate actuator gate control solepipe or wastegate noid valve. <Ref. to
+control solenoid
+FU(H4DOTC)-51,
+valve pipe properly. Wastegate Control
+If defective,
+Solenoid Valve.>
+replace the hose.
+
+12FO_US.book
+
+162 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+AY:DTC P0245 TURBO/SUPER CHARGER WASTEGATE SOLENOID “A” LOW
+DTC DETECTING CONDITION:
+• Immediately at fault recognition
+• GENERAL DESCRIPTION <Ref. to GD(H4DOTC)-101, DTC P0245 TURBO/SUPER CHARGER
+WASTEGATE SOLENOID “A” LOW, Diagnostic Trouble Code (DTC) Detecting Criteria.>
+TROUBLE SYMPTOM:
+Poor driving performance
+CAUTION:
+After servicing or replacing faulty parts, perform Clear Memory Mode <Ref. to EN(H4DOTC)(diag)-55,
+OPERATION, Clear Memory Mode.>, and Inspection Mode <Ref. to EN(H4DOTC)(diag)-43, PROCEDURE, Inspection Mode.>.
+WIRING DIAGRAM:
+B220
+
+MAIN RELAY
+
+FUSE
+(RELAY BLOCK)
+15A
+
+21
+22
+
+BATTERY
+B220
+
+SBF-7
+
+4
+
+3
+
+23
+24
+B220
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+10
+11 12
+
+13
+14
+15 16
+
+17
+18
+19 20
+
+21
+22
+23 24
+
+25
+26
+27 28
+
+29
+30
+31 32
+
+33
+34
+35 36
+
+37
+38
+39 40
+
+E
+B134
+
+ECM
+
+33
+
+B134
+
+1 2 3 4 5 6 7
+8 9 10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25 26 27
+33 34
+28 29 30 31 32
+
+E64
+
+B21
+
+1 2 3 4 5 6 7 8 9 10 11
+12 13 14 15 16 17 18 19 20 21 22
+23 24 25 26 27 28 29 30 31 32 33
+
+48
+50
+
+B21
+E2
+
+34 35 36 37 38 39 40 41
+42 43
+44 45
+46 47
+48 49 50 51 52 53 54
+
+1
+2
+
+E64
+
+WASTEGATE CONTROL
+SOLENOID VALVE
+
+EN-08729
+
+EN(H4DOTC)(diag)-162
+
+12FO_US.book
+
+163 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Diagnostic Procedure with Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Step
+CHECK OUTPUT SIGNAL OF ECM.
+1) Turn the ignition switch to ON.
+2) Measure the voltage between ECM and
+chassis ground.
+Connector & terminal
+(B134) No. 33 (+) — Chassis ground (–):
+CHECK FOR POOR CONTACT.
+Check for poor contact of ECM connector.
+
+Check
+Is the voltage 10 V or more?
+
+Yes
+Go to step 2.
+
+No
+Go to step 3.
+
+Is there poor contact of ECM
+connector?
+
+Repair the poor
+contact of ECM
+connector.
+
+Even if DTC is
+detected, the circuit has returned to
+a normal condition
+at this time. Reproduce the failure,
+and then perform
+the diagnosis
+again.
+NOTE:
+In this case, temporary open or
+short circuit of harness or temporary
+poor contact of
+connector may be
+the cause.
+Repair the power
+supply circuit.
+
+CHECK POWER SUPPLY TO WASTEGATE Is the voltage 10 V or more?
+Go to step 4.
+CONTROL SOLENOID VALVE.
+Measure the voltage between wastegate control solenoid valve connector and engine
+ground.
+Connector & terminal
+(E64) No. 1 (+) — Engine ground (–):
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance 1 MΩ or
+Go to step 5.
+WASTEGATE CONTROL SOLENOID VALVE more?
+CONNECTOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the connectors from ECM and
+wastegate control solenoid valve.
+3) Measure the resistance between wastegate
+control solenoid valve connector and engine
+ground.
+Connector & terminal
+(E64) No. 2 — Engine ground:
+CHECK HARNESS BETWEEN ECM AND
+Is the resistance less than 1 Ω? Go to step 6.
+WASTEGATE CONTROL SOLENOID VALVE
+CONNECTOR.
+Measure the resistance of harness between
+ECM and wastegate control solenoid valve connector.
+Connector & terminal
+(B134) No. 33 — (E64) No. 2:
+
+EN(H4DOTC)(diag)-163
+
+Repair ground
+short circuit of harness between
+ECM and wastegate control solenoid valve
+connector.
+
+Repair the harness
+and connector.
+NOTE:
+In this case, repair
+the following item:
+• Open circuit of
+harness between
+ECM and wastegate control solenoid
+valve
+connector
+• Poor contact of
+coupling connector
+

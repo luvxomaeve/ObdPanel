@@ -1,0 +1,681 @@
+12FO_US.book
+
+10 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Switch (Light)
+LIGHTING SYSTEM
+
+9. Combination Switch (Light)
+
+7) Remove the screws which secure the switch,
+then remove the combination switch.
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the screws and remove the steering
+column cover lower.
+
+OFF
+
+OFF
+
+LI-00331
+
+B: INSTALLATION
+Install each part in the reverse order of removal.
+
+C: INSPECTION
+
+WW-00547
+
+3) Remove the harness cover lock.
+4) Remove the screws and detach the knee protector.
+
+1) Disconnect the combination switch connector.
+2) Check the resistance between combination
+switch terminals.
+
+LI-01143
+
+5) Remove the mounting screws of steering column cover upper.
+
+8
+17
+
+7 6 5 4 3
+2
+16 15 14 13 12 11 10
+
+1
+9
+
+LI-00434
+LI-01144
+
+6) Disconnect the connector from combination
+switch.
+
+3) Replace the combination switch (light) if the inspection result of each switch is not within the standard value.
+
+LI-10
+
+12FO_US.book
+
+11 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Combination Switch (Light)
+LIGHTING SYSTEM
+
+1. LIGHTING SWITCH
+Switch position
+OFF
+Tail
+Head
+
+Terminal No.
+—
+14 and 16
+13, 14 and 16
+
+Standard
+1 MΩ or more
+Less than 1 Ω
+Less than 1 Ω
+
+2. DIMMER & PASSING SWITCH
+Switch position
+Passing
+High beam
+
+Terminal No.
+7, 8 and 16
+7 and 16
+
+Standard
+Less than 1 Ω
+Less than 1 Ω
+
+3. TURN SIGNAL SWITCH
+Switch position
+Left
+Neutral
+Right
+
+Terminal No.
+1 and 2
+—
+3 and 2
+
+Standard
+Less than 1 Ω
+1 MΩ or more
+Less than 1 Ω
+
+4. FRONT FOG LIGHT SWITCH
+Switch position
+OFF
+ON
+
+Terminal No.
+11 and 10
+
+Standard
+1 MΩ or more
+Less than 1 Ω
+
+LI-11
+
+12FO_US.book
+
+12 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Auto Headlight Beam Leveler System
+LIGHTING SYSTEM
+
+10.Auto Headlight Beam Leveler System
+A: WIRING DIAGRAM
+Refer to “Headlight Beam Leveler System” in the wiring diagram. <Ref. to WI-107, WIRING DIAGRAM,
+Headlight Beam Leveler System.>
+
+B: SPECIFICATION
+1. CONNECTOR TERMINAL ARRANGEMENT
+
+9
+
+8
+
+7
+
+6
+
+24
+
+23
+
+22
+
+21
+
+20
+
+19
+
+18
+
+17
+
+16
+
+15
+
+5
+
+4
+
+3
+
+2
+
+1
+
+14
+
+13
+
+12
+
+11
+
+10
+
+LI-00549
+
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+
+IG power supply
+Not used
+Headlights ON signal
+Not used
+Not used
+Indicator output
+Not used
+Not used
+
+(9)
+(10)
+(11)
+(12)
+(13)
+(14)
+(15)
+(16)
+
+GND
+Actuator power supply
+Not used
+Rear sensor power supply
+Not used
+Not used
+Not used
+Vehicle speed pulse input
+
+2. VEHICLE HEIGHT SENSOR UNIT TERMINAL LAYOUT
+
+(3)
+
+(2)
+
+(1)
+LI-00550
+
+(1) GND
+(2) Output
+(3) Power supply
+
+LI-12
+
+(17)
+(18)
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+
+Actuator control signal output
+Not used
+Rear sensor input
+Not used
+Rear sensor GND
+Not used
+Actuator GND
+Not used
+
+12FO_US.book
+
+13 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Auto Headlight Beam Leveler System
+LIGHTING SYSTEM
+
+C: INSPECTION
+1. SYMPTOM CHART
+• Beam level control does not function
+1
+2
+3
+
+4
+
+5
+
+6
+
+Step
+Check
+Yes
+CHECK INDICATOR OUTPUT.
+Does the warning indicator turn Go to step 2.
+Turn the ignition switch to ON.
+on for three seconds?
+CHECK INDICATOR OUTPUT.
+Does the warning indicator light Go to step 10.
+Leave the ignition switch to ON for 10 seconds. go off?
+CHECK OUTPUT VOLTAGE BETWEEN
+Is the voltage 5 V±0.25 V?
+Go to step 8.
+AUTO HEADLIGHT BEAM LEVELER CONTROL MODULE AND VEHICLE HEIGHT
+SENSOR.
+1) Disconnect the vehicle height sensor connector.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between the vehicle
+height sensor connector and chassis ground.
+Connector & terminal
+(R29) No. 3 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN AUTO HEAD- Is there continuity?
+Replace the auto
+LIGHT BEAM LEVELER CONTROL MODULE
+headlight beam
+AND VEHICLE HEIGHT SENSOR.
+leveler control
+1) Turn the ignition switch to OFF.
+module.
+2) Disconnect the auto headlight beam leveler
+control module connector.
+3) Measure the continuity between the auto
+headlight beam leveler control module connector and the vehicle height sensor connector.
+Connector & terminal
+(B150) No. 21 — (R29) No. 1:
+(B150) No. 19 — (R29) No. 2:
+(B150) No. 12 — (R29) No. 3:
+CHECK HARNESS BETWEEN BATTERY — Is the voltage 12 V?
+Replace the auto
+INDICATOR BULB — AUTO HEADLIGHT
+headlight beam
+BEAM LEVELER CONTROL MODULE.
+leveler control
+1) Disconnect the auto headlight beam leveler
+module.
+control module connector.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between auto headlight beam leveler control module and chassis
+ground.
+Connector & terminal
+(B150) No. 6 (+) — Chassis ground (–):
+CHECK INDICATOR BULB.
+Is there continuity?
+Go to step 7.
+1) Turn the ignition switch to OFF.
+2) Disconnect the combination meter connector.
+3) Measure the continuity between combination meter body terminals.
+Connector & terminal
+(i10) No. 2 — (i10) No. 7:
+
+LI-13
+
+No
+Go to step 5.
+Go to step 3.
+Go to step 4.
+
+Repair the open
+circuit and poor
+contact of the connector in the harness between the
+auto headlight
+beam leveler control module and
+vehicle height sensor.
+
+Go to step 6.
+
+Replace the meter
+case assembly.
+
+12FO_US.book
+
+14 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Auto Headlight Beam Leveler System
+LIGHTING SYSTEM
+
+7
+
+8
+
+9
+
+10
+
+Step
+Check
+CHECK HARNESS BETWEEN AUTO HEAD- Is there continuity?
+LIGHT BEAM LEVELER CONTROL MODULE
+AND INDICATOR BULB.
+1) Turn the ignition switch to OFF.
+2) Disconnect the auto headlight beam leveler
+control module connector.
+3) Disconnect the combination meter connector.
+4) Measure the continuity between the auto
+headlight beam leveler control module connector and the combination meter connector.
+Connector & terminal
+(B150) No. 6 — (i10) No. 7:
+CHECK VEHICLE HEIGHT SENSOR OUTIs the voltage 0.5 — 4.1 V?
+PUT SIGNAL.
+1) Connect three dry cell batteries (1.5 V) in
+series.
+2) Connect the (+) side of the battery to the No.
+3 terminal of the sensor body, and the (–) side of
+the battery to terminal No. 1, and apply a voltage of 4.5 V between terminals No. 3 — No. 1.
+3) With voltage applied, use a tester to measure the voltage between the No. 2 — No. 1 terminals when the sensor body link is moved
+slowly up and down.
+Connector & terminal
+Sensor body No. 2 (+) — No. 1 (–):
+CHECK HARNESS BETWEEN AUTO HEAD- Is there continuity?
+LIGHT BEAM LEVELER CONTROL MODULE
+AND VEHICLE HEIGHT SENSOR.
+1) Turn the ignition switch to OFF.
+2) Disconnect the auto headlight beam leveler
+control module connector.
+3) Measure the continuity between the auto
+headlight beam leveler control module connector and the vehicle height sensor connector.
+Connector & terminal
+(B150) No. 21 — (R29) No. 1:
+(B150) No. 19 — (R29) No. 2:
+(B150) No. 12 — (R29) No. 3:
+CHECK HEADLIGHT ON SIGNAL.
+Is the voltage 12 V?
+1) Disconnect the auto headlight beam leveler
+control module connector.
+2) Turn the ignition switch to ON.
+3) Turn the headlight switch to ON.
+4) Measure the voltage between auto headlight beam leveler control module connector
+and chassis ground.
+Connector & terminal
+(B150) No. 3 (+) — Chassis ground (–):
+
+LI-14
+
+Yes
+Replace the auto
+headlight beam
+leveler control
+module.
+
+No
+Repair the open
+circuit and poor
+contact of the connector in the harness between the
+auto headlight
+beam leveler control module and
+indicator.
+
+Go to step 9.
+
+Replace the vehicle height sensor.
+
+Replace the auto
+headlight beam
+leveler control
+module.
+
+Repair the open
+circuit and poor
+contact of the connector in the harness between the
+auto headlight
+beam leveler control module and
+vehicle height sensor.
+
+Go to step 11.
+
+Repair the open
+circuit and poor
+contact of the connector in the harness between the
+auto headlight
+relay and headlight
+leveler control
+module.
+
+12FO_US.book
+
+15 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Auto Headlight Beam Leveler System
+LIGHTING SYSTEM
+
+11
+
+12
+
+13
+
+Step
+Check
+CHECK HEADLIGHT ASSEMBLY (LEVELER Does the headlight beam drop
+ACTUATOR) DRIVE.
+down once, and then return?
+1) Set the vehicle in a parked state.
+2) Turn the ignition switch to ON, and within 10
+seconds, repeat the OFF → ON operation of
+headlight switch 5 times.
+3) Check that the headlight beam drops once,
+then returns to normal.
+4) Then, after waiting for 30 seconds or more
+with the ignition ON, turn the ignition switch to
+OFF.
+CHECK OUTPUT VOLTAGE BETWEEN
+Is the voltage 12 V?
+AUTO HEADLIGHT BEAM LEVELER CONTROL MODULE AND HEADLIGHT ASSEMBLY (LEVELER ACTUATOR).
+1) Disconnect the headlight assembly (leveler
+actuator) connector.
+2) Turn the ignition switch to ON.
+3) Measure the voltage between auto headlight beam leveler control module connector
+and chassis ground.
+Connector & terminal
+(B150) No. 10 (+) — Chassis ground (–):
+CHECK HARNESS BETWEEN AUTO HEAD- Is there continuity?
+LIGHT BEAM LEVELER CONTROL MODULE
+AND HEADLIGHT ASSEMBLY (LEVELER
+ACTUATOR).
+Measure the continuity between the auto headlight beam leveler control module connector
+and headlight assembly (leveler actuator) connector.
+Connector & terminal
+• Headlight beam leveler RH
+(B150) No. 10 — (F59) No. 3:
+(B150) No. 17 — (F59) No. 2:
+(B150) No. 23 — (F59) No. 1:
+• Headlight beam leveler LH
+(B150) No. 10 — (F58) No. 3:
+(B150) No. 17 — (F58) No. 2:
+(B150) No. 23 — (F58) No. 1:
+
+LI-15
+
+Yes
+Replace the auto
+headlight beam
+leveler control
+module.
+
+No
+Go to step 12.
+
+Replace the head- Go to step 13.
+light assembly.
+
+Replace the auto
+headlight beam
+leveler control
+module.
+
+Repair the open
+circuit and poor
+contact of the connector in the harness between the
+auto headlight
+assembly and
+headlight leveler
+control module.
+
+12FO_US.book
+
+16 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Auto Headlight Beam Leveler System
+LIGHTING SYSTEM
+
+D: PROCEDURE
+
+2. REINITIALIZATION
+
+When parts related to the auto headlight beam leveler system are removed or replaced, perform the
+following procedures to initialize or reinitialize.
+
+1) Bounce the vehicle several times to normalize
+the suspension.
+2) Make certain that someone is seated in the driver’s seat.
+3) Turn the ignition switch to ON, and, within 1.5 —
+10 seconds, turn the headlight switch OFF → ON
+five or more successive times.
+4) Check that the headlight beam drops once, then
+returns to normal.
+5) After confirming 4), turn the ignition switch to
+OFF within 30 seconds.
+6) Turn the ignition switch to ON again, and, within
+1.5 — 10 seconds, turn the headlight switch OFF →
+ON five or more successive times.
+7) Make sure that the indicator in the meter flashes
+three times and then turns OFF, indicating that
+reinitialization has been successfully completed.
+(At this time, the headlight beam drops once, and
+then returns to the original position.)
+8) Perform beam adjustment for the headlight.
+<Ref. to LI-19, ADJUSTMENT, Headlight Assembly.>
+
+NOTE:
+Before performing initialization or reinitialization,
+check the following:
+• Vehicle is parked on a level surface.
+• The inflation pressure of tires is correct.
+• Unload any cargo from the vehicle.
+• Vehicle’s fuel tank is fully filled.
+• Refer to the following chart to determine whether
+to initialize or reinitialize.
+Initializa- • When the auto headlight beam leveler control
+tion
+module has been replaced with a new module.
+• When the auto headlight beam leveler control
+module has been replaced with a part from a different vehicle.
+• When suspension parts have been removed or
+Reinitialreplaced.
+ization
+(Crossmember, front arm, housing, lateral link,
+strut)
+• When the vehicle height sensor has been replaced or removed.
+
+1. INITIALIZATION
+1) Check that the indicator in the meter is flashing
+twice repeatedly.
+2) Bounce the vehicle several times to normalize
+the suspension.
+3) Make certain that someone is seated in the driver’s seat.
+4) Turn the ignition switch to ON, and, within 1.5 —
+20 seconds, turn the headlight switch OFF → ON
+three times.
+5) Make sure that the indicator in the meter flashes
+three times and then turns OFF, indicating that initialization has been successfully completed. (At
+this time, the headlight beam drops once, and then
+returns to the original position.)
+6) Perform beam adjustment for the headlight.
+<Ref. to LI-19, ADJUSTMENT, Headlight Assembly.>
+
+CAUTION:
+If the indicator does not flash three times or the
+headlight beam does not operate, it can be assumed that there is an open circuit or faulty wiring in the harness of the auto headlight beam
+leveler control module, rear vehicle height sensors or headlight assembly. Perform inspection
+and repair according to the inspection results,
+then perform initialization/reinitialization again.
+• Inspection: <Ref. to LI-13, INSPECTION, Auto
+Headlight Beam Leveler System.>
+• Initialization: <Ref. to LI-16, INITIALIZATION,
+PROCEDURE, Auto Headlight Beam Leveler
+System.>
+• Reinitialization: <Ref. to LI-16, REINITIALIZATION, PROCEDURE, Auto Headlight Beam Leveler System.>
+
+3. REFERENCE
+For operation procedures of each component of the
+auto headlight beam leveler system, refer to the respective section.
+• Auto headlight beam leveler control module:
+<Ref. to LI-42, Auto Headlight Beam Leveler Control Module.>
+• Rear vehicle height sensor: <Ref. to LI-43, Rear
+Height Sensor.>
+
+LI-16
+

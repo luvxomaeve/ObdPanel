@@ -1,0 +1,438 @@
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Shaft Assembly for Single-Range
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+15.Main Shaft Assembly for Single-Range
+
+6) Install the manual transmission assembly to the
+vehicle. <Ref. to 5MT-25, INSTALLATION, Manual
+Transmission Assembly.>
+
+A: REMOVAL
+
+C: DISASSEMBLY
+
+1) Remove the manual transmission assembly
+from the vehicle. <Ref. to 5MT-23, REMOVAL,
+Manual Transmission Assembly.>
+2) Remove the transfer case together with the extension case assembly. <Ref. to 5MT-37, REMOVAL, Transfer Case and Extension Case
+Assembly.>
+3) Remove the transmission case. <Ref. to 5MT51, REMOVAL, Transmission Case.>
+4) Remove the drive pinion shaft assembly. <Ref.
+to 5MT-60, REMOVAL, Drive Pinion Shaft Assembly.>
+5) Remove the main shaft assembly for singlerange.
+
+1) Put vinyl tape around main shaft spline to protect
+the oil seal from damage. Then pull out the oil seal
+and needle bearing by hand.
+2) Remove the lock nut from transmission main
+shaft assembly for single range.
+NOTE:
+Flatten the lock nut tab before removing the lock
+nut.
+ST1 498937000 TRANSMISSION HOLDER
+ST2 499987003 SOCKET WRENCH (35)
+
+B: INSTALLATION
+1) Install the needle bearing and oil seal to the front
+of the transmission single-range main shaft assembly.
+NOTE:
+• Wrap the clutch splined section with vinyl tape to
+prevent damage to the oil seal.
+• Apply NICHIMOLY N-130 (or equivalent) to the
+sealing lip of the oil seal.
+• Use a new oil seal.
+2) Align the transmission case knock pin into the
+knock pin hole of the needle bearing outer race.
+
+ST2
+
+ST1
+
+MT-01517
+
+3) Remove the 5th hub & sleeve No. 2, baulk lever,
+baulk ring, and the 5th drive gear & needle bearing.
+(C)
+(B)
+(A)
+
+NOTE:
+Align the end face of the seal with surface (A) when
+installing the oil seal.
+
+MT-01518
+
+(A) 5th hub & sleeve No. 2
+(B) Baulk ring
+(C) 5th drive gear
+(A)
+MT-00185
+
+3) Install the drive pinion shaft assembly. <Ref. to
+5MT-60, INSTALLATION, Drive Pinion Shaft Assembly.>
+4) Install the transmission case. <Ref. to 5MT-51,
+INSTALLATION, Transmission Case.>
+5) Install the transfer case together with the extension case assembly. <Ref. to 5MT-37, INSTALLATION, Transfer Case and Extension Case
+Assembly.>
+
+5MT-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Shaft Assembly for Single-Range
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+4) Using ST1 and ST2, remove the rest of the
+parts.
+NOTE:
+• When replacing the sleeve & hub, replace them
+as a set.
+• Do not disassemble the sleeve & hub; the aligning position is pre-matched.
+• If it is necessary to disassemble, mark the engaging points on the splines beforehand.
+ST1 899864100 REMOVER
+ST2 899714110 REMOVER
+
+D: ASSEMBLY
+1) When the sleeve & hub assemblies have been
+disassembled, reassemble by aligning the alignment marks.
+NOTE:
+Position the open ends of the spring 120° apart.
+(A)
+
+(A)
+
+(B)
+ST1
+
+MT-01857
+
+(A) 3rd-4th hub ASSY
+(B) 3rd gear side
+
+2) Install the 3rd drive gear, outer baulk ring, synchro cone, inner baulk ring, sleeve & hub assembly
+for the 3rd needle bearing, on the transmission
+main shaft.
+NOTE:
+Align the groove in baulk ring with the shifting insert.
+
+ST2
+
+(A)
+
+(D)
+
+(E)
+
+MT-00190
+
+(A) Press
+
+(B)
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+
+5MT-56
+
+(C)
+
+3rd needle bearing
+3rd drive gear
+Inner baulk ring
+Synchro cone
+Outer baulk ring
+Sleeve & hub ASSY
+
+(F)
+
+MT-01318
+
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Shaft Assembly for Single-Range
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+3) Install the 4th needle bearing race onto transmission main shaft using ST1, ST2 and press.
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+ST1 899714110 REMOVER
+ST2 499877000 RACE 4-5 INSTALLER
+
+5) Press-fit the ball bearing into the rear section of
+transmission main shaft using ST1, ST2 and a
+press.
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+ST1 899714110 REMOVER
+ST2 499877000 RACE 4-5 INSTALLER
+
+ST2
+ST2
+
+(A)
+ST1
+
+ST1
+
+MT-00192
+MT-00194
+
+(A) 4th needle bearing race
+
+4) Install the baulk ring, needle bearing, 4th drive
+gear and 4th gear thrust washer to the transmission
+main shaft.
+NOTE:
+• Align the baulk ring and sleeve & hub assembly
+with the key groove.
+• Make sure the thrust washer is facing the correct
+direction.
+
+6) Using the ST1 and ST2, install the 5th gear
+thrust washer and 5th needle bearing race onto the
+rear section of transmission main shaft.
+CAUTION:
+Do not apply a load in excess of 10 kN (1 ton, 1.1
+US ton, 1.0 Imp ton).
+NOTE:
+Make sure the thrust washer is facing the correct
+direction.
+ST1 899714110 REMOVER
+ST2 499877000 RACE 4-5 INSTALLER
+
+(A)
+
+(A)
+(B)
+MT-02132
+
+(A) Groove
+(B) Face this surface to the 4th gear side.
+
+MT-00195
+
+(A) Face this surface to the 5th gear side.
+
+5MT-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Shaft Assembly for Single-Range
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+7) Install rest of the parts to the rear section of the
+transmission main shaft.
+
+(A) (B) (C)
+
+(D)
+(G)
+
+CAUTION:
+• Install the baulk lever so that the concave
+side faces toward the 5th hub.
+
+(H)
+
+(E)
+
+(F)
+(A)
+
+(B)
+MT-02390
+
+(A)
+(B)
+(C)
+(D)
+(E)
+(F)
+(G)
+(H)
+
+MT-01522
+
+(A) Baulk lever
+(B) 5th hub
+
+• Align the protruded section of baulk ring between the baulk levers.
+(B)
+
+Needle bearing
+5th drive gear
+Baulk ring
+5th hub & sleeve No. 2
+Lock washer
+Lock nut
+Baulk lever
+Nut side
+
+8) Tighten the lock nuts to the specified torque using ST1 and ST2.
+NOTE:
+• Use new lock nuts and lock washers.
+• Make sure the lock washer is installed in the
+proper direction.
+
+(C)
+(A)
+
+(B)
+
+MT-01531
+
+Tightening torque:
+120 N·m (12.2 kgf-m, 88.5 ft-lb)
+ST1 499987003 SOCKET WRENCH (35)
+ST2 498937000 TRANSMISSION HOLDER
+9) Crimp lock nuts in two locations after tightening.
+
+(A) Baulk ring
+(B) Baulk lever
+(C) 5th hub
+
+5MT-58
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Shaft Assembly for Single-Range
+MANUAL TRANSMISSION AND DIFFERENTIAL
+
+E: INSPECTION
+Disassembled parts should be washed with cleaning solvent first, then inspected carefully.
+1) Bearing
+Replace the bearings in the following cases.
+• When the bearing balls, outer races and inner
+races are broken or rusty.
+• When the bearing is worn.
+• When the bearings fail to turn smoothly or emit
+noise in rotation after gear oil lubrication.
+• When bearing has other defects.
+2) Bushing (each gear)
+Replace the bushing in following cases.
+• When the sliding surface is damaged or abnormally worn.
+• When the inner wall is abnormally worn.
+3) Gear
+Replace gears in the following cases.
+• Replace the gear with new part if its tooth surfaces are broken, damaged or excessively worn.
+• Correct or replace if the cone that contacts the
+baulk ring is rough or damaged.
+• Repair or replace if the inner surface or end face
+is damaged.
+4) Baulk ring
+Replace the baulk ring in the following cases.
+• When the inner surface and end face are damaged.
+• When the ring inner surface is abnormally or partially worn down.
+• When the contact surface of the synchronizer
+ring insert section is cracked or abnormally worn.
+• If the gap between the end faces of the ring and
+the gear splined part is excessively small, check
+the clearance (A) while pressing the ring against
+the cone.
+
+6) Coupling sleeve and synchronizer hub
+• Check the slipping condition of the coupling
+sleeve.
+• Check the splines on the coupling sleeve and
+synchronizer hub for wear.
+7) Oil seal
+Replace the oil seal if the lip is deformed, hardened, worn or defective in any way.
+8) O-ring
+Replace the O-ring if the sealing face is deformed,
+hardened, damaged, worn or defective in any way.
+9) Gearshift mechanism
+Repair or replace the gearshift mechanism if excessively worn, bent or defective in any way.
+
+F: ADJUSTMENT
+Selection of main shaft rear plate:
+Measure the protrusion amount (A) of ball bearing
+from transmission main case surface, and select a
+suitable plate in the following table.
+NOTE:
+Before measuring, tap the end of main shaft with a
+plastic hammer lightly in order to make the clearance zero between the main case surface and
+moving flange of bearing.
+Dimension (A)
+mm (in)
+4.00 — 4.13
+(0.1575 — 0.1626)
+3.87 — 4.00
+(0.1524 — 0.1575)
+
+Part No.
+
+Mark
+
+32294AA041
+
+1
+
+32294AA051
+
+2
+
+(A)
+
+Clearance (A):
+0.5 mm (0.020 in) or more
+(A)
+MT-00209
+
+MT-01674
+
+• Apply gear oil to the cone of the gear and while
+press-fitting the baulk ring, check there is no rotation in the circumferential direction.
+5) Shifting insert key
+Replace the insert key if deformed, excessively
+worn or defective in any way.
+
+5MT-59
+

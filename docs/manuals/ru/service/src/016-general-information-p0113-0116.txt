@@ -1,0 +1,300 @@
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front & Rear Differential Gear Oil
+PERIODIC MAINTENANCE SERVICES
+
+16.Front & Rear Differential Gear
+Oil
+A: REPLACEMENT
+1. FRONT DIFFERENTIAL (MT MODEL)
+For MT model, differential oil works as manual
+transmission oil to lubricate differential. Refer to
+“Transmission Oil”. <Ref. to PM-32, Transmission
+Gear Oil.>
+
+2. FRONT DIFFERENTIAL (AT MODEL)
+
+5) Fill differential gear oil from the oil level gauge
+hole.
+Recommended fluid:
+<Ref. to RM-2, LUBRICANTS, RECOMMENDED MATERIALS, Recommended Materials.>
+CAUTION:
+Each oil manufacturer has its base oil and additives. Thus, do not mix two or more brands.
+Gear oil capacity:
+1.1 — 1.3 2 (1.2 — 1.4 US qt, 1.0 — 1.1 Imp qt)
+
+CAUTION:
+If differential gear oil is spilt over the exhaust
+pipe, wipe it off with a cloth to avoid emitting
+smoke or causing a fire.
+1) Lift up the vehicle.
+2) Remove the drain plug using TORX® bit T70,
+and then drain differential gear oil.
+
+(A)
+(B)
+
+(A)
+
+(C)
+
+NOTE:
+Before starting work, cool off the differential gear oil
+well.
+
+AT-04840
+
+(A) Oil level gauge
+(B) Upper level
+(C) Lower level
+
+6) Check the level of differential gear oil.
+<Ref. to 4AT-29, INSPECTION, Differential Gear
+Oil.>
+
+3. REAR DIFFERENTIAL
+PM-00492
+
+3) Replace the gasket with a new part and tighten
+the differential gear oil drain plug to the specified
+torque using the TORX® bit T70.
+Tightening torque:
+44 N·m (4.5 kgf-m, 32.5 ft-lb) (Aluminum
+gasket silver)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Copper
+gasket brown)
+70 N·m (7.1 kgf-m, 51.6 ft-lb) (Metal
+gasket black)
+4) Lower the vehicle.
+
+CAUTION:
+If gear oil is spilt over the exhaust pipe, wipe it
+off with a cloth to avoid emitting smoke or
+causing a fire.
+1) Drain the oil by removing oil drain plug.
+2) Remove the filler plug for quick draining oil.
+3) Install the drain plug after draining oil.
+NOTE:
+Apply liquid gasket to the drain plug threads.
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or
+equivalent
+Tightening torque:
+49 N·m (5.0 kgf-m, 36.1 ft-lb)
+
+PM-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Front & Rear Differential Gear Oil
+PERIODIC MAINTENANCE SERVICES
+
+4) After installing the drain plug onto rear differential gear case firmly, fill oil up fully to the mouth of
+filler plug.
+CAUTION:
+Each oil manufacturer has its base oil and additives. Thus, do not mix two or more brands.
+Recommended gear oil:
+GL-5 (75W-90) or equivalent
+Oil capacity:
+0.8 2 (0.8 US qt, 0.7 Imp qt)
+(A)
+
+(B)
+PM-00037
+
+(A) Filler plug
+(B) Drain plug
+
+5) Attach the filler plug to the rear differential case
+securely.
+NOTE:
+Apply liquid gasket to the filler plug threads.
+Liquid gasket:
+THREE BOND 1105 (Part No. 004403010) or
+equivalent
+Tightening torque:
+49 N·m (5.0 kgf-m, 36.1 ft-lb)
+
+PM-36
+
+12FO_US.book
+
+37 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Line
+PERIODIC MAINTENANCE SERVICES
+
+17.Brake Line
+
+2. SERVICE BRAKE
+
+A: INSPECTION
+
+1) Move to the pull-up direction with the force of 10
+N (1 kgf, 2 lbf) or less and check the free play.
+
+1. BRAKE LINE
+1) Check for scratches, swelling, corrosion, traces
+of fluid leakage on the brake hoses or pipe joints.
+2) Check the possibility of adjacent parts interfering
+with brake pipes/hoses during driving, and loose
+connections/clamps.
+3) Check any trace of fluid leakage, scratches, etc.
+on master cylinder and wheel cylinder.
+
+Brake pedal play
+0.5 — 2.0 mm (0.02 — 0.08 in)
+
+NOTE:
+• When the brake fluid level in the reservoir tank is
+lower than specified limit, the brake warning light
+on the combination meter will come on.
+• Visually check the brake hose for damage. (Use
+a mirror where it is difficult to see)
+(1)
+
+(2)
+
+PM-00385
+
+(1) Front brake hose
+(2) Front brake pipe
+
+PM-00412
+
+(A) Pedal free play
+
+2) If the free play is out of specifications above, adjust the brake pedal. <Ref. to BR-39, INSPECTION, Brake Pedal.>
+3) Check the pedal stroke.
+While the engine is idling, depress the brake pedal
+with a 500 N (51 kgf, 112 lbf) load and measure the
+distance between the brake pedal and steering
+wheel. With the brake pedal released, measure the
+distance between pedal and steering wheel again.
+The difference between the two measured values
+must be the specified value or less. If the measured
+value is specification or more, there is possibility of
+entering air in hydraulic unit.
+Brake pedal stroke A:
+95 mm (3.74 in)/ 500 N (51 kgf, 112 lbf) or less
+
+(3)
+(2)
+
+(A )
+
+(1)
+1
+
+2 = A
+
+(A)
+
+(3)
+
+1
+2
+
+PM-00386
+(B)
+
+(1) Rear brake pipe
+(2) Rear brake hose
+(3) Clamp
+
+PM-00045
+
+(A) Steering wheel
+(B) Toe board
+
+4) Check to see if air is in the hydraulic brake line
+by the feel of pedal operation. If air appears to exist
+in the line, bleed it from the system.
+5) Check for even operation of all brakes, using a
+brake tester or by driving the vehicle for a short distance on a straight road.
+
+PM-37
+
+12FO_US.book
+
+38 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Brake Line
+PERIODIC MAINTENANCE SERVICES
+
+3. BRAKE SERVO SYSTEM
+
+• Turbo model
+
+1) With the engine off, depress the brake pedal
+several times applying the same pedal force. Make
+sure the travel distance should not change.
+2) With the brake pedal depressed, start the engine. Make sure the pedal should move slightly toward the floor.
+3) With the brake pedal depressed, stop the engine
+and keep the pedal depressed for 30 seconds.
+Make sure the pedal height should not change.
+4) A check valve is built into the vacuum hose. Disconnect the vacuum hose to inspect function of
+check valve.
+Blow compressed air into vacuum hose from the
+end of brake booster side. Check that the air flows
+from the air hose on engine side. Next blow air into
+the hose from the engine side. Check that the air
+does not flow from the hose.
+Replace both of the check valve and vacuum hose
+if the check valve is faulty. Engine side of vacuum
+hose is indicated by marking “ENG” as shown.
+• Non-turbo model
+
+PM-00482
+
+(A)
+
+(B)
+ENG
+
+PM-00483
+
+(A) Engine side
+(B) Brake booster side
+
+5) Check the vacuum hose for cracks or other damage.
+
+PM-00566
+
+CAUTION:
+When installing the vacuum hose on the engine
+and brake booster, do not use soapy water or
+lubricating oil on their connections.
+6) Check the vacuum hose to make sure it is tightly
+secured.
+
+PM-38
+

@@ -1,0 +1,505 @@
+12FO_US.book
+
+30 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+9. Engine Assembly
+
+12) Remove the engine harness connector from
+the engine harness bracket.
+
+A: REMOVAL
+1) Change the bolt installation position from (A) to
+(B), then open the front hood completely.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+(A)
+
+(B)
+
+(A)
+ME-04172
+
+(B)
+
+13) Disconnect the following connectors and terminals.
+(1) Generator connector and terminal
+ME-03699
+
+2) Remove the collector cover.
+3) Collect the refrigerant from A/C system. <Ref. to
+AC-23, Refrigerant Recovery Procedure.>
+4) Release the fuel pressure. <Ref. to
+FU(H4DOTC)-65, RELEASING OF FUEL PRESSURE, PROCEDURE, Fuel.>
+5) Remove the battery. <Ref. to SC(H4DO)-61,
+REMOVAL, Battery.>
+6) Open the fuel filler lid and remove the fuel filler
+cap.
+7) Remove the air intake duct and air cleaner case.
+<Ref. to IN(H4DOTC)-10, REMOVAL, Air Intake
+Duct.> <Ref. to IN(H4DOTC)-8, REMOVAL, Air
+Cleaner Case.>
+8) Remove the intercooler. <Ref. to IN(H4DOTC)13, REMOVAL, Intercooler.>
+9) Remove the radiator. <Ref. to CO(H4DOTC)-20,
+REMOVAL, Radiator.>
+10) Remove the coolant filler tank. <Ref. to
+CO(H4DOTC)-30, REMOVAL, Coolant Filler
+Tank.>
+11) Disconnect the bulkhead harness connectors
+from the engine harness connectors.
+
+ME-04654
+
+(2) Secondary air pump connector
+
+ME-04195
+
+14) Disconnect the connector (A) from the A/C
+compressor, and remove the clip (B) securing the
+generator cord.
+(B)
+
+(A)
+
+(B)
+ME-04967
+
+FU-05922
+
+15) Disconnect the following hoses.
+(1) A/C pressure hose <Ref. to AC-47, REMOVAL, Hose and Pipe.>
+
+ME(H4DOTC)-30
+
+12FO_US.book
+
+31 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+(2) Brake booster vacuum hose
+
+ME-04196
+
+17) Remove the center exhaust pipe. <Ref. to
+EX(H4DOTC)-7, REMOVAL, Center Exhaust
+Pipe.>
+18) Remove
+the
+turbocharger.
+<Ref.
+to
+IN(H4DOTC)-15, REMOVAL, Turbocharger.>
+19) Remove the joint pipe and front exhaust pipe.
+<Ref. to EX(H4DOTC)-11, REMOVAL, Joint Pipe.>
+<Ref. to EX(H4DOTC)-5, REMOVAL, Front Exhaust Pipe.>
+20) Disconnect the ground cable on the engine
+side.
+
+(3) Heater inlet hose and heater outlet hose
+
+ME-03702
+ME-04197
+
+21) Remove the bolts and nuts which hold the lower side of transmission to the engine.
+
+16) Remove the power steering pump.
+(1) Remove the front side belts. <Ref. to
+ME(H4DOTC)-39, FRONT SIDE BELT, REMOVAL, V-belt.>
+(2) Disconnect the connector from power steering pump switch.
+
+AT-00108
+
+22) Remove the nuts which secure the engine
+mounting to the front crossmember.
+
+FU-04598
+
+(3) Remove the power steering pump from the
+engine.
+
+ME-03703
+
+23) Lower the vehicle.
+24) Separate the torque converter clutch from the
+drive plate.
+(1) Remove the service hole plug.
+ME-03617
+
+(4) Place the power steering pump on the right
+side wheel apron.
+
+ME(H4DOTC)-31
+
+12FO_US.book
+
+32 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+(2) Insert the wrench into the crank pulley bolt
+and rotate the crank pulley to remove the bolts
+which hold torque converter clutch to drive
+plate.
+
+27) Disconnect the fuel return hose using the ST.
+ST 18371AA000 CONNECTOR REMOVER
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container
+or cloth.
+(1) Attach ST to the fuel return pipe as shown in
+the figure.
+
+ME-00044
+
+25) Remove the pitching stopper.
+ST
+ME-04969
+
+(2) Insert the front side of ST into the quick connector.
+
+LU-02462
+
+26) Attach ST to the fuel delivery pipe and push ST
+in the direction of arrow mark to disconnect the fuel
+delivery hose.
+ST 42099AE000 QUICK CONNECTOR RELEASE
+CAUTION:
+• Be careful not to spill fuel.
+• Catch the fuel from hoses using a container
+or cloth.
+
+ST
+ME-04970
+
+(3) Insert the back side of ST into the quick connector and push ST in the direction of arrow
+mark to disconnect the fuel return hose.
+
+(A)
+
+ST
+
+ST
+(B) (C)
+
+ME-04971
+ME-04968
+
+(A) Fuel delivery hose
+(B) Fuel return hose
+(C) Evaporation hose
+
+ME(H4DOTC)-32
+
+12FO_US.book
+
+33 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+28) Remove the clip and disconnect the evaporation hose from the fuel pipe.
+
+(2) Attach the ST to the torque converter clutch
+case.
+ST 498277200
+STOPPER SET
+
+ST
+
+FU-04611
+
+29) Support the engine with a lifting device and
+wire ropes.
+
+ME-04960
+
+(3) Remove the bolts which hold the upper side
+of the transmission to the engine.
+
+LU-00222
+AT-00106
+
+30) Support the transmission with a garage jack.
+CAUTION:
+Be sure to perform this procedure to prevent
+the transmission from lowering by its own
+weight.
+
+(A)
+
+32) Remove the engine from the vehicle.
+NOTE:
+Be careful not to damage adjacent parts or body
+panels with crank pulley, oil level gauge, etc.
+(1) Slightly raise the engine.
+(2) Raise the transmission with garage jack.
+(3) Slowly move the engine away from engine
+compartment.
+33) Remove the engine mounting from the engine.
+
+(B)
+
+ME-04959
+
+(A) Transmission
+(B) Garage jack
+
+31) Separation of engine and transmission
+CAUTION:
+Before removing the engine away from transmission, check to be sure no work has been
+overlooked.
+(1) Remove the starter. <Ref. to SC(H4DO)-9,
+REMOVAL, Starter.>
+
+ME(H4DOTC)-33
+
+12FO_US.book
+
+34 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+B: INSTALLATION
+1) Install the engine mounting onto the engine.
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+2) Position the engine in engine compartment and
+align it with transmission.
+
+7) Remove the ST from torque converter clutch
+case.
+NOTE:
+Be careful not to drop the ST into the torque converter clutch case when removing the ST.
+ST 498277200
+STOPPER SET
+
+NOTE:
+Be careful not to damage adjacent parts or body
+panels with crank pulley, oil level gauge, etc.
+3) Tighten the bolts which hold upper side of transmission to engine.
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+ST
+ME-04960
+
+8) Install the starter. <Ref. to SC(H4DO)-11, INSTALLATION, Starter.>
+9) Install the torque converter clutch to drive plate.
+(1) Insert the wrench into the crank pulley bolt
+and rotate the crank pulley to install the bolts
+which hold torque converter clutch to drive
+plate.
+AT-00106
+
+4) Remove the lifting device and wire ropes.
+
+NOTE:
+Be careful not to drop bolts into the torque converter clutch case.
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+LU-00222
+
+5) Remove the garage jack.
+6) Install the pitching stopper.
+ME-00044
+
+Tightening torque:
+T1: 50 N·m (5.1 kgf-m, 36.9 ft-lb)
+T2: 58 N·m (5.9 kgf-m, 42.8 ft-lb)
+
+(2) Fit the plug to service hole.
+
+T2
+
+T1
+
+ME-04972
+
+ME(H4DOTC)-34
+
+12FO_US.book
+
+35 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+10) Install the power steering pump.
+(1) Install the power steering pump onto the engine.
+Tightening torque:
+Refer to “COMPONENT” of “Power Steering”
+for the tightening torque. <Ref. to PS-3, COMPONENT, General Description.>
+
+ME-03617
+
+(2) Connect the connector to the power steering
+pump switch.
+
+13) Install the nuts which hold the engine mounting
+to the crossmember.
+NOTE:
+Make sure that the engine mounting nuts (A) and
+locator (B) are securely installed.
+Tightening torque:
+85 N·m (8.7 kgf-m, 62.7 ft-lb)
+
+(B) (A)
+
+(A) (B)
+ME-03704
+
+14) Connect the ground cable.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+FU-04598
+
+(3) Install the front side belt. <Ref. to
+ME(H4DOTC)-39, FRONT SIDE BELT, INSTALLATION, V-belt.>
+11) Lift up the vehicle.
+12) Install the bolts and nuts which hold lower side
+of the transmission to engine.
+Tightening torque:
+50 N·m (5.1 kgf-m, 36.9 ft-lb)
+
+ME-03702
+
+15) Install the joint pipe and front exhaust pipe.
+<Ref. to EX(H4DOTC)-5, INSTALLATION, Front
+Exhaust Pipe.> <Ref. to EX(H4DOTC)-11, INSTALLATION, Joint Pipe.>
+16) Install the turbocharger. <Ref. to IN(H4DOTC)16, INSTALLATION, Turbocharger.>
+17) Install the center exhaust pipe. <Ref. to
+EX(H4DOTC)-8, INSTALLATION, Center Exhaust
+Pipe.>
+18) Connect the following hoses.
+(1) Fuel delivery hose, fuel return hose and
+evaporation hose
+(2) Heater inlet hose and heater outlet hose
+(3) Brake booster vacuum hose
+(4) A/C pressure hose <Ref. to AC-47, INSTALLATION, Hose and Pipe.>
+
+AT-00108
+
+ME(H4DOTC)-35
+
+12FO_US.book
+
+36 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Assembly
+MECHANICAL
+
+19) Secure the generator cord using the clip (B)
+and connect the connector (A) to A/C compressor.
+
+31) Change the bolt installation position from (B) to
+(A), then close the front hood.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+(B)
+
+(A)
+
+(A)
+
+(A)
+(B)
+
+(B)
+
+(B)
+ME-04967
+
+20) Connect the following connectors and terminals.
+(1) Generator connector and terminal
+Tightening torque:
+15 N·m (1.5 kgf-m, 11.1 ft-lb)
+(2) Secondary air pump connector
+21) Install the engine harness connector to engine
+harness bracket, then connect the bulkhead harness connector to the engine harness connector.
+
+ME-03699
+
+C: INSPECTION
+1) Check that pipes, hoses, connectors and clamps
+are installed firmly.
+2) Check the engine coolant is at specified level.
+3) Check that the ATF is at specified level.
+4) Start the engine and check for exhaust gas leakage, engine coolant leakage, fuel leakage, noise or
+vibration.
+
+FU-05922
+
+22) Install the intercooler. <Ref. to IN(H4DOTC)14, INSTALLATION, Intercooler.>
+23) Install the radiator. <Ref. to CO(H4DOTC)-21,
+INSTALLATION, Radiator.>
+24) Install the coolant filler tank. <Ref. to
+CO(H4DOTC)-30, INSTALLATION, Coolant Filler
+Tank.>
+25) Install the air cleaner case and air intake duct.
+<Ref. to IN(H4DOTC)-8, INSTALLATION, Air
+Cleaner Case.> <Ref. to IN(H4DOTC)-10, INSTALLATION, Air Intake Duct.>
+26) Install the battery. <Ref. to SC(H4DO)-61, INSTALLATION, Battery.>
+27) Fill engine coolant. <Ref. to CO(H4DOTC)-14,
+FILLING OF ENGINE COOLANT, REPLACEMENT, Engine Coolant.>
+28) Charge the A/C system with refrigerant. <Ref.
+to AC-24, PROCEDURE, Refrigerant Charging
+Procedure.>
+29) Check the ATF level and replenish it if necessary. <Ref. to 4AT-27, INSPECTION, Automatic
+Transmission Fluid.>
+30) Install the collector cover.
+
+ME(H4DOTC)-36
+

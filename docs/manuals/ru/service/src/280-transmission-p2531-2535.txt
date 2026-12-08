@@ -1,0 +1,332 @@
+12FO_US.book
+
+65 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Air Bleeding of Control Valve
+AUTOMATIC TRANSMISSION
+
+18.Air Bleeding of Control Valve
+A: GENERAL DESCRIPTION
+• When ATF is drained from the automatic transmission, make sure to bleed air from the control valve after
+filling with the specified amount of ATF.
+• Follow the messages displayed on the Subaru Select Monitor when working.
+
+B: PROCEDURE
+1. PREPARATION FOR AIR BLEED
+1) Cool down until the ATF temperature displayed on the Subaru Select Monitor is 60°C (140°F) or less.
+2) Shift the select lever to “P” range.
+3) Fully apply the parking brake.
+4) Lift up the vehicle.
+CAUTION:
+While working, be sure to keep the lower edge of the tires 30 cm or more above the ground as vehicle
+will vibrate.
+5) Connect the Subaru Select Monitor to data link connector.
+6) Turn the ignition switch to ON.
+7) Turn off all switches causing an electrical load, such as headlights, A/C, seat heater and rear defogger,
+etc.
+
+2. AIR BLEEDING PROCEDURES
+CAUTION:
+Do not turn the power of the Subaru Select Monitor OFF during work, and do not disconnect the data
+link connector.
+1) Select {AT related learning & inspecting mode} in the «Transmission Diagnosis» display screen of the
+Subaru Select Monitor.
+2) Select {AT air bleeding mode} in the «AT related learning & inspecting mode» display screen of the Subaru Select Monitor.
+3) Follow the messages displayed on the Subaru Select Monitor screen when working.
+NOTE:
+When “AT air bleeding in progress”, the “SPORT” light in the combination meter will flash at 2 Hz, and air
+bleed will start. When the indicator light flashing at 2 Hz turns off, the following message will appear on the
+screen.
+4) Air bleed is complete when a message “AT air bleeding normally ended.” is displayed.
+NOTE:
+• If a communication error occurs during air bleed, start the “AT air bleeding” over from the beginning.
+• If the message “Execute AT learning again after fixing troubles of the vehicle” appears during air bleed, select [OK] and display the DTC list. After repairing the locations indicated by the DTC, start the “AT air bleeding” over from the beginning.
+• If the message “Air bleeding ended abnormally.” is displayed, start the “AT air bleeding” over from the beginning.
+• When communication error occurs during air bleeding, select lever does not shift occasionally. If select lever does not shift, turn the ignition switch to OFF before operating the select lever.
+Message
+“Air bleeding ended abnormally.”
+
+Main reasons for abnormal termination
+• A failure was detected during AT air bleeding
+• The accelerator pedal is depressed during AT air bleeding.
+• An unspecified operation was performed during AT air bleeding
+• Brake pedal is not depressed fully.
+• Parking brake not applied strongly enough.
+• Abnormal idle speed increase, etc.
+
+• For operation procedures, refer to the “PC application help for Subaru Select Monitor”.
+
+4AT-65
+
+12FO_US.book
+
+66 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Transmission Control Module (TCM)
+AUTOMATIC TRANSMISSION
+
+19.Transmission Control Module (TCM)
+
+5) Perform the diagnosis again. <Ref. to 4AT(diag)20, PROCEDURE, Learning Control.>
+
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+2) Remove the instrument panel lower cover. <Ref.
+to EI-47, REMOVAL, Instrument Panel Lower Cover.>
+3) Disconnect the connector from TCM.
+
+(B)
+(A)
+
+AT-04861
+
+(A) Transmission control module (TCM)
+(B) Brake pedal
+
+4) Remove the TCM.
+NOTE:
+Replace the TCM and bracket as a set.
+
+B: INSTALLATION
+1) Install the TCM to the bracket.
+CAUTION:
+To avoid the damage to bracket and TCM, do
+not remove after installing TCM to bracket. If installed by mistake, the part must be replaced
+with a new part.
+2) Install the TCM.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+(B)
+(A)
+
+AT-04861
+
+(A) Transmission control module (TCM)
+(B) Brake pedal
+
+3) Connect the connector to TCM.
+4) Install in the reverse order of removal.
+
+4AT-66
+
+12FO_US.book
+
+67 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+ATF Cooler Pipe and Hose
+AUTOMATIC TRANSMISSION
+
+20.ATF Cooler Pipe and Hose
+
+7) Remove the ATF AT inlet and outlet hoses from
+the ATF cooler pipe.
+
+A: REMOVAL
+CAUTION:
+• Immediately after the vehicle has been running or after idling for a long time, the ATF will
+be hot. Be careful not to burn yourself.
+• If the ATF is spilt over exhaust pipe, wipe it
+off with cloth to avoid emitting smoke or causing a fire.
+• When removing the ATF cooler pipe assembly on vehicle side, be careful not to bend the A/
+C pipe.
+1) Set the vehicle on a lift.
+2) Remove the battery.
+3) Lift up the vehicle.
+4) Remove the under cover. <Ref. to EI-26, REMOVAL, Front Under Cover.>
+5) Remove the heat shield cover. (turbo model)
+
+NOTE:
+• Do not use a screwdriver or other pointed tools.
+• If it is hard to remove the ATF AT hose, wrap the
+hose with cloth to protect it from damage, turn it
+with pliers, and pull it straight out by hand.
+
+AT-04831
+
+8) Remove the ATF cooler inlet pipe and outlet
+pipe.
+CAUTION:
+When disconnecting the ATF cooler outlet pipe,
+be careful not to lose the ball and spring used
+together with the retaining screw.
+(A)
+
+CO-02355
+
+6) Disconnect the ATF radiator inlet and outlet hoses from the radiator.
+NOTE:
+• Do not use a screwdriver or other pointed tools.
+• If it is hard to remove the ATF radiator hose,
+wrap the hose with cloth to protect it from damage,
+turn it with pliers, and pull it straight out by hand.
+
+(B)
+AT-04675
+
+(A) ATF cooler inlet pipe
+(B) ATF cooler outlet pipe
+
+9) Lower the vehicle.
+10) Remove the battery cable clip from the bracket,
+and remove the battery cable bracket.
+
+AT-04530
+
+AT-06242
+
+4AT-67
+
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+ATF Cooler Pipe and Hose
+AUTOMATIC TRANSMISSION
+
+11) Remove the harness connector from the A/C
+pressure switch.
+
+13) Detach the A/C pipe from clip.
+
+AT-06243
+
+12) Remove the ATF cooler pipe assembly mounting bolt.
+
+AT-06245
+
+14) Remove the ATF cooler pipe from the vehicle.
+
+B: INSTALLATION
+CAUTION:
+When installing the ATF cooler pipe assembly
+on vehicle side, be careful not to bend the A/C
+pipe.
+1) Install the ATF cooler pipe to the vehicle.
+
+AT-06244
+
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+2) Install the A/C pipe to clip.
+3) Install the battery cable bracket, and install the
+battery cable clip to the bracket.
+Tightening torque:
+7.5 N·m (0.76 kgf-m, 5.5 ft-lb)
+
+AT-06242
+
+4AT-68
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+ATF Cooler Pipe and Hose
+AUTOMATIC TRANSMISSION
+
+4) Connect the harness connector to the A/C pressure switch.
+
+NOTE:
+• Use a new ATF radiator hose.
+• Install so that the ATF radiator hose is not folded
+over, excessively bent or twisted.
+• Insert the ATF radiator hose into the specified
+position.
+
+AT-06243
+
+5) Lift up the vehicle.
+6) Install the ATF cooler inlet and outlet pipes.
+NOTE:
+Use a new washer.
+
+AT-04530
+
+9) Install the heat shield cover. (turbo model)
+
+Tightening torque:
+T1: 25 N·m (2.5 kgf-m, 18.4 ft-lb)
+T2: 40 N·m (4.1 kgf-m, 29.5 ft-lb)
+T3: 45 N·m (4.6 kgf-m, 33.2 ft-lb)
+
+Tightening torque:
+3 N·m (0.3 kgf-m, 2.2 ft-lb)
+
+T2
+
+CO-02355
+
+T3
+T1
+
+AT-04676
+
+7) Install the ATF AT inlet and outlet hoses to the
+ATF cooler pipe on the transmission side.
+NOTE:
+• Use a new ATF AT hose.
+• Install so that the ATF AT hose is not folded over,
+excessively bent or twisted.
+• Insert the ATF AT hose into the specified position.
+
+10) Install the under cover. <Ref. to EI-26, INSTALLATION, Front Under Cover.>
+11) Install the battery.
+12) Check the ATF level. <Ref. to 4AT-27, INSPECTION, Automatic Transmission Fluid.>
+NOTE:
+Make sure there are no ATF leaks in joints between
+the transmission, radiator, ATF cooler pipes, and
+ATF cooler hoses.
+
+C: INSPECTION
+
+AT-04831
+
+8) Install the ATF radiator inlet and outlet hoses to
+the ATF cooler pipe on radiator side.
+
+Repair or replace any faulty ATF radiator and AT
+hoses, ATF cooler pipes, clamps and washers
+found in the inspection below.
+1) Check for ATF leaks in joints between the transmission, radiator, ATF cooler pipes and each ATF hose.
+2) Check the clamp for deformation.
+3) Lightly bend the ATF radiator and AT hoses, and
+check for cracks on the surface or other damages.
+4) Pinch the ATF radiator and AT hoses with your
+fingers, and check for poor elasticity. Also check for
+poor elasticity in the parts where the clamp was installed by pressing with your fingernail.
+5) Check for peeling, cracks, and deformation at
+the tip of the ATF radiator and AT hoses.
+
+4AT-69
+

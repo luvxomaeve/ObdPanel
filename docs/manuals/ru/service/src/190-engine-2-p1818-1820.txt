@@ -1,0 +1,386 @@
+12FO_US.book
+
+40 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+ENGINE (DIAGNOSTICS)
+Contents
+
+Display
+
+Monitoring test of fuel system
+Monitoring test of comprehensive component
+Monitoring test of comprehensive component
+Test of catalyst
+Test of catalyst
+Test of heating-type catalyst
+Test of heating-type catalyst
+Test of evaporative emission purge control system
+Test of evaporative emission purge control system
+Secondary air system test
+Secondary air system test
+Test of air conditioning system refrigerant
+Test of air conditioning system refrigerant
+Test of oxygen sensor
+Test of oxygen sensor
+Test of oxygen sensor heater
+Test of oxygen sensor heater
+Test of EGR system
+Test of EGR system
+ECM power supply voltage
+Absolute load
+A/F target lambda
+Relative throttle opening angle
+Ambient temperature
+Absolute throttle opening angle 2
+Absolute accelerator opening angle 1
+Absolute accelerator opening angle 2
+Target throttle opening angle
+Engine operating time while malfunction indicator light lit
+Elapsed time after DTC clear
+Type of fuel
+Relative acceleration opening angle
+Neutral condition
+
+Fuel system monitoring
+(Comp)
+Component monitoring
+(Enable)
+Component monitoring (Comp)
+Catalyst Diagnosis (Enable)
+Catalyst Diagnosis (Comp)
+Heated catalyst (Enable)
+Heated catalyst (Comp)
+Evaporative purge system
+(Enable)
+Evaporative purge system
+(Comp)
+Secondary air system (Enable)
+Secondary air system (Comp)
+A/C system refrigerant
+(Enable)
+A/C system refrigerant (Comp)
+Oxygen sensor (Enable)
+Oxygen sensor (Comp)
+O2 Heater Diagnosis (Enable)
+O2 Heater Diagnosis (Comp)
+EGR system (Enable)
+EGR system (Comp)
+Control module voltage
+Absolute Load Value
+Target Equivalence Ratio
+Relative Throttle Pos.
+Ambient Temperature
+Absolute Throttle Pos.#2
+Accelerator Pedal Pos.#1
+Accelerator Pedal Pos.#2
+Target Throt. Act. Cont.
+Time while MIL lighted
+Time since DTC cleared
+Type of fuel
+Relative Accelera. Pos.
+AT drive status
+
+Note (at idling)
+
+Unit of
+measure
+
+NO
+
+—
+
+NO
+
+—
+
+NO
+YES
+NO
+N/A
+N/A
+
+—
+—
+—
+—
+—
+
+YES
+
+—
+
+NO
+
+—
+
+YES
+NO
+
+—
+—
+
+N/A
+
+—
+
+N/A
+YES
+NO
+YES
+YES
+N/A
+N/A
+13.848
+21
+0.993
+2
+Ambient temperature
+31
+13
+13
+0
+—
+—
+GAS
+0
+NEUT
+
+—
+—
+—
+—
+—
+—
+—
+V
+%
+—
+%
+°C
+%
+%
+%
+%
+min
+min
+—
+%
+—
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+EN(H4DOTC)(diag)-40
+
+12FO_US.book
+
+41 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Subaru Select Monitor
+ENGINE (DIAGNOSTICS)
+
+4. READ FREEZE FRAME DATA FOR ENGINE (OBD MODE)
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On «Engine Diagnosis» display, select {OBD System}.
+5) On «OBD Menu» display, select {Freeze Frame Data Display}.
+• A list of the support data is shown in the following table.
+Contents
+DTC of freeze frame data
+Air fuel ratio control system for bank 1
+Engine load data
+Engine coolant temperature signal
+Short term fuel trim by front oxygen (A/F) sensor (Bank 1)
+Long term fuel trim by front oxygen (A/F) sensor (Bank 1)
+Intake manifold absolute pressure signal
+Engine speed signal
+Vehicle speed signal
+Ignition timing adv. #1
+Intake air temperature
+Amount of intake air
+Throttle valve angle
+Secondary air control status
+Oxygen sensor #12
+A/F correction #12
+OBD system
+Oxygen sensor #11
+Oxygen sensor #12
+Elapsed time after starting engine
+Evaporative purge
+Fuel level
+Fuel tank pressure
+Atmospheric pressure
+ECM power supply voltage
+Absolute load
+A/F target lambda
+Relative throttle opening angle
+Ambient temperature
+Absolute throttle opening angle 2
+Absolute accelerator opening angle 1
+Absolute accelerator opening angle 2
+Target throttle opening angle
+Neutral condition
+
+Display
+Freeze frame data
+Fuel system for Bank 1
+Calculated load value
+Coolant Temp.
+Short term fuel trim B1
+Long term fuel trim B1
+Mani. Absolute Pressure
+Engine Speed
+Vehicle Speed
+Ignition timing adv. #1
+Intake Air Temp.
+Mass Air Flow
+Throttle Opening Angle
+Secondary air system
+Oxygen sensor #12
+Short term fuel trim #12
+OBD System
+Oxygen sensor #11
+Oxygen sensor #12
+Time Since Engine Start
+Commanded Evap Purge
+Fuel Level
+Fuel Tank Pressure
+Atmosphere Pressure
+Control module voltage
+Absolute Load Value
+Target Equivalence Ratio
+Relative Throttle Pos.
+Ambient Temperature
+Absolute Throttle Pos.#2
+Accelerator Pedal Pos.#1
+Accelerator Pedal Pos.#2
+Target Throt. Act. Cont.
+AT drive status
+
+Unit of measure
+DTC
+—
+%
+°C or °F
+%
+%
+mmHg, kPa, inHg or psi
+rpm
+km/h or MPH
+°
+°C
+g/s
+%
+—
+V
+%
+—
+Supported
+Supported
+sec
+%
+%
+mmHg, kPa, inHg or psig
+mmHg, kPa, inHg or psig
+V
+%
+—
+%
+°C or °F
+%
+%
+%
+%
+—
+
+NOTE:
+For detailed operation procedures, refer to “PC application help for Subaru Select Monitor”.
+
+5. V.I.N. REGISTRATION
+1) On «Main Menu» display, select {Each System Check}.
+2) On «System Selection Menu» display, select {Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On the «Engine Diagnosis» display, select {Entry VIN}.
+5) Perform the procedures shown on the display screen.
+
+EN(H4DOTC)(diag)-41
+
+12FO_US.book
+
+42 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Read Diagnostic Trouble Code (DTC)
+ENGINE (DIAGNOSTICS)
+
+10.Read Diagnostic Trouble
+Code (DTC)
+A: OPERATION
+1. SUBARU SELECT MONITOR (NORMAL
+MODE)
+1) On the «Main Menu» display screen, select the
+{Each System Check}.
+2) On the «System Selection Menu» display
+screen, select the {Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On the «Engine Diagnosis» display screen, select the {Diagnostic Code(s) Display}.
+5) On the «Diagnostic Code(s) Display» screen,
+select the {Temporary Diagnostic Code(s)} or
+{Memorized Diagnostic Code(s)}.
+
+3. GENERAL SCAN TOOL
+Refer to data denoting emission-related powertrain
+DTC.
+For details concerning DTC, refer to “List of Diagnostic Trouble Code (DTC)”. <Ref. to
+EN(H4DOTC)(diag)-80, List of Diagnostic Trouble
+Code (DTC).>
+NOTE:
+Refer to general scan tool manufacturer’s instruction manual to access powertrain DTC (MODE
+$03).
+
+NOTE:
+• For detailed operation procedure, refer to the
+“PC application help for Subaru Select Monitor”.
+• For details concerning DTC, refer to “List of Diagnostic Trouble Code (DTC)”. <Ref. to
+EN(H4DOTC)(diag)-80, List of Diagnostic Trouble
+Code (DTC).>
+
+2. SUBARU SELECT MONITOR (OBD
+MODE)
+1) On the «Main Menu» display screen, select the
+{Each System Check}.
+2) On the «System Selection Menu» display
+screen, select the {Engine Control System}.
+3) Click the [OK] button after the information of engine type has been displayed.
+4) On the «Engine Diagnosis» display screen, select the {OBD System}.
+5) On the «OBD Menu» display screen, select the
+{Diagnostic Code(s) Display}.
+6) Make sure DTC is shown on the screen.
+NOTE:
+• For detailed operation procedure, refer to the
+“PC application help for Subaru Select Monitor”.
+• For details concerning DTC, refer to “List of Diagnostic Trouble Code (DTC)”. <Ref. to
+EN(H4DOTC)(diag)-80, List of Diagnostic Trouble
+Code (DTC).>
+
+EN(H4DOTC)(diag)-42
+

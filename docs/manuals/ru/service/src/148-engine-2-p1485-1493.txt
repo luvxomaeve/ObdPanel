@@ -1,0 +1,512 @@
+12FO_US.book
+
+55 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Oxygen Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+17.Rear Oxygen Sensor
+
+B: INSTALLATION
+
+A: REMOVAL
+
+CAUTION:
+If lubricant is spilt over the exhaust pipe, wipe it
+off with cloth to avoid emission of smoke or
+causing a fire.
+1) Before installing rear oxygen sensor, apply the
+anti-seize compound only to the threaded portion of
+rear oxygen sensor to make the next removal easier.
+
+1) Disconnect the ground cable from battery.
+
+CAUTION:
+Never apply anti-seize compound to the protector of rear oxygen sensor.
+IN-00203
+
+2) Lift up the vehicle.
+3) Disconnect the connector from the rear oxygen
+sensor, and remove the clip (A) holding the rear oxygen sensor harness.
+
+Anti-seize compound:
+NEVER-SEEZ NSN, JET LUBE SS-30 or
+equivalent
+2) Install the rear oxygen sensor.
+Tightening torque:
+21 N·m (2.1 kgf-m, 15.5 ft-lb)
+
+(A)
+
+FU-04625
+
+4) Apply spray-type lubricant to the threaded portion of rear oxygen sensor, and leave it for one
+minute or more.
+5) Remove the rear oxygen sensor.
+
+FU-04626
+
+3) Connect the connector to the rear oxygen sensor, and hold the rear oxygen sensor harness with
+clip (A).
+
+CAUTION:
+When removing the rear oxygen sensor, wait
+until exhaust pipe cools, otherwise it will damage the exhaust pipe.
+(A)
+
+FU-04625
+
+4) Lower the vehicle.
+
+FU-04626
+
+FU(H4DOTC)-55
+
+12FO_US.book
+
+56 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Rear Oxygen Sensor
+FUEL INJECTION (FUEL SYSTEMS)
+
+5) Connect the ground cable to battery.
+
+IN-00203
+
+C: INSPECTION
+1) Check that the rear oxygen sensor has no deformation, cracks or other damages.
+2) Measure the resistance between rear oxygen
+sensor terminals.
+
+2 1
+4 3
+
+FU-04073
+
+Terminal No.
+1 and 2
+
+Standard
+5.6+0.8 –0.6 Ω (when 20°C (68°F))
+
+FU(H4DOTC)-56
+
+12FO_US.book
+
+57 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Control Module (ECM)
+FUEL INJECTION (FUEL SYSTEMS)
+
+18.Engine Control Module (ECM)
+
+B: INSTALLATION
+
+A: REMOVAL
+
+Install in the reverse order of removal.
+
+1) Disconnect the ground cable from battery.
+
+CAUTION:
+• When the ECM of model with immobilizer has
+been replaced, be sure to perform the registration of immobilizer system. (Refer to “PC application help for Subaru Select Monitor”.)
+• If replacing ECM or the bracket, replace both
+parts with new parts at a time.
+• After installing the bracket to ECM, do not
+separate the bracket.
+• If the bracket has been installed to ECM in the
+wrong direction, replace both parts to new
+parts.
+
+IN-00203
+
+2) Remove the glove box lower cover. <Ref. to EI48, REMOVAL, Glove Box.>
+3) Remove the lower inner trim of passenger’s
+side. <Ref. to EI-56, REMOVAL, Lower Inner
+Trim.>
+4) Turn over the floor mat of passenger’s seat.
+5) Remove the protect cover.
+
+NOTE:
+When replacing the ECM, be careful not to use the
+wrong spec. ECM to avoid any damage on the fuel
+injection system.
+Tightening torque:
+7.5 N·m (0.8 kgf-m, 5.5 ft-lb)
+
+C: INSPECTION
+Check that the ECM has no deformation, cracks or
+other damages.
+
+FU-03416
+
+6) Remove the nuts and bolts which hold the ECM
+to the bracket.
+
+FU-03417
+
+7) Disconnect the ECM connectors, and take out
+the ECM.
+
+FU(H4DOTC)-57
+
+12FO_US.book
+
+58 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+19.Main Relay
+
+C: INSPECTION
+
+A: REMOVAL
+
+1) Check that the main relay has no deformation,
+cracks or other damages.
+2) Measure the resistance between main relay terminals.
+
+1) Disconnect the ground cable from battery.
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+
+IN-00203
+
+2) Remove the glove box lower cover. <Ref. to EI48, REMOVAL, Glove Box.>
+3) Remove the main relay from the relay block on
+the back side of the glove box.
+
+1
+2
+3 4
+
+IN-02836
+
+FU-03418
+
+B: INSTALLATION
+
+Terminal No.
+1 and 2
+3 and 4
+
+Install in the reverse order of removal.
+
+FU(H4DOTC)-58
+
+Standard
+1 MΩ or more
+130.4 — 230.8 Ω (when 20°C (68°F))
+
+12FO_US.book
+
+59 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Main Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Connect battery positive terminal to terminal No.
+3 and battery ground terminal to terminal No. 4, and
+measure the resistance between the main relay terminals.
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+
+1
+2
+3 4
+
+FU-04077
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+
+FU(H4DOTC)-59
+
+12FO_US.book
+
+60 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pump Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+20.Fuel Pump Relay
+
+C: INSPECTION
+
+A: REMOVAL
+
+1) Check that the fuel pump relay has no deformation, cracks or other damages.
+2) Measure the resistance between fuel pump relay
+terminals.
+
+1) Disconnect the ground cable from battery.
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+
+IN-00203
+
+2) Remove the glove box lower cover. <Ref. to EI48, REMOVAL, Glove Box.>
+3) Remove the fuel pump relay from the relay block
+on the back side of the glove box.
+
+1
+2
+3 4
+
+IN-02836
+
+FU-03419
+
+B: INSTALLATION
+
+Terminal No.
+1 and 2
+3 and 4
+
+Install in the reverse order of removal.
+
+FU(H4DOTC)-60
+
+Standard
+1 MΩ or more
+93.8 — 136.4 Ω (when 20°C (68°F))
+
+12FO_US.book
+
+61 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Fuel Pump Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Connect battery positive terminal to terminal No.
+3 and battery ground terminal to terminal No. 4, and
+measure the resistance between the fuel pump relay terminals.
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+
+1
+2
+3 4
+
+FU-04077
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+
+FU(H4DOTC)-61
+
+12FO_US.book
+
+62 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electronic Throttle Control Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+21.Electronic Throttle Control
+Relay
+A: REMOVAL
+1) Disconnect the ground cable from battery.
+
+C: INSPECTION
+1) Check that the electronic throttle control relay
+has no deformation, cracks or other damages.
+2) Measure the resistance between electronic
+throttle control relay terminals.
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+
+IN-00203
+
+2) Remove the glove box lower cover. <Ref. to EI48, REMOVAL, Glove Box.>
+3) Remove the electronic throttle control relay from
+the relay block on the back side of the glove box.
+
+1
+2
+3 4
+
+IN-02836
+
+FU-03420
+
+Terminal No.
+1 and 2
+3 and 4
+
+B: INSTALLATION
+Install in the reverse order of removal.
+
+FU(H4DOTC)-62
+
+Standard
+1 MΩ or more
+93.8 — 136.4 Ω (when 20°C (68°F))
+
+12FO_US.book
+
+63 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Electronic Throttle Control Relay
+FUEL INJECTION (FUEL SYSTEMS)
+
+3) Connect battery positive terminal to terminal No.
+3 and battery ground terminal to terminal No. 4, and
+measure the resistance between the electronic
+throttle control relay terminals.
+
+(1)
+(2)
+
+(1)
+
+(3)
+
+(4)
+
+(2)
+
+(3)
+
+(4)
+
+1
+2
+3 4
+
+FU-04077
+
+Terminal No.
+1 and 2
+
+Standard
+Less than 1 Ω
+
+FU(H4DOTC)-63
+

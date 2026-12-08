@@ -1,0 +1,831 @@
+12FO_US.book
+
+68 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Engine Mounting
+MECHANICAL
+
+10.Engine Mounting
+A: REMOVAL
+1) Remove the engine from the vehicle. <Ref. to ME(H4DO)-44, REMOVAL, Engine Assembly.>
+2) Remove the engine mounting from the engine.
+
+B: INSTALLATION
+Install in the reverse order of removal.
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+
+C: INSPECTION
+Make sure that there are no cracks or other damages.
+
+ME(H4DO)-68
+
+12FO_US.book
+
+69 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Preparation for Overhaul
+MECHANICAL
+
+11.Preparation for Overhaul
+A: PROCEDURE
+1) After removing the engine from vehicle body, attach the ST to the engine as shown in the figure.
+NOTE:
+When using a commercially sold engine stand, follow the instructions of engine stand used.
+Tightening torque:
+35 N·m (3.6 kgf-m, 25.8 ft-lb)
+ST1 498457000 ENGINE STAND ADAPTER RH
+ST2 498457100 ENGINE STAND ADAPTER LH
+ST3 18362AA020 ADAPTER
+ST4 499817100 ENGINE STAND
+
+ST3
+
+ST2
+
+ST1
+
+ST4
+ME-05484
+
+2) In this section the procedures described under each index are all connected and stated in order. The procedure for overhauling of the engine will be completed when you go through all steps in the process.
+Therefore, in this section, to conduct the particular procedure within the flow of a section, you need to go back
+and conduct the procedure described previously in order to do that particular procedure.
+
+ME(H4DO)-69
+
+12FO_US.book
+
+70 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+12.V-belt
+A: REMOVAL
+NOTE:
+When replacing a single part, perform the work with the engine assembly installed to body.
+
+1. V-BELT
+1) Remove the V-belt covers.
+
+SC-02480
+
+2) Remove the air intake duct (rear). <Ref. to IN(H4DO)-14, REMOVAL, Air Intake Duct.>
+3) Attach the tool to the V-belt tensioner assembly, and rotate the tool clockwise to loosen and remove the
+V-belt.
+
+ME-05963
+
+ME(H4DO)-70
+
+12FO_US.book
+
+71 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+2. V-BELT TENSIONER ASSEMBLY AND IDLER PULLEY
+1) Remove the V-belts. <Ref. to ME(H4DO)-70, V-BELT, REMOVAL, V-belt.>
+2) Remove the cap from V-belt tensioner assembly.
+
+ME-05137
+
+3) Remove the bolt securing the V-belt tensioner assembly to the power steering pump bracket, and remove
+the V-belt tensioner assembly.
+
+ME-05959
+
+ME(H4DO)-71
+
+12FO_US.book
+
+72 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+4) Remove the bolts which secure the idler pulley to the chain cover, and remove the idler pulley.
+
+(A)
+
+(B)
+
+ME-05964
+
+(A)
+
+Idler pulley A
+
+(B)
+
+Idler pulley B
+
+ME(H4DO)-72
+
+12FO_US.book
+
+73 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+B: INSTALLATION
+1. V-BELT
+Install in the reverse order of removal.
+CAUTION:
+• When reusing the V-belt, wipe off dust and water with cloth.
+• Do not use the V-belt if there is any oil, grease or coolant on the belt.
+• Be careful not to rub the V-belt end surface with bare hands; exposed core may cause injury.
+• Wipe off any dust, oil and water on the groove of each pulley with cloth.
+
+(G)
+
+(H)
+
+(F)
+
+(D)
+(A)
+(B)
+(E)
+
+(C)
+
+(I)
+
+ME-05118
+
+(A)
+(B)
+(C)
+
+V-belt
+V-belt tensioner ASSY
+Crank pulley
+
+(D)
+(E)
+(F)
+
+Idler pulley A
+Idler pulley B
+Generator pulley
+
+ME(H4DO)-73
+
+(G)
+(H)
+(I)
+
+Power steering pump pulley
+A/C compressor pulley
+Water pump pulley
+
+12FO_US.book
+
+74 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+Tightening torque:
+13 N·m (1.3 kgf-m, 9.6 ft-lb)
+
+SC-02480
+
+2. V-BELT TENSIONER ASSEMBLY AND IDLER PULLEY
+1) Install the idler pulley to the chain cover.
+NOTE:
+When installing the idler pulley, be careful of the idler pulley cover direction.
+
+(B)
+(A)
+
+ME-05119
+
+(A)
+
+Idler pulley cover
+
+(B)
+
+Protrusion (3 places)
+
+ME(H4DO)-74
+
+12FO_US.book
+
+75 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+Tightening torque:
+36 N·m (3.7 kgf-m, 26.6 ft-lb)
+
+(A)
+
+(B)
+
+ME-05964
+
+(A)
+
+Idler pulley A
+
+(B)
+
+Idler pulley B
+
+2) Install the V-belt tensioner assembly onto the power steering pump bracket.
+NOTE:
+When installing the V-belt tensioner assembly, insert the protrusion of V-belt tensioner assembly into the hole
+at the power steering pump bracket to prevent rotating.
+
+(C)
+
+(D)
+
+(A)
+
+(B)
+ME-05120
+
+(A)
+(B)
+
+V-belt tensioner ASSY
+Power steering bracket
+
+(C)
+
+Hole to prevent rotation
+
+ME(H4DO)-75
+
+(D)
+
+Protrusion portion
+
+12FO_US.book
+
+76 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+Tightening torque:
+25 N·m (2.5 kgf-m, 18.4 ft-lb)
+
+ME-05959
+
+3) Install the cap to the V-belt tensioner assembly.
+
+ME-05137
+
+4) Install the V-belts. <Ref. to ME(H4DO)-73, V-BELT, INSTALLATION, V-belt.>
+
+ME(H4DO)-76
+
+12FO_US.book
+
+77 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+V-belt
+MECHANICAL
+
+C: INSPECTION
+1) Check the V-belt for cracks, tear or wear.
+2) Check the V-belt tensioner assembly and idler pulley for deformation, cracks or other damages.
+3) Check that the V-belt ribs are securely placed on the rib grooves for each pulleys.
+
+ME-05123
+
+4) Check that the V-belt tensioner assembly (C) moves in the direction of arrow (D), when the V-belt (A) is
+pushed and released by the area indicated by the arrow (B).
+
+(A)
+
+(C)
+(B)
+
+(D)
+
+ME-05124
+
+ME(H4DO)-77
+
+12FO_US.book
+
+78 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+13.Crank Pulley
+A: REMOVAL
+NOTE:
+When replacing a single part, perform the work with the engine assembly installed to body.
+1) Remove the V-belts. <Ref. to ME(H4DO)-70, REMOVAL, V-belt.>
+2) Remove the radiator sub fan and fan motor. <Ref. to CO(H4DO)-37, REMOVAL, Radiator Sub Fan and
+Fan Motor.>
+3) Use the ST to lock the crank pulley, and remove the crank pulley bolt.
+NOTE:
+To prevent damaging ST1, attach the ST2 onto the ST1 as shown.
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA000 PULLEY WRENCH PIN SET
+ST2
+
+ST1
+
+ME-05125
+
+ME(H4DO)-78
+
+12FO_US.book
+
+79 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+ST1
+ST2
+
+18355AA000 PULLEY WRENCH
+18334AA000 PULLEY WRENCH PIN SET
+
+ST1
+
+ST2
+
+ME-05794
+
+4) Remove the crank pulley and remove the crank pulley boss.
+
+ME-05795
+
+ME(H4DO)-79
+
+12FO_US.book
+
+80 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+5) Remove the front oil seal.
+
+ME-05796
+
+B: INSTALLATION
+1. METHOD WITHOUT ANGLE GAUGE
+1) Apply a light coat of engine oil to the front oil seal inner periphery and outer periphery, and install the front
+oil seal using ST.
+NOTE:
+• Use a new front oil seal.
+• When tapping the front oil seal in, protect the radiator fin with cardboards etc. so as not to damage the radiator fin by the plastic hammer.
+ST 398437700
+OIL SEAL INSTALLER
+Front oil seal press-fit position:
+1+0 –1 mm (0.0039+0 –0.0039 in) position from chain cover end face
+(C)
+(A)
+
+(B)
+
+ST
+
+ME-05135
+
+(A)
+
+Chain cover
+
+(B)
+
+Oil seal
+
+ME(H4DO)-80
+
+(C)
+
+Front oil seal press-fit position
+(1+0 –1 mm (0.0039+0 –0.0039 in)
+position from chain cover end face)
+
+12FO_US.book
+
+81 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+2) Clean the crankshaft thread using compressed air.
+3) Install the crank pulley boss.
+
+ME-05795
+
+4) Apply engine oil to the crank pulley bolt seat and thread.
+5) Install the crank pulley.
+(1) Install the crank pulley to the crank pulley boss.
+NOTE:
+• Use new O-rings.
+• Install the crank pulley by aligning the crank pulley knock hole (A) and crank pulley boss knock pin (B).
+
+(A)
+(B)
+
+ME-05797
+
+ME(H4DO)-81
+
+12FO_US.book
+
+82 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+(2) Use the ST to lock the crank pulley, and temporarily tighten the crank pulley bolt.
+NOTE:
+To prevent damaging ST1, attach the ST2 onto the ST1 as shown.
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA000 PULLEY WRENCH PIN SET
+ST2
+
+ST1
+
+ME-05125
+
+ST1
+ST2
+
+18355AA000 PULLEY WRENCH
+18334AA000 PULLEY WRENCH PIN SET
+
+Tightening torque:
+60 N·m (6.1 kgf-m, 44.3 ft-lb)
+
+ST1
+
+ST2
+ME-05798
+
+ME(H4DO)-82
+
+12FO_US.book
+
+83 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+(3) Draw reference lines (A) and (B) using a marker to set the socket to the crank pulley bolt as shown in
+the figure.
+NOTE:
+Set the socket onto the crank pulley bolt so that reference lines (A) and (B) is visible.
+(a)
+
+(A) (B)
+
+(b)
+(B)
+(A)
+
+(A) (B)
+
+ME-05799
+
+(a)
+
+When using 6-point socket
+
+(b)
+
+When using 12-point socket
+
+ME(H4DO)-83
+
+12FO_US.book
+
+84 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+(4) Draw end line (C) on crank pulley using a marker at the same position as reference line (B) drawn on
+the socket in step (2).
+
+(C)
+
+(B)
+
+ME-05800
+
+ME(H4DO)-84
+
+12FO_US.book
+
+85 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+(5) Use the ST to lock the crank pulley, and tighten the crank pulley bolt to the angle where reference line
+(A) and end line (C) are aligned.
+NOTE:
+It should be approx. 60° when reference line (A) and end line (C) are aligned.
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA000 PULLEY WRENCH PIN SET
+Tightening angle:
+60°±5°
+
+ST1
+
+(C)
+
+ST2
+
+(A)
+
+ME-05801
+
+6) Install the radiator sub fan and fan motor. <Ref. to CO(H4DO)-38, INSTALLATION, Radiator Sub Fan and
+Fan Motor.>
+7) Install the V-belts. <Ref. to ME(H4DO)-73, INSTALLATION, V-belt.>
+
+ME(H4DO)-85
+
+12FO_US.book
+
+86 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+2. METHOD WITH ANGLE GAUGE
+1) Apply a light coat of engine oil to the front oil seal inner periphery and outer periphery, and install the front
+oil seal using ST.
+NOTE:
+• Use a new front oil seal.
+• When tapping the front oil seal in, protect the radiator fin with cardboards etc. so as not to damage the radiator fin by the plastic hammer.
+ST 398437700
+OIL SEAL INSTALLER
+Front oil seal press-fit position:
+1+0 –1 mm (0.0039+0 –0.0039 in) position from chain cover end face
+(C)
+(A)
+
+(B)
+
+ST
+
+ME-05135
+
+(A)
+
+Chain cover
+
+(B)
+
+Oil seal
+
+(C)
+
+Front oil seal press-fit position
+(1+0 –1 mm (0.0039+0 –0.0039 in)
+position from chain cover end face)
+
+2) Clean the crankshaft thread using compressed air.
+3) Install the crank pulley boss.
+
+ME-05795
+
+4) Apply engine oil to the crank pulley bolt seat and thread.
+
+ME(H4DO)-86
+
+12FO_US.book
+
+87 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+5) Install the crank pulley.
+(1) Install the crank pulley to the crank pulley boss.
+NOTE:
+• Use new O-rings.
+• Install the crank pulley by aligning the crank pulley knock hole (A) and crank pulley boss knock pin (B).
+
+(A)
+(B)
+
+ME-05797
+
+ME(H4DO)-87
+
+12FO_US.book
+
+88 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+(2) Use the ST to lock the crank pulley, and temporarily tighten the crank pulley bolt.
+NOTE:
+To prevent damaging ST1, attach the ST2 onto the ST1 as shown.
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA000 PULLEY WRENCH PIN SET
+ST2
+
+ST1
+
+ME-05125
+
+ST1
+ST2
+
+18355AA000 PULLEY WRENCH
+18334AA000 PULLEY WRENCH PIN SET
+
+Tightening torque:
+60 N·m (6.1 kgf-m, 44.3 ft-lb)
+
+ST1
+
+ST2
+ME-05798
+
+ME(H4DO)-88
+
+12FO_US.book
+
+89 ページ
+
+２０１５年２月１７日
+
+火曜日
+
+午後６時４５分
+
+Crank Pulley
+MECHANICAL
+
+(3) Set the ST2, use the ST1 to lock the crank pulley, and tighten the crank pulley bolt to the specified angle.
+NOTE:
+Attach the magnet used for securing the ST3 (ANGLE GAUGE) to ST1.
+ST1 18355AA000 PULLEY WRENCH
+ST2 18334AA000 PULLEY WRENCH PIN SET
+ST3 18854AA000 ANGLE GAUGE
+Tightening angle:
+60°±5°
+
+ST1
+
+ST2
+
+ST3
+
+ME-05802
+
+6) Install the radiator sub fan and fan motor. <Ref. to CO(H4DO)-38, INSTALLATION, Radiator Sub Fan and
+Fan Motor.>
+7) Install the V-belts. <Ref. to ME(H4DO)-73, INSTALLATION, V-belt.>
+
+C: INSPECTION
+1) Check that the crank pulley has no deformation, cracks or other damages.
+2) Inspect for oil leakage from the front oil seal. If there is an oil leak, replace the front oil seal with a new one.
+<Ref. to ME(H4DO)-78, REMOVAL, Crank Pulley.>
+
+ME(H4DO)-89
+
