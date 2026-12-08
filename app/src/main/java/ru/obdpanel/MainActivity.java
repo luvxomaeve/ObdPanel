@@ -1125,7 +1125,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Размер доп. плитки между приборами: широкая, чтобы название и значение читались на ходу. */
     private LinearLayout.LayoutParams gapTileParams() {
-        return new LinearLayout.LayoutParams(dp(168), LinearLayout.LayoutParams.WRAP_CONTENT);
+        // пропорции примерно как у нижних плиток (ширина к высоте около 2:1), а не вытянутая полоса
+        return new LinearLayout.LayoutParams(dp(136), LinearLayout.LayoutParams.WRAP_CONTENT);
     }
 
     private View spacer(float weight) {
@@ -1160,12 +1161,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.box.setOrientation(LinearLayout.VERTICAL);
         t.box.setGravity(Gravity.CENTER);
         t.box.setBackground(tileBackground());
-        t.box.setPadding(dp(8), dp(3), dp(8), dp(4));
+        // отступы и шрифты как у нижних плиток, чтобы форма была такой же, а не вытянутой полосой
+        t.box.setPadding(dp(6), dp(6), dp(6), dp(8));
 
         TextView name = new TextView(this);
         name.setText(q.name);
         name.setAllCaps(true);
-        name.setLetterSpacing(0.04f);
+        name.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        name.setLetterSpacing(0.06f);
         name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
         name.setTextColor(0xFF93A0AC);
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
@@ -1179,7 +1182,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.value = new TextView(this);
         t.value.setText("– –");
         t.value.setTextColor(0xFFFFFFFF);
-        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
+        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 30);
         t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
         t.value.setMaxLines(1);
         t.value.setIncludeFontPadding(false);
@@ -1188,8 +1191,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.unit = new TextView(this);
         t.unit.setText(q.unit);
         t.unit.setTextColor(0xFF7C8894);
-        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
-        t.unit.setPadding(dp(3), 0, 0, 0);
+        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        t.unit.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        t.unit.setPadding(dp(5), 0, 0, 0);
         t.unit.setMaxLines(1);
         row.addView(t.unit);
         t.box.addView(row, new LinearLayout.LayoutParams(
