@@ -2563,7 +2563,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 }
                 if (on) {
                     any = true;
-                    if (limits.pulse(e.getKey())) {
+                    if (limits.pulse(t.id)) {
                         t.value.setShadowLayer(dp(6) + dp(9) * k, 0, 0,
                                 0xFFFF3B30 & 0x00FFFFFF | ((70 + (int) (185 * k)) << 24));
                     }
