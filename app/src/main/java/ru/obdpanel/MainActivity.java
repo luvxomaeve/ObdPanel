@@ -87,6 +87,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     static final TraceLog LOG = new TraceLog();
 
     private static class Tile {
+        /** Какой параметр показывает именно эта плитка. Один параметр может стоять на нескольких. */
+        int id;
         LinearLayout box;
         TextView value, unit;
         /** Второе значение — только у составной плитки «Пик наддув» (обороты в момент пика). */
@@ -184,7 +186,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         void pick(int id);
     }
     private LinearLayout tilesBox;
-    private final Map<Integer, Tile> tiles = new HashMap<>();
+    /**
+     * Плитки в том же порядке, что и в профиле. Именно список, а не карта по параметру:
+     * один и тот же параметр можно поставить на несколько мест, и тогда карта их склеивала,
+     * а перетаскивание хватало не ту плитку.
+     */
+    private final List<Tile> tiles = new ArrayList<>();
     private ObdSession session;
     private boolean askedOnce;
     private CarLink lastLink;
@@ -281,7 +288,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.58, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.59, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -1375,9 +1382,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         blanked.clear();
         int[] d = fullDialIds(link);
         System.arraycopy(d, 0, dialId, 0, Math.min(d.length, dialId.length));
-        // повторы убираем ДО раскладки: иначе один параметр занимает два места, а плитка
-        // ищется именно по параметру — и перетаскивание начинает хватать не ту плитку
-        dedupeScreen(link);
         for (int i = 0; i < dial.length; i++) {
             Params.P q = Params.get(dialId[i]);
             dial[i].configure(q.dial, q.unit, q.min, q.max, q.major, q.minor, q.div, q.labelDec, q.dec, zoneOf(q));
@@ -1416,8 +1420,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             final int tileId = shown.get(i);
             Params.P q = Params.get(tileId);
             Tile tile = tileId == Ids.PEAK_BOOST ? makePeakBoostTile() : makeTile(q.name, q.unit, q.dec);
-            tiles.put(tileId, tile);
-            installTileDrag(tileId);
+            tile.id = tileId;
+            tiles.add(tile);
+            installTileDrag(tiles.size() - 1);
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f);
             int m = dp(4);
             lp.setMargins(m, m, m, m);
@@ -1473,18 +1478,23 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .show();
     }
 
-    private void tileMenu(final int tileId) {
+    private void tileMenu(final int pos) {
+        if (pos < 0 || pos >= tiles.size()) return;
+        final int tileId = tiles.get(pos).id;
         String[] items = {"Заменить параметр", "Критическое значение", "Убрать плитку"};
         new AlertDialog.Builder(this)
                 .setTitle(Params.get(tileId).name)
                 .setItems(items, (d, which) -> {
                     if (which == 0) {
                         chooseParam("Что показывать на этой плитке", true,
-                                id -> placeParam(new Spot(KIND_TILE, tileId), id));
+                                id -> placeParam(new Spot(KIND_TILE, pos), id));
                     } else if (which == 1) {
                         editLimit(tileId);
                     } else {
-                        profiles.removeTile(has(lastLink), tileId);
+                        // убираем именно эту плитку, а не первую с таким параметром
+                        List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
+                        if (pos < order.size()) order.remove(pos);
+                        profiles.setTiles(order);
                         saveProfiles();
                         applyProfile(lastLink);
                     }
@@ -1537,8 +1547,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             case KIND_GAP:
                 return s.index < gapTile.length && gapTile[s.index] != null ? gapTile[s.index].box : null;
             default:
-                Tile t = tiles.get(s.index);
-                return t == null ? null : t.box;
+                return s.index >= 0 && s.index < tiles.size() ? tiles.get(s.index).box : null;
         }
     }
 
@@ -1549,7 +1558,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             case KIND_GAP:
                 return gapIds[s.index];
             default:
-                return s.index;
+                return s.index >= 0 && s.index < tiles.size() ? tiles.get(s.index).id : -1;
         }
     }
 
@@ -1565,7 +1574,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     if (gapTile[i] != null) out.add(new Spot(KIND_GAP, i));
                 }
             }
-            for (Integer id : tiles.keySet()) out.add(new Spot(KIND_TILE, id));
+            for (int i = 0; i < tiles.size(); i++) out.add(new Spot(KIND_TILE, i));
         }
         return out;
     }
@@ -1594,32 +1603,25 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     /** Меняет местами параметры двух мест — какими бы они ни были. */
+    /**
+     * Меняет местами параметры двух мест — какими бы они ни были. Плитки адресуются своим
+     * местом в ряду, поэтому один и тот же параметр спокойно стоит хоть на всех сразу.
+     */
     private void swapSpots(Spot a, Spot b) {
         int pa = spotParam(a), pb = spotParam(b);
-        if (pa == pb) return;
+        if (pa < 0 || pb < 0) return;
         String na = Params.get(pa).name, nb = Params.get(pb).name;
         List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
         if (a.kind == KIND_TILE && b.kind == KIND_TILE) {
-            int ia = order.indexOf(pa), ib = order.indexOf(pb);
-            if (ia < 0 || ib < 0) return;
-            java.util.Collections.swap(order, ia, ib);
+            if (a.index >= order.size() || b.index >= order.size()) return;
+            java.util.Collections.swap(order, a.index, b.index);
         } else {
-            if (a.kind == KIND_TILE) {
-                int i = order.indexOf(pa);
-                if (i >= 0) order.set(i, pb);
-            }
-            if (b.kind == KIND_TILE) {
-                int i = order.indexOf(pb);
-                if (i >= 0) order.set(i, pa);
-            }
+            if (a.kind == KIND_TILE && a.index < order.size()) order.set(a.index, pb);
+            if (b.kind == KIND_TILE && b.index < order.size()) order.set(b.index, pa);
             if (a.kind == KIND_DIAL) setDialId(a.index, pb);
             if (b.kind == KIND_DIAL) setDialId(b.index, pa);
             if (a.kind == KIND_GAP) gapIds[a.index] = pb;
             if (b.kind == KIND_GAP) gapIds[b.index] = pa;
-            // один и тот же параметр мог оказаться среди плиток дважды — оставляем первый
-            for (int i = order.size() - 1; i >= 0; i--) {
-                if (order.indexOf(order.get(i)) != i) order.remove(i);
-            }
         }
         profiles.setTiles(order);
         saveGapIds();
@@ -1629,89 +1631,18 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         toast("Поменял местами: «" + na + "» ↔ «" + nb + "»");
     }
 
-    /** Где сейчас показан этот параметр, или null, если нигде. */
-    private Spot spotOf(int paramId) {
-        for (Spot s : allSpots()) if (spotParam(s) == paramId) return s;
-        return null;
-    }
-
-    /**
-     * Ставит параметр на место. Если он уже показан где-то ещё — не дублирует, а меняет местами:
-     * иначе на экране появляется второй такой же, а плитки адресуются именно по параметру, и
-     * дальше «тянешь один, а встаёт другой».
-     */
+    /** Ставит параметр на место. Дубли разрешены: один параметр может стоять в нескольких местах. */
     private void placeParam(Spot s, int newId) {
-        int old = spotParam(s);
-        if (old == newId) return;
-        Spot other = spotOf(newId);
-        if (other != null) {
-            swapSpots(s, other);
-            return;
-        }
+        if (spotParam(s) == newId) return;
         List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
         if (s.kind == KIND_DIAL) setDialId(s.index, newId);
         else if (s.kind == KIND_GAP) gapIds[s.index] = newId;
-        else {
-            int i = order.indexOf(old);
-            if (i >= 0) order.set(i, newId);
-            else order.add(newId);
-        }
+        else if (s.index < order.size()) order.set(s.index, newId);
+        else return;
         profiles.setTiles(order);
         saveGapIds();
         saveProfiles();
         applyProfile(lastLink);
-    }
-
-    /**
-     * Один параметр — одно место на экране. Приборы и вставки держат своё, а повторы среди
-     * нижних плиток заменяются на ещё не показанные параметры. Без этого перетаскивание врёт:
-     * плитка ищется по параметру, и при дубле находится не та, которую тянули.
-     */
-    private boolean dedupeScreen(CarLink link) {
-        Set<Integer> used = new HashSet<>();
-        boolean changed = false;
-        for (int i = 0; i < dialId.length; i++) {
-            if (used.add(dialId[i])) continue;
-            int free = freeParam(used, link);
-            if (free < 0) continue;
-            dialId[i] = free;
-            profiles.setDial(i, free);
-            used.add(free);
-            changed = true;
-        }
-        for (int i = 0; i < gapIds.length; i++) {
-            if (used.add(gapIds[i])) continue;
-            int free = freeParam(used, link);
-            if (free < 0) continue;
-            gapIds[i] = free;
-            used.add(free);
-            changed = true;
-        }
-        // нижнюю плитку-повтор просто убираем: подставлять вместо неё случайный параметр —
-        // это ровно то, из-за чего «вдруг появляется что-то другое»
-        List<Integer> order = new ArrayList<>(profiles.tiles(has(link)));
-        for (int i = 0; i < order.size(); i++) {
-            if (used.add(order.get(i))) continue;
-            order.remove(i--);
-            changed = true;
-        }
-        if (changed) {
-            profiles.setTiles(order);
-            saveGapIds();
-            saveProfiles();
-            ActLog.act("убраны повторы параметров на экране");
-        }
-        return changed;
-    }
-
-    /** Первый параметр, которого сейчас нет на экране и который эта машина отдаёт. */
-    private int freeParam(Set<Integer> used, CarLink link) {
-        for (Params.P q : Params.ALL) {
-            if (q.id == Ids.PEAK_BOOST || used.contains(q.id)) continue;
-            if (link != null && !link.has(q.id)) continue;
-            return q.id;
-        }
-        return -1;
     }
 
     /**
@@ -1838,12 +1769,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     /** Нижняя плитка: тот же жест, что и у приборов, — см. installDrag. */
-    private void installTileDrag(final int tileId) {
-        final Tile t = tiles.get(tileId);
-        if (t == null) return;
-        installDrag(t.box, KIND_TILE, tileId,
-                () -> tileMenu(tileId),
-                () -> silenceAlarm(tileId));
+    private void installTileDrag(final int pos) {
+        if (pos < 0 || pos >= tiles.size()) return;
+        final Tile t = tiles.get(pos);
+        installDrag(t.box, KIND_TILE, pos,
+                () -> tileMenu(pos),
+                () -> silenceAlarm(t.id));
     }
 
     /** Галочки: какие параметры выводить плитками в текущем профиле. */
@@ -2135,8 +2066,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Обновляет составную плитку «Пик наддув» текущими запомненными значениями (если она сейчас на экране). */
     private void updatePeakBoostDisplay() {
-        Tile t = tiles.get(Ids.PEAK_BOOST);
-        if (t == null) return;
+        for (Tile t : tiles) if (t.id == Ids.PEAK_BOOST) updatePeakBoostTile(t);
+    }
+
+    private void updatePeakBoostTile(Tile t) {
         t.value.setText(Double.isNaN(peakBoostBar) ? "– –" : String.format(Locale.US, "%.2f", peakBoostBar));
         if (t.value2 != null) {
             t.value2.setText(Double.isNaN(peakBoostRpm) ? "– –" : String.format(Locale.US, "%.0f", peakBoostRpm));
@@ -2232,7 +2165,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 g.clear();
                 g.setAlarm(false);
             }
-            for (Tile t : tiles.values()) {
+            for (Tile t : tiles) {
                 t.value.setText("– –");
                 t.alarm = false;
                 t.value.setTextColor(0xFFFFFFFF);
@@ -2335,7 +2268,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 alarmAt.clear();
                 alarmValue.clear();
                 refreshAlarms(false);
-                for (Tile t : tiles.values()) {
+                for (Tile t : tiles) {
                     t.value.setText("– –");
                     t.alarm = false;
                     t.value.setTextColor(0xFFFFFFFF);
@@ -2418,8 +2351,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         for (int i = 0; i < gapIds.length; i++) {
             if (gapIds[i] == id && gapTile[i] != null) gapTile[i].value.setText("– –");
         }
-        Tile t = tiles.get(id);
-        if (t != null) t.value.setText("– –");
+        for (Tile t : tiles) if (t.id == id) t.value.setText("– –");
     }
 
     /** Выводит значение на прибор и/или плитку, где этот параметр сейчас показан. */
@@ -2441,8 +2373,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 gapTile[i].value.setText(String.format(Locale.US, "%." + gapTile[i].decimals + "f", value));
             }
         }
-        Tile t = tiles.get(id);
-        if (t == null) return;
+        for (Tile t : tiles) {
+            if (t.id != id) continue;
+            showOnTile(t, id, value, unitHint, alarm);
+        }
+    }
+
+    /** Та же плитка, но отдельным методом: параметр может стоять сразу на нескольких местах. */
+    private void showOnTile(Tile t, int id, double value, String unitHint, boolean alarm) {
         t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", value));
         if (unitHint != null) t.unit.setText(unitHint);
         if (t.alarm != alarm) {
@@ -2613,10 +2551,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             }
 
             // плитки: то же самое плюс «дыхание» подсветки цифр
-            for (Map.Entry<Integer, Tile> e : tiles.entrySet()) {
-                Tile t = e.getValue();
-                if (t == null) continue;
-                boolean on = pulseActive(e.getKey());
+            for (Tile t : tiles) {
+                boolean on = pulseActive(t.id);
                 if (t.alarm != on) {
                     t.alarm = on;
                     t.value.setTextColor(on ? 0xFFFF3B30 : 0xFFFFFFFF);
@@ -2657,7 +2593,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         alarmAt.clear();
         alarmValue.clear();
         bannerSig = "";
-        for (Tile t : tiles.values()) {
+        for (Tile t : tiles) {
             t.alarm = false;
             t.value.setTextColor(0xFFFFFFFF);
             t.value.setShadowLayer(dp(9), 0, 0, (NeedleGauge.accent & 0x00FFFFFF) | 0xB0000000);
@@ -3048,7 +2984,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.58, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.59, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3130,7 +3066,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.58");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.59");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3513,7 +3449,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.58")
+                .setTitle("OBD Панель 1.59")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
