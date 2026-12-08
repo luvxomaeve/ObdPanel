@@ -1703,8 +1703,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 b.setMessage("Ошибок нет.");
             } else {
                 b.setView(dtcListView(codes));
-                b.setNeutralButton("Сбросить ошибки", (d, w) -> confirmClear(clearWarning));
             }
+            // кнопка сброса доступна всегда — не только когда есть ошибки:
+            // сброс полезен и чтобы обнулить накопленные адаптации/готовность систем (readiness)
+            b.setNeutralButton("Сбросить", (d, w) -> confirmClear(clearWarning));
             b.setPositiveButton("Закрыть", null).show();
         });
     }
@@ -1804,7 +1806,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.17, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.18, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -2147,7 +2149,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.17")
+                .setTitle("OBD Панель 1.18")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
