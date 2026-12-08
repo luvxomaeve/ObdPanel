@@ -16,6 +16,9 @@ public class ObdSession extends Thread {
 
         void onDtc(List<String> codes, String error, String clearWarning);
 
+        /** Ответ на requestClearWarning() — текст предупреждения для отдельной кнопки сброса. */
+        void onClearWarning(String warning);
+
         void onCleared(boolean ok);
 
         /** Коды, прочитанные самим приложением: при подключении и при фоновой проверке. */
@@ -80,6 +83,11 @@ public class ObdSession extends Thread {
 
     public void requestClear() {
         tasks.add(link -> listener.onCleared(link.clearDtc()));
+    }
+
+    /** Отдельная кнопка сброса, не привязанная к чтению кодов ошибок: сначала только предупреждение. */
+    public void requestClearWarning() {
+        tasks.add(link -> listener.onClearWarning(link.clearWarning()));
     }
 
     @Override

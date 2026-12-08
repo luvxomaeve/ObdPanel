@@ -438,6 +438,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Раскладка приборов", false, this::pickLayout);
         moreRow(box, pw, "Плитки на экране", false, this::showTilePicker);
         moreRow(box, pw, "Критические значения", false, this::showLimitsList);
+        moreRow(box, pw, "Сбросить ЭБУ (коды/адаптации)", false, this::resetEcuStandalone);
         moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", false)
                 ? "Следить за ошибками: включено" : "Следить за ошибками: выключено", true, this::toggleAutoDtc);
         moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
@@ -1704,9 +1705,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             } else {
                 b.setView(dtcListView(codes));
             }
-            // кнопка сброса доступна всегда — не только когда есть ошибки:
-            // сброс полезен и чтобы обнулить накопленные адаптации/готовность систем (readiness)
-            b.setNeutralButton("Сбросить", (d, w) -> confirmClear(clearWarning));
+            // отдельная независимая кнопка сброса теперь в меню «Ещё» (resetEcuStandalone) —
+            // работает в любой момент, не только после чтения кодов
+            b.setNeutralButton("Сбросить ЭБУ", (d, w) -> resetEcuStandalone());
             b.setPositiveButton("Закрыть", null).show();
         });
     }
@@ -1729,17 +1730,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         android.widget.ScrollView scroll = new android.widget.ScrollView(this);
         scroll.addView(box);
         return scroll;
-    }
-
-    private void confirmClear(String warning) {
-        new AlertDialog.Builder(this)
-                .setTitle("Сбросить ошибки?")
-                .setMessage(warning)
-                .setPositiveButton("Сбросить", (d, w) -> {
-                    if (session != null && session.isConnected()) session.requestClear();
-                })
-                .setNegativeButton("Отмена", null)
-                .show();
     }
 
     // ---------- папка для логов (например, флешка) ----------
@@ -1806,7 +1796,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.18, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.19, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -2149,7 +2139,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.18")
+                .setTitle("OBD Панель 1.19")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
@@ -2162,7 +2152,31 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     @Override
     public void onCleared(final boolean ok) {
-        runOnUiThread(() -> toast(ok ? "Ошибки сброшены" : "ЭБУ не подтвердил сброс"));
+        runOnUiThread(() -> toast(ok
+                ? "Сброс выполнен — ЭБУ подтвердил"
+                : "ЭБУ не подтвердил сброс — проверьте подключение (зажигание включено, двигатель заглушён) и попробуйте ещё раз"));
+    }
+
+    @Override
+    public void onClearWarning(final String warning) {
+        runOnUiThread(() -> new AlertDialog.Builder(this)
+                .setTitle("Сбросить ЭБУ?")
+                .setMessage(warning)
+                .setPositiveButton("Сбросить", (d, w) -> {
+                    if (session != null && session.isConnected()) session.requestClear();
+                    else toast("Нет связи с ЭБУ");
+                })
+                .setNegativeButton("Отмена", null)
+                .show());
+    }
+
+    /** Отдельная кнопка сброса ЭБУ — работает независимо от диагностики, даже если ошибок не было прочитано. */
+    private void resetEcuStandalone() {
+        if (session == null || !session.isConnected()) {
+            toast("Нет связи с ЭБУ — подключитесь, затем повторите");
+            return;
+        }
+        session.requestClearWarning();
     }
 
     private void onDtcClick() {
