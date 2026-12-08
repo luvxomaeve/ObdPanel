@@ -17,6 +17,11 @@ import android.content.IntentFilter;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.graphics.Typeface;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Shader;
+import android.graphics.drawable.BitmapDrawable;
 import android.media.AudioManager;
 import android.media.MediaCodec;
 import android.media.MediaCodecInfo;
@@ -48,6 +53,7 @@ import android.widget.FrameLayout;
 import android.widget.HorizontalScrollView;
 import android.widget.LinearLayout;
 import android.widget.PopupWindow;
+import android.widget.SeekBar;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -117,6 +123,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private final int[] graphId = {Ids.RPM, Ids.BOOST, Ids.AFR, Ids.COOLANT};
     private LinearLayout gaugesBox, graphsBox;
     private LinearLayout root;
+
+    // ---------- фон экрана («табличка»): цвет, прозрачность, декоративный слой ----------
+    private static final int PANEL_BG_DEFAULT = 0; // сигнальное значение — «как по умолчанию»
+    private static final int LAYER_NONE = 0, LAYER_CARBON = 1, LAYER_BRUSHED = 2, LAYER_PERF = 3;
+    private int panelBgColor;
+    private int panelBgAlpha;
+    private int panelBgLayer;
 
     // ---------- сворачиваемая верхняя панель ----------
     private LinearLayout top;
@@ -201,13 +214,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
-        // чёрный фон с едва заметным светлым пятном по центру — приборы «висят» в глубине
-        GradientDrawable back = new GradientDrawable();
-        back.setGradientType(GradientDrawable.RADIAL_GRADIENT);
-        back.setColors(new int[]{0xFF12161B, 0xFF050607, 0xFF000000});
-        back.setGradientCenter(0.5f, 0.38f);
-        back.setGradientRadius(getResources().getDisplayMetrics().widthPixels * 0.62f);
-        root.setBackground(back);
+        // фон экрана («табличка») — цвет, прозрачность и декоративный слой настраиваются отдельно
+        panelBgColor = prefs.getInt("panel_bg_color", PANEL_BG_DEFAULT);
+        panelBgAlpha = prefs.getInt("panel_bg_alpha", 255);
+        panelBgLayer = prefs.getInt("panel_bg_layer", 0);
+        applyPanelBackground();
         NeedleGauge.accent = prefs.getInt("accent", 0xFFFF2D2D);
         NeedleGauge.theme = prefs.getInt("gauge_theme", NeedleGauge.THEME_CHROME);
         NeedleGauge.outerGlow = prefs.getBoolean("outer_glow", false);
@@ -494,6 +505,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", false)
                 ? "Следить за ошибками: включено" : "Следить за ошибками: выключено", true, this::toggleAutoDtc);
         moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
+        moreRow(box, pw, "Фон панели (цвет, слой, прозрачность)", false, this::showPanelBgDialog);
         moreRow(box, pw, () -> NeedleGauge.outerGlow
                 ? "Подсветка вокруг прибора: включена" : "Подсветка вокруг прибора: выключена", true, this::toggleOuterGlow);
         moreRow(box, pw, "Сохранить журнал обмена", false, this::saveLog);
@@ -543,6 +555,202 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     buildTiles(lastLink);
                 })
                 .show();
+    }
+
+    /** Диалог настройки фона экрана («табличка»): цвет, декоративный слой, прозрачность. */
+    private void showPanelBgDialog() {
+        final String[] colorNames = {"По умолчанию", "Графит", "Синий", "Красный",
+                "Фиолетовый", "Зелёный", "Янтарный", "Бирюзовый"};
+        final int[] colorValues = {PANEL_BG_DEFAULT, 0xFF3A4249, 0xFF1E5FBF, 0xFFC8171C,
+                0xFF7A3FD6, 0xFF1F9E55, 0xFFCC8A1A, 0xFF1FA6A0};
+        final String[] layerNames = {"Нет", "Карбон", "Шлифованный металл", "Перфорация"};
+        final int[] layerValues = {LAYER_NONE, LAYER_CARBON, LAYER_BRUSHED, LAYER_PERF};
+
+        LinearLayout content = new LinearLayout(this);
+        content.setOrientation(LinearLayout.VERTICAL);
+        int pad = dp(18);
+        content.setPadding(pad, dp(10), pad, 0);
+
+        content.addView(sectionLabel("Цвет фона"));
+        HorizontalScrollView colorScroll = new HorizontalScrollView(this);
+        colorScroll.setHorizontalScrollBarEnabled(false);
+        LinearLayout colorRow = new LinearLayout(this);
+        colorRow.setOrientation(LinearLayout.HORIZONTAL);
+        for (int i = 0; i < colorNames.length; i++) {
+            final int cv = colorValues[i];
+            LinearLayout col = new LinearLayout(this);
+            col.setOrientation(LinearLayout.VERTICAL);
+            col.setGravity(Gravity.CENTER);
+            col.setPadding(dp(8), dp(4), dp(8), dp(4));
+            View dot = new View(this);
+            GradientDrawable dbg = new GradientDrawable();
+            dbg.setShape(GradientDrawable.OVAL);
+            dbg.setColor(cv == PANEL_BG_DEFAULT ? 0xFF12161B : cv);
+            dbg.setStroke(dp(1), 0xFF4A535C);
+            dot.setBackground(dbg);
+            col.addView(dot, new LinearLayout.LayoutParams(dp(26), dp(26)));
+            TextView lbl = new TextView(this);
+            lbl.setText(colorNames[i]);
+            lbl.setTextColor(0xFFB8C2CC);
+            lbl.setTextSize(TypedValue.COMPLEX_UNIT_SP, 10);
+            lbl.setGravity(Gravity.CENTER);
+            lbl.setPadding(0, dp(3), 0, 0);
+            col.addView(lbl);
+            col.setOnClickListener(v -> {
+                panelBgColor = cv;
+                prefs.edit().putInt("panel_bg_color", panelBgColor).apply();
+                applyPanelBackground();
+            });
+            colorRow.addView(col);
+        }
+        colorScroll.addView(colorRow);
+        content.addView(colorScroll);
+
+        content.addView(sectionLabel("Декоративный слой"));
+        HorizontalScrollView layerScroll = new HorizontalScrollView(this);
+        layerScroll.setHorizontalScrollBarEnabled(false);
+        LinearLayout layerRow = new LinearLayout(this);
+        layerRow.setOrientation(LinearLayout.HORIZONTAL);
+        for (int i = 0; i < layerNames.length; i++) {
+            final int lv = layerValues[i];
+            TextView btn = new TextView(this);
+            btn.setText(layerNames[i]);
+            btn.setTextColor(0xFFE6ECF2);
+            btn.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+            btn.setPadding(dp(14), dp(8), dp(14), dp(8));
+            GradientDrawable bbg = new GradientDrawable();
+            bbg.setColor(0xFF1A2027);
+            bbg.setStroke(dp(1), 0xFF3A4249);
+            bbg.setCornerRadius(dp(8));
+            btn.setBackground(bbg);
+            LinearLayout.LayoutParams blp = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+            blp.setMargins(0, 0, dp(8), 0);
+            btn.setOnClickListener(v -> {
+                panelBgLayer = lv;
+                prefs.edit().putInt("panel_bg_layer", panelBgLayer).apply();
+                applyPanelBackground();
+            });
+            layerRow.addView(btn, blp);
+        }
+        layerScroll.addView(layerRow);
+        content.addView(layerScroll);
+
+        content.addView(sectionLabel("Прозрачность"));
+        SeekBar seek = new SeekBar(this);
+        seek.setMax(100);
+        seek.setProgress(Math.round(panelBgAlpha / 255f * 100));
+        seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
+            @Override
+            public void onProgressChanged(SeekBar sb, int progress, boolean fromUser) {
+                if (!fromUser) return;
+                panelBgAlpha = Math.round(progress / 100f * 255);
+                applyPanelBackground();
+            }
+
+            @Override
+            public void onStartTrackingTouch(SeekBar sb) {
+            }
+
+            @Override
+            public void onStopTrackingTouch(SeekBar sb) {
+                prefs.edit().putInt("panel_bg_alpha", panelBgAlpha).apply();
+            }
+        });
+        content.addView(seek);
+
+        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
+        scroll.addView(content);
+
+        new AlertDialog.Builder(this)
+                .setTitle("Фон панели")
+                .setView(scroll)
+                .setPositiveButton("Готово", null)
+                .show();
+    }
+
+    private TextView sectionLabel(String text) {
+        TextView t = new TextView(this);
+        t.setText(text);
+        t.setTextColor(0xFF8C959D);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        t.setPadding(0, dp(14), 0, dp(6));
+        return t;
+    }
+
+    /** Собирает фон экрана («табличка») по текущим настройкам цвета, прозрачности и слоя. */
+    private Drawable buildPanelBackground() {
+        GradientDrawable grad = new GradientDrawable();
+        grad.setGradientType(GradientDrawable.RADIAL_GRADIENT);
+        grad.setGradientCenter(0.5f, 0.38f);
+        grad.setGradientRadius(getResources().getDisplayMetrics().widthPixels * 0.62f);
+        if (panelBgColor == PANEL_BG_DEFAULT) {
+            // чёрный фон с едва заметным светлым пятном по центру — приборы «висят» в глубине
+            grad.setColors(new int[]{0xFF12161B, 0xFF050607, 0xFF000000});
+        } else {
+            float a = panelBgAlpha / 255f;
+            int inner = blend(0xFF05070A, panelBgColor, a);
+            int mid = blend(0xFF05070A, panelBgColor, a * 0.35f);
+            grad.setColors(new int[]{inner, mid, 0xFF000000});
+        }
+        if (panelBgLayer == LAYER_NONE) return grad;
+        Drawable tex = buildPanelLayer(panelBgLayer);
+        return new LayerDrawable(new Drawable[]{grad, tex});
+    }
+
+    private void applyPanelBackground() {
+        if (root != null) root.setBackground(buildPanelBackground());
+    }
+
+    private static int blend(int base, int c, float t) {
+        t = Math.max(0f, Math.min(1f, t));
+        int br = (base >> 16) & 0xFF, bg = (base >> 8) & 0xFF, bb = base & 0xFF;
+        int cr = (c >> 16) & 0xFF, cg = (c >> 8) & 0xFF, cb = c & 0xFF;
+        int r = Math.round(br + (cr - br) * t);
+        int g = Math.round(bg + (cg - bg) * t);
+        int b = Math.round(bb + (cb - bb) * t);
+        return 0xFF000000 | (r << 16) | (g << 8) | b;
+    }
+
+    /** Декоративный слой поверх фона — тайловая текстура (карбон / шлиф. металл / перфорация). */
+    private Drawable buildPanelLayer(int layer) {
+        int size = dp(28);
+        Bitmap bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
+        Canvas c = new Canvas(bmp);
+        Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+        int baseAlpha = Math.max(16, Math.round(panelBgAlpha * 0.22f));
+        if (layer == LAYER_CARBON) {
+            p.setStrokeWidth(Math.max(1f, dp(1)));
+            p.setColor(0xFFFFFFFF);
+            p.setAlpha(baseAlpha);
+            for (float off = -size; off < size * 2; off += dp(5)) {
+                c.drawLine(off, -size, off + size, size * 2, p);
+            }
+            p.setColor(0xFF000000);
+            p.setAlpha(Math.round(baseAlpha * 0.9f));
+            for (float off = -size; off < size * 2; off += dp(5)) {
+                c.drawLine(off + size, -size, off, size * 2, p);
+            }
+        } else if (layer == LAYER_BRUSHED) {
+            for (int y = 0; y < size; y += dp(2)) {
+                boolean light = ((y / Math.max(1, dp(2))) % 2) == 0;
+                p.setColor(0xFFFFFFFF);
+                p.setAlpha(light ? baseAlpha : Math.round(baseAlpha * 0.35f));
+                c.drawLine(0, y, size, y, p);
+            }
+        } else if (layer == LAYER_PERF) {
+            p.setColor(0xFF000000);
+            p.setAlpha(Math.round(baseAlpha * 1.4f));
+            float step = size / 3f;
+            for (float y = step / 2f; y < size; y += step) {
+                for (float x = step / 2f; x < size; x += step) {
+                    c.drawCircle(x, y, Math.max(1f, dp(1) * 0.6f), p);
+                }
+            }
+        }
+        BitmapDrawable bd = new BitmapDrawable(getResources(), bmp);
+        bd.setTileModeXY(Shader.TileMode.REPEAT, Shader.TileMode.REPEAT);
+        return bd;
     }
 
     /** Фон плитки: тёмная панель с короткой светящейся чертой цвета подсветки сверху. */
@@ -1988,7 +2196,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.37, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.38, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2338,7 +2546,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.37")
+                .setTitle("OBD Панель 1.38")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
