@@ -59,6 +59,19 @@ public class SsmLink implements CarLink {
     private static final double BOOST_VACUUM_FLOOR = -1.0;
     /** Атмосферное давление, запомненное при неработающем двигателе (MAP = атмосфера). */
     private double learnedBaroKpa = Double.NaN;
+
+    /**
+     * Замер атмосферы берём только на полностью остановленном двигателе и только когда показание
+     * успокоилось. На выбеге обороты проходят через сотни, а во впуске ещё держится разрежение —
+     * в журнале это выглядело как пять замеров подряд за три секунды, от 83 до 96 кПа. Запомнить
+     * 83 вместо 96 — это сдвиг всего наддува на 0,13 бар.
+     */
+    private static final int BARO_SAMPLES = 8;
+    private static final long BARO_WINDOW_MS = 2000;
+    private static final double BARO_SPREAD_KPA = 1.5;
+    private final double[] baroRing = new double[BARO_SAMPLES];
+    private final long[] baroRingAt = new long[BARO_SAMPLES];
+    private int baroRingLen;
     /**
      * Наддув пишется ещё и в журнал действий — тот, в отличие от журнала обмена, лежит в файле и сам
      * копируется на флешку, поэтому заезд не теряется, даже если заглушить машину и закрыть
@@ -288,15 +301,39 @@ public class SsmLink implements CarLink {
         // Правильный путь: взять атмосферное давление из регистра только если оно правдоподобно,
         // иначе запомнить его по самому MAP при неработающем двигателе (тогда во впуске стоит ровно
         // атмосфера) и в крайнем случае взять 101,3 кПа.
-        if (mapKpa != null && rpm >= 0 && rpm < 100
-                && mapKpa >= BARO_MIN_KPA && mapKpa <= BARO_MAX_KPA) {
-            boolean changed = Double.isNaN(learnedBaroKpa) || Math.abs(learnedBaroKpa - mapKpa) >= 0.5;
-            learnedBaroKpa = mapKpa;
-            // сохраняем, чтобы следующий запуск на заведённой машине не скатился к 101,3 кПа
-            if (changed && baroStore != null) {
-                baroStore.put(mapKpa);
-                ActLog.add(String.format(java.util.Locale.US,
-                        "АТМОСФЕРА измерена при неработающем двигателе: %.0f кПа (запомнена)", mapKpa));
+        if (mapKpa == null || rpm != 0 || mapKpa < BARO_MIN_KPA || mapKpa > BARO_MAX_KPA) {
+            baroRingLen = 0;   // двигатель крутится или показание вне разумного — копим заново
+        } else {
+            long now = System.currentTimeMillis();
+            if (baroRingLen == BARO_SAMPLES) {
+                System.arraycopy(baroRing, 1, baroRing, 0, BARO_SAMPLES - 1);
+                System.arraycopy(baroRingAt, 1, baroRingAt, 0, BARO_SAMPLES - 1);
+                baroRingLen--;
+            }
+            baroRing[baroRingLen] = mapKpa;
+            baroRingAt[baroRingLen] = now;
+            baroRingLen++;
+            if (baroRingLen == BARO_SAMPLES && now - baroRingAt[0] >= BARO_WINDOW_MS) {
+                double lo = baroRing[0], hi = baroRing[0], sum = 0;
+                for (int i = 0; i < BARO_SAMPLES; i++) {
+                    lo = Math.min(lo, baroRing[i]);
+                    hi = Math.max(hi, baroRing[i]);
+                    sum += baroRing[i];
+                }
+                // показание успокоилось — только теперь это действительно атмосфера
+                if (hi - lo <= BARO_SPREAD_KPA) {
+                    double baro = sum / BARO_SAMPLES;
+                    boolean changed = Double.isNaN(learnedBaroKpa)
+                            || Math.abs(learnedBaroKpa - baro) >= 1.0;
+                    learnedBaroKpa = baro;
+                    // сохраняем, чтобы следующий запуск на заведённой машине не скатился к 101,3 кПа
+                    if (changed && baroStore != null) {
+                        baroStore.put(baro);
+                        ActLog.add(String.format(java.util.Locale.US,
+                                "АТМОСФЕРА измерена при неработающем двигателе: %.0f кПа (запомнена)", baro));
+                    }
+                    baroRingLen = 0;
+                }
             }
         }
         double atmKpa = Double.NaN;
