@@ -64,6 +64,7 @@ public class NeedleGauge extends View {
     private float min = 0, max = 100, major = 10, warn = Float.MAX_VALUE, labelDiv = 1;
     private int minor = 5, decimals = 0, labelDecimals = 0;
     private float target = Float.NaN, shown = Float.NaN, trail = Float.NaN;
+    private long lastFrameAtNs;
     private boolean alarm;
     private boolean zoneMode;
     private float zoneCold = Float.NaN;
@@ -670,22 +671,31 @@ public class NeedleGauge extends View {
         stroke(r * 0.009f, nc, Paint.Cap.BUTT);
         canvas.drawCircle(cx, cy, r * 0.055f, p);
 
-        // плавное движение стрелки к новому значению; шлейф догоняет её с запозданием
+        // плавное движение стрелки к новому значению; шлейф догоняет её с запозданием.
+        // Скорость сходимости привязана к реальному времени (а не к доле за кадр) — иначе при
+        // перерисовке реже 60 fps (а после коррекции наддува ×2 — ещё и при вдвое большей амплитуде
+        // скачка) стрелка заметно отстаёт и «подтормаживает», прежде чем показать новое значение.
         if (has) {
+            long now = System.nanoTime();
+            float dtSec = lastFrameAtNs == 0 ? 0.016f : Math.min(0.2f, (now - lastFrameAtNs) / 1e9f);
+            lastFrameAtNs = now;
             float goal = Math.max(min, Math.min(max, target));
             float eps = (max - min) * 0.0015f;
             boolean moving = false;
+            // время, за которое стрелка проходит ~95% пути — не доля от расстояния за кадр
+            float shownAlpha = 1f - (float) Math.exp(-dtSec / 0.05); // ~50 мс постоянная времени
             float d = goal - shown;
             if (Math.abs(d) > eps) {
-                shown += d * 0.22f;
+                shown += d * shownAlpha;
                 moving = true;
             } else {
                 shown = goal;
             }
             if (Float.isNaN(trail)) trail = shown;
+            float trailAlpha = 1f - (float) Math.exp(-dtSec / 0.14); // шлейф медленнее стрелки
             float td = shown - trail;
             if (Math.abs(td) > eps) {
-                trail += td * 0.09f;
+                trail += td * trailAlpha;
                 moving = true;
             } else {
                 trail = shown;
