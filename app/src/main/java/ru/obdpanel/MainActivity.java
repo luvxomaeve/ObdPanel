@@ -191,6 +191,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private TextView banner;
     private final Map<Integer, Double> lastValues = new HashMap<>();
     private boolean muted;
+    /**
+     * Тревога держится заданное время, даже если показание уже вернулось в норму. Иначе короткий
+     * всплеск (наддув на разгоне — это около секунды) гасит полосу, пульсацию и звук почти сразу
+     * после появления, и предупреждение невозможно заметить за рулём.
+     */
+    private static final long PULSE_HOLD_MS = 10000;
+    private static final long BANNER_HOLD_MS = 5000;
+    /** Когда сработал порог по параметру и какое значение при этом было (его и показываем). */
+    private final Map<Integer, Long> alarmAt = new HashMap<>();
+    private final Map<Integer, Double> alarmValue = new HashMap<>();
 
     // ---------- пик наддува (значение + обороты в момент пика) ----------
     private double peakBoostBar = Double.NaN;
@@ -203,13 +213,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * Дальше остаётся только пульсация прибора, пока показание не вернётся в норму. Если за это
      * время тапнуть по сработавшему прибору или плитке — звук смолкает сразу, пульсация остаётся.
      */
-    private static final int ALARM_BEEPS = 7;
+    private static final int ALARM_BEEPS = 8;
     private int alarmBeepsLeft;
     private int alarmSoundId = -1;
     private final Runnable beeper = new Runnable() {
         @Override
         public void run() {
-            if (!soundWanted() || alarmBeepsLeft <= 0) return;
+            // ВАЖНО: сигнал НЕ обрывается, когда показание вернулось в норму. Всплеск наддува длится
+            // около секунды, и раньше проверка «а порог ещё превышен?» глушила сигнал после первого
+            // же писка — со стороны это выглядело как «звука не было вовсе».
+            if (alarmBeepsLeft <= 0 || muted) return;
             alarmBeepsLeft--;
             // громкость берём у того параметра, который сработал
             beepAt(alarmSoundId >= 0 ? limits.volume(alarmSoundId) : 100);
@@ -244,7 +257,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.47, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.48, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -2103,6 +2116,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 }
                 lastValues.clear();
                 limits.clearActive();
+                alarmAt.clear();
+                alarmValue.clear();
                 refreshAlarms(false);
                 for (Tile t : tiles.values()) {
                     t.value.setText("– –");
@@ -2146,6 +2161,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             // расход «сейчас» меняет единицы на ходу, а передача — не величина: порогов у них нет
             if (id != Ids.FUEL_NOW && id != Ids.GEAR) {
                 int change = limits.update(id, value);
+                if (change > 0) {
+                    // запоминаем момент и значение срабатывания: по ним держим полосу и пульсацию
+                    alarmAt.put(id, System.currentTimeMillis());
+                    alarmValue.put(id, value);
+                } else if (limits.isActive(id)) {
+                    // пока порог превышен, в полосе показываем самое «выдающееся» значение
+                    Double was = alarmValue.get(id);
+                    boolean over = !Float.isNaN(limits.hi(id)) && value >= limits.hi(id);
+                    if (was == null || (over ? value > was : value < was)) alarmValue.put(id, value);
+                }
                 if (change != 0) refreshAlarms(change > 0 && limits.sound(id), id);
                 else if (limits.isActive(id)) updateBanner();
             }
@@ -2155,7 +2180,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Выводит значение на прибор и/или плитку, где этот параметр сейчас показан. */
     private void show(int id, double value, String unitHint) {
-        boolean alarm = limits.isActive(id);
+        boolean alarm = pulseActive(id);
         for (int i = 0; i < dial.length; i++) {
             if (dialId[i] != id) continue;
             dial[i].setValue((float) value);
@@ -2211,12 +2236,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         return bg;
     }
 
-    private boolean soundWanted() {
-        if (muted) return false;
-        for (Integer id : lastValues.keySet()) if (limits.isActive(id) && limits.sound(id)) return true;
-        return false;
-    }
-
     /**
      * Сигнал заданной громкости. Громкость задаётся при создании ToneGenerator, поэтому при её
      * изменении (в том числе кнопкой «Прослушать») генератор пересоздаём.
@@ -2262,10 +2281,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         StringBuilder sb = new StringBuilder();
         for (Map.Entry<Integer, Double> e : lastValues.entrySet()) {
             int id = e.getKey();
-            if (!limits.isActive(id)) continue;
+            if (!bannerActive(id)) continue;
             Object[] m = meta(id);
             float hi = limits.hi(id), lo = limits.lo(id);
-            double v = e.getValue();
+            // показываем значение, на котором сработало: к этому моменту текущее уже может быть в норме
+            Double peak = alarmValue.get(id);
+            double v = peak != null ? peak : e.getValue();
             boolean over = !Float.isNaN(hi) && v >= hi;
             if (sb.length() > 0) sb.append("      ");
             sb.append("⚠ ").append(((String) m[1]).toUpperCase()).append(": ")
@@ -2280,6 +2301,20 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
     }
 
+    /** Пульсация прибора: порог превышен ИЛИ ещё не вышло время удержания (10 с от срабатывания). */
+    private boolean pulseActive(int id) {
+        if (limits.isActive(id)) return true;
+        Long at = alarmAt.get(id);
+        return at != null && System.currentTimeMillis() - at < PULSE_HOLD_MS;
+    }
+
+    /** Полоса предупреждения сверху: порог превышен ИЛИ ещё не вышли 5 с от срабатывания. */
+    private boolean bannerActive(int id) {
+        if (limits.isActive(id)) return true;
+        Long at = alarmAt.get(id);
+        return at != null && System.currentTimeMillis() - at < BANNER_HOLD_MS;
+    }
+
     private void refreshAlarms(boolean beepNow) {
         refreshAlarms(beepNow, -1);
     }
@@ -2290,11 +2325,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      */
     private void refreshAlarms(boolean beepNow, int soundId) {
         updateBanner();
+        handler.removeCallbacks(alarmPulseTick);
+        handler.post(alarmPulseTick);
         if (!limits.anyActive()) {
             muted = false;
-            alarmBeepsLeft = 0;
-            handler.removeCallbacks(beeper);
-            handler.removeCallbacks(alarmPulseTick);
+            // сигнал и пульсацию здесь НЕ обрываем: они доигрывают своё время сами
             return;
         }
         if (beepNow && !muted) {
@@ -2313,19 +2348,51 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * двигает один общий тик. Он сам останавливается, когда пульсировать уже нечему,
      * чтобы не грузить магнитолу впустую.
      */
+    private String bannerSig = "";
     private final Runnable alarmPulseTick = new Runnable() {
         @Override
         public void run() {
             boolean any = false;
             float k = 0.5f + 0.5f * (float) Math.sin(System.currentTimeMillis() / 150.0);
+
+            // приборы: тревога держится 10 с от срабатывания, даже если показание уже упало
+            for (int i = 0; i < dial.length; i++) {
+                boolean on = pulseActive(dialId[i]);
+                dial[i].setAlarmPulse(limits.pulse(dialId[i]));
+                dial[i].setAlarm(on);
+                if (on) any = true;
+            }
+
+            // плитки: то же самое плюс «дыхание» подсветки цифр
             for (Map.Entry<Integer, Tile> e : tiles.entrySet()) {
                 Tile t = e.getValue();
-                if (t == null || !t.alarm || !limits.pulse(e.getKey())) continue;
-                any = true;
-                t.value.setShadowLayer(dp(6) + dp(9) * k, 0, 0,
-                        0xFFFF3B30 & 0x00FFFFFF | ((70 + (int) (185 * k)) << 24));
+                if (t == null) continue;
+                boolean on = pulseActive(e.getKey());
+                if (t.alarm != on) {
+                    t.alarm = on;
+                    t.value.setTextColor(on ? 0xFFFF3B30 : 0xFFFFFFFF);
+                    t.box.setBackground(on ? alarmBackground() : tileBackground());
+                    if (!on) {
+                        t.value.setShadowLayer(dp(9), 0, 0, (NeedleGauge.accent & 0x00FFFFFF) | 0xB0000000);
+                    }
+                }
+                if (on) {
+                    any = true;
+                    if (limits.pulse(e.getKey())) {
+                        t.value.setShadowLayer(dp(6) + dp(9) * k, 0, 0,
+                                0xFFFF3B30 & 0x00FFFFFF | ((70 + (int) (185 * k)) << 24));
+                    }
+                }
             }
-            if (any) handler.postDelayed(this, 60);
+
+            // полоса сверху живёт своё время (5 с): перерисовываем её только когда состав изменился
+            StringBuilder sig = new StringBuilder();
+            for (Integer id : lastValues.keySet()) if (bannerActive(id)) sig.append(id).append(',');
+            if (!sig.toString().equals(bannerSig)) {
+                bannerSig = sig.toString();
+                updateBanner();
+            }
+            if (any || sig.length() > 0 || alarmBeepsLeft > 0) handler.postDelayed(this, 60);
         }
     };
 
@@ -2338,6 +2405,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
         bindGraphs();
         handler.removeCallbacks(alarmPulseTick);
+        alarmAt.clear();
+        alarmValue.clear();
+        bannerSig = "";
         for (Tile t : tiles.values()) {
             t.alarm = false;
             t.value.setTextColor(0xFFFFFFFF);
@@ -2713,7 +2783,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.47, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.48, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2795,7 +2865,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.47");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.48");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3178,7 +3248,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.47")
+                .setTitle("OBD Панель 1.48")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
