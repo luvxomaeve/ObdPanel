@@ -59,6 +59,14 @@ public class SsmLink implements CarLink {
     private static final double BOOST_VACUUM_FLOOR = -1.0;
     /** Атмосферное давление, запомненное при неработающем двигателе (MAP = атмосфера). */
     private double learnedBaroKpa = Double.NaN;
+    /**
+     * Наддув пишется ещё и в журнал действий — тот, в отличие от журнала обмена, лежит в файле и сам
+     * копируется на флешку, поэтому заезд не теряется, даже если заглушить машину и закрыть
+     * приложение. Чтобы журнал не залило, на холостых и в спокойной езде пишем раз в 5 секунд, а под
+     * нагрузкой (там и интересен наддув) — несколько раз в секунду, плюс каждый новый максимум.
+     */
+    private long lastBoostLogMs;
+    private double maxLoggedBoost = Double.NaN;
     /** Временное: пишем сырые байты MAP/ATM/BOOST и посчитанное давление в журнал на каждый опрос —
      * чтобы подобрать правильную формулу калибровки датчика наддува. Потом убрать (см. задачу). */
     private static final boolean LOG_BOOST_RAW = true;
@@ -278,6 +286,8 @@ public class SsmLink implements CarLink {
         if (mapKpa != null) {
             double boost = Math.max((mapKpa - atmKpa) / 100.0, BOOST_VACUUM_FLOOR);
             sink.value(Ids.BOOST, boost);
+            logBoostToActions(rpm, v.get(THROTTLE), v.get(SPEED), v.get(MAP), mapKpa,
+                    atmKpa, baroFrom, v.get(BOOST), boost);
             if (LOG_BOOST_RAW) {
                 Integer thr = v.get(THROTTLE);
                 Integer spd = v.get(SPEED);
@@ -298,6 +308,8 @@ public class SsmLink implements CarLink {
             // MAP недоступен — берём собственный регистр относительного давления ЭБУ
             double boost = Math.max((v.get(BOOST) - 128) * KPA_PER_COUNT / 100.0, BOOST_VACUUM_FLOOR);
             sink.value(Ids.BOOST, boost);
+            logBoostToActions(rpm, v.get(THROTTLE), v.get(SPEED), null, Double.NaN,
+                    Double.NaN, "MAP недоступен", v.get(BOOST), boost);
             if (LOG_BOOST_RAW) {
                 log.add(String.format(java.util.Locale.US,
                         "НАДДУВ: об=%.0f рег24=%d итог=%.3f бар", rpm, v.get(BOOST), boost));
@@ -337,6 +349,35 @@ public class SsmLink implements CarLink {
     }
 
     /** Какие биты возможностей включают блок кодов OBD-II с этим адресом (как в FreeSSM). */
+    /**
+     * Строка о наддуве в журнал действий (файл на флешке). Под нагрузкой — часто, в спокойной
+     * езде — раз в 5 секунд, и обязательно на каждом новом максимуме, чтобы пик заезда не пропал.
+     */
+    private void logBoostToActions(double rpm, Integer thrRaw, Integer spd, Integer mapRaw,
+                                   double mapKpa, double atmKpa, String baroFrom,
+                                   Integer relRaw, double boost) {
+        try {
+            int thr = thrRaw == null ? -1 : (int) Math.round(thrRaw * 100.0 / 255.0);
+            boolean underLoad = boost > 0.05 || thr > 40;
+            boolean newPeak = boost > 0.2 && (Double.isNaN(maxLoggedBoost) || boost > maxLoggedBoost + 0.05);
+            long now = System.currentTimeMillis();
+            if (!newPeak && now - lastBoostLogMs < (underLoad ? 300 : 5000)) return;
+            lastBoostLogMs = now;
+            if (newPeak) maxLoggedBoost = boost;
+            ActLog.add(String.format(java.util.Locale.US,
+                    "НАДДУВ %+.2f бар%s | об=%.0f скор=%s дросс=%s%% | map=%d → %.0f кПа, "
+                            + "атм=%.0f кПа (%s), рег24=%s",
+                    boost, newPeak ? " ← новый максимум" : "", rpm,
+                    spd == null ? "?" : String.valueOf(spd),
+                    thr < 0 ? "?" : String.valueOf(thr),
+                    mapRaw == null ? -1 : mapRaw, mapKpa, atmKpa, baroFrom,
+                    relRaw == null ? "нет" : String.format(java.util.Locale.US, "%d → %+.2f бар",
+                            relRaw, (relRaw - 128) * KPA_PER_COUNT / 100.0)));
+        } catch (Throwable ignored) {
+            // журнал не должен мешать опросу машины
+        }
+    }
+
     private boolean blockEnabled(int tmp) {
         if (tmp >= 0x8E && tmp <= 0xAD) return flag(37, 4) || flag(37, 6);
         if (tmp >= 0xF0 && tmp <= 0xF3) return flag(36, 0);
