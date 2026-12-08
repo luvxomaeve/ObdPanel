@@ -1798,7 +1798,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.21, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.22, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2148,7 +2148,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.21")
+                .setTitle("OBD Панель 1.22")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
@@ -2198,9 +2198,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setTitle("Поиск блоков на шине")
                 .setMessage("Переберём адреса на K-line и посмотрим, какие блоки (кроме уже известных ЭБУ "
                         + "двигателя и АКПП) отвечают — например, АБС. Только чтение, ничего не меняем и "
-                        + "не пишем в блоки. Это долго — около минуты, приборы на это время замрут. Начать?")
+                        + "не пишем в блоки. Это долго — 2-3 минуты, приборы на это время замрут. Начать?")
                 .setPositiveButton("Начать", (d, w) -> {
-                    toast("Поиск блоков начат, подождите примерно минуту…");
+                    toast("Поиск блоков начат, подождите 2-3 минуты…");
                     session.requestProbeUnits();
                 })
                 .setNegativeButton("Отмена", null)
