@@ -250,9 +250,12 @@ public class SsmLink implements CarLink {
             double boost = (v.get(MAP) - v.get(ATM)) * BOOST_SCALE / 100.0;
             sink.value(Ids.BOOST, Math.max(boost, BOOST_VACUUM_FLOOR));
             if (LOG_BOOST_RAW) {
+                Integer thr = v.get(THROTTLE);
                 log.add(String.format(java.util.Locale.US,
-                        "НАДДУВ: об=%.0f map=%d атм=%d до_огр=%.3f после_огр=%.3f",
-                        rpm, v.get(MAP), v.get(ATM), boost, Math.max(boost, BOOST_VACUUM_FLOOR)));
+                        "НАДДУВ: об=%.0f map=%d атм=%d дросс=%s%% до_огр=%.3f после_огр=%.3f",
+                        rpm, v.get(MAP), v.get(ATM),
+                        thr == null ? "?" : String.valueOf(Math.round(thr * 100.0 / 255.0)),
+                        boost, Math.max(boost, BOOST_VACUUM_FLOOR)));
             }
         } else if (v.containsKey(BOOST)) {
             double boost = (v.get(BOOST) - 128) * BOOST_SCALE / 100.0;
