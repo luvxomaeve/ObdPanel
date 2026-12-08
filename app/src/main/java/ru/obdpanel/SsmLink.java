@@ -40,6 +40,8 @@ public class SsmLink implements CarLink {
     };
     private static final int[] FAST_ALL = {RPM_H, RPM_L, SPEED, MAF_H, MAF_L, THROTTLE, MAP, ATM, BOOST,
             TIMING, KNOCK, INJ_PW};
+    /** Поправочный множитель для наддува — см. комментарий у места применения в poll(). */
+    private static final double BOOST_SCALE = 2.0;
     private static final int[] SLOW_ALL = {COOLANT, INTAKE, BATTERY, AF_CORR, AF_LEARN, AF_SENSOR};
 
     private final PortOpener opener;
@@ -218,9 +220,14 @@ public class SsmLink implements CarLink {
         if (v.containsKey(TIMING)) sink.value(Ids.TIMING, (v.get(TIMING) - 128) / 2.0);
         if (v.containsKey(KNOCK) && v.get(KNOCK) != 0xFF) sink.value(Ids.KNOCK, (v.get(KNOCK) - 128) / 2.0);
         if (v.containsKey(INJ_PW) && rpm >= 0) sink.value(Ids.INJ_DUTY, v.get(INJ_PW) * 0.256 * rpm / 1200.0);
-        if (v.containsKey(MAP)) sink.value(Ids.MAP, v.get(MAP));
-        if (v.containsKey(MAP) && v.containsKey(ATM)) sink.value(Ids.BOOST, (v.get(MAP) - v.get(ATM)) / 100.0);
-        else if (v.containsKey(BOOST)) sink.value(Ids.BOOST, (v.get(BOOST) - 128) / 100.0);
+        // Та же поправка ×2, что и для наддува ниже — регистр MAP тот же самый, значит и масштаб тот же.
+        if (v.containsKey(MAP)) sink.value(Ids.MAP, v.get(MAP) * BOOST_SCALE);
+        // Коррекция ×2 (BOOST_SCALE): по факту регистры MAP/ATM/BOOST приходят с разрешением ~2 кПа на
+        // единицу байта, а не 1 кПа — без этой поправки наддув показывало ровно в 2 раза меньше реального
+        // (подтверждено сравнением с показаниями штатного/физического бустметра в машине). Если после
+        // обновления расхождение с реальным давлением останется — множитель можно будет уточнить.
+        if (v.containsKey(MAP) && v.containsKey(ATM)) sink.value(Ids.BOOST, (v.get(MAP) - v.get(ATM)) * BOOST_SCALE / 100.0);
+        else if (v.containsKey(BOOST)) sink.value(Ids.BOOST, (v.get(BOOST) - 128) * BOOST_SCALE / 100.0);
 
         if (slowToo) {
             if (slow.length > 0) {
