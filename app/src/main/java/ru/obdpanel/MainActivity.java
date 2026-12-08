@@ -54,6 +54,7 @@ import android.widget.FrameLayout;
 import android.widget.HorizontalScrollView;
 import android.widget.LinearLayout;
 import android.widget.PopupWindow;
+import android.widget.ScrollView;
 import android.widget.SeekBar;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -217,6 +218,24 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Что уже погашено из-за незаведённого двигателя — чтобы не гасить одно и то же каждый опрос. */
     private final Set<Integer> blanked = new HashSet<>();
 
+    /** Когда параметр последний раз приходил от ЭБУ — для проверки протокола. */
+    private final Map<Integer, Long> lastSeenAt = new HashMap<>();
+
+    /** Сколько раз параметр приходил за этот сеанс — видно, кого опрашивают редко, а кого часто. */
+    private final Map<Integer, Integer> seenCount = new HashMap<>();
+
+    /** Предыдущее состояние двигателя: по переходу сам пишем срез параметров в журнал. */
+    private Boolean engineWasRunning;
+
+    /**
+     * Дежурные параметры — то, что смотрят за рулём. Остальное лежит во вкладке «Все».
+     */
+    private static final int[] DUTY_PARAMS = {
+            Ids.RPM, Ids.SPEED, Ids.BOOST, Ids.MAP, Ids.AFR, Ids.COOLANT, Ids.ATF, Ids.INTAKE,
+            Ids.THROTTLE, Ids.LOAD, Ids.TIMING, Ids.KNOCK, Ids.FUEL_TRIM_SHORT, Ids.FUEL_TRIM_LONG,
+            Ids.MAF, Ids.VOLTAGE,
+    };
+
     /** Насколько поджаты циферблаты, когда верхняя панель кнопок открыта. */
     private static final float DIAL_SCALE_COMPACT = 0.90f;
 
@@ -290,7 +309,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.62, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.63, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -600,6 +619,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         moreRow(box, pw, () -> graphMode ? "Показать приборы" : "Показать графики", false, () -> setGraphMode(!graphMode));
         moreRow(box, pw, "Плитки на экране", false, this::showTilePicker);
+        moreRow(box, pw, "Проверка параметров (что отдаёт машина)", false, this::showParamAudit);
         moreRow(box, pw, "Критические значения", false, this::showLimitsList);
         moreRow(box, pw, "Сбросить ЭБУ (коды/адаптации)", false, this::resetEcuStandalone);
         moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", true)
@@ -1942,6 +1962,226 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     // ---------- предупреждение о неисправностях ----------
 
     /** Включает/выключает цветовые зоны (синий/зелёный/жёлтый/красный) на приборах температур и наддува. */
+    // ---------- проверка протокола: какие параметры машина реально отдаёт ----------
+
+    /** Двигатель только что завёлся или заглох — пишем срез параметров сам, без просьбы. */
+    private void noteEngineState() {
+        boolean now = engineRunning();
+        if (engineWasRunning != null && engineWasRunning == now) return;
+        engineWasRunning = now;
+        // первому срезу даём пару секунд, чтобы успел прийти хотя бы один полный пакет
+        handler.removeCallbacks(auditSnapshot);
+        handler.postDelayed(auditSnapshot, 2500);
+    }
+
+    private final Runnable auditSnapshot = new Runnable() {
+        @Override
+        public void run() {
+            logParamAudit(engineRunning() ? "двигатель работает" : "зажигание включено, двигатель не работает");
+        }
+    };
+
+    /** Состояние параметра одной строкой: идёт / молчит / нет в прошивке. */
+    private String paramStatus(int id, long now) {
+        Long seen = lastSeenAt.get(id);
+        if (seen != null && now - seen <= 3000) return "идёт";
+        boolean declared = lastLink == null || lastLink.has(id);
+        if (seen != null) return "молчит " + ((now - seen) / 1000) + " с";
+        return declared ? "объявлен, но молчит" : "нет в прошивке";
+    }
+
+    private int statusColor(String st) {
+        if (st.startsWith("идёт")) return 0xFF3DD68C;
+        if (st.startsWith("нет")) return 0xFF6B7682;
+        return 0xFFFFB02E;
+    }
+
+    /**
+     * Пишет в журнал таблицу: что машина отдаёт прямо сейчас. Вызывается при открытии проверки и
+     * сам — при запуске и остановке двигателя, чтобы в журнале остались оба состояния.
+     */
+    private void logParamAudit(String when) {
+        long now = System.currentTimeMillis();
+        Double rpm = lastValues.get(Ids.RPM);
+        ActLog.add("--- проверка параметров: " + when
+                + " (обороты " + (rpm == null ? "нет" : String.format(Locale.US, "%.0f", rpm)) + ") ---");
+        int live = 0, mute = 0, absent = 0;
+        for (Params.P q : Params.ALL) {
+            if (q.id == Ids.PEAK_BOOST) continue;
+            String st = paramStatus(q.id, now);
+            Double v = lastValues.get(q.id);
+            if (st.startsWith("идёт")) live++;
+            else if (st.startsWith("нет")) absent++;
+            else mute++;
+            Integer cnt = seenCount.get(q.id);
+            ActLog.add(String.format(Locale.US, "    %-22s %-12s %-22s всего %s",
+                    q.name,
+                    v == null ? "—" : String.format(Locale.US, "%." + q.dec + "f", v) + (q.unit.isEmpty() ? "" : " " + q.unit),
+                    st,
+                    cnt == null ? "0" : String.valueOf(cnt)));
+        }
+        ActLog.add("    итого: идёт " + live + ", молчит " + mute + ", нет в прошивке " + absent);
+    }
+
+    /** Экран проверки: две вкладки — дежурные параметры и все, со стрелкой «идёт / молчит». */
+    private void showParamAudit() {
+        final boolean[] duty = {true};
+        final LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(dp(14), dp(10), dp(14), dp(10));
+
+        final LinearLayout tabs = new LinearLayout(this);
+        tabs.setOrientation(LinearLayout.HORIZONTAL);
+        final TextView tabDuty = auditTab("Дежурные");
+        final TextView tabAll = auditTab("Все параметры");
+        tabs.addView(tabDuty);
+        tabs.addView(tabAll);
+        box.addView(tabs);
+
+        final TextView head = new TextView(this);
+        head.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        head.setTextColor(0xFF93A0AC);
+        head.setPadding(0, dp(8), 0, dp(6));
+        box.addView(head);
+
+        final LinearLayout list = new LinearLayout(this);
+        list.setOrientation(LinearLayout.VERTICAL);
+        ScrollView sc = new ScrollView(this);
+        sc.addView(list);
+        box.addView(sc, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, dp(300)));
+
+        final Runnable[] fill = new Runnable[1];
+        fill[0] = () -> {
+            list.removeAllViews();
+            long now = System.currentTimeMillis();
+            Double rpm = lastValues.get(Ids.RPM);
+            boolean running = engineRunning();
+            head.setText((running ? "Двигатель работает" : "Двигатель не работает")
+                    + (rpm == null ? ", оборотов нет" : String.format(Locale.US, ", %.0f об/мин", rpm))
+                    + " · зелёное идёт, жёлтое молчит, серое нет в прошивке");
+            tabDuty.setAlpha(duty[0] ? 1f : 0.5f);
+            tabAll.setAlpha(duty[0] ? 0.5f : 1f);
+            int live = 0, total = 0;
+            for (Params.P q : Params.ALL) {
+                if (q.id == Ids.PEAK_BOOST) continue;
+                if (duty[0] && !inDuty(q.id)) continue;
+                total++;
+                String st = paramStatus(q.id, now);
+                if (st.startsWith("идёт")) live++;
+                list.addView(auditRow(q, st, lastValues.get(q.id)));
+            }
+            TextView sum = new TextView(this);
+            sum.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+            sum.setTextColor(0xFF7C8894);
+            sum.setPadding(0, dp(8), 0, 0);
+            sum.setText("Идёт " + live + " из " + total);
+            list.addView(sum);
+        };
+        tabDuty.setOnClickListener(v -> {
+            duty[0] = true;
+            fill[0].run();
+        });
+        tabAll.setOnClickListener(v -> {
+            duty[0] = false;
+            fill[0].run();
+        });
+        fill[0].run();
+
+        ActLog.tap("меню «⋮» → Проверка параметров");
+        logParamAudit(engineRunning() ? "двигатель работает" : "зажигание включено, двигатель не работает");
+
+        final AlertDialog dlg = new AlertDialog.Builder(this)
+                .setTitle("Какие параметры отдаёт машина")
+                .setView(box)
+                .setPositiveButton("Закрыть", null)
+                .setNeutralButton("Записать в журнал", null)
+                .create();
+        final Runnable tick = new Runnable() {
+            @Override
+            public void run() {
+                if (!dlg.isShowing()) return;
+                fill[0].run();
+                handler.postDelayed(this, 1000);
+            }
+        };
+        dlg.setOnShowListener(d -> {
+            handler.postDelayed(tick, 1000);
+            // своя обработка, чтобы окно не закрывалось после записи
+            dlg.getButton(AlertDialog.BUTTON_NEUTRAL).setOnClickListener(v -> {
+                logParamAudit(engineRunning()
+                        ? "двигатель работает (по кнопке)" : "двигатель не работает (по кнопке)");
+                toast("Срез параметров записан в журнал");
+            });
+        });
+        dlg.setOnDismissListener(d -> handler.removeCallbacks(tick));
+        dlg.show();
+    }
+
+    private static boolean inDuty(int id) {
+        for (int d : DUTY_PARAMS) if (d == id) return true;
+        return false;
+    }
+
+    private TextView auditTab(String title) {
+        TextView t = new TextView(this);
+        t.setText(title);
+        t.setAllCaps(true);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        t.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        t.setTextColor(0xFFE6EDF3);
+        t.setPadding(dp(14), dp(8), dp(14), dp(8));
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(0xFF161D24);
+        bg.setStroke(dp(1), 0xFF2A323A);
+        bg.setCornerRadius(dp(8));
+        t.setBackground(bg);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.setMargins(0, 0, dp(8), 0);
+        t.setLayoutParams(lp);
+        return t;
+    }
+
+    private View auditRow(Params.P q, String st, Double value) {
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setPadding(0, dp(5), 0, dp(5));
+
+        TextView mark = new TextView(this);
+        mark.setText(st.startsWith("идёт") ? "▶" : st.startsWith("нет") ? "·" : "○");
+        mark.setTextColor(statusColor(st));
+        mark.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        mark.setWidth(dp(20));
+        row.addView(mark);
+
+        TextView name = new TextView(this);
+        name.setText(q.name);
+        name.setTextColor(0xFFE6EDF3);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        name.setMaxLines(1);
+        row.addView(name, new LinearLayout.LayoutParams(0,
+                LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+
+        TextView val = new TextView(this);
+        val.setText(value == null ? "—"
+                : String.format(Locale.US, "%." + q.dec + "f", value) + (q.unit.isEmpty() ? "" : " " + q.unit));
+        val.setTextColor(0xFFFFFFFF);
+        val.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        val.setGravity(Gravity.END);
+        row.addView(val, new LinearLayout.LayoutParams(dp(96),
+                LinearLayout.LayoutParams.WRAP_CONTENT));
+
+        TextView status = new TextView(this);
+        status.setText(st);
+        status.setTextColor(statusColor(st));
+        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        status.setGravity(Gravity.END);
+        row.addView(status, new LinearLayout.LayoutParams(dp(120),
+                LinearLayout.LayoutParams.WRAP_CONTENT));
+        return row;
+    }
+
     /**
      * Выбор темы панели. Тема меняет фон, нижние плитки, вставки и кнопки — но не три круглых
      * прибора: у них свой стиль шкалы и свой цвет подсветки, они остаются как настроены.
@@ -2419,6 +2659,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             if (!isCurrent(s)) return;
             valuesThisMinute++;
             lastValues.put(id, value);
+            lastSeenAt.put(id, System.currentTimeMillis());
+            Integer c = seenCount.get(id);
+            seenCount.put(id, c == null ? 1 : c + 1);
+            noteEngineState();
             // пик наддува копим только на заведённом двигателе: на стоянке по этому адресу
             // приходит атмосфера, и пик залипал бы на 0.00 ещё до первой поездки
             if (id == Ids.BOOST && engineRunning() && (Double.isNaN(peakBoostBar) || value > peakBoostBar)) {
@@ -3105,7 +3349,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.62, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.63, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3187,7 +3431,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.62");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.63");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3570,7 +3814,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.62")
+                .setTitle("OBD Панель 1.63")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
