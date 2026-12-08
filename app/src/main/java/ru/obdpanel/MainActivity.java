@@ -1794,11 +1794,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         return s.getBytes(java.nio.charset.StandardCharsets.UTF_8);
     }
 
-    private void saveLog() {
+    /** Пишет текущий журнал обмена в «Загрузки»/папку приложения и, если выбрана, на флешку. Без диалога. */
+    private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.20, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
-                + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
+        final String text = "OBD Панель 1.21, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+                + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
+                + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
         try {
             byte[] bytes = text.getBytes("UTF-8");
@@ -1826,6 +1828,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             where = null;
         }
         String usb = writeToLogFolder(name, "text/plain", textBytesOrEmpty(text));
+        return new String[]{where, usb, text};
+    }
+
+    private void saveLog() {
+        String[] r = writeTraceLogNow(null);
+        final String where = r[0], usb = r[1], text = r[2];
         new AlertDialog.Builder(this)
                 .setTitle("Журнал обмена")
                 .setMessage((where != null ? "Сохранён: " + where : "Сохранить файл не удалось, но журнал можно отправить.")
@@ -2140,7 +2148,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.20")
+                .setTitle("OBD Панель 1.21")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
@@ -2208,25 +2216,32 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                         : "Этот протокол (ELM327/OBD-II) не поддерживает поиск блоков по адресам SSM");
                 return;
             }
+            // журнал с результатами поиска сохраняется сразу сам — не нужно отдельно нажимать «Сохранить»
+            StringBuilder header = new StringBuilder("Поиск блоков на шине — найдено адресов: ").append(found.size());
+            for (String s : found) header.append("\n").append(s);
+            String[] r = writeTraceLogNow(header.toString());
+            String where = r[0], usb = r[1];
+            String saved = (where != null ? "Журнал сохранён: " + where : "Сохранить файл не удалось")
+                    + (usb != null ? "\nИ на флешку: " + usb : "\nНа флешку НЕ сохранено — папка для логов не выбрана (см. «Ещё → Папка для логов»)");
+
             if (found.isEmpty()) {
                 new AlertDialog.Builder(this)
                         .setTitle("Поиск блоков")
                         .setMessage("Кроме уже известных ЭБУ двигателя и (если есть) АКПП, на K-line по SSM "
                                 + "никто больше не ответил. Это может означать, что блок АБС на этой машине "
                                 + "подключён к другой шине (например, CAN) — для него потребуется другой "
-                                + "адаптер/доступ, K-line SSM тут не поможет. Сохраните журнал обмена "
-                                + "(«Ещё → Сохранить журнал обмена») и пришлите мне — разберём, что там было.")
+                                + "адаптер/доступ, K-line SSM тут не поможет.\n\n" + saved)
                         .setPositiveButton("Понятно", null)
                         .show();
                 return;
             }
             StringBuilder sb = new StringBuilder();
             for (String s : found) sb.append(s).append("\n\n");
+            sb.append(saved);
             new AlertDialog.Builder(this)
                     .setTitle("Поиск блоков — найдено: " + found.size())
                     .setMessage(sb.toString().trim())
                     .setPositiveButton("Понятно", null)
-                    .setNeutralButton("Сохранить журнал обмена", (d, w) -> saveLog())
                     .show();
         });
     }
