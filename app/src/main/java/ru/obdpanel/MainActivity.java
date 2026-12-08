@@ -244,7 +244,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.42, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.43, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -389,10 +389,18 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         collapseHandle.setTextColor(0xFFE6EDF3);
         collapseHandle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
         collapseHandle.setGravity(Gravity.CENTER);
-        collapseHandle.setPadding(0, dp(4), 0, dp(4));
+        collapseHandle.setPadding(0, dp(2), 0, dp(2));
+        // широкая плашка с рамкой: в движении пальцем надо попадать не целясь
+        GradientDrawable chBg = new GradientDrawable();
+        chBg.setColor(0xFF161D24);
+        chBg.setStroke(dp(1), 0xFF3A4249);
+        chBg.setCornerRadius(dp(9));
+        collapseHandle.setBackground(chBg);
         collapseHandle.setOnClickListener(v -> toggleToolbar());
-        root.addView(collapseHandle, new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        LinearLayout.LayoutParams chLp = new LinearLayout.LayoutParams(dp(210), dp(38));
+        chLp.gravity = Gravity.CENTER_HORIZONTAL;
+        chLp.setMargins(0, -dp(2), 0, 0);
+        root.addView(collapseHandle, chLp);
 
         // компактная панель выбора стиля приборов — не диалог, приборы остаются видны выше неё,
         // при нажатии на образец стиль применяется сразу же
@@ -459,8 +467,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         rebuildGauges();
 
         gapRow = buildGapRow();
-        root.addView(gapRow, new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT, dp(30)));
+        // высота под название + крупное значение: при dp(30) значение обрезалось пополам.
+        // отрицательный верхний отступ поднимает строку в пустоту под приборами, ближе к ним
+        LinearLayout.LayoutParams gapLp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, dp(52));
+        gapLp.setMargins(0, -dp(16), 0, 0);
+        root.addView(gapRow, gapLp);
 
         tilesBox = new LinearLayout(this);
         tilesBox.setOrientation(LinearLayout.VERTICAL);
@@ -1061,15 +1073,17 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.setGravity(Gravity.CENTER_VERTICAL);
         gapTile[0] = makeGapTile(0);
         gapTile[1] = makeGapTile(1);
-        LinearLayout.LayoutParams tlp = new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.MATCH_PARENT);
         row.addView(spacer());
-        row.addView(gapTile[0].box, tlp);
+        row.addView(gapTile[0].box, gapTileParams());
         row.addView(spacer());
-        row.addView(gapTile[1].box, new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.MATCH_PARENT));
+        row.addView(gapTile[1].box, gapTileParams());
         row.addView(spacer());
         return row;
+    }
+
+    /** Размер доп. плитки между приборами: широкая, чтобы название и значение читались на ходу. */
+    private LinearLayout.LayoutParams gapTileParams() {
+        return new LinearLayout.LayoutParams(dp(168), LinearLayout.LayoutParams.MATCH_PARENT);
     }
 
     private View spacer() {
@@ -1086,8 +1100,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Tile t = makeGapTile(slot);
         gapTile[slot] = t;
         gapRow.removeViewAt(index);
-        gapRow.addView(t.box, index, new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.MATCH_PARENT));
+        gapRow.addView(t.box, index, gapTileParams());
         Double v = lastValues.get(gapIds[slot]);
         if (v != null) t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", v));
     }
@@ -1105,7 +1118,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.box.setOrientation(LinearLayout.VERTICAL);
         t.box.setGravity(Gravity.CENTER);
         t.box.setBackground(tileBackground());
-        t.box.setPadding(dp(4), dp(1), dp(4), dp(2));
+        t.box.setPadding(dp(8), dp(3), dp(8), dp(4));
 
         TextView name = new TextView(this);
         name.setText(q.name);
@@ -1113,7 +1126,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         name.setLetterSpacing(0.04f);
         name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
         name.setTextColor(0xFF93A0AC);
-        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         name.setGravity(Gravity.CENTER);
         name.setMaxLines(1);
         t.box.addView(name);
@@ -1124,15 +1137,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.value = new TextView(this);
         t.value.setText("– –");
         t.value.setTextColor(0xFFFFFFFF);
-        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
+        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
         t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
         t.value.setMaxLines(1);
         t.value.setIncludeFontPadding(false);
+        t.value.setShadowLayer(dp(9), 0, 0, (NeedleGauge.accent & 0x00FFFFFF) | 0xB0000000);
         row.addView(t.value);
         t.unit = new TextView(this);
         t.unit.setText(q.unit);
         t.unit.setTextColor(0xFF7C8894);
-        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9);
+        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         t.unit.setPadding(dp(3), 0, 0, 0);
         t.unit.setMaxLines(1);
         row.addView(t.unit);
@@ -2596,7 +2610,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.42, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.43, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2678,7 +2692,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.42");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.43");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3061,7 +3075,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.42")
+                .setTitle("OBD Панель 1.43")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
