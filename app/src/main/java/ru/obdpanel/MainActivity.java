@@ -141,6 +141,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     // ---------- два дополнительных параметра между приборами (отдельная строка фиксированной высоты) ----------
     private LinearLayout gapRow;
+    private final LinearLayout[] gapCell = new LinearLayout[2];
     private final int[] gapIds = {Ids.AFR, Ids.COOLANT};
     private final Tile[] gapTile = new Tile[2];
 
@@ -257,7 +258,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.50, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.51, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -482,7 +483,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         // (так было и с 30 dp, и с 52 dp — на фото с магнитолы цифры срезало пополам)
         LinearLayout.LayoutParams gapLp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
-        gapLp.setMargins(0, -dp(16), 0, 0);
+        gapLp.setMargins(0, -dp(30), 0, 0);
         root.addView(gapRow, gapLp);
 
         tilesBox = new LinearLayout(this);
@@ -1094,17 +1095,31 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * без какой-либо зависимости от реальных размеров/положения приборов во время разметки —
      * поэтому вставки не могут "потеряться" из-за таймингов измерения или обрезки по границам.
      */
+    /**
+     * Строка двух доп. параметров точно под зазорами между приборами.
+     * <p>
+     * Раньше это были три распорки равного веса, и плитка вставала не в центр зазора, а примерно
+     * на 28 dp левее: при ширине плитки T распорка получается W/3 − 2T/3, а для центра нужно
+     * W/3 − T/2. Теперь ряд повторяет раскладку приборов и сдвинут на половину ячейки: распорка
+     * 0,5 + ячейка 1 + ячейка 1 + распорка 0,5. Центры ячеек приходятся ровно на W/3 и 2W/3 —
+     * то есть на середины зазоров, при любой ширине экрана.
+     */
     private LinearLayout buildGapRow() {
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.HORIZONTAL);
         row.setGravity(Gravity.CENTER_VERTICAL);
         gapTile[0] = makeGapTile(0);
         gapTile[1] = makeGapTile(1);
-        row.addView(spacer());
-        row.addView(gapTile[0].box, gapTileParams());
-        row.addView(spacer());
-        row.addView(gapTile[1].box, gapTileParams());
-        row.addView(spacer());
+        row.addView(spacer(0.5f));
+        for (int i = 0; i < 2; i++) {
+            gapCell[i] = new LinearLayout(this);
+            gapCell[i].setOrientation(LinearLayout.HORIZONTAL);
+            gapCell[i].setGravity(Gravity.CENTER);
+            gapCell[i].addView(gapTile[i].box, gapTileParams());
+            row.addView(gapCell[i], new LinearLayout.LayoutParams(
+                    0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        }
+        row.addView(spacer(0.5f));
         return row;
     }
 
@@ -1113,9 +1128,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         return new LinearLayout.LayoutParams(dp(168), LinearLayout.LayoutParams.WRAP_CONTENT);
     }
 
-    private View spacer() {
+    private View spacer(float weight) {
         View s = new View(this);
-        s.setLayoutParams(new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
+        s.setLayoutParams(new LinearLayout.LayoutParams(0, 1, weight));
         return s;
     }
 
@@ -1123,11 +1138,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void refreshGapTile(final int slot) {
         ActLog.act("доп. параметр между приборами, место " + (slot + 1) + ": "
                 + Params.get(gapIds[slot]).name);
-        int index = slot == 0 ? 1 : 3;
         Tile t = makeGapTile(slot);
         gapTile[slot] = t;
-        gapRow.removeViewAt(index);
-        gapRow.addView(t.box, index, gapTileParams());
+        // плитка живёт внутри своей ячейки-центровщика, её и меняем
+        gapCell[slot].removeAllViews();
+        gapCell[slot].addView(t.box, gapTileParams());
         Double v = lastValues.get(gapIds[slot]);
         if (v != null) t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", v));
     }
@@ -2797,7 +2812,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.50, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.51, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2879,7 +2894,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.50");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.51");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3262,7 +3277,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.50")
+                .setTitle("OBD Панель 1.51")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
