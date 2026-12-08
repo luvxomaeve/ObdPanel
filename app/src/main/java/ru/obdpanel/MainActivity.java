@@ -258,7 +258,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.53, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.54, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -2768,40 +2768,56 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * вытащить флешку или скопировать файл, он окажется пустым (так и получилось на тесте).
      * При дописывании файл только растёт, поэтому читающий всегда видит целый журнал.
      */
-    private int mirroredChars = -1;
+    private long mirroredBytes = -1;
 
     private void mirrorActLog() {
         if (prefs.getString("log_tree_uri", null) == null) return;
         try {
-            String all = ActLog.readAll();
+            byte[] all = ActLog.readAll().getBytes("UTF-8");
             Uri doc = findInLogFolder(ActLog.FILE_NAME);
             if (doc == null) {
-                writeToLogFolder(ActLog.FILE_NAME, "text/plain", all.getBytes("UTF-8"));
-                mirroredChars = all.length();
+                writeToLogFolder(ActLog.FILE_NAME, "text/plain", all);
+                mirroredBytes = all.length;
                 return;
             }
-            // журнал обрезали по размеру или очистили — тогда переписываем целиком
-            if (mirroredChars < 0 || all.length() < mirroredChars) {
+            // После запуска приложения мы не знаем, сколько уже лежит на флешке. Раньше в этом
+            // случае файл переписывался целиком — то есть сначала обнулялся, и копия, снятая
+            // именно в этот момент, оказывалась пустой (так и выходило на тестах). Теперь просто
+            // спрашиваем у флешки размер файла и продолжаем дописывать с этого места.
+            if (mirroredBytes < 0) mirroredBytes = sizeInLogFolder(doc);
+            if (mirroredBytes > all.length) {
+                // журнал очистили или обрезали по размеру — только здесь переписываем целиком
                 try (OutputStream os = getContentResolver().openOutputStream(doc, "wt")) {
                     if (os == null) return;
-                    os.write(all.getBytes("UTF-8"));
+                    os.write(all);
                 }
-                mirroredChars = all.length();
+                mirroredBytes = all.length;
                 return;
             }
-            if (all.length() == mirroredChars) return;
-            String delta = all.substring(mirroredChars);
+            if (mirroredBytes == all.length) return;
+            byte[] delta = Arrays.copyOfRange(all, (int) mirroredBytes, all.length);
             try (OutputStream os = getContentResolver().openOutputStream(doc, "wa")) {
                 if (os == null) return;
-                os.write(delta.getBytes("UTF-8"));
+                os.write(delta);
             }
-            mirroredChars = all.length();
+            mirroredBytes = all.length;
         } catch (Exception e) {
             // провайдер папки может не поддерживать дописывание — тогда со следующего раза
             // пойдём по ветке полной перезаписи
-            mirroredChars = -1;
+            mirroredBytes = -1;
             ActLog.err("копия журнала на флешку", e);
         }
+    }
+
+    /** Размер файла в выбранной папке — чтобы продолжить дописывание, а не переписывать заново. */
+    private long sizeInLogFolder(Uri doc) {
+        try (android.database.Cursor c = getContentResolver().query(doc,
+                new String[]{android.provider.DocumentsContract.Document.COLUMN_SIZE},
+                null, null, null)) {
+            if (c != null && c.moveToFirst() && !c.isNull(0)) return c.getLong(0);
+        } catch (Exception ignored) {
+        }
+        return 0;
     }
 
     private String writeToLogFolder(String name, String mime, byte[] bytes) {
@@ -2833,7 +2849,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.53, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.54, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2915,7 +2931,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.53");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.54");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3298,7 +3314,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.53")
+                .setTitle("OBD Панель 1.54")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
