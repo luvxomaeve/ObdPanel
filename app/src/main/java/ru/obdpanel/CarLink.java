@@ -41,5 +41,13 @@ public interface CarLink {
      */
     List<String> probeUnits() throws IOException;
 
+    /**
+     * «Сырое» прослушивание CAN-шины durationMs миллисекунд — без диагностических запросов, просто слушаем,
+     * какие ID реально ходят по шине, и сколько кадров от каждого. Нужно, чтобы вычислить адрес АБС и других
+     * блоков, для которых нет документированных адресов. Поддерживается только адаптерами с CAN (OpenPort2);
+     * для ELM327/OBD-II — null, этот протокол так не умеет.
+     */
+    List<String> sniffCan(long durationMs) throws IOException;
+
     void close();
 }

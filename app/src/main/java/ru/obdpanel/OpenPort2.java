@@ -21,6 +21,8 @@ public class OpenPort2 {
     public static final int VID = 0x0403;
     public static final int[] PIDS = {0xCC4B, 0xCC4C, 0xCC4D};
     public static final int ISO9141 = 3;
+    /** Протокол J2534 "CAN" (сырой CAN 2.0, без ISO-TP) — используется только для прослушивания шины. */
+    public static final int CAN = 5;
 
     /** Последовательный порт адаптера. */
     public interface Port {
@@ -255,6 +257,25 @@ public class OpenPort2 {
 
     public void sendKLine(byte[] packet) throws IOException {
         command("att" + ISO9141 + " " + packet.length + " 0 1000000", packet, 2500);
+    }
+
+    // ---- сырой канал CAN (протокол 5, J2534 "CAN") — только прослушивание, без ISO-TP ----
+
+    /**
+     * Открывает CAN-канал на заданной скорости (обычно 500000 для HS-CAN диагностической шины) и ставит
+     * фильтр «пропускать все ID» — нужно только для поиска/прослушивания шины, ничего не передаёт.
+     */
+    public void openCan(int baudBps) throws IOException {
+        command("ato" + CAN + " 0 " + baudBps + " 0", null, 1500);
+        // atf<канал> <тип фильтра=PASS> <TxFlags> <длина ID=4> + маска(4 нуля) + образец(4 нуля) = пропускать всё
+        command("atf" + CAN + " 1 0 4", new byte[8], 1500);
+    }
+
+    public void closeCan() {
+        try {
+            command("atc" + CAN, null, 1000);
+        } catch (Exception ignored) {
+        }
     }
 
     private static byte[] ascii(String s) {

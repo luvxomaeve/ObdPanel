@@ -52,6 +52,9 @@ public class SsmLink implements CarLink {
     private int[] fast = new int[0], slow = new int[0], tcu = new int[0];
     private int tcuMisses;
     private String romId = "";
+    /** Не null во время sniffCan() — тогда слушатель адаптера также копит кадры CAN сюда. */
+    private volatile Map<Integer, Integer> canCounts;
+    private volatile Map<Integer, byte[]> canLast;
 
     public SsmLink(PortOpener opener, DtcSource dtcSource, TraceLog log) {
         this.opener = opener;
@@ -106,6 +109,7 @@ public class SsmLink implements CarLink {
         ssm = new Ssm(packet -> op.sendKLine(packet), log);
         op.setListener((protocol, status, data) -> {
             if (protocol == OpenPort2.ISO9141 && data.length > 0) ssm.feed(data);
+            else if (protocol == OpenPort2.CAN && data.length >= 4) onCanFrame(data);
         });
         op.openKLine();
 
@@ -401,6 +405,56 @@ public class SsmLink implements CarLink {
             found.add(String.format("0x%02X%s — ответил: %s", addr, tag, TraceLog.hex(d)));
         }
         return found;
+    }
+
+    /**
+     * Слушатель OpenPort2 вызывает это для каждого «сырого» CAN-кадра во время sniffCan(). Копим счётчик
+     * кадров и последние данные по каждому ID шины — ничего не передаём в ответ, чистое прослушивание.
+     */
+    private void onCanFrame(byte[] data) {
+        Map<Integer, Integer> counts = canCounts;
+        Map<Integer, byte[]> last = canLast;
+        if (counts == null || last == null) return; // сейчас не идёт прослушивание — игнорируем
+        int id = ((data[0] & 0xFF) << 24) | ((data[1] & 0xFF) << 16) | ((data[2] & 0xFF) << 8) | (data[3] & 0xFF);
+        byte[] payload = java.util.Arrays.copyOfRange(data, 4, data.length);
+        synchronized (this) {
+            Integer c = counts.get(id);
+            counts.put(id, c == null ? 1 : c + 1);
+            last.put(id, payload);
+        }
+    }
+
+    /**
+     * «Сырое» прослушивание CAN-шины (без диагностических запросов — только слушаем, что едет само) на
+     * durationMs миллисекунд. Нужно, чтобы вычислить реальные ID блоков (например АБС), для которых в SSM2
+     * нет документированных адресов — официальные адреса существуют только для ЭБУ двигателя и АКПП.
+     * Поддерживается только на адаптерах с CAN (OpenPort2); для ELM327/OBD-II — см. ElmLink.sniffCan().
+     */
+    public List<String> sniffCan(long durationMs) throws IOException {
+        Map<Integer, Integer> counts = new HashMap<>();
+        Map<Integer, byte[]> last = new HashMap<>();
+        canCounts = counts;
+        canLast = last;
+        try {
+            op.openCan(500000);
+            try {
+                Thread.sleep(durationMs);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+            }
+        } finally {
+            op.closeCan();
+            canCounts = null;
+            canLast = null;
+        }
+        List<Integer> ids = new ArrayList<>(counts.keySet());
+        java.util.Collections.sort(ids, (a, b) -> counts.get(b) - counts.get(a)); // по убыванию числа кадров
+        List<String> result = new ArrayList<>();
+        for (int id : ids) {
+            result.add(String.format("0x%03X — %d кадр(ов), последние данные: %s",
+                    id, counts.get(id), TraceLog.hex(last.get(id))));
+        }
+        return result;
     }
 
     /** Температура масла 4EAT по старому адресу 0x49 (таблица FreeSSM: сырое значение → °C). */

@@ -110,6 +110,11 @@ public class ElmLink implements CarLink {
     }
 
     @Override
+    public java.util.List<String> sniffCan(long durationMs) {
+        return null; // ELM327/OBD-II тут не умеет — нет доступа к сырым CAN-кадрам этим адаптером
+    }
+
+    @Override
     public void close() {
         transport.close();
     }
