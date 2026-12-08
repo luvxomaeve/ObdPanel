@@ -18,7 +18,7 @@ import java.util.Locale;
 
 /**
  * Круглый стрелочный прибор: хромированный ободок, глубокий чёрный циферблат с бликом,
- * неоновая подсветка шкалы, светящаяся стрелка с разгорающейся полосой и шлейфом, обтекаемое цифровое окно.
+ * неоновая подсветка шкалы, светящаяся стрелка, обтекаемое цифровое окно.
  * Неподвижная часть рисуется один раз в картинку, на каждом кадре — только дуга, стрелка и цифры.
  */
 public class NeedleGauge extends View {
@@ -71,7 +71,7 @@ public class NeedleGauge extends View {
     private String label = "", unit = "";
     private float min = 0, max = 100, major = 10, warn = Float.MAX_VALUE, labelDiv = 1;
     private int minor = 5, decimals = 0, labelDecimals = 0;
-    private float target = Float.NaN, shown = Float.NaN, trail = Float.NaN;
+    private float target = Float.NaN, shown = Float.NaN;
     private long lastFrameAtNs;
     private boolean alarm;
     private boolean alarmPulse = true;
@@ -116,7 +116,6 @@ public class NeedleGauge extends View {
         this.warn = warn;
         target = Float.NaN;
         shown = Float.NaN;
-        trail = Float.NaN;
         cache = null;
         invalidate();
     }
@@ -150,7 +149,6 @@ public class NeedleGauge extends View {
         target = v;
         if (Float.isNaN(shown)) {
             shown = Math.max(min, Math.min(max, v));
-            trail = shown;
         }
         if (peakHoldEnabled && (Float.isNaN(heldPeak) || v >= heldPeak)) {
             heldPeak = v;
@@ -162,7 +160,6 @@ public class NeedleGauge extends View {
     public void clear() {
         target = Float.NaN;
         shown = Float.NaN;
-        trail = Float.NaN;
         heldPeak = Float.NaN;
         invalidate();
     }
@@ -473,55 +470,8 @@ public class NeedleGauge extends View {
             postInvalidateOnAnimation();
         }
 
-        // полоса за стрелкой: тусклая в начале шкалы, яркая у стрелки, и чем выше значение — тем сильнее
-        float ra = r * 0.855f;
-        if (has) {
-            float f = (Math.max(min, Math.min(max, shown)) - min) / (max - min);
-            float sw = angle(shown) - START;
-            float base = r * 0.017f * (0.8f + 0.7f * f);
-            oval.set(cx - ra, cy - ra, cx + ra, cy + ra);
-            if (sw > 0.5f) {
-                SweepGradient g = new SweepGradient(cx, cy,
-                        new int[]{alpha(live, 26 + (int) (50 * f)), live, alpha(live, 0), alpha(live, 0)},
-                        new float[]{0f, (sw + 2f) / 360f, Math.min(0.999f, (sw + 2.6f) / 360f), 1f});
-                matrix.setRotate(START - 2f, cx, cy);
-                g.setLocalMatrix(matrix);
-                p.setStyle(Paint.Style.STROKE);
-                p.setStrokeCap(Paint.Cap.BUTT);
-                p.setShader(g);
-                p.setColor(0x38FFFFFF);
-                p.setStrokeWidth(base * 5f);
-                canvas.drawArc(oval, START, sw, false, p);
-                p.setColor(0x80FFFFFF);
-                p.setStrokeWidth(base * 2.5f);
-                canvas.drawArc(oval, START, sw, false, p);
-                p.setColor(0xFFFFFFFF);
-                p.setStrokeWidth(base);
-                canvas.drawArc(oval, START, sw, false, p);
-                p.setShader(null);
-            }
-            // шлейф: при резком движении полоса между прежним и новым положением вспыхивает
-            if (!Float.isNaN(trail)) {
-                float d = angle(shown) - angle(trail);
-                if (Math.abs(d) > 1.2f) {
-                    int al = Math.min(170, 40 + (int) (Math.abs(d) * 5));
-                    stroke(base * 4.2f, alpha(live, al / 2), Paint.Cap.BUTT);
-                    canvas.drawArc(oval, angle(trail), d, false, p);
-                    stroke(base * 1.8f, alpha(0xFFFFFFFF, al), Paint.Cap.BUTT);
-                    canvas.drawArc(oval, angle(trail), d, false, p);
-                }
-            }
-            // раскалённая точка на конце полосы
-            double ha = Math.toRadians(angle(shown));
-            float hx = cx + (float) Math.cos(ha) * ra, hy = cy + (float) Math.sin(ha) * ra;
-            float k = 0.8f + 0.7f * f;
-            fill(alpha(live, 40));
-            canvas.drawCircle(hx, hy, r * 0.055f * k, p);
-            fill(alpha(live, 110));
-            canvas.drawCircle(hx, hy, r * 0.032f * k, p);
-            fill(0xFFFFFFFF);
-            canvas.drawCircle(hx, hy, r * 0.013f * k, p);
-        }
+        // Полоса-шлейф за стрелкой убрана: на круглом приборе значение показывают
+        // сама стрелка и цифровое окно, светящаяся дуга только мешала их читать.
 
         // цифровое значение (с учётом возможного удержания пика)
         float by = cy + r * 0.585f;
@@ -573,19 +523,6 @@ public class NeedleGauge extends View {
         path.lineTo(cx - r * 0.22f, cy + r * 0.036f);
         path.lineTo(cx + r * 0.12f, cy + r * 0.026f);
         path.close();
-        if (has && !Float.isNaN(trail) && Math.abs(angle(shown) - angle(trail)) > 2f) {
-            // призрак стрелки на прежнем месте — смазанный след движения
-            canvas.save();
-            canvas.rotate((angle(trail) + a) / 2f, cx, cy);
-            fill(alpha(live, 38));
-            canvas.drawPath(path, p);
-            canvas.restore();
-            canvas.save();
-            canvas.rotate(angle(trail), cx, cy);
-            fill(alpha(live, 20));
-            canvas.drawPath(path, p);
-            canvas.restore();
-        }
         canvas.save();
         canvas.translate(r * 0.018f, r * 0.03f);
         canvas.rotate(a, cx, cy);
@@ -621,7 +558,7 @@ public class NeedleGauge extends View {
         stroke(r * 0.009f, nc, Paint.Cap.BUTT);
         canvas.drawCircle(cx, cy, r * 0.055f, p);
 
-        // плавное движение стрелки к новому значению; шлейф догоняет её с запозданием.
+        // плавное движение стрелки к новому значению.
         // Скорость сходимости привязана к реальному времени (а не к доле за кадр) — иначе при
         // перерисовке реже 60 fps (а после коррекции наддува ×2 — ещё и при вдвое большей амплитуде
         // скачка) стрелка заметно отстаёт и «подтормаживает», прежде чем показать новое значение.
@@ -640,15 +577,6 @@ public class NeedleGauge extends View {
                 moving = true;
             } else {
                 shown = goal;
-            }
-            if (Float.isNaN(trail)) trail = shown;
-            float trailAlpha = 1f - (float) Math.exp(-dtSec / 0.14); // шлейф медленнее стрелки
-            float td = shown - trail;
-            if (Math.abs(td) > eps) {
-                trail += td * trailAlpha;
-                moving = true;
-            } else {
-                trail = shown;
             }
             if (moving) postInvalidateOnAnimation();
         }
