@@ -151,6 +151,24 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
     };
 
+    // прослушивание CAN-шины (поиск ID АБС) — кнопка на верхней панели и живой отсчёт в статусе,
+    // чтобы было видно, что идёт запись, не трогая телефон за рулём
+    private static final long CAN_SNIFF_MS = 90000;
+    private Button canSniffBtn;
+    private boolean sniffingCan;
+    private long sniffEndAt;
+    private final Runnable sniffTick = new Runnable() {
+        @Override
+        public void run() {
+            if (!sniffingCan) return;
+            long left = Math.max(0, (sniffEndAt - System.currentTimeMillis() + 999) / 1000);
+            status.setText("●  Слушаю CAN-шину — осталось " + left + " с");
+            status.setTextColor(0xFFFFC53D);
+            if (left <= 0) return; // дальше ждём onSniff() — он сам вернёт обычный статус
+            handler.postDelayed(this, 1000);
+        }
+    };
+
     private interface Pick {
         void pick(int id);
     }
@@ -278,6 +296,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button conn = flatButton("Подключение");
         conn.setOnClickListener(v -> showConnectionDialog());
         top.addView(conn);
+        canSniffBtn = flatButton("CAN АБС");
+        canSniffBtn.setOnClickListener(v -> sniffCanBus());
+        top.addView(canSniffBtn);
         Button more = flatButton("Ещё");
         more.setOnClickListener(this::showMoreMenu);
         top.addView(more);
@@ -1799,7 +1820,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.23, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.24, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2149,7 +2170,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.23")
+                .setTitle("OBD Панель 1.24")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
@@ -2257,16 +2278,25 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             toast("Нет связи с машиной — подключитесь, затем повторите");
             return;
         }
+        if (sniffingCan) {
+            toast("Прослушивание уже идёт — осталось немного, подождите");
+            return;
+        }
         new AlertDialog.Builder(this)
                 .setTitle("Прослушать CAN-шину")
-                .setMessage("Полминуты просто послушаем, что само едет по CAN-шине (500 кбит/с) — ничего не "
-                        + "запрашиваем, только читаем. Для лучшего результата: включите зажигание (можно завести "
-                        + "двигатель), во время прослушивания понажимайте педаль тормоза и порулите — это "
-                        + "разбудит блок АБС и руля, и их ID будут видны в результате. Приборы на это время "
-                        + "замрут. Начать?")
+                .setMessage("Полторы минуты просто послушаем, что само едет по CAN-шине (500 кбит/с) — ничего не "
+                        + "запрашиваем, только читаем. Нажмите «Начать», пока машина ещё стоит: после этого можно "
+                        + "заводить двигатель, выезжать и по пути несколько раз нажать на тормоз и покрутить руль "
+                        + "— это разбудит блок АБС и руля, и их ID станут видны в результате. Телефон трогать "
+                        + "больше не нужно — результат сам сохранится в журнал, когда время выйдет. Приборы на "
+                        + "это время замрут. Начать?")
                 .setPositiveButton("Начать", (d, w) -> {
-                    toast("Слушаю шину 30 секунд — понажимайте тормоз и порулите…");
-                    session.requestSniffCan(30000);
+                    sniffingCan = true;
+                    sniffEndAt = System.currentTimeMillis() + CAN_SNIFF_MS;
+                    canSniffBtn.setEnabled(false);
+                    handler.removeCallbacks(sniffTick);
+                    handler.post(sniffTick);
+                    session.requestSniffCan(CAN_SNIFF_MS);
                 })
                 .setNegativeButton("Отмена", null)
                 .show();
@@ -2275,6 +2305,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     @Override
     public void onSniff(final List<String> found, final String error) {
         runOnUiThread(() -> {
+            sniffingCan = false;
+            handler.removeCallbacks(sniffTick);
+            canSniffBtn.setEnabled(true);
             if (found == null) {
                 toast(error != null
                         ? "Не удалось завершить прослушивание: " + error
