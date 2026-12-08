@@ -244,7 +244,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.43, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.44, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -1421,9 +1421,15 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     view.removeCallbacks(longPress);
                     if (dragging[0]) {
                         view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
-                        int target = nearestDialSlot(slot, ev.getRawX(), ev.getRawY());
-                        if (target != slot) swapDials(slot, target);
-                        else toast("Недостаточно сдвинули — ничего не поменял");
+                        int overTile = tileUnder(ev.getRawX(), ev.getRawY());
+                        if (overTile >= 0) {
+                            // прибор стащили вниз на плитку — меняем их местами
+                            swapTileWithDial(overTile, slot);
+                        } else {
+                            int target = nearestDialSlot(slot, ev.getRawX(), ev.getRawY());
+                            if (target != slot) swapDials(slot, target);
+                            else toast("Недостаточно сдвинули — ничего не поменял");
+                        }
                     } else if (!menuShown[0] && ev.getActionMasked() == android.view.MotionEvent.ACTION_UP) {
                         // короткий тап по сработавшему прибору — заглушить звук, пульсацию оставить
                         silenceAlarm(dialId[slot]);
@@ -1522,7 +1528,69 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
     }
 
+    /** Номер круглого прибора под пальцем или -1. Нужен, чтобы плитку можно было затащить на прибор. */
+    private int dialUnder(float rawX, float rawY) {
+        if (graphMode) return -1;
+        int[] loc = new int[2];
+        for (int i = 0; i < dial.length; i++) {
+            if (dial[i].getVisibility() != View.VISIBLE) continue;
+            dial[i].getLocationOnScreen(loc);
+            if (rawX >= loc[0] && rawX <= loc[0] + dial[i].getWidth()
+                    && rawY >= loc[1] && rawY <= loc[1] + dial[i].getHeight()) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    /** Параметр плитки под пальцем или -1 — чтобы прибор можно было стащить вниз на плитку. */
+    private int tileUnder(float rawX, float rawY) {
+        int[] loc = new int[2];
+        for (Map.Entry<Integer, Tile> e : tiles.entrySet()) {
+            View b = e.getValue().box;
+            if (b.getVisibility() != View.VISIBLE) continue;
+            b.getLocationOnScreen(loc);
+            if (rawX >= loc[0] && rawX <= loc[0] + b.getWidth()
+                    && rawY >= loc[1] && rawY <= loc[1] + b.getHeight()) {
+                return e.getKey();
+            }
+        }
+        return -1;
+    }
+
+    /**
+     * Обмен между плиткой и круглым прибором: параметр плитки встаёт на прибор, а параметр,
+     * который там был, уходит вниз на её место. Работает в обе стороны — тянешь плитку вверх
+     * на прибор или прибор вниз на плитку.
+     */
+    private void swapTileWithDial(int tileId, int slot) {
+        int dialParam = dialId[slot];
+        if (dialParam == tileId) return;
+        String nameUp = Params.get(tileId).name, nameDown = Params.get(dialParam).name;
+        List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
+        int idx = order.indexOf(tileId);
+        if (idx >= 0) order.set(idx, dialParam);
+        else order.add(dialParam);
+        // параметр прибора мог уже лежать среди плиток — убираем дубль, чтобы не показывать дважды
+        for (int i = order.size() - 1; i >= 0; i--) {
+            if (i != idx && order.get(i) == dialParam) order.remove(i);
+        }
+        setDialId(slot, tileId);
+        profiles.setTiles(order);
+        saveProfiles();
+        applyProfile(lastLink);
+        ActLog.act("перетаскивание: «" + nameUp + "» на прибор " + (slot + 1)
+                + ", «" + nameDown + "» вниз на плитку");
+        toast("«" + nameUp + "» теперь прибор, «" + nameDown + "» — плитка");
+    }
+
     private void swapTileAt(int tileId, float rawX, float rawY) {
+        // плитку бросили на круглый прибор — меняем их местами
+        int slot = dialUnder(rawX, rawY);
+        if (slot >= 0) {
+            swapTileWithDial(tileId, slot);
+            return;
+        }
         int target = -1;
         float bestD = Float.MAX_VALUE;
         int[] loc = new int[2];
@@ -2610,7 +2678,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.43, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.44, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2692,7 +2760,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.43");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.44");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3075,7 +3143,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.43")
+                .setTitle("OBD Панель 1.44")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
