@@ -464,13 +464,14 @@ public class PdfViewActivity extends Activity {
         }
     }
 
+    /** Интерфейс объявлен здесь, а не внутри ползунка: во вложенном классе это запрещено. */
+    private interface PageListener {
+        void onPage(int page);
+    }
+
     /** Вертикальный ползунок страниц: тянешь — номер меняется, отпустил — страница открылась. */
     private class VerticalSlider extends View {
-        interface Listener {
-            void onPage(int page);
-        }
-
-        Listener listener;
+        PageListener listener;
         private int max = 1, value;
         private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
         private boolean dragging;
