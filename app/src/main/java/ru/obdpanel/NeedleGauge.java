@@ -76,6 +76,15 @@ public class NeedleGauge extends View {
     private boolean alarm;
     private boolean alarmPulse = true;
 
+    /**
+     * Доля от доступного места, которую занимает сам циферблат. Когда верхняя панель кнопок
+     * открыта, приборы поджимаются, когда свёрнута — разворачиваются во всю ширину ячейки.
+     * Масштаб нужен отдельным полем: ширина ячейки задана раскладкой (три прибора в ряд),
+     * и одной только освободившейся высотой диаметр не изменить.
+     */
+    private float sizeScale = 1f;
+    private float cacheScale = 1f;
+
     // удержание пика на цифровом табло (стрелка при этом продолжает жить по реальному значению)
     private boolean peakHoldEnabled;
     private float heldPeak = Float.NaN;
@@ -142,6 +151,15 @@ public class NeedleGauge extends View {
     public void setAlarmPulse(boolean on) {
         if (alarmPulse == on) return;
         alarmPulse = on;
+        invalidate();
+    }
+
+    /** Доля размера циферблата от ячейки: 1 — во всю ячейку, меньше — поджатый прибор. */
+    public void setSizeScale(float s) {
+        s = Math.max(0.5f, Math.min(1f, s));
+        if (Math.abs(s - sizeScale) < 0.001f) return;
+        sizeScale = s;
+        cache = null;
         invalidate();
     }
 
@@ -436,18 +454,20 @@ public class NeedleGauge extends View {
     @Override
     protected void onDraw(Canvas canvas) {
         int w = getWidth(), h = getHeight();
-        float half = Math.min(w, h) / 2f;
+        float half = Math.min(w, h) / 2f * sizeScale;
         float cx = w / 2f, cy = h / 2f;
         if (half <= 4) return;
         float r = half * 0.90f;
         int acc = accent;
 
         if (cache == null || cache.getWidth() != w || cache.getHeight() != h
-                || cacheAccent != acc || cacheTheme != theme || cacheGlow != outerGlow) {
+                || cacheAccent != acc || cacheTheme != theme || cacheGlow != outerGlow
+                || cacheScale != sizeScale) {
             cache = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
             cacheAccent = acc;
             cacheTheme = theme;
             cacheGlow = outerGlow;
+            cacheScale = sizeScale;
             drawStatic(new Canvas(cache), cx, cy, half);
         }
         canvas.drawBitmap(cache, 0, 0, bmp);

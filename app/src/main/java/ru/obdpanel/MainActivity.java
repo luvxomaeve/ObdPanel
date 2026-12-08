@@ -192,6 +192,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private TextView banner;
     private final Map<Integer, Double> lastValues = new HashMap<>();
     private boolean muted;
+
+    /** Насколько поджаты циферблаты, когда верхняя панель кнопок открыта. */
+    private static final float DIAL_SCALE_COMPACT = 0.90f;
+
     /**
      * Тревога держится заданное время, даже если показание уже вернулось в норму. Иначе короткий
      * всплеск (наддув на разгоне — это около секунды) гасит полосу, пульсацию и звук почти сразу
@@ -970,6 +974,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         miniDot.setVisibility(expanded ? View.VISIBLE : View.GONE);
         // кнопка остаётся на месте, меняется только стрелка: свернуть ▲ / развернуть ▼
         collapseHandle.setText(expanded ? "▼" : "▲");
+        applyDialScale();
+    }
+
+    /**
+     * Приборы крупнее, когда верхняя панель свёрнута. Одной освободившейся высоты для этого мало:
+     * три прибора стоят в ряд, ширина ячейки задана раскладкой и не меняется, а диаметр берётся
+     * по меньшей стороне ячейки — то есть по ширине. Поэтому при открытой панели циферблаты
+     * поджимаются внутри своих ячеек, а при свёрнутой разворачиваются во всю ячейку.
+     */
+    private void applyDialScale() {
+        boolean toolbarOpen = top != null && top.getVisibility() == View.VISIBLE;
+        float scale = toolbarOpen ? DIAL_SCALE_COMPACT : 1f;
+        for (NeedleGauge g : dial) if (g != null) g.setSizeScale(scale);
     }
 
     /** Небольшая кнопка-плашка со стрелкой: свернуть панель или развернуть обратно. */
@@ -1277,6 +1294,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             row.addView(g, glp);
         }
         gaugesBox.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        applyDialScale();
     }
 
     /** Полный список параметров приборов — ровно три, из текущего профиля. */
