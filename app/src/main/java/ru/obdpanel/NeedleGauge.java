@@ -84,6 +84,7 @@ public class NeedleGauge extends View {
      */
     private float sizeScale = 1f;
     private float cacheScale = 1f;
+    private boolean cacheDepth;
 
     /**
      * Тест стрелки при первом запуске: стрелка быстро уходит на конец шкалы и возвращается.
@@ -107,6 +108,13 @@ public class NeedleGauge extends View {
 
     /** Внешняя светящаяся подсветка вокруг корпуса прибора (ореол за ободком). Выключена по умолчанию. */
     public static boolean outerGlow = false;
+
+    /**
+     * Объёмный вид: фаска на ободке со светом сверху-слева, утопленный циферблат с внутренней
+     * тенью, купол стекла и отражённый свет снизу. Рисуется поверх готового прибора, поэтому
+     * работает с любым стилем шкалы.
+     */
+    public static boolean depth3d = false;
 
     public NeedleGauge(Context c) {
         super(c);
@@ -484,6 +492,50 @@ public class NeedleGauge extends View {
         c.drawOval(oval, p);
         c.restore();
         p.setShader(null);
+
+        if (depth3d) drawDepth(c, cx, cy, r, rf);
+    }
+
+    /**
+     * Объём поверх готового прибора: свет падает сверху-слева. Ободок получает фаску (светлый
+     * верх-лево, тёмный низ-право), циферблат — внутреннюю тень по краю, то есть кажется
+     * утопленным под стекло, а сверху ложится купол стекла и отражённый свет по нижней кромке.
+     */
+    private void drawDepth(Canvas c, float cx, float cy, float r, float rf) {
+        // фаска ободка
+        p.setStyle(Paint.Style.STROKE);
+        p.setStrokeWidth(r * 0.080f);
+        p.setShader(new LinearGradient(cx - r * 0.75f, cy - r * 0.75f, cx + r * 0.75f, cy + r * 0.75f,
+                new int[]{0x72FFFFFF, 0x1EFFFFFF, 0x00000000, 0x4D000000, 0x9E000000},
+                new float[]{0f, 0.24f, 0.5f, 0.76f, 1f}, Shader.TileMode.CLAMP));
+        c.drawCircle(cx, cy, r * 0.958f, p);
+        p.setShader(null);
+
+        c.save();
+        path.reset();
+        path.addCircle(cx, cy, rf, Path.Direction.CW);
+        c.clipPath(path);
+
+        // внутренняя тень: циферблат утоплен, темнее всего у верхнего края
+        p.setStyle(Paint.Style.FILL);
+        p.setShader(new RadialGradient(cx, cy - r * 0.16f, rf * 1.14f,
+                new int[]{0x00000000, 0x00000000, 0x3D000000, 0x8A000000},
+                new float[]{0f, 0.58f, 0.84f, 1f}, Shader.TileMode.CLAMP));
+        c.drawCircle(cx, cy, rf, p);
+
+        // купол стекла — мягкое пятно света сверху-слева
+        p.setShader(new RadialGradient(cx - r * 0.34f, cy - r * 0.52f, r * 1.02f,
+                new int[]{0x2BFFFFFF, 0x12FFFFFF, 0x00FFFFFF},
+                new float[]{0f, 0.42f, 1f}, Shader.TileMode.CLAMP));
+        c.drawCircle(cx, cy, rf, p);
+        p.setShader(null);
+
+        // отражённый свет по нижней кромке стекла
+        oval.set(cx - rf * 0.965f, cy - rf * 0.965f, cx + rf * 0.965f, cy + rf * 0.965f);
+        stroke(r * 0.026f, 0x26FFFFFF, Paint.Cap.ROUND);
+        c.drawArc(oval, 35, 110, false, p);
+        c.restore();
+        p.setShader(null);
     }
 
     @Override
@@ -497,12 +549,13 @@ public class NeedleGauge extends View {
 
         if (cache == null || cache.getWidth() != w || cache.getHeight() != h
                 || cacheAccent != acc || cacheTheme != theme || cacheGlow != outerGlow
-                || cacheScale != sizeScale) {
+                || cacheScale != sizeScale || cacheDepth != depth3d) {
             cache = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
             cacheAccent = acc;
             cacheTheme = theme;
             cacheGlow = outerGlow;
             cacheScale = sizeScale;
+            cacheDepth = depth3d;
             drawStatic(new Canvas(cache), cx, cy, half);
         }
         canvas.drawBitmap(cache, 0, 0, bmp);
@@ -581,6 +634,17 @@ public class NeedleGauge extends View {
         path.lineTo(cx - r * 0.22f, cy + r * 0.036f);
         path.lineTo(cx + r * 0.12f, cy + r * 0.026f);
         path.close();
+        // тень стрелки: при объёме она длиннее и мягче — стрелка «висит» над циферблатом
+        if (depth3d) {
+            for (int i = 3; i >= 1; i--) {
+                canvas.save();
+                canvas.translate(r * 0.012f * i, r * 0.020f * i);
+                canvas.rotate(a, cx, cy);
+                fill((0x30 - i * 0x08) << 24);
+                canvas.drawPath(path, p);
+                canvas.restore();
+            }
+        }
         canvas.save();
         canvas.translate(r * 0.018f, r * 0.03f);
         canvas.rotate(a, cx, cy);
@@ -616,6 +680,11 @@ public class NeedleGauge extends View {
         canvas.drawCircle(cx, cy, r * 0.055f, p);
         stroke(r * 0.009f, nc, Paint.Cap.BUTT);
         canvas.drawCircle(cx, cy, r * 0.055f, p);
+        // блик на ступице — там, откуда падает свет
+        if (depth3d) {
+            fill(0x8CFFFFFF);
+            canvas.drawCircle(cx - r * 0.042f, cy - r * 0.050f, r * 0.020f, p);
+        }
 
         // плавное движение стрелки к новому значению.
         // Скорость сходимости привязана к реальному времени (а не к доле за кадр) — иначе при

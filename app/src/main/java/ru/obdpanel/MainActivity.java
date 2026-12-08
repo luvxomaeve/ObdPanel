@@ -139,6 +139,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private LinearLayout top;
     private TextView miniDot;
     private TextView collapseHandle;
+    private TextView depthBtn;
 
     // ---------- переключатель стиля приборной панели (компактная панель, не диалог) ----------
     private HorizontalScrollView stylePanel;
@@ -288,7 +289,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.59, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.60, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -303,6 +304,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         NeedleGauge.accent = prefs.getInt("accent", 0xFFFF2D2D);
         NeedleGauge.theme = prefs.getInt("gauge_theme", NeedleGauge.THEME_CHROME);
         NeedleGauge.outerGlow = prefs.getBoolean("outer_glow", false);
+        NeedleGauge.depth3d = prefs.getBoolean("depth_3d", false);
         final SharedPreferences lp = getSharedPreferences("limits", MODE_PRIVATE);
         limits = new Limits(new Limits.Store() {
             @Override
@@ -661,6 +663,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     NeedleGauge.accent = colors[which];
                     prefs.edit().putInt("accent", colors[which]).apply();
                     for (NeedleGauge g : dial) g.invalidate();
+                    refreshDepthToggle();
                     buildTiles(lastLink);
                     ActLog.act("применён цвет " + ActLog.color(NeedleGauge.accent)
                             + " при стиле " + themeName(NeedleGauge.theme));
@@ -681,7 +684,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 + ", ip " + prefs.getString("ip", "-") + ":" + prefs.getInt("port", 0));
         ActLog.add("  приборы: стиль " + themeName(NeedleGauge.theme) + " (" + NeedleGauge.theme + ")"
                 + ", цвет подсветки " + ActLog.color(NeedleGauge.accent)
-                + ", подсветка вокруг прибора " + NeedleGauge.outerGlow);
+                + ", подсветка вокруг прибора " + NeedleGauge.outerGlow
+                + ", объём " + NeedleGauge.depth3d);
         ActLog.add("  фон панели: цвет " + (panelBgColor == PANEL_BG_DEFAULT
                 ? "по умолчанию" : ActLog.color(panelBgColor))
                 + ", прозрачность " + Math.round(panelBgAlpha / 255f * 100) + "%"
@@ -1119,6 +1123,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.HORIZONTAL);
         row.setGravity(Gravity.CENTER_VERTICAL);
+        row.addView(depthToggle());
         row.addView(styleSwatch("Хром", 0xFF3C4248, NeedleGauge.THEME_CHROME));
         row.addView(styleSwatch("Defi", 0xFF1A1D21, NeedleGauge.THEME_DEFI));
         row.addView(styleSwatch("Medusa", 0xFF2B2E26, NeedleGauge.THEME_MEDUSA));
@@ -1141,6 +1146,42 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         lp.setMargins(0, dp(4), 0, 0);
         sc.setLayoutParams(lp);
         return sc;
+    }
+
+    /** Галочка «Объём» в той же полосе, что и стили: объём накладывается поверх любого стиля. */
+    private TextView depthToggle() {
+        final TextView t = new TextView(this);
+        t.setGravity(Gravity.CENTER);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        t.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        t.setPadding(dp(10), dp(8), dp(10), dp(8));
+        depthBtn = t;
+        refreshDepthToggle();
+        t.setOnClickListener(v -> {
+            NeedleGauge.depth3d = !NeedleGauge.depth3d;
+            prefs.edit().putBoolean("depth_3d", NeedleGauge.depth3d).apply();
+            ActLog.set("объём приборов", NeedleGauge.depth3d ? "выключен" : "включён",
+                    NeedleGauge.depth3d ? "включён" : "выключен");
+            refreshDepthToggle();
+            for (NeedleGauge g : dial) g.invalidate();
+        });
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.setMargins(dp(6), dp(6), dp(10), dp(6));
+        t.setLayoutParams(lp);
+        return t;
+    }
+
+    private void refreshDepthToggle() {
+        if (depthBtn == null) return;
+        boolean on = NeedleGauge.depth3d;
+        depthBtn.setText(on ? "☑ Объём" : "☐ Объём");
+        depthBtn.setTextColor(on ? 0xFFE6EDF3 : 0xFF93A0AC);
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(on ? 0xFF1A2530 : 0xFF13171B);
+        bg.setStroke(dp(1), on ? (NeedleGauge.accent & 0x00FFFFFF) | 0xFF000000 : 0xFF2A323A);
+        bg.setCornerRadius(dp(8));
+        depthBtn.setBackground(bg);
     }
 
     /** Обновляет вид кнопки REC/СТОП: серый значок в покое, красный с подсветкой во время записи. */
@@ -2984,7 +3025,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.59, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.60, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3066,7 +3107,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.59");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.60");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3449,7 +3490,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.59")
+                .setTitle("OBD Панель 1.60")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
