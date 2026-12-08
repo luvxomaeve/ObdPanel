@@ -37,6 +37,10 @@ public class NeedleGauge extends View {
     public static final int THEME_MEDUSA = 2;   // карбон, оранжевый акцент
     public static final int THEME_RED = 3;      // фирменная, красный ободок
     public static final int THEME_WHITE = 4;    // фирменная, белый ободок
+    public static final int THEME_STI = 5;      // STI: ободок и вся шкала красные, без "спокойной" зоны
+    public static final int THEME_GRADIENT = 6; // WRX: ободок градиентом от синего к красному у редлайна
+    public static final int THEME_CLEAN = 7;    // чистый белый, без неонового кольца подсветки
+    public static final int THEME_DOTTED = 8;   // шкала точками вместо чёрточек
     public static int theme = THEME_CHROME;
 
     private static int themeRingColor(int t) {
@@ -45,6 +49,10 @@ public class NeedleGauge extends View {
             case THEME_MEDUSA: return 0xFF2B2E26;
             case THEME_RED: return 0xFFC8171C;
             case THEME_WHITE: return 0xFFE8ECF0;
+            case THEME_STI: return 0xFFE02020;
+            case THEME_GRADIENT: return 0xFF2E9CFF;
+            case THEME_CLEAN: return 0xFFE8ECF0;
+            case THEME_DOTTED: return 0xFF8C959D;
             default: return 0xFF3C4248;
         }
     }
@@ -263,8 +271,17 @@ public class NeedleGauge extends View {
             p.setShader(null);
         } else {
             int ring = themeRingColor(theme);
-            fill(ring);
-            c.drawCircle(cx, cy, r, p);
+            p.setStyle(Paint.Style.FILL);
+            if (theme == THEME_GRADIENT) {
+                // от синего (холостые) через ободок к красному у верхней/правой части (ближе к редлайну)
+                p.setShader(new SweepGradient(cx, cy, new int[]{0xFF2E9CFF, 0xFF2E9CFF, 0xFFE24B4A, 0xFF2E9CFF, 0xFF2E9CFF},
+                        new float[]{0f, 0.55f, 0.74f, 0.80f, 1f}));
+                c.drawCircle(cx, cy, r, p);
+                p.setShader(null);
+            } else {
+                fill(ring);
+                c.drawCircle(cx, cy, r, p);
+            }
             stroke(r * 0.008f, 0xFF000000, Paint.Cap.BUTT);
             c.drawCircle(cx, cy, r, p);
             fill(0xFF040506);
@@ -278,8 +295,10 @@ public class NeedleGauge extends View {
             p.setShader(null);
         }
 
-        // неоновое кольцо под ободком
-        glowArc(c, cx, cy, r * 0.918f, 0, 360, r * 0.008f, acc);
+        // неоновое кольцо под ободком — у "чистого" стиля его нет совсем
+        if (theme != THEME_CLEAN) {
+            glowArc(c, cx, cy, r * 0.918f, 0, 360, r * 0.008f, acc);
+        }
 
         // циферблат
         float rf = r * 0.895f;
@@ -332,21 +351,26 @@ public class NeedleGauge extends View {
         int total = nMajor * minor;
         for (int i = 0; i <= total; i++) {
             float v = min + i * major / minor;
-            boolean red = v >= warn - 0.0001f;
+            boolean red = v >= warn - 0.0001f || theme == THEME_STI;
             double a = Math.toRadians(angle(v));
             float cos = (float) Math.cos(a), sin = (float) Math.sin(a);
             boolean big = i % minor == 0;
             boolean mid = !big && minor % 2 == 0 && i % (minor / 2) == 0;
             float len = big ? r * 0.105f : mid ? r * 0.07f : r * 0.045f;
             float x1 = cx + cos * rs, y1 = cy + sin * rs, x2 = cx + cos * (rs - len), y2 = cy + sin * (rs - len);
-            if (big) {
+            if (theme == THEME_DOTTED) {
+                // точки вместо чёрточек: покрупнее на основных делениях
+                fill(red ? RED : 0xFFCFD4D8);
+                c.drawCircle(x1, y1, big ? r * 0.022f : mid ? r * 0.014f : r * 0.009f, p);
+            } else if (big) {
                 stroke(r * 0.055f, alpha(red ? RED : acc, 46), Paint.Cap.ROUND);
                 c.drawLine(x1, y1, x2, y2, p);
                 stroke(r * 0.022f, red ? RED : 0xFFFFFFFF, Paint.Cap.BUTT);
+                c.drawLine(x1, y1, x2, y2, p);
             } else {
                 stroke(r * 0.009f, red ? RED : 0xFF93A0AC, Paint.Cap.BUTT);
+                c.drawLine(x1, y1, x2, y2, p);
             }
-            c.drawLine(x1, y1, x2, y2, p);
             if (big) {
                 float rt = rs - r * 0.235f;
                 String s = String.format(Locale.US, "%." + labelDecimals + "f", v / labelDiv);

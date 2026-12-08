@@ -629,15 +629,25 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Один образец стиля в панели переключения — кружок цвета ободка + короткая подпись. */
     private View styleSwatch(String name, int ringColor, int themeId) {
+        return styleSwatch(name, ringColor, themeId, null);
+    }
+
+    /** Перегрузка с градиентом в кружке-образце (для стиля с переходом цвета по ободку). */
+    private View styleSwatch(String name, int ringColor, int themeId, int[] gradientColors) {
         LinearLayout col = new LinearLayout(this);
         col.setOrientation(LinearLayout.VERTICAL);
         col.setGravity(Gravity.CENTER);
         int pad = dp(8);
         col.setPadding(pad, dp(6), pad, dp(6));
         View dot = new View(this);
-        GradientDrawable dbg = new GradientDrawable();
+        GradientDrawable dbg;
+        if (gradientColors != null) {
+            dbg = new GradientDrawable(GradientDrawable.Orientation.TL_BR, gradientColors);
+        } else {
+            dbg = new GradientDrawable();
+            dbg.setColor(ringColor);
+        }
         dbg.setShape(GradientDrawable.OVAL);
-        dbg.setColor(ringColor);
         dbg.setStroke(dp(1), 0xFF000000);
         dot.setBackground(dbg);
         col.addView(dot, new LinearLayout.LayoutParams(dp(26), dp(26)));
@@ -675,6 +685,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.addView(styleSwatch("Medusa", 0xFF2B2E26, NeedleGauge.THEME_MEDUSA));
         row.addView(styleSwatch("Красный", 0xFFC8171C, NeedleGauge.THEME_RED));
         row.addView(styleSwatch("Белый", 0xFFE8ECF0, NeedleGauge.THEME_WHITE));
+        row.addView(styleSwatch("STI", 0xFFE02020, NeedleGauge.THEME_STI));
+        row.addView(styleSwatch("Градиент", 0, NeedleGauge.THEME_GRADIENT,
+                new int[]{0xFF2E9CFF, 0xFFE24B4A}));
+        row.addView(styleSwatch("Чистый", 0xFFE8ECF0, NeedleGauge.THEME_CLEAN));
+        row.addView(styleSwatch("Пунктир", 0xFF8C959D, NeedleGauge.THEME_DOTTED));
         sc.addView(row, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
         GradientDrawable bg = new GradientDrawable();
@@ -1973,7 +1988,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.36, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.37, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2323,7 +2338,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.36")
+                .setTitle("OBD Панель 1.37")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
