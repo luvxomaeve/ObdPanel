@@ -85,6 +85,16 @@ public class NeedleGauge extends View {
     private float sizeScale = 1f;
     private float cacheScale = 1f;
 
+    /**
+     * Тест стрелки при первом запуске: стрелка быстро уходит на конец шкалы и возвращается.
+     * Момент старта задаётся снаружи одинаковым для всех приборов, поэтому они идут синхронно.
+     * 0 — теста нет.
+     */
+    private long sweepAtNs;
+    private static final long SWEEP_UP_NS = 600000000L;
+    private static final long SWEEP_HOLD_NS = 120000000L;
+    private static final long SWEEP_DOWN_NS = 600000000L;
+
     // удержание пика на цифровом табло (стрелка при этом продолжает жить по реальному значению)
     private boolean peakHoldEnabled;
     private float heldPeak = Float.NaN;
@@ -152,6 +162,31 @@ public class NeedleGauge extends View {
         if (alarmPulse == on) return;
         alarmPulse = on;
         invalidate();
+    }
+
+    /** Запускает тест стрелки: через delayMs она уйдёт на конец шкалы и вернётся обратно. */
+    public void selfTest(long delayMs) {
+        sweepAtNs = System.nanoTime() + delayMs * 1000000L;
+        invalidate();
+    }
+
+    /** Доля шкалы, на которой стоит стрелка во время теста, либо NaN, когда теста нет. */
+    private float sweepFraction() {
+        if (sweepAtNs == 0) return Float.NaN;
+        long t = System.nanoTime() - sweepAtNs;
+        if (t < 0) return 0f;                       // ждём общего старта, стрелка внизу
+        if (t < SWEEP_UP_NS) return ease(t / (float) SWEEP_UP_NS);
+        t -= SWEEP_UP_NS;
+        if (t < SWEEP_HOLD_NS) return 1f;
+        t -= SWEEP_HOLD_NS;
+        if (t < SWEEP_DOWN_NS) return 1f - ease(t / (float) SWEEP_DOWN_NS);
+        sweepAtNs = 0;
+        return Float.NaN;
+    }
+
+    /** Плавный разгон и торможение, чтобы стрелка не дёргалась на концах. */
+    private static float ease(float x) {
+        return (float) (0.5 - 0.5 * Math.cos(Math.PI * Math.max(0f, Math.min(1f, x))));
     }
 
     /** Доля размера циферблата от ячейки: 1 — во всю ячейку, меньше — поджатый прибор. */
@@ -472,7 +507,9 @@ public class NeedleGauge extends View {
         }
         canvas.drawBitmap(cache, 0, 0, bmp);
 
-        boolean has = !Float.isNaN(target);
+        float sweep = sweepFraction();
+        boolean testing = !Float.isNaN(sweep);
+        boolean has = !testing && !Float.isNaN(target);
         boolean hot = has && (target >= warn || alarm);
         int live = hot ? RED : acc;
         float rs = r * 0.80f;
@@ -535,7 +572,8 @@ public class NeedleGauge extends View {
         }
 
         // стрелка: тень, свечение, тело, светлая грань
-        float a = angle(has ? shown : min);
+        float a = testing ? angle(min + (max - min) * sweep) : angle(has ? shown : min);
+        if (testing) postInvalidateOnAnimation();
         path.reset();
         path.moveTo(cx + rs * 1.0f, cy);
         path.lineTo(cx + r * 0.12f, cy - r * 0.026f);
@@ -551,8 +589,9 @@ public class NeedleGauge extends View {
         canvas.restore();
         canvas.save();
         canvas.rotate(a, cx, cy);
-        int nc = has ? live : 0xFF4A2020;
-        if (has) {
+        boolean lit = has || testing;
+        int nc = lit ? live : 0xFF4A2020;
+        if (lit) {
             stroke(r * 0.085f, alpha(nc, 26), Paint.Cap.ROUND);
             canvas.drawPath(path, p);
             stroke(r * 0.040f, alpha(nc, 70), Paint.Cap.ROUND);
@@ -560,7 +599,7 @@ public class NeedleGauge extends View {
         }
         fill(nc);
         canvas.drawPath(path, p);
-        if (has) {
+        if (lit) {
             stroke(r * 0.007f, 0xB3FFFFFF, Paint.Cap.ROUND);
             canvas.drawLine(cx + r * 0.14f, cy, cx + rs * 0.93f, cy, p);
         }

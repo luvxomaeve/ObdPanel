@@ -66,6 +66,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Date;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -193,6 +194,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private final Map<Integer, Double> lastValues = new HashMap<>();
     private boolean muted;
 
+    /**
+     * Тест стрелок делается один раз за запуск программы. Поле статическое: при возврате из фона
+     * и при пересоздании Activity (поворот, смена темы) процесс живёт дальше, значит и тест
+     * уже был — повторять его не нужно.
+     */
+    private static boolean selfTestDone;
+
+    /** Ниже этого двигатель считается незаведённым: стартер, глушение, стоянка. */
+    private static final double ENGINE_RUNNING_RPM = 300;
+
+    /** Что уже погашено из-за незаведённого двигателя — чтобы не гасить одно и то же каждый опрос. */
+    private final Set<Integer> blanked = new HashSet<>();
+
     /** Насколько поджаты циферблаты, когда верхняя панель кнопок открыта. */
     private static final float DIAL_SCALE_COMPACT = 0.90f;
 
@@ -266,7 +280,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.55, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.56, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -1324,6 +1338,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
         gaugesBox.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
         applyDialScale();
+        runSelfTest();
+    }
+
+    /**
+     * Стрелки синхронно уходят на конец шкалы и возвращаются — проверка приборов при запуске.
+     * Задержка общая для всех трёх, поэтому они идут в ногу. Только при запуске программы:
+     * свернул и развернул обратно — теста нет.
+     */
+    private void runSelfTest() {
+        if (selfTestDone) return;
+        selfTestDone = true;
+        ActLog.act("тест стрелок при запуске");
+        for (NeedleGauge g : dial) if (g != null) g.selfTest(300);
     }
 
     /** Полный список параметров приборов — ровно три, из текущего профиля. */
@@ -1340,6 +1367,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Раскладывает экран по текущему профилю: приборы и плитки. */
     private void applyProfile(CarLink link) {
         lastLink = link;
+        // после перестановки параметра прибор/плитка другие — гасить их надо заново
+        blanked.clear();
         int[] d = fullDialIds(link);
         for (int i = 0; i < dial.length; i++) {
             dialId[i] = d[i];
@@ -2246,7 +2275,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             if (!isCurrent(s)) return;
             valuesThisMinute++;
             lastValues.put(id, value);
-            if (id == Ids.BOOST && (Double.isNaN(peakBoostBar) || value > peakBoostBar)) {
+            // пик наддува копим только на заведённом двигателе: на стоянке по этому адресу
+            // приходит атмосфера, и пик залипал бы на 0.00 ещё до первой поездки
+            if (id == Ids.BOOST && engineRunning() && (Double.isNaN(peakBoostBar) || value > peakBoostBar)) {
                 peakBoostBar = value;
                 Double rpm = lastValues.get(Ids.RPM);
                 peakBoostRpm = rpm != null ? rpm : Double.NaN;
@@ -2275,8 +2306,39 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
     }
 
+    /** Двигатель крутится? По оборотам: они приходят в каждом пакете, отдельного признака нет. */
+    private boolean engineRunning() {
+        Double rpm = lastValues.get(Ids.RPM);
+        return rpm != null && rpm >= ENGINE_RUNNING_RPM;
+    }
+
+    /**
+     * Показания, которых при незаведённом двигателе не существует: блок управления отдаёт по ним
+     * не ноль, а заглушку прошлого цикла (смесь так и держит 14.7, наддув — атмосферу). Рисовать
+     * такое числом нельзя, это выдумка. Стрелка по ним стоит в начале шкалы, в окне «– –».
+     */
+    private static boolean engineOnly(int id) {
+        return id == Ids.AFR || id == Ids.BOOST || id == Ids.LOAD || id == Ids.TIMING
+                || id == Ids.MAF || id == Ids.FUEL_NOW || id == Ids.INJ_DUTY || id == Ids.KNOCK;
+    }
+
+    /** Ставит стрелку в начало шкалы, а в окно и плитки — прочерк. */
+    private void blank(int id) {
+        for (int i = 0; i < dial.length; i++) if (dialId[i] == id) dial[i].clear();
+        for (int i = 0; i < gapIds.length; i++) {
+            if (gapIds[i] == id && gapTile[i] != null) gapTile[i].value.setText("– –");
+        }
+        Tile t = tiles.get(id);
+        if (t != null) t.value.setText("– –");
+    }
+
     /** Выводит значение на прибор и/или плитку, где этот параметр сейчас показан. */
     private void show(int id, double value, String unitHint) {
+        if (engineOnly(id) && !engineRunning()) {
+            if (blanked.add(id)) blank(id);
+            return;
+        }
+        blanked.remove(id);
         boolean alarm = pulseActive(id);
         for (int i = 0; i < dial.length; i++) {
             if (dialId[i] != id) continue;
@@ -2896,7 +2958,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.55, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.56, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2978,7 +3040,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.55");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.56");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3361,7 +3423,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.55")
+                .setTitle("OBD Панель 1.56")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
