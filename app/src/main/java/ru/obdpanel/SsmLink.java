@@ -375,6 +375,32 @@ public class SsmLink implements CarLink {
         if (op != null) op.close();
     }
 
+    /**
+     * Перебор адресов блоков на K-line (SSM «знакомство», BF) — безопасно: только чтение, ничего не пишет.
+     * Официальных адресов для АБС/подушек/кузова в SSM2 не документировано (известны лишь 0x10 — ЭБУ двигателя
+     * и 0x18 — АКПП), поэтому ищем подряд по всем возможным адресам — так находили блоки и другие проекты
+     * (FreeSSM/RomRaider), когда документации не было. Адрес 0xF0 пропускаем — это адрес самого диагностического
+     * инструмента, его занимать нельзя.
+     */
+    @Override
+    public List<String> probeUnits() throws IOException {
+        List<String> found = new ArrayList<>();
+        for (int addr = 0x01; addr <= 0xFE; addr++) {
+            if (addr == 0xF0) continue;
+            byte[] d;
+            try {
+                d = ssm.init(addr, 180);
+            } catch (IOException e) {
+                throw e; // связь оборвалась совсем — дальше перебирать бессмысленно
+            }
+            if (d == null) continue;
+            String tag = addr == Ssm.ECU ? " (уже известный ЭБУ двигателя)"
+                    : addr == Ssm.TCU ? " (уже известный блок АКПП)" : "";
+            found.add(String.format("0x%02X%s — ответил: %s", addr, tag, TraceLog.hex(d)));
+        }
+        return found;
+    }
+
     /** Температура масла 4EAT по старому адресу 0x49 (таблица FreeSSM: сырое значение → °C). */
     private static final int[] ATF_TABLE = {
             -60, -60, -51, -45, -40, -37, -34, -31, -29, -27, -25, -23, -22, -20, -19, -17,

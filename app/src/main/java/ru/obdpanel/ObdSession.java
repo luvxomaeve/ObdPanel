@@ -23,6 +23,9 @@ public class ObdSession extends Thread {
 
         /** Коды, прочитанные самим приложением: при подключении и при фоновой проверке. */
         void onFaults(List<String> codes);
+
+        /** Ответ на requestProbeUnits(): found — список найденных адресов, null — протокол не поддерживает поиск. */
+        void onProbe(List<String> found, String error);
     }
 
     public interface Factory {
@@ -88,6 +91,17 @@ public class ObdSession extends Thread {
     /** Отдельная кнопка сброса, не привязанная к чтению кодов ошибок: сначала только предупреждение. */
     public void requestClearWarning() {
         tasks.add(link -> listener.onClearWarning(link.clearWarning()));
+    }
+
+    /** Поиск других блоков на шине (АБС и т.п.) — долгая задача, занимает очередь опроса на время поиска. */
+    public void requestProbeUnits() {
+        tasks.add(link -> {
+            try {
+                listener.onProbe(link.probeUnits(), null);
+            } catch (IOException e) {
+                listener.onProbe(null, e.getMessage());
+            }
+        });
     }
 
     @Override

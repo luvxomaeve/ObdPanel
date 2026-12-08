@@ -102,8 +102,13 @@ public class Ssm {
 
     /** Знакомство с блоком: возвращает ответ целиком (FF, 3 байта SSM ID, 5 байт ROM ID, биты возможностей). */
     public byte[] init(int dest) throws IOException {
-        byte[] d = exchange(dest, new byte[]{(byte) 0xBF}, 2000);
-        if (d == null || d.length < 9 || d[0] != (byte) 0xFF) return null;
+        return init(dest, 2000);
+    }
+
+    /** То же самое, но с коротким таймаутом — для перебора множества адресов при поиске блоков. */
+    public byte[] init(int dest, long timeoutMs) throws IOException {
+        byte[] d = exchange(dest, new byte[]{(byte) 0xBF}, timeoutMs);
+        if (d == null || d.length < 1 || d[0] != (byte) 0xFF) return null;
         return d;
     }
 

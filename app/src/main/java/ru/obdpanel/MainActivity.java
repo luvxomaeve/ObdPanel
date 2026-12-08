@@ -439,6 +439,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Плитки на экране", false, this::showTilePicker);
         moreRow(box, pw, "Критические значения", false, this::showLimitsList);
         moreRow(box, pw, "Сбросить ЭБУ (коды/адаптации)", false, this::resetEcuStandalone);
+        moreRow(box, pw, "Поиск блоков на шине (АБС и др.)", false, this::probeOtherUnits);
         moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", false)
                 ? "Следить за ошибками: включено" : "Следить за ошибками: выключено", true, this::toggleAutoDtc);
         moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
@@ -1796,7 +1797,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void saveLog() {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.19, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.20, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -2139,7 +2140,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.19")
+                .setTitle("OBD Панель 1.20")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
@@ -2177,6 +2178,57 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             return;
         }
         session.requestClearWarning();
+    }
+
+    /** Поиск других блоков (АБС и т.п.) на шине — только для SSM (Subaru), только чтение. */
+    private void probeOtherUnits() {
+        if (session == null || !session.isConnected()) {
+            toast("Нет связи с машиной — подключитесь, затем повторите");
+            return;
+        }
+        new AlertDialog.Builder(this)
+                .setTitle("Поиск блоков на шине")
+                .setMessage("Переберём адреса на K-line и посмотрим, какие блоки (кроме уже известных ЭБУ "
+                        + "двигателя и АКПП) отвечают — например, АБС. Только чтение, ничего не меняем и "
+                        + "не пишем в блоки. Это долго — около минуты, приборы на это время замрут. Начать?")
+                .setPositiveButton("Начать", (d, w) -> {
+                    toast("Поиск блоков начат, подождите примерно минуту…");
+                    session.requestProbeUnits();
+                })
+                .setNegativeButton("Отмена", null)
+                .show();
+    }
+
+    @Override
+    public void onProbe(final List<String> found, final String error) {
+        runOnUiThread(() -> {
+            if (found == null) {
+                toast(error != null
+                        ? "Не удалось завершить поиск: " + error
+                        : "Этот протокол (ELM327/OBD-II) не поддерживает поиск блоков по адресам SSM");
+                return;
+            }
+            if (found.isEmpty()) {
+                new AlertDialog.Builder(this)
+                        .setTitle("Поиск блоков")
+                        .setMessage("Кроме уже известных ЭБУ двигателя и (если есть) АКПП, на K-line по SSM "
+                                + "никто больше не ответил. Это может означать, что блок АБС на этой машине "
+                                + "подключён к другой шине (например, CAN) — для него потребуется другой "
+                                + "адаптер/доступ, K-line SSM тут не поможет. Сохраните журнал обмена "
+                                + "(«Ещё → Сохранить журнал обмена») и пришлите мне — разберём, что там было.")
+                        .setPositiveButton("Понятно", null)
+                        .show();
+                return;
+            }
+            StringBuilder sb = new StringBuilder();
+            for (String s : found) sb.append(s).append("\n\n");
+            new AlertDialog.Builder(this)
+                    .setTitle("Поиск блоков — найдено: " + found.size())
+                    .setMessage(sb.toString().trim())
+                    .setPositiveButton("Понятно", null)
+                    .setNeutralButton("Сохранить журнал обмена", (d, w) -> saveLog())
+                    .show();
+        });
     }
 
     private void onDtcClick() {

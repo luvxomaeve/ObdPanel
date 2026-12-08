@@ -105,6 +105,11 @@ public class ElmLink implements CarLink {
     }
 
     @Override
+    public java.util.List<String> probeUnits() {
+        return null; // у ELM327/OBD-II нет понятия адреса блока SSM — поиск блоков тут не выполним
+    }
+
+    @Override
     public void close() {
         transport.close();
     }
