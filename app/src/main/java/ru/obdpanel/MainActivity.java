@@ -196,6 +196,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Насколько поджаты циферблаты, когда верхняя панель кнопок открыта. */
     private static final float DIAL_SCALE_COMPACT = 0.90f;
 
+    /** На сколько dp строка из двух плиток поднята в пустоту под приборами. */
+    private static final int GAP_RISE_COMPACT = 30;  // панель открыта, приборы поджаты
+    private static final int GAP_RISE_WIDE = 12;     // панель свёрнута, приборы во всю ячейку
+
     /**
      * Тревога держится заданное время, даже если показание уже вернулось в норму. Иначе короткий
      * всплеск (наддув на разгоне — это около секунды) гасит полосу, пульсацию и звук почти сразу
@@ -262,7 +266,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.54, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.55, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -487,7 +491,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         // (так было и с 30 dp, и с 52 dp — на фото с магнитолы цифры срезало пополам)
         LinearLayout.LayoutParams gapLp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
-        gapLp.setMargins(0, -dp(30), 0, 0);
+        gapLp.setMargins(0, -dp(GAP_RISE_COMPACT), 0, 0);
         root.addView(gapRow, gapLp);
 
         tilesBox = new LinearLayout(this);
@@ -984,9 +988,28 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * поджимаются внутри своих ячеек, а при свёрнутой разворачиваются во всю ячейку.
      */
     private void applyDialScale() {
-        boolean toolbarOpen = top != null && top.getVisibility() == View.VISIBLE;
-        float scale = toolbarOpen ? DIAL_SCALE_COMPACT : 1f;
+        boolean open = toolbarOpen();
+        float scale = open ? DIAL_SCALE_COMPACT : 1f;
         for (NeedleGauge g : dial) if (g != null) g.setSizeScale(scale);
+
+        // Строка из двух плиток живёт в пустоте под приборами и поднята туда отрицательным
+        // отступом. Когда циферблаты разворачиваются, этой пустоты становится меньше — значит
+        // и поднимать плитки надо слабее, иначе они залезут на нижний край приборов.
+        if (gapRow != null && gapRow.getLayoutParams() instanceof LinearLayout.LayoutParams) {
+            LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) gapRow.getLayoutParams();
+            int want = -dp(open ? GAP_RISE_COMPACT : GAP_RISE_WIDE);
+            if (lp.topMargin != want) {
+                lp.topMargin = want;
+                gapRow.setLayoutParams(lp);
+            }
+        }
+        for (int i = 0; i < gapCell.length; i++) {
+            if (gapCell[i] == null || gapCell[i].getChildCount() == 0) continue;
+            View box = gapCell[i].getChildAt(0);
+            LinearLayout.LayoutParams want = gapTileParams();
+            LinearLayout.LayoutParams has = (LinearLayout.LayoutParams) box.getLayoutParams();
+            if (has == null || has.width != want.width) box.setLayoutParams(want);
+        }
     }
 
     /** Небольшая кнопка-плашка со стрелкой: свернуть панель или развернуть обратно. */
@@ -1142,8 +1165,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Размер доп. плитки между приборами: широкая, чтобы название и значение читались на ходу. */
     private LinearLayout.LayoutParams gapTileParams() {
-        // пропорции примерно как у нижних плиток (ширина к высоте около 2:1), а не вытянутая полоса
-        return new LinearLayout.LayoutParams(dp(136), LinearLayout.LayoutParams.WRAP_CONTENT);
+        // пропорции примерно как у нижних плиток (ширина к высоте около 2:1), а не вытянутая полоса.
+        // Со свёрнутой панелью приборы крупнее, и плитки расширяются вместе с ними.
+        return new LinearLayout.LayoutParams(dp(toolbarOpen() ? 136 : 150),
+                LinearLayout.LayoutParams.WRAP_CONTENT);
+    }
+
+    private boolean toolbarOpen() {
+        return top == null || top.getVisibility() == View.VISIBLE;
     }
 
     private View spacer(float weight) {
@@ -2867,7 +2896,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.54, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.55, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2949,7 +2978,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.54");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.55");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3332,7 +3361,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.54")
+                .setTitle("OBD Панель 1.55")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
