@@ -40,12 +40,25 @@ public class SsmLink implements CarLink {
     };
     private static final int[] FAST_ALL = {RPM_H, RPM_L, SPEED, MAF_H, MAF_L, THROTTLE, MAP, ATM, BOOST,
             TIMING, KNOCK, INJ_PW};
-    /** Поправочный множитель для наддува — см. комментарий у места применения в poll(). */
-    private static final double BOOST_SCALE = 2.0;
-    /** Отдельный, более плавный множитель для разрежения (MAP ниже ATM) — см. комментарий у poll(). */
-    private static final double VACUUM_SCALE = 0.4;
-    /** Подстраховка на случай шумных/выбивающихся показаний — глубже этого не показываем. */
-    private static final double BOOST_VACUUM_FLOOR = -0.6;
+    /**
+     * Масштаб давления по стандарту SSM: параметр «Manifold Absolute Pressure» (адрес 0x0D)
+     * пересчитывается как value*37/255 psi, то есть 37 psi на весь байт. В кПа это ровно
+     * 1,0004 кПа на единицу — сырой байт и есть давление в кПа. Те же единицы у атмосферного
+     * давления (0x23) и у относительного давления (0x24, со смещением 128).
+     */
+    private static final double KPA_PER_COUNT = 37.0 * 6.894757 / 255.0;
+    /** Атмосферное давление, если ЭБУ его не отдаёт: средний уровень моря. */
+    private static final double BARO_DEFAULT_KPA = 101.3;
+    /**
+     * Границы правдоподобия для атмосферного давления. Ниже — высокогорье, выше физически не
+     * бывает. Проверка нужна потому, что на этой прошивке регистр 0x23 отдаёт постоянные 150
+     * (≈150 кПа), чего не существует: значит, атмосферного давления там нет и верить ему нельзя.
+     */
+    private static final double BARO_MIN_KPA = 80, BARO_MAX_KPA = 110;
+    /** Глубже вакуума в 1 бар не бывает физически — только страховка от выбросов. */
+    private static final double BOOST_VACUUM_FLOOR = -1.0;
+    /** Атмосферное давление, запомненное при неработающем двигателе (MAP = атмосфера). */
+    private double learnedBaroKpa = Double.NaN;
     /** Временное: пишем сырые байты MAP/ATM/BOOST и посчитанное давление в журнал на каждый опрос —
      * чтобы подобрать правильную формулу калибровки датчика наддува. Потом убрать (см. задачу). */
     private static final boolean LOG_BOOST_RAW = true;
@@ -224,43 +237,70 @@ public class SsmLink implements CarLink {
         if (v.containsKey(TIMING)) sink.value(Ids.TIMING, (v.get(TIMING) - 128) / 2.0);
         if (v.containsKey(KNOCK) && v.get(KNOCK) != 0xFF) sink.value(Ids.KNOCK, (v.get(KNOCK) - 128) / 2.0);
         if (v.containsKey(INJ_PW) && rpm >= 0) sink.value(Ids.INJ_DUTY, v.get(INJ_PW) * 0.256 * rpm / 1200.0);
-        // Та же поправка ×2, что и для наддува ниже — регистр MAP тот же самый, значит и масштаб тот же.
-        if (v.containsKey(MAP)) sink.value(Ids.MAP, v.get(MAP) * BOOST_SCALE);
-        // Коррекция ×2 (BOOST_SCALE) подтверждена сравнением с физическим бустметром на ПОЛОЖИТЕЛЬНОМ
-        // наддуве (под нагрузкой) — там регистры MAP/ATM, похоже, идут с разрешением ~2 кПа на байт, и
-        // разбор реального заезда (журнал от 2026-12-08) подтвердил: формула проходит через ноль плавно,
-        // без скачка, когда разрежение переходит в небольшой положительный наддув.
-        // На разрежении (закрытый дроссель) эта же крутизна давала физически невозможные значения
-        // глубже -1 бар, хотя реальное рабочее разрежение на этом моторе — 0,4-0,5 бар. Судя по тем же
-        // реальным журналам, сырой MAP на закрытом дросселе стабильно держится в районе 18-36 (ATM
-        // неизменно 150), то есть разница почти не меняется — с множителем ×2 стрелка на разрежении
-        // почти всё время стояла бы на жёстком ограничении и "дёргалась" только у порога, что и было
-        // похоже на зависание со скачком. Поэтому для разрежения (MAP < ATM) используется отдельный,
-        // гораздо более пологий множитель VACUUM_SCALE — он подобран так, чтобы типичное разрежение на
-        // холостых (разница около -115) попадало в 0,4-0,5 бар, и при этом стрелка плавно и
-        // пропорционально двигается во всём диапазоне разрежения, а не стоит на месте.
-        // BOOST_VACUUM_FLOOR оставлен только как страховка от шумных/редких выбросов показаний.
-        if (v.containsKey(MAP) && v.containsKey(ATM)) {
-            int diff = v.get(MAP) - v.get(ATM);
-            double boost = diff >= 0 ? diff * BOOST_SCALE / 100.0 : diff * VACUUM_SCALE / 100.0;
-            boost = Math.max(boost, BOOST_VACUUM_FLOOR);
+        // Давление во впуске — прямо в кПа по стандартному масштабу SSM, без поправок.
+        Double mapKpa = null;
+        if (v.containsKey(MAP)) {
+            mapKpa = v.get(MAP) * KPA_PER_COUNT;
+            sink.value(Ids.MAP, mapKpa);
+        }
+        // Наддув — это разница между давлением во впуске и атмосферным, в барах.
+        //
+        // Раньше здесь стояли два подгоночных множителя (×2 на наддуве и ×0,4 на разрежении). Они
+        // компенсировали не масштаб датчика, а негодное атмосферное давление: регистр 0x23 на этой
+        // прошивке отдаёт постоянные 150 единиц (≈150 кПа), а столько атмосферного давления не бывает
+        // нигде на земле. Из-за этого разница MAP−ATM всегда уезжала примерно на −55 кПа, на
+        // разрежении упиралась в ограничение, а на наддуве случайно «сходилась» с бустметром именно
+        // в районе 1 бар — потому множитель ×2 и казался подтверждённым. На 0,5 бар та же формула
+        // давала около нуля.
+        //
+        // Правильный путь: взять атмосферное давление из регистра только если оно правдоподобно,
+        // иначе запомнить его по самому MAP при неработающем двигателе (тогда во впуске стоит ровно
+        // атмосфера) и в крайнем случае взять 101,3 кПа.
+        if (mapKpa != null && rpm >= 0 && rpm < 100
+                && mapKpa >= BARO_MIN_KPA && mapKpa <= BARO_MAX_KPA) {
+            learnedBaroKpa = mapKpa;
+        }
+        double atmKpa = Double.NaN;
+        String baroFrom = "регистр";
+        if (v.containsKey(ATM)) {
+            double a = v.get(ATM) * KPA_PER_COUNT;
+            if (a >= BARO_MIN_KPA && a <= BARO_MAX_KPA) atmKpa = a;
+        }
+        if (Double.isNaN(atmKpa)) {
+            if (!Double.isNaN(learnedBaroKpa)) {
+                atmKpa = learnedBaroKpa;
+                baroFrom = "запомнено";
+            } else {
+                atmKpa = BARO_DEFAULT_KPA;
+                baroFrom = "по умолчанию";
+            }
+        }
+        if (mapKpa != null) {
+            double boost = Math.max((mapKpa - atmKpa) / 100.0, BOOST_VACUUM_FLOOR);
             sink.value(Ids.BOOST, boost);
             if (LOG_BOOST_RAW) {
                 Integer thr = v.get(THROTTLE);
                 Integer spd = v.get(SPEED);
+                // в журнал пишем и то, что дал бы собственный регистр относительного давления ЭБУ
+                // (0x24) — по реальному заезду сравним, какой источник точнее
+                Integer rel = v.get(BOOST);
                 log.add(String.format(java.util.Locale.US,
-                        "НАДДУВ: об=%.0f скор=%s map=%d атм=%d дросс=%s%% итог=%.3f",
-                        rpm, spd == null ? "?" : String.valueOf(spd), v.get(MAP), v.get(ATM),
+                        "НАДДУВ: об=%.0f скор=%s дросс=%s%% map=%d(%.0fкПа) атм=%.0fкПа(%s) "
+                                + "рег24=%s итог=%.3f бар",
+                        rpm, spd == null ? "?" : String.valueOf(spd),
                         thr == null ? "?" : String.valueOf(Math.round(thr * 100.0 / 255.0)),
+                        v.get(MAP), mapKpa, atmKpa, baroFrom,
+                        rel == null ? "нет" : String.format(java.util.Locale.US, "%d(%.2f бар)",
+                                rel, (rel - 128) * KPA_PER_COUNT / 100.0),
                         boost));
             }
         } else if (v.containsKey(BOOST)) {
-            double boost = (v.get(BOOST) - 128) * BOOST_SCALE / 100.0;
-            sink.value(Ids.BOOST, Math.max(boost, BOOST_VACUUM_FLOOR));
+            // MAP недоступен — берём собственный регистр относительного давления ЭБУ
+            double boost = Math.max((v.get(BOOST) - 128) * KPA_PER_COUNT / 100.0, BOOST_VACUUM_FLOOR);
+            sink.value(Ids.BOOST, boost);
             if (LOG_BOOST_RAW) {
                 log.add(String.format(java.util.Locale.US,
-                        "НАДДУВ: об=%.0f рег=%d до_огр=%.3f после_огр=%.3f",
-                        rpm, v.get(BOOST), boost, Math.max(boost, BOOST_VACUUM_FLOOR)));
+                        "НАДДУВ: об=%.0f рег24=%d итог=%.3f бар", rpm, v.get(BOOST), boost));
             }
         }
 
