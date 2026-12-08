@@ -134,6 +134,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private int panelBgColor;
     private int panelBgAlpha;
     private int panelBgLayer;
+    private int panelThemeIndex;
 
     // ---------- сворачиваемая верхняя панель ----------
     private LinearLayout top;
@@ -289,7 +290,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.60, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.61, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -299,7 +300,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         // фон экрана («табличка») — цвет, прозрачность и декоративный слой настраиваются отдельно
         panelBgColor = prefs.getInt("panel_bg_color", PANEL_BG_DEFAULT);
         panelBgAlpha = prefs.getInt("panel_bg_alpha", 255);
-        panelBgLayer = prefs.getInt("panel_bg_layer", 0);
+        panelThemeIndex = prefs.getInt("panel_theme", 0);
+        panelBgLayer = prefs.getInt("panel_bg_layer", PanelTheme.get(panelThemeIndex).layer);
         applyPanelBackground();
         NeedleGauge.accent = prefs.getInt("accent", 0xFFFF2D2D);
         NeedleGauge.theme = prefs.getInt("gauge_theme", NeedleGauge.THEME_CHROME);
@@ -602,6 +604,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Сбросить ЭБУ (коды/адаптации)", false, this::resetEcuStandalone);
         moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", true)
                 ? "Следить за ошибками: включено" : "Следить за ошибками: выключено", true, this::toggleAutoDtc);
+        moreRow(box, pw, () -> "Тема панели: " + pt().name, false, this::pickPanelTheme);
         moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
         moreRow(box, pw, "Фон панели (цвет, слой, прозрачность)", false, this::showPanelBgDialog);
         moreRow(box, pw, () -> NeedleGauge.outerGlow
@@ -686,6 +689,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 + ", цвет подсветки " + ActLog.color(NeedleGauge.accent)
                 + ", подсветка вокруг прибора " + NeedleGauge.outerGlow
                 + ", объём " + NeedleGauge.depth3d);
+        ActLog.add("  тема панели: " + pt().name);
         ActLog.add("  фон панели: цвет " + (panelBgColor == PANEL_BG_DEFAULT
                 ? "по умолчанию" : ActLog.color(panelBgColor))
                 + ", прозрачность " + Math.round(panelBgAlpha / 255f * 100) + "%"
@@ -861,15 +865,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         grad.setGradientCenter(0.5f, 0.38f);
         grad.setGradientRadius(getResources().getDisplayMetrics().widthPixels * 0.62f);
         float a = panelBgAlpha / 255f;
+        PanelTheme t = pt();
         if (panelBgColor == PANEL_BG_DEFAULT) {
-            // чёрный фон с едва заметным светлым пятном по центру — приборы «висят» в глубине;
-            // ползунок приглушает это пятно, на 0% остаётся ровный чёрный
-            grad.setColors(new int[]{blend(0xFF000000, 0xFF12161B, a),
-                    blend(0xFF000000, 0xFF050607, a), 0xFF000000});
+            // фон темы: светлое пятно по центру, приборы «висят» в глубине;
+            // ползунок приглушает это пятно, на 0% остаётся ровный край темы
+            grad.setColors(new int[]{blend(t.bgOuter, t.bgInner, a),
+                    blend(t.bgOuter, t.bgMid, a), t.bgOuter});
         } else {
-            int inner = blend(0xFF05070A, panelBgColor, a);
-            int mid = blend(0xFF05070A, panelBgColor, a * 0.35f);
-            grad.setColors(new int[]{inner, mid, 0xFF000000});
+            int inner = blend(t.bgMid, panelBgColor, a);
+            int mid = blend(t.bgMid, panelBgColor, a * 0.35f);
+            grad.setColors(new int[]{inner, mid, t.bgOuter});
         }
         if (panelBgLayer == LAYER_NONE) return grad;
         Drawable tex = buildPanelLayer(panelBgLayer);
@@ -932,18 +937,32 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     /** Фон плитки: тёмная панель с короткой светящейся чертой цвета подсветки сверху. */
+    /**
+     * Объёмная плитка: снизу лежит фаска — градиент от светлой кромки сверху к тёмной опоре снизу,
+     * поверх неё с отступом само лицо. Отступ снизу больше, чем сверху, поэтому плитка выглядит
+     * приподнятой, а не просто обведённой рамкой. Сверху — короткая полоска цветом подсветки.
+     */
     private Drawable tileBackground() {
-        GradientDrawable bg = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
-                new int[]{0xFF161D24, 0xFF07090B, (NeedleGauge.accent & 0x00FFFFFF) | 0x18000000});
-        bg.setStroke(dp(1), 0xFF262F38);
-        bg.setCornerRadius(dp(10));
+        PanelTheme t = pt();
+        GradientDrawable bevel = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[]{t.tileEdge, t.tileRim, t.tileFoot});
+        bevel.setCornerRadius(dp(10));
+        GradientDrawable face = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[]{t.faceTop, t.faceMid, t.faceBottom});
+        face.setCornerRadius(dp(9));
         GradientDrawable glow = new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT,
                 new int[]{NeedleGauge.accent & 0x00FFFFFF, NeedleGauge.accent, NeedleGauge.accent & 0x00FFFFFF});
-        LayerDrawable ld = new LayerDrawable(new Drawable[]{bg, glow});
-        ld.setLayerGravity(1, Gravity.TOP | Gravity.CENTER_HORIZONTAL);
-        ld.setLayerHeight(1, dp(2));
-        ld.setLayerWidth(1, dp(110));
+        LayerDrawable ld = new LayerDrawable(new Drawable[]{bevel, face, glow});
+        ld.setLayerInset(1, dp(1), dp(1), dp(1), dp(2));
+        ld.setLayerGravity(2, Gravity.TOP | Gravity.CENTER_HORIZONTAL);
+        ld.setLayerHeight(2, dp(2));
+        ld.setLayerWidth(2, dp(110));
         return ld;
+    }
+
+    /** Текущая тема оформления панели. */
+    private PanelTheme pt() {
+        return PanelTheme.get(panelThemeIndex);
     }
 
     /** Плоская кнопка с тонкой рамкой — без системной «подушки». */
@@ -951,13 +970,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button b = new Button(this);
         b.setText(title);
         b.setAllCaps(true);
-        b.setTextColor(0xFFE6EDF3);
+        b.setTextColor(pt().btnText);
         b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         b.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
         b.setLetterSpacing(0.08f);
         GradientDrawable bg = new GradientDrawable();
-        bg.setColor(0xFF0E1216);
-        bg.setStroke(dp(1), 0xFF2A323A);
+        bg.setColor(pt().btnFill);
+        bg.setStroke(dp(1), pt().btnStroke);
         bg.setCornerRadius(dp(6));
         b.setBackground(bg);
         b.setStateListAnimator(null);
@@ -978,13 +997,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         Button b = new Button(this);
         b.setText(glyph);
         b.setAllCaps(false);
-        b.setTextColor(0xFFE6EDF3);
+        b.setTextColor(pt().btnText);
         b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
         b.setTypeface(Typeface.create("sans-serif", Typeface.NORMAL));
         b.setGravity(Gravity.CENTER);
         GradientDrawable bg = new GradientDrawable();
-        bg.setColor(0xFF0E1216);
-        bg.setStroke(dp(1), 0xFF2A323A);
+        bg.setColor(pt().btnFill);
+        bg.setStroke(dp(1), pt().btnStroke);
         bg.setCornerRadius(dp(6));
         b.setBackground(bg);
         b.setStateListAnimator(null);
@@ -1046,12 +1065,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private TextView smallHandle(String glyph) {
         TextView t = new TextView(this);
         t.setText(glyph);
-        t.setTextColor(0xFFE6EDF3);
+        t.setTextColor(pt().btnText);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
         t.setGravity(Gravity.CENTER);
         GradientDrawable bg = new GradientDrawable();
-        bg.setColor(0xFF161D24);
-        bg.setStroke(dp(1), 0xFF3A4249);
+        bg.setColor(pt().faceTop);
+        bg.setStroke(dp(1), pt().tileRim);
         bg.setCornerRadius(dp(8));
         t.setBackground(bg);
         return t;
@@ -1284,7 +1303,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         name.setEllipsize(android.text.TextUtils.TruncateAt.END);
         name.setLetterSpacing(0.06f);
         name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
-        name.setTextColor(0xFF93A0AC);
+        name.setTextColor(pt().label);
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         name.setGravity(Gravity.CENTER);
         name.setMaxLines(1);
@@ -1295,7 +1314,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.setGravity(Gravity.CENTER_HORIZONTAL);
         t.value = new TextView(this);
         t.value.setText("– –");
-        t.value.setTextColor(0xFFFFFFFF);
+        t.value.setTextColor(pt().value);
         t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 30);
         t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
         t.value.setMaxLines(1);
@@ -1304,7 +1323,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.addView(t.value);
         t.unit = new TextView(this);
         t.unit.setText(q.unit);
-        t.unit.setTextColor(0xFF7C8894);
+        t.unit.setTextColor(pt().unit);
         t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
         t.unit.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
         t.unit.setPadding(dp(5), 0, 0, 0);
@@ -1923,6 +1942,67 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     // ---------- предупреждение о неисправностях ----------
 
     /** Включает/выключает цветовые зоны (синий/зелёный/жёлтый/красный) на приборах температур и наддува. */
+    /**
+     * Выбор темы панели. Тема меняет фон, нижние плитки, вставки и кнопки — но не три круглых
+     * прибора: у них свой стиль шкалы и свой цвет подсветки, они остаются как настроены.
+     */
+    private void pickPanelTheme() {
+        final String[] names = PanelTheme.names();
+        new AlertDialog.Builder(this)
+                .setTitle("Тема панели")
+                .setSingleChoiceItems(names, panelThemeIndex, (d, which) -> {
+                    ActLog.set("тема панели", pt().name, names[which]);
+                    panelThemeIndex = which;
+                    panelBgLayer = pt().layer;
+                    panelBgColor = PANEL_BG_DEFAULT;
+                    prefs.edit()
+                            .putInt("panel_theme", panelThemeIndex)
+                            .putInt("panel_bg_layer", panelBgLayer)
+                            .putInt("panel_bg_color", panelBgColor)
+                            .apply();
+                    applyPanelTheme();
+                    d.dismiss();
+                })
+                .setNegativeButton("Закрыть", null)
+                .show();
+    }
+
+    /** Перекрашивает всё, что зависит от темы: фон, плитки, вставки и кнопки верхней строки. */
+    private void applyPanelTheme() {
+        applyPanelBackground();
+        buildTiles(lastLink);
+        for (int i = 0; i < gapTile.length; i++) refreshGapTile(i);
+        restyleBar(top);
+        if (collapseHandle != null) {
+            GradientDrawable bg = new GradientDrawable();
+            bg.setColor(pt().faceTop);
+            bg.setStroke(dp(1), pt().tileRim);
+            bg.setCornerRadius(dp(8));
+            collapseHandle.setBackground(bg);
+            collapseHandle.setTextColor(pt().btnText);
+        }
+        refreshDepthToggle();
+        ActLog.act("тема панели применена: " + pt().name);
+    }
+
+    /** Перекрашивает кнопки верхней строки, не пересобирая её: обходит дерево и меняет фон. */
+    private void restyleBar(View v) {
+        if (v instanceof ViewGroup) {
+            ViewGroup g = (ViewGroup) v;
+            for (int i = 0; i < g.getChildCount(); i++) restyleBar(g.getChildAt(i));
+            return;
+        }
+        if (!(v instanceof TextView)) return;
+        if (v == miniDot || v == status) return;
+        if (!(v.getBackground() instanceof GradientDrawable)) return;
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(pt().btnFill);
+        bg.setStroke(dp(1), pt().btnStroke);
+        bg.setCornerRadius(dp(6));
+        v.setBackground(bg);
+        ((TextView) v).setTextColor(pt().btnText);
+    }
+
     /** Внешняя "подсветка вокруг прибора" (ореол за ободком) — отдельно от цвета подсветки и дизайна панели. */
     private void toggleOuterGlow() {
         NeedleGauge.outerGlow = !NeedleGauge.outerGlow;
@@ -1983,7 +2063,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         name.setAllCaps(true);
         name.setLetterSpacing(0.06f);
         name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
-        name.setTextColor(0xFF93A0AC);
+        name.setTextColor(pt().label);
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         name.setGravity(Gravity.CENTER);
         name.setMaxLines(1);
@@ -1995,7 +2075,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.setGravity(Gravity.CENTER_HORIZONTAL);
         t.value = new TextView(this);
         t.value.setText("– –");
-        t.value.setTextColor(0xFFFFFFFF);
+        t.value.setTextColor(pt().value);
         t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 30);
         t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
         t.value.setMaxLines(1);
@@ -2005,7 +2085,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.addView(t.value);
         t.unit = new TextView(this);
         t.unit.setText(unit);
-        t.unit.setTextColor(0xFF7C8894);
+        t.unit.setTextColor(pt().unit);
         t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
         t.unit.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
         t.unit.setPadding(dp(5), 0, 0, 0);
@@ -2037,14 +2117,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         name.setAllCaps(true);
         name.setLetterSpacing(0.06f);
         name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
-        name.setTextColor(0xFF93A0AC);
+        name.setTextColor(pt().label);
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         name.setGravity(Gravity.CENTER);
         name.setMaxLines(1);
         headRow.addView(name, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
         TextView reset = new TextView(this);
         reset.setText("⟲");
-        reset.setTextColor(0xFF7C8894);
+        reset.setTextColor(pt().unit);
         reset.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
         reset.setPadding(dp(8), 0, dp(2), 0);
         reset.setOnLongClickListener(v -> {
@@ -2063,7 +2143,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         t.value = new TextView(this);
         t.value.setText("– –");
-        t.value.setTextColor(0xFFFFFFFF);
+        t.value.setTextColor(pt().value);
         t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 25);
         t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
         t.value.setMaxLines(1);
@@ -2072,7 +2152,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.addView(t.value);
         t.unit = new TextView(this);
         t.unit.setText("бар");
-        t.unit.setTextColor(0xFF7C8894);
+        t.unit.setTextColor(pt().unit);
         t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         t.unit.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
         t.unit.setPadding(dp(4), 0, dp(8), 0);
@@ -2093,7 +2173,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.addView(t.value2);
         TextView unit2 = new TextView(this);
         unit2.setText("об/мин");
-        unit2.setTextColor(0xFF7C8894);
+        unit2.setTextColor(pt().unit);
         unit2.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
         unit2.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
         unit2.setPadding(dp(3), 0, 0, 0);
@@ -2209,7 +2289,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             for (Tile t : tiles) {
                 t.value.setText("– –");
                 t.alarm = false;
-                t.value.setTextColor(0xFFFFFFFF);
+                t.value.setTextColor(pt().value);
                 t.box.setBackground(tileBackground());
             }
             toast("Отключено");
@@ -2312,7 +2392,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 for (Tile t : tiles) {
                     t.value.setText("– –");
                     t.alarm = false;
-                    t.value.setTextColor(0xFFFFFFFF);
+                    t.value.setTextColor(pt().value);
                     t.box.setBackground(tileBackground());
                 }
             }
@@ -2636,7 +2716,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         bannerSig = "";
         for (Tile t : tiles) {
             t.alarm = false;
-            t.value.setTextColor(0xFFFFFFFF);
+            t.value.setTextColor(pt().value);
             t.value.setShadowLayer(dp(9), 0, 0, (NeedleGauge.accent & 0x00FFFFFF) | 0xB0000000);
             t.box.setBackground(tileBackground());
         }
@@ -3025,7 +3105,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.60, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.61, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3107,7 +3187,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.60");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.61");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3490,7 +3570,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.60")
+                .setTitle("OBD Панель 1.61")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
