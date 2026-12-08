@@ -45,6 +45,7 @@ import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.Surface;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
@@ -280,7 +281,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.56, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.57, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -495,10 +496,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         // строка с двумя доп. параметрами в зазорах между приборами, снизу плитки.
         gaugesBox = new LinearLayout(this);
         gaugesBox.setOrientation(LinearLayout.VERTICAL);
+        unclip(gaugesBox);
         root.addView(gaugesBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
         rebuildGauges();
 
         gapRow = buildGapRow();
+        unclip(gapRow);
+        unclip(root);
         // высота под название + крупное значение: при dp(30) значение обрезалось пополам.
         // отрицательный верхний отступ поднимает строку в пустоту под приборами, ближе к ним
         // высота ПО СОДЕРЖИМОМУ: при любой фиксированной высоте крупное значение обрезается
@@ -510,6 +514,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         tilesBox = new LinearLayout(this);
         tilesBox.setOrientation(LinearLayout.VERTICAL);
+        unclip(tilesBox);
         root.addView(tilesBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
 
         // экран графиков: четыре графика сеткой 2×2, показывается вместо приборов
@@ -1169,6 +1174,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             gapCell[i] = new LinearLayout(this);
             gapCell[i].setOrientation(LinearLayout.HORIZONTAL);
             gapCell[i].setGravity(Gravity.CENTER);
+            unclip(gapCell[i]);
             gapCell[i].addView(gapTile[i].box, gapTileParams());
             row.addView(gapCell[i], new LinearLayout.LayoutParams(
                     0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
@@ -1259,14 +1265,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         t.box.addView(row, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
 
-        t.box.setOnLongClickListener(v -> {
-            chooseParam("Что показывать здесь", true, id -> {
-                gapIds[slot] = id;
-                saveGapIds();
-                refreshGapTile(slot);
-            });
-            return true;
-        });
+        // вставки тащатся так же, как приборы и нижние плитки, — см. installDrag
+        installDrag(t.box, KIND_GAP, slot,
+                () -> chooseParam("Что показывать здесь", true, id -> {
+                    gapIds[slot] = id;
+                    saveGapIds();
+                    refreshGapTile(slot);
+                }),
+                () -> silenceAlarm(gapIds[slot]));
         return t;
     }
 
@@ -1325,6 +1331,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.HORIZONTAL);
         row.setGravity(Gravity.CENTER_VERTICAL);
+        unclip(row);
         int gap = dp(2);
         for (int slot = 0; slot < n; slot++) {
             NeedleGauge g = new NeedleGauge(this);
@@ -1402,6 +1409,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             if (i % cols == 0) {
                 row = new LinearLayout(this);
                 row.setOrientation(LinearLayout.HORIZONTAL);
+                unclip(row);
                 tilesBox.addView(row, new LinearLayout.LayoutParams(
                         LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
             }
@@ -1501,162 +1509,213 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * нажатие — это такой же ручной таймер внутри обработчика, который отменяется, как только
      * распознано перетаскивание, поэтому одновременно сработать оба не могут.
      */
+    /** Круглый прибор: тот же жест, что и у плиток, — см. installDrag. */
     private void installDialDrag(final int slot) {
-        final NeedleGauge v = dial[slot];
-        final float[] start = new float[2];
-        final boolean[] dragging = {false};
-        final boolean[] menuShown = {false};
-        final int slop = (int) (android.view.ViewConfiguration.get(this).getScaledTouchSlop() * 1.5f);
-        final int longPressMs = android.view.ViewConfiguration.getLongPressTimeout();
-        final Runnable longPress = () -> {
-            if (!dragging[0]) {
-                menuShown[0] = true;
-                slotMenu(slot);
-            }
-        };
-        v.setOnTouchListener((view, ev) -> {
-            switch (ev.getActionMasked()) {
-                case android.view.MotionEvent.ACTION_DOWN:
-                    start[0] = ev.getRawX();
-                    start[1] = ev.getRawY();
-                    dragging[0] = false;
-                    menuShown[0] = false;
-                    view.removeCallbacks(longPress);
-                    view.postDelayed(longPress, longPressMs);
-                    break;
-                case android.view.MotionEvent.ACTION_MOVE: {
-                    float dx = ev.getRawX() - start[0], dy = ev.getRawY() - start[1];
-                    if (!dragging[0] && Math.hypot(dx, dy) > slop) {
-                        dragging[0] = true;
-                        view.removeCallbacks(longPress);
-                    }
-                    if (dragging[0]) {
-                        view.setTranslationX(dx);
-                        view.setTranslationY(dy);
-                        view.setAlpha(0.6f);
-                        view.bringToFront();
-                    }
-                    break;
-                }
-                case android.view.MotionEvent.ACTION_UP:
-                case android.view.MotionEvent.ACTION_CANCEL: {
-                    view.removeCallbacks(longPress);
-                    boolean wasDragging = dragging[0];
-                    dragging[0] = false; // см. тот же комментарий в installTileDrag
-                    boolean up = ev.getActionMasked() == android.view.MotionEvent.ACTION_UP;
-                    if (wasDragging) {
-                        view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
-                        final float rx = ev.getRawX(), ry = ev.getRawY();
-                        view.post(() -> {
-                            int overTile = tileUnder(rx, ry);
-                            if (overTile >= 0) {
-                                // прибор стащили вниз на плитку — меняем их местами
-                                swapTileWithDial(overTile, slot);
-                            } else {
-                                int target = nearestDialSlot(slot, rx, ry);
-                                if (target != slot) swapDials(slot, target);
-                                else toast("Недостаточно сдвинули — ничего не поменял");
-                            }
-                        });
-                    } else if (!menuShown[0] && up) {
-                        // короткий тап по сработавшему прибору — заглушить звук, пульсацию оставить
-                        silenceAlarm(dialId[slot]);
-                    }
-                    break;
-                }
-                default:
-                    break;
-            }
-            return true;
-        });
+        if (dial[slot] == null) return;
+        installDrag(dial[slot], KIND_DIAL, slot,
+                () -> slotMenu(slot),
+                // короткий тап по сработавшему прибору — заглушить звук, пульсацию оставить
+                () -> silenceAlarm(dialId[slot]));
     }
 
-    private int nearestDialSlot(int exclude, float rawX, float rawY) {
-        int best = exclude;
+    // ---------- перетаскивание: приборы, вставки и нижние плитки, всё между собой ----------
+
+    private static final int KIND_DIAL = 0, KIND_GAP = 1, KIND_TILE = 2;
+
+    /** Время удержания, после которого плитка «берётся в руку». */
+    private static final long LIFT_MS = 450;
+
+    /** Место на экране, откуда или куда тащат. Для KIND_TILE index — это id параметра. */
+    private static final class Spot {
+        final int kind, index;
+
+        Spot(int kind, int index) {
+            this.kind = kind;
+            this.index = index;
+        }
+    }
+
+    private View spotView(Spot s) {
+        switch (s.kind) {
+            case KIND_DIAL:
+                return s.index < dial.length ? dial[s.index] : null;
+            case KIND_GAP:
+                return s.index < gapTile.length && gapTile[s.index] != null ? gapTile[s.index].box : null;
+            default:
+                Tile t = tiles.get(s.index);
+                return t == null ? null : t.box;
+        }
+    }
+
+    private int spotParam(Spot s) {
+        switch (s.kind) {
+            case KIND_DIAL:
+                return dialId[s.index];
+            case KIND_GAP:
+                return gapIds[s.index];
+            default:
+                return s.index;
+        }
+    }
+
+    /** Все места, куда сейчас можно бросить параметр. */
+    private List<Spot> allSpots() {
+        List<Spot> out = new ArrayList<>();
+        if (!graphMode) {
+            for (int i = 0; i < dial.length; i++) {
+                if (dial[i] != null && dial[i].getVisibility() == View.VISIBLE) out.add(new Spot(KIND_DIAL, i));
+            }
+            if (gapRow != null && gapRow.getVisibility() == View.VISIBLE) {
+                for (int i = 0; i < gapTile.length; i++) {
+                    if (gapTile[i] != null) out.add(new Spot(KIND_GAP, i));
+                }
+            }
+            for (Integer id : tiles.keySet()) out.add(new Spot(KIND_TILE, id));
+        }
+        return out;
+    }
+
+    /**
+     * Место под пальцем. Сначала то, внутрь чего попали, иначе ближайшее по центру, но не дальше
+     * собственной ширины — чтобы бросок мимо всего не прилипал к случайной плитке на другом конце.
+     */
+    private Spot spotAt(float rawX, float rawY, View self) {
+        Spot best = null;
         float bestD = Float.MAX_VALUE;
         int[] loc = new int[2];
-        for (int i = 0; i < dial.length; i++) {
-            if (i == exclude) continue;
-            dial[i].getLocationOnScreen(loc);
-            float cx = loc[0] + dial[i].getWidth() / 2f, cy = loc[1] + dial[i].getHeight() / 2f;
-            float d = (float) Math.hypot(cx - rawX, cy - rawY);
-            if (d < bestD) {
+        for (Spot s : allSpots()) {
+            View v = spotView(s);
+            if (v == null || v == self || v.getWidth() == 0) continue;
+            v.getLocationOnScreen(loc);
+            float l = loc[0], t = loc[1], w = v.getWidth(), h = v.getHeight();
+            if (rawX >= l && rawX <= l + w && rawY >= t && rawY <= t + h) return s;
+            float d = (float) Math.hypot(l + w / 2f - rawX, t + h / 2f - rawY);
+            if (d < bestD && d < Math.max(w, h)) {
                 bestD = d;
-                best = i;
+                best = s;
             }
         }
         return best;
     }
 
-    private void swapDials(int a, int b) {
-        String nameA = Params.get(dialId[a]).name, nameB = Params.get(dialId[b]).name;
-        int idA = dialId[a], idB = dialId[b];
-        setDialId(a, idB);
-        setDialId(b, idA);
+    /** Меняет местами параметры двух мест — какими бы они ни были. */
+    private void swapSpots(Spot a, Spot b) {
+        int pa = spotParam(a), pb = spotParam(b);
+        if (pa == pb) return;
+        String na = Params.get(pa).name, nb = Params.get(pb).name;
+        List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
+        if (a.kind == KIND_TILE && b.kind == KIND_TILE) {
+            int ia = order.indexOf(pa), ib = order.indexOf(pb);
+            if (ia < 0 || ib < 0) return;
+            java.util.Collections.swap(order, ia, ib);
+        } else {
+            if (a.kind == KIND_TILE) {
+                int i = order.indexOf(pa);
+                if (i >= 0) order.set(i, pb);
+            }
+            if (b.kind == KIND_TILE) {
+                int i = order.indexOf(pb);
+                if (i >= 0) order.set(i, pa);
+            }
+            if (a.kind == KIND_DIAL) setDialId(a.index, pb);
+            if (b.kind == KIND_DIAL) setDialId(b.index, pa);
+            if (a.kind == KIND_GAP) gapIds[a.index] = pb;
+            if (b.kind == KIND_GAP) gapIds[b.index] = pa;
+            // один и тот же параметр мог оказаться среди плиток дважды — оставляем первый
+            for (int i = order.size() - 1; i >= 0; i--) {
+                if (order.indexOf(order.get(i)) != i) order.remove(i);
+            }
+        }
+        profiles.setTiles(order);
+        saveGapIds();
+        saveProfiles();
         applyProfile(lastLink);
-        toast("Поменял местами: «" + nameA + "» ↔ «" + nameB + "»");
+        ActLog.act("перетаскивание: «" + na + "» ↔ «" + nb + "»");
+        toast("Поменял местами: «" + na + "» ↔ «" + nb + "»");
     }
 
-    /** То же самое для плиток: зажал и перетащил — меняется местами с ближайшей плиткой под пальцем. */
-    /** Перетаскивание плитки + замена параметра по долгому нажатию, в одном обработчике — см. installDialDrag. */
-    private void installTileDrag(final int tileId) {
-        final Tile t = tiles.get(tileId);
-        if (t == null) return;
-        final View v = t.box;
+    /**
+     * Перетаскивание в стиле андроида, одно на все три вида плиток.
+     *
+     * Тап — заглушить звук тревоги. Нажал и повёл — сразу несёшь. Подержал полсекунды не двигая
+     * палец — плитка приподнимается (вибро), дальше несёшь её же; отпустил, не сдвинув, —
+     * открылось меню. Меню больше не может выскочить посреди переноса.
+     *
+     * Соседей не трогаем: плитка поднимается над ними через Z, а не через bringToFront, который
+     * переставляет детей в разметке — из-за него соседняя плитка и «убегала» в сторону.
+     */
+    private void installDrag(final View v, final int kind, final int index,
+                             final Runnable menu, final Runnable tap) {
         final float[] start = new float[2];
-        final boolean[] dragging = {false};
-        final boolean[] menuShown = {false};
-        final int slop = (int) (android.view.ViewConfiguration.get(this).getScaledTouchSlop() * 1.5f);
-        final int longPressMs = android.view.ViewConfiguration.getLongPressTimeout();
-        final Runnable longPress = () -> {
-            if (!dragging[0]) {
-                menuShown[0] = true;
-                tileMenu(tileId);
-            }
+        final boolean[] moved = {false};
+        final boolean[] lifted = {false};
+        final Spot[] hot = {null};
+        final int slop = android.view.ViewConfiguration.get(this).getScaledTouchSlop();
+        final Runnable lift = () -> {
+            if (moved[0] || lifted[0]) return;
+            lifted[0] = true;
+            pickUp(v);
         };
         v.setOnTouchListener((view, ev) -> {
             switch (ev.getActionMasked()) {
                 case android.view.MotionEvent.ACTION_DOWN:
                     start[0] = ev.getRawX();
                     start[1] = ev.getRawY();
-                    dragging[0] = false;
-                    menuShown[0] = false;
-                    view.removeCallbacks(longPress);
-                    view.postDelayed(longPress, longPressMs);
+                    moved[0] = false;
+                    lifted[0] = false;
+                    hot[0] = null;
+                    if (view.getParent() != null) view.getParent().requestDisallowInterceptTouchEvent(true);
+                    view.removeCallbacks(lift);
+                    view.postDelayed(lift, LIFT_MS);
                     break;
                 case android.view.MotionEvent.ACTION_MOVE: {
                     float dx = ev.getRawX() - start[0], dy = ev.getRawY() - start[1];
-                    if (!dragging[0] && Math.hypot(dx, dy) > slop) {
-                        dragging[0] = true;
-                        view.removeCallbacks(longPress);
+                    if (!moved[0] && Math.hypot(dx, dy) > slop) {
+                        moved[0] = true;
+                        view.removeCallbacks(lift);
+                        if (!lifted[0]) {
+                            lifted[0] = true;
+                            pickUp(view);
+                        }
                     }
-                    if (dragging[0]) {
+                    if (moved[0]) {
                         view.setTranslationX(dx);
                         view.setTranslationY(dy);
-                        view.setAlpha(0.6f);
-                        view.bringToFront();
+                        Spot now = spotAt(ev.getRawX(), ev.getRawY(), view);
+                        if (!sameSpot(now, hot[0])) {
+                            markDrop(hot[0], false);
+                            markDrop(now, true);
+                            hot[0] = now;
+                        }
                     }
                     break;
                 }
                 case android.view.MotionEvent.ACTION_UP:
                 case android.view.MotionEvent.ACTION_CANCEL: {
-                    view.removeCallbacks(longPress);
-                    boolean wasDragging = dragging[0];
-                    // ВАЖНО: снимаем флаг ДО обмена. Обмен пересобирает плитки, то есть удаляет эту
-                    // же вью прямо во время обработки её касания, а система в ответ присылает сюда
-                    // ACTION_CANCEL — с поднятым флагом обмен срабатывал второй раз (в журнале это
-                    // две перестановки за 12 мс), и список детей в разметке ломался.
-                    dragging[0] = false;
+                    view.removeCallbacks(lift);
+                    // флаги снимаем до перестройки экрана: она удаляет эту же вью прямо во время
+                    // обработки её касания, система присылает сюда ACTION_CANCEL, и с поднятыми
+                    // флагами обмен срабатывал второй раз
+                    boolean wasMoved = moved[0], wasLifted = lifted[0];
                     boolean up = ev.getActionMasked() == android.view.MotionEvent.ACTION_UP;
-                    if (wasDragging) {
-                        view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
+                    moved[0] = false;
+                    lifted[0] = false;
+                    markDrop(hot[0], false);
+                    hot[0] = null;
+                    final float rx = ev.getRawX(), ry = ev.getRawY();
+                    dropBack(view);
+                    if (wasMoved && up) {
                         // координаты берём сейчас: MotionEvent после возврата из обработчика
-                        // переиспользуется системой, внутри post его трогать нельзя
-                        final float rx = ev.getRawX(), ry = ev.getRawY();
-                        // и саму перестройку экрана откладываем до конца обработки касания
-                        view.post(() -> swapTileAt(tileId, rx, ry));
-                    } else if (!menuShown[0] && up) {
-                        silenceAlarm(tileId);
+                        // система переиспользует, внутри post его трогать нельзя
+                        view.post(() -> {
+                            Spot target = spotAt(rx, ry, view);
+                            if (target == null) toast("Недостаточно сдвинули — ничего не поменял");
+                            else swapSpots(new Spot(kind, index), target);
+                        });
+                    } else if (wasLifted && up) {
+                        if (menu != null) menu.run();
+                    } else if (up && tap != null) {
+                        tap.run();
                     }
                     break;
                 }
@@ -1667,93 +1726,44 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
     }
 
-    /** Номер круглого прибора под пальцем или -1. Нужен, чтобы плитку можно было затащить на прибор. */
-    private int dialUnder(float rawX, float rawY) {
-        if (graphMode) return -1;
-        int[] loc = new int[2];
-        for (int i = 0; i < dial.length; i++) {
-            if (dial[i].getVisibility() != View.VISIBLE) continue;
-            dial[i].getLocationOnScreen(loc);
-            if (rawX >= loc[0] && rawX <= loc[0] + dial[i].getWidth()
-                    && rawY >= loc[1] && rawY <= loc[1] + dial[i].getHeight()) {
-                return i;
-            }
-        }
-        return -1;
+    private static boolean sameSpot(Spot a, Spot b) {
+        if (a == null || b == null) return a == b;
+        return a.kind == b.kind && a.index == b.index;
     }
 
-    /** Параметр плитки под пальцем или -1 — чтобы прибор можно было стащить вниз на плитку. */
-    private int tileUnder(float rawX, float rawY) {
-        int[] loc = new int[2];
-        for (Map.Entry<Integer, Tile> e : tiles.entrySet()) {
-            View b = e.getValue().box;
-            if (b.getVisibility() != View.VISIBLE) continue;
-            b.getLocationOnScreen(loc);
-            if (rawX >= loc[0] && rawX <= loc[0] + b.getWidth()
-                    && rawY >= loc[1] && rawY <= loc[1] + b.getHeight()) {
-                return e.getKey();
-            }
-        }
-        return -1;
+    /** Плитка «в руке»: короткое вибро, подъём над соседями и лёгкое увеличение. */
+    private void pickUp(View v) {
+        v.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS);
+        v.setZ(dp(12));
+        v.animate().scaleX(1.06f).scaleY(1.06f).alpha(0.92f).setDuration(110).start();
     }
 
-    /**
-     * Обмен между плиткой и круглым прибором: параметр плитки встаёт на прибор, а параметр,
-     * который там был, уходит вниз на её место. Работает в обе стороны — тянешь плитку вверх
-     * на прибор или прибор вниз на плитку.
-     */
-    private void swapTileWithDial(int tileId, int slot) {
-        int dialParam = dialId[slot];
-        if (dialParam == tileId) return;
-        String nameUp = Params.get(tileId).name, nameDown = Params.get(dialParam).name;
-        List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
-        int idx = order.indexOf(tileId);
-        if (idx >= 0) order.set(idx, dialParam);
-        else order.add(dialParam);
-        // параметр прибора мог уже лежать среди плиток — убираем дубль, чтобы не показывать дважды
-        for (int i = order.size() - 1; i >= 0; i--) {
-            if (i != idx && order.get(i) == dialParam) order.remove(i);
-        }
-        setDialId(slot, tileId);
-        profiles.setTiles(order);
-        saveProfiles();
-        applyProfile(lastLink);
-        ActLog.act("перетаскивание: «" + nameUp + "» на прибор " + (slot + 1)
-                + ", «" + nameDown + "» вниз на плитку");
-        toast("«" + nameUp + "» теперь прибор, «" + nameDown + "» — плитка");
+    /** Возврат на место: плитка опускается обратно к соседям. */
+    private void dropBack(final View v) {
+        v.animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).alpha(1f)
+                .setDuration(170).withEndAction(() -> v.setZ(0)).start();
     }
 
-    private void swapTileAt(int tileId, float rawX, float rawY) {
-        // плитку бросили на круглый прибор — меняем их местами
-        int slot = dialUnder(rawX, rawY);
-        if (slot >= 0) {
-            swapTileWithDial(tileId, slot);
-            return;
-        }
-        int target = -1;
-        float bestD = Float.MAX_VALUE;
-        int[] loc = new int[2];
-        for (Map.Entry<Integer, Tile> e : tiles.entrySet()) {
-            if (e.getKey() == tileId) continue;
-            View b = e.getValue().box;
-            b.getLocationOnScreen(loc);
-            float cx = loc[0] + b.getWidth() / 2f, cy = loc[1] + b.getHeight() / 2f;
-            float d = (float) Math.hypot(cx - rawX, cy - rawY);
-            if (d < bestD) {
-                bestD = d;
-                target = e.getKey();
-            }
-        }
-        if (target < 0) return;
-        List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
-        int ia = order.indexOf(tileId), ib = order.indexOf(target);
-        if (ia < 0 || ib < 0) return;
-        String nameA = Params.get(tileId).name, nameB = Params.get(target).name;
-        java.util.Collections.swap(order, ia, ib);
-        profiles.setTiles(order);
-        saveProfiles();
-        applyProfile(lastLink);
-        toast("Поменял местами: «" + nameA + "» ↔ «" + nameB + "»");
+    /** Цель под пальцем слегка поджимается — видно, куда плитка встанет. */
+    private void markDrop(Spot s, boolean on) {
+        View v = s == null ? null : spotView(s);
+        if (v == null) return;
+        v.animate().scaleX(on ? 0.93f : 1f).scaleY(on ? 0.93f : 1f).setDuration(110).start();
+    }
+
+    /** Разрешает плитке выезжать за пределы своей строки, иначе при переносе её обрезает. */
+    private void unclip(ViewGroup g) {
+        g.setClipChildren(false);
+        g.setClipToPadding(false);
+    }
+
+    /** Нижняя плитка: тот же жест, что и у приборов, — см. installDrag. */
+    private void installTileDrag(final int tileId) {
+        final Tile t = tiles.get(tileId);
+        if (t == null) return;
+        installDrag(t.box, KIND_TILE, tileId,
+                () -> tileMenu(tileId),
+                () -> silenceAlarm(tileId));
     }
 
     /** Галочки: какие параметры выводить плитками в текущем профиле. */
@@ -2958,7 +2968,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.56, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.57, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3040,7 +3050,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.56");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.57");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3423,7 +3433,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.56")
+                .setTitle("OBD Панель 1.57")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
