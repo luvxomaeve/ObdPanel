@@ -206,11 +206,35 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
     };
 
+    /**
+     * Раз в минуту отмечает в журнале действий, идут ли вообще данные от машины.
+     * Сами показания не пишем — журнал должен оставаться читаемым, нужен только факт
+     * «данные идут / данные встали», чтобы отличить сломанную настройку от обрыва связи.
+     */
+    private int valuesThisMinute;
+    private final Runnable actPulse = new Runnable() {
+        @Override
+        public void run() {
+            boolean conn = session != null && session.isConnected();
+            ActLog.add("ДАННЫЕ за минуту: " + valuesThisMinute + " показаний, параметров "
+                    + lastValues.size() + ", связь " + (conn ? "есть" : "нет")
+                    + (graphMode ? ", режим графиков" : ""));
+            valuesThisMinute = 0;
+            handler.postDelayed(this, 60000);
+        }
+    };
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
+
+        // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
+        ActLog.init(this, "OBD Панель 1.39, " + Build.MANUFACTURER + " " + Build.MODEL
+                + ", Android " + Build.VERSION.RELEASE);
+        ActLog.installCrashHandler();
+        logSettingsSnapshot("настройки при запуске");
 
         root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
@@ -508,6 +532,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Фон панели (цвет, слой, прозрачность)", false, this::showPanelBgDialog);
         moreRow(box, pw, () -> NeedleGauge.outerGlow
                 ? "Подсветка вокруг прибора: включена" : "Подсветка вокруг прибора: выключена", true, this::toggleOuterGlow);
+        moreRow(box, pw, "Журнал действий (для разбора)", false, this::showActLog);
         moreRow(box, pw, "Сохранить журнал обмена", false, this::saveLog);
         moreRow(box, pw, "Сохранить запись параметров", false, this::saveRecording);
         moreRow(box, pw, () -> prefs.getString("log_tree_uri", null) != null
@@ -530,9 +555,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         row.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
         row.setPadding(dp(20), dp(13), dp(20), dp(13));
         row.setOnClickListener(v -> {
-            action.run();
-            if (keepOpen) row.setText(label.get());
-            else pw.dismiss();
+            ActLog.tap("меню «⋮» → " + label.get());
+            try {
+                action.run();
+            } catch (RuntimeException e) {
+                ActLog.err("пункт меню «" + label.get() + "»", e);
+                throw e;
+            }
+            if (keepOpen) {
+                row.setText(label.get());
+                ActLog.act("стало: " + label.get());
+            } else {
+                pw.dismiss();
+            }
         });
         box.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
         View div = new View(this);
@@ -549,12 +584,63 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         new AlertDialog.Builder(this)
                 .setTitle("Цвет подсветки и стрелки")
                 .setItems(names, (d, which) -> {
+                    ActLog.tap("цвет подсветки «" + names[which] + "»");
+                    ActLog.set("цвет подсветки", ActLog.color(NeedleGauge.accent), ActLog.color(colors[which]));
                     NeedleGauge.accent = colors[which];
                     prefs.edit().putInt("accent", colors[which]).apply();
                     for (NeedleGauge g : dial) g.invalidate();
                     buildTiles(lastLink);
+                    ActLog.act("применён цвет " + ActLog.color(NeedleGauge.accent)
+                            + " при стиле " + themeName(NeedleGauge.theme));
                 })
                 .show();
+    }
+
+    /**
+     * Пишет в журнал действий полный срез настроек. Нужен в двух местах: при запуске (видно, с чего
+     * начинали) и после любого изменения оформления (видно, что настройка действительно применилась,
+     * а не только нажалась).
+     */
+    private void logSettingsSnapshot(String why) {
+        ActLog.add("--- " + why + " ---");
+        ActLog.add("  подключение: режим " + prefs.getString("mode", "(не выбран)")
+                + ", BLE " + prefs.getBoolean("ble", false)
+                + ", mac " + prefs.getString("mac", "-")
+                + ", ip " + prefs.getString("ip", "-") + ":" + prefs.getInt("port", 0));
+        ActLog.add("  приборы: стиль " + themeName(NeedleGauge.theme) + " (" + NeedleGauge.theme + ")"
+                + ", цвет подсветки " + ActLog.color(NeedleGauge.accent)
+                + ", подсветка вокруг прибора " + NeedleGauge.outerGlow);
+        ActLog.add("  фон панели: цвет " + (panelBgColor == PANEL_BG_DEFAULT
+                ? "по умолчанию" : ActLog.color(panelBgColor))
+                + ", прозрачность " + Math.round(panelBgAlpha / 255f * 100) + "%"
+                + ", слой " + layerName(panelBgLayer));
+        ActLog.add("  прочее: следить за ошибками " + prefs.getBoolean("dtc_auto", false)
+                + ", папка для логов " + (prefs.getString("log_tree_uri", null) != null ? "выбрана" : "нет")
+                + ", доп. параметры между приборами " + prefs.getString("gap_ids", "-"));
+    }
+
+    private static String themeName(int t) {
+        switch (t) {
+            case NeedleGauge.THEME_CHROME: return "Хром";
+            case NeedleGauge.THEME_DEFI: return "Defi";
+            case NeedleGauge.THEME_MEDUSA: return "Medusa";
+            case NeedleGauge.THEME_RED: return "Красный";
+            case NeedleGauge.THEME_WHITE: return "Белый";
+            case NeedleGauge.THEME_STI: return "STI";
+            case NeedleGauge.THEME_GRADIENT: return "Градиент";
+            case NeedleGauge.THEME_CLEAN: return "Чистый";
+            case NeedleGauge.THEME_DOTTED: return "Пунктир";
+            default: return "неизвестный";
+        }
+    }
+
+    private static String layerName(int l) {
+        switch (l) {
+            case LAYER_CARBON: return "Карбон";
+            case LAYER_BRUSHED: return "Шлифованный металл";
+            case LAYER_PERF: return "Перфорация";
+            default: return "нет";
+        }
     }
 
     /** Диалог настройки фона экрана («табличка»): цвет, декоративный слой, прозрачность. */
@@ -596,10 +682,17 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             lbl.setGravity(Gravity.CENTER);
             lbl.setPadding(0, dp(3), 0, 0);
             col.addView(lbl);
+            final String cn = colorNames[i];
             col.setOnClickListener(v -> {
+                ActLog.tap("фон панели, цвет «" + cn + "»");
+                ActLog.set("цвет фона панели",
+                        panelBgColor == PANEL_BG_DEFAULT ? "по умолчанию" : ActLog.color(panelBgColor),
+                        cv == PANEL_BG_DEFAULT ? "по умолчанию" : ActLog.color(cv));
                 panelBgColor = cv;
                 prefs.edit().putInt("panel_bg_color", panelBgColor).apply();
                 applyPanelBackground();
+                ActLog.act("фон перерисован (прозрачность "
+                        + Math.round(panelBgAlpha / 255f * 100) + "%, слой " + layerName(panelBgLayer) + ")");
             });
             colorRow.addView(col);
         }
@@ -627,9 +720,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
             blp.setMargins(0, 0, dp(8), 0);
             btn.setOnClickListener(v -> {
+                ActLog.tap("фон панели, слой «" + layerName(lv) + "»");
+                ActLog.set("слой фона панели", layerName(panelBgLayer), layerName(lv));
                 panelBgLayer = lv;
                 prefs.edit().putInt("panel_bg_layer", panelBgLayer).apply();
                 applyPanelBackground();
+                ActLog.act("фон перерисован со слоем " + layerName(panelBgLayer));
             });
             layerRow.addView(btn, blp);
         }
@@ -650,11 +746,15 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
             @Override
             public void onStartTrackingTouch(SeekBar sb) {
+                ActLog.tap("ползунок прозрачности фона (с "
+                        + Math.round(panelBgAlpha / 255f * 100) + "%)");
             }
 
             @Override
             public void onStopTrackingTouch(SeekBar sb) {
                 prefs.edit().putInt("panel_bg_alpha", panelBgAlpha).apply();
+                // пишем только результат, а не каждое движение пальца, иначе журнал зальёт
+                ActLog.set("прозрачность фона панели", "—", sb.getProgress() + "%");
             }
         });
         content.addView(seek);
@@ -684,11 +784,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         grad.setGradientType(GradientDrawable.RADIAL_GRADIENT);
         grad.setGradientCenter(0.5f, 0.38f);
         grad.setGradientRadius(getResources().getDisplayMetrics().widthPixels * 0.62f);
+        float a = panelBgAlpha / 255f;
         if (panelBgColor == PANEL_BG_DEFAULT) {
-            // чёрный фон с едва заметным светлым пятном по центру — приборы «висят» в глубине
-            grad.setColors(new int[]{0xFF12161B, 0xFF050607, 0xFF000000});
+            // чёрный фон с едва заметным светлым пятном по центру — приборы «висят» в глубине;
+            // ползунок приглушает это пятно, на 0% остаётся ровный чёрный
+            grad.setColors(new int[]{blend(0xFF000000, 0xFF12161B, a),
+                    blend(0xFF000000, 0xFF050607, a), 0xFF000000});
         } else {
-            float a = panelBgAlpha / 255f;
             int inner = blend(0xFF05070A, panelBgColor, a);
             int mid = blend(0xFF05070A, panelBgColor, a * 0.35f);
             grad.setColors(new int[]{inner, mid, 0xFF000000});
@@ -825,6 +927,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Сворачивает/разворачивает верхнюю панель кнопок — освобождает место приборам в режиме езды. */
     private void toggleToolbar() {
         boolean expanded = top.getVisibility() == View.VISIBLE;
+        ActLog.tap(expanded ? "стрелка — свернуть верхнюю панель" : "стрелка — открыть верхнюю панель");
         top.setVisibility(expanded ? View.GONE : View.VISIBLE);
         miniDot.setVisibility(expanded ? View.VISIBLE : View.GONE);
         collapseHandle.setText(expanded ? "▴" : "▾");
@@ -832,7 +935,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Показывает/прячет компактную панель выбора стиля приборов. Приборы остаются видны выше неё. */
     private void toggleStylePanel() {
-        stylePanel.setVisibility(stylePanel.getVisibility() == View.VISIBLE ? View.GONE : View.VISIBLE);
+        boolean shown = stylePanel.getVisibility() == View.VISIBLE;
+        ActLog.tap(shown ? "кнопка 🎨 — закрыть выбор стиля" : "кнопка 🎨 — открыть выбор стиля");
+        stylePanel.setVisibility(shown ? View.GONE : View.VISIBLE);
     }
 
     /** Один образец стиля в панели переключения — кружок цвета ободка + короткая подпись. */
@@ -867,9 +972,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         label.setPadding(0, dp(3), 0, 0);
         col.addView(label);
         col.setOnClickListener(v -> {
+            ActLog.tap("стиль приборов «" + name + "»");
+            ActLog.set("стиль приборов", themeName(NeedleGauge.theme), themeName(themeId));
             NeedleGauge.theme = themeId;
             prefs.edit().putInt("gauge_theme", themeId).apply();
             if (themeId == NeedleGauge.THEME_MEDUSA) {
+                ActLog.set("цвет подсветки (вместе со стилем Medusa)",
+                        ActLog.color(NeedleGauge.accent), ActLog.color(0xFFFF7A1E));
                 NeedleGauge.accent = 0xFFFF7A1E;
                 prefs.edit().putInt("accent", NeedleGauge.accent).apply();
             }
@@ -877,6 +986,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             buildTiles(lastLink);
             updatePeakBoostDisplay();
             for (Map.Entry<Integer, Double> e : new ArrayList<>(lastValues.entrySet())) show(e.getKey(), e.getValue(), null);
+            ActLog.act("применён стиль " + themeName(NeedleGauge.theme)
+                    + ", перерисовано приборов: " + dial.length);
         });
         return col;
     }
@@ -955,6 +1066,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Пересобирает одну из двух вставок (при выборе параметра долгим нажатием), на том же месте в строке. */
     private void refreshGapTile(final int slot) {
+        ActLog.act("доп. параметр между приборами, место " + (slot + 1) + ": "
+                + Params.get(gapIds[slot]).name);
         int index = slot == 0 ? 1 : 3;
         Tile t = makeGapTile(slot);
         gapTile[slot] = t;
@@ -1029,6 +1142,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Переключает экран между приборами и графиками. */
     private void setGraphMode(boolean on) {
+        ActLog.act(on ? "переключено на графики" : "переключено на приборы");
         graphMode = on;
         gaugesBox.setVisibility(on ? View.GONE : View.VISIBLE);
         gapRow.setVisibility(on ? View.GONE : View.VISIBLE);
@@ -1120,6 +1234,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         for (Map.Entry<Integer, Double> e : new ArrayList<>(lastValues.entrySet())) {
             show(e.getKey(), e.getValue(), null);
         }
+        ActLog.act("на экране: приборы " + Params.get(dialId[0]).name + " / "
+                + Params.get(dialId[1]).name + " / " + Params.get(dialId[2]).name
+                + ", плиток " + tiles.size() + ", профиль «" + profiles.cur().name + "»");
     }
 
     /** Строит сетку плиток текущего профиля. */
@@ -1410,11 +1527,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     if (picked.size() > Profiles.MAX_TILES) {
                         toast("На экран помещается не больше " + Profiles.MAX_TILES + " плиток — лишние не показаны");
                     }
+                    StringBuilder sb = new StringBuilder();
+                    for (int id : picked) {
+                        if (sb.length() > 0) sb.append(", ");
+                        sb.append(Params.get(id).name);
+                    }
+                    ActLog.set("плитки профиля «" + profiles.cur().name + "»",
+                            now.size() + " шт.", picked.size() + " шт. [" + sb + "]");
                     profiles.setTiles(picked);
                     saveProfiles();
                     applyProfile(lastLink);
                 })
                 .setNeutralButton("Подобрать автоматически", (d, w) -> {
+                    ActLog.tap("плитки — подобрать автоматически");
                     profiles.resetTiles();
                     saveProfiles();
                     applyProfile(lastLink);
@@ -1686,6 +1811,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     @Override
     protected void onStart() {
         super.onStart();
+        ActLog.state("приложение на экране");
+        handler.removeCallbacks(actPulse);
+        handler.postDelayed(actPulse, 60000);
         if (graphMode) handler.post(graphTick);
         String mode = prefs.getString("mode", "");
         if (mode.isEmpty() && UsbCdcPort.find(this) != null) {
@@ -1719,7 +1847,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     @Override
     protected void onDestroy() {
         super.onDestroy();
+        ActLog.state("приложение закрыто");
         handler.removeCallbacks(beeper);
+        handler.removeCallbacks(actPulse);
         if (tone != null) tone.release();
         if (recording) stopRecording();
     }
@@ -1727,14 +1857,17 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     @Override
     protected void onStop() {
         super.onStop();
+        ActLog.state("приложение свёрнуто (ушло с экрана)");
         handler.removeCallbacks(beeper);
         handler.removeCallbacks(graphTick);
+        handler.removeCallbacks(actPulse);
         if (recording) stopRecording();
         stopSession();
     }
 
     private void stopSession() {
         if (session != null) {
+            ActLog.state("связь закрыта");
             session.shutdown();
             session = null;
         }
@@ -1742,7 +1875,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     /** Нажатие на зелёную точку статуса: если подключено — отключаем, если нет — открываем выбор адаптера. */
     private void onStatusTap() {
-        if (session != null && session.isConnected()) {
+        boolean conn = session != null && session.isConnected();
+        ActLog.tap("точка статуса (сейчас " + (conn ? "подключено" : "не подключено") + ")");
+        if (conn) {
             stopSession();
             status.setText("●  Отключено");
             status.setTextColor(MUTED);
@@ -1776,6 +1911,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         faults.clear();
         faultBanner.setVisibility(View.GONE);
         LOG.add("=== новый сеанс, режим " + mode + " ===");
+        ActLog.state("старт подключения, режим " + mode);
         session = new ObdSession(this::createLinks, this);
         session.start();
     }
@@ -1829,6 +1965,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
             LOG.add("СТАТУС: " + text);
+            ActLog.state((connected ? "подключено — " : "не подключено — ") + text);
             status.setText(connected ? "●  Подключено" : "●  " + text);
             status.setTextColor(connected ? 0xFF7BD88F : MUTED);
             miniDot.setTextColor(connected ? 0xFF7BD88F : MUTED);
@@ -1868,6 +2005,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final ObdSession s = (ObdSession) Thread.currentThread();
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
+            valuesThisMinute++;
             lastValues.put(id, value);
             if (id == Ids.BOOST && (Double.isNaN(peakBoostBar) || value > peakBoostBar)) {
                 peakBoostBar = value;
@@ -2044,10 +2182,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                         toast("Нижняя граница должна быть меньше верхней — не сохранено");
                         return;
                     }
+                    ActLog.set("порог «" + m[1] + "»",
+                            "ниже " + limits.lo(id) + " / выше " + limits.hi(id),
+                            "ниже " + l + " / выше " + h + (snd.isChecked() ? ", со звуком" : ", без звука"));
                     limits.set(id, h, l, snd.isChecked());
                     limitsChanged();
                 })
                 .setNeutralButton("По умолчанию", (d, w) -> {
+                    ActLog.tap("порог «" + m[1] + "» — вернуть по умолчанию");
                     limits.reset(id);
                     limitsChanged();
                 })
@@ -2196,7 +2338,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.38, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.39, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2227,6 +2369,91 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
         String usb = writeToLogFolder(name, "text/plain", textBytesOrEmpty(text));
         return new String[]{where, usb, text};
+    }
+
+    /**
+     * Журнал действий: пишется сам с запуска приложения и продолжается между запусками,
+     * поэтому его достаточно один раз сохранить и прислать — в нём видна вся вечерняя подстройка.
+     */
+    private void showActLog() {
+        final String text = ActLog.readAll();
+        TextView view = new TextView(this);
+        view.setText(ActLog.tailText());
+        view.setTextColor(0xFFD6DEE6);
+        view.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
+        view.setTypeface(Typeface.MONOSPACE);
+        int p = dp(12);
+        view.setPadding(p, p, p, p);
+        view.setTextIsSelectable(true);
+        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
+        scroll.addView(view);
+        // открываем сразу на последних строках: интересно всегда то, что только что нажали
+        scroll.post(() -> scroll.fullScroll(View.FOCUS_DOWN));
+
+        new AlertDialog.Builder(this)
+                .setTitle("Журнал действий (" + (text.length() / 1024) + " КБ)")
+                .setView(scroll)
+                .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
+                .setNeutralButton("Очистить", (d, w) -> {
+                    ActLog.clear();
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.39");
+                    logSettingsSnapshot("настройки после очистки журнала");
+                    toast("Журнал действий очищен");
+                })
+                .setNegativeButton("Закрыть", null)
+                .show();
+    }
+
+    private void saveActLog(String text) {
+        String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
+        String name = "obd-panel-actions-" + stamp + ".txt";
+        String where = null;
+        try {
+            byte[] bytes = text.getBytes("UTF-8");
+            if (Build.VERSION.SDK_INT >= 29) {
+                ContentValues cv = new ContentValues();
+                cv.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
+                cv.put(MediaStore.MediaColumns.MIME_TYPE, "text/plain");
+                cv.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);
+                Uri uri = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, cv);
+                if (uri != null) {
+                    try (OutputStream os = getContentResolver().openOutputStream(uri)) {
+                        if (os != null) os.write(bytes);
+                    }
+                    where = "папка «Загрузки», файл " + name;
+                }
+            }
+            if (where == null) {
+                File f = new File(getExternalFilesDir(null), name);
+                try (FileOutputStream os = new FileOutputStream(f)) {
+                    os.write(bytes);
+                }
+                where = f.getAbsolutePath();
+            }
+        } catch (Exception e) {
+            ActLog.err("сохранение журнала действий", e);
+            where = null;
+        }
+        String usb = writeToLogFolder(name, "text/plain", textBytesOrEmpty(text));
+        final String saved = where;
+        new AlertDialog.Builder(this)
+                .setTitle("Журнал действий")
+                .setMessage((saved != null ? "Сохранён: " + saved : "Файл сохранить не удалось, но журнал можно отправить.")
+                        + (usb != null ? "\nКопия: " + usb : "")
+                        + "\n\nПостоянный файл: " + ActLog.path())
+                .setPositiveButton("Отправить", (d, w) -> {
+                    String tail = text.length() > 150000 ? text.substring(text.length() - 150000) : text;
+                    Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain")
+                            .putExtra(Intent.EXTRA_SUBJECT, "Журнал действий OBD Панели")
+                            .putExtra(Intent.EXTRA_TEXT, tail);
+                    try {
+                        startActivity(Intent.createChooser(send, "Отправить журнал действий"));
+                    } catch (Exception e) {
+                        toast("Нет приложения для отправки");
+                    }
+                })
+                .setNegativeButton("Закрыть", null)
+                .show();
     }
 
     private void saveLog() {
@@ -2342,7 +2569,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * на запись во внешнее хранилище.
      */
     private void startRecording() {
-        if (recording) return;
+        ActLog.tap("кнопка записи экрана (REC)");
+        if (recording) {
+            ActLog.act("запись уже идёт — ничего не делаем");
+            return;
+        }
         int w = root.getWidth(), h = root.getHeight();
         if (w <= 0 || h <= 0) {
             toast("Подождите, экран ещё не готов");
@@ -2438,6 +2669,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void stopRecording() {
         if (!recording) return;
+        ActLog.state("запись экрана остановлена");
         recording = false;
         handler.removeCallbacks(recFrameTick);
         try {
@@ -2546,7 +2778,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.38")
+                .setTitle("OBD Панель 1.39")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
@@ -2654,6 +2886,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     private void toast(String s) {
+        // всё, что приложение сказало человеку, попадает в журнал: это чаще всего и есть «не сработало»
+        ActLog.add("СООБЩЕНИЕ: " + s);
         Toast.makeText(this, s, Toast.LENGTH_LONG).show();
     }
 
@@ -2665,6 +2899,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         new AlertDialog.Builder(this)
                 .setTitle("Как подключиться к автомобилю?")
                 .setItems(items, (d, which) -> {
+                    ActLog.tap("способ подключения «" + items[which] + "»");
                     if (which == 0) {
                         prefs.edit().putString("mode", "usb").apply();
                         startSession();
