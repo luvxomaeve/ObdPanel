@@ -232,6 +232,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     + lastValues.size() + ", связь " + (conn ? "есть" : "нет")
                     + (graphMode ? ", режим графиков" : ""));
             valuesThisMinute = 0;
+            mirrorActLog();
             handler.postDelayed(this, 60000);
         }
     };
@@ -243,7 +244,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.41, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.42, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -1880,6 +1881,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     protected void onDestroy() {
         super.onDestroy();
         ActLog.state("приложение закрыто");
+        mirrorActLog();
         handler.removeCallbacks(beeper);
         handler.removeCallbacks(actPulse);
         if (tone != null) tone.release();
@@ -1890,6 +1892,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     protected void onStop() {
         super.onStop();
         ActLog.state("приложение свёрнуто (ушло с экрана)");
+        mirrorActLog();
         handler.removeCallbacks(beeper);
         handler.removeCallbacks(graphTick);
         handler.removeCallbacks(actPulse);
@@ -2502,7 +2505,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             } catch (Exception ignored) {
             }
             prefs.edit().putString("log_tree_uri", tree.toString()).apply();
-            toast("Папка выбрана — журналы и записи параметров будут сохраняться туда же");
+            // сразу кладём туда журнал действий, чтобы файл появился не через минуту, а сейчас
+            mirrorActLog();
+            toast("Папка выбрана. Журнал действий (" + ActLog.FILE_NAME
+                    + ") будет обновляться там сам");
         }
     }
 
@@ -2512,6 +2518,55 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * или сохранить не удалось (флешку вынули, права сброшены и т.п.) — тогда просто молча
      * остаётся обычное сохранение в «Загрузки».
      */
+    /**
+     * Ищет файл с таким именем в выбранной папке (флешке), чтобы перезаписать его, а не плодить
+     * копии «имя (1)», «имя (2)» — автокопия журнала должна быть всегда одним файлом.
+     */
+    private Uri findInLogFolder(String name) {
+        String treeStr = prefs.getString("log_tree_uri", null);
+        if (treeStr == null) return null;
+        try {
+            Uri tree = Uri.parse(treeStr);
+            Uri children = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(tree,
+                    android.provider.DocumentsContract.getTreeDocumentId(tree));
+            try (android.database.Cursor c = getContentResolver().query(children, new String[]{
+                    android.provider.DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+                    android.provider.DocumentsContract.Document.COLUMN_DISPLAY_NAME}, null, null, null)) {
+                while (c != null && c.moveToNext()) {
+                    if (name.equals(c.getString(1))) {
+                        return android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, c.getString(0));
+                    }
+                }
+            }
+        } catch (Exception ignored) {
+            // провайдер папки может не дать список — тогда просто создадим файл заново
+        }
+        return null;
+    }
+
+    /**
+     * Держит на флешке свежую копию журнала действий. Сам журнал лежит внутри приложения
+     * (Android/data/…), куда на новых Android файловым менеджером не попасть, поэтому если папка
+     * на флешке выбрана — копия обновляется при запуске, раз в минуту и при уходе с экрана.
+     * Так файл можно просто забрать с флешки, ничего не нажимая в приложении.
+     */
+    private void mirrorActLog() {
+        if (prefs.getString("log_tree_uri", null) == null) return;
+        try {
+            byte[] bytes = ActLog.readAll().getBytes("UTF-8");
+            Uri doc = findInLogFolder(ActLog.FILE_NAME);
+            if (doc == null) {
+                writeToLogFolder(ActLog.FILE_NAME, "text/plain", bytes);
+                return;
+            }
+            try (OutputStream os = getContentResolver().openOutputStream(doc, "wt")) {
+                if (os != null) os.write(bytes);
+            }
+        } catch (Exception e) {
+            ActLog.err("копия журнала на флешку", e);
+        }
+    }
+
     private String writeToLogFolder(String name, String mime, byte[] bytes) {
         String treeStr = prefs.getString("log_tree_uri", null);
         if (treeStr == null) return null;
@@ -2541,7 +2596,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.41, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.42, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2580,6 +2635,28 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      */
     private void showActLog() {
         final String text = ActLog.readAll();
+        final boolean folder = prefs.getString("log_tree_uri", null) != null;
+
+        LinearLayout wrap = new LinearLayout(this);
+        wrap.setOrientation(LinearLayout.VERTICAL);
+        TextView where = new TextView(this);
+        where.setTextColor(folder ? 0xFF7BD88F : 0xFFFFB84D);
+        where.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        where.setPadding(dp(14), dp(10), dp(14), dp(4));
+        where.setText(folder
+                ? "Копия журнала обновляется на флешке сама: файл " + ActLog.FILE_NAME
+                + " в выбранной папке. Можно просто забрать её с флешки."
+                : "Папка на флешке не выбрана, поэтому журнал лежит только внутри приложения, "
+                + "куда файловым менеджером не попасть. Нажмите здесь, чтобы выбрать папку "
+                + "на флешке — копия будет обновляться сама.");
+        if (!folder) {
+            where.setOnClickListener(v -> {
+                ActLog.tap("журнал действий — выбрать папку на флешке");
+                pickLogFolder();
+            });
+        }
+        wrap.addView(where);
+
         TextView view = new TextView(this);
         view.setText(ActLog.tailText());
         view.setTextColor(0xFFD6DEE6);
@@ -2592,15 +2669,18 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         scroll.addView(view);
         // открываем сразу на последних строках: интересно всегда то, что только что нажали
         scroll.post(() -> scroll.fullScroll(View.FOCUS_DOWN));
+        wrap.addView(scroll, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
 
         new AlertDialog.Builder(this)
                 .setTitle("Журнал действий (" + (text.length() / 1024) + " КБ)")
-                .setView(scroll)
+                .setView(wrap)
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.41");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.42");
                     logSettingsSnapshot("настройки после очистки журнала");
+                    mirrorActLog();
                     toast("Журнал действий очищен");
                 })
                 .setNegativeButton("Закрыть", null)
@@ -2981,7 +3061,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.41")
+                .setTitle("OBD Панель 1.42")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
