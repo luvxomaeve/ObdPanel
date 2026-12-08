@@ -44,6 +44,8 @@ import android.view.WindowManager;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.HorizontalScrollView;
 import android.widget.LinearLayout;
 import android.widget.PopupWindow;
 import android.widget.TextView;
@@ -116,6 +118,20 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private LinearLayout gaugesBox, graphsBox;
     private LinearLayout root;
 
+    // ---------- сворачиваемая верхняя панель ----------
+    private LinearLayout top;
+    private TextView miniDot;
+    private TextView collapseHandle;
+
+    // ---------- переключатель стиля приборной панели (компактная панель, не диалог) ----------
+    private HorizontalScrollView stylePanel;
+
+    // ---------- два дополнительных параметра между приборами ----------
+    private FrameLayout gaugesOverlay;
+    private final int[] gapIds = {Ids.AFR, Ids.COOLANT};
+    private final Tile[] gapTile = new Tile[2];
+    private int gapInsertWidthPx, gapInsertHeightPx;
+
     // ---------- запись экрана приборов в видеофайл ----------
     private MediaCodec recEncoder;
     private Surface recSurface;
@@ -126,7 +142,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private int recW, recH;
     private String recOutPath;
     private long recStartedAt;
-    private Button recBtn;
+    private Button recBtn, stopBtn;
     private final Runnable recFrameTick = new Runnable() {
         @Override
         public void run() {
@@ -216,11 +232,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
         profiles = Profiles.parse(prefs.getString("profiles", null));
         zoneColoring = prefs.getBoolean("zone_colors", true);
+        String gapSaved = prefs.getString("gap_ids", null);
+        if (gapSaved != null) {
+            try {
+                String[] gp = gapSaved.split(",");
+                for (int i = 0; i < gapIds.length && i < gp.length; i++) gapIds[i] = Integer.parseInt(gp[i].trim());
+            } catch (NumberFormatException ignored) {
+            }
+        }
         int pad = dp(8);
         root.setPadding(pad, pad, pad, pad);
 
-        // Верхняя строка: статус и кнопки
-        LinearLayout top = new LinearLayout(this);
+        // Верхняя строка: статус и кнопки-иконки (без подписей, чтобы экономить место)
+        top = new LinearLayout(this);
         top.setOrientation(LinearLayout.HORIZONTAL);
         top.setGravity(Gravity.CENTER_VERTICAL);
         status = new TextView(this);
@@ -240,33 +264,55 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
         top.addView(windowBtn);
         // кнопку "Графики" убрали с верхней панели — переключение теперь в меню "Ещё"
-        graphsBtn = flatButton("Графики");
+        graphsBtn = iconButton("📈");
+        graphsBtn.setContentDescription("Графики");
         graphsBtn.setOnClickListener(v -> setGraphMode(!graphMode));
-        profileBtn = flatButton("Профиль");
+        profileBtn = iconButton("👤");
+        profileBtn.setContentDescription("Профиль");
         profileBtn.setOnClickListener(v -> showProfiles());
         top.addView(profileBtn);
-        Button dtc = flatButton("Диагностика");
+        Button dtc = iconButton("🔧");
+        dtc.setContentDescription("Диагностика");
         dtc.setOnClickListener(v -> onDtcClick());
         top.addView(dtc);
-        Button conn = flatButton("Подключение");
+        Button conn = iconButton("🔌");
+        conn.setContentDescription("Подключение");
         conn.setOnClickListener(v -> showConnectionDialog());
         top.addView(conn);
-        Button more = flatButton("Ещё");
+        Button styleBtn = iconButton("🎨");
+        styleBtn.setContentDescription("Стиль приборной панели");
+        styleBtn.setOnClickListener(v -> toggleStylePanel());
+        top.addView(styleBtn);
+        Button more = iconButton("⚙");
+        more.setContentDescription("Настройки");
         more.setOnClickListener(this::showMoreMenu);
         top.addView(more);
-        recBtn = flatButton("REC");
+        recBtn = iconButton("⏺");
+        recBtn.setContentDescription("Запись");
         recBtn.setOnClickListener(v -> {
-            if (recording) stopRecording();
-            else startRecording();
+            if (!recording) startRecording();
         });
         top.addView(recBtn);
-        Button archiveBtn = flatButton("Архив");
+        stopBtn = iconButton("⏹");
+        stopBtn.setContentDescription("Остановить запись");
+        stopBtn.setVisibility(View.GONE);
+        stopBtn.setOnClickListener(v -> {
+            if (recording) stopRecording();
+        });
+        top.addView(stopBtn);
+        Button archiveBtn = iconButton("📁");
+        archiveBtn.setContentDescription("Архив");
         archiveBtn.setOnClickListener(v -> showRecordingsArchive());
         top.addView(archiveBtn);
-        Button minBtn = flatButton("—");
+        Button minBtn = iconButton("–");
+        minBtn.setContentDescription("Свернуть");
+        minBtn.setTextColor(0xFF4FA3FF);
         minBtn.setOnClickListener(v -> moveTaskToBack(true));
         top.addView(minBtn);
-        Button closeBtn = flatButton("✕");
+        Button closeBtn = iconButton("✕");
+        closeBtn.setContentDescription("Закрыть");
+        closeBtn.setTextColor(0xFFFF6B6B);
+        ((GradientDrawable) closeBtn.getBackground()).setStroke(dp(1), 0xFFB33A3A);
         closeBtn.setOnClickListener(v -> new AlertDialog.Builder(this)
                 .setTitle("Закрыть программу?")
                 .setMessage("Настройки и раскладка уже сохранены — при следующем запуске всё будет как сейчас.")
@@ -274,7 +320,38 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setNegativeButton("Отмена", null)
                 .show());
         top.addView(closeBtn);
-        root.addView(top, new LinearLayout.LayoutParams(
+
+        FrameLayout topWrap = new FrameLayout(this);
+        topWrap.addView(top, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT));
+        miniDot = new TextView(this);
+        miniDot.setText("●");
+        miniDot.setTextColor(MUTED);
+        miniDot.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        miniDot.setPadding(dp(4), dp(3), 0, dp(3));
+        miniDot.setVisibility(View.GONE);
+        topWrap.addView(miniDot, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT,
+                Gravity.TOP | Gravity.START));
+        root.addView(topWrap, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+
+        // ручка сворачивания верхней панели — в режиме езды она не нужна, освобождает место приборам
+        collapseHandle = new TextView(this);
+        collapseHandle.setText("▾");
+        collapseHandle.setTextColor(MUTED);
+        collapseHandle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        collapseHandle.setGravity(Gravity.CENTER);
+        collapseHandle.setPadding(0, dp(1), 0, dp(1));
+        collapseHandle.setOnClickListener(v -> toggleToolbar());
+        root.addView(collapseHandle, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+
+        // компактная панель выбора стиля приборов — не диалог, приборы остаются видны выше неё,
+        // при нажатии на образец стиль применяется сразу же
+        stylePanel = buildStylePanel();
+        stylePanel.setVisibility(View.GONE);
+        root.addView(stylePanel, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
 
         // красная полоса предупреждения: видна, только пока какой-то параметр за критическим значением
@@ -326,11 +403,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         fl.setMargins(0, dp(4), 0, 0);
         root.addView(faultBanner, fl);
 
-        // Основная часть: сверху стрелочные приборы (раскладка настраивается), снизу плитки
+        // Основная часть: сверху стрелочные приборы (раскладка настраивается), снизу плитки.
+        // gaugesOverlay — обёртка поверх приборов для двух дополнительных параметров в зазорах.
         gaugesBox = new LinearLayout(this);
         gaugesBox.setOrientation(LinearLayout.VERTICAL);
-        root.addView(gaugesBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
+        gaugesOverlay = new FrameLayout(this);
+        gaugesOverlay.addView(gaugesBox, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        root.addView(gaugesOverlay, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
         rebuildGauges();
+        installGapInserts();
 
         tilesBox = new LinearLayout(this);
         tilesBox.setOrientation(LinearLayout.VERTICAL);
@@ -406,7 +488,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             // setElevation появился не во всех версиях API — не критично, если недоступен
         }
 
-        moreRow(box, pw, "Дизайн приборной панели", false, this::pickGaugeDesign);
         moreRow(box, pw, () -> graphMode ? "Показать приборы" : "Показать графики", false, () -> setGraphMode(!graphMode));
         moreRow(box, pw, "Плитки на экране", false, this::showTilePicker);
         moreRow(box, pw, "Критические значения", false, this::showLimitsList);
@@ -453,7 +534,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     private void pickAccent() {
-        // Цвет подсветки колец/цифр и стрелки — не зависит от дизайна панели (см. pickGaugeDesign).
+        // Цвет подсветки колец/цифр и стрелки — не зависит от стиля приборной панели (панель-палитра).
         final String[] names = {"Красный", "Янтарный", "Голубой", "Зелёный", "Белый",
                 "Фиолетовый", "Бирюзовый", "Оранжевый", "Розовый"};
         final int[] colors = {0xFFFF2D2D, 0xFFFF9A1F, 0xFF2DB4FF, 0xFF39E27D, 0xFFE6F0FF,
@@ -466,27 +547,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     for (NeedleGauge g : dial) g.invalidate();
                     buildTiles(lastLink);
                 })
-                .show();
-    }
-
-    /** Выбор дизайна приборной панели: ободок и фон циферблата (цвет подсветки — отдельно, pickAccent). */
-    private void pickGaugeDesign() {
-        final String[] names = {"Хром-неон (как сейчас)", "Defi — чёрный плоский ободок",
-                "Medusa — карбон, оранжевый акцент", "Фирменная — красный ободок", "Фирменная — белый ободок"};
-        int cur = NeedleGauge.theme;
-        new AlertDialog.Builder(this)
-                .setTitle("Дизайн приборной панели")
-                .setSingleChoiceItems(names, cur, (d, which) -> {
-                    NeedleGauge.theme = which;
-                    prefs.edit().putInt("gauge_theme", which).apply();
-                    if (which == NeedleGauge.THEME_MEDUSA) {
-                        NeedleGauge.accent = 0xFFFF7A1E;
-                        prefs.edit().putInt("accent", NeedleGauge.accent).apply();
-                    }
-                    for (NeedleGauge g : dial) g.invalidate();
-                    buildTiles(lastLink);
-                })
-                .setNegativeButton("Закрыть", null)
                 .show();
     }
 
@@ -532,6 +592,239 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         return b;
     }
 
+    /** Компактная квадратная кнопка-иконка верхней панели (без подписи — глиф-символ). */
+    private Button iconButton(String glyph) {
+        Button b = new Button(this);
+        b.setText(glyph);
+        b.setAllCaps(false);
+        b.setTextColor(0xFFE6EDF3);
+        b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
+        b.setTypeface(Typeface.create("sans-serif", Typeface.NORMAL));
+        b.setGravity(Gravity.CENTER);
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(0xFF0E1216);
+        bg.setStroke(dp(1), 0xFF2A323A);
+        bg.setCornerRadius(dp(6));
+        b.setBackground(bg);
+        b.setStateListAnimator(null);
+        b.setMinHeight(0);
+        b.setMinimumHeight(0);
+        b.setMinWidth(dp(40));
+        b.setMinimumWidth(dp(40));
+        b.setPadding(dp(8), dp(7), dp(8), dp(7));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.setMargins(dp(6), 0, 0, 0);
+        b.setLayoutParams(lp);
+        return b;
+    }
+
+    /** Сворачивает/разворачивает верхнюю панель кнопок — освобождает место приборам в режиме езды. */
+    private void toggleToolbar() {
+        boolean expanded = top.getVisibility() == View.VISIBLE;
+        top.setVisibility(expanded ? View.GONE : View.VISIBLE);
+        miniDot.setVisibility(expanded ? View.VISIBLE : View.GONE);
+        collapseHandle.setText(expanded ? "▴" : "▾");
+    }
+
+    /** Показывает/прячет компактную панель выбора стиля приборов. Приборы остаются видны выше неё. */
+    private void toggleStylePanel() {
+        stylePanel.setVisibility(stylePanel.getVisibility() == View.VISIBLE ? View.GONE : View.VISIBLE);
+    }
+
+    /** Один образец стиля в панели переключения — кружок цвета ободка + короткая подпись. */
+    private View styleSwatch(String name, int ringColor, int themeId) {
+        LinearLayout col = new LinearLayout(this);
+        col.setOrientation(LinearLayout.VERTICAL);
+        col.setGravity(Gravity.CENTER);
+        int pad = dp(8);
+        col.setPadding(pad, dp(6), pad, dp(6));
+        View dot = new View(this);
+        GradientDrawable dbg = new GradientDrawable();
+        dbg.setShape(GradientDrawable.OVAL);
+        dbg.setColor(ringColor);
+        dbg.setStroke(dp(1), 0xFF000000);
+        dot.setBackground(dbg);
+        col.addView(dot, new LinearLayout.LayoutParams(dp(26), dp(26)));
+        TextView label = new TextView(this);
+        label.setText(name);
+        label.setTextColor(0xFFB8C2CC);
+        label.setTextSize(TypedValue.COMPLEX_UNIT_SP, 10);
+        label.setGravity(Gravity.CENTER);
+        label.setPadding(0, dp(3), 0, 0);
+        col.addView(label);
+        col.setOnClickListener(v -> {
+            NeedleGauge.theme = themeId;
+            prefs.edit().putInt("gauge_theme", themeId).apply();
+            if (themeId == NeedleGauge.THEME_MEDUSA) {
+                NeedleGauge.accent = 0xFFFF7A1E;
+                prefs.edit().putInt("accent", NeedleGauge.accent).apply();
+            }
+            for (NeedleGauge g : dial) g.invalidate();
+            buildTiles(lastLink);
+            updatePeakBoostDisplay();
+            for (Map.Entry<Integer, Double> e : new ArrayList<>(lastValues.entrySet())) show(e.getKey(), e.getValue(), null);
+        });
+        return col;
+    }
+
+    /** Компактная (не на весь экран) панель переключения стиля приборов, с горизонтальной прокруткой. */
+    private HorizontalScrollView buildStylePanel() {
+        HorizontalScrollView sc = new HorizontalScrollView(this);
+        sc.setHorizontalScrollBarEnabled(false);
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        row.addView(styleSwatch("Хром", 0xFF3C4248, NeedleGauge.THEME_CHROME));
+        row.addView(styleSwatch("Defi", 0xFF1A1D21, NeedleGauge.THEME_DEFI));
+        row.addView(styleSwatch("Medusa", 0xFF2B2E26, NeedleGauge.THEME_MEDUSA));
+        row.addView(styleSwatch("Красный", 0xFFC8171C, NeedleGauge.THEME_RED));
+        row.addView(styleSwatch("Белый", 0xFFE8ECF0, NeedleGauge.THEME_WHITE));
+        sc.addView(row, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        GradientDrawable bg = new GradientDrawable();
+        bg.setColor(0xFF0E1216);
+        bg.setStroke(dp(1), 0xFF2A323A);
+        bg.setCornerRadius(dp(8));
+        sc.setBackground(bg);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.setMargins(0, dp(4), 0, 0);
+        sc.setLayoutParams(lp);
+        return sc;
+    }
+
+    /** Обновляет вид кнопки REC/СТОП: серый значок в покое, красный с подсветкой во время записи. */
+    private void setRecordingUi(boolean on) {
+        recBtn.setTextColor(on ? 0xFFFF4040 : 0xFFE6EDF3);
+        ((GradientDrawable) recBtn.getBackground()).setStroke(dp(1), on ? 0xFFFF2D2D : 0xFF2A323A);
+        recBtn.setShadowLayer(on ? dp(8) : 0, 0, 0, 0xFFFF2D2D);
+        stopBtn.setVisibility(on ? View.VISIBLE : View.GONE);
+    }
+
+    // ---------- два дополнительных параметра между приборами (в зазорах 1↔2 и 2↔3) ----------
+
+    /** Создаёт оверлей для двух плиток-вставок и подписывается на разметку приборов, чтобы их расположить. */
+    private void installGapInserts() {
+        refreshGapTile(0);
+        refreshGapTile(1);
+        gaugesBox.getViewTreeObserver().addOnGlobalLayoutListener(this::positionGapInserts);
+    }
+
+    /**
+     * Размер вставок фиксируется один раз (по первой реальной разметке приборов) и дальше не
+     * меняется, сколько бы плиток ни было в нижнем ряду — это отдельная, самостоятельная зона.
+     * Позиция же каждый раз пересчитывается по-настоящему: по центру между соседними приборами
+     * и чуть ниже их нижнего края, симметрично влево-вправо и вниз.
+     */
+    private void positionGapInserts() {
+        if (dial.length < 3 || gapTile[0] == null || gapTile[1] == null) return;
+        for (NeedleGauge g : dial) if (g.getWidth() == 0 || g.getHeight() == 0) return;
+        float[] cx = new float[3], bottom = new float[3];
+        for (int i = 0; i < 3; i++) {
+            float w = dial[i].getWidth(), h = dial[i].getHeight();
+            float half = Math.min(w, h) / 2f;
+            float r = half * 0.90f;
+            cx[i] = dial[i].getLeft() + w / 2f;
+            bottom[i] = dial[i].getTop() + h / 2f + r;
+        }
+        if (gapInsertWidthPx == 0) {
+            int gw = gaugesOverlay.getWidth();
+            if (gw <= 0) return;
+            gapInsertWidthPx = Math.max(dp(44), Math.round(gw * 0.185f));
+            gapInsertHeightPx = Math.max(dp(20), Math.round(gapInsertWidthPx * 0.311f));
+            for (Tile t : gapTile) {
+                FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) t.box.getLayoutParams();
+                lp.width = gapInsertWidthPx;
+                lp.height = gapInsertHeightPx;
+                t.box.setLayoutParams(lp);
+            }
+        }
+        float topY = Math.max(bottom[0], Math.max(bottom[1], bottom[2])) + dp(10);
+        placeGapInsert(gapTile[0].box, (cx[0] + cx[1]) / 2f, topY);
+        placeGapInsert(gapTile[1].box, (cx[1] + cx[2]) / 2f, topY);
+    }
+
+    private void placeGapInsert(View v, float centerX, float topY) {
+        FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) v.getLayoutParams();
+        lp.leftMargin = Math.round(centerX - gapInsertWidthPx / 2f);
+        lp.topMargin = Math.round(topY);
+        v.setLayoutParams(lp);
+    }
+
+    /** Пересобирает одну из двух вставок (при выборе параметра долгим нажатием). */
+    private void refreshGapTile(final int slot) {
+        Tile old = gapTile[slot];
+        if (old != null) gaugesOverlay.removeView(old.box);
+        Tile t = makeGapTile(slot);
+        gapTile[slot] = t;
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
+                gapInsertWidthPx > 0 ? gapInsertWidthPx : FrameLayout.LayoutParams.WRAP_CONTENT,
+                gapInsertHeightPx > 0 ? gapInsertHeightPx : FrameLayout.LayoutParams.WRAP_CONTENT);
+        gaugesOverlay.addView(t.box, lp);
+        Double v = lastValues.get(gapIds[slot]);
+        if (v != null) t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", v));
+        positionGapInserts();
+    }
+
+    private void saveGapIds() {
+        prefs.edit().putString("gap_ids", gapIds[0] + "," + gapIds[1]).apply();
+    }
+
+    /** Маленькая плитка-вставка: имя, значение и единица — компактнее обычной нижней плитки. */
+    private Tile makeGapTile(final int slot) {
+        Params.P q = Params.get(gapIds[slot]);
+        Tile t = new Tile();
+        t.decimals = q.dec;
+        t.box = new LinearLayout(this);
+        t.box.setOrientation(LinearLayout.VERTICAL);
+        t.box.setGravity(Gravity.CENTER);
+        t.box.setBackground(tileBackground());
+        t.box.setPadding(dp(4), dp(1), dp(4), dp(2));
+
+        TextView name = new TextView(this);
+        name.setText(q.name);
+        name.setAllCaps(true);
+        name.setLetterSpacing(0.04f);
+        name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
+        name.setTextColor(0xFF93A0AC);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9);
+        name.setGravity(Gravity.CENTER);
+        name.setMaxLines(1);
+        t.box.addView(name);
+
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_HORIZONTAL);
+        t.value = new TextView(this);
+        t.value.setText("– –");
+        t.value.setTextColor(0xFFFFFFFF);
+        t.value.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
+        t.value.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        t.value.setMaxLines(1);
+        t.value.setIncludeFontPadding(false);
+        row.addView(t.value);
+        t.unit = new TextView(this);
+        t.unit.setText(q.unit);
+        t.unit.setTextColor(0xFF7C8894);
+        t.unit.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9);
+        t.unit.setPadding(dp(3), 0, 0, 0);
+        t.unit.setMaxLines(1);
+        row.addView(t.unit);
+        t.box.addView(row, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+
+        t.box.setOnLongClickListener(v -> {
+            chooseParam("Что показывать здесь", true, id -> {
+                gapIds[slot] = id;
+                saveGapIds();
+                refreshGapTile(slot);
+            });
+            return true;
+        });
+        return t;
+    }
+
     private int dp(float v) {
         return Math.round(v * getResources().getDisplayMetrics().density);
     }
@@ -539,7 +832,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Переключает экран между приборами и графиками. */
     private void setGraphMode(boolean on) {
         graphMode = on;
-        gaugesBox.setVisibility(on ? View.GONE : View.VISIBLE);
+        gaugesOverlay.setVisibility(on ? View.GONE : View.VISIBLE);
         tilesBox.setVisibility(on ? View.GONE : View.VISIBLE);
         graphsBox.setVisibility(on ? View.VISIBLE : View.GONE);
         windowBtn.setVisibility(on ? View.VISIBLE : View.GONE);
@@ -624,7 +917,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
         buildTiles(link);
         updatePeakBoostDisplay();
-        profileBtn.setText("Профиль: " + profiles.cur().name);
+        profileBtn.setContentDescription("Профиль: " + profiles.cur().name);
         // сразу показываем то, что уже известно, не дожидаясь следующего опроса
         for (Map.Entry<Integer, Double> e : new ArrayList<>(lastValues.entrySet())) {
             show(e.getKey(), e.getValue(), null);
@@ -1326,6 +1619,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             LOG.add("СТАТУС: " + text);
             status.setText("●  " + text);
             status.setTextColor(connected ? 0xFF7BD88F : MUTED);
+            miniDot.setTextColor(connected ? 0xFF7BD88F : MUTED);
             if (!connected) {
                 for (NeedleGauge g : dial) {
                     g.clear();
@@ -1389,6 +1683,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             if (dialId[i] != id) continue;
             dial[i].setValue((float) value);
             dial[i].setAlarm(alarm);
+        }
+        for (int i = 0; i < gapIds.length; i++) {
+            if (gapIds[i] == id && gapTile[i] != null) {
+                gapTile[i].value.setText(String.format(Locale.US, "%." + gapTile[i].decimals + "f", value));
+            }
         }
         Tile t = tiles.get(id);
         if (t == null) return;
@@ -1685,7 +1984,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.33, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.34, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -1859,7 +2158,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             recTrackIndex = -1;
             recording = true;
             recStartedAt = System.currentTimeMillis();
-            recBtn.setText("⏺ СТОП");
+            setRecordingUi(true);
             toast("Запись начата");
             handler.post(recFrameTick);
         } catch (Exception e) {
@@ -1939,7 +2238,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         String path = recOutPath;
         long sec = (System.currentTimeMillis() - recStartedAt) / 1000;
         releaseRecorder();
-        recBtn.setText("REC");
+        setRecordingUi(false);
         // копия на флешку, как и для логов/CSV — тем же механизмом, если папка для логов выбрана
         String usb = null;
         if (path != null) {
@@ -2035,7 +2334,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.33")
+                .setTitle("OBD Панель 1.34")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
