@@ -126,11 +126,10 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     // ---------- переключатель стиля приборной панели (компактная панель, не диалог) ----------
     private HorizontalScrollView stylePanel;
 
-    // ---------- два дополнительных параметра между приборами ----------
-    private FrameLayout gaugesOverlay;
+    // ---------- два дополнительных параметра между приборами (отдельная строка фиксированной высоты) ----------
+    private LinearLayout gapRow;
     private final int[] gapIds = {Ids.AFR, Ids.COOLANT};
     private final Tile[] gapTile = new Tile[2];
-    private int gapInsertWidthPx, gapInsertHeightPx;
 
     // ---------- запись экрана приборов в видеофайл ----------
     private MediaCodec recEncoder;
@@ -249,11 +248,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         top.setGravity(Gravity.CENTER_VERTICAL);
         status = new TextView(this);
         status.setTextColor(MUTED);
-        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
-        status.setTypeface(Typeface.create("sans-serif-condensed", Typeface.NORMAL));
-        status.setPadding(dp(6), 0, 0, 0);
+        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        status.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        status.setPadding(dp(6), dp(6), dp(6), dp(6));
         status.setMaxLines(2);
         status.setText("●  Адаптер не выбран");
+        status.setOnClickListener(v -> onStatusTap());
         top.addView(status, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
         windowBtn = flatButton("Окно: 1 мин");
         windowBtn.setVisibility(View.GONE);
@@ -287,13 +287,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         more.setContentDescription("Настройки");
         more.setOnClickListener(this::showMoreMenu);
         top.addView(more);
-        recBtn = iconButton("⏺");
+        recBtn = iconButton("●");
         recBtn.setContentDescription("Запись");
         recBtn.setOnClickListener(v -> {
             if (!recording) startRecording();
         });
         top.addView(recBtn);
-        stopBtn = iconButton("⏹");
+        stopBtn = iconButton("■");
         stopBtn.setContentDescription("Остановить запись");
         stopBtn.setVisibility(View.GONE);
         stopBtn.setOnClickListener(v -> {
@@ -327,22 +327,23 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         miniDot = new TextView(this);
         miniDot.setText("●");
         miniDot.setTextColor(MUTED);
-        miniDot.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
-        miniDot.setPadding(dp(4), dp(3), 0, dp(3));
+        miniDot.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
+        miniDot.setPadding(dp(8), dp(6), dp(8), dp(6));
         miniDot.setVisibility(View.GONE);
+        miniDot.setOnClickListener(v -> onStatusTap());
         topWrap.addView(miniDot, new FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT,
                 Gravity.TOP | Gravity.START));
         root.addView(topWrap, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
 
-        // ручка сворачивания верхней панели — в режиме езды она не нужна, освобождает место приборам
+        // ручка сворачивания верхней панели — крупная, чтобы легко попасть пальцем в машине
         collapseHandle = new TextView(this);
         collapseHandle.setText("▾");
-        collapseHandle.setTextColor(MUTED);
-        collapseHandle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        collapseHandle.setTextColor(0xFFE6EDF3);
+        collapseHandle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
         collapseHandle.setGravity(Gravity.CENTER);
-        collapseHandle.setPadding(0, dp(1), 0, dp(1));
+        collapseHandle.setPadding(0, dp(4), 0, dp(4));
         collapseHandle.setOnClickListener(v -> toggleToolbar());
         root.addView(collapseHandle, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
@@ -403,16 +404,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         fl.setMargins(0, dp(4), 0, 0);
         root.addView(faultBanner, fl);
 
-        // Основная часть: сверху стрелочные приборы (раскладка настраивается), снизу плитки.
-        // gaugesOverlay — обёртка поверх приборов для двух дополнительных параметров в зазорах.
+        // Основная часть: сверху стрелочные приборы (раскладка настраивается), затем тонкая
+        // строка с двумя доп. параметрами в зазорах между приборами, снизу плитки.
         gaugesBox = new LinearLayout(this);
         gaugesBox.setOrientation(LinearLayout.VERTICAL);
-        gaugesOverlay = new FrameLayout(this);
-        gaugesOverlay.addView(gaugesBox, new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
-        root.addView(gaugesOverlay, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
+        root.addView(gaugesBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1.9f));
         rebuildGauges();
-        installGapInserts();
+
+        gapRow = buildGapRow();
+        root.addView(gapRow, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, dp(30)));
 
         tilesBox = new LinearLayout(this);
         tilesBox.setOrientation(LinearLayout.VERTICAL);
@@ -492,7 +493,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Плитки на экране", false, this::showTilePicker);
         moreRow(box, pw, "Критические значения", false, this::showLimitsList);
         moreRow(box, pw, "Сбросить ЭБУ (коды/адаптации)", false, this::resetEcuStandalone);
-        moreRow(box, pw, "Поиск блоков на шине (АБС и др.)", false, this::probeOtherUnits);
         moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", false)
                 ? "Следить за ошибками: включено" : "Следить за ошибками: выключено", true, this::toggleAutoDtc);
         moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
@@ -704,67 +704,47 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     // ---------- два дополнительных параметра между приборами (в зазорах 1↔2 и 2↔3) ----------
 
-    /** Создаёт оверлей для двух плиток-вставок и подписывается на разметку приборов, чтобы их расположить. */
-    private void installGapInserts() {
-        refreshGapTile(0);
-        refreshGapTile(1);
-        gaugesBox.getViewTreeObserver().addOnGlobalLayoutListener(this::positionGapInserts);
-    }
-
     /**
-     * Размер вставок фиксируется один раз (по первой реальной разметке приборов) и дальше не
-     * меняется, сколько бы плиток ни было в нижнем ряду — это отдельная, самостоятельная зона.
-     * Позиция же каждый раз пересчитывается по-настоящему: по центру между соседними приборами
-     * и чуть ниже их нижнего края, симметрично влево-вправо и вниз.
+     * Строка с двумя доп. параметрами — обычный горизонтальный ряд (НЕ наложение поверх приборов),
+     * со своей фиксированной высотой между приборами и плитками. Три одинаковых по весу
+     * "пустых" промежутка (Space) вокруг двух вставок математически ставят первую вставку ровно
+     * на границу между 1-м и 2-м прибором (1/3 ширины), а вторую — между 2-м и 3-м (2/3 ширины),
+     * без какой-либо зависимости от реальных размеров/положения приборов во время разметки —
+     * поэтому вставки не могут "потеряться" из-за таймингов измерения или обрезки по границам.
      */
-    private void positionGapInserts() {
-        if (dial.length < 3 || gapTile[0] == null || gapTile[1] == null) return;
-        for (NeedleGauge g : dial) if (g.getWidth() == 0 || g.getHeight() == 0) return;
-        float[] cx = new float[3], bottom = new float[3];
-        for (int i = 0; i < 3; i++) {
-            float w = dial[i].getWidth(), h = dial[i].getHeight();
-            float half = Math.min(w, h) / 2f;
-            float r = half * 0.90f;
-            cx[i] = dial[i].getLeft() + w / 2f;
-            bottom[i] = dial[i].getTop() + h / 2f + r;
-        }
-        if (gapInsertWidthPx == 0) {
-            int gw = gaugesOverlay.getWidth();
-            if (gw <= 0) return;
-            gapInsertWidthPx = Math.max(dp(44), Math.round(gw * 0.185f));
-            gapInsertHeightPx = Math.max(dp(20), Math.round(gapInsertWidthPx * 0.311f));
-            for (Tile t : gapTile) {
-                FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) t.box.getLayoutParams();
-                lp.width = gapInsertWidthPx;
-                lp.height = gapInsertHeightPx;
-                t.box.setLayoutParams(lp);
-            }
-        }
-        float topY = Math.max(bottom[0], Math.max(bottom[1], bottom[2])) + dp(10);
-        placeGapInsert(gapTile[0].box, (cx[0] + cx[1]) / 2f, topY);
-        placeGapInsert(gapTile[1].box, (cx[1] + cx[2]) / 2f, topY);
+    private LinearLayout buildGapRow() {
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        gapTile[0] = makeGapTile(0);
+        gapTile[1] = makeGapTile(1);
+        LinearLayout.LayoutParams tlp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.MATCH_PARENT);
+        row.addView(spacer());
+        row.addView(gapTile[0].box, tlp);
+        row.addView(spacer());
+        row.addView(gapTile[1].box, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.MATCH_PARENT));
+        row.addView(spacer());
+        return row;
     }
 
-    private void placeGapInsert(View v, float centerX, float topY) {
-        FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) v.getLayoutParams();
-        lp.leftMargin = Math.round(centerX - gapInsertWidthPx / 2f);
-        lp.topMargin = Math.round(topY);
-        v.setLayoutParams(lp);
+    private View spacer() {
+        View s = new View(this);
+        s.setLayoutParams(new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f));
+        return s;
     }
 
-    /** Пересобирает одну из двух вставок (при выборе параметра долгим нажатием). */
+    /** Пересобирает одну из двух вставок (при выборе параметра долгим нажатием), на том же месте в строке. */
     private void refreshGapTile(final int slot) {
-        Tile old = gapTile[slot];
-        if (old != null) gaugesOverlay.removeView(old.box);
+        int index = slot == 0 ? 1 : 3;
         Tile t = makeGapTile(slot);
         gapTile[slot] = t;
-        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
-                gapInsertWidthPx > 0 ? gapInsertWidthPx : FrameLayout.LayoutParams.WRAP_CONTENT,
-                gapInsertHeightPx > 0 ? gapInsertHeightPx : FrameLayout.LayoutParams.WRAP_CONTENT);
-        gaugesOverlay.addView(t.box, lp);
+        gapRow.removeViewAt(index);
+        gapRow.addView(t.box, index, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.MATCH_PARENT));
         Double v = lastValues.get(gapIds[slot]);
         if (v != null) t.value.setText(String.format(Locale.US, "%." + t.decimals + "f", v));
-        positionGapInserts();
     }
 
     private void saveGapIds() {
@@ -832,7 +812,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Переключает экран между приборами и графиками. */
     private void setGraphMode(boolean on) {
         graphMode = on;
-        gaugesOverlay.setVisibility(on ? View.GONE : View.VISIBLE);
+        gaugesBox.setVisibility(on ? View.GONE : View.VISIBLE);
+        gapRow.setVisibility(on ? View.GONE : View.VISIBLE);
         tilesBox.setVisibility(on ? View.GONE : View.VISIBLE);
         graphsBox.setVisibility(on ? View.VISIBLE : View.GONE);
         windowBtn.setVisibility(on ? View.VISIBLE : View.GONE);
@@ -1301,6 +1282,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs.edit().putBoolean("zone_colors", zoneColoring).apply();
         for (int i = 0; i < dial.length; i++) {
             dial[i].setZoneMode(zoneColoring, Params.get(dialId[i]).cold);
+            dial[i].invalidate();
         }
         toast(zoneColoring ? "Цветовые зоны включены" : "Цветовые зоны выключены");
     }
@@ -1551,6 +1533,29 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
     }
 
+    /** Нажатие на зелёную точку статуса: если подключено — отключаем, если нет — открываем выбор адаптера. */
+    private void onStatusTap() {
+        if (session != null && session.isConnected()) {
+            stopSession();
+            status.setText("●  Отключено");
+            status.setTextColor(MUTED);
+            miniDot.setTextColor(MUTED);
+            for (NeedleGauge g : dial) {
+                g.clear();
+                g.setAlarm(false);
+            }
+            for (Tile t : tiles.values()) {
+                t.value.setText("– –");
+                t.alarm = false;
+                t.value.setTextColor(0xFFFFFFFF);
+                t.box.setBackground(tileBackground());
+            }
+            toast("Отключено");
+        } else {
+            showConnectionDialog();
+        }
+    }
+
     private void startSession() {
         stopSession();
         String mode = prefs.getString("mode", "");
@@ -1617,7 +1622,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
             LOG.add("СТАТУС: " + text);
-            status.setText("●  " + text);
+            status.setText(connected ? "●  Подключено" : "●  " + text);
             status.setTextColor(connected ? 0xFF7BD88F : MUTED);
             miniDot.setTextColor(connected ? 0xFF7BD88F : MUTED);
             if (!connected) {
@@ -1984,7 +1989,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.34, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.35, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2334,7 +2339,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.34")
+                .setTitle("OBD Панель 1.35")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"

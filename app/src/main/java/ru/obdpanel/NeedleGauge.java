@@ -442,7 +442,7 @@ public class NeedleGauge extends View {
             if (!Float.isNaN(zoneCold) && target < zoneCold) live = BLUE;
             else if (hot) live = RED;
             else if (warn < Float.MAX_VALUE && target >= warn - (max - min) * 0.10f) live = YELLOW;
-            else live = GREEN;
+            else live = acc;
         } else {
             live = hot ? RED : acc;
         }
