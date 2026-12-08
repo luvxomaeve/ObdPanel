@@ -81,7 +81,7 @@
   "head": "1. Pre-delivery Inspection",
   "src": "src/007-general-information-p0059-0066.txt",
   "out": "ru/007-general-information-p0059-0066.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 8,
@@ -93,7 +93,7 @@
   "head": "1. Pre-delivery Inspection",
   "src": "src/008-general-information-p0067-0073.txt",
   "out": "ru/008-general-information-p0067-0073.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 9,
@@ -105,7 +105,7 @@
   "head": "PERIODIC MAINTENANCE SERVICES PM",
   "src": "src/009-general-information-p0074-0078.txt",
   "out": "ru/009-general-information-p0074-0078.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 10,

@@ -258,7 +258,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.52, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.53, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -1463,25 +1463,31 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     break;
                 }
                 case android.view.MotionEvent.ACTION_UP:
-                case android.view.MotionEvent.ACTION_CANCEL:
+                case android.view.MotionEvent.ACTION_CANCEL: {
                     view.removeCallbacks(longPress);
-                    if (dragging[0]) {
+                    boolean wasDragging = dragging[0];
+                    dragging[0] = false; // см. тот же комментарий в installTileDrag
+                    boolean up = ev.getActionMasked() == android.view.MotionEvent.ACTION_UP;
+                    if (wasDragging) {
                         view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
-                        int overTile = tileUnder(ev.getRawX(), ev.getRawY());
-                        if (overTile >= 0) {
-                            // прибор стащили вниз на плитку — меняем их местами
-                            swapTileWithDial(overTile, slot);
-                        } else {
-                            int target = nearestDialSlot(slot, ev.getRawX(), ev.getRawY());
-                            if (target != slot) swapDials(slot, target);
-                            else toast("Недостаточно сдвинули — ничего не поменял");
-                        }
-                    } else if (!menuShown[0] && ev.getActionMasked() == android.view.MotionEvent.ACTION_UP) {
+                        final float rx = ev.getRawX(), ry = ev.getRawY();
+                        view.post(() -> {
+                            int overTile = tileUnder(rx, ry);
+                            if (overTile >= 0) {
+                                // прибор стащили вниз на плитку — меняем их местами
+                                swapTileWithDial(overTile, slot);
+                            } else {
+                                int target = nearestDialSlot(slot, rx, ry);
+                                if (target != slot) swapDials(slot, target);
+                                else toast("Недостаточно сдвинули — ничего не поменял");
+                            }
+                        });
+                    } else if (!menuShown[0] && up) {
                         // короткий тап по сработавшему прибору — заглушить звук, пульсацию оставить
                         silenceAlarm(dialId[slot]);
                     }
-                    dragging[0] = false;
                     break;
+                }
                 default:
                     break;
             }
@@ -1557,16 +1563,27 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                     break;
                 }
                 case android.view.MotionEvent.ACTION_UP:
-                case android.view.MotionEvent.ACTION_CANCEL:
+                case android.view.MotionEvent.ACTION_CANCEL: {
                     view.removeCallbacks(longPress);
-                    if (dragging[0]) {
+                    boolean wasDragging = dragging[0];
+                    // ВАЖНО: снимаем флаг ДО обмена. Обмен пересобирает плитки, то есть удаляет эту
+                    // же вью прямо во время обработки её касания, а система в ответ присылает сюда
+                    // ACTION_CANCEL — с поднятым флагом обмен срабатывал второй раз (в журнале это
+                    // две перестановки за 12 мс), и список детей в разметке ломался.
+                    dragging[0] = false;
+                    boolean up = ev.getActionMasked() == android.view.MotionEvent.ACTION_UP;
+                    if (wasDragging) {
                         view.animate().translationX(0).translationY(0).alpha(1f).setDuration(150).start();
-                        swapTileAt(tileId, ev.getRawX(), ev.getRawY());
-                    } else if (!menuShown[0] && ev.getActionMasked() == android.view.MotionEvent.ACTION_UP) {
+                        // координаты берём сейчас: MotionEvent после возврата из обработчика
+                        // переиспользуется системой, внутри post его трогать нельзя
+                        final float rx = ev.getRawX(), ry = ev.getRawY();
+                        // и саму перестройку экрана откладываем до конца обработки касания
+                        view.post(() -> swapTileAt(tileId, rx, ry));
+                    } else if (!menuShown[0] && up) {
                         silenceAlarm(tileId);
                     }
-                    dragging[0] = false;
                     break;
+                }
                 default:
                     break;
             }
@@ -2816,7 +2833,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.52, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.53, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -2898,7 +2915,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.52");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.53");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3281,7 +3298,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.52")
+                .setTitle("OBD Панель 1.53")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"

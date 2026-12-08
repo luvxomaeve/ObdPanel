@@ -46,6 +46,11 @@ public class ManualsActivity extends Activity {
     protected void onCreate(Bundle b) {
         super.onCreate(b);
         prefs = getSharedPreferences(PREFS, MODE_PRIVATE);
+        // мануалы запускаются отдельно от приборов, поэтому журнал и перехват падений включаем и
+        // здесь — иначе сбой в читалке нигде не отметится
+        ActLog.init(this, "OBD Мануалы (сборка 1.53), " + android.os.Build.MANUFACTURER
+                + " " + android.os.Build.MODEL + ", Android " + android.os.Build.VERSION.RELEASE);
+        ActLog.installCrashHandler();
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
