@@ -61,20 +61,6 @@ public class SsmLink implements CarLink {
     private int[] fast = new int[0], slow = new int[0], tcu = new int[0];
     private int tcuMisses;
     private String romId = "";
-    /** Не null во время sniffCan() — тогда слушатель адаптера также копит кадры CAN сюда. */
-    private volatile Map<Integer, Integer> canCounts;
-    private volatile Map<Integer, byte[]> canLast;
-    private volatile Map<Integer, List<String>> canHistory;
-    private volatile long canSniffStartedAt;
-    /**
-     * ID, по которым при sniffCan() дополнительно копим историю изменений (не только последний кадр) —
-     * по открытым источникам реверс-инжиниринга CAN-шины Subaru это кандидаты на ЭБУ/АКПП/АБС-VDC:
-     * 0x410-0x412 ЭБУ, 0x420-0x422 АКПП, 0x501/0x511-0x514 АБС/VDC/кузов, 0x070 курсовая устойчивость.
-     * Подтверждено прослушиванием на этой машине (все нашлись) — см. docs/can-bus-notes.md.
-     */
-    private static final java.util.Set<Integer> CAN_WATCH = new java.util.HashSet<>(java.util.Arrays.asList(
-            0x410, 0x411, 0x412, 0x420, 0x421, 0x422, 0x501, 0x511, 0x512, 0x513, 0x514, 0x070));
-    private static final int CAN_HISTORY_MAX = 12;
 
     public SsmLink(PortOpener opener, DtcSource dtcSource, TraceLog log) {
         this.opener = opener;
@@ -129,7 +115,6 @@ public class SsmLink implements CarLink {
         ssm = new Ssm(packet -> op.sendKLine(packet), log);
         op.setListener((protocol, status, data) -> {
             if (protocol == OpenPort2.ISO9141 && data.length > 0) ssm.feed(data);
-            else if (protocol == OpenPort2.CAN && data.length >= 4) onCanFrame(data);
         });
         op.openKLine();
 
@@ -461,92 +446,6 @@ public class SsmLink implements CarLink {
             found.add(String.format("0x%02X%s — ответил: %s", addr, tag, TraceLog.hex(d)));
         }
         return found;
-    }
-
-    /**
-     * Слушатель OpenPort2 вызывает это для каждого «сырого» CAN-кадра во время sniffCan(). Копим счётчик
-     * кадров и последние данные по каждому ID шины — ничего не передаём в ответ, чистое прослушивание.
-     */
-    private void onCanFrame(byte[] data) {
-        Map<Integer, Integer> counts = canCounts;
-        Map<Integer, byte[]> last = canLast;
-        if (counts == null || last == null) return; // сейчас не идёт прослушивание — игнорируем
-        int id = ((data[0] & 0xFF) << 24) | ((data[1] & 0xFF) << 16) | ((data[2] & 0xFF) << 8) | (data[3] & 0xFF);
-        byte[] payload = java.util.Arrays.copyOfRange(data, 4, data.length);
-        synchronized (this) {
-            Integer c = counts.get(id);
-            counts.put(id, c == null ? 1 : c + 1);
-            last.put(id, payload);
-            Map<Integer, List<String>> hist = canHistory;
-            if (hist != null && CAN_WATCH.contains(id)) {
-                List<String> h = hist.get(id);
-                if (h == null) {
-                    h = new ArrayList<>();
-                    hist.put(id, h);
-                }
-                // записываем только когда данные реально поменялись — так в выборку попадают именно
-                // моменты изменения (торможение, руление), а не сотни одинаковых кадров подряд
-                String hex = TraceLog.hex(payload);
-                if (h.isEmpty() || !h.get(h.size() - 1).endsWith(hex)) {
-                    if (h.size() < CAN_HISTORY_MAX) {
-                        long t = System.currentTimeMillis() - canSniffStartedAt;
-                        h.add(t + "мс: " + hex);
-                    }
-                }
-            }
-        }
-    }
-
-    /**
-     * «Сырое» прослушивание CAN-шины (без диагностических запросов — только слушаем, что едет само) на
-     * durationMs миллисекунд. Нужно, чтобы вычислить реальные ID блоков (например АБС), для которых в SSM2
-     * нет документированных адресов — официальные адреса существуют только для ЭБУ двигателя и АКПП.
-     * Поддерживается только на адаптерах с CAN (OpenPort2); для ELM327/OBD-II — см. ElmLink.sniffCan().
-     */
-    public List<String> sniffCan(long durationMs) throws IOException {
-        Map<Integer, Integer> counts = new HashMap<>();
-        Map<Integer, byte[]> last = new HashMap<>();
-        Map<Integer, List<String>> history = new HashMap<>();
-        canCounts = counts;
-        canLast = last;
-        canHistory = history;
-        canSniffStartedAt = System.currentTimeMillis();
-        try {
-            op.openCan(500000);
-            try {
-                Thread.sleep(durationMs);
-            } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
-            }
-        } finally {
-            op.closeCan();
-            canCounts = null;
-            canLast = null;
-            canHistory = null;
-        }
-        List<Integer> ids = new ArrayList<>(counts.keySet());
-        java.util.Collections.sort(ids, (a, b) -> counts.get(b) - counts.get(a)); // по убыванию числа кадров
-        List<String> result = new ArrayList<>();
-        for (int id : ids) {
-            result.add(String.format("0x%03X — %d кадр(ов), последние данные: %s",
-                    id, counts.get(id), TraceLog.hex(last.get(id))));
-            List<String> h = history.get(id);
-            if (h != null && h.size() > 1) { // 1 запись = данные вообще не менялись, неинтересно
-                result.add("    история изменений (" + id2name(id) + "): " + String.join("; ", h));
-            }
-        }
-        return result;
-    }
-
-    /** Подпись-подсказка для ID из CAN_WATCH — чтобы в журнале сразу было видно, что мы подозреваем. */
-    private static String id2name(int id) {
-        switch (id) {
-            case 0x410: case 0x411: case 0x412: return "подозреваем ЭБУ";
-            case 0x420: case 0x421: case 0x422: return "подозреваем АКПП";
-            case 0x501: case 0x511: case 0x512: case 0x513: case 0x514: return "подозреваем АБС/VDC";
-            case 0x070: return "подозреваем курсовую устойчивость (yaw)";
-            default: return "";
-        }
     }
 
     /** Температура масла 4EAT по старому адресу 0x49 (таблица FreeSSM: сырое значение → °C). */
