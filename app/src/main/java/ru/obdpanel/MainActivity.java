@@ -327,7 +327,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.66, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.67, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -2419,6 +2419,16 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 return;
             }
 
+            // Признание действует на один случай. Как только ЭБУ перестал сообщать код как
+            // текущий — после сброса или потому что неисправность ушла, — признание снимается.
+            // Иначе живая неисправность, однажды скрытая, молчала бы навсегда.
+            Set<String> currentNow = new HashSet<>();
+            for (String c : codes) if (isCurrentFault(c)) currentNow.add(faultKey(c));
+            if (faultsSeen.retainAll(currentNow)) {
+                saveFaultsSeen();
+                ActLog.act("признание снято с кодов, которых больше нет среди текущих");
+            }
+
             // полосой тревожим только текущими кодами и только теми, что ещё не признаны
             List<String> alarm = new ArrayList<>();
             int memOnly = 0;
@@ -3571,7 +3581,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.66, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.67, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3653,7 +3663,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.66");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.67");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -4036,7 +4046,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.66")
+                .setTitle("OBD Панель 1.67")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
