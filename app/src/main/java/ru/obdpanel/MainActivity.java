@@ -327,7 +327,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.65, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.66, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -3571,7 +3571,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.65, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.66, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3653,7 +3653,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.65");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.66");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -4036,7 +4036,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.65")
+                .setTitle("OBD Панель 1.66")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
@@ -4060,17 +4060,73 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
     }
 
+    /**
+     * Сброс требует заглушённого двигателя при включённом зажигании — на работающем мотор ЭБУ
+     * команду не примет. Поэтому кнопка «Сбросить» заперта, пока обороты не нулевые, а состояние
+     * в окне обновляется раз в секунду: заглушил, не закрывая окно, — кнопка сама отперлась.
+     *
+     * Чтение кодов этого не требует и работает на заведённом: биты ошибок лежат в обычных
+     * адресах памяти ЭБУ и читаются тем же запросом, что и обороты.
+     */
     @Override
     public void onClearWarning(final String warning) {
-        runOnUiThread(() -> new AlertDialog.Builder(this)
-                .setTitle("Сбросить ЭБУ?")
-                .setMessage(warning)
-                .setPositiveButton("Сбросить", (d, w) -> {
-                    if (session != null && session.isConnected()) session.requestClear();
-                    else toast("Нет связи с ЭБУ");
-                })
-                .setNegativeButton("Отмена", null)
-                .show());
+        runOnUiThread(() -> {
+            if (isFinishing()) return;
+            final TextView msg = new TextView(this);
+            msg.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+            msg.setTextColor(0xFFE6EDF3);
+            msg.setPadding(dp(22), dp(12), dp(22), dp(8));
+            ScrollView sc = new ScrollView(this);
+            sc.addView(msg);
+
+            final AlertDialog dlg = new AlertDialog.Builder(this)
+                    .setTitle("Сбросить ЭБУ?")
+                    .setView(sc)
+                    .setPositiveButton("Сбросить", (d, w) -> {
+                        if (session != null && session.isConnected()) session.requestClear();
+                        else toast("Нет связи с ЭБУ");
+                    })
+                    .setNegativeButton("Отмена", null)
+                    .create();
+
+            final Runnable tick = new Runnable() {
+                @Override
+                public void run() {
+                    if (!dlg.isShowing()) return;
+                    Double rpm = lastValues.get(Ids.RPM);
+                    Long seen = lastSeenAt.get(Ids.RPM);
+                    boolean fresh = seen != null && System.currentTimeMillis() - seen <= 3000;
+                    boolean running = fresh && rpm != null && rpm >= ENGINE_RUNNING_RPM;
+                    String state;
+                    if (running) {
+                        state = "⚠ ДВИГАТЕЛЬ РАБОТАЕТ"
+                                + String.format(Locale.US, ", %.0f об/мин", rpm)
+                                + "\n\nНа работающем двигателе ЭБУ команду сброса не примет. "
+                                + "Заглушите машину, оставьте зажигание включённым и адаптер подключённым — "
+                                + "кнопка «Сбросить» отопрётся сама, окно закрывать не нужно.";
+                    } else if (!fresh) {
+                        // обороты не приходят: зажигание выключено или связь потеряна. Запирать не
+                        // будем — команда всё равно не пройдёт, но и врать про «можно» нельзя
+                        state = "Оборотов от ЭБУ нет — похоже, зажигание выключено или нет связи.\n\n"
+                                + "Для сброса нужно: двигатель заглушён, зажигание включено, адаптер подключён.";
+                    } else {
+                        state = "✓ Двигатель заглушён, зажигание включено — можно сбрасывать.";
+                    }
+                    msg.setText(state + "\n\n" + warning);
+                    Button ok = dlg.getButton(AlertDialog.BUTTON_POSITIVE);
+                    if (ok != null) {
+                        ok.setEnabled(!running);
+                        ok.setAlpha(running ? 0.4f : 1f);
+                    }
+                    handler.postDelayed(this, 1000);
+                }
+            };
+            dlg.setOnShowListener(d -> tick.run());
+            dlg.setOnDismissListener(d -> handler.removeCallbacks(tick));
+            dlg.show();
+            ActLog.act("окно сброса ЭБУ открыто, двигатель "
+                    + (engineRunning() ? "работает — кнопка заперта" : "заглушён — сброс доступен"));
+        });
     }
 
     /** Отдельная кнопка сброса ЭБУ — работает независимо от диагностики, даже если ошибок не было прочитано. */
