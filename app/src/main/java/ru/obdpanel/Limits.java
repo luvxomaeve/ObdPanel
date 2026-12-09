@@ -112,12 +112,34 @@ public class Limits {
     }
 
     /**
+     * Запас на возврат: 2% от всей шкалы параметра. Нужен от дребезга у самого порога.
+     * Температура ОЖ может часами держаться около 97 при пороге 97 — без запаса каждое
+     * колебание на десятую градуса считалось бы новым срабатыванием, со звуком и полосой.
+     * Для температуры запас выходит около полутора градусов, для наддува — около шести сотых бара.
+     */
+    private double release(int id) {
+        Params.P q = Params.get(id);
+        return Math.abs(q.max - q.min) * 0.02;
+    }
+
+    /**
+     * Та же проверка, но со сдвинутым порогом возврата: пока тревога активна, снять её можно
+     * только уйдя за порог с запасом. Иначе — срабатывание по обычному порогу.
+     */
+    private boolean breachedWithHysteresis(int id, double v, boolean wasActive) {
+        if (!wasActive) return breached(id, v);
+        float h = hi(id), l = lo(id);
+        double m = release(id);
+        return (!Float.isNaN(h) && v >= h - m) || (!Float.isNaN(l) && v <= l + m);
+    }
+
+    /**
      * Учитывает новое значение. Возвращает +1, если тревога только что началась,
      * -1 — только что закончилась, 0 — без изменений.
      */
     public int update(int id, double v) {
-        boolean now = breached(id, v);
         Boolean was = active.get(id);
+        boolean now = breachedWithHysteresis(id, v, was != null && was);
         if (now && (was == null || !was)) {
             active.put(id, true);
             return 1;
