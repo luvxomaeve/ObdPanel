@@ -327,7 +327,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.67, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.68, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -739,6 +739,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 + ", подсветка вокруг прибора " + NeedleGauge.outerGlow
                 + ", объём " + NeedleGauge.depth3d);
         ActLog.add("  тема панели: " + pt().name);
+        logAudioLevels("при запуске");
         ActLog.add("  фон панели: цвет " + (panelBgColor == PANEL_BG_DEFAULT
                 ? "по умолчанию" : ActLog.color(panelBgColor))
                 + ", прозрачность " + Math.round(panelBgAlpha / 255f * 100) + "%"
@@ -2469,6 +2470,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 // тот же механизм, что у предупреждений по параметрам: не один писк, а ≈5 с
                 alarmSoundId = -1;
                 alarmBeepsLeft = FAULT_BEEPS;
+                logAudioLevels("тревога по неисправности");
                 handler.removeCallbacks(beeper);
                 handler.post(beeper);
             }
@@ -2983,6 +2985,36 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         beepAt(100);
     }
 
+    /** Второй импульс сигнала — отдельной задачей, чтобы не держать поток. */
+    private final Runnable secondPulse = new Runnable() {
+        @Override
+        public void run() {
+            try {
+                if (tone != null) tone.startTone(ToneGenerator.TONE_CDMA_ABBR_ALERT, 330);
+            } catch (Exception ignored) {
+                // генератор отобрали — на экране предупреждение всё равно останется
+            }
+        }
+    };
+
+    /**
+     * Пишет в журнал громкость каналов. Нужно, чтобы на жалобу «не слышу сигнал» можно было
+     * ответить фактом: сигнал прозвучал, но канал стоял на нуле — или не прозвучал вовсе.
+     */
+    private void logAudioLevels(String why) {
+        try {
+            AudioManager am = (AudioManager) getSystemService(AUDIO_SERVICE);
+            if (am == null) return;
+            ActLog.add("ЗВУК (" + why + "): канал будильника "
+                    + am.getStreamVolume(AudioManager.STREAM_ALARM) + " из "
+                    + am.getStreamMaxVolume(AudioManager.STREAM_ALARM)
+                    + ", канал музыки " + am.getStreamVolume(AudioManager.STREAM_MUSIC) + " из "
+                    + am.getStreamMaxVolume(AudioManager.STREAM_MUSIC));
+        } catch (Exception e) {
+            ActLog.err("чтение громкости", e);
+        }
+    }
+
     private void beepAt(int volume) {
         try {
             if (tone == null || toneVolume != volume) {
@@ -2997,7 +3029,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 }
                 toneVolume = volume;
             }
-            tone.startTone(ToneGenerator.TONE_CDMA_ABBR_ALERT, 700);
+            // Два коротких импульса вместо одного длинного: в движении, под шум мотора и музыку,
+            // «динь-динь» слышно заметно лучше, чем ровный тон той же громкости.
+            tone.startTone(ToneGenerator.TONE_CDMA_ABBR_ALERT, 330);
+            handler.removeCallbacks(secondPulse);
+            handler.postDelayed(secondPulse, 260);
         } catch (Exception e) {
             // на некоторых магнитолах генератор тонов недоступен — остаётся предупреждение на экране
             tone = null;
@@ -3080,6 +3116,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         if (beepNow && !muted) {
             alarmSoundId = soundId;
             alarmBeepsLeft = ALARM_BEEPS;
+            logAudioLevels("тревога по параметру");
             ActLog.state("тревога «" + (soundId >= 0 ? Params.get(soundId).name : "?")
                     + "»: звук на ≈6 с, громкость "
                     + (soundId >= 0 ? limits.volume(soundId) : 100) + "%");
@@ -3581,7 +3618,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.67, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.68, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3663,7 +3700,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.67");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.68");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -4046,7 +4083,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.67")
+                .setTitle("OBD Панель 1.68")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
