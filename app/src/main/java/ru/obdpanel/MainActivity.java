@@ -27,7 +27,6 @@ import android.media.MediaCodec;
 import android.media.MediaCodecInfo;
 import android.media.MediaFormat;
 import android.media.MediaMuxer;
-import android.media.ToneGenerator;
 import android.os.Handler;
 import android.os.Looper;
 import android.widget.CheckBox;
@@ -272,34 +271,19 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     // ---------- пик наддува (значение + обороты в момент пика) ----------
     private double peakBoostBar = Double.NaN;
     private double peakBoostRpm = Double.NaN;
-    private ToneGenerator tone;
-    private int toneVolume = -1;
+    /** Свой генератор сигналов: ToneGenerator нужного «рваного» звука не умеет (см. Beeper). */
+    private final Beeper horn = new Beeper();
+    /** Сигнал звучит сейчас — по нему тап глушит, а пульсация знает, что ещё не всё отзвучало. */
+    private long hornUntil;
     private final Handler handler = new Handler(Looper.getMainLooper());
     /**
-     * Звуковое предупреждение звучит не бесконечно, а примерно 5–6 секунд: семь сигналов по 800 мс.
-     * Дальше остаётся только пульсация прибора, пока показание не вернётся в норму. Если за это
-     * время тапнуть по сработавшему прибору или плитке — звук смолкает сразу, пульсация остаётся.
+     * Звуковое предупреждение звучит не бесконечно, а около пяти секунд — столько, сколько
+     * длится выбранный сигнал. Дальше остаётся только пульсация прибора, пока показание не
+     * вернётся в норму. Тап по сработавшему прибору или плитке глушит звук сразу, пульсация
+     * остаётся.
      */
-    private static final int ALARM_BEEPS = 8;
-
-    /** Сигнал о неисправности: ≈5 с, как и предупреждение по параметру. */
-    private static final int FAULT_BEEPS = 7;
-    private int alarmBeepsLeft;
     private int alarmSoundId = -1;
-    private final Runnable beeper = new Runnable() {
-        @Override
-        public void run() {
-            // ВАЖНО: сигнал НЕ обрывается, когда показание вернулось в норму. Всплеск наддува длится
-            // около секунды, и раньше проверка «а порог ещё превышен?» глушила сигнал после первого
-            // же писка — со стороны это выглядело как «звука не было вовсе».
-            if (alarmBeepsLeft <= 0 || muted) return;
-            alarmBeepsLeft--;
-            // громкость берём у того параметра, который сработал
-            beepAt(alarmSoundId >= 0 ? limits.volume(alarmSoundId) : 100);
-            if (alarmBeepsLeft > 0) handler.postDelayed(this, 800);
-            else ActLog.act("звук предупреждения отзвучал (≈6 с), пульсация продолжается");
-        }
-    };
+
 
     /**
      * Раз в минуту отмечает в журнале действий, идут ли вообще данные от машины.
@@ -327,7 +311,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.68, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.69, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -506,7 +490,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         banner.setVisibility(View.GONE);
         banner.setOnClickListener(v -> {
             muted = true;
-            handler.removeCallbacks(beeper);
+            stopSignal();
             toast("Звук выключен, пока показания не вернутся в норму");
             refreshAlarms(false);
         });
@@ -532,7 +516,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             ActLog.tap("полоса неисправности — открыт список кодов: " + faults);
             blinkUntil = 0;
             faultBanner.setAlpha(1f);
-            alarmBeepsLeft = 0;
+            stopSignal();
             int cur = 0;
             for (String c : faults) if (isCurrentFault(c)) cur++;
             new AlertDialog.Builder(this)
@@ -654,6 +638,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, () -> "Скрытые коды: " + faultsSeen.size() + " — показывать снова", false,
                 this::forgetSeenFaults);
         moreRow(box, pw, () -> "Тема панели: " + pt().name, false, this::pickPanelTheme);
+        moreRow(box, pw, () -> "Сигналы: " + warnVoice().name + " / " + faultVoice().name,
+                false, this::pickSignals);
         moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
         moreRow(box, pw, "Фон панели (цвет, слой, прозрачность)", false, this::showPanelBgDialog);
         moreRow(box, pw, () -> NeedleGauge.outerGlow
@@ -739,6 +725,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 + ", подсветка вокруг прибора " + NeedleGauge.outerGlow
                 + ", объём " + NeedleGauge.depth3d);
         ActLog.add("  тема панели: " + pt().name);
+        ActLog.add("  сигналы: предупреждение «" + warnVoice().name
+                + "», неисправность «" + faultVoice().name + "»");
         logAudioLevels("при запуске");
         ActLog.add("  фон панели: цвет " + (panelBgColor == PANEL_BG_DEFAULT
                 ? "по умолчанию" : ActLog.color(panelBgColor))
@@ -2382,7 +2370,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         handler.removeCallbacks(blinker);
         faultBanner.setAlpha(1f);
         faultBanner.setVisibility(View.GONE);
-        alarmBeepsLeft = 0;
+        stopSignal();
         ActLog.act("полоса неисправности скрыта (" + why + "), признаны коды: " + faultsSeen);
     }
 
@@ -2469,10 +2457,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 handler.post(blinker);
                 // тот же механизм, что у предупреждений по параметрам: не один писк, а ≈5 с
                 alarmSoundId = -1;
-                alarmBeepsLeft = FAULT_BEEPS;
                 logAudioLevels("тревога по неисправности");
-                handler.removeCallbacks(beeper);
-                handler.post(beeper);
+                playSignal(faultVoice(), 100);
             }
         });
     }
@@ -2675,7 +2661,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         super.onDestroy();
         ActLog.state("приложение закрыто");
         mirrorActLog();
-        handler.removeCallbacks(beeper);
         handler.removeCallbacks(actPulse);
         if (tone != null) tone.release();
         if (recording) stopRecording();
@@ -2686,7 +2671,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         super.onStop();
         ActLog.state("приложение свёрнуто (ушло с экрана)");
         mirrorActLog();
-        handler.removeCallbacks(beeper);
         handler.removeCallbacks(graphTick);
         handler.removeCallbacks(actPulse);
         if (recording) stopRecording();
@@ -2977,25 +2961,130 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     /**
-     * Сигнал заданной громкости. Громкость задаётся при создании ToneGenerator, поэтому при её
-     * изменении (в том числе кнопкой «Прослушать») генератор пересоздаём.
+     * Выбор сигналов прямо в программе: отдельно на предупреждение по параметру, отдельно на
+     * неисправность. У каждого есть «прослушать», поэтому подбирать можно на магнитоле, в машине,
+     * а не на словах.
      */
-    /** Сигнал о появлении кодов неисправностей — он не привязан к порогам, звучит в полную громкость. */
-    private void beep() {
-        beepAt(100);
+    private void pickSignals() {
+        final LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(dp(18), dp(10), dp(18), dp(10));
+        box.addView(sectionLabel("Предупреждение по параметру"));
+        for (Beeper.Voice v : Beeper.WARN) box.addView(signalRow(v, true));
+        box.addView(sectionLabel("Неисправность от ЭБУ"));
+        for (Beeper.Voice v : Beeper.FAULT) box.addView(signalRow(v, false));
+
+        ScrollView sc = new ScrollView(this);
+        sc.addView(box);
+        new AlertDialog.Builder(this)
+                .setTitle("Звуковые сигналы")
+                .setView(sc)
+                .setPositiveButton("Готово", (d, w) -> stopSignal())
+                .setOnDismissListener(d -> stopSignal())
+                .show();
     }
 
-    /** Второй импульс сигнала — отдельной задачей, чтобы не держать поток. */
-    private final Runnable secondPulse = new Runnable() {
-        @Override
-        public void run() {
-            try {
-                if (tone != null) tone.startTone(ToneGenerator.TONE_CDMA_ABBR_ALERT, 330);
-            } catch (Exception ignored) {
-                // генератор отобрали — на экране предупреждение всё равно останется
+    /** Строка выбора: название, пояснение, кнопка «прослушать» и отметка выбранного. */
+    private View signalRow(final Beeper.Voice v, final boolean forWarn) {
+        final LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.VERTICAL);
+        row.setPadding(dp(10), dp(9), dp(10), dp(9));
+
+        final LinearLayout head = new LinearLayout(this);
+        head.setOrientation(LinearLayout.HORIZONTAL);
+        head.setGravity(Gravity.CENTER_VERTICAL);
+
+        final TextView mark = new TextView(this);
+        mark.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        mark.setWidth(dp(26));
+        head.addView(mark);
+
+        TextView name = new TextView(this);
+        name.setText(v.name);
+        name.setTextColor(0xFFE6EDF3);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+        name.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        head.addView(name, new LinearLayout.LayoutParams(0,
+                LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+
+        TextView listen = new TextView(this);
+        listen.setText("▶ прослушать");
+        listen.setTextColor(NeedleGauge.accent);
+        listen.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        listen.setPadding(dp(10), dp(6), dp(4), dp(6));
+        listen.setOnClickListener(x -> {
+            ActLog.tap("прослушать сигнал «" + v.name + "»");
+            playSignal(v, 100);
+        });
+        head.addView(listen);
+        row.addView(head);
+
+        TextView about = new TextView(this);
+        about.setText(v.about);
+        about.setTextColor(0xFF93A0AC);
+        about.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        about.setPadding(dp(26), 0, 0, 0);
+        row.addView(about);
+
+        final Runnable sync = () -> {
+            boolean on = (forWarn ? warnVoice() : faultVoice()).id.equals(v.id);
+            mark.setText(on ? "◉" : "○");
+            mark.setTextColor(on ? 0xFF3DD68C : 0xFF6B7682);
+            GradientDrawable bg = new GradientDrawable();
+            bg.setColor(on ? 0xFF16221C : 0x00000000);
+            bg.setStroke(dp(1), on ? 0xFF2E5C46 : 0x00000000);
+            bg.setCornerRadius(dp(8));
+            row.setBackground(bg);
+        };
+        sync.run();
+        head.setOnClickListener(x -> {
+            String was = (forWarn ? warnVoice() : faultVoice()).name;
+            prefs.edit().putString(forWarn ? "snd_warn" : "snd_fault", v.id).apply();
+            ActLog.set(forWarn ? "сигнал предупреждения" : "сигнал неисправности", was, v.name);
+            // перекрашиваем все строки этой половины: выбранной может стать только одна
+            ViewGroup parent = (ViewGroup) row.getParent();
+            if (parent != null) {
+                for (int i = 0; i < parent.getChildCount(); i++) {
+                    View ch = parent.getChildAt(i);
+                    Object tag = ch.getTag();
+                    if (tag instanceof Runnable) ((Runnable) tag).run();
+                }
             }
-        }
-    };
+            playSignal(v, 100);
+        });
+        row.setTag(sync);
+        return row;
+    }
+
+    /** Выбранный сигнал предупреждения по параметру. */
+    private Beeper.Voice warnVoice() {
+        return Beeper.warn(prefs.getString("snd_warn", "rough_hard"));
+    }
+
+    /** Выбранный сигнал неисправности. */
+    private Beeper.Voice faultVoice() {
+        return Beeper.fault(prefs.getString("snd_fault", "siren_hard"));
+    }
+
+    /**
+     * Играет сигнал целиком, одним куском. Раньше звук собирался из отдельных писков по таймеру,
+     * и это было источником двух ошибок подряд: то паузы не хватало и писки слипались, то тон
+     * обрывал сам себя. Теперь вся последовательность считается заранее и отдаётся одним
+     * буфером — рассыпаться ей негде.
+     */
+    private void playSignal(Beeper.Voice v, int volumePercent) {
+        hornUntil = System.currentTimeMillis() + Beeper.lengthMs(v);
+        horn.play(v, volumePercent);
+    }
+
+    private void stopSignal() {
+        hornUntil = 0;
+        horn.stop();
+    }
+
+    private boolean signalSounding() {
+        return System.currentTimeMillis() < hornUntil;
+    }
 
     /**
      * Пишет в журнал громкость каналов. Нужно, чтобы на жалобу «не слышу сигнал» можно было
@@ -3015,45 +3104,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
     }
 
-    private void beepAt(int volume) {
-        try {
-            if (tone == null || toneVolume != volume) {
-                if (tone != null) tone.release();
-                int v = Math.max(1, Math.min(100, volume));
-                // канал будильника: на магнитоле у него своя громкость, не связанная с музыкой.
-                // Из-за STREAM_MUSIC сигнал был еле слышен при тихой музыке.
-                try {
-                    tone = new ToneGenerator(AudioManager.STREAM_ALARM, v);
-                } catch (Exception alarmUnavailable) {
-                    tone = new ToneGenerator(AudioManager.STREAM_MUSIC, v);
-                }
-                toneVolume = volume;
-            }
-            // Два коротких импульса вместо одного длинного: в движении, под шум мотора и музыку,
-            // «динь-динь» слышно заметно лучше, чем ровный тон той же громкости.
-            tone.startTone(ToneGenerator.TONE_CDMA_ABBR_ALERT, 330);
-            handler.removeCallbacks(secondPulse);
-            handler.postDelayed(secondPulse, 260);
-        } catch (Exception e) {
-            // на некоторых магнитолах генератор тонов недоступен — остаётся предупреждение на экране
-            tone = null;
-            toneVolume = -1;
-            ActLog.err("звуковой сигнал", e);
-        }
-    }
-
     /**
      * Тап по сработавшему прибору или плитке: глушим только текущий звук. Пульсация остаётся,
      * пока показание за порогом, а следующее новое срабатывание снова прозвучит.
      */
     private void silenceAlarm(int id) {
-        if (alarmBeepsLeft <= 0) return;
-        alarmBeepsLeft = 0;
-        handler.removeCallbacks(beeper);
-        try {
-            if (tone != null) tone.stopTone();
-        } catch (Exception ignored) {
-        }
+        if (!signalSounding()) return;
+        stopSignal();
         ActLog.tap("тап по сработавшему «" + Params.get(id).name + "» — звук заглушён, пульсация осталась");
         toast("Звук выключен. Предупреждение останется, пока показание не придёт в норму");
     }
@@ -3115,13 +3172,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
         if (beepNow && !muted) {
             alarmSoundId = soundId;
-            alarmBeepsLeft = ALARM_BEEPS;
+            int vol = soundId >= 0 ? limits.volume(soundId) : 100;
+            Beeper.Voice v = warnVoice();
             logAudioLevels("тревога по параметру");
             ActLog.state("тревога «" + (soundId >= 0 ? Params.get(soundId).name : "?")
-                    + "»: звук на ≈6 с, громкость "
-                    + (soundId >= 0 ? limits.volume(soundId) : 100) + "%");
-            handler.removeCallbacks(beeper);
-            handler.post(beeper);
+                    + "»: сигнал «" + v.name + "» на " + Beeper.lengthMs(v) / 1000.0
+                    + " с, громкость " + vol + "%");
+            playSignal(v, vol);
         }
     }
 
@@ -3172,7 +3229,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 bannerSig = sig.toString();
                 updateBanner();
             }
-            if (any || sig.length() > 0 || alarmBeepsLeft > 0) handler.postDelayed(this, 60);
+            if (any || sig.length() > 0 || signalSounding()) handler.postDelayed(this, 60);
         }
     };
 
@@ -3280,12 +3337,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             @Override
             public void onStopTrackingTouch(SeekBar sb) {
                 // сразу даём послушать, что получилось, — не надо отдельно тянуться к кнопке
-                beepAt(Math.max(1, sb.getProgress()));
+                playSignal(warnVoice(), Math.max(1, sb.getProgress()));
             }
         });
         listen.setOnClickListener(v -> {
             ActLog.tap("прослушать сигнал «" + m[1] + "» на " + Math.max(1, vol.getProgress()) + "%");
-            beepAt(Math.max(1, vol.getProgress()));
+            playSignal(warnVoice(), Math.max(1, vol.getProgress()));
         });
         // ползунок и прослушивание имеют смысл только при включённом звуке
         final Runnable syncSound = () -> {
@@ -3618,7 +3675,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.68, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.69, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3700,7 +3757,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.68");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.69");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -4083,7 +4140,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.68")
+                .setTitle("OBD Панель 1.69")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
