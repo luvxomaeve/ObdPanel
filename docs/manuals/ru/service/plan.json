@@ -4461,7 +4461,7 @@
   "head": "3. Parking Brake Cable",
   "src": "src/372-chassis-p3176-3180.txt",
   "out": "ru/372-chassis-p3176-3180.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 373,
@@ -4473,7 +4473,7 @@
   "head": "5. General Diagnostic Table",
   "src": "src/373-chassis-p3181-3184.txt",
   "out": "ru/373-chassis-p3181-3184.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 374,
