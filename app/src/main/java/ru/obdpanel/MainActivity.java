@@ -322,6 +322,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         ActLog.init(this, BuildConfig.VERSION_NAME, title() + ", " + Build.MANUFACTURER + " "
                 + Build.MODEL + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
+        // Демо-режим, записанный в настройках прошлыми версиями, снимаем: теперь он разовый.
+        if ("demo".equals(prefs.getString("mode", ""))) {
+            prefs.edit().putString("mode", "usb").apply();
+            ActLog.act("демо-режим снят из настроек — теперь он держится только до закрытия программы");
+        }
         loadPickedDefs();
         logSettingsSnapshot("настройки при запуске");
 
@@ -746,7 +751,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      */
     private void logSettingsSnapshot(String why) {
         ActLog.add("--- " + why + " ---");
-        ActLog.add("  подключение: режим " + prefs.getString("mode", "(не выбран)")
+        ActLog.add("  подключение: режим " + (mode().isEmpty() ? "(не выбран)" : mode())
                 + ", BLE " + prefs.getBoolean("ble", false)
                 + ", mac " + prefs.getString("mac", "-")
                 + ", ip " + prefs.getString("ip", "-") + ":" + prefs.getInt("port", 0));
@@ -2254,7 +2259,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             showCarScan(lastScan);
             return;
         }
-        if ("demo".equals(prefs.getString("mode", ""))) {
+        if (demoNow) {
             // В демо-режиме показания выдумывает сама программа, и справочник проверять не на чем.
             ActLog.act("проверка машины не запущена: включён демо-режим");
             new AlertDialog.Builder(this)
@@ -2948,7 +2953,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         handler.removeCallbacks(actPulse);
         handler.postDelayed(actPulse, 60000);
         if (graphMode) handler.post(graphTick);
-        String mode = prefs.getString("mode", "");
+        String mode = mode();
         if (mode.isEmpty() && UsbCdcPort.find(this) != null) {
             mode = "usb";
             prefs.edit().putString("mode", mode).apply();
@@ -2971,6 +2976,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         if (UsbManager.ACTION_USB_DEVICE_ATTACHED.equals(intent.getAction())) {
             String mode = prefs.getString("mode", "");
             if (mode.isEmpty() || mode.equals("usb")) {
+                demoNow = false;
                 prefs.edit().putString("mode", "usb").apply();
                 startSession();
             }
@@ -3031,9 +3037,23 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         }
     }
 
+    /**
+     * Демо-режим включён <b>только на этот запуск</b>. Он нужен, чтобы настраивать вид приборов,
+     * слушать сигналы и проверять экраны дома, без машины; но раньше он сохранялся как обычный
+     * способ подключения и оставался включённым хоть неделю, а показания при этом выдумывает сама
+     * программа. На тесте так и вышло: цифры бежали, а машина была ни при чём. Поэтому выбор
+     * «демо» не пишется в настройки: закрыли программу — вернулось настоящее подключение.
+     */
+    private boolean demoNow;
+
+    /** Способ подключения, с учётом разового демо-режима. */
+    private String mode() {
+        return demoNow ? "demo" : prefs.getString("mode", "");
+    }
+
     private void startSession() {
         stopSession();
-        String mode = prefs.getString("mode", "");
+        String mode = mode();
         if (mode.isEmpty()) return;
         if (mode.equals("bt") && Build.VERSION.SDK_INT >= 31
                 && checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) != PackageManager.PERMISSION_GRANTED) {
@@ -3052,7 +3072,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Вызывается из фонового потока: какие способы связи пробовать по порядку. */
     private List<CarLink> createLinks() throws Exception {
         List<CarLink> list = new ArrayList<>();
-        String mode = prefs.getString("mode", "");
+        String mode = mode();
         if (mode.equals("usb")) {
             final Context app = getApplicationContext();
             list.add(new SsmLink(() -> UsbCdcPort.open(app), new DtcTable(app), LOG, new SsmLink.Baro() {
@@ -4126,7 +4146,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + BuildConfig.VERSION_NAME + "-obmen-" + stamp + ".txt";
         final String text = title() + ", " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
-                + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
+                + Build.VERSION.RELEASE + ", режим " + mode()
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
         try {
@@ -4804,14 +4824,20 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setItems(items, (d, which) -> {
                     ActLog.tap("способ подключения «" + items[which] + "»");
                     if (which == 0) {
+                        demoNow = false;
                         prefs.edit().putString("mode", "usb").apply();
                         startSession();
                     } else if (which == 1) {
+                        demoNow = false;
                         showBtPicker();
                     } else if (which == 2) {
+                        demoNow = false;
                         showWifiDialog();
                     } else {
-                        prefs.edit().putString("mode", "demo").apply();
+                        // в настройки не пишем: демо держится до закрытия программы
+                        demoNow = true;
+                        ActLog.act("демо-режим включён на этот запуск, настройки подключения не тронуты");
+                        toast("Демо-режим до закрытия программы — показания выдуманные");
                         startSession();
                     }
                 })
