@@ -4677,7 +4677,7 @@
   "head": "3. Electrical Component Location",
   "src": "src/390-body-p3311-3313.txt",
   "out": "ru/390-body-p3311-3313.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 391,
@@ -4689,7 +4689,7 @@
   "head": "5. Diagnostic Chart for Self-Diagnosis",
   "src": "src/391-body-p3314-3321.txt",
   "out": "ru/391-body-p3314-3321.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 392,
@@ -4701,7 +4701,7 @@
   "head": "6. Diagnostics for A/C System Malfunction",
   "src": "src/392-body-p3322-3328.txt",
   "out": "ru/392-body-p3322-3328.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 393,
@@ -4713,7 +4713,7 @@
   "head": "7. Diagnostic Procedure for Actuators",
   "src": "src/393-body-p3329-3335.txt",
   "out": "ru/393-body-p3329-3335.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 394,
@@ -4725,7 +4725,7 @@
   "head": "8. Diagnostic Procedure for Sensors",
   "src": "src/394-body-p3336-3341.txt",
   "out": "ru/394-body-p3336-3341.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 395,
@@ -4737,7 +4737,7 @@
   "head": "9. Diagnostics with Phenomenon",
   "src": "src/395-body-p3342-3349.txt",
   "out": "ru/395-body-p3342-3349.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 396,

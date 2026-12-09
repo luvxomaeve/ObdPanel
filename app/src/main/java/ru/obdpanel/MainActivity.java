@@ -652,7 +652,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
         moreRow(box, pw, () -> graphMode ? "Показать приборы" : "Показать графики", false, () -> setGraphMode(!graphMode));
         moreRow(box, pw, "Плитки на экране", false, this::showTilePicker);
-        moreRow(box, pw, "Проверка параметров (что отдаёт машина)", false, this::showParamAudit);
+        moreRow(box, pw, "Наши показания сейчас (живые счётчики)", false, this::showParamAudit);
         moreRow(box, pw, "Критические значения", false, this::showLimitsList);
         moreRow(box, pw, "Сбросить ЭБУ (коды/адаптации)", false, this::resetEcuStandalone);
         moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", true)
@@ -666,7 +666,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Фон панели (цвет, слой, прозрачность)", false, this::showPanelBgDialog);
         moreRow(box, pw, () -> NeedleGauge.outerGlow
                 ? "Подсветка вокруг прибора: включена" : "Подсветка вокруг прибора: выключена", true, this::toggleOuterGlow);
-        moreRow(box, pw, "Проверка машины (полный справочник)", false, this::startCarScan);
+        moreRow(box, pw, "Что отдаёт машина — все 245 параметров", false, this::startCarScan);
         moreRow(box, pw, "Журнал действий (для разбора)", false, this::showActLog);
         moreRow(box, pw, "Сохранить журнал обмена", false, this::saveLog);
         moreRow(box, pw, "Сохранить запись параметров", false, this::saveRecording);
@@ -1757,6 +1757,12 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private void swapSpots(Spot a, Spot b) {
         int pa = spotParam(a), pb = spotParam(b);
         if (pa < 0 || pb < 0) return;
+        // Плитку отпустили там же, откуда взяли, или на такой же параметр: местами меняться нечему,
+        // а сообщение «поменял Температуру ОЖ с Температурой ОЖ» выглядит как сбой.
+        if (a.kind == b.kind && a.index == b.index) {
+            ActLog.act("перетаскивание: вернул «" + Params.get(pa).name + "» на место");
+            return;
+        }
         String na = Params.get(pa).name, nb = Params.get(pb).name;
         List<Integer> order = new ArrayList<>(profiles.tiles(has(lastLink)));
         if (a.kind == KIND_TILE && b.kind == KIND_TILE) {
@@ -2248,11 +2254,25 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             showCarScan(lastScan);
             return;
         }
+        if ("demo".equals(prefs.getString("mode", ""))) {
+            // В демо-режиме показания выдумывает сама программа, и справочник проверять не на чем.
+            ActLog.act("проверка машины не запущена: включён демо-режим");
+            new AlertDialog.Builder(this)
+                    .setTitle("Сейчас демо-режим")
+                    .setMessage("Показания в демо-режиме программа выдумывает сама, поэтому "
+                            + "проверять по справочнику нечего.\n\nНажмите точку состояния наверху "
+                            + "и выберите подключение по USB, дождитесь «Подключено: OpenPort 2.0, "
+                            + "Subaru (ROM …)» — и запускайте проверку.")
+                    .setPositiveButton("Выбрать подключение", (d, w) -> showBtPicker())
+                    .setNegativeButton("Позже", null)
+                    .show();
+            return;
+        }
         if (session == null || !session.isConnected()) {
             toast("Нет связи с машиной — включите зажигание и дождитесь подключения");
             return;
         }
-        ActLog.tap("меню «⋮» → Проверка машины (полный справочник)");
+        ActLog.tap("меню «⋮» → Что отдаёт машина (полный справочник)");
         scanWait = new AlertDialog.Builder(this)
                 .setTitle("Опрашиваю машину")
                 .setMessage("Читаю весь справочник: несколько сотен адресов, каждый по два раза — "
