@@ -319,8 +319,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.71, " + Build.MANUFACTURER + " " + Build.MODEL
-                + ", Android " + Build.VERSION.RELEASE);
+        ActLog.init(this, BuildConfig.VERSION_NAME, title() + ", " + Build.MANUFACTURER + " "
+                + Build.MODEL + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
 
@@ -669,11 +669,18 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Сохранить журнал обмена", false, this::saveLog);
         moreRow(box, pw, "Сохранить запись параметров", false, this::saveRecording);
         moreRow(box, pw, () -> prefs.getString("log_tree_uri", null) != null
-                ? "Папка для логов (флешка): выбрана" : "Папка для логов (флешка): не выбрана", false, this::pickLogFolder);
+                ? "Папка для логов: " + LOG_DIR_NAME + "/" + ActLog.fileName()
+                : "Папка для логов (флешка): не выбрана", false, this::pickLogFolder);
+        moreRow(box, pw, "Убрать с флешки журналы прошлых прошивок", false, this::cleanOldLogsOnStick);
         moreRow(box, pw, "Архив записей (REC)", false, this::showRecordingsArchive);
         moreRow(box, pw, "О программе", false, this::showAbout);
 
         pw.showAsDropDown(anchor);
+    }
+
+    /** Название с номером версии — берётся из сборки, поэтому его не надо править руками. */
+    private static String title() {
+        return "OBD Панель " + BuildConfig.VERSION_NAME;
     }
 
     private void moreRow(LinearLayout box, PopupWindow pw, String fixedLabel, boolean keepOpen, Runnable action) {
@@ -3585,10 +3592,13 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             } catch (Exception ignored) {
             }
             prefs.edit().putString("log_tree_uri", tree.toString()).apply();
+            logDir = null;
+            logDirForTree = null;
+            mirroredBytes = -1;
             // сразу кладём туда журнал действий, чтобы файл появился не через минуту, а сейчас
             mirrorActLog();
-            toast("Папка выбрана. Журнал действий (" + ActLog.FILE_NAME
-                    + ") будет обновляться там сам");
+            toast("Папка выбрана. Журнал этой прошивки — " + LOG_DIR_NAME + "/"
+                    + ActLog.fileName() + ", обновляется там сам");
         }
     }
 
@@ -3598,23 +3608,72 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * или сохранить не удалось (флешку вынули, права сброшены и т.п.) — тогда просто молча
      * остаётся обычное сохранение в «Загрузки».
      */
+    /** Папка, которую приложение создаёт в выбранном месте, чтобы все журналы лежали вместе. */
+    private static final String LOG_DIR_NAME = "ObdPanel";
+
+    /** Найденная (или созданная) папка ObdPanel — чтобы не искать её при каждой записи. */
+    private Uri logDir;
+    private String logDirForTree;
+
     /**
-     * Ищет файл с таким именем в выбранной папке (флешке), чтобы перезаписать его, а не плодить
-     * копии «имя (1)», «имя (2)» — автокопия журнала должна быть всегда одним файлом.
+     * Папка {@code ObdPanel} внутри выбранной: ищет её, а если нет — создаёт. Так на флешке не
+     * свалка в корне, а одна папка со всеми файлами. Если провайдер не даёт создать папку (бывает
+     * на магнитолах), работаем прямо в выбранной папке, как раньше.
      */
-    private Uri findInLogFolder(String name) {
+    private Uri logFolderDir() {
         String treeStr = prefs.getString("log_tree_uri", null);
         if (treeStr == null) return null;
+        if (logDir != null && treeStr.equals(logDirForTree)) return logDir;
+        Uri root = null;
         try {
             Uri tree = Uri.parse(treeStr);
-            Uri children = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(tree,
-                    android.provider.DocumentsContract.getTreeDocumentId(tree));
+            String rootId = android.provider.DocumentsContract.getTreeDocumentId(tree);
+            root = android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, rootId);
+            Uri children = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(tree, rootId);
+            try (android.database.Cursor c = getContentResolver().query(children, new String[]{
+                    android.provider.DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+                    android.provider.DocumentsContract.Document.COLUMN_DISPLAY_NAME,
+                    android.provider.DocumentsContract.Document.COLUMN_MIME_TYPE}, null, null, null)) {
+                while (c != null && c.moveToNext()) {
+                    if (LOG_DIR_NAME.equals(c.getString(1))
+                            && android.provider.DocumentsContract.Document.MIME_TYPE_DIR.equals(c.getString(2))) {
+                        logDir = android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, c.getString(0));
+                        logDirForTree = treeStr;
+                        return logDir;
+                    }
+                }
+            }
+            Uri made = android.provider.DocumentsContract.createDocument(getContentResolver(), root,
+                    android.provider.DocumentsContract.Document.MIME_TYPE_DIR, LOG_DIR_NAME);
+            if (made != null) {
+                logDir = made;
+                logDirForTree = treeStr;
+                return logDir;
+            }
+        } catch (Exception ignored) {
+            // папку создать не дали — пишем в корень выбранной папки
+        }
+        logDir = root;
+        logDirForTree = treeStr;
+        return root;
+    }
+
+    /**
+     * Ищет файл с таким именем в папке логов, чтобы перезаписать его, а не плодить копии
+     * «имя (1)», «имя (2)» — журнал прошивки должен быть всегда одним файлом.
+     */
+    private Uri findInLogFolder(String name) {
+        Uri dir = logFolderDir();
+        if (dir == null) return null;
+        try {
+            Uri children = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(dir,
+                    android.provider.DocumentsContract.getDocumentId(dir));
             try (android.database.Cursor c = getContentResolver().query(children, new String[]{
                     android.provider.DocumentsContract.Document.COLUMN_DOCUMENT_ID,
                     android.provider.DocumentsContract.Document.COLUMN_DISPLAY_NAME}, null, null, null)) {
                 while (c != null && c.moveToNext()) {
                     if (name.equals(c.getString(1))) {
-                        return android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, c.getString(0));
+                        return android.provider.DocumentsContract.buildDocumentUriUsingTree(dir, c.getString(0));
                     }
                 }
             }
@@ -3642,9 +3701,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         if (prefs.getString("log_tree_uri", null) == null) return;
         try {
             byte[] all = ActLog.readAll().getBytes("UTF-8");
-            Uri doc = findInLogFolder(ActLog.FILE_NAME);
+            Uri doc = findInLogFolder(ActLog.fileName());
             if (doc == null) {
-                writeToLogFolder(ActLog.FILE_NAME, "text/plain", all);
+                writeToLogFolder(ActLog.fileName(), "text/plain", all);
                 mirroredBytes = all.length;
                 return;
             }
@@ -3689,22 +3748,78 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     private String writeToLogFolder(String name, String mime, byte[] bytes) {
-        String treeStr = prefs.getString("log_tree_uri", null);
-        if (treeStr == null) return null;
+        Uri dir = logFolderDir();
+        if (dir == null) return null;
         try {
-            Uri tree = Uri.parse(treeStr);
-            Uri dir = android.provider.DocumentsContract.buildDocumentUriUsingTree(tree,
-                    android.provider.DocumentsContract.getTreeDocumentId(tree));
             Uri doc = android.provider.DocumentsContract.createDocument(getContentResolver(), dir, mime, name);
             if (doc == null) return null;
             try (OutputStream os = getContentResolver().openOutputStream(doc)) {
                 if (os == null) return null;
                 os.write(bytes);
             }
-            return "выбранная папка, файл " + name;
+            return "флешка, папка " + LOG_DIR_NAME + ", файл " + name;
         } catch (Exception e) {
             return null;
         }
+    }
+
+    /**
+     * Убирает из папки на флешке журналы прошлых прошивок, оставляя файл текущей. Нужно потому,
+     * что журнал каждой версии — отдельный файл, и со временем их набирается десяток: при разборе
+     * важно, чтобы под руку не попался файл от старой сборки. Трогаем только журналы: записи
+     * параметров (.csv) и журналы обмена остаются.
+     */
+    private void cleanOldLogsOnStick() {
+        Uri dir = logFolderDir();
+        if (dir == null) {
+            toast("Папка на флешке не выбрана");
+            return;
+        }
+        final List<Uri> doomed = new ArrayList<>();
+        final List<String> names = new ArrayList<>();
+        try {
+            Uri children = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(dir,
+                    android.provider.DocumentsContract.getDocumentId(dir));
+            try (android.database.Cursor c = getContentResolver().query(children, new String[]{
+                    android.provider.DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+                    android.provider.DocumentsContract.Document.COLUMN_DISPLAY_NAME}, null, null, null)) {
+                while (c != null && c.moveToNext()) {
+                    String n = c.getString(1);
+                    if (n == null || n.equals(ActLog.fileName())) continue;
+                    boolean journal = n.startsWith(ActLog.FILE_PREFIX) && n.endsWith(ActLog.FILE_SUFFIX);
+                    boolean oldCopy = n.startsWith("obd-panel-actions") && n.endsWith(".txt");
+                    if (!journal && !oldCopy) continue;
+                    doomed.add(android.provider.DocumentsContract.buildDocumentUriUsingTree(dir, c.getString(0)));
+                    names.add(n);
+                }
+            }
+        } catch (Exception e) {
+            ActLog.err("список журналов на флешке", e);
+            toast("Не удалось прочитать папку на флешке");
+            return;
+        }
+        if (doomed.isEmpty()) {
+            toast("Лишних журналов нет — на флешке только " + ActLog.fileName());
+            return;
+        }
+        StringBuilder sb = new StringBuilder();
+        for (String n : names) sb.append("• ").append(n).append('\n');
+        new AlertDialog.Builder(this)
+                .setTitle("Убрать " + doomed.size() + " журнал(ов)?")
+                .setMessage(sb + "\nОстанется журнал этой прошивки: " + ActLog.fileName())
+                .setPositiveButton("Убрать", (d, w) -> {
+                    int gone = 0;
+                    for (Uri u : doomed) {
+                        try {
+                            if (android.provider.DocumentsContract.deleteDocument(getContentResolver(), u)) gone++;
+                        } catch (Exception ignored) {
+                        }
+                    }
+                    ActLog.tap("убраны журналы прошлых прошивок с флешки: " + gone + " из " + doomed.size());
+                    toast("Убрано файлов: " + gone);
+                })
+                .setNegativeButton("Отмена", null)
+                .show();
     }
 
     // ---------- журнал и «О программе» ----------
@@ -3716,8 +3831,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     /** Пишет текущий журнал обмена в «Загрузки»/папку приложения и, если выбрана, на флешку. Без диалога. */
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
-        String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.71, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        String name = "obd-panel-" + BuildConfig.VERSION_NAME + "-obmen-" + stamp + ".txt";
+        final String text = title() + ", " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3765,8 +3880,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         where.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         where.setPadding(dp(14), dp(10), dp(14), dp(4));
         where.setText(folder
-                ? "Копия журнала обновляется на флешке сама: файл " + ActLog.FILE_NAME
-                + " в выбранной папке. Можно просто забрать её с флешки."
+                ? "Журнал этой прошивки обновляется на флешке сам: " + LOG_DIR_NAME + "/"
+                + ActLog.fileName() + ". Один файл на одну прошивку — просто забрать с флешки, "
+                + "ничего нажимать не нужно."
                 : "Папка на флешке не выбрана, поэтому журнал лежит только внутри приложения, "
                 + "куда файловым менеджером не попасть. Нажмите здесь, чтобы выбрать папку "
                 + "на флешке — копия будет обновляться сама.");
@@ -3796,10 +3912,11 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         new AlertDialog.Builder(this)
                 .setTitle("Журнал действий (" + (text.length() / 1024) + " КБ)")
                 .setView(wrap)
-                .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
+                .setPositiveButton(folder ? "Обновить на флешке" : "Сохранить и отправить",
+                        (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.71");
+                    ActLog.init(this, BuildConfig.VERSION_NAME, "журнал очищен вручную, " + title());
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3809,8 +3926,35 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     }
 
     private void saveActLog(String text) {
+        // Папка на флешке выбрана — там уже лежит живой файл этой прошивки, и плодить рядом
+        // «obd-panel-actions-20261209-093000.txt» незачем: именно от этих копий и была путаница.
+        // Просто догоняем файл до последней строки и показываем, как он называется.
+        if (prefs.getString("log_tree_uri", null) != null) {
+            mirrorActLog();
+            ActLog.act("журнал догнан на флешке: " + LOG_DIR_NAME + "/" + ActLog.fileName());
+            new AlertDialog.Builder(this)
+                    .setTitle("Журнал действий")
+                    .setMessage("На флешке: " + LOG_DIR_NAME + "/" + ActLog.fileName()
+                            + "\nОбновлён только что, " + (text.length() / 1024) + " КБ."
+                            + "\n\nЭто единственный файл этой прошивки — забирайте его целиком."
+                            + "\n\nВнутри приложения: " + ActLog.path())
+                    .setPositiveButton("Отправить", (d, w) -> {
+                        String tail = text.length() > 150000 ? text.substring(text.length() - 150000) : text;
+                        Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain")
+                                .putExtra(Intent.EXTRA_SUBJECT, "Журнал действий " + title())
+                                .putExtra(Intent.EXTRA_TEXT, tail);
+                        try {
+                            startActivity(Intent.createChooser(send, "Отправить журнал"));
+                        } catch (Exception e) {
+                            toast("Нет приложения для отправки");
+                        }
+                    })
+                    .setNegativeButton("Закрыть", null)
+                    .show();
+            return;
+        }
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
-        String name = "obd-panel-actions-" + stamp + ".txt";
+        String name = "obd-panel-" + BuildConfig.VERSION_NAME + "-actions-" + stamp + ".txt";
         String where = null;
         try {
             byte[] bytes = text.getBytes("UTF-8");
@@ -3912,7 +4056,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             return;
         }
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
-        String name = "obd-panel-rec-" + stamp + ".csv";
+        String name = "obd-panel-" + BuildConfig.VERSION_NAME + "-rec-" + stamp + ".csv";
         String where = null;
         try {
             byte[] bytes = sb.toString().getBytes("UTF-8");
@@ -4182,7 +4326,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.71")
+                .setTitle(title())
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"

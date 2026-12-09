@@ -10,8 +10,14 @@ android {
         applicationId "ru.obdpanel"
         minSdk 24
         targetSdk 34
-        versionCode 72
-        versionName "1.71"
+        versionCode 73
+        versionName "1.72"
+    }
+
+    // имя версии нужно в коде: заголовок журнала и имя его файла берутся отсюда,
+    // чтобы при выпуске не править номер в четырёх строковых литералах
+    buildFeatures {
+        buildConfig true
     }
 
     compileOptions {

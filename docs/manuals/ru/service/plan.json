@@ -117,7 +117,7 @@
   "head": "3. Engine Oil",
   "src": "src/010-general-information-p0079-0083.txt",
   "out": "ru/010-general-information-p0079-0083.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 11,
@@ -129,7 +129,7 @@
   "head": "5. Spark Plug",
   "src": "src/011-general-information-p0084-0089.txt",
   "out": "ru/011-general-information-p0084-0089.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 12,
@@ -141,7 +141,7 @@
   "head": "7. Timing Belt",
   "src": "src/012-general-information-p0090-0096.txt",
   "out": "ru/012-general-information-p0090-0096.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 13,
@@ -153,7 +153,7 @@
   "head": "11. Cooling System",
   "src": "src/013-general-information-p0097-0104.txt",
   "out": "ru/013-general-information-p0097-0104.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 14,
@@ -165,7 +165,7 @@
   "head": "13. Clutch System",
   "src": "src/014-general-information-p0105-0108.txt",
   "out": "ru/014-general-information-p0105-0108.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 15,
@@ -177,7 +177,7 @@
   "head": "16. Front & Rear Differential Gear Oil",
   "src": "src/015-general-information-p0109-0112.txt",
   "out": "ru/015-general-information-p0109-0112.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 16,
@@ -189,7 +189,7 @@
   "head": "18. Brake Fluid",
   "src": "src/016-general-information-p0113-0116.txt",
   "out": "ru/016-general-information-p0113-0116.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 17,
@@ -201,7 +201,7 @@
   "head": "22. Wheel Bearing",
   "src": "src/017-general-information-p0117-0121.txt",
   "out": "ru/017-general-information-p0117-0121.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 18,
@@ -213,7 +213,7 @@
   "head": "26. A/C Filter",
   "src": "src/018-general-information-p0122-0127.txt",
   "out": "ru/018-general-information-p0122-0127.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 19,
@@ -225,7 +225,7 @@
   "head": "26. A/C Filter",
   "src": "src/019-general-information-p0128-0128.txt",
   "out": "ru/019-general-information-p0128-0128.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 20,
@@ -237,7 +237,7 @@
   "head": "1. General Description",
   "src": "src/020-engine-1-p0129-0144.txt",
   "out": "ru/020-engine-1-p0129-0144.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 21,
@@ -249,7 +249,7 @@
   "head": "3. Intake Manifold",
   "src": "src/021-engine-1-p0145-0166.txt",
   "out": "ru/021-engine-1-p0145-0166.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 22,
@@ -261,7 +261,7 @@
   "head": "5. Engine Oil Temperature Sensor",
   "src": "src/022-engine-1-p0167-0179.txt",
   "out": "ru/022-engine-1-p0167-0179.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 23,
@@ -273,7 +273,7 @@
   "head": "9. Oil Control Solenoid",
   "src": "src/023-engine-1-p0180-0192.txt",
   "out": "ru/023-engine-1-p0180-0192.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 24,
@@ -285,7 +285,7 @@
   "head": "14. EGR Control Valve",
   "src": "src/024-engine-1-p0193-0205.txt",
   "out": "ru/024-engine-1-p0193-0205.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 25,
@@ -297,7 +297,7 @@
   "head": "17. Tumble Generator Valve Actuator",
   "src": "src/025-engine-1-p0206-0220.txt",
   "out": "ru/025-engine-1-p0206-0220.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 26,
@@ -309,7 +309,7 @@
   "head": "21. Main Relay",
   "src": "src/026-engine-1-p0221-0232.txt",
   "out": "ru/026-engine-1-p0221-0232.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 27,
@@ -321,7 +321,7 @@
   "head": "25. Fuel Tank",
   "src": "src/027-engine-1-p0233-0241.txt",
   "out": "ru/027-engine-1-p0233-0241.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 28,
@@ -333,7 +333,7 @@
   "head": "26. Fuel Filler Pipe",
   "src": "src/028-engine-1-p0242-0262.txt",
   "out": "ru/028-engine-1-p0242-0262.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 29,
@@ -345,7 +345,7 @@
   "head": "28. Fuel Level Sensor",
   "src": "src/029-engine-1-p0263-0272.txt",
   "out": "ru/029-engine-1-p0263-0272.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 30,
@@ -357,7 +357,7 @@
   "head": "31. Fuel Delivery and Evaporation Lines",
   "src": "src/030-engine-1-p0273-0287.txt",
   "out": "ru/030-engine-1-p0273-0287.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 31,
@@ -369,7 +369,7 @@
   "head": "32. Fuel System Trouble in General",
   "src": "src/031-engine-1-p0288-0298.txt",
   "out": "ru/031-engine-1-p0288-0298.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 32,
@@ -381,7 +381,7 @@
   "head": "2. Front Catalytic Converter",
   "src": "src/032-engine-1-p0299-0306.txt",
   "out": "ru/032-engine-1-p0299-0306.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 33,
@@ -393,7 +393,7 @@
   "head": "6. EGR Control Valve",
   "src": "src/033-engine-1-p0307-0325.txt",
   "out": "ru/033-engine-1-p0307-0325.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 34,
@@ -405,7 +405,7 @@
   "head": "12. Drain Separator",
   "src": "src/034-engine-1-p0326-0345.txt",
   "out": "ru/034-engine-1-p0326-0345.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 35,
@@ -417,7 +417,7 @@
   "head": "2. Air Cleaner Element",
   "src": "src/035-engine-1-p0346-0355.txt",
   "out": "ru/035-engine-1-p0346-0355.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 36,
@@ -429,7 +429,7 @@
   "head": "MECHANICAL ME(H4DO)",
   "src": "src/036-engine-1-p0356-0368.txt",
   "out": "ru/036-engine-1-p0356-0368.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 37,
@@ -441,7 +441,7 @@
   "head": "1. General Description",
   "src": "src/037-engine-1-p0369-0377.txt",
   "out": "ru/037-engine-1-p0369-0377.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 38,
@@ -453,7 +453,7 @@
   "head": "2. Compression",
   "src": "src/038-engine-1-p0378-0389.txt",
   "out": "ru/038-engine-1-p0378-0389.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 39,
@@ -465,7 +465,7 @@
   "head": "7. Fuel Pressure",
   "src": "src/039-engine-1-p0390-0397.txt",
   "out": "ru/039-engine-1-p0390-0397.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 40,
@@ -477,7 +477,7 @@
   "head": "9. Engine Assembly",
   "src": "src/040-engine-1-p0398-0411.txt",
   "out": "ru/040-engine-1-p0398-0411.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 41,
@@ -489,7 +489,7 @@
   "head": "10. Engine Mounting",
   "src": "src/041-engine-1-p0412-0435.txt",
   "out": "ru/041-engine-1-p0412-0435.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 42,
@@ -501,7 +501,7 @@
   "head": "14. Chain Cover",
   "src": "src/042-engine-1-p0436-0457.txt",
   "out": "ru/042-engine-1-p0436-0457.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 43,
@@ -513,7 +513,7 @@
   "head": "15. Timing Chain Assembly",
   "src": "src/043-engine-1-p0458-0474.txt",
   "out": "ru/043-engine-1-p0458-0474.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 44,
@@ -525,7 +525,7 @@
   "head": "15. Timing Chain Assembly",
   "src": "src/044-engine-1-p0475-0492.txt",
   "out": "ru/044-engine-1-p0475-0492.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 45,
@@ -537,7 +537,7 @@
   "head": "17. Crank Sprocket",
   "src": "src/045-engine-1-p0493-0505.txt",
   "out": "ru/045-engine-1-p0493-0505.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 46,
@@ -549,7 +549,7 @@
   "head": "19. Camshaft",
   "src": "src/046-engine-1-p0506-0520.txt",
   "out": "ru/046-engine-1-p0506-0520.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 47,
@@ -561,7 +561,7 @@
   "head": "20. Cam Carrier",
   "src": "src/047-engine-1-p0521-0542.txt",
   "out": "ru/047-engine-1-p0521-0542.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 48,
@@ -573,7 +573,7 @@
   "head": "20. Cam Carrier",
   "src": "src/048-engine-1-p0543-0559.txt",
   "out": "ru/048-engine-1-p0543-0559.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 49,
@@ -585,7 +585,7 @@
   "head": "21. Cylinder Head",
   "src": "src/049-engine-1-p0560-0574.txt",
   "out": "ru/049-engine-1-p0560-0574.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 50,
@@ -597,7 +597,7 @@
   "head": "21. Cylinder Head",
   "src": "src/050-engine-1-p0575-0590.txt",
   "out": "ru/050-engine-1-p0575-0590.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 51,
@@ -609,7 +609,7 @@
   "head": "22. Cylinder Block",
   "src": "src/051-engine-1-p0591-0598.txt",
   "out": "ru/051-engine-1-p0591-0598.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 52,
@@ -621,7 +621,7 @@
   "head": "22. Cylinder Block",
   "src": "src/052-engine-1-p0599-0621.txt",
   "out": "ru/052-engine-1-p0599-0621.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 53,
@@ -633,7 +633,7 @@
   "head": "22. Cylinder Block",
   "src": "src/053-engine-1-p0622-0645.txt",
   "out": "ru/053-engine-1-p0622-0645.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 54,
@@ -645,7 +645,7 @@
   "head": "22. Cylinder Block",
   "src": "src/054-engine-1-p0646-0667.txt",
   "out": "ru/054-engine-1-p0646-0667.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 55,
@@ -657,7 +657,7 @@
   "head": "22. Cylinder Block",
   "src": "src/055-engine-1-p0668-0679.txt",
   "out": "ru/055-engine-1-p0668-0679.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 56,
@@ -669,7 +669,7 @@
   "head": "23. Intake and Exhaust Valve",
   "src": "src/056-engine-1-p0680-0688.txt",
   "out": "ru/056-engine-1-p0680-0688.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 57,
@@ -681,7 +681,7 @@
   "head": "28. Engine Noise",
   "src": "src/057-engine-1-p0689-0698.txt",
   "out": "ru/057-engine-1-p0689-0698.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 58,
@@ -693,7 +693,7 @@
   "head": "2. Front Exhaust Pipe",
   "src": "src/058-engine-1-p0699-0704.txt",
   "out": "ru/058-engine-1-p0699-0704.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 59,
@@ -705,7 +705,7 @@
   "head": "COOLING CO(H4DO)",
   "src": "src/059-engine-1-p0705-0718.txt",
   "out": "ru/059-engine-1-p0705-0718.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 60,
@@ -717,7 +717,7 @@
   "head": "2. Radiator Fan System",
   "src": "src/060-engine-1-p0719-0724.txt",
   "out": "ru/060-engine-1-p0719-0724.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 61,
@@ -729,7 +729,7 @@
   "head": "3. Engine Coolant",
   "src": "src/061-engine-1-p0725-0730.txt",
   "out": "ru/061-engine-1-p0725-0730.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 62,
@@ -741,7 +741,7 @@
   "head": "5. Thermostat",
   "src": "src/062-engine-1-p0731-0736.txt",
   "out": "ru/062-engine-1-p0731-0736.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 63,
@@ -753,7 +753,7 @@
   "head": "7. Radiator Cap",
   "src": "src/063-engine-1-p0737-0750.txt",
   "out": "ru/063-engine-1-p0737-0750.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 64,
@@ -765,7 +765,7 @@
   "head": "LUBRICATION LU(H4DO)",
   "src": "src/064-engine-1-p0751-0760.txt",
   "out": "ru/064-engine-1-p0751-0760.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 65,
@@ -777,7 +777,7 @@
   "head": "2. Oil Pressure System",
   "src": "src/065-engine-1-p0761-0767.txt",
   "out": "ru/065-engine-1-p0761-0767.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 66,
@@ -789,7 +789,7 @@
   "head": "6. Oil Pressure Switch",
   "src": "src/066-engine-1-p0768-0781.txt",
   "out": "ru/066-engine-1-p0768-0781.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 67,
@@ -801,7 +801,7 @@
   "head": "2. Accelerator Pedal",
   "src": "src/067-engine-1-p0782-0793.txt",
   "out": "ru/067-engine-1-p0782-0793.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 68,
@@ -813,7 +813,7 @@
   "head": "3. Ignition Coil",
   "src": "src/068-engine-1-p0794-0806.txt",
   "out": "ru/068-engine-1-p0794-0806.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 69,
@@ -825,7 +825,7 @@
   "head": "2. Starter",
   "src": "src/069-engine-1-p0807-0816.txt",
   "out": "ru/069-engine-1-p0807-0816.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 70,
@@ -837,7 +837,7 @@
   "head": "3. Generator",
   "src": "src/070-engine-1-p0817-0842.txt",
   "out": "ru/070-engine-1-p0817-0842.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 71,
@@ -849,7 +849,7 @@
   "head": "4. Battery",
   "src": "src/071-engine-1-p0843-0868.txt",
   "out": "ru/071-engine-1-p0843-0868.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 72,
@@ -861,7 +861,7 @@
   "head": "1. Basic Diagnostic Procedure",
   "src": "src/072-engine-1-p0869-0873.txt",
   "out": "ru/072-engine-1-p0869-0873.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 73,
@@ -873,7 +873,7 @@
   "head": "3. General Description",
   "src": "src/073-engine-1-p0874-0877.txt",
   "out": "ru/073-engine-1-p0874-0877.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 74,
@@ -885,7 +885,7 @@
   "head": "5. Engine Control Module (ECM) I/O Signal",
   "src": "src/074-engine-1-p0878-0889.txt",
   "out": "ru/074-engine-1-p0878-0889.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 75,
@@ -897,7 +897,7 @@
   "head": "6. Engine Condition Data",
   "src": "src/075-engine-1-p0890-0899.txt",
   "out": "ru/075-engine-1-p0890-0899.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 76,
@@ -909,7 +909,7 @@
   "head": "9. Subaru Select Monitor",
   "src": "src/076-engine-1-p0900-0906.txt",
   "out": "ru/076-engine-1-p0900-0906.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 77,
@@ -921,7 +921,7 @@
   "head": "9. Subaru Select Monitor",
   "src": "src/077-engine-1-p0907-0911.txt",
   "out": "ru/077-engine-1-p0907-0911.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 78,
@@ -933,7 +933,7 @@
   "head": "11. Inspection Mode",
   "src": "src/078-engine-1-p0912-0914.txt",
   "out": "ru/078-engine-1-p0912-0914.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 79,
@@ -945,7 +945,7 @@
   "head": "12. Drive Cycle",
   "src": "src/079-engine-1-p0915-0919.txt",
   "out": "ru/079-engine-1-p0915-0919.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 80,
@@ -957,7 +957,7 @@
   "head": "12. Drive Cycle",
   "src": "src/080-engine-1-p0920-0925.txt",
   "out": "ru/080-engine-1-p0920-0925.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 81,
@@ -969,7 +969,7 @@
   "head": "15. System Operation Check Mode",
   "src": "src/081-engine-1-p0926-0928.txt",
   "out": "ru/081-engine-1-p0926-0928.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 82,
@@ -981,7 +981,7 @@
   "head": "16. Malfunction Indicator Light",
   "src": "src/082-engine-1-p0929-0931.txt",
   "out": "ru/082-engine-1-p0929-0931.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 83,
@@ -993,7 +993,7 @@
   "head": "16. Malfunction Indicator Light",
   "src": "src/083-engine-1-p0932-0939.txt",
   "out": "ru/083-engine-1-p0932-0939.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 84,
@@ -1005,7 +1005,7 @@
   "head": "17. Diagnostics for Engine Starting Failure",
   "src": "src/084-engine-1-p0940-0947.txt",
   "out": "ru/084-engine-1-p0940-0947.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 85,
@@ -1017,7 +1017,7 @@
   "head": "17. Diagnostics for Engine Starting Failure",
   "src": "src/085-engine-1-p0948-0954.txt",
   "out": "ru/085-engine-1-p0948-0954.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 86,
@@ -1029,7 +1029,7 @@
   "head": "19. List of Diagnostic Trouble Code (DTC)",
   "src": "src/086-engine-1-p0955-0957.txt",
   "out": "ru/086-engine-1-p0955-0957.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 87,
@@ -1041,7 +1041,7 @@
   "head": "19. List of Diagnostic Trouble Code (DTC)",
   "src": "src/087-engine-1-p0958-0961.txt",
   "out": "ru/087-engine-1-p0958-0961.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 88,
@@ -1053,7 +1053,7 @@
   "head": "19. List of Diagnostic Trouble Code (DTC)",
   "src": "src/088-engine-1-p0962-0964.txt",
   "out": "ru/088-engine-1-p0962-0964.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 89,
@@ -1065,7 +1065,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/089-engine-1-p0965-0969.txt",
   "out": "ru/089-engine-1-p0965-0969.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 90,
@@ -1077,7 +1077,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/090-engine-1-p0970-0977.txt",
   "out": "ru/090-engine-1-p0970-0977.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 91,
@@ -1089,7 +1089,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/091-engine-1-p0978-0984.txt",
   "out": "ru/091-engine-1-p0978-0984.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 92,
@@ -1101,7 +1101,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/092-engine-1-p0985-0991.txt",
   "out": "ru/092-engine-1-p0985-0991.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 93,
@@ -1113,7 +1113,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/093-engine-1-p0992-0999.txt",
   "out": "ru/093-engine-1-p0992-0999.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 94,
@@ -1125,7 +1125,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/094-engine-1-p1000-1007.txt",
   "out": "ru/094-engine-1-p1000-1007.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 95,
@@ -1137,7 +1137,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/095-engine-1-p1008-1015.txt",
   "out": "ru/095-engine-1-p1008-1015.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 96,
@@ -1149,7 +1149,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/096-engine-1-p1016-1021.txt",
   "out": "ru/096-engine-1-p1016-1021.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 97,
@@ -1161,7 +1161,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/097-engine-1-p1022-1029.txt",
   "out": "ru/097-engine-1-p1022-1029.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 98,
@@ -1173,7 +1173,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/098-engine-1-p1030-1036.txt",
   "out": "ru/098-engine-1-p1030-1036.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 99,
@@ -1185,7 +1185,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/099-engine-1-p1037-1044.txt",
   "out": "ru/099-engine-1-p1037-1044.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 100,
@@ -1197,7 +1197,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/100-engine-1-p1045-1052.txt",
   "out": "ru/100-engine-1-p1045-1052.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 101,
@@ -1209,7 +1209,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/101-engine-1-p1053-1059.txt",
   "out": "ru/101-engine-1-p1053-1059.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 102,
@@ -1221,7 +1221,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/102-engine-1-p1060-1066.txt",
   "out": "ru/102-engine-1-p1060-1066.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 103,
@@ -1233,7 +1233,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/103-engine-1-p1067-1074.txt",
   "out": "ru/103-engine-1-p1067-1074.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 104,
@@ -1245,7 +1245,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/104-engine-1-p1075-1082.txt",
   "out": "ru/104-engine-1-p1075-1082.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 105,
@@ -1257,7 +1257,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/105-engine-1-p1083-1087.txt",
   "out": "ru/105-engine-1-p1083-1087.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 106,
@@ -1269,7 +1269,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/106-engine-1-p1088-1096.txt",
   "out": "ru/106-engine-1-p1088-1096.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 107,
@@ -1281,7 +1281,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/107-engine-1-p1097-1105.txt",
   "out": "ru/107-engine-1-p1097-1105.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 108,
@@ -1293,7 +1293,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/108-engine-1-p1106-1114.txt",
   "out": "ru/108-engine-1-p1106-1114.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 109,
@@ -1305,7 +1305,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/109-engine-1-p1115-1124.txt",
   "out": "ru/109-engine-1-p1115-1124.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 110,
@@ -1317,7 +1317,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/110-engine-1-p1125-1134.txt",
   "out": "ru/110-engine-1-p1125-1134.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 111,
@@ -1329,7 +1329,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/111-engine-1-p1135-1140.txt",
   "out": "ru/111-engine-1-p1135-1140.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 112,
@@ -1341,7 +1341,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/112-engine-1-p1141-1146.txt",
   "out": "ru/112-engine-1-p1141-1146.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 113,
@@ -1353,7 +1353,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/113-engine-1-p1147-1152.txt",
   "out": "ru/113-engine-1-p1147-1152.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 114,
@@ -1365,7 +1365,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/114-engine-1-p1153-1159.txt",
   "out": "ru/114-engine-1-p1153-1159.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 115,
@@ -1377,7 +1377,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/115-engine-1-p1160-1166.txt",
   "out": "ru/115-engine-1-p1160-1166.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 116,
@@ -1389,7 +1389,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/116-engine-1-p1167-1174.txt",
   "out": "ru/116-engine-1-p1167-1174.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 117,
@@ -1401,7 +1401,7 @@
   "head": "21. General Diagnostic Table",
   "src": "src/117-engine-1-p1175-1180.txt",
   "out": "ru/117-engine-1-p1175-1180.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 118,
@@ -1413,7 +1413,7 @@
   "head": "1. List of Diagnostic Trouble Code (DTC)",
   "src": "src/118-engine-1-p1181-1186.txt",
   "out": "ru/118-engine-1-p1181-1186.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 119,
@@ -1425,7 +1425,7 @@
   "head": "1. List of Diagnostic Trouble Code (DTC)",
   "src": "src/119-engine-1-p1187-1189.txt",
   "out": "ru/119-engine-1-p1187-1189.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 120,
@@ -1437,7 +1437,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/120-engine-1-p1190-1197.txt",
   "out": "ru/120-engine-1-p1190-1197.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 121,
@@ -1449,7 +1449,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/121-engine-1-p1198-1209.txt",
   "out": "ru/121-engine-1-p1198-1209.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 122,
@@ -1461,7 +1461,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/122-engine-1-p1210-1225.txt",
   "out": "ru/122-engine-1-p1210-1225.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 123,
@@ -1473,7 +1473,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/123-engine-1-p1226-1237.txt",
   "out": "ru/123-engine-1-p1226-1237.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 124,
@@ -1485,7 +1485,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/124-engine-1-p1238-1249.txt",
   "out": "ru/124-engine-1-p1238-1249.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 125,
@@ -1497,7 +1497,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/125-engine-1-p1250-1258.txt",
   "out": "ru/125-engine-1-p1250-1258.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 126,
@@ -1509,7 +1509,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/126-engine-1-p1259-1269.txt",
   "out": "ru/126-engine-1-p1259-1269.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 127,
@@ -1521,7 +1521,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/127-engine-1-p1270-1279.txt",
   "out": "ru/127-engine-1-p1270-1279.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 128,
@@ -1533,7 +1533,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/128-engine-1-p1280-1288.txt",
   "out": "ru/128-engine-1-p1280-1288.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 129,
@@ -1545,7 +1545,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/129-engine-1-p1289-1302.txt",
   "out": "ru/129-engine-1-p1289-1302.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 130,
@@ -1557,7 +1557,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/130-engine-1-p1303-1312.txt",
   "out": "ru/130-engine-1-p1303-1312.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 131,
@@ -1569,7 +1569,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/131-engine-1-p1313-1323.txt",
   "out": "ru/131-engine-1-p1313-1323.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 132,
@@ -1581,7 +1581,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/132-engine-1-p1324-1333.txt",
   "out": "ru/132-engine-1-p1324-1333.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 133,
@@ -1593,7 +1593,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/133-engine-1-p1334-1343.txt",
   "out": "ru/133-engine-1-p1334-1343.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 134,
@@ -1605,7 +1605,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/134-engine-1-p1344-1353.txt",
   "out": "ru/134-engine-1-p1344-1353.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 135,
@@ -1617,7 +1617,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/135-engine-1-p1354-1362.txt",
   "out": "ru/135-engine-1-p1354-1362.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 136,
@@ -1629,7 +1629,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/136-engine-1-p1363-1374.txt",
   "out": "ru/136-engine-1-p1363-1374.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 137,
@@ -1641,7 +1641,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/137-engine-1-p1375-1383.txt",
   "out": "ru/137-engine-1-p1375-1383.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 138,
@@ -1653,7 +1653,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/138-engine-1-p1384-1398.txt",
   "out": "ru/138-engine-1-p1384-1398.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 139,
@@ -1665,7 +1665,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/139-engine-1-p1399-1412.txt",
   "out": "ru/139-engine-1-p1399-1412.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 140,
@@ -1677,7 +1677,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/140-engine-1-p1413-1424.txt",
   "out": "ru/140-engine-1-p1413-1424.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 141,
@@ -1689,7 +1689,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/141-engine-1-p1425-1428.txt",
   "out": "ru/141-engine-1-p1425-1428.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 142,
@@ -1701,7 +1701,7 @@
   "head": "1. General Description",
   "src": "src/142-engine-2-p1429-1442.txt",
   "out": "ru/142-engine-2-p1429-1442.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 143,
@@ -1713,7 +1713,7 @@
   "head": "3. Intake Manifold",
   "src": "src/143-engine-2-p1443-1455.txt",
   "out": "ru/143-engine-2-p1443-1455.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 144,
@@ -1725,7 +1725,7 @@
   "head": "4. Engine Coolant Temperature Sensor",
   "src": "src/144-engine-2-p1456-1463.txt",
   "out": "ru/144-engine-2-p1456-1463.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 145,
@@ -1737,7 +1737,7 @@
   "head": "8. Throttle Position Sensor",
   "src": "src/145-engine-2-p1464-1470.txt",
   "out": "ru/145-engine-2-p1464-1470.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 146,
@@ -1749,7 +1749,7 @@
   "head": "12. Tumble Generator Valve Assembly",
   "src": "src/146-engine-2-p1471-1477.txt",
   "out": "ru/146-engine-2-p1471-1477.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 147,
@@ -1761,7 +1761,7 @@
   "head": "17. Rear Oxygen Sensor",
   "src": "src/147-engine-2-p1478-1484.txt",
   "out": "ru/147-engine-2-p1478-1484.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 148,
@@ -1773,7 +1773,7 @@
   "head": "22. Fuel Pump Control Unit",
   "src": "src/148-engine-2-p1485-1493.txt",
   "out": "ru/148-engine-2-p1485-1493.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 149,
@@ -1785,7 +1785,7 @@
   "head": "25. Fuel Filler Pipe",
   "src": "src/149-engine-2-p1494-1503.txt",
   "out": "ru/149-engine-2-p1494-1503.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 150,
@@ -1797,7 +1797,7 @@
   "head": "28. Fuel Sub Level Sensor",
   "src": "src/150-engine-2-p1504-1509.txt",
   "out": "ru/150-engine-2-p1504-1509.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 151,
@@ -1809,7 +1809,7 @@
   "head": "30. Fuel Damper",
   "src": "src/151-engine-2-p1510-1515.txt",
   "out": "ru/151-engine-2-p1510-1515.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 152,
@@ -1821,7 +1821,7 @@
   "head": "33. Fuel System Trouble in General",
   "src": "src/152-engine-2-p1516-1523.txt",
   "out": "ru/152-engine-2-p1516-1523.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 153,
@@ -1833,7 +1833,7 @@
   "head": "2. Front Catalytic Converter",
   "src": "src/153-engine-2-p1524-1528.txt",
   "out": "ru/153-engine-2-p1524-1528.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 154,
@@ -1845,7 +1845,7 @@
   "head": "6. Fuel Level Sensor",
   "src": "src/154-engine-2-p1529-1538.txt",
   "out": "ru/154-engine-2-p1529-1538.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 155,
@@ -1857,7 +1857,7 @@
   "head": "11. Drain Filter",
   "src": "src/155-engine-2-p1539-1544.txt",
   "out": "ru/155-engine-2-p1539-1544.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 156,
@@ -1869,7 +1869,7 @@
   "head": "17. Secondary Air Pump",
   "src": "src/156-engine-2-p1545-1552.txt",
   "out": "ru/156-engine-2-p1545-1552.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 157,
@@ -1881,7 +1881,7 @@
   "head": "1. General Description",
   "src": "src/157-engine-2-p1553-1559.txt",
   "out": "ru/157-engine-2-p1553-1559.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 158,
@@ -1893,7 +1893,7 @@
   "head": "4. Air Intake Duct",
   "src": "src/158-engine-2-p1560-1567.txt",
   "out": "ru/158-engine-2-p1560-1567.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 159,
@@ -1905,7 +1905,7 @@
   "head": "8. Air By-pass Valve",
   "src": "src/159-engine-2-p1568-1576.txt",
   "out": "ru/159-engine-2-p1568-1576.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 160,
@@ -1917,7 +1917,7 @@
   "head": "1. General Description",
   "src": "src/160-engine-2-p1577-1583.txt",
   "out": "ru/160-engine-2-p1577-1583.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 161,
@@ -1929,7 +1929,7 @@
   "head": "2. Compression",
   "src": "src/161-engine-2-p1584-1597.txt",
   "out": "ru/161-engine-2-p1584-1597.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 162,
@@ -1941,7 +1941,7 @@
   "head": "6. Engine Oil Pressure",
   "src": "src/162-engine-2-p1598-1601.txt",
   "out": "ru/162-engine-2-p1598-1601.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 163,
@@ -1953,7 +1953,7 @@
   "head": "9. Engine Assembly",
   "src": "src/163-engine-2-p1602-1607.txt",
   "out": "ru/163-engine-2-p1602-1607.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 164,
@@ -1965,7 +1965,7 @@
   "head": "10. Engine Mounting",
   "src": "src/164-engine-2-p1608-1614.txt",
   "out": "ru/164-engine-2-p1608-1614.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 165,
@@ -1977,7 +1977,7 @@
   "head": "13. Crank Pulley",
   "src": "src/165-engine-2-p1615-1624.txt",
   "out": "ru/165-engine-2-p1615-1624.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 166,
@@ -1989,7 +1989,7 @@
   "head": "15. Timing Belt",
   "src": "src/166-engine-2-p1625-1634.txt",
   "out": "ru/166-engine-2-p1625-1634.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 167,
@@ -2001,7 +2001,7 @@
   "head": "18. Camshaft",
   "src": "src/167-engine-2-p1635-1645.txt",
   "out": "ru/167-engine-2-p1635-1645.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 168,
@@ -2013,7 +2013,7 @@
   "head": "19. Cylinder Head",
   "src": "src/168-engine-2-p1646-1654.txt",
   "out": "ru/168-engine-2-p1646-1654.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 169,
@@ -2025,7 +2025,7 @@
   "head": "20. Cylinder Block",
   "src": "src/169-engine-2-p1655-1665.txt",
   "out": "ru/169-engine-2-p1655-1665.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 170,
@@ -2037,7 +2037,7 @@
   "head": "20. Cylinder Block",
   "src": "src/170-engine-2-p1666-1674.txt",
   "out": "ru/170-engine-2-p1666-1674.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 171,
@@ -2049,7 +2049,7 @@
   "head": "22. Piston",
   "src": "src/171-engine-2-p1675-1679.txt",
   "out": "ru/171-engine-2-p1675-1679.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 172,
@@ -2061,7 +2061,7 @@
   "head": "26. Engine Noise",
   "src": "src/172-engine-2-p1680-1688.txt",
   "out": "ru/172-engine-2-p1680-1688.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 173,
@@ -2073,7 +2073,7 @@
   "head": "3. Center Exhaust Pipe",
   "src": "src/173-engine-2-p1689-1696.txt",
   "out": "ru/173-engine-2-p1689-1696.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 174,
@@ -2085,7 +2085,7 @@
   "head": "6. Muffler",
   "src": "src/174-engine-2-p1697-1703.txt",
   "out": "ru/174-engine-2-p1697-1703.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 175,
@@ -2097,7 +2097,7 @@
   "head": "2. Radiator Fan System",
   "src": "src/175-engine-2-p1704-1711.txt",
   "out": "ru/175-engine-2-p1704-1711.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 176,
@@ -2109,7 +2109,7 @@
   "head": "3. Engine Coolant",
   "src": "src/176-engine-2-p1712-1717.txt",
   "out": "ru/176-engine-2-p1712-1717.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 177,
@@ -2121,7 +2121,7 @@
   "head": "5. Thermostat",
   "src": "src/177-engine-2-p1718-1721.txt",
   "out": "ru/177-engine-2-p1718-1721.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 178,
@@ -2133,7 +2133,7 @@
   "head": "7. Radiator Cap",
   "src": "src/178-engine-2-p1722-1727.txt",
   "out": "ru/178-engine-2-p1722-1727.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 179,
@@ -2145,7 +2145,7 @@
   "head": "12. Engine Cooling System Trouble in General",
   "src": "src/179-engine-2-p1728-1734.txt",
   "out": "ru/179-engine-2-p1728-1734.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 180,
@@ -2157,7 +2157,7 @@
   "head": "2. Oil Pressure System",
   "src": "src/180-engine-2-p1735-1743.txt",
   "out": "ru/180-engine-2-p1735-1743.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 181,
@@ -2169,7 +2169,7 @@
   "head": "5. Oil Pan and Strainer",
   "src": "src/181-engine-2-p1744-1751.txt",
   "out": "ru/181-engine-2-p1744-1751.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 182,
@@ -2181,7 +2181,7 @@
   "head": "8. Engine Oil Filter",
   "src": "src/182-engine-2-p1752-1763.txt",
   "out": "ru/182-engine-2-p1752-1763.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 183,
@@ -2193,7 +2193,7 @@
   "head": "2. Spark Plug",
   "src": "src/183-engine-2-p1764-1771.txt",
   "out": "ru/183-engine-2-p1764-1771.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 184,
@@ -2205,7 +2205,7 @@
   "head": "1. Basic Diagnostic Procedure",
   "src": "src/184-engine-2-p1772-1779.txt",
   "out": "ru/184-engine-2-p1772-1779.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 185,
@@ -2217,7 +2217,7 @@
   "head": "3. General Description",
   "src": "src/185-engine-2-p1780-1783.txt",
   "out": "ru/185-engine-2-p1780-1783.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 186,
@@ -2229,7 +2229,7 @@
   "head": "5. Engine Control Module (ECM) I/O Signal",
   "src": "src/186-engine-2-p1784-1796.txt",
   "out": "ru/186-engine-2-p1784-1796.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 187,
@@ -2241,7 +2241,7 @@
   "head": "6. Engine Condition Data",
   "src": "src/187-engine-2-p1797-1805.txt",
   "out": "ru/187-engine-2-p1797-1805.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 188,
@@ -2253,7 +2253,7 @@
   "head": "9. Subaru Select Monitor",
   "src": "src/188-engine-2-p1806-1812.txt",
   "out": "ru/188-engine-2-p1806-1812.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 189,
@@ -2265,7 +2265,7 @@
   "head": "9. Subaru Select Monitor",
   "src": "src/189-engine-2-p1813-1817.txt",
   "out": "ru/189-engine-2-p1813-1817.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 190,
@@ -2277,7 +2277,7 @@
   "head": "11. Inspection Mode",
   "src": "src/190-engine-2-p1818-1820.txt",
   "out": "ru/190-engine-2-p1818-1820.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 191,
@@ -2289,7 +2289,7 @@
   "head": "12. Drive Cycle",
   "src": "src/191-engine-2-p1821-1826.txt",
   "out": "ru/191-engine-2-p1821-1826.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 192,
@@ -2301,7 +2301,7 @@
   "head": "13. Clear Memory Mode",
   "src": "src/192-engine-2-p1827-1832.txt",
   "out": "ru/192-engine-2-p1827-1832.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 193,
@@ -2313,7 +2313,7 @@
   "head": "16. Malfunction Indicator Light",
   "src": "src/193-engine-2-p1833-1837.txt",
   "out": "ru/193-engine-2-p1833-1837.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 194,
@@ -2325,7 +2325,7 @@
   "head": "17. Diagnostics for Engine Starting Failure",
   "src": "src/194-engine-2-p1838-1844.txt",
   "out": "ru/194-engine-2-p1838-1844.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 195,
@@ -2337,7 +2337,7 @@
   "head": "17. Diagnostics for Engine Starting Failure",
   "src": "src/195-engine-2-p1845-1851.txt",
   "out": "ru/195-engine-2-p1845-1851.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 196,
@@ -2349,7 +2349,7 @@
   "head": "18. Diagnostic Procedure for Subaru Select Monitor Communication",
   "src": "src/196-engine-2-p1852-1855.txt",
   "out": "ru/196-engine-2-p1852-1855.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 197,
@@ -2361,7 +2361,7 @@
   "head": "19. List of Diagnostic Trouble Code (DTC)",
   "src": "src/197-engine-2-p1856-1860.txt",
   "out": "ru/197-engine-2-p1856-1860.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 198,
@@ -2373,7 +2373,7 @@
   "head": "19. List of Diagnostic Trouble Code (DTC)",
   "src": "src/198-engine-2-p1861-1863.txt",
   "out": "ru/198-engine-2-p1861-1863.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 199,
@@ -2385,7 +2385,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/199-engine-2-p1864-1866.txt",
   "out": "ru/199-engine-2-p1864-1866.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 200,
@@ -2397,7 +2397,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/200-engine-2-p1867-1873.txt",
   "out": "ru/200-engine-2-p1867-1873.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 201,
@@ -2409,7 +2409,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/201-engine-2-p1874-1881.txt",
   "out": "ru/201-engine-2-p1874-1881.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 202,
@@ -2421,7 +2421,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/202-engine-2-p1882-1888.txt",
   "out": "ru/202-engine-2-p1882-1888.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 203,
@@ -2433,7 +2433,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/203-engine-2-p1889-1895.txt",
   "out": "ru/203-engine-2-p1889-1895.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 204,
@@ -2445,7 +2445,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/204-engine-2-p1896-1903.txt",
   "out": "ru/204-engine-2-p1896-1903.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 205,
@@ -2457,7 +2457,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/205-engine-2-p1904-1912.txt",
   "out": "ru/205-engine-2-p1904-1912.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 206,
@@ -2469,7 +2469,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/206-engine-2-p1913-1918.txt",
   "out": "ru/206-engine-2-p1913-1918.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 207,
@@ -2481,7 +2481,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/207-engine-2-p1919-1925.txt",
   "out": "ru/207-engine-2-p1919-1925.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 208,
@@ -2493,7 +2493,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/208-engine-2-p1926-1933.txt",
   "out": "ru/208-engine-2-p1926-1933.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 209,
@@ -2505,7 +2505,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/209-engine-2-p1934-1941.txt",
   "out": "ru/209-engine-2-p1934-1941.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 210,
@@ -2517,7 +2517,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/210-engine-2-p1942-1949.txt",
   "out": "ru/210-engine-2-p1942-1949.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 211,
@@ -2529,7 +2529,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/211-engine-2-p1950-1958.txt",
   "out": "ru/211-engine-2-p1950-1958.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 212,
@@ -2541,7 +2541,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/212-engine-2-p1959-1966.txt",
   "out": "ru/212-engine-2-p1959-1966.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 213,
@@ -2553,7 +2553,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/213-engine-2-p1967-1976.txt",
   "out": "ru/213-engine-2-p1967-1976.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 214,
@@ -2565,7 +2565,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/214-engine-2-p1977-1986.txt",
   "out": "ru/214-engine-2-p1977-1986.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 215,
@@ -2577,7 +2577,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/215-engine-2-p1987-1993.txt",
   "out": "ru/215-engine-2-p1987-1993.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 216,
@@ -2589,7 +2589,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/216-engine-2-p1994-2001.txt",
   "out": "ru/216-engine-2-p1994-2001.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 217,
@@ -2601,7 +2601,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/217-engine-2-p2002-2008.txt",
   "out": "ru/217-engine-2-p2002-2008.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 218,
@@ -2613,7 +2613,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/218-engine-2-p2009-2015.txt",
   "out": "ru/218-engine-2-p2009-2015.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 219,
@@ -2625,7 +2625,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/219-engine-2-p2016-2020.txt",
   "out": "ru/219-engine-2-p2016-2020.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 220,
@@ -2637,7 +2637,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/220-engine-2-p2021-2027.txt",
   "out": "ru/220-engine-2-p2021-2027.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 221,
@@ -2649,7 +2649,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/221-engine-2-p2028-2036.txt",
   "out": "ru/221-engine-2-p2028-2036.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 222,
@@ -2661,7 +2661,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/222-engine-2-p2037-2046.txt",
   "out": "ru/222-engine-2-p2037-2046.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 223,
@@ -2673,7 +2673,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/223-engine-2-p2047-2054.txt",
   "out": "ru/223-engine-2-p2047-2054.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 224,
@@ -2685,7 +2685,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/224-engine-2-p2055-2065.txt",
   "out": "ru/224-engine-2-p2055-2065.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 225,
@@ -2697,7 +2697,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/225-engine-2-p2066-2073.txt",
   "out": "ru/225-engine-2-p2066-2073.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 226,
@@ -2709,7 +2709,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/226-engine-2-p2074-2082.txt",
   "out": "ru/226-engine-2-p2074-2082.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 227,
@@ -2721,7 +2721,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/227-engine-2-p2083-2089.txt",
   "out": "ru/227-engine-2-p2083-2089.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 228,
@@ -2733,7 +2733,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/228-engine-2-p2090-2096.txt",
   "out": "ru/228-engine-2-p2090-2096.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 229,
@@ -2745,7 +2745,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/229-engine-2-p2097-2102.txt",
   "out": "ru/229-engine-2-p2097-2102.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 230,
@@ -2757,7 +2757,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/230-engine-2-p2103-2109.txt",
   "out": "ru/230-engine-2-p2103-2109.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 231,
@@ -2769,7 +2769,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/231-engine-2-p2110-2116.txt",
   "out": "ru/231-engine-2-p2110-2116.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 232,
@@ -2781,7 +2781,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/232-engine-2-p2117-2124.txt",
   "out": "ru/232-engine-2-p2117-2124.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 233,
@@ -2793,7 +2793,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/233-engine-2-p2125-2130.txt",
   "out": "ru/233-engine-2-p2125-2130.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 234,
@@ -2805,7 +2805,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/234-engine-2-p2131-2138.txt",
   "out": "ru/234-engine-2-p2131-2138.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 235,
@@ -2817,7 +2817,7 @@
   "head": "20. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/235-engine-2-p2139-2145.txt",
   "out": "ru/235-engine-2-p2139-2145.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 236,
@@ -2829,7 +2829,7 @@
   "head": "21. General Diagnostic Table",
   "src": "src/236-engine-2-p2146-2151.txt",
   "out": "ru/236-engine-2-p2146-2151.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 237,
@@ -2841,7 +2841,7 @@
   "head": "1. List of Diagnostic Trouble Code (DTC)",
   "src": "src/237-engine-2-p2152-2158.txt",
   "out": "ru/237-engine-2-p2152-2158.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 238,
@@ -2853,7 +2853,7 @@
   "head": "1. List of Diagnostic Trouble Code (DTC)",
   "src": "src/238-engine-2-p2159-2161.txt",
   "out": "ru/238-engine-2-p2159-2161.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 239,
@@ -2865,7 +2865,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/239-engine-2-p2162-2163.txt",
   "out": "ru/239-engine-2-p2162-2163.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 240,
@@ -2877,7 +2877,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/240-engine-2-p2164-2175.txt",
   "out": "ru/240-engine-2-p2164-2175.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 241,
@@ -2889,7 +2889,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/241-engine-2-p2176-2189.txt",
   "out": "ru/241-engine-2-p2176-2189.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 242,
@@ -2901,7 +2901,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/242-engine-2-p2190-2204.txt",
   "out": "ru/242-engine-2-p2190-2204.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 243,
@@ -2913,7 +2913,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/243-engine-2-p2205-2214.txt",
   "out": "ru/243-engine-2-p2205-2214.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 244,
@@ -2925,7 +2925,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/244-engine-2-p2215-2225.txt",
   "out": "ru/244-engine-2-p2215-2225.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 245,
@@ -2937,7 +2937,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/245-engine-2-p2226-2236.txt",
   "out": "ru/245-engine-2-p2226-2236.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 246,
@@ -2949,7 +2949,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/246-engine-2-p2237-2248.txt",
   "out": "ru/246-engine-2-p2237-2248.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 247,
@@ -2961,7 +2961,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/247-engine-2-p2249-2258.txt",
   "out": "ru/247-engine-2-p2249-2258.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 248,
@@ -2973,7 +2973,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/248-engine-2-p2259-2269.txt",
   "out": "ru/248-engine-2-p2259-2269.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 249,
@@ -2985,7 +2985,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/249-engine-2-p2270-2277.txt",
   "out": "ru/249-engine-2-p2270-2277.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 250,
@@ -2997,7 +2997,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/250-engine-2-p2278-2283.txt",
   "out": "ru/250-engine-2-p2278-2283.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 251,
@@ -3009,7 +3009,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/251-engine-2-p2284-2291.txt",
   "out": "ru/251-engine-2-p2284-2291.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 252,
@@ -3021,7 +3021,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/252-engine-2-p2292-2297.txt",
   "out": "ru/252-engine-2-p2292-2297.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 253,
@@ -3033,7 +3033,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/253-engine-2-p2298-2306.txt",
   "out": "ru/253-engine-2-p2298-2306.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 254,
@@ -3045,7 +3045,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/254-engine-2-p2307-2317.txt",
   "out": "ru/254-engine-2-p2307-2317.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 255,
@@ -3057,7 +3057,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/255-engine-2-p2318-2330.txt",
   "out": "ru/255-engine-2-p2318-2330.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 256,
@@ -3069,7 +3069,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/256-engine-2-p2331-2337.txt",
   "out": "ru/256-engine-2-p2331-2337.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 257,
@@ -3081,7 +3081,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/257-engine-2-p2338-2348.txt",
   "out": "ru/257-engine-2-p2338-2348.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 258,
@@ -3093,7 +3093,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/258-engine-2-p2349-2358.txt",
   "out": "ru/258-engine-2-p2349-2358.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 259,
@@ -3105,7 +3105,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/259-engine-2-p2359-2369.txt",
   "out": "ru/259-engine-2-p2359-2369.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 260,
@@ -3117,7 +3117,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/260-engine-2-p2370-2378.txt",
   "out": "ru/260-engine-2-p2370-2378.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 261,
@@ -3129,7 +3129,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/261-engine-2-p2379-2389.txt",
   "out": "ru/261-engine-2-p2379-2389.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 262,
@@ -3141,7 +3141,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/262-engine-2-p2390-2403.txt",
   "out": "ru/262-engine-2-p2390-2403.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 263,
@@ -3153,7 +3153,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/263-engine-2-p2404-2411.txt",
   "out": "ru/263-engine-2-p2404-2411.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 264,
@@ -3165,7 +3165,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/264-engine-2-p2412-2422.txt",
   "out": "ru/264-engine-2-p2412-2422.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 265,
@@ -3177,7 +3177,7 @@
   "head": "2. Diagnostic Trouble Code (DTC) Detecting Criteria",
   "src": "src/265-engine-2-p2423-2424.txt",
   "out": "ru/265-engine-2-p2423-2424.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 266,
@@ -3189,7 +3189,7 @@
   "head": "2. AT Shift Lock Control System",
   "src": "src/266-transmission-p2425-2438.txt",
   "out": "ru/266-transmission-p2425-2438.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 267,
@@ -3201,7 +3201,7 @@
   "head": "3. Select Lever",
   "src": "src/267-transmission-p2439-2445.txt",
   "out": "ru/267-transmission-p2439-2445.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 268,
@@ -3213,7 +3213,7 @@
   "head": "4. Select Cable",
   "src": "src/268-transmission-p2446-2450.txt",
   "out": "ru/268-transmission-p2446-2450.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 269,
@@ -3225,7 +3225,7 @@
   "head": "6. Body Integrated Unit",
   "src": "src/269-transmission-p2451-2456.txt",
   "out": "ru/269-transmission-p2451-2456.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 270,
@@ -3237,7 +3237,7 @@
   "head": "8. General Diagnostic Table",
   "src": "src/270-transmission-p2457-2464.txt",
   "out": "ru/270-transmission-p2457-2464.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 271,
@@ -3249,7 +3249,7 @@
   "head": "1. General Description",
   "src": "src/271-transmission-p2465-2476.txt",
   "out": "ru/271-transmission-p2465-2476.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 272,
@@ -3261,7 +3261,7 @@
   "head": "2. Automatic Transmission Fluid",
   "src": "src/272-transmission-p2477-2492.txt",
   "out": "ru/272-transmission-p2477-2492.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 273,
@@ -3273,7 +3273,7 @@
   "head": "5. Stall Test",
   "src": "src/273-transmission-p2493-2496.txt",
   "out": "ru/273-transmission-p2493-2496.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 274,
@@ -3285,7 +3285,7 @@
   "head": "8. Transfer Clutch Pressure Test",
   "src": "src/274-transmission-p2497-2499.txt",
   "out": "ru/274-transmission-p2497-2499.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 275,
@@ -3297,7 +3297,7 @@
   "head": "9. Automatic Transmission Assembly",
   "src": "src/275-transmission-p2500-2509.txt",
   "out": "ru/275-transmission-p2500-2509.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 276,
@@ -3309,7 +3309,7 @@
   "head": "10. Transmission Mounting System",
   "src": "src/276-transmission-p2510-2513.txt",
   "out": "ru/276-transmission-p2510-2513.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 277,
@@ -3321,7 +3321,7 @@
   "head": "13. Inhibitor Switch",
   "src": "src/277-transmission-p2514-2517.txt",
   "out": "ru/277-transmission-p2514-2517.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 278,
@@ -3333,7 +3333,7 @@
   "head": "15. Torque Converter Turbine Speed Sensor",
   "src": "src/278-transmission-p2518-2524.txt",
   "out": "ru/278-transmission-p2518-2524.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 279,
@@ -3345,7 +3345,7 @@
   "head": "18. Air Bleeding of Control Valve",
   "src": "src/279-transmission-p2525-2530.txt",
   "out": "ru/279-transmission-p2525-2530.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 280,
@@ -3357,7 +3357,7 @@
   "head": "21. Air Breather Hose",
   "src": "src/280-transmission-p2531-2535.txt",
   "out": "ru/280-transmission-p2531-2535.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 281,
@@ -3369,7 +3369,7 @@
   "head": "26. Transfer Clutch",
   "src": "src/281-transmission-p2536-2542.txt",
   "out": "ru/281-transmission-p2536-2542.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 282,
@@ -3381,7 +3381,7 @@
   "head": "27. Reduction Driven Gear",
   "src": "src/282-transmission-p2543-2547.txt",
   "out": "ru/282-transmission-p2543-2547.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 283,
@@ -3393,7 +3393,7 @@
   "head": "31. Oil Pump Housing",
   "src": "src/283-transmission-p2548-2555.txt",
   "out": "ru/283-transmission-p2548-2555.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 284,
@@ -3405,7 +3405,7 @@
   "head": "32. Drive Pinion Shaft Assembly",
   "src": "src/284-transmission-p2556-2561.txt",
   "out": "ru/284-transmission-p2556-2561.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 285,
@@ -3417,7 +3417,7 @@
   "head": "33. Front Differential Assembly",
   "src": "src/285-transmission-p2562-2567.txt",
   "out": "ru/285-transmission-p2562-2567.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 286,
@@ -3429,7 +3429,7 @@
   "head": "34. AT Main Case",
   "src": "src/286-transmission-p2568-2573.txt",
   "out": "ru/286-transmission-p2568-2573.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 287,
@@ -3441,7 +3441,7 @@
   "head": "34. AT Main Case",
   "src": "src/287-transmission-p2574-2583.txt",
   "out": "ru/287-transmission-p2574-2583.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 288,
@@ -3453,7 +3453,7 @@
   "head": "34. AT Main Case",
   "src": "src/288-transmission-p2584-2592.txt",
   "out": "ru/288-transmission-p2584-2592.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 289,
@@ -3465,7 +3465,7 @@
   "head": "AUTOMATIC TRANSMISSION (DIAGNOSTICS) 4AT(diag)",
   "src": "src/289-transmission-p2593-2598.txt",
   "out": "ru/289-transmission-p2593-2598.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 290,
@@ -3477,7 +3477,7 @@
   "head": "3. General Description",
   "src": "src/290-transmission-p2599-2602.txt",
   "out": "ru/290-transmission-p2599-2602.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 291,
@@ -3489,7 +3489,7 @@
   "head": "6. Subaru Select Monitor",
   "src": "src/291-transmission-p2603-2612.txt",
   "out": "ru/291-transmission-p2603-2612.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 292,
@@ -3501,7 +3501,7 @@
   "head": "12. AT OIL TEMP Warning Light Display",
   "src": "src/292-transmission-p2613-2619.txt",
   "out": "ru/292-transmission-p2613-2619.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 293,
@@ -3513,7 +3513,7 @@
   "head": "14. Diagnostic Procedure for Subaru Select Monitor Communication",
   "src": "src/293-transmission-p2620-2625.txt",
   "out": "ru/293-transmission-p2620-2625.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 294,
@@ -3525,7 +3525,7 @@
   "head": "15. List of Diagnostic Trouble Code (DTC)",
   "src": "src/294-transmission-p2626-2629.txt",
   "out": "ru/294-transmission-p2626-2629.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 295,
@@ -3537,7 +3537,7 @@
   "head": "16. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/295-transmission-p2630-2631.txt",
   "out": "ru/295-transmission-p2630-2631.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 296,
@@ -3549,7 +3549,7 @@
   "head": "16. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/296-transmission-p2632-2637.txt",
   "out": "ru/296-transmission-p2632-2637.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 297,
@@ -3561,7 +3561,7 @@
   "head": "16. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/297-transmission-p2638-2646.txt",
   "out": "ru/297-transmission-p2638-2646.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 298,
@@ -3573,7 +3573,7 @@
   "head": "16. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/298-transmission-p2647-2655.txt",
   "out": "ru/298-transmission-p2647-2655.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 299,
@@ -3585,7 +3585,7 @@
   "head": "16. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/299-transmission-p2656-2662.txt",
   "out": "ru/299-transmission-p2656-2662.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 300,
@@ -3597,7 +3597,7 @@
   "head": "16. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/300-transmission-p2663-2669.txt",
   "out": "ru/300-transmission-p2663-2669.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 301,
@@ -3609,7 +3609,7 @@
   "head": "17. Diagnostic Procedure without Diagnostic Trouble Code (DTC)",
   "src": "src/301-transmission-p2670-2675.txt",
   "out": "ru/301-transmission-p2670-2675.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 302,
@@ -3621,7 +3621,7 @@
   "head": "17. Diagnostic Procedure without Diagnostic Trouble Code (DTC)",
   "src": "src/302-transmission-p2676-2681.txt",
   "out": "ru/302-transmission-p2676-2681.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 303,
@@ -3633,7 +3633,7 @@
   "head": "18. Diagnostics with Phenomenon",
   "src": "src/303-transmission-p2682-2689.txt",
   "out": "ru/303-transmission-p2682-2689.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 304,
@@ -3645,7 +3645,7 @@
   "head": "1. General Description",
   "src": "src/304-transmission-p2690-2703.txt",
   "out": "ru/304-transmission-p2690-2703.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 305,
@@ -3657,7 +3657,7 @@
   "head": "2. Transmission Gear Oil",
   "src": "src/305-transmission-p2704-2711.txt",
   "out": "ru/305-transmission-p2704-2711.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 306,
@@ -3669,7 +3669,7 @@
   "head": "4. Transmission Mounting System",
   "src": "src/306-transmission-p2712-2719.txt",
   "out": "ru/306-transmission-p2712-2719.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 307,
@@ -3681,7 +3681,7 @@
   "head": "7. Switches and Harness",
   "src": "src/307-transmission-p2720-2723.txt",
   "out": "ru/307-transmission-p2720-2723.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 308,
@@ -3693,7 +3693,7 @@
   "head": "10. Transfer Drive Gear",
   "src": "src/308-transmission-p2724-2732.txt",
   "out": "ru/308-transmission-p2724-2732.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 309,
@@ -3705,7 +3705,7 @@
   "head": "13. Reverse Check Sleeve",
   "src": "src/309-transmission-p2733-2737.txt",
   "out": "ru/309-transmission-p2733-2737.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 310,
@@ -3717,7 +3717,7 @@
   "head": "15. Main Shaft Assembly for Single-Range",
   "src": "src/310-transmission-p2738-2744.txt",
   "out": "ru/310-transmission-p2738-2744.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 311,
@@ -3729,7 +3729,7 @@
   "head": "16. Drive Pinion Shaft Assembly",
   "src": "src/311-transmission-p2745-2749.txt",
   "out": "ru/311-transmission-p2745-2749.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 312,
@@ -3741,7 +3741,7 @@
   "head": "16. Drive Pinion Shaft Assembly",
   "src": "src/312-transmission-p2750-2757.txt",
   "out": "ru/312-transmission-p2750-2757.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 313,
@@ -3753,7 +3753,7 @@
   "head": "18. Reverse Idler Gear",
   "src": "src/313-transmission-p2758-2767.txt",
   "out": "ru/313-transmission-p2758-2767.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 314,
@@ -3765,7 +3765,7 @@
   "head": "20. General Diagnostic Table",
   "src": "src/314-transmission-p2768-2773.txt",
   "out": "ru/314-transmission-p2768-2773.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 315,
@@ -3777,7 +3777,7 @@
   "head": "1. General Description",
   "src": "src/315-transmission-p2774-2777.txt",
   "out": "ru/315-transmission-p2774-2777.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 316,
@@ -3789,7 +3789,7 @@
   "head": "3. Flywheel",
   "src": "src/316-transmission-p2778-2787.txt",
   "out": "ru/316-transmission-p2778-2787.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 317,
@@ -3801,7 +3801,7 @@
   "head": "6. Master Cylinder",
   "src": "src/317-transmission-p2788-2792.txt",
   "out": "ru/317-transmission-p2788-2792.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 318,
@@ -3813,7 +3813,7 @@
   "head": "10. Clutch Pedal",
   "src": "src/318-transmission-p2793-2797.txt",
   "out": "ru/318-transmission-p2793-2797.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 319,
@@ -3825,7 +3825,7 @@
   "head": "11. Clutch Switch",
   "src": "src/319-transmission-p2798-2801.txt",
   "out": "ru/319-transmission-p2798-2801.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 320,
@@ -3837,7 +3837,7 @@
   "head": "12. General Diagnostic Table",
   "src": "src/320-transmission-p2802-2806.txt",
   "out": "ru/320-transmission-p2802-2806.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 321,
@@ -3849,7 +3849,7 @@
   "head": "2. Wheel Alignment",
   "src": "src/321-chassis-p2807-2814.txt",
   "out": "ru/321-chassis-p2807-2814.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 322,
@@ -3861,7 +3861,7 @@
   "head": "3. Front Crossmember Support Plate",
   "src": "src/322-chassis-p2815-2821.txt",
   "out": "ru/322-chassis-p2815-2821.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 323,
@@ -3873,7 +3873,7 @@
   "head": "7. Front Strut",
   "src": "src/323-chassis-p2822-2828.txt",
   "out": "ru/323-chassis-p2822-2828.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 324,
@@ -3885,7 +3885,7 @@
   "head": "9. General Diagnostic Table",
   "src": "src/324-chassis-p2829-2833.txt",
   "out": "ru/324-chassis-p2829-2833.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 325,
@@ -3897,7 +3897,7 @@
   "head": "2. Wheel Alignment",
   "src": "src/325-chassis-p2834-2841.txt",
   "out": "ru/325-chassis-p2834-2841.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 326,
@@ -3909,7 +3909,7 @@
   "head": "7. Front Lateral Link",
   "src": "src/326-chassis-p2842-2848.txt",
   "out": "ru/326-chassis-p2842-2848.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 327,
@@ -3921,7 +3921,7 @@
   "head": "WHEEL AND TIRE SYSTEM WT",
   "src": "src/327-chassis-p2849-2854.txt",
   "out": "ru/327-chassis-p2849-2854.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 328,
@@ -3933,7 +3933,7 @@
   "head": "5. Tire Pressure Monitoring System",
   "src": "src/328-chassis-p2855-2862.txt",
   "out": "ru/328-chassis-p2855-2862.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 329,
@@ -3945,7 +3945,7 @@
   "head": "1. Basic Diagnostic Procedure",
   "src": "src/329-chassis-p2863-2867.txt",
   "out": "ru/329-chassis-p2863-2867.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 330,
@@ -3957,7 +3957,7 @@
   "head": "5. Subaru Select Monitor",
   "src": "src/330-chassis-p2868-2872.txt",
   "out": "ru/330-chassis-p2868-2872.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 331,
@@ -3969,7 +3969,7 @@
   "head": "7. Clear Memory Mode",
   "src": "src/331-chassis-p2873-2876.txt",
   "out": "ru/331-chassis-p2873-2876.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 332,
@@ -3981,7 +3981,7 @@
   "head": "13. List of Diagnostic Trouble Code (DTC)",
   "src": "src/332-chassis-p2877-2886.txt",
   "out": "ru/332-chassis-p2877-2886.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 333,
@@ -3993,7 +3993,7 @@
   "head": "14. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/333-chassis-p2887-2893.txt",
   "out": "ru/333-chassis-p2887-2893.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 334,
@@ -4005,7 +4005,7 @@
   "head": "15. General Diagnostic Table",
   "src": "src/334-chassis-p2894-2898.txt",
   "out": "ru/334-chassis-p2894-2898.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 335,
@@ -4017,7 +4017,7 @@
   "head": "1. General Description",
   "src": "src/335-chassis-p2899-2912.txt",
   "out": "ru/335-chassis-p2899-2912.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 336,
@@ -4029,7 +4029,7 @@
   "head": "4. Rear Differential",
   "src": "src/336-chassis-p2913-2923.txt",
   "out": "ru/336-chassis-p2913-2923.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 337,
@@ -4041,7 +4041,7 @@
   "head": "4. Rear Differential",
   "src": "src/337-chassis-p2924-2931.txt",
   "out": "ru/337-chassis-p2924-2931.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 338,
@@ -4053,7 +4053,7 @@
   "head": "5. Rear Differential Front Oil Seal",
   "src": "src/338-chassis-p2932-2937.txt",
   "out": "ru/338-chassis-p2932-2937.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 339,
@@ -4065,7 +4065,7 @@
   "head": "9. General Diagnostic Table",
   "src": "src/339-chassis-p2938-2945.txt",
   "out": "ru/339-chassis-p2938-2945.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 340,
@@ -4077,7 +4077,7 @@
   "head": "5. Oil Seal",
   "src": "src/340-chassis-p2946-2953.txt",
   "out": "ru/340-chassis-p2946-2953.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 341,
@@ -4089,7 +4089,7 @@
   "head": "2. Propeller Shaft",
   "src": "src/341-chassis-p2954-2969.txt",
   "out": "ru/341-chassis-p2954-2969.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 342,
@@ -4101,7 +4101,7 @@
   "head": "4. Front Hub Unit Bearing",
   "src": "src/342-chassis-p2970-2976.txt",
   "out": "ru/342-chassis-p2970-2976.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 343,
@@ -4113,7 +4113,7 @@
   "head": "6. Rear Hub Unit Bearing",
   "src": "src/343-chassis-p2977-2982.txt",
   "out": "ru/343-chassis-p2977-2982.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 344,
@@ -4125,7 +4125,7 @@
   "head": "8. Rear Drive Shaft",
   "src": "src/344-chassis-p2983-2990.txt",
   "out": "ru/344-chassis-p2983-2990.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 345,
@@ -4137,7 +4137,7 @@
   "head": "9. General Diagnostic Table",
   "src": "src/345-chassis-p2991-2995.txt",
   "out": "ru/345-chassis-p2991-2995.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 346,
@@ -4149,7 +4149,7 @@
   "head": "2. VDC Control Module and Hydraulic Control Unit (VDCCM&H/U)",
   "src": "src/346-chassis-p2996-3002.txt",
   "out": "ru/346-chassis-p2996-3002.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 347,
@@ -4161,7 +4161,7 @@
   "head": "2. VDC Control Module and Hydraulic Control Unit (VDCCM&H/U)",
   "src": "src/347-chassis-p3003-3007.txt",
   "out": "ru/347-chassis-p3003-3007.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 348,
@@ -4173,7 +4173,7 @@
   "head": "4. VDC Sequence Control",
   "src": "src/348-chassis-p3008-3011.txt",
   "out": "ru/348-chassis-p3008-3011.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 349,
@@ -4185,7 +4185,7 @@
   "head": "6. Steering Angle Sensor",
   "src": "src/349-chassis-p3012-3016.txt",
   "out": "ru/349-chassis-p3012-3016.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 350,
@@ -4197,7 +4197,7 @@
   "head": "9. Front Magnetic Encoder",
   "src": "src/350-chassis-p3017-3021.txt",
   "out": "ru/350-chassis-p3017-3021.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 351,
@@ -4209,7 +4209,7 @@
   "head": "2. Check List for Interview",
   "src": "src/351-chassis-p3022-3027.txt",
   "out": "ru/351-chassis-p3022-3027.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 352,
@@ -4221,7 +4221,7 @@
   "head": "4. Electrical Component Location",
   "src": "src/352-chassis-p3028-3033.txt",
   "out": "ru/352-chassis-p3028-3033.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 353,
@@ -4233,7 +4233,7 @@
   "head": "6. Subaru Select Monitor",
   "src": "src/353-chassis-p3034-3042.txt",
   "out": "ru/353-chassis-p3034-3042.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 354,
@@ -4245,7 +4245,7 @@
   "head": "7. Read Diagnostic Trouble Code (DTC)",
   "src": "src/354-chassis-p3043-3046.txt",
   "out": "ru/354-chassis-p3043-3046.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 355,
@@ -4257,7 +4257,7 @@
   "head": "10. Warning Light Illumination Pattern",
   "src": "src/355-chassis-p3047-3055.txt",
   "out": "ru/355-chassis-p3047-3055.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 356,
@@ -4269,7 +4269,7 @@
   "head": "11. List of Diagnostic Trouble Code (DTC)",
   "src": "src/356-chassis-p3056-3060.txt",
   "out": "ru/356-chassis-p3056-3060.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 357,
@@ -4281,7 +4281,7 @@
   "head": "12. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/357-chassis-p3061-3068.txt",
   "out": "ru/357-chassis-p3061-3068.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 358,
@@ -4293,7 +4293,7 @@
   "head": "12. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/358-chassis-p3069-3076.txt",
   "out": "ru/358-chassis-p3069-3076.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 359,
@@ -4305,7 +4305,7 @@
   "head": "12. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/359-chassis-p3077-3085.txt",
   "out": "ru/359-chassis-p3077-3085.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 360,
@@ -4317,7 +4317,7 @@
   "head": "12. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/360-chassis-p3086-3094.txt",
   "out": "ru/360-chassis-p3086-3094.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 361,
@@ -4329,7 +4329,7 @@
   "head": "12. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/361-chassis-p3095-3103.txt",
   "out": "ru/361-chassis-p3095-3103.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 362,
@@ -4341,7 +4341,7 @@
   "head": "12. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/362-chassis-p3104-3113.txt",
   "out": "ru/362-chassis-p3104-3113.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 363,
@@ -4353,7 +4353,7 @@
   "head": "12. Diagnostic Procedure with Diagnostic Trouble Code (DTC)",
   "src": "src/363-chassis-p3114-3121.txt",
   "out": "ru/363-chassis-p3114-3121.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 364,
@@ -4365,7 +4365,7 @@
   "head": "13. General Diagnostic Table",
   "src": "src/364-chassis-p3122-3130.txt",
   "out": "ru/364-chassis-p3122-3130.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 365,
@@ -4377,7 +4377,7 @@
   "head": "BRAKE BR",
   "src": "src/365-chassis-p3131-3134.txt",
   "out": "ru/365-chassis-p3131-3134.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 366,
@@ -4389,7 +4389,7 @@
   "head": "2. Front Brake Pad",
   "src": "src/366-chassis-p3135-3145.txt",
   "out": "ru/366-chassis-p3135-3145.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 367,
@@ -4401,7 +4401,7 @@
   "head": "5. Rear Brake Pad",
   "src": "src/367-chassis-p3146-3152.txt",
   "out": "ru/367-chassis-p3146-3152.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 368,
@@ -4413,7 +4413,7 @@
   "head": "8. Master Cylinder",
   "src": "src/368-chassis-p3153-3159.txt",
   "out": "ru/368-chassis-p3153-3159.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 369,
@@ -4425,7 +4425,7 @@
   "head": "10. Brake Fluid",
   "src": "src/369-chassis-p3160-3165.txt",
   "out": "ru/369-chassis-p3160-3165.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 370,
@@ -4437,7 +4437,7 @@
   "head": "13. Brake Pipe",
   "src": "src/370-chassis-p3166-3170.txt",
   "out": "ru/370-chassis-p3166-3170.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 371,
@@ -4449,7 +4449,7 @@
   "head": "16. General Diagnostic Table",
   "src": "src/371-chassis-p3171-3175.txt",
   "out": "ru/371-chassis-p3171-3175.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 372,

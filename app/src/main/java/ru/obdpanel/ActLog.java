@@ -17,15 +17,25 @@ import java.util.Locale;
  * <p>
  * Пишется сам, с момента запуска приложения — включать ничего не надо. Каждая строка сразу
  * сбрасывается на диск, поэтому запись не теряется, если магнитолу выключили вместе с зажиганием
- * или приложение упало. Файл один и тот же, при новом запуске он продолжается (с отметкой
- * «ЗАПУСК»), поэтому за вечер подстроек получается один файл на всё. Когда файл перерастает
- * {@link #MAX_BYTES}, начало отрезается, а конец сохраняется.
+ * или приложение упало.
+ * <p>
+ * <b>Один файл на одну прошивку.</b> Имя файла содержит версию: {@code obd-panel-1.72.log}. Внутри
+ * одной версии журнал продолжается между запусками (с отметкой «ЗАПУСК»), поэтому за вечер
+ * подстроек выходит один файл. Новая сборка — новый файл, и старые записи с ним не смешиваются:
+ * на разбор всегда нужен файл с номером той версии, которая стоит на магнитоле. Когда файл
+ * перерастает {@link #MAX_BYTES}, начало отрезается, а конец сохраняется.
  */
 public final class ActLog {
     private static final long MAX_BYTES = 768 * 1024;
     private static final int KEEP_BYTES = 384 * 1024;
     private static final int TAIL_LINES = 400;
-    public static final String FILE_NAME = "obd-panel-actions.log";
+    /** Сколько журналов прошлых версий держать во внутренней памяти, кроме текущего. */
+    private static final int KEEP_OLD_FILES = 2;
+    public static final String FILE_PREFIX = "obd-panel-";
+    public static final String FILE_SUFFIX = ".log";
+
+    /** Имя файла текущей прошивки, например {@code obd-panel-1.72.log}. */
+    private static String fileName = FILE_PREFIX + "actions" + FILE_SUFFIX;
 
     private static final ArrayDeque<String> tail = new ArrayDeque<>();
     private static final SimpleDateFormat FMT = new SimpleDateFormat("dd.MM HH:mm:ss.SSS", Locale.US);
@@ -34,19 +44,29 @@ public final class ActLog {
     private ActLog() {
     }
 
-    /** Вызывается первым делом при запуске: находит файл, обрезает его, если разросся, и пишет шапку. */
-    public static synchronized void init(Context ctx, String header) {
+    /**
+     * Вызывается первым делом при запуске: заводит файл этой версии, обрезает его, если разросся,
+     * убирает лишние журналы прошлых версий и пишет шапку.
+     */
+    public static synchronized void init(Context ctx, String version, String header) {
         try {
+            fileName = FILE_PREFIX + version + FILE_SUFFIX;
             File dir = ctx.getExternalFilesDir(null);
             if (dir == null) dir = ctx.getFilesDir();
             if (dir != null && !dir.exists()) dir.mkdirs();
-            file = new File(dir, FILE_NAME);
+            file = new File(dir, fileName);
+            dropOldFiles(dir);
             trimIfBig();
         } catch (Throwable t) {
             file = null;
         }
         add("");
         add("===== ЗАПУСК ===== " + header);
+    }
+
+    /** Имя файла журнала этой прошивки — его и надо забрать с флешки на разбор. */
+    public static synchronized String fileName() {
+        return fileName;
     }
 
     /** Путь к файлу журнала — показываем в диалоге, чтобы файл можно было найти вручную. */
@@ -135,6 +155,33 @@ public final class ActLog {
             }
             if (prev != null) prev.uncaughtException(thread, ex);
         });
+    }
+
+    /**
+     * Внутри приложения держим журнал текущей версии и пару прошлых — на случай, если копию с
+     * флешки ещё не забрали. Всё, что старше, удаляем: место на магнитоле не бесконечное, а старые
+     * записи только мешают искать нужное.
+     */
+    private static void dropOldFiles(File dir) {
+        try {
+            File[] all = dir.listFiles();
+            if (all == null) return;
+            java.util.List<File> old = new java.util.ArrayList<>();
+            for (File f : all) {
+                String n = f.getName();
+                if (n.equals(fileName)) continue;
+                if (n.equals(FILE_PREFIX + "actions" + FILE_SUFFIX)) {
+                    // имя до версии 1.72: журнал всех прошивок вперемешку, он и был проблемой
+                    f.delete();
+                    continue;
+                }
+                if (n.startsWith(FILE_PREFIX) && n.endsWith(FILE_SUFFIX)) old.add(f);
+            }
+            if (old.size() <= KEEP_OLD_FILES) return;
+            java.util.Collections.sort(old, (a, b) -> Long.compare(b.lastModified(), a.lastModified()));
+            for (int i = KEEP_OLD_FILES; i < old.size(); i++) old.get(i).delete();
+        } catch (Throwable ignored) {
+        }
     }
 
     /** Если файл разросся — оставляем только конец, начало отрезаем. */
