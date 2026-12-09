@@ -565,6 +565,203 @@ public class SsmLink implements CarLink {
                 + "Коды исчезнут после того, как зажигание побудет выключенным несколько секунд.";
     }
 
+    // ---------- проверка машины по полному справочнику ----------
+
+    /**
+     * Сколько адресов просим за один запрос. В пакете SSM длина тела — один байт, по три байта на
+     * адрес, поэтому физический предел около восьмидесяти; берём с запасом, чтобы не ловить обрывы
+     * на длинных ответах.
+     */
+    private static final int SCAN_BATCH = 48;
+    /** Пауза между двумя проходами: за неё живое показание успевает измениться. */
+    private static final long SCAN_GAP_MS = 700;
+
+    public String romId() {
+        return romId;
+    }
+
+    /**
+     * Бит возможностей. Байты нумеруются с восьмого (так в определениях RomRaider и в FreeSSM),
+     * поэтому индекс в массиве — номер байта минус восемь. Если бита у записи нет, считаем, что
+     * параметр есть: лучше показать его со состоянием «не отвечает», чем молча спрятать.
+     */
+    private static boolean capOk(byte[] c, int capByte, int bit) {
+        if (capByte < 0 || bit < 0) return true;
+        int idx = capByte - 8;
+        return idx >= 0 && idx < c.length && ((c[idx] >> bit) & 1) == 1;
+    }
+
+    private byte[] capsFor(int target) {
+        return (target & SsmDefs.TCU) != 0 && (target & SsmDefs.ECU) == 0 ? tcuCaps : caps;
+    }
+
+    /** Склеивает прочитанные байты параметра в одно сырое число (старший байт первым). */
+    private static double raw(int[] bytes) {
+        long v = 0;
+        for (int b : bytes) v = (v << 8) | (b & 0xFF);
+        return v;
+    }
+
+    private static boolean allOnes(int[] bytes) {
+        for (int b : bytes) if ((b & 0xFF) != 0xFF) return false;
+        return bytes.length > 0;
+    }
+
+    /** Один проход по списку адресов пачками. null в значении — блок не ответил на эту пачку. */
+    private Integer[] readMany(List<Integer> addrs, int dest, int[] readCounter) throws IOException {
+        Integer[] out = new Integer[addrs.size()];
+        for (int from = 0; from < addrs.size(); from += SCAN_BATCH) {
+            int to = Math.min(addrs.size(), from + SCAN_BATCH);
+            int[] batch = new int[to - from];
+            for (int i = from; i < to; i++) batch[i - from] = addrs.get(i);
+            byte[] got = ssm.read(batch, dest);
+            readCounter[0] += batch.length;
+            if (got != null) {
+                for (int i = 0; i < batch.length && i < got.length; i++) out[from + i] = got[i] & 0xFF;
+            }
+            gap();
+        }
+        return out;
+    }
+
+    /**
+     * Опрашивает всё, что машина объявила своим, и возвращает состояние каждой записи справочника.
+     * Делает два прохода с паузой — только так отличается «параметр стоит на месте» от «параметр
+     * живой»: по одному замеру скорость на стоянке и неработающий датчик выглядят одинаково.
+     */
+    public SsmScan scan(SsmDefs.Pack p) throws IOException {
+        long started = System.currentTimeMillis();
+        SsmScan out = new SsmScan();
+        out.romId = romId;
+        out.source = p.source;
+        int[] reads = {0};
+
+        // 1. Раскладываем поддержанные записи по адресам, отдельно двигатель и коробка.
+        List<SsmDefs.Def> want = new ArrayList<>();
+        List<Integer> ecuAddrs = new ArrayList<>(), tcuAddrs = new ArrayList<>();
+        List<int[]> slots = new ArrayList<>();   // {0 — ЭБУ или 1 — АКПП, место первого байта}
+        for (SsmDefs.Def d : p.params) {
+            if (d.derived()) continue;
+            if (!capOk(capsFor(d.target), d.capByte, d.capBit)) continue;
+            boolean toTcu = (d.target & SsmDefs.ECU) == 0;
+            if (toTcu && tcuCaps == null) continue;
+            List<Integer> dst = toTcu ? tcuAddrs : ecuAddrs;
+            slots.add(new int[]{toTcu ? 1 : 0, dst.size()});
+            for (int k = 0; k < d.len; k++) dst.add(d.addr + k);
+            want.add(d);
+        }
+        // Переключатели: у каждого свой байт, одинаковые байты читаем один раз.
+        List<SsmDefs.Sw> wantSw = new ArrayList<>();
+        List<Integer> swSlots = new ArrayList<>();
+        for (SsmDefs.Sw w : p.switches) {
+            if (w.addr < 0 || w.bit < 0) continue;
+            if (!capOk(caps, w.capByte, w.bit)) continue;
+            int at = ecuAddrs.indexOf(w.addr);
+            if (at < 0) {
+                at = ecuAddrs.size();
+                ecuAddrs.add(w.addr);
+            }
+            swSlots.add(at);
+            wantSw.add(w);
+        }
+        // Расширенные — всегда у двигателя, бита возможностей у них нет: отбор был по ROM ID.
+        List<SsmDefs.Def> wantExt = new ArrayList<>();
+        List<Integer> extSlots = new ArrayList<>();
+        for (SsmDefs.Def d : p.extended) {
+            if (d.addr < 0) continue;
+            extSlots.add(ecuAddrs.size());
+            for (int k = 0; k < d.len; k++) ecuAddrs.add(d.addr + k);
+            wantExt.add(d);
+        }
+        log.add("проверка машины: адресов ЭБУ " + ecuAddrs.size() + ", АКПП " + tcuAddrs.size());
+
+        // 2. Два прохода.
+        Integer[] e1 = readMany(ecuAddrs, Ssm.ECU, reads);
+        Integer[] t1 = tcuAddrs.isEmpty() ? new Integer[0] : readMany(tcuAddrs, Ssm.TCU, reads);
+        try {
+            Thread.sleep(SCAN_GAP_MS);
+        } catch (InterruptedException ie) {
+            Thread.currentThread().interrupt();
+            throw new java.io.InterruptedIOException();
+        }
+        Integer[] e2 = readMany(ecuAddrs, Ssm.ECU, reads);
+        Integer[] t2 = tcuAddrs.isEmpty() ? new Integer[0] : readMany(tcuAddrs, Ssm.TCU, reads);
+
+        // 3. Складываем ответы в состояния.
+        for (int i = 0; i < want.size(); i++) {
+            SsmDefs.Def d = want.get(i);
+            int[] slot = slots.get(i);
+            Integer[] a = slot[0] == 1 ? t1 : e1, b = slot[0] == 1 ? t2 : e2;
+            out.params.add(row(d, a, b, slot[1], false));
+        }
+        for (SsmDefs.Def d : p.params) {
+            // расчётные (расход на сотню из скорости и расхода воздуха) считаются из других
+            // параметров, а не читаются с адреса — их в список проверки не ставим вовсе
+            if (d.derived()) continue;
+            if (capOk(capsFor(d.target), d.capByte, d.capBit)
+                    && !((d.target & SsmDefs.ECU) == 0 && tcuCaps == null)) continue;
+            out.params.add(new SsmScan.Row(d.id, d.name, d.unit, d.about,
+                    SsmScan.ABSENT, Double.NaN, false, false, false, d.dec()));
+        }
+        for (int i = 0; i < wantSw.size(); i++) {
+            SsmDefs.Sw w = wantSw.get(i);
+            int at = swSlots.get(i);
+            Integer v1 = at < e1.length ? e1[at] : null, v2 = at < e2.length ? e2[at] : null;
+            int st;
+            boolean on = false;
+            if (v1 == null && v2 == null) {
+                st = SsmScan.SILENT;
+            } else {
+                int v = v2 != null ? v2 : v1;
+                on = ((v >> w.bit) & 1) == 1;
+                boolean changed = v1 != null && v2 != null
+                        && (((v1 >> w.bit) & 1) != ((v2 >> w.bit) & 1));
+                st = changed || on ? SsmScan.DATA : SsmScan.IDLE;
+            }
+            out.switches.add(new SsmScan.Row(w.id, w.name, "", "", st, Double.NaN, on, true, false, 0));
+        }
+        for (SsmDefs.Sw w : p.switches) {
+            if (w.addr >= 0 && w.bit >= 0 && capOk(caps, w.capByte, w.bit)) continue;
+            out.switches.add(new SsmScan.Row(w.id, w.name, "", "",
+                    SsmScan.ABSENT, Double.NaN, false, true, false, 0));
+        }
+        for (int i = 0; i < wantExt.size(); i++) {
+            out.extended.add(row(wantExt.get(i), e1, e2, extSlots.get(i), true));
+        }
+
+        out.reads = reads[0];
+        out.tookMs = System.currentTimeMillis() - started;
+        log.add("проверка машины закончена: " + out.summary());
+        return out;
+    }
+
+    /** Состояние одной числовой записи по двум проходам. */
+    private static SsmScan.Row row(SsmDefs.Def d, Integer[] a, Integer[] b, int at, boolean ext) {
+        int[] r1 = new int[d.len], r2 = new int[d.len];
+        boolean have1 = true, have2 = true;
+        for (int k = 0; k < d.len; k++) {
+            Integer x = at + k < a.length ? a[at + k] : null;
+            Integer y = at + k < b.length ? b[at + k] : null;
+            if (x == null) have1 = false;
+            else r1[k] = x;
+            if (y == null) have2 = false;
+            else r2[k] = y;
+        }
+        if (!have1 && !have2) {
+            return new SsmScan.Row(d.id, d.name, d.unit, d.about, SsmScan.SILENT,
+                    Double.NaN, false, false, ext, d.dec());
+        }
+        int[] last = have2 ? r2 : r1;
+        if (allOnes(last)) {
+            return new SsmScan.Row(d.id, d.name, d.unit, d.about, SsmScan.SILENT,
+                    Double.NaN, false, false, ext, d.dec());
+        }
+        double v = SsmDefs.value(d.expr, raw(last));
+        boolean moved = have1 && have2 && raw(r1) != raw(r2);
+        int st = moved || raw(last) != 0 ? SsmScan.DATA : SsmScan.IDLE;
+        return new SsmScan.Row(d.id, d.name, d.unit, d.about, st, v, false, false, ext, d.dec());
+    }
+
     @Override
     public void close() {
         if (op != null) op.close();

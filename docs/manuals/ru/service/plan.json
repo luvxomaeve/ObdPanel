@@ -4485,7 +4485,7 @@
   "head": "2. Steering Wheel",
   "src": "src/374-chassis-p3185-3198.txt",
   "out": "ru/374-chassis-p3185-3198.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 375,
@@ -4497,7 +4497,7 @@
   "head": "5. Steering Gearbox",
   "src": "src/375-chassis-p3199-3203.txt",
   "out": "ru/375-chassis-p3199-3203.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 376,
@@ -4509,7 +4509,7 @@
   "head": "5. Steering Gearbox",
   "src": "src/376-chassis-p3204-3214.txt",
   "out": "ru/376-chassis-p3204-3214.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 377,
@@ -4521,7 +4521,7 @@
   "head": "6. Pipe Assembly",
   "src": "src/377-chassis-p3215-3221.txt",
   "out": "ru/377-chassis-p3215-3221.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 378,
@@ -4533,7 +4533,7 @@
   "head": "7. Oil Pump",
   "src": "src/378-chassis-p3222-3228.txt",
   "out": "ru/378-chassis-p3222-3228.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 379,
@@ -4545,7 +4545,7 @@
   "head": "8. Reservoir Tank",
   "src": "src/379-chassis-p3229-3235.txt",
   "out": "ru/379-chassis-p3229-3235.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 380,
@@ -4557,7 +4557,7 @@
   "head": "10. General Diagnostic Table",
   "src": "src/380-chassis-p3236-3240.txt",
   "out": "ru/380-chassis-p3236-3240.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 381,
@@ -4569,7 +4569,7 @@
   "head": "10. General Diagnostic Table",
   "src": "src/381-chassis-p3241-3244.txt",
   "out": "ru/381-chassis-p3241-3244.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 382,
@@ -4581,7 +4581,7 @@
   "head": "1. General Description",
   "src": "src/382-body-p3245-3257.txt",
   "out": "ru/382-body-p3245-3257.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 383,
@@ -4593,7 +4593,7 @@
   "head": "2. Air Conditioning System",
   "src": "src/383-body-p3258-3268.txt",
   "out": "ru/383-body-p3258-3268.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 384,
@@ -4605,7 +4605,7 @@
   "head": "6. Refrigerant Leak Check",
   "src": "src/384-body-p3269-3274.txt",
   "out": "ru/384-body-p3269-3274.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 385,
@@ -4617,7 +4617,7 @@
   "head": "12. Heater Core",
   "src": "src/385-body-p3275-3280.txt",
   "out": "ru/385-body-p3275-3280.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 386,
@@ -4629,7 +4629,7 @@
   "head": "17. Heater and Cooling Unit",
   "src": "src/386-body-p3281-3287.txt",
   "out": "ru/386-body-p3281-3287.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 387,
@@ -4641,7 +4641,7 @@
   "head": "19. Hose and Pipe",
   "src": "src/387-body-p3288-3294.txt",
   "out": "ru/387-body-p3288-3294.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 388,
@@ -4653,7 +4653,7 @@
   "head": "24. In-Vehicle Sensor (Auto A/C Model)",
   "src": "src/388-body-p3295-3300.txt",
   "out": "ru/388-body-p3295-3300.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 389,
@@ -4665,7 +4665,7 @@
   "head": "2. General Description",
   "src": "src/389-body-p3301-3310.txt",
   "out": "ru/389-body-p3301-3310.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 390,

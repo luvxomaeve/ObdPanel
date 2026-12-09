@@ -322,6 +322,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         ActLog.init(this, BuildConfig.VERSION_NAME, title() + ", " + Build.MANUFACTURER + " "
                 + Build.MODEL + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
+        loadPickedDefs();
         logSettingsSnapshot("настройки при запуске");
 
         root = new LinearLayout(this);
@@ -665,6 +666,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Фон панели (цвет, слой, прозрачность)", false, this::showPanelBgDialog);
         moreRow(box, pw, () -> NeedleGauge.outerGlow
                 ? "Подсветка вокруг прибора: включена" : "Подсветка вокруг прибора: выключена", true, this::toggleOuterGlow);
+        moreRow(box, pw, "Проверка машины (полный справочник)", false, this::startCarScan);
         moreRow(box, pw, "Журнал действий (для разбора)", false, this::showActLog);
         moreRow(box, pw, "Сохранить журнал обмена", false, this::saveLog);
         moreRow(box, pw, "Сохранить запись параметров", false, this::saveRecording);
@@ -2211,6 +2213,277 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private static boolean inDuty(int id) {
         for (int d : DUTY_PARAMS) if (d == id) return true;
         return false;
+    }
+
+    // ---------- проверка машины по полному справочнику RomRaider ----------
+
+    /** Последний результат проверки — чтобы открыть экран снова, не опрашивая машину заново. */
+    private SsmScan lastScan;
+    /** Отмеченные галочкой записи справочника (идентификаторы вида P12, S4, E36). */
+    private final Set<String> pickedDefs = new HashSet<>();
+    private AlertDialog scanWait;
+
+    private void loadPickedDefs() {
+        pickedDefs.clear();
+        String saved = prefs.getString("picked_defs", "");
+        for (String s : saved.split(",")) if (!s.trim().isEmpty()) pickedDefs.add(s.trim());
+    }
+
+    private void savePickedDefs() {
+        StringBuilder sb = new StringBuilder();
+        for (String s : pickedDefs) {
+            if (sb.length() > 0) sb.append(',');
+            sb.append(s);
+        }
+        prefs.edit().putString("picked_defs", sb.toString()).apply();
+    }
+
+    /**
+     * Запускает полный опрос машины. Занимает очередь обмена на несколько секунд (адресов
+     * несколько сотен, и каждый читается дважды), поэтому приборы на это время замирают — об этом
+     * честно сказано в диалоге, иначе человек решит, что программа повисла.
+     */
+    private void startCarScan() {
+        if (lastScan != null) {
+            showCarScan(lastScan);
+            return;
+        }
+        if (session == null || !session.isConnected()) {
+            toast("Нет связи с машиной — включите зажигание и дождитесь подключения");
+            return;
+        }
+        ActLog.tap("меню «⋮» → Проверка машины (полный справочник)");
+        scanWait = new AlertDialog.Builder(this)
+                .setTitle("Опрашиваю машину")
+                .setMessage("Читаю весь справочник: несколько сотен адресов, каждый по два раза — "
+                        + "иначе не отличить «параметра нет» от «параметр пока стоит».\n\n"
+                        + "Займёт секунд десять-двадцать, приборы на это время замрут. Это нормально.")
+                .setCancelable(false)
+                .show();
+        session.requestScan(rom -> SsmDefs.load(this, rom));
+    }
+
+    @Override
+    public void onScan(final SsmScan scan, final String error) {
+        runOnUiThread(() -> {
+            if (scanWait != null) {
+                try {
+                    scanWait.dismiss();
+                } catch (Exception ignored) {
+                }
+                scanWait = null;
+            }
+            if (scan == null) {
+                ActLog.act("проверка машины не удалась: " + error);
+                new AlertDialog.Builder(this)
+                        .setTitle("Проверка не прошла")
+                        .setMessage(error != null ? error : "машина не ответила")
+                        .setPositiveButton("Понятно", null)
+                        .show();
+                return;
+            }
+            lastScan = scan;
+            ActLog.act("проверка машины: " + scan.summary());
+            logScan(scan);
+            showCarScan(scan);
+        });
+    }
+
+    /** Весь результат — в журнал действий, чтобы его можно было забрать с флешки и разобрать. */
+    private void logScan(SsmScan s) {
+        ActLog.add("===== СПРАВОЧНИК МАШИНЫ =====");
+        ActLog.add("  ROM " + s.romId + ", источник: " + s.source);
+        ActLog.add("  " + s.summary());
+        logScanGroup("ПАРАМЕТРЫ", s.params);
+        logScanGroup("ПЕРЕКЛЮЧАТЕЛИ", s.switches);
+        logScanGroup("РАСШИРЕННЫЕ (по этой прошивке)", s.extended);
+        mirrorActLog();
+    }
+
+    private void logScanGroup(String title, List<SsmScan.Row> rows) {
+        ActLog.add("  --- " + title + " ---");
+        for (SsmScan.Row r : rows) {
+            if (r.status == SsmScan.ABSENT) continue;
+            ActLog.add("  " + r.id + " " + r.name + ": " + r.statusText()
+                    + (Double.isNaN(r.value) ? (r.isSwitch ? (r.on ? " (включён)" : " (выключен)") : "")
+                    : " = " + String.format(Locale.US, "%." + r.dec + "f", r.value) + " " + r.unit));
+        }
+        // чего у машины нет — одной строкой, чтобы не раздувать журнал на сотню строк
+        StringBuilder absent = new StringBuilder();
+        for (SsmScan.Row r : rows) {
+            if (r.status != SsmScan.ABSENT) continue;
+            if (absent.length() > 0) absent.append(", ");
+            absent.append(r.id);
+        }
+        if (absent.length() > 0) ActLog.add("  нет у этой машины: " + absent);
+    }
+
+    private static int scanColor(int status) {
+        switch (status) {
+            case SsmScan.DATA:
+                return 0xFF7BD88F;
+            case SsmScan.IDLE:
+                return 0xFFFFB84D;
+            case SsmScan.SILENT:
+                return 0xFFFF6B6B;
+            default:
+                return 0xFF5E6872;
+        }
+    }
+
+    /** Три вкладки — ровно по трём разным природам записей: числа, биты и привязанные к прошивке. */
+    private void showCarScan(final SsmScan s) {
+        final int[] tab = {0};
+        final boolean[] onlyLive = {true};
+        final LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(dp(14), dp(10), dp(14), dp(10));
+
+        final LinearLayout tabs = new LinearLayout(this);
+        final TextView t0 = auditTab("Параметры");
+        final TextView t1 = auditTab("Переключатели");
+        final TextView t2 = auditTab("Расширенные");
+        tabs.addView(t0);
+        tabs.addView(t1);
+        tabs.addView(t2);
+        box.addView(tabs);
+
+        final TextView head = new TextView(this);
+        head.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        head.setTextColor(0xFF93A0AC);
+        head.setPadding(0, dp(8), 0, dp(6));
+        box.addView(head);
+
+        final TextView filter = new TextView(this);
+        filter.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        filter.setTextColor(0xFF6FA8DC);
+        filter.setPadding(0, 0, 0, dp(6));
+        box.addView(filter);
+
+        final LinearLayout list = new LinearLayout(this);
+        list.setOrientation(LinearLayout.VERTICAL);
+        ScrollView sc = new ScrollView(this);
+        sc.addView(list);
+        box.addView(sc, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, dp(320)));
+
+        final Runnable[] fill = new Runnable[1];
+        fill[0] = () -> {
+            List<SsmScan.Row> rows = tab[0] == 0 ? s.params : tab[0] == 1 ? s.switches : s.extended;
+            t0.setAlpha(tab[0] == 0 ? 1f : 0.5f);
+            t1.setAlpha(tab[0] == 1 ? 1f : 0.5f);
+            t2.setAlpha(tab[0] == 2 ? 1f : 0.5f);
+            head.setText("ROM " + s.romId + " · идут данные " + s.count(rows, SsmScan.DATA)
+                    + " · есть, но стоят " + s.count(rows, SsmScan.IDLE)
+                    + " · не отвечают " + s.count(rows, SsmScan.SILENT)
+                    + " · нет у машины " + s.count(rows, SsmScan.ABSENT)
+                    + (tab[0] == 2 ? "\nРасширенные читаются из памяти ЭБУ и привязаны к вашей прошивке."
+                    : "\nГалочка — взять в рабочий набор. Вывод на приборы и плитки — следующей сборкой."));
+            filter.setText(onlyLive[0] ? "Показаны только доступные — нажмите, чтобы увидеть все"
+                    : "Показаны все, включая отсутствующие — нажмите, чтобы скрыть их");
+            list.removeAllViews();
+            int shown = 0;
+            for (SsmScan.Row r : rows) {
+                if (onlyLive[0] && r.status == SsmScan.ABSENT) continue;
+                list.addView(scanRow(r, fill[0]));
+                shown++;
+            }
+            if (shown == 0) {
+                TextView empty = new TextView(this);
+                empty.setText(tab[0] == 2
+                        ? "Для прошивки " + s.romId + " расширенных параметров в справочнике нет. "
+                        + "Пришлите журнал — добавлю определение под эту прошивку."
+                        : "Пусто");
+                empty.setTextColor(0xFF93A0AC);
+                empty.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+                empty.setPadding(0, dp(10), 0, dp(10));
+                list.addView(empty);
+            }
+        };
+        t0.setOnClickListener(v -> {
+            tab[0] = 0;
+            fill[0].run();
+        });
+        t1.setOnClickListener(v -> {
+            tab[0] = 1;
+            fill[0].run();
+        });
+        t2.setOnClickListener(v -> {
+            tab[0] = 2;
+            fill[0].run();
+        });
+        filter.setOnClickListener(v -> {
+            onlyLive[0] = !onlyLive[0];
+            fill[0].run();
+        });
+        fill[0].run();
+
+        new AlertDialog.Builder(this)
+                .setTitle("Что отдаёт машина")
+                .setView(box)
+                .setPositiveButton("Закрыть", null)
+                .setNeutralButton("Опросить заново", (d, w) -> {
+                    lastScan = null;
+                    startCarScan();
+                })
+                .show();
+    }
+
+    private View scanRow(final SsmScan.Row r, final Runnable after) {
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        row.setPadding(0, dp(6), 0, dp(6));
+
+        TextView dot = new TextView(this);
+        dot.setText("●");
+        dot.setTextColor(scanColor(r.status));
+        dot.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        dot.setPadding(0, 0, dp(8), 0);
+        row.addView(dot);
+
+        LinearLayout texts = new LinearLayout(this);
+        texts.setOrientation(LinearLayout.VERTICAL);
+        TextView name = new TextView(this);
+        name.setText(r.name);
+        name.setTextColor(r.status == SsmScan.ABSENT ? 0xFF6B757E : 0xFFE6EDF3);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+        texts.addView(name);
+        TextView sub = new TextView(this);
+        String val = r.isSwitch ? (r.on ? "включён" : "выключен")
+                : Double.isNaN(r.value) ? "—"
+                : String.format(Locale.US, "%." + r.dec + "f", r.value) + (r.unit.isEmpty() ? "" : " " + r.unit);
+        sub.setText(r.id + " · " + r.statusText() + (r.status == SsmScan.ABSENT ? "" : " · " + val));
+        sub.setTextColor(0xFF8A96A2);
+        sub.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
+        texts.addView(sub);
+        row.addView(texts, new LinearLayout.LayoutParams(0,
+                LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+
+        if (r.usable()) {
+            final TextView mark = new TextView(this);
+            mark.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
+            mark.setPadding(dp(10), dp(2), dp(4), dp(2));
+            mark.setText(pickedDefs.contains(r.id) ? "☑" : "☐");
+            mark.setTextColor(pickedDefs.contains(r.id) ? 0xFF7BD88F : 0xFF7C8894);
+            mark.setOnClickListener(v -> {
+                if (pickedDefs.contains(r.id)) pickedDefs.remove(r.id);
+                else pickedDefs.add(r.id);
+                savePickedDefs();
+                ActLog.set("рабочий набор, " + r.name, pickedDefs.contains(r.id) ? "нет" : "есть",
+                        pickedDefs.contains(r.id) ? "есть" : "нет");
+                after.run();
+            });
+            row.addView(mark);
+        }
+        if (!r.about.isEmpty()) {
+            row.setOnClickListener(v -> new AlertDialog.Builder(this)
+                    .setTitle(r.name)
+                    .setMessage(r.about)
+                    .setPositiveButton("Понятно", null)
+                    .show());
+        }
+        return row;
     }
 
     private TextView auditTab(String title) {

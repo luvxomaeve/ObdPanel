@@ -26,6 +26,14 @@ public class ObdSession extends Thread {
 
         /** Ответ на requestProbeUnits(): found — список найденных адресов, null — протокол не поддерживает поиск. */
         void onProbe(List<String> found, String error);
+
+        /** Ответ на requestScan(): что машина отдаёт по полному справочнику, или причина отказа. */
+        void onScan(SsmScan scan, String error);
+    }
+
+    /** Откуда брать справочник: грузится по ROM ID уже на потоке опроса, файл большой. */
+    public interface DefsLoader {
+        SsmDefs.Pack load(String romId) throws Exception;
     }
 
     public interface Factory {
@@ -100,6 +108,29 @@ public class ObdSession extends Thread {
                 listener.onProbe(link.probeUnits(), null);
             } catch (IOException e) {
                 listener.onProbe(null, e.getMessage());
+            }
+        });
+    }
+
+    /**
+     * Проверка машины по полному справочнику: занимает очередь опроса на несколько секунд, поэтому
+     * приборы на это время замирают — предупреждаем об этом в диалоге перед запуском.
+     */
+    public void requestScan(final DefsLoader loader) {
+        tasks.add(link -> {
+            if (!(link instanceof SsmLink)) {
+                listener.onScan(null, "Полный справочник есть только для Subaru по протоколу SSM. "
+                        + "Через ELM327 список параметров задаёт сам адаптер.");
+                return;
+            }
+            SsmLink ssm = (SsmLink) link;
+            try {
+                SsmDefs.Pack pack = loader.load(ssm.romId());
+                listener.onScan(ssm.scan(pack), null);
+            } catch (IOException e) {
+                listener.onScan(null, "связь оборвалась: " + e.getMessage());
+            } catch (Exception e) {
+                listener.onScan(null, "справочник не прочитался: " + e);
             }
         });
     }
