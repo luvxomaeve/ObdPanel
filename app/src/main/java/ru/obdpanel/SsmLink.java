@@ -595,10 +595,15 @@ public class SsmLink implements CarLink {
         return (target & SsmDefs.TCU) != 0 && (target & SsmDefs.ECU) == 0 ? tcuCaps : caps;
     }
 
-    /** Склеивает прочитанные байты параметра в одно сырое число (старший байт первым). */
-    private static double raw(int[] bytes) {
+    /**
+     * Склеивает прочитанные байты параметра в одно сырое число (старший байт первым). Для
+     * расширенных параметров, помеченных в определении как float, четыре байта — это число с
+     * плавающей точкой IEEE-754: ЭБУ так и держит их в памяти.
+     */
+    private static double raw(int[] bytes, boolean asFloat) {
         long v = 0;
         for (int b : bytes) v = (v << 8) | (b & 0xFF);
+        if (asFloat && bytes.length == 4) return Float.intBitsToFloat((int) v);
         return v;
     }
 
@@ -756,9 +761,9 @@ public class SsmLink implements CarLink {
             return new SsmScan.Row(d.id, d.name, d.unit, d.about, SsmScan.SILENT,
                     Double.NaN, false, false, ext, d.dec());
         }
-        double v = SsmDefs.value(d.expr, raw(last));
-        boolean moved = have1 && have2 && raw(r1) != raw(r2);
-        int st = moved || raw(last) != 0 ? SsmScan.DATA : SsmScan.IDLE;
+        double v = SsmDefs.value(d.expr, raw(last, d.asFloat));
+        boolean moved = have1 && have2 && raw(r1, d.asFloat) != raw(r2, d.asFloat);
+        int st = moved || raw(last, d.asFloat) != 0 ? SsmScan.DATA : SsmScan.IDLE;
         return new SsmScan.Row(d.id, d.name, d.unit, d.about, st, v, false, false, ext, d.dec());
     }
 

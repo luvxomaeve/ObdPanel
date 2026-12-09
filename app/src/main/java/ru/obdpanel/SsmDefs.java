@@ -46,11 +46,19 @@ public final class SsmDefs {
         /** Адрес и сколько байт подряд читать. Адрес −1 у расчётных параметров. */
         public final int addr, len;
         public final boolean extended;
+        /**
+         * Четыре байта этого параметра — не целое число, а число с плавающей точкой по IEEE-754,
+         * как их и держит ЭБУ в своей памяти. Признак записан в самом определении RomRaider; я его
+         * сначала не читал, и в журнале это выглядело так: IAM = 1 065 353 216 вместо 1,0 (это и
+         * есть единица, записанная плавающей точкой), базовое опережение = 1 099 386 880 вместо 17°.
+         */
+        public final boolean asFloat;
         /** Для расчётных: номера параметров, из которых он считается. */
         public final String[] needs;
 
         Def(String id, String name, String about, int target, int capByte, int capBit,
-            int addr, int len, String unit, String expr, String fmt, boolean extended, String[] needs) {
+            int addr, int len, String unit, String expr, String fmt, boolean asFloat,
+            boolean extended, String[] needs) {
             this.id = id;
             this.name = name;
             this.about = about;
@@ -62,6 +70,7 @@ public final class SsmDefs {
             this.unit = unit;
             this.expr = expr;
             this.fmt = fmt;
+            this.asFloat = asFloat;
             this.extended = extended;
             this.needs = needs;
         }
@@ -116,10 +125,12 @@ public final class SsmDefs {
      */
     private static String[] firstConv(JSONObject o) {
         JSONArray c = o.optJSONArray("c");
-        if (c == null || c.length() == 0) return new String[]{"", "x", "0"};
+        if (c == null || c.length() == 0) return new String[]{"", "x", "0", ""};
         JSONArray first = c.optJSONArray(0);
-        if (first == null) return new String[]{"", "x", "0"};
-        return new String[]{first.optString(0, ""), first.optString(1, "x"), first.optString(2, "0")};
+        if (first == null) return new String[]{"", "x", "0", ""};
+        // четвёртый столбец — способ хранения; «float» означает IEEE-754 в четырёх байтах
+        return new String[]{first.optString(0, ""), first.optString(1, "x"),
+                first.optString(2, "0"), first.optString(3, "")};
     }
 
     private static String[] strings(JSONArray a) {
@@ -150,7 +161,8 @@ public final class SsmDefs {
             int len = a != null ? Math.max(1, a.optInt(1, 1)) : 1;
             p.params.add(new Def(o.optString("id"), title(o), o.optString("d", ""),
                     o.optInt("t", ECU), o.optInt("b", -1), o.optInt("cb", -1),
-                    addr, len, c[0], c[1], c[2], false, strings(o.optJSONArray("dep"))));
+                    addr, len, c[0], c[1], c[2], "float".equals(c[3]), false,
+                    strings(o.optJSONArray("dep"))));
         }
 
         JSONArray sw = root.optJSONArray("switches");
@@ -171,7 +183,7 @@ public final class SsmDefs {
             String[] c = firstConv(o);
             p.extended.add(new Def(o.optString("id"), title(o), o.optString("d", ""),
                     ECU, -1, -1, a.optInt(0, -1), Math.max(1, a.optInt(1, 1)),
-                    c[0], c[1], c[2], true, new String[0]));
+                    c[0], c[1], c[2], "float".equals(c[3]), true, new String[0]));
         }
         Collections.sort(p.extended, (x, y) -> x.name.compareToIgnoreCase(y.name));
         return p;

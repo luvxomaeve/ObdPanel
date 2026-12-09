@@ -4761,7 +4761,7 @@
   "head": "4. Driver’s Airbag Module",
   "src": "src/397-body-p3360-3367.txt",
   "out": "ru/397-body-p3360-3367.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 398,
@@ -4773,7 +4773,7 @@
   "head": "7. Curtain Airbag Module",
   "src": "src/398-body-p3368-3372.txt",
   "out": "ru/398-body-p3368-3372.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 399,
@@ -4785,7 +4785,7 @@
   "head": "11. Curtain Airbag Sensor",
   "src": "src/399-body-p3373-3377.txt",
   "out": "ru/399-body-p3373-3377.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 400,
@@ -4797,7 +4797,7 @@
   "head": "1. Basic Diagnostic Procedure",
   "src": "src/400-body-p3378-3383.txt",
   "out": "ru/400-body-p3378-3383.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 401,
@@ -4809,7 +4809,7 @@
   "head": "4. General Description",
   "src": "src/401-body-p3384-3397.txt",
   "out": "ru/401-body-p3384-3397.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 402,
@@ -4821,7 +4821,7 @@
   "head": "8. Subaru Select Monitor",
   "src": "src/402-body-p3398-3406.txt",
   "out": "ru/402-body-p3398-3406.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 403,
@@ -4833,7 +4833,7 @@
   "head": "9. Read Diagnostic Trouble Code (DTC)",
   "src": "src/403-body-p3407-3410.txt",
   "out": "ru/403-body-p3407-3410.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 404,
@@ -4845,7 +4845,7 @@
   "head": "15. List of Diagnostic Trouble Code (DTC)",
   "src": "src/404-body-p3411-3419.txt",
   "out": "ru/404-body-p3411-3419.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 405,
@@ -4857,7 +4857,7 @@
   "head": "15. List of Diagnostic Trouble Code (DTC)",
   "src": "src/405-body-p3420-3424.txt",
   "out": "ru/405-body-p3420-3424.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 406,
@@ -4869,7 +4869,7 @@
   "head": "15. List of Diagnostic Trouble Code (DTC)",
   "src": "src/406-body-p3425-3429.txt",
   "out": "ru/406-body-p3425-3429.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 407,
@@ -4881,7 +4881,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/407-body-p3430-3437.txt",
   "out": "ru/407-body-p3430-3437.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 408,
@@ -4893,7 +4893,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/408-body-p3438-3444.txt",
   "out": "ru/408-body-p3438-3444.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 409,
@@ -4905,7 +4905,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/409-body-p3445-3452.txt",
   "out": "ru/409-body-p3445-3452.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 410,
@@ -4917,7 +4917,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/410-body-p3453-3460.txt",
   "out": "ru/410-body-p3453-3460.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 411,
@@ -4929,7 +4929,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/411-body-p3461-3467.txt",
   "out": "ru/411-body-p3461-3467.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 412,
@@ -4941,7 +4941,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/412-body-p3468-3474.txt",
   "out": "ru/412-body-p3468-3474.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 413,
@@ -4953,7 +4953,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/413-body-p3475-3482.txt",
   "out": "ru/413-body-p3475-3482.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 414,
@@ -4965,7 +4965,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/414-body-p3483-3489.txt",
   "out": "ru/414-body-p3483-3489.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 415,
@@ -4977,7 +4977,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/415-body-p3490-3496.txt",
   "out": "ru/415-body-p3490-3496.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 416,
@@ -4989,7 +4989,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/416-body-p3497-3504.txt",
   "out": "ru/416-body-p3497-3504.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 417,
@@ -5001,7 +5001,7 @@
   "head": "16. Diagnostic Chart with Trouble Code",
   "src": "src/417-body-p3505-3511.txt",
   "out": "ru/417-body-p3505-3511.md",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": 418,
