@@ -2662,7 +2662,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         ActLog.state("приложение закрыто");
         mirrorActLog();
         handler.removeCallbacks(actPulse);
-        if (tone != null) tone.release();
+        horn.stop();
         if (recording) stopRecording();
     }
 
