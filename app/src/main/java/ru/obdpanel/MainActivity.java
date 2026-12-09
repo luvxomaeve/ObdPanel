@@ -108,6 +108,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     // предупреждение о неисправностях
     private TextView faultBanner;
+
+    /**
+     * Коды, которые человек уже посмотрел или сбросил. Полоса по ним больше не поднимается.
+     * Хранится в настройках: после перезапуска программы старый код из памяти ЭБУ не должен
+     * снова лезть на экран. Поднимется заново, только если ЭБУ сообщит о нём как о текущем
+     * после признания — то есть неисправность действительно повторилась.
+     */
+    private final Set<String> faultsSeen = new HashSet<>();
     private List<String> faults = new ArrayList<>();
     private long blinkUntil;
     private final Runnable blinker = new Runnable() {
@@ -273,6 +281,9 @@ public class MainActivity extends Activity implements ObdSession.Listener {
      * время тапнуть по сработавшему прибору или плитке — звук смолкает сразу, пульсация остаётся.
      */
     private static final int ALARM_BEEPS = 8;
+
+    /** Сигнал о неисправности: ≈5 с, как и предупреждение по параметру. */
+    private static final int FAULT_BEEPS = 7;
     private int alarmBeepsLeft;
     private int alarmSoundId = -1;
     private final Runnable beeper = new Runnable() {
@@ -316,7 +327,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         prefs = getSharedPreferences("obd", MODE_PRIVATE);
 
         // журнал действий включается сам, с первой секунды: по нему потом видно, что нажимали и что не сработало
-        ActLog.init(this, "OBD Панель 1.64, " + Build.MANUFACTURER + " " + Build.MODEL
+        ActLog.init(this, "OBD Панель 1.65, " + Build.MANUFACTURER + " " + Build.MODEL
                 + ", Android " + Build.VERSION.RELEASE);
         ActLog.installCrashHandler();
         logSettingsSnapshot("настройки при запуске");
@@ -327,6 +338,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         panelBgColor = prefs.getInt("panel_bg_color", PANEL_BG_DEFAULT);
         panelBgAlpha = prefs.getInt("panel_bg_alpha", 255);
         loadWorkParams();
+        loadFaultsSeen();
         panelThemeIndex = prefs.getInt("panel_theme", 0);
         panelBgLayer = prefs.getInt("panel_bg_layer", PanelTheme.get(panelThemeIndex).layer);
         applyPanelBackground();
@@ -520,10 +532,17 @@ public class MainActivity extends Activity implements ObdSession.Listener {
             ActLog.tap("полоса неисправности — открыт список кодов: " + faults);
             blinkUntil = 0;
             faultBanner.setAlpha(1f);
-            new AlertDialog.Builder(this).setTitle("Неисправности")
+            alarmBeepsLeft = 0;
+            int cur = 0;
+            for (String c : faults) if (isCurrentFault(c)) cur++;
+            new AlertDialog.Builder(this)
+                    .setTitle("Неисправности: сейчас " + cur + ", в памяти " + (faults.size() - cur))
                     .setView(dtcListView(faults))
                     .setNeutralButton("Диагностика", (d, w) -> onDtcClick())
-                    .setPositiveButton("Закрыть", null).show();
+                    // прочитал — полоса уходит; поднимется, только если код появится снова
+                    .setPositiveButton("Скрыть полосу", (d, w) -> acknowledgeFaults("прочитано"))
+                    .setNegativeButton("Оставить", null)
+                    .show();
         });
         LinearLayout.LayoutParams fl = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
@@ -632,6 +651,8 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         moreRow(box, pw, "Сбросить ЭБУ (коды/адаптации)", false, this::resetEcuStandalone);
         moreRow(box, pw, () -> prefs.getBoolean("dtc_auto", true)
                 ? "Следить за ошибками: включено" : "Следить за ошибками: выключено", true, this::toggleAutoDtc);
+        moreRow(box, pw, () -> "Скрытые коды: " + faultsSeen.size() + " — показывать снова", false,
+                this::forgetSeenFaults);
         moreRow(box, pw, () -> "Тема панели: " + pt().name, false, this::pickPanelTheme);
         moreRow(box, pw, "Цвет подсветки и стрелки", false, this::pickAccent);
         moreRow(box, pw, "Фон панели (цвет, слой, прозрачность)", false, this::showPanelBgDialog);
@@ -2321,6 +2342,62 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         toast(NeedleGauge.outerGlow ? "Подсветка вокруг прибора включена" : "Подсветка вокруг прибора выключена");
     }
 
+    /**
+     * Текущая неисправность или след в памяти. ЭБУ держит два набора бит: «сейчас» — то, что
+     * видно прямо в эту секунду, и «в памяти» — то, что было когда-то и стирается самим блоком
+     * через несколько циклов прогрева. На экран полосой выносим только текущие: код из памяти
+     * ездить не мешает, и держать из-за него предупреждение перед глазами незачем.
+     */
+    private static boolean isCurrentFault(String s) {
+        return s.contains("(сейчас");
+    }
+
+    /** Код без описания — «P0420» из «P0420 — … (в памяти)». Признание храним по коду. */
+    private static String faultKey(String s) {
+        int i = s.indexOf(" — ");
+        return i > 0 ? s.substring(0, i) : s;
+    }
+
+    private void loadFaultsSeen() {
+        faultsSeen.clear();
+        String saved = prefs.getString("faults_seen", "");
+        for (String t : saved.split("\n")) if (!t.trim().isEmpty()) faultsSeen.add(t.trim());
+    }
+
+    private void saveFaultsSeen() {
+        StringBuilder sb = new StringBuilder();
+        for (String k : faultsSeen) {
+            if (sb.length() > 0) sb.append('\n');
+            sb.append(k);
+        }
+        prefs.edit().putString("faults_seen", sb.toString()).apply();
+    }
+
+    /** Признать показанные коды: полоса уходит и по ним больше не поднимается. */
+    private void acknowledgeFaults(String why) {
+        for (String c : faults) faultsSeen.add(faultKey(c));
+        saveFaultsSeen();
+        blinkUntil = 0;
+        handler.removeCallbacks(blinker);
+        faultBanner.setAlpha(1f);
+        faultBanner.setVisibility(View.GONE);
+        alarmBeepsLeft = 0;
+        ActLog.act("полоса неисправности скрыта (" + why + "), признаны коды: " + faultsSeen);
+    }
+
+    /** Снять признание со всех кодов: полоса снова поднимется по текущим неисправностям. */
+    private void forgetSeenFaults() {
+        if (faultsSeen.isEmpty()) {
+            toast("Скрытых кодов нет");
+            return;
+        }
+        int n = faultsSeen.size();
+        ActLog.act("снято признание с кодов: " + faultsSeen);
+        faultsSeen.clear();
+        saveFaultsSeen();
+        toast("Снял признание с " + n + " — полоса поднимется снова, если код горит сейчас");
+    }
+
     private void toggleAutoDtc() {
         boolean on = !prefs.getBoolean("dtc_auto", true);
         prefs.edit().putBoolean("dtc_auto", on).apply();
@@ -2334,8 +2411,6 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         final ObdSession s = (ObdSession) Thread.currentThread();
         runOnUiThread(() -> {
             if (!isCurrent(s)) return;
-            boolean fresh = false;
-            for (String c : codes) if (!faults.contains(c)) fresh = true;
             boolean had = !faults.isEmpty();
             faults = new ArrayList<>(codes);
             if (codes.isEmpty()) {
@@ -2343,18 +2418,49 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 faultBanner.setVisibility(View.GONE);
                 return;
             }
-            String first = codes.get(0);
+
+            // полосой тревожим только текущими кодами и только теми, что ещё не признаны
+            List<String> alarm = new ArrayList<>();
+            int memOnly = 0;
+            for (String c : codes) {
+                if (!isCurrentFault(c)) {
+                    memOnly++;
+                    continue;
+                }
+                if (!faultsSeen.contains(faultKey(c))) alarm.add(c);
+            }
+            if (alarm.isEmpty()) {
+                if (faultBanner.getVisibility() == View.VISIBLE) {
+                    blinkUntil = 0;
+                    faultBanner.setAlpha(1f);
+                    faultBanner.setVisibility(View.GONE);
+                }
+                if (had != !codes.isEmpty() || memOnly > 0) {
+                    ActLog.state("коды есть, но тревожить нечем: "
+                            + "в памяти " + memOnly + ", признано " + (codes.size() - memOnly - alarm.size())
+                            + " — полосы нет");
+                }
+                return;
+            }
+
+            boolean fresh = faultBanner.getVisibility() != View.VISIBLE;
+            String first = alarm.get(0);
             faultBanner.setText("⚠ НЕИСПРАВНОСТЬ: " + first
-                    + (codes.size() > 1 ? "   · и ещё " + (codes.size() - 1) + " — нажмите, чтобы прочитать" : ""));
+                    + (alarm.size() > 1 ? "   · и ещё " + (alarm.size() - 1) + " — нажмите, чтобы прочитать" : ""));
             faultBanner.setVisibility(View.VISIBLE);
             if (fresh) {
                 LOG.add("НЕИСПРАВНОСТИ: " + codes);
-                ActLog.state("НЕИСПРАВНОСТЬ от ЭБУ: " + codes
-                        + " — оранжевая полоса, мигание 20 с, сигнал");
+                ActLog.state("НЕИСПРАВНОСТЬ от ЭБУ, текущих " + alarm.size()
+                        + ", в памяти " + memOnly + ": " + alarm
+                        + " — оранжевая полоса, мигание 20 с, сигнал ≈5 с");
                 blinkUntil = System.currentTimeMillis() + 20000;
                 handler.removeCallbacks(blinker);
                 handler.post(blinker);
-                beep();
+                // тот же механизм, что у предупреждений по параметрам: не один писк, а ≈5 с
+                alarmSoundId = -1;
+                alarmBeepsLeft = FAULT_BEEPS;
+                handler.removeCallbacks(beeper);
+                handler.post(beeper);
             }
         });
     }
@@ -2871,7 +2977,14 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         try {
             if (tone == null || toneVolume != volume) {
                 if (tone != null) tone.release();
-                tone = new ToneGenerator(AudioManager.STREAM_MUSIC, Math.max(1, Math.min(100, volume)));
+                int v = Math.max(1, Math.min(100, volume));
+                // канал будильника: на магнитоле у него своя громкость, не связанная с музыкой.
+                // Из-за STREAM_MUSIC сигнал был еле слышен при тихой музыке.
+                try {
+                    tone = new ToneGenerator(AudioManager.STREAM_ALARM, v);
+                } catch (Exception alarmUnavailable) {
+                    tone = new ToneGenerator(AudioManager.STREAM_MUSIC, v);
+                }
                 toneVolume = volume;
             }
             tone.startTone(ToneGenerator.TONE_CDMA_ABBR_ALERT, 700);
@@ -3241,24 +3354,63 @@ public class MainActivity extends Activity implements ObdSession.Listener {
         });
     }
 
-    /** Список кодов ошибок красным жирным текстом, каждый отдельной строкой. */
+    /**
+     * Список кодов двумя группами. Текущие — красным: это то, что ЭБУ видит прямо сейчас.
+     * Хранящиеся в памяти — спокойным серо-жёлтым: они ездить не мешают и блок гасит их сам
+     * через несколько циклов прогрева. Разделение важное: раньше и то и другое выглядело
+     * одинаково тревожно.
+     */
     private View dtcListView(List<String> codes) {
         LinearLayout box = new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
         int padH = dp(22), padV = dp(6);
         box.setPadding(padH, padV, padH, padV);
-        for (String c : codes) {
-            TextView t = new TextView(this);
-            t.setText(c);
-            t.setTextColor(0xFFFF5A5A);
-            t.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
-            t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
-            t.setPadding(0, dp(6), 0, dp(6));
-            box.addView(t);
+
+        List<String> cur = new ArrayList<>(), mem = new ArrayList<>();
+        for (String c : codes) (isCurrentFault(c) ? cur : mem).add(c);
+
+        if (!cur.isEmpty()) {
+            box.addView(dtcHeader("Сейчас — ЭБУ видит неисправность", 0xFFFF5A5A));
+            for (String c : cur) box.addView(dtcLine(c, 0xFFFF5A5A, true));
         }
-        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
+        if (!mem.isEmpty()) {
+            box.addView(dtcHeader("В памяти — было раньше, сейчас не горит", 0xFFD9A441));
+            for (String c : mem) box.addView(dtcLine(c, 0xFFD9A441, false));
+            TextView note = new TextView(this);
+            note.setText("Эти коды блок управления гасит сам через несколько циклов прогрева. "
+                    + "«Сбросить ЭБУ» стирает их сразу, но если неисправность осталась — код вернётся.");
+            note.setTextColor(0xFF93A0AC);
+            note.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+            note.setPadding(0, dp(8), 0, dp(2));
+            box.addView(note);
+        }
+        if (codes.isEmpty()) box.addView(dtcHeader("Ошибок нет", 0xFF3DD68C));
+
+        ScrollView scroll = new ScrollView(this);
         scroll.addView(box);
         return scroll;
+    }
+
+    private TextView dtcHeader(String text, int color) {
+        TextView t = new TextView(this);
+        t.setText(text);
+        t.setAllCaps(true);
+        t.setTextColor(color);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+        t.setTypeface(Typeface.create("sans-serif-condensed", Typeface.BOLD));
+        t.setLetterSpacing(0.06f);
+        t.setPadding(0, dp(10), 0, dp(2));
+        return t;
+    }
+
+    private TextView dtcLine(String code, int color, boolean bold) {
+        TextView t = new TextView(this);
+        t.setText(code);
+        t.setTextColor(color);
+        t.setTypeface(Typeface.create("sans-serif-condensed", bold ? Typeface.BOLD : Typeface.NORMAL));
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        t.setPadding(0, dp(5), 0, dp(5));
+        return t;
     }
 
     // ---------- папка для логов (например, флешка) ----------
@@ -3419,7 +3571,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
     private String[] writeTraceLogNow(String extraHeader) {
         String stamp = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date());
         String name = "obd-panel-" + stamp + ".txt";
-        final String text = "OBD Панель 1.64, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
+        final String text = "OBD Панель 1.65, " + Build.MANUFACTURER + " " + Build.MODEL + ", Android "
                 + Build.VERSION.RELEASE + ", режим " + prefs.getString("mode", "-")
                 + (extraHeader != null ? "\n" + extraHeader : "") + "\n" + LOG.dump();
         String where = null;
@@ -3501,7 +3653,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
                 .setPositiveButton("Сохранить и отправить", (d, w) -> saveActLog(text))
                 .setNeutralButton("Очистить", (d, w) -> {
                     ActLog.clear();
-                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.64");
+                    ActLog.init(this, "журнал очищен вручную, OBD Панель 1.65");
                     logSettingsSnapshot("настройки после очистки журнала");
                     mirrorActLog();
                     toast("Журнал действий очищен");
@@ -3884,7 +4036,7 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     private void showAbout() {
         new AlertDialog.Builder(this)
-                .setTitle("OBD Панель 1.64")
+                .setTitle("OBD Панель 1.65")
                 .setMessage("Приборы автомобиля на экране магнитолы.\n\n"
                         + "Subaru: протокол SSM через Tactrix OpenPort 2.0 по USB.\n"
                         + "Другие автомобили: стандартный OBD-II через ELM327 (Bluetooth, Wi-Fi).\n\n"
@@ -3897,9 +4049,15 @@ public class MainActivity extends Activity implements ObdSession.Listener {
 
     @Override
     public void onCleared(final boolean ok) {
-        runOnUiThread(() -> toast(ok
-                ? "Сброс выполнен — ЭБУ подтвердил"
-                : "ЭБУ не подтвердил сброс — проверьте подключение (зажигание включено, двигатель заглушён) и попробуйте ещё раз"));
+        runOnUiThread(() -> {
+            toast(ok
+                    ? "Сброс выполнен — ЭБУ подтвердил"
+                    : "ЭБУ не подтвердил сброс — проверьте подключение (зажигание включено, двигатель заглушён) и попробуйте ещё раз");
+            if (!ok) return;
+            // ЭБУ подтвердил сброс — полосу убираем сразу, не дожидаясь следующего обхода кодов.
+            // Биты в памяти блок гасит сам через несколько циклов прогрева, и ждать их незачем.
+            acknowledgeFaults("сброс ЭБУ подтверждён");
+        });
     }
 
     @Override
